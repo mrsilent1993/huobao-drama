@@ -93,6 +93,28 @@ SCENES = {
                    "cracked hull, leaning mast and torn matting sail, a Yuan officer in bronze-plated lamellar armor and a "
                    "red-tasselled helmet gripping the rail on the tilted deck, realistic, vertical 9:16."),
               amb=f"groaning timber, water rushing out between the stakes, distant battle, {EPIC}"),
+    "H": dict(name="Giáp lá cà trên các thuyền lớn",
+              lock=("SCENE H (keep IDENTICAL in every clip of this scene): late morning to afternoon among the stuck Yuan "
+                    "junks in the stake field, smoke drifting, sun shafts through the smoke; Trần sailors in brown tunics with "
+                    "round rattan shields, spears and grappling hooks swarm the hulls and decks; Yuan soldiers in lamellar "
+                    "armor defend the decks. Combat is shown through shield pushes, locked spears, weapons knocked away and "
+                    "men forced back; no blood, no wounds, nobody killed, nobody falls into the water."),
+              img=("Epic shot of a naval boarding battle among big wooden war junks stuck on thick stake logs, smoke and sun "
+                   "shafts, Trần sailors with round rattan shields and spears climbing rope ladders and grappling lines up the "
+                   "hulls, shield walls pushing on the decks, realistic, vertical 9:16."),
+              amb=f"clashing spears and shields, war cries, creaking ropes, crackling burning sails, {EPIC} at full power"),
+    "G": dict(name="Boong thuyền chỉ huy, giáp lá cà",
+              lock=("SCENE G (keep IDENTICAL in every clip of this scene): the tilted bow deck of the lead Yuan junk impaled on "
+                    "the stakes, its hull side about 5 m high with grappling hooks and rope ladders hanging down to the mud; "
+                    "torn sail above, smoke drifting; Trần sailors with round rattan shields push a line of Yuan soldiers back "
+                    "toward the bow; the squad leader in a dark tunic with a sword leads them; near the bow stands the same Yuan officer: a tall man in his 40s with a thin mustache, lamellar armor with bronze plates and a round helmet with a red tassel, "
+                    "holding a curved sword. Anh Tư carries his long bamboo measuring pole with the red cloth bands still on "
+                    "his knees. No blood, no wounds, nobody killed, nobody falls into the water."),
+              img=("Cinematic shot on the tilted bow deck of a big wooden war junk stuck on stakes, torn sail and smoke above, "
+                   "Trần sailors with round rattan shields pushing a line of Yuan soldiers in lamellar armor toward the bow, a "
+                   "tall Yuan officer with a thin mustache and red-tasselled helmet holding a curved sword, {FACE}, holding a "
+                   "long bamboo measuring pole, realistic, vertical 9:16."),
+              amb=f"clashing shields, shouts, creaking tilted timber, {EPIC}"),
     "E": dict(name="Hoàng hôn, sông thành rừng cọc",
               lock=("SCENE E: sunset over the Bạch Đằng river, the sky burning orange behind the karsts, hundreds of stuck Yuan "
                     "junks tilted among the stakes as far as the eye can see, thin smoke rising; Anh Tư stands ankle-deep in "
@@ -144,7 +166,7 @@ CLIPS = [
          line=(0.4, 9.2, "Bắn vào buồm! / Đừng bắn vào cọc… / cọc nhà mình đấy! / Thằng Tư lên thuyền, / khỏi đo nữa!"),
          cam="the squad leader in the bow of the charging boat turns back and shouts, pointing his sword at the sails, then waves someone aboard; Anh Tư is out of frame"),
     dict(scene="D", who="narr", ent=["fleet", "stake"],
-         line=(0.8, 9.2, "Hàng trăm thuyền lớn / mắc cọc, vỡ ván, / gãy buồm. / Trận đánh kéo dài / từ sáng / đến chiều tối."),
+         line=(0.8, 9.2, "Hàng trăm thuyền lớn / mắc cọc, vỡ ván, / gãy buồm. / Càng cố lùi ra… / càng mắc chặt."),
          cam="from the mud up along the hull, then rising aerial, see the spectacle below",
          spec="the camera lies on the mud and looks up: the hull of a 30 m junk rests on three thick stake logs that pierce its planks, a crack climbs the hull; every time the crew back-paddles the ship jerks backward and sinks deeper onto the stakes; the mast leans and the sail tears; the camera rises to reveal dozens of junks stuck at the same tilted angle across the river like a fallen forest",
          end="aerial of dozens of junks tilted at the same angle among the stakes"),
@@ -152,6 +174,33 @@ CLIPS = [
          line=(0.4, 9.2, "Nước đâu hết rồi?! / Thằng ngâm nước / lúc sáng… / nó đo cái gì / mà sông cạn thế này?!"),
          cam="the same Yuan officer, now gripping the tilted rail, stares down at the mud and the stakes in disbelief and shouts; nobody else in frame speaks",
          end="the officer gripping the tilted rail, staring down"),
+    dict(scene="H", who="narr", chuyen="fade:0.3", ent=["fleet", "boats"],
+         line=(0.8, 9.2, "Tên lửa trút xuống buồm. / Móc sắt quăng sang mạn. / Quân Trần áp sát, / leo lên từng / chiếc thuyền lớn."),
+         cam="grand move from a high angle down to the hull of a stuck junk, see the spectacle below",
+         spec="a volley of fire arrows arcs over the river and lights the bamboo-mat sails one after another; grappling hooks fly and bite the rails; rope ladders are thrown up; hundreds of Trần sailors climb the 5 m hulls of the stuck junks, tiny against the ships; smoke rolls up the karst cliffs",
+         end="Trần sailors climbing the hull of a stuck junk under burning sails"),
+    dict(scene="G", who="tu",
+         line=(0.4, 9.2, "Thuyền họ cao / gấp ba người… / leo một bậc, tụt nửa bậc. / Ngâm nước cả sáng, / giờ chân còn run."),
+         cam="Anh Tư alone in frame climbing a rope ladder up the hull with his bamboo pole slung on his back, slipping half a rung, looking down at the mud and then at the camera; nobody else speaks",
+         end="Anh Tư hanging on the rope ladder halfway up the hull"),
+    dict(scene="G", who="cai",
+         line=(0.4, 9.2, "Giữ hàng! Giữ khiên! / Dồn chúng về mũi thuyền! / Đứa nào buông giáo / thì tha, / không cần đánh nữa!"),
+         cam="the squad leader on the tilted deck behind a wall of rattan shields shouts the order and pushes forward; the shield wall shoves the Yuan line back step by step; spears clash and lock above the shields; Anh Tư is out of frame",
+         end="the shield wall pressing the Yuan soldiers toward the bow"),
+    dict(scene="H", who="narr", ent=["fleet"],
+         line=(0.8, 9.2, "Trên từng boong thuyền, / giáo chạm giáo, / khiên chạm khiên. / Quân Nguyên bị dồn, / không còn đường lùi."),
+         cam="sweeping move across several decks, see the spectacle below",
+         spec="the drone glides low across the decks of several stuck junks in a row: on each deck a Trần shield wall pushes a Yuan line back toward the bow, spears lock and are wrenched away, a Yuan spear is knocked out of a hand and spins down into the mud, Yuan soldiers step back until their backs touch the bow rail; no blood, nobody falls",
+         end="Yuan soldiers pressed against the bow rails of several junks"),
+    dict(scene="G", who="tu",
+         line=(0.4, 9.2, "Ông hỏi em đo cái gì à? / Em đo từ đây tới ông… / vừa đúng một sào. / Giờ ông đứng yên nhé."),
+         cam="on the tilted deck Anh Tư faces the Yuan officer; with one flick of his long bamboo measuring pole he hooks the curved sword out of the officer's hand, it spins away and drops into the mud below; then he rests the tip of the pole lightly on the officer's breastplate like a measuring stick and speaks calmly; the officer freezes with his mouth closed and says nothing",
+         end="Anh Tư holding the pole tip on the frozen officer's breastplate"),
+    dict(scene="H", who="narr", ent=["fleet"],
+         line=(0.8, 9.2, "Nhiều toán quân Nguyên / buông giáo xin hàng. / Trận đánh kéo dài / từ sáng / đến chiều tối."),
+         cam="slow aerial in golden afternoon light, see the spectacle below",
+         spec="across the stuck fleet Yuan soldiers throw their spears and swords into piles on the decks and kneel with empty hands raised; Trần sailors lower their spears and stand guard; the light turns golden as the afternoon passes over the smoking river",
+         end="kneeling Yuan soldiers and weapon piles on the decks in golden light"),
     dict(scene="E", who="tu", chuyen="fadeblack:0.6", ent=["fleet", "river"],
          line=(1.8, 9.3, "Sáng nước đến ngực, / trưa đến đầu gối, / chiều thì cả sông / thành rừng cọc. / Em đo đúng từng tấc."),
          cam="drone rise and settle, see the spectacle below; when Anh Tư speaks he is in a medium shot standing ankle-deep, wringing water out of his tunic, then looks at the camera, calm, a faint smile",
@@ -198,7 +247,7 @@ Trận Bạch Đằng 1288: nước đến đầu gối thì đánh | Bạch Đ�
 
 **Mô tả và hashtag:**
 ```
-Cả đạo quân có trống, có cung… còn Anh Tư được giao làm cây thước đo nước 🌊 Đứng ngâm từ sáng: nước đến ngực thì im, xuống thắt lưng thì chờ, tới đầu gối thì hô. Và rồi nước rút thật: cọc lim nhô lên ngay trước mũi thuyền, cả hạm đội Nguyên mắc kẹt. Đây là tập 8 của loạt Bạch Đằng 1288. Theo bạn, ông quan Nguyên lúc sáng còn cười sẽ ra sao? 👇
+Cả đạo quân có trống, có cung… còn Anh Tư được giao làm cây thước đo nước 🌊 Đứng ngâm từ sáng: nước đến ngực thì im, xuống thắt lưng thì chờ, tới đầu gối thì hô. Và rồi nước rút thật: cọc lim nhô lên ngay trước mũi thuyền, cả hạm đội Nguyên mắc kẹt, quân Trần trèo lên từng thuyền đánh giáp lá cà. Đây là tập 8 của loạt Bạch Đằng 1288. Theo bạn, ông quan Nguyên lúc sáng còn cười sẽ ra sao? 👇
 #povlichsu #POV #lichsuvietnam #xuhuong #fyp #bachdang1288 #tranbachdang #tranhungdao #anhtu
 ```
 
@@ -245,7 +294,7 @@ Cả nhà ơi, 19h tối nay có tập 8: trận Bạch Đằng 🌊
 
 Cả đạo quân có trống, có cung… còn tui được giao làm cây thước đo nước. Đứng ngâm từ sáng: nước đến ngực thì im, tới đầu gối thì hô 😂
 
-Ông quan Nguyên đi ngang còn cười: "tắm sáng à?"… đến trưa thì chính ông hỏi sông cạn ở đâu ra.
+Ông quan Nguyên đi ngang còn cười: "tắm sáng à?"… đến trưa thì bị tui lấy cây sào đo nước hất văng cả kiếm 😎
 
 Cả nhà đoán ông quan ấy sẽ ra sao? 👇
 
@@ -271,9 +320,10 @@ def main():
           f"**File Muse đặt tên:** `{base}-1..{n}.mp4` · **Giọng:** Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc "
           "trầm; cai đội gắt; quan Nguyên (một người, xuất hiện 2 lần) từ cười cợt đến hốt hoảng.", "",
           "## Mạch tập (viết lại từ đầu)", "",
-          "- **Trò cười chính, nhìn thấy được trên hình:** Anh Tư bị giao làm **cây thước đo nước sống**: đứng ngâm dưới sông, buộc dải vải đỏ ở hai đầu gối; nước rút đến đầu gối thì hô. Mực nước tụt dần theo người anh qua các clip: **ngang ngực (clip 3) → thắt lưng (clip 5) → đầu gối (clip 7) → mắt cá (clip 12)**.",
+          "- **Trò cười chính, nhìn thấy được trên hình:** Anh Tư bị giao làm **cây thước đo nước sống**: đứng ngâm dưới sông, buộc dải vải đỏ ở hai đầu gối; nước rút đến đầu gối thì hô. Mực nước tụt dần theo người anh qua các clip: **ngang ngực (clip 3) → thắt lưng (clip 5) → đầu gối (clip 7) → mắt cá (clip 18)**.",
           "- **Cú lật của quan Nguyên:** clip 4 ông thấy \"người Nam ngâm nước\", cười \"tắm sáng à? kệ nó\"; clip 11 thuyền mắc cọc, chính ông hỏi \"thằng ngâm nước lúc sáng nó đo cái gì mà sông cạn thế này?!\".",
-          "- **Cảnh hoành tráng (4 clip, mỗi clip một cảnh choáng ngợp):** hạm đội phủ kín sông (clip 1); nước rút, cọc lim nhô lên, thuyền đầu trồi lên cọc, thuyền sau đâm đuôi (clip 6); trống trận và ba mũi vệt nước xiết vào (clip 8); càng lùi càng lún, cả khúc sông như rừng đổ rạp (clip 10). Clip 12 bay lên lộ ra 3 km sông đầy thuyền kẹt.",
+          "- **Cảnh hoành tráng (mỗi clip một cảnh choáng ngợp):** hạm đội phủ kín sông (clip 1); nước rút, cọc lim nhô lên, thuyền đầu trồi lên cọc, thuyền sau đâm đuôi (clip 6); trống trận và ba mũi vệt nước xiết vào (clip 8); càng lùi càng lún, cả khúc sông như rừng đổ rạp (clip 10). Clip 18 bay lên lộ ra 3 km sông đầy thuyền kẹt.",
+          "- **Giáp lá cà (clip 12–17, mới thêm):** tên lửa đốt buồm, móc sắt và thang dây, hàng trăm quân Trần trèo lên thuyền lớn; Anh Tư leo thang \"lên một bậc tụt nửa bậc\"; tường khiên mây dồn quân Nguyên về mũi thuyền; **Anh Tư dùng cây sào đo nước hất văng kiếm của chính ông quan, rồi \"đo\": từ đây tới ông vừa đúng một sào**; quân Nguyên buông giáo xin hàng. Cảnh đánh chỉ cho thấy kết quả (đẩy khiên, giáo khóa nhau, vũ khí văng đi, quỳ xin hàng): **không máu, không vết thương, không ai chết, không ai rơi xuống nước**.",
           "- **Mỗi clip một người nói**, lời lấp gần kín 10 giây, câu tiếng Việt đặt đầu prompt; cảnh R (Anh Tư dưới sông) khóa chung bối cảnh, **chỉ mực nước thay đổi**.",
           "- **Cọc to:** mô tả có số đo, mỗi cây cách nhau 1 m, luôn có người đứng cạnh để so; nên đính kèm ảnh cọc mẫu (prompt P01 trong file Seedance tập 8).",
           "- **An toàn:** không máu, không xác, không ai rơi xuống nước; không cờ, kể cả cờ đuôi nheo; Hưng Đạo vương, hai vua chỉ thấy rất xa. Chuyện bắt Ô Mã Nhi để dành cho tập 9.", "",
