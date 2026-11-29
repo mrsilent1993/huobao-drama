@@ -1,0 +1,32 @@
+# Dựng: python3 ../tools/tiktok.py bd1288-tap10.plan.txt bd1288-tap10.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Thắng rồi / bạn được giao / nấu cơm cho giặc
+end: Hết loạt Bạch Đằng 1288 / Cảm ơn cả nhà!
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: bd1288-tap10-1.mp4 | Đại Việt · sau trận Bạch Đằng
+clip: bd1288-tap10-2.mp4 | 
+clip: bd1288-tap10-3.mp4 | 
+clip: bd1288-tap10-4.mp4 |  | chuyen=fade:0.5
+clip: bd1288-tap10-5.mp4 |  | chuyen=fade:0.5
+clip: bd1288-tap10-6.mp4 | 
+clip: bd1288-tap10-7.mp4 |  | chuyen=fade:0.5
+clip: bd1288-tap10-8.mp4 | 
+clip: bd1288-tap10-9.mp4 |  | chuyen=fadeblack:0.5
+clip: bd1288-tap10-10.mp4 | 
+clip: bd1288-tap10-11.mp4 | 
+clip: bd1288-tap10-12.mp4 |  | chuyen=fadeblack:0.6
+
+sub: 1 | 0.4-9.2 | Nấu cơm. / Nhiều vào. / Nồi to nhất / mang hết ra đây. / Hôm nay cả bếp / không ai được nghỉ.
+sub: 2 | 0.4-9.2 | Nấu nhiều thế này / cho quân mình ạ? / Hay là có tiệc? / Em xin trước / miếng cơm cháy nhé.
+sub: 3 | 0.4-9.2 | Không phải tiệc. / Nấu cho người về nhà. / Mỗi người một nắm, / gói lá chuối, / không được thiếu ai.
+sub: 4 | 0.4-9.2 | Gạo nhà em / chôn từ hồi / bỏ kinh thành… / đào cả bãi lau / mới thấy. / Đỉnh nóc, kịch trần!
+sub: 5 | 0.8-9.2 | Nhà Trần / chủ động giảng hòa, / trả tù binh về nước. / Cả bếp quân / nấu cơm tiễn người đi.
+sub: 6 | 0.4-9.2 | Năm ngoái họ / gửi gạo sang… / năm nay em / gửi cơm về. / Gói kỹ vào, / đi đường xa đấy.
+sub: 7 | 0.8-9.2 | Từng hàng tù binh / xuống thuyền về nước. / Mỗi người / mang theo một nắm cơm / gói lá chuối.
+sub: 8 | 0.4-9.2 | Đi đường xa, / ăn cho chắc dạ. / Về đến nhà / thì ở nhà nhé… / đừng quay lại nhé.
+sub: 9 | 0.4-9.2 | Hòm này / đem đốt ngay. / Không được mở, / không được đọc, / một chữ thôi / cũng không được nhìn.
+sub: 10 | 0.4-9.2 | Dạ, em có biết chữ đâu ạ. / Cầm ngược / em cũng không biết. / Việc này / em làm tốt nhất đội.
+sub: 11 | 0.8-9.2 | Theo Toàn thư, / đó là hòm thư / xin hàng giặc. / Thượng hoàng cho đốt hết… / để yên lòng người.
+sub: 12 | 1.4-9.3 | Đốt đi… / để khỏi phải biết / ai từng run sợ. / Giặc không sang nữa, / loạt Bạch Đằng hết rồi. / Cảm ơn các bác!
