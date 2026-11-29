@@ -1,0 +1,28 @@
+# Dựng: python3 ../tools/tiktok.py bd1288-nt08-la-thu-ben-thang.plan.txt bd1288-nt08-la-thu-ben-thang.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Thắng trận rồi / mà vẫn phải viết thư / thật nhẹ nhàng
+end: Follow để xem thêm / ngoại truyện Bạch Đằng →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: bd1288-nt08-la-thu-ben-thang-1.mp4 | Đại Việt · cuối năm 1288
+clip: bd1288-nt08-la-thu-ben-thang-2.mp4 | 
+clip: bd1288-nt08-la-thu-ben-thang-3.mp4 | 
+clip: bd1288-nt08-la-thu-ben-thang-4.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt08-la-thu-ben-thang-5.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt08-la-thu-ben-thang-6.mp4 | 
+clip: bd1288-nt08-la-thu-ben-thang-7.mp4 | 
+clip: bd1288-nt08-la-thu-ben-thang-8.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt08-la-thu-ben-thang-9.mp4 | 
+clip: bd1288-nt08-la-thu-ben-thang-10.mp4 |  | chuyen=fadeblack:0.6
+
+sub: 1 | 0.8-9.2 | Thắng trận rồi, / nhà Trần vẫn sai sứ / sang nhà Nguyên, / lời lẽ mềm mỏng, / xin giữ hòa hiếu.
+sub: 2 | 0.4-9.2 | Mày khiêng hòm lễ / theo sứ đoàn. / Đi đường / không được nói to, / không được khoe gì hết.
+sub: 3 | 0.4-9.2 | Thắng thì phải khoe chứ? / Ở quê tao, / thắng một ván cờ / là khao cả xóm / ba ngày.
+sub: 4 | 0.8-9.2 | Đường lên phương Bắc / dài hàng tháng trời. / Sứ đoàn mang thư, / mang lễ, / và mang theo / cả hòa bình.
+sub: 5 | 0.4-9.2 | Tao nghĩ mãi: / mình thắng / mà viết thư nhẹ nhàng / như đi xin lỗi. / Thế là sao hả mày?
+sub: 6 | 0.4-9.2 | Thắng một trận / thì dễ. / Giữ cho con cháu / không phải đánh nữa / mới khó. / Thư mềm là vì thế.
+sub: 7 | 0.4-9.2 | Dạ, con hiểu rồi. / Đánh bằng giáo, / giữ bằng chữ. / Tiếc là chữ / con không biết cái nào.
+sub: 8 | 0.8-9.2 | Sau đó, / nhà Trần trả tù binh, / đều đặn sai sứ, / giữ lễ với nhà Nguyên. / Từ đó, / giặc không sang nữa.
+sub: 9 | 0.4-9.2 | Đứng trên đèo / nhìn về hai phía. / Bên này nhà mình, / bên kia nhà người. / Không ai đánh ai / là đẹp nhất.
+sub: 10 | 1.4-9.3 | Đi một chuyến mới hiểu: / thắng trận / không cần khoe. / Cứ để / mấy trăm năm sau / người ta kể lại.

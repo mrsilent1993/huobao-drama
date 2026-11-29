@@ -1,0 +1,28 @@
+# Dựng: python3 ../tools/tiktok.py bd1288-nt05-dan-lang-cho-coc.plan.txt bd1288-nt05-dan-lang-cho-coc.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Bạn về làng / mượn con trâu / và bị sai cả ngày
+end: Follow để xem thêm / ngoại truyện Bạch Đằng →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: bd1288-nt05-dan-lang-cho-coc-1.mp4 | Làng ven sông Bạch Đằng · 1288 · chuyện tưởng tượng
+clip: bd1288-nt05-dan-lang-cho-coc-2.mp4 | 
+clip: bd1288-nt05-dan-lang-cho-coc-3.mp4 | 
+clip: bd1288-nt05-dan-lang-cho-coc-4.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt05-dan-lang-cho-coc-5.mp4 | 
+clip: bd1288-nt05-dan-lang-cho-coc-6.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt05-dan-lang-cho-coc-7.mp4 | 
+clip: bd1288-nt05-dan-lang-cho-coc-8.mp4 | 
+clip: bd1288-nt05-dan-lang-cho-coc-9.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt05-dan-lang-cho-coc-10.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Trước trận Bạch Đằng, / không chỉ quân lính. / Dân làng ven sông / cũng chặt gỗ, / chở cọc, nấu cơm.
+sub: 2 | 0.4-9.2 | Em về làng / mượn con trâu kéo gỗ… / chưa mượn được trâu, / đã bị bà cụ giao / ba việc rồi.
+sub: 3 | 0.4-9.2 | Gánh nước, / bổ củi, / trông nồi cơm. / Xong thì dắt trâu đi. / Quân thì quân, / ăn no mới đánh được.
+sub: 4 | 0.8-9.2 | Từng bè gỗ / được thả trôi xuống / sông Bạch Đằng. / Trâu kéo, / người đẩy, / cả làng cùng làm.
+sub: 5 | 0.4-9.2 | Em trượt chân / ngã ùm xuống sông. / Bà cụ không hỏi em… / bà hỏi / cây gỗ có sao không.
+sub: 6 | 0.4-9.2 | Ăn đi cháu. / Nhà bà có ba đứa / đi đánh giặc rồi. / Cháu ăn / thay phần chúng nó.
+sub: 7 | 0.4-9.2 | Bát cơm này / to hơn bát của cai đội. / Em ăn / mà thấy / mình nợ cả làng / một bữa cơm.
+sub: 8 | 0.8-9.2 | Đêm đêm, / thuyền dân chở gỗ / đến chỗ quân Trần / đóng cọc. / Không ai ghi tên họ / vào sử.
+sub: 9 | 0.4-9.2 | Đây, dắt trâu đi. / Đánh xong thì nhớ / trả trâu cho bà… / trả cả người nữa. / Bà chờ cả hai.
+sub: 10 | 1.4-9.3 | Sử ghi tên tướng, / ghi tên trận. / Còn những bà cụ / nấu cơm cho quân… / em xin ghi vào đây.

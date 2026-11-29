@@ -1,0 +1,28 @@
+# Dựng: python3 ../tools/tiktok.py bd1288-nt06-chay-bao-tin.plan.txt bd1288-nt06-chay-bao-tin.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Thắng trận rồi / bạn được giao / chạy đi báo tin
+end: Follow để xem thêm / ngoại truyện Bạch Đằng →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: bd1288-nt06-chay-bao-tin-1.mp4 | Sông Bạch Đằng · tối 9/4/1288 · chuyện tưởng tượng
+clip: bd1288-nt06-chay-bao-tin-2.mp4 | 
+clip: bd1288-nt06-chay-bao-tin-3.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt06-chay-bao-tin-4.mp4 | 
+clip: bd1288-nt06-chay-bao-tin-5.mp4 | 
+clip: bd1288-nt06-chay-bao-tin-6.mp4 | 
+clip: bd1288-nt06-chay-bao-tin-7.mp4 | 
+clip: bd1288-nt06-chay-bao-tin-8.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt06-chay-bao-tin-9.mp4 | 
+clip: bd1288-nt06-chay-bao-tin-10.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.4-9.2 | Thằng Tư, / chạy về các làng / báo tin thắng trận. / Mày chân dài nhất đội, / đi ngay tối nay!
+sub: 2 | 0.4-9.2 | Chân dài nhất đội à? / Chân em ngâm nước / từ sáng đến giờ / nhăn như quả táo. / Thôi, chạy thì chạy!
+sub: 3 | 0.8-9.2 | Tin thắng trận / chạy theo bờ đê, / qua từng làng, / từng bến đò, / suốt đêm không nghỉ.
+sub: 4 | 0.4-9.2 | Thắng rồi! / Bạch Đằng thắng rồi! / Thuyền giặc / mắc cọc cả sông! / Cho em / xin bát nước đã!
+sub: 5 | 0.8-9.2 | Dân lánh giặc trên núi / nghe tin, / bỏ cả nồi cơm đang nấu, / ùa ra reo hò, / rồi gánh gồng về làng.
+sub: 6 | 0.4-9.2 | Thắng thật hả cháu? / Thế thì mai / cả làng về cấy lúa. / Ruộng bỏ / ba tháng nay rồi.
+sub: 7 | 0.4-9.2 | Làng nào cũng / cho em ăn. / Báo tin mới năm làng / mà bụng em / no đến tận cổ rồi.
+sub: 8 | 0.8-9.2 | Người chạy tin / không cưỡi ngựa, / không có tên trong sử. / Nhưng tin thắng trận / đi nhanh hơn gió.
+sub: 9 | 0.4-9.2 | Tin thì vui… / mà chân em thì không. / Hai bàn chân / chạy hết năm làng, / giờ nó đòi về sông.
+sub: 10 | 1.4-9.3 | Sáng nay, / khói bếp lại bốc lên / khắp các làng. / Thắng trận / là để có cái khói này.

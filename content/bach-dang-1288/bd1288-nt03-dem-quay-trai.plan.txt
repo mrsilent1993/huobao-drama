@@ -1,0 +1,28 @@
+# Dựng: python3 ../tools/tiktok.py bd1288-nt03-dem-quay-trai.plan.txt bd1288-nt03-dem-quay-trai.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Bạn được giao / gõ trống cả đêm / cho giặc mất ngủ
+end: Follow để xem thêm / ngoại truyện Bạch Đằng →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: bd1288-nt03-dem-quay-trai-1.mp4 | Vạn Kiếp · tháng 2/1288
+clip: bd1288-nt03-dem-quay-trai-2.mp4 | 
+clip: bd1288-nt03-dem-quay-trai-3.mp4 | 
+clip: bd1288-nt03-dem-quay-trai-4.mp4 |  | chuyen=fade:0.3
+clip: bd1288-nt03-dem-quay-trai-5.mp4 | 
+clip: bd1288-nt03-dem-quay-trai-6.mp4 | 
+clip: bd1288-nt03-dem-quay-trai-7.mp4 | 
+clip: bd1288-nt03-dem-quay-trai-8.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt03-dem-quay-trai-9.mp4 | 
+clip: bd1288-nt03-dem-quay-trai-10.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Ở Vạn Kiếp, / quân Trần không đánh lớn. / Đêm đêm / đánh nhỏ, đánh nhanh, / rồi rút, / làm giặc không yên.
+sub: 2 | 0.4-9.2 | Đêm nay / mày gõ trống. / Gõ một hồi rồi nghỉ, / nghỉ một hồi lại gõ. / Đừng để nó ngủ.
+sub: 3 | 0.4-9.2 | Gõ trống cả đêm / cho giặc mất ngủ… / mà cái trống / ngay cạnh tai tao. / Ai mất ngủ trước / còn chưa biết.
+sub: 4 | 0.8-9.2 | Trống nổi / bốn phía. / Lính Nguyên / chạy ra hàng rào, / thức trắng / chờ một trận không đến.
+sub: 5 | 0.4-9.2 | Gõ xong / tao trốn vào bụi. / Bên kia / đuốc sáng rực. / Tới công chuyện… / nhưng là của bên đó.
+sub: 6 | 0.8-9.2 | Có đêm, / thuyền nhỏ lặng lẽ / áp sát bến giặc, / cắt dây neo, / đốt mấy đống cỏ khô, / rồi rút ngay.
+sub: 7 | 0.4-9.2 | Rút ngay! / Không ai ở lại xem! / Đánh xong là đi, / thằng nào tham / là thằng ấy ở lại.
+sub: 8 | 0.8-9.2 | Ngày thì nắng gắt, / đêm thì trống / không cho ngủ. / Quân Nguyên / mỗi ngày một mỏi, / mỗi ngày một ốm.
+sub: 9 | 0.4-9.2 | Đánh kiểu này / giặc mỏi một, / tao mỏi hai. / Thằng Mít bên cạnh / ngủ gục trên trống rồi.
+sub: 10 | 1.4-9.3 | Một tháng / gõ trống thâu đêm. / Đến trận Bạch Đằng / đứng ngâm nước cả ngày, / em vẫn tỉnh như sáo.

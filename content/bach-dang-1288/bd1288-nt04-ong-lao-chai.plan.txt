@@ -1,0 +1,28 @@
+# Dựng: python3 ../tools/tiktok.py bd1288-nt04-ong-lao-chai.plan.txt bd1288-nt04-ong-lao-chai.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Trước trận Bạch Đằng / bạn được gửi đi / học xem con nước
+end: Follow để xem thêm / ngoại truyện Bạch Đằng →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: bd1288-nt04-ong-lao-chai-1.mp4 | Sông Bạch Đằng · tháng 3/1288 · chuyện tưởng tượng
+clip: bd1288-nt04-ong-lao-chai-2.mp4 | 
+clip: bd1288-nt04-ong-lao-chai-3.mp4 | 
+clip: bd1288-nt04-ong-lao-chai-4.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt04-ong-lao-chai-5.mp4 | 
+clip: bd1288-nt04-ong-lao-chai-6.mp4 | 
+clip: bd1288-nt04-ong-lao-chai-7.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt04-ong-lao-chai-8.mp4 | 
+clip: bd1288-nt04-ong-lao-chai-9.mp4 | 
+clip: bd1288-nt04-ong-lao-chai-10.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Trước trận Bạch Đằng, / Anh Tư được gửi / đến một ông lão chài / để học xem con nước.
+sub: 2 | 0.4-9.2 | Con nước / không ở trong sách. / Nó ở bọt nước, / ở con cua, / ở mặt trăng. / Ngồi xuống.
+sub: 3 | 0.4-9.2 | Dạ… / con cua thì con biết. / Con biết nó ngon. / Còn nó báo nước / thì con chưa biết ạ.
+sub: 4 | 0.8-9.2 | Đêm rằm, / trăng tròn, / nước lên cao nhất. / Ông lão chỉ: / nước lên đến đâu, / cắm cọc tre đánh dấu.
+sub: 5 | 0.4-9.2 | Trăng tròn thì nước lớn. / Trăng khuyết / thì nước ròng. / Nhớ lấy, / sai một canh / là hỏng việc.
+sub: 6 | 0.4-9.2 | Nhìn trăng mà đoán nước… / ở quê con nhìn trăng / chỉ để đoán / mai có được / ăn bánh không.
+sub: 7 | 0.8-9.2 | Rạng sáng, nước rút. / Từng cọc tre / lần lượt nhô lên. / Ông lão đếm / như đếm nhịp thở / của sông.
+sub: 8 | 0.4-9.2 | Từ lúc nước đầy / đến lúc cạn, / chừng hai canh giờ. / Ai nhớ được / thì sông giúp người ấy.
+sub: 9 | 0.4-9.2 | Hai canh giờ… / con nhớ không nổi. / Con buộc vải đỏ / vào đầu gối, / nước đến gối / là con hô.
+sub: 10 | 1.4-9.3 | Mấy hôm sau, / cả trận Bạch Đằng / đánh đúng con nước. / Còn em / có thêm một ông thầy / không thu học phí.

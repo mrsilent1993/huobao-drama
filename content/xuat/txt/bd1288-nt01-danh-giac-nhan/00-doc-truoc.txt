@@ -1,0 +1,8 @@
+Bạch Đằng 1288, ngoại truyện 01: Năm nay đánh giặc nhàn · 10 clip × 10 giây (Muse)
+
+1. Tạo ảnh khung đầu từng cảnh trước (anh-canh-*.txt), mỗi cảnh một lần, dùng chung cho các clip cùng cảnh.
+2. Mỗi clip: dán nội dung clip-NN.txt vào Muse, đính kèm ảnh khung đầu của cảnh đó + anh_tu_ref.png (clip có Anh Tư).
+3. Clip có cọc: đính kèm thêm ảnh cọc mẫu để cọc ra đúng độ to.
+4. Đặt tên file Muse đúng như kịch bản (bd1288-nt01-danh-giac-nhan-1.mp4 …), bỏ vào một thư mục Drive mới rồi gửi link để kiểm tra.
+
+Cảnh của từng clip: 1 C · 2 C · 3 C · 4 T · 5 T · 6 T · 7 C · 8 C · 9 D · 10 D

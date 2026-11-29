@@ -1,0 +1,28 @@
+# Dựng: python3 ../tools/tiktok.py bd1288-nt02-thuyen-luong.plan.txt bd1288-nt02-thuyen-luong.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Bạn đi trinh sát / nhưng chỉ được giao / đếm khói bếp
+end: Follow để xem thêm / ngoại truyện Bạch Đằng →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: bd1288-nt02-thuyen-luong-1.mp4 | Vạn Kiếp · đầu năm 1288
+clip: bd1288-nt02-thuyen-luong-2.mp4 | 
+clip: bd1288-nt02-thuyen-luong-3.mp4 | 
+clip: bd1288-nt02-thuyen-luong-4.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt02-thuyen-luong-5.mp4 | 
+clip: bd1288-nt02-thuyen-luong-6.mp4 | 
+clip: bd1288-nt02-thuyen-luong-7.mp4 | 
+clip: bd1288-nt02-thuyen-luong-8.mp4 | 
+clip: bd1288-nt02-thuyen-luong-9.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt02-thuyen-luong-10.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Đầu năm 1288, / Thoát Hoan đóng quân / ở Vạn Kiếp, / chờ thuyền lương từ biển.
+sub: 2 | 0.4-9.2 | Nằm đây, đếm khói bếp. / Khói nhiều là có gạo, / khói ít là đói. / Về báo / cho tao từng ngày.
+sub: 3 | 0.4-9.2 | Người ta đi trinh sát / đếm quân, đếm ngựa… / còn tao / đếm khói bếp. / Nghề này / hít khói cũng no.
+sub: 4 | 0.8-9.2 | Ngày nào / lính Nguyên cũng ra bến / ngóng về phía biển. / Nhưng đoàn thuyền lương / đã bị chặn ở Vân Đồn.
+sub: 5 | 0.4-9.2 | Hôm nay / khói bếp / chỉ còn vài sợi. / Tao đói / thì quen rồi… / bên đó chắc chưa quen.
+sub: 6 | 0.8-9.2 | Quân Nguyên / phải chia nhau / đi kiếm lương… / nhưng làng mạc / đã bỏ trống từ trước.
+sub: 7 | 0.4-9.2 | Mày nhìn kìa, / ông lính già / ngồi nhìn nồi không. / Giặc thì giặc… / đói thì ai cũng như nhau.
+sub: 8 | 0.4-9.2 | Thương thì thương, / nhưng việc là việc. / Đói thì nó rút. / Rút thì / ra sông Bạch Đằng, / đúng chỗ mình chờ.
+sub: 9 | 0.8-9.2 | Đến tháng ba, / đói, ốm, / bị đánh tiêu hao, / Thoát Hoan quyết định / rút quân về nước.
+sub: 10 | 0.4-9.2 | Khói bếp tắt rồi. / Tao về báo: / giặc sắp rút. / Còn tao / về ăn cơm đã, / đếm khói đói cả bụng.

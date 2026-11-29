@@ -1,0 +1,8 @@
+Bạch Đằng 1288, ngoại truyện 04: Ông lão chài và con nước · 10 clip × 10 giây (Muse)
+
+1. Tạo ảnh khung đầu từng cảnh trước (anh-canh-*.txt), mỗi cảnh một lần, dùng chung cho các clip cùng cảnh.
+2. Mỗi clip: dán nội dung clip-NN.txt vào Muse, đính kèm ảnh khung đầu của cảnh đó + anh_tu_ref.png (clip có Anh Tư).
+3. Clip có cọc: đính kèm thêm ảnh cọc mẫu để cọc ra đúng độ to.
+4. Đặt tên file Muse đúng như kịch bản (bd1288-nt04-ong-lao-chai-1.mp4 …), bỏ vào một thư mục Drive mới rồi gửi link để kiểm tra.
+
+Cảnh của từng clip: 1 S · 2 S · 3 S · 4 N · 5 N · 6 N · 7 T · 8 T · 9 T · 10 S

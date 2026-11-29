@@ -1,0 +1,28 @@
+# Dựng: python3 ../tools/tiktok.py bd1288-nt10-nhung-lan-lam-hong.plan.txt bd1288-nt10-nhung-lan-lam-hong.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Những lần Anh Tư / làm hỏng việc / mà sử không ghi
+end: Cảm ơn cả nhà / đã theo Anh Tư!
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: bd1288-nt10-nhung-lan-lam-hong-1.mp4 | Cảnh hỏng · tập 8
+clip: bd1288-nt10-nhung-lan-lam-hong-2.mp4 | 
+clip: bd1288-nt10-nhung-lan-lam-hong-3.mp4 | Cảnh hỏng · tập 9 | chuyen=fade:0.3
+clip: bd1288-nt10-nhung-lan-lam-hong-4.mp4 | Cảnh hỏng · tập 10
+clip: bd1288-nt10-nhung-lan-lam-hong-5.mp4 | Cảnh hỏng · tập 10
+clip: bd1288-nt10-nhung-lan-lam-hong-6.mp4 | Cảnh hỏng · ngoại truyện Nội Bàng | chuyen=fade:0.3
+clip: bd1288-nt10-nhung-lan-lam-hong-7.mp4 | 
+clip: bd1288-nt10-nhung-lan-lam-hong-8.mp4 | Cảnh hỏng · tập 10 | chuyen=fade:0.3
+clip: bd1288-nt10-nhung-lan-lam-hong-9.mp4 | Cảnh hỏng · ngoại truyện 07
+clip: bd1288-nt10-nhung-lan-lam-hong-10.mp4 |  | chuyen=fadeblack:0.6
+
+sub: 1 | 0.4-9.2 | Nước đến ngực rồi… / lạnh quá các bác ơi… / em hô sớm / có được không? / Không à? Dạ…
+sub: 2 | 0.4-9.2 | Ai cho mày hô? / Mới đến thắt lưng! / Hô sớm một lần nữa / là tao cho mày / ngâm đến tối.
+sub: 3 | 0.4-9.2 | Ba trăm lẻ một, / ba trăm lẻ hai… / ơ, chiếc này / đếm rồi à? / Thôi, / đếm lại từ đầu.
+sub: 4 | 0.4-9.2 | Thấy rồi, chum gạo! / Ơ… cái chum này / của nhà ai thế? / Chết, đào nhầm / vườn hàng xóm rồi.
+sub: 5 | 0.4-9.2 | Em cầm ngược à? / Thế cầm xuôi / là bên nào ạ? / Bên nào / cũng thấy giống nhau.
+sub: 6 | 0.4-9.2 | Nằm im… nằm im… / muỗi đốt vào mũi… / không được động… / không được… / hắt xì! / Xin lỗi cả đội.
+sub: 7 | 0.4-9.2 | Cả ải nghe thấy rồi! / Mày hắt xì / to hơn cả trống trận. / Lần sau / nhét lá vào mũi.
+sub: 8 | 0.4-9.2 | Nắm cơm tròn quá / lăn xuống sông rồi… / đứa nào bắt hộ… / thôi, / cá ăn trước, / người ăn sau.
+sub: 9 | 0.4-9.2 | Em lau ngựa đá / sạch bóng rồi đây… / ơ, / ngựa này / em lau ba lần rồi. / Ngựa kia chưa ai lau.
+sub: 10 | 0.4-9.2 | Hỏng thì hỏng, / em chưa bỏ việc nào. / Cảm ơn các bác / đã theo Anh Tư. / Muốn xem gì tiếp / thì bình luận nhé!

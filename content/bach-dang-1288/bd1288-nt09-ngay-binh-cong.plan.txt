@@ -1,0 +1,28 @@
+# Dựng: python3 ../tools/tiktok.py bd1288-nt09-ngay-binh-cong.plan.txt bd1288-nt09-ngay-binh-cong.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Ngày ban thưởng / bạn đứng cuối hàng / đếm công mình
+end: Follow để xem thêm / ngoại truyện Bạch Đằng →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: bd1288-nt09-ngay-binh-cong-1.mp4 | Đại Việt · năm 1289
+clip: bd1288-nt09-ngay-binh-cong-2.mp4 | 
+clip: bd1288-nt09-ngay-binh-cong-3.mp4 | 
+clip: bd1288-nt09-ngay-binh-cong-4.mp4 | 
+clip: bd1288-nt09-ngay-binh-cong-5.mp4 | 
+clip: bd1288-nt09-ngay-binh-cong-6.mp4 | 
+clip: bd1288-nt09-ngay-binh-cong-7.mp4 | 
+clip: bd1288-nt09-ngay-binh-cong-8.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt09-ngay-binh-cong-9.mp4 | 
+clip: bd1288-nt09-ngay-binh-cong-10.mp4 |  | chuyen=fadeblack:0.6
+
+sub: 1 | 0.8-9.2 | Năm 1289, / triều đình / xét công dẹp giặc, / ban thưởng / cho người có công.
+sub: 2 | 0.4-9.2 | Đứng thẳng! / Đọc đến tên ai / thì bước lên. / Không đọc đến / thì đứng yên, / không được hỏi.
+sub: 3 | 0.4-9.2 | Tao đếm công tao rồi: / đo nước, đẩy gỗ, / nấu cơm, gõ trống, / lau ngựa đá… / chắc được / con gà.
+sub: 4 | 0.8-9.2 | Từ tướng / đến lính, / ai có công / đều được ghi lại. / Ai theo giặc / thì bị xét tội.
+sub: 5 | 0.4-9.2 | Đọc đến chữ T rồi… / Tuấn, Tùng, Tú… / tao nín thở. / Mày nghe thấy / tim tao đập không?
+sub: 6 | 0.4-9.2 | Thằng Tư, bước lên! / Sổ ghi: / người đo nước / trận Bạch Đằng, / ngâm nước / từ sáng đến trưa.
+sub: 7 | 0.4-9.2 | Có tên em thật ạ? / Thưởng một tấm lụa… / Lụa thì đẹp, / nhưng em xin đổi / lấy con trâu cho bà cụ.
+sub: 8 | 0.8-9.2 | Có người được phong tước, / có người được ghi tên. / Còn rất nhiều người / chỉ được nhớ / trong lòng làng xóm.
+sub: 9 | 0.4-9.2 | Bà chỉ bảo / trả trâu, trả người. / Người về rồi, / trâu về rồi… / thế là đủ, cháu ạ.
+sub: 10 | 1.4-9.3 | Phần thưởng to nhất / không phải tấm lụa. / Là được về làng, / ăn bát cơm / bà cụ nấu.

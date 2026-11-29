@@ -1,0 +1,28 @@
+# Dựng: python3 ../tools/tiktok.py bd1288-nt01-danh-giac-nhan.plan.txt bd1288-nt01-danh-giac-nhan.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Giặc sắp sang lần ba / mà tướng mình bảo / năm nay đánh nhàn
+end: Follow để xem thêm / ngoại truyện Bạch Đằng →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: bd1288-nt01-danh-giac-nhan-1.mp4 | Đại Việt · cuối năm 1287
+clip: bd1288-nt01-danh-giac-nhan-2.mp4 | 
+clip: bd1288-nt01-danh-giac-nhan-3.mp4 | 
+clip: bd1288-nt01-danh-giac-nhan-4.mp4 | 
+clip: bd1288-nt01-danh-giac-nhan-5.mp4 | 
+clip: bd1288-nt01-danh-giac-nhan-6.mp4 | 
+clip: bd1288-nt01-danh-giac-nhan-7.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt01-danh-giac-nhan-8.mp4 | 
+clip: bd1288-nt01-danh-giac-nhan-9.mp4 |  | chuyen=fadeblack:0.5
+clip: bd1288-nt01-danh-giac-nhan-10.mp4 | 
+
+sub: 1 | 0.8-9.2 | Cuối năm 1287, / quân Nguyên chuẩn bị / sang đánh Đại Việt / lần thứ ba. / Cả nước lại lo.
+sub: 2 | 0.4-9.2 | Giặc sang lần thứ ba. / Mài giáo, vót tên, / đan lại khiên mây. / Thằng nào ngủ gật / thì đi gác đêm.
+sub: 3 | 0.4-9.2 | Lần một chạy, / lần hai chạy, / lần ba chắc cũng chạy. / Tao tập chạy / còn nhiều hơn tập giáo.
+sub: 4 | 0.8-9.2 | Theo sử chép, / vua Trần Nhân Tông hỏi / Hưng Đạo vương: / thế giặc năm nay / ra sao?
+sub: 5 | 0.8-9.2 | Hưng Đạo vương đáp: / năm nay / đánh giặc nhàn. / Vì quân ta đã quen trận, / còn giặc thì đi xa, / mỏi mệt.
+sub: 6 | 0.4-9.2 | Ông nói nhàn… / tao nghe mà thấy / chân tự nhiên khỏe hẳn. / Đánh nhàn thì / tao xin đứng hàng đầu.
+sub: 7 | 0.8-9.2 | Quân dân nhà Trần / lại chuẩn bị / như hai lần trước: / giấu lương, bỏ trống / làng mạc, chờ giặc.
+sub: 8 | 0.4-9.2 | Đánh nhàn / mà vác gạo / mỏi cả vai. / Chắc nhàn là / nhàn ở trận, / còn ở bếp thì không.
+sub: 9 | 0.4-9.2 | Nhàn hay không / là do từng đứa. / Giữ sức, nghe lệnh, / đừng tự ý xông lên… / thì trận nào cũng nhàn.
+sub: 10 | 1.4-9.3 | Mấy tháng sau, / sông Bạch Đằng / thành rừng cọc. / Hóa ra ông ấy / nói đúng thật… / còn em thì vẫn mỏi.

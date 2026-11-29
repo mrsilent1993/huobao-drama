@@ -1,0 +1,28 @@
+# Dựng: python3 ../tools/tiktok.py bd1288-nt07-ngua-da-lam-bun.plan.txt bd1288-nt07-ngua-da-lam-bun.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Thắng trận rồi / bạn được giao / lau bùn cho ngựa đá
+end: Follow để xem thêm / ngoại truyện Bạch Đằng →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: bd1288-nt07-ngua-da-lam-bun-1.mp4 | Chiêu Lăng · sau chiến thắng 1288
+clip: bd1288-nt07-ngua-da-lam-bun-2.mp4 | 
+clip: bd1288-nt07-ngua-da-lam-bun-3.mp4 | 
+clip: bd1288-nt07-ngua-da-lam-bun-4.mp4 | 
+clip: bd1288-nt07-ngua-da-lam-bun-5.mp4 | 
+clip: bd1288-nt07-ngua-da-lam-bun-6.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt07-ngua-da-lam-bun-7.mp4 | 
+clip: bd1288-nt07-ngua-da-lam-bun-8.mp4 | 
+clip: bd1288-nt07-ngua-da-lam-bun-9.mp4 |  | chuyen=fade:0.5
+clip: bd1288-nt07-ngua-da-lam-bun-10.mp4 |  | chuyen=fadeblack:0.6
+
+sub: 1 | 0.8-9.2 | Sau chiến thắng, / hai vua Trần / về Chiêu Lăng, / lăng vua Trần Thái Tông, / làm lễ báo công.
+sub: 2 | 0.4-9.2 | Lau sạch tượng ngựa đá. / Mai hai vua về / làm lễ báo công. / Không được sót / một vết bùn nào.
+sub: 3 | 0.4-9.2 | Mày bảo / người ta đồn / ngựa đá / cũng đi đánh giặc… / thế mà về / chẳng ai lau chân cho nó.
+sub: 4 | 0.8-9.2 | Tương truyền, / sau hai lần giặc sang, / ngựa đá ở lăng / chân lấm đầy bùn, / như vừa ra trận về.
+sub: 5 | 0.4-9.2 | Bùn này dày / như bùn Bạch Đằng. / Tao lau mà tay run, / không biết vì lạnh / hay vì sợ.
+sub: 6 | 0.8-9.2 | Trước đó, / quân Nguyên đã vào / phá lăng Chiêu Lăng. / Nay hai vua về, / lăng được sửa lại / trang nghiêm.
+sub: 7 | 0.8-9.2 | Vua Nhân Tông / làm hai câu thơ: / Xã tắc hai phen / chồn ngựa đá, / non sông nghìn thuở / vững âu vàng.
+sub: 8 | 0.4-9.2 | Hai phen… / là hai lần giặc sang, / hai lần mình giữ được. / Tao lau ngựa / mà không dám đùa nữa.
+sub: 9 | 0.4-9.2 | Ngựa đá chồn chân / thì người phải vững. / Lau xong, / đứng gác cho nghiêm. / Hôm nay / không ai được cười.
+sub: 10 | 1.4-9.3 | Người ta bảo / ngựa đá ra trận. / Em không biết thật không… / nhưng em biết / cả nước đã ra trận.
