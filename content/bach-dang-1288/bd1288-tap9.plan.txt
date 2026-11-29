@@ -1,0 +1,32 @@
+# Dựng: python3 ../tools/tiktok.py bd1288-tap9.plan.txt bd1288-tap9.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Bạn được giao canh / người từng đòi / đuổi lên tận trời
+end: Follow để xem tập cuối / Cơm nắm và hòm thư →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: bd1288-tap9-1.mp4 | Sông Bạch Đằng · sáng hôm sau trận
+clip: bd1288-tap9-2.mp4 | 
+clip: bd1288-tap9-3.mp4 | 
+clip: bd1288-tap9-4.mp4 |  | chuyen=fadewhite:0.4
+clip: bd1288-tap9-5.mp4 |  | chuyen=fadewhite:0.4
+clip: bd1288-tap9-6.mp4 | 
+clip: bd1288-tap9-7.mp4 | 
+clip: bd1288-tap9-8.mp4 | 
+clip: bd1288-tap9-9.mp4 |  | chuyen=fade:0.5
+clip: bd1288-tap9-10.mp4 |  | chuyen=fade:0.5
+clip: bd1288-tap9-11.mp4 |  | chuyen=fade:0.5
+clip: bd1288-tap9-12.mp4 |  | chuyen=fadeblack:0.6
+
+sub: 1 | 0.8-9.2 | Sáng hôm sau / trận Bạch Đằng. / Thủy triều lên lại, / quân Trần kéo từng chiếc / thuyền giặc vào bờ.
+sub: 2 | 0.4-9.2 | Mày canh ông này. / Không được trêu, / không được bỏ đói. / Ông ấy là người / từng đòi lên trời.
+sub: 3 | 0.4-9.2 | Ủa alo, / người từng đòi lên trời / là ông đây ạ? / Em canh cả buổi… / ông ngồi im như tượng.
+sub: 4 | 0.8-9.2 | Tương truyền / ba năm trước, / Ô Mã Nhi đem thủy quân / đuổi theo vua Trần, / nói lên trời cũng đuổi.
+sub: 5 | 0.4-9.2 | Ba năm trước / đòi đuổi lên tận trời… / nay ngồi im dưới thuyền. / Trời thì chưa lên, / mà sông đã xuống trước.
+sub: 6 | 0.8-9.2 | Theo Toàn thư, / quân Trần bắt được / hơn 400 chiến thuyền, / bắt sống Ô Mã Nhi / cùng nhiều tướng giặc.
+sub: 7 | 0.4-9.2 | Một trăm… / hai trăm… / ba trăm… / thôi em đếm bằng mắt. / Đếm bằng tay / thì hết ngón từ lâu rồi.
+sub: 8 | 0.4-9.2 | Uống đi ông. / Lên trời thì em không có… / nước sông thì em mời, / đun sôi rồi, / chill đi ông.
+sub: 9 | 0.8-9.2 | Còn Thoát Hoan / dẫn bộ binh / rút qua Lạng Sơn, / bị phục kích dọc đường, / phải chạy đường rừng / về nước.
+sub: 10 | 0.8-9.2 | Về đến nơi, / Hốt Tất Liệt / đày Thoát Hoan / ra Dương Châu, / suốt đời / không cho gặp mặt.
+sub: 11 | 0.4-9.2 | Thua một trận… / cả đời không được / về ăn cơm với bố. / Bố em mà thế, / em ở lại / đo nước luôn.
+sub: 12 | 1.4-9.3 | Lên trời thì / em không cản… / chứ sông này, / ông ấy chưa hỏi đường em. / Tập sau, / em đi nấu cơm.
