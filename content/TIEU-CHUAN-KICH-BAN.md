@@ -40,6 +40,7 @@ Gốc từ video Bạch Đằng 938 "Cắm cọc cả buổi sáng" (1,7 triệu
   - Dân tộc thiểu số.
   - Nước khác hoặc người nước khác (quân Xiêm, Thanh, Nguyên chỉ là bối cảnh, không bêu riếu).
   - Cái chết, chiến tranh.
+- **Tướng giặc bị bắt, tù binh (từ 29/11/2026, góp ý tập 9 Bạch Đằng):** dựng tôn trọng, điềm tĩnh, có lễ; không để họ thành trò cười. Anh Tư **không đùa trực tiếp với họ**: câu đùa là thì thầm với đồng đội hoặc tự trêu mình; khi nói với tướng giặc thì nghiêm túc, lễ phép. Không dùng lời khoác lác truyền tụng để chế giễu họ.
 - **Vua và danh nhân dựng trang trọng:** Nguyễn Huệ / Quang Trung, Lê Lợi… **chỉ xuất hiện từ phía sau hoặc từ xa**.
 
 ### Chọn đề tài
