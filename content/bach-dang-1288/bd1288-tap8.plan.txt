@@ -35,10 +35,10 @@ sub: 8 | 0.8-9.2 | Từ thượng lưu, / Hưng Đạo vương / đánh xuống.
 sub: 9 | 0.4-9.2 | Bắn vào buồm! / Đừng bắn vào cọc… / cọc nhà mình đấy! / Thằng Tư lên thuyền, / khỏi đo nữa!
 sub: 10 | 0.8-9.2 | Hàng trăm thuyền lớn / mắc cọc, vỡ ván, / gãy buồm. / Càng cố lùi ra… / càng mắc chặt.
 sub: 11 | 0.4-9.2 | Nước đâu hết rồi?! / Thằng ngâm nước / lúc sáng… / nó đo cái gì / mà sông cạn thế này?!
-sub: 12 | 0.8-9.2 | Tên lửa trút xuống buồm. / Móc sắt quăng sang mạn. / Quân Trần áp sát, / leo lên từng / chiếc thuyền lớn.
-sub: 13 | 0.4-9.2 | Thuyền họ cao / gấp ba người… / leo một bậc, tụt nửa bậc. / Ngâm nước cả sáng, / giờ chân còn run.
-sub: 14 | 0.4-9.2 | Giữ hàng! Giữ khiên! / Dồn chúng về mũi thuyền! / Đứa nào buông giáo / thì tha, / không cần đánh nữa!
-sub: 15 | 0.8-9.2 | Trên từng boong thuyền, / giáo chạm giáo, / khiên chạm khiên. / Quân Nguyên bị dồn, / không còn đường lùi.
-sub: 16 | 0.4-9.2 | Ông hỏi em đo cái gì à? / Em đo từ đây tới ông… / vừa đúng một sào. / Giờ ông đứng yên nhé.
-sub: 17 | 0.8-9.2 | Nhiều toán quân Nguyên / buông giáo xin hàng. / Trận đánh kéo dài / từ sáng / đến chiều tối.
+sub: 12 | 0.8-9.2 | Nước cạn đến đâu, / quân Trần lội bùn / áp sát đến đó. / Trên bờ, cung nỏ / bắn yểm trợ.
+sub: 13 | 0.4-9.2 | Sáng em đo nước… / giờ em lội bùn. / Tên cắm vào khiên / phập phập… / cái khiên này / đáng tiền nhất đời em.
+sub: 14 | 0.8-9.2 | Móc sắt quăng lên mạn. / Lính Nguyên đứng trên cao / đâm giáo xuống. / Quân Trần giơ khiên / che đầu mà leo.
+sub: 15 | 0.4-9.2 | Giữ chắc đầu thang! / Đừng đuổi xuống bùn! / Bắt sống, trói lại, / đừng để đứa nào / chạy lên bờ!
+sub: 16 | 0.8-9.2 | Lính Nguyên bỏ thuyền / lội bùn chạy vào bờ… / nhưng hai bờ / đã có quân mai phục. / Đánh đến tận chiều.
+sub: 17 | 0.4-9.2 | Ông hỏi em đo cái gì à? / Em đo bùn. / Chỗ ông đứng / ngập đến đùi. / Nắm sào đi, em kéo lên.
 sub: 18 | 1.8-9.3 | Sáng nước đến ngực, / trưa đến đầu gối, / chiều thì cả sông / thành rừng cọc. / Em đo đúng từng tấc.
