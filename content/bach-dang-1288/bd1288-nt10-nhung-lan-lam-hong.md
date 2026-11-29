@@ -221,7 +221,7 @@ Mục "Nội dung bị thay đổi" chọn **Có**.
 
 **Caption:**
 ```
-Cả nhà ơi, 19h tối nay có ngoại truyện Bạch Đằng 1288: những lần anh tư làm hỏng 😂
+Cả nhà ơi, 12h trưa nay có ngoại truyện Bạch Đằng 1288: những lần anh tư làm hỏng 😂
 
 Khép loạt Bạch Đằng 1288 bằng những lần tui làm hỏng việc mà sử không ghi 😂
 

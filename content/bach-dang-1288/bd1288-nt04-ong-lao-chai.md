@@ -208,7 +208,7 @@ Mục "Nội dung bị thay đổi" chọn **Có**.
 
 **Caption:**
 ```
-Cả nhà ơi, 19h tối nay có ngoại truyện Bạch Đằng 1288: ông lão chài và con nước 🌕
+Cả nhà ơi, 12h trưa nay có ngoại truyện Bạch Đằng 1288: ông lão chài và con nước 🌕
 
 Trước trận Bạch Đằng tui được gửi đi học xem con nước với một ông lão chài 🌕
 

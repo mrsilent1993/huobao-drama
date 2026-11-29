@@ -211,7 +211,7 @@ Mục "Nội dung bị thay đổi" chọn **Có**.
 
 **Caption:**
 ```
-Cả nhà ơi, 19h tối nay có ngoại truyện Bạch Đằng 1288: ngựa đá lấm bùn 🐎
+Cả nhà ơi, 12h trưa nay có ngoại truyện Bạch Đằng 1288: ngựa đá lấm bùn 🐎
 
 Thắng trận rồi, tui được giao lau bùn cho… ngựa đá ở Chiêu Lăng 🐎 Người ta đồn ngựa đá cũng đi đánh giặc về, chân lấm đầy bùn.
 

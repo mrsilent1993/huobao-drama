@@ -209,7 +209,7 @@ Mục "Nội dung bị thay đổi" chọn **Có**.
 
 **Caption:**
 ```
-Cả nhà ơi, 19h tối nay có ngoại truyện Bạch Đằng 1288: thuyền lương không đến 🍚
+Cả nhà ơi, 12h trưa nay có ngoại truyện Bạch Đằng 1288: thuyền lương không đến 🍚
 
 Đi trinh sát tưởng oai lắm, ai ngờ tui được giao… đếm khói bếp bên trại giặc 😅
 

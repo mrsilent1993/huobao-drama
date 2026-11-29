@@ -209,7 +209,7 @@ Mục "Nội dung bị thay đổi" chọn **Có**.
 
 **Caption:**
 ```
-Cả nhà ơi, 19h tối nay có ngoại truyện Bạch Đằng 1288: dân làng chở cọc 🐃
+Cả nhà ơi, 12h trưa nay có ngoại truyện Bạch Đằng 1288: dân làng chở cọc 🐃
 
 Tui về làng mượn con trâu kéo gỗ, chưa mượn được trâu đã bị bà cụ giao ba việc 😅
 

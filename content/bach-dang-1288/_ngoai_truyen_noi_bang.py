@@ -218,7 +218,7 @@ Mục "Nội dung bị thay đổi" chọn **Có**.
 
 **Caption:**
 ```
-Cả nhà ơi, 19h tối nay có ngoại truyện Bạch Đằng 1288: ải Nội Bàng 🌲
+Cả nhà ơi, 12h trưa nay có ngoại truyện Bạch Đằng 1288: ải Nội Bàng 🌲
 
 Hôm qua tui còn đứng dưới sông Bạch Đằng đo nước, hôm nay bị điều lên rừng Lạng Sơn nằm phục. Nằm nửa ngày, kiến bò lên lưng, muỗi đốt tai 😅
 

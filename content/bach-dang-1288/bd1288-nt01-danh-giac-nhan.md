@@ -210,7 +210,7 @@ Mục "Nội dung bị thay đổi" chọn **Có**.
 
 **Caption:**
 ```
-Cả nhà ơi, 19h tối nay có ngoại truyện Bạch Đằng 1288: năm nay đánh giặc nhàn ⚔️
+Cả nhà ơi, 12h trưa nay có ngoại truyện Bạch Đằng 1288: năm nay đánh giặc nhàn ⚔️
 
 Giặc sắp sang lần ba, vua hỏi thế giặc ra sao. Hưng Đạo vương đáp gọn: năm nay đánh giặc nhàn 😎
 

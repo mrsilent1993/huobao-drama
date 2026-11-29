@@ -208,7 +208,7 @@ Mục "Nội dung bị thay đổi" chọn **Có**.
 
 **Caption:**
 ```
-Cả nhà ơi, 19h tối nay có ngoại truyện Bạch Đằng 1288: người chạy báo tin thắng 🏃
+Cả nhà ơi, 12h trưa nay có ngoại truyện Bạch Đằng 1288: người chạy báo tin thắng 🏃
 
 Thắng trận rồi, tui được giao chạy về các làng báo tin 🏃 Hô xong câu "thắng rồi" là phải xin bát nước ngay 😅
 

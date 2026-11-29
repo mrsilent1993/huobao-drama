@@ -108,7 +108,7 @@ Mục "Nội dung bị thay đổi" chọn **Có**.
 
 **Caption:**
 ```
-Cả nhà ơi, 19h tối nay có ngoại truyện Bạch Đằng 1288: {d['tieu_de'].lower()} {d['icon']}
+Cả nhà ơi, 12h trưa nay có ngoại truyện Bạch Đằng 1288: {d['tieu_de'].lower()} {d['icon']}
 
 {d['fb']}
 

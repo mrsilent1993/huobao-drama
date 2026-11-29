@@ -203,7 +203,7 @@ Mục "Nội dung bị thay đổi" chọn **Có**.
 
 **Caption:**
 ```
-Cả nhà ơi, 19h tối nay có ngoại truyện Bạch Đằng 1288: ngày bình công 🎖️
+Cả nhà ơi, 12h trưa nay có ngoại truyện Bạch Đằng 1288: ngày bình công 🎖️
 
 Ngày bình công, tui đứng cuối hàng đếm công mình: đo nước, đẩy gỗ, nấu cơm, gõ trống, lau ngựa đá… chắc được con gà 😅
 

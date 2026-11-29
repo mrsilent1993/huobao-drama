@@ -209,7 +209,7 @@ Mục "Nội dung bị thay đổi" chọn **Có**.
 
 **Caption:**
 ```
-Cả nhà ơi, 19h tối nay có ngoại truyện Bạch Đằng 1288: đêm quấy trại giặc 🥁
+Cả nhà ơi, 12h trưa nay có ngoại truyện Bạch Đằng 1288: đêm quấy trại giặc 🥁
 
 Tui được giao gõ trống cả đêm cho giặc mất ngủ 🥁 Mà cái trống ngay cạnh tai tui… ai mất ngủ trước còn chưa biết 😅
 
