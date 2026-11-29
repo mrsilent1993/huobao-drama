@@ -1,0 +1,32 @@
+# Dựng: python3 ../tools/tiktok.py bd1288-ngoai-truyen-noi-bang.plan.txt bd1288-ngoai-truyen-noi-bang.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Hôm qua đo nước / ở Bạch Đằng / hôm nay lên rừng phục kích
+end: Follow để xem thêm / ngoại truyện Bạch Đằng →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: bd1288-ngoai-truyen-noi-bang-1.mp4 | Ải Nội Bàng, Lạng Sơn · đầu tháng 4/1288
+clip: bd1288-ngoai-truyen-noi-bang-2.mp4 | 
+clip: bd1288-ngoai-truyen-noi-bang-3.mp4 | 
+clip: bd1288-ngoai-truyen-noi-bang-4.mp4 |  | chuyen=fade:0.5
+clip: bd1288-ngoai-truyen-noi-bang-5.mp4 | 
+clip: bd1288-ngoai-truyen-noi-bang-6.mp4 | 
+clip: bd1288-ngoai-truyen-noi-bang-7.mp4 | 
+clip: bd1288-ngoai-truyen-noi-bang-8.mp4 |  | chuyen=fadewhite:0.3
+clip: bd1288-ngoai-truyen-noi-bang-9.mp4 | 
+clip: bd1288-ngoai-truyen-noi-bang-10.mp4 | 
+clip: bd1288-ngoai-truyen-noi-bang-11.mp4 |  | chuyen=fadeblack:0.5
+clip: bd1288-ngoai-truyen-noi-bang-12.mp4 | 
+
+sub: 1 | 0.8-9.2 | Cùng những ngày / trận Bạch Đằng, / Thoát Hoan dẫn bộ binh / rút về nước / theo đường Lạng Sơn.
+sub: 2 | 0.4-9.2 | Hôm qua tao còn / đứng dưới sông đo nước… / hôm nay leo núi. / Ở đây đo gì? / Tới công chuyện rồi!
+sub: 3 | 0.4-9.2 | Đo đường. / Giặc đi qua ải Nội Bàng. / Phạm tướng quân dặn: / nằm im, / chưa có trống / thì chưa được động.
+sub: 4 | 0.8-9.2 | Phạm Ngũ Lão / đem quân phục sẵn / trên hai sườn / ải Nội Bàng, / chờ giặc đi vào / giữa đường hẹp.
+sub: 5 | 0.4-9.2 | Nằm phục / nửa ngày rồi. / Kiến bò lên lưng, / muỗi đốt tai… / ở sông / cua kẹp chân còn đỡ.
+sub: 6 | 0.8-9.2 | Quân Nguyên / đi vào giữa ải. / Đường hẹp, / hai bên vách núi, / không còn chỗ dàn trận.
+sub: 7 | 0.4-9.2 | Chưa! Chờ đuôi đoàn / vào hết ải đã. / Thằng Tư, / bỏ cây sào xuống, / mày định đo đầu giặc à?
+sub: 8 | 0.8-9.2 | Trống nổi. / Gỗ đá trên sườn núi / lăn xuống chặn đường. / Tên nỏ / bắn xuống từ hai bên / như mưa.
+sub: 9 | 0.4-9.2 | Đẩy! Đẩy! / Cây gỗ này / còn to hơn cọc / dưới sông Bạch Đằng… / tao đẩy mà / run cả chân.
+sub: 10 | 0.8-9.2 | Quân Nguyên vỡ hàng, / phải chia từng toán nhỏ / chạy vào rừng. / Thoát Hoan / trốn được về nước.
+sub: 11 | 0.8-9.2 | Phạm Ngũ Lão / từng viết: / Ba quân khí mạnh / nuốt trôi trâu. / Trận Nội Bàng / đúng như thế.
+sub: 12 | 0.4-9.2 | Rừng thì đẹp thật, / nhưng tao nhớ sông. / Ở sông còn đo nước… / ở rừng / chỉ đo được muỗi.
