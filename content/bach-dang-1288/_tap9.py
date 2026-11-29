@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Bạch Đằng 1288, tập 9 "Người từng đòi lên trời": sáng hôm sau trận Bạch Đằng, Anh Tư canh Ô Mã Nhi;
+"""Bạch Đằng 1288, tập 9 "Canh một vị tướng": sáng hôm sau trận Bạch Đằng, Anh Tư canh Ô Mã Nhi;
 Thoát Hoan rút qua Lạng Sơn, bị đày ra Dương Châu.
 Mỗi clip một người nói, lời tiếng Việt đặt đầu prompt, khóa bối cảnh theo cảnh.
-Chạy: python3 _tap9.py → bd1288-tap9-nguoi-doi-len-troi.md + bd1288-tap9.plan.txt + Word
+Chạy: python3 _tap9.py → bd1288-tap9-canh-tuong.md + bd1288-tap9.plan.txt + Word
 """
 import os
 import sys
@@ -17,7 +17,7 @@ BASE = ("Epic cinematic historical film, live-action, photorealistic, sweeping a
         "Vietnam, Trần dynasty, April 1288, the day after the battle of Bạch Đằng, the river between towering limestone "
         "karsts: Trần soldiers with topknots, black-lacquered teeth, brown cotton tunics; captured Yuan war junks with "
         "matting sails. Trần kings and Trần Hưng Đạo never appear. Prisoners are treated with dignity: nobody mocks, hits "
-        "or humiliates them. No text, no subtitles, NO FLAGS, BANNERS OR PENNANTS anywhere (also none on mast tops), no "
+        "or humiliates them; the captured admiral is always shown with respect, calm and dignified, never as a joke. No text, no subtitles, NO FLAGS, BANNERS OR PENNANTS anywhere (also none on mast tops), no "
         "blood, no gore, no dead or drowning bodies, nobody killed on screen, no children.")
 
 OMN = ("the captured Yuan admiral: a broad-shouldered man in his mid-50s with a grey-streaked short beard, hair in a plain "
@@ -51,11 +51,11 @@ SCENES = {
     "T": dict(name="Thuyền giam Ô Mã Nhi",
               lock=("SCENE T (keep IDENTICAL in every clip of this scene): inside a moored Trần wooden boat with a curved "
                     f"bamboo-mat roof, warm morning light through the matting; {OMN}, sitting cross-legged on a straw mat at "
-                    "the back; Anh Tư sits on a low wooden stool near the opening, a spear leaning on his shoulder; through "
+                    "the back; Anh Tư sits on a low wooden stool near the opening, a spear leaning on his shoulder; beside Anh Tư sits his fellow guard, a thin young Trần soldier about 20 with a spear, who only listens and never speaks; through "
                     "the opening behind them, the line of captured junks on the river."),
               img=("Cinematic shot inside a moored wooden boat with a curved bamboo-mat roof, warm morning light through the "
                    f"matting, {OMN}, sitting cross-legged on a straw mat, {{FACE}}, sitting on a low wooden stool near the "
-                   "opening with a spear on his shoulder, captured war junks visible on the river through the opening, "
+                   "opening with a spear on his shoulder, a thin young soldier with a spear beside him, captured war junks visible on the river through the opening, "
                    "realistic, vertical 9:16."),
               amb="water lapping on the hull, creaking rope, distant gulls, quiet"),
     "K": dict(name="Hồi tưởng năm 1285 trên biển",
@@ -102,22 +102,22 @@ CLIPS = [
          spec="0-4s the camera glides low over calm water past a thick stake log with a soldier standing on it for scale; 4-10s it rises slowly along the bank, revealing captured 30 m junks moored side by side for kilometres, small six-oar boats towing more in on ropes, rows of prisoners sitting on the bank in the mist",
          end="high aerial of the captured junks lining both banks between the karsts"),
     dict(scene="T", who="cai",
-         line=(0.4, 9.2, "Mày canh ông này. / Không được trêu, / không được bỏ đói. / Ông ấy là người / từng đòi lên trời."),
+         line=(0.4, 9.2, "Mày canh ông này. / Đây là tướng Ô Mã Nhi. / Không được trêu, / không được bỏ đói. / Giữ lễ cho đàng hoàng."),
          cam="the squad leader in a dark tunic stands in the opening of the boat, speaking down toward the stool where Anh Tư sits off-screen, nodding toward the silent prisoner behind; the prisoner does not move; Anh Tư is out of frame",
          end="the squad leader in the opening, the silent prisoner behind"),
     dict(scene="T", who="tu",
-         line=(0.4, 9.2, "Ủa alo, / người từng đòi lên trời / là ông đây ạ? / Em canh cả buổi… / ông ngồi im như tượng."),
-         cam="medium shot of Anh Tư on his stool, he glances sideways at the prisoner, then back to the camera and whispers; the prisoner stays still with his mouth closed; nobody else speaks",
-         end="Anh Tư glancing at the silent prisoner"),
+         line=(0.4, 9.2, "Ủa alo, / canh tướng mà tim tao / đập như trống trận. / Ông ấy ngồi thẳng lưng / cả buổi, tao ngồi / năm phút đã mỏi."),
+         cam="medium shot of Anh Tư on his stool; he leans toward his young fellow guard beside him and whispers to HIM, turned away from the prisoner, then rubs his own aching back; the fellow guard stifles a smile; the admiral sits calm and upright in the background, mouth closed; only Anh Tư speaks",
+         end="Anh Tư rubbing his back, the fellow guard smiling, the admiral calm behind"),
     dict(scene="K", who="narr", chuyen="fadewhite:0.4", ent=["river"],
-         line=(0.8, 9.2, "Tương truyền / ba năm trước, / Ô Mã Nhi đem thủy quân / đuổi theo vua Trần, / nói lên trời cũng đuổi."),
+         line=(0.8, 9.2, "Ô Mã Nhi / là tướng thủy giỏi / nhà Nguyên. / Năm 1285, / ông đuổi vua Trần / ra biển."),
          cam="faded flashback, low over the waves then a crane up behind the admiral, see the spectacle below; the admiral is seen only from behind, his lips are not visible",
          spec="0-4s the camera races just above grey waves among the bows of big junks cutting through the sea, spray across the lens; 4-10s it cranes up behind the admiral on the lead bow as he points far ahead; dozens of junks spread out behind him across the grey sea, the small boats only tiny dots on the horizon",
          end="the admiral from behind pointing at the horizon, the fleet behind him"),
     dict(scene="T", who="tu", chuyen="fadewhite:0.4",
-         line=(0.4, 9.2, "Ba năm trước / đòi đuổi lên tận trời… / nay ngồi im dưới thuyền. / Trời thì chưa lên, / mà sông đã xuống trước."),
-         cam="back to warm colour: medium shot of Anh Tư on his stool, he looks up at the bamboo roof as if looking for the sky, then down at the water outside, then at the camera, a faint smile; the prisoner stays still",
-         end="Anh Tư looking at the camera, the prisoner behind"),
+         line=(0.4, 9.2, "Ông ấy dám đuổi / theo vua ra tận biển, / gan thật đấy. / Còn tao thấy sóng to / là say lăn ra rồi."),
+         cam="back to warm colour: medium shot of Anh Tư on his stool whispering to his young fellow guard beside him, with real respect in his face, then he mimes feeling seasick and the fellow guard shakes his head with a smile; the admiral sits calm and upright in the background; only Anh Tư speaks",
+         end="Anh Tư and the fellow guard, the admiral calm behind"),
     dict(scene="P", who="narr", ent=["capt"],
          line=(0.8, 9.2, "Theo Toàn thư, / quân Trần bắt được / hơn 400 chiến thuyền, / bắt sống Ô Mã Nhi / cùng nhiều tướng giặc."),
          cam="top-down aerial then descending, see the spectacle below",
@@ -125,11 +125,11 @@ CLIPS = [
          end="low shot along the line of moored junks"),
     dict(scene="P", who="tu",
          line=(0.4, 9.2, "Một trăm… / hai trăm… / ba trăm… / thôi em đếm bằng mắt. / Đếm bằng tay / thì hết ngón từ lâu rồi."),
-         cam="medium shot of Anh Tư standing on the bank in front of the moored junks, pointing at them one by one and counting, his finger stops in mid-air; he gives up, shows his ten fingers to the camera and shrugs, mild smile; nobody else speaks",
+         cam="medium shot of Anh Tư standing on the bank in front of the moored junks next to two fellow soldiers, pointing at the junks one by one and counting, his finger stops in mid-air; he gives up, shows his ten fingers to his fellow soldiers and shrugs, mild smile; they laugh silently; only Anh Tư speaks",
          end="Anh Tư holding up his ten fingers, the junks behind him"),
     dict(scene="T", who="tu",
-         line=(0.4, 9.2, "Uống đi ông. / Lên trời thì em không có… / nước sông thì em mời, / đun sôi rồi, / chill đi ông."),
-         cam="Anh Tư politely holds out a clay bowl of water with both hands to the prisoner; the prisoner looks at him for a moment, takes the bowl with his tied hands, nods once and drinks, mouth closed while Anh Tư speaks; only Anh Tư speaks",
+         line=(0.4, 9.2, "Mời ông uống nước ạ. / Nước đun sôi rồi, / còn ấm. / Đường còn dài, / ông giữ gìn sức khỏe."),
+         cam="Anh Tư bows slightly and politely holds out a clay bowl of water with both hands to the admiral, serious and respectful, no smile; the prisoner looks at him for a moment, takes the bowl with his tied hands, nods once and drinks, mouth closed while Anh Tư speaks; only Anh Tư speaks",
          end="the prisoner holding the bowl, Anh Tư sitting back on his stool"),
     dict(scene="L", who="narr", chuyen="fade:0.5", ent=["pass"],
          line=(0.8, 9.2, "Còn Thoát Hoan / dẫn bộ binh / rút qua Lạng Sơn, / bị phục kích dọc đường, / phải chạy đường rừng / về nước."),
@@ -142,10 +142,10 @@ CLIPS = [
          end="the tiny rider on the long road toward the distant grey walls in the rain"),
     dict(scene="T", who="tu", chuyen="fade:0.5",
          line=(0.4, 9.2, "Thua một trận… / cả đời không được / về ăn cơm với bố. / Bố em mà thế, / em ở lại / đo nước luôn."),
-         cam="medium shot of Anh Tư on his stool, he shakes his head slowly, then whispers to the camera with a mild smile; the prisoner sits still behind him; nobody else speaks",
+         cam="medium shot of Anh Tư on his stool whispering to his young fellow guard beside him, shaking his head slowly, then a mild smile; the fellow guard nods; the admiral sits calm in the background; only Anh Tư speaks",
          end="Anh Tư shaking his head, the prisoner behind"),
     dict(scene="E", who="tu", chuyen="fadeblack:0.6", ent=["capt", "river"],
-         line=(1.4, 9.3, "Lên trời thì / em không cản… / chứ sông này, / ông ấy chưa hỏi đường em. / Tập sau, / em đi nấu cơm."),
+         line=(1.4, 9.3, "Ông ấy là tướng giỏi, / chỉ tiếc là / đánh nhầm sông. / Sông này em đo / từng tấc rồi. / Tập sau, em nấu cơm."),
          cam="drone rise and settle, see the spectacle below; when Anh Tư speaks he is in a medium shot on the bank, spear on his shoulder, looking at the camera, calm, a faint smile",
          spec="0-1.4s the drone rises from behind Anh Tư on the bank, revealing kilometres of captured junks in silhouette along the river at sunset; then it settles back on him",
          end="medium shot of Anh Tư on the bank at sunset, the junks behind him"),
@@ -175,23 +175,23 @@ DANG_BAI = """## Đăng TikTok
 
 **Hook** (chữ to ở giây đầu, dùng luôn làm chữ trên ảnh bìa):
 ```
-POV: Bạn được giao canh / người từng đòi / đuổi lên tận trời
+POV: Bạn được giao canh / một vị tướng giặc / bị bắt sống
 ```
 
 Hook dự phòng:
 ```
-POV: Ba năm trước đòi lên trời / nay ngồi im dưới thuyền
+POV: Canh tướng mà tim / đập như trống trận
 POV: Đếm thuyền giặc bắt được / hết cả ngón tay
 ```
 
 **Tiêu đề:**
 ```
-Sau trận Bạch Đằng: người từng đòi lên trời | Bạch Đằng 1288 tập 9
+Sau trận Bạch Đằng: canh tướng Ô Mã Nhi | Bạch Đằng 1288 tập 9
 ```
 
 **Mô tả và hashtag:**
 ```
-Sáng hôm sau trận Bạch Đằng, Anh Tư được giao canh một ông tướng… người tương truyền từng nói "lên trời cũng đuổi" 😶 Hơn 400 chiến thuyền bị bắt, đếm bằng tay hết cả ngón. Còn Thoát Hoan chạy đường rừng về nước, bị đày ra Dương Châu cả đời. Đây là tập 9 của loạt Bạch Đằng 1288. Theo bạn, thua một trận mà cả đời không được gặp bố thì có nặng quá không? 👇
+Sáng hôm sau trận Bạch Đằng, Anh Tư được giao canh tướng Ô Mã Nhi, vị tướng thủy giỏi của nhà Nguyên. Cai đội dặn: "không được trêu, giữ lễ cho đàng hoàng" 🙏 Hơn 400 chiến thuyền bị bắt, đếm bằng tay hết cả ngón. Còn Thoát Hoan chạy đường rừng về nước, bị đày ra Dương Châu cả đời. Đây là tập 9 của loạt Bạch Đằng 1288. Theo bạn, đối xử tử tế với tướng giặc bị bắt có đúng không? 👇
 #povlichsu #POV #lichsuvietnam #xuhuong #fyp #bachdang1288 #omanhi #thoathoan #anhtu
 ```
 
@@ -201,7 +201,7 @@ Tập 10 (tập cuối) ngày mai 19h: thắng rồi, Anh Tư được giao… n
 ```
 
 **Mẫu trả lời 60 phút đầu:**
-1. (Về câu "lên trời cũng đuổi") "Câu này là lời truyền tụng, em chưa thấy nguyên văn trong Đại Việt sử ký toàn thư nên video nói 'tương truyền'. Bác nào có bản Toàn thư chép câu này, chỉ giúp em quyển và đoạn nhé."
+1. (Về Ô Mã Nhi) "Ô Mã Nhi là tướng thủy giỏi của nhà Nguyên; năm 1285 ông từng đem thủy quân đuổi theo vua Trần ra biển. Năm 1288 ông bị bắt sống ở trận Bạch Đằng."
 2. (Về số thuyền) "Toàn thư chép quân Trần bắt được hơn 400 chiến thuyền và bắt sống Ô Mã Nhi cùng nhiều tướng Nguyên trong trận Bạch Đằng năm 1288."
 3. (Về Thoát Hoan) "Theo Nguyên sử, Hốt Tất Liệt giận vì thua trận, cho Thoát Hoan ra trấn Dương Châu và suốt đời không cho vào chầu."
 4. (Về Anh Tư) "Anh Tư, cai đội và mọi lời thoại là hư cấu cho vui; việc bắt tướng, bắt thuyền và Thoát Hoan bị đày là sử chép."
@@ -212,12 +212,12 @@ Khi đăng: bật nhãn "Nội dung do AI tạo".
 
 **Tiêu đề:**
 ```
-Sau trận Bạch Đằng: người từng đòi lên trời | tập 9 #Shorts
+Sau trận Bạch Đằng: canh tướng Ô Mã Nhi | tập 9 #Shorts
 ```
 
 **Mô tả:**
 ```
-Sáng hôm sau trận Bạch Đằng, Anh Tư được giao canh Ô Mã Nhi, người tương truyền từng nói "lên trời cũng đuổi". Hơn 400 chiến thuyền bị bắt; Thoát Hoan chạy đường rừng về nước và bị đày ra Dương Châu. Đây là tập 9 của loạt Bạch Đằng 1288.
+Sáng hôm sau trận Bạch Đằng, Anh Tư được giao canh tướng Ô Mã Nhi bị bắt sống. Hơn 400 chiến thuyền bị bắt; Thoát Hoan chạy đường rừng về nước và bị đày ra Dương Châu. Đây là tập 9 của loạt Bạch Đằng 1288.
 
 Video do AI tạo, dựa trên sử liệu (Đại Việt sử ký toàn thư, Nguyên sử); nhân vật Anh Tư và lời thoại là hư cấu. Đăng ký kênh để xem đủ 10 tập.
 
@@ -235,13 +235,13 @@ Mục "Nội dung bị thay đổi" chọn **Có**.
 
 **Caption:**
 ```
-Cả nhà ơi, 19h tối nay có tập 9: người từng đòi lên trời 😶
+Cả nhà ơi, 19h tối nay có tập 9: canh tướng Ô Mã Nhi 🙏
 
-Sáng hôm sau trận Bạch Đằng, tui được giao canh một ông tướng Nguyên. Ba năm trước ông ấy tương truyền từng nói "lên trời cũng đuổi"… nay ngồi im dưới thuyền 😅
+Sáng hôm sau trận Bạch Đằng, tui được giao canh một vị tướng Nguyên bị bắt sống. Cai đội dặn: không được trêu, giữ lễ cho đàng hoàng. Ông ấy ngồi thẳng lưng cả buổi, còn tui ngồi năm phút đã mỏi 😅
 
-Còn thuyền giặc bắt được thì hơn 400 chiếc, tui đếm bằng tay hết cả ngón 🖐️
+Thuyền giặc bắt được thì hơn 400 chiếc, tui đếm bằng tay hết cả ngón 🖐️
 
-Thua một trận mà cả đời không được gặp bố, cả nhà thấy Thoát Hoan có tội nghiệp không? 👇
+Cả nhà thấy đối xử tử tế với tướng giặc bị bắt có đúng không? 👇
 
 #BachDang1288 #OMaNhi #ThoatHoan #POVMotNgayODaiViet #LichSuVietNam
 ```
@@ -251,28 +251,29 @@ Thua một trận mà cả đời không được gặp bố, cả nhà thấy T
 
 def main():
     base = "bd1288-tap9"
-    md_name = base + "-nguoi-doi-len-troi.md"
+    md_name = base + "-canh-tuong.md"
     plan = [f"# Dựng: python3 ../tools/tiktok.py {base}.plan.txt {base}.mp4  (một bản dùng chung TikTok, YouTube, Facebook)",
-            "hook: POV: Bạn được giao canh / người từng đòi / đuổi lên tận trời", "end: Follow để xem tập cuối / Cơm nắm và hòm thư →",
+            "hook: POV: Bạn được giao canh / một vị tướng giặc / bị bắt sống", "end: Follow để xem tập cuối / Cơm nắm và hòm thư →",
             "nhan: AI tái hiện · lời thoại hư cấu", "end_giay: 1.6", "chuyen: fade 0.3", ""]
     subs = []
     n = len(CLIPS)
     trans = sum(float(c["chuyen"].split(":")[1]) if c.get("chuyen") else 0.3 for c in CLIPS[1:])
     total = n * 10 - trans
-    md = ["# Bạch Đằng 1288, tập 9: Người từng đòi lên trời", "",
+    md = ["# Bạch Đằng 1288, tập 9: Canh một vị tướng (bản sửa: tôn trọng Ô Mã Nhi)", "",
           f"**Loạt:** Bạch Đằng 1288, 10 tập · **{n} clip, khoảng {int(total // 60)} phút {int(total % 60)} giây**, một bản dùng "
           "chung TikTok, YouTube, Facebook · **cảnh hoành tráng ở clip 1, 4, 6, 9, 12.**", "",
           f"**File Muse đặt tên:** `{base}-1..{n}.mp4` · **Giọng:** Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc "
           "trầm; cai đội gắt. **Ô Mã Nhi không nói câu nào** (ngậm miệng suốt tập).", "",
           "## Mạch tập", "",
-          "- **Trò cười chính:** người tương truyền từng đòi \"lên trời cũng đuổi\" nay ngồi im dưới thuyền, Anh Tư canh: \"trời thì chưa lên, mà sông đã xuống trước\" (nối trò nước rút tập 8). Đếm thuyền bắt được đến hết ngón tay. Mời ông bát nước: \"lên trời thì em không có, nước sông thì em mời\".",
+          "- **Sửa 29/11 theo góp ý của anh:** Ô Mã Nhi được tôn trọng như một vị tướng giỏi; cai đội dặn \"giữ lễ cho đàng hoàng\"; Anh Tư mời nước nghiêm túc, không đùa. **Mọi câu đùa của Anh Tư là thì thầm với đồng đội** (một lính trẻ canh cùng, chỉ nghe, không nói) hoặc tự trêu mình, không bao giờ đùa trực tiếp với Ô Mã Nhi. Bỏ câu \"lên trời cũng đuổi\" khỏi lời thoại.",
+          "- **Trò cười chính:** canh tướng mà tim đập như trống trận, ông ấy ngồi thẳng lưng cả buổi còn mình ngồi năm phút đã mỏi (clip 3); khâm phục ông dám đuổi ra tận biển, còn mình thấy sóng to là say (clip 5); đếm thuyền bắt được hết cả ngón tay (clip 7); nghe chuyện Thoát Hoan bị đày: \"bố em mà thế, em ở lại đo nước luôn\" (clip 11).",
           "- **Cảnh hoành tráng:** bãi thuyền bắt được dài hàng cây số (clip 1, 6); hồi tưởng năm 1285 hạm đội đuổi trên biển, màu bạc như ký ức (clip 4); phục kích đường rừng Lạng Sơn, gỗ đá lăn chặn đường, Thoát Hoan bỏ đường chính chạy vào rừng, rơi mũ (clip 9, giao tranh thực tế như tập 8); con đường mưa về Dương Châu (clip 10).",
-          "- **Câu trending:** \"Ủa alo\" (clip 3), \"chill đi ông\" (clip 8); mỗi clip nhiều nhất một câu, chỉ Anh Tư nói.",
+          "- **Câu trending:** \"Ủa alo\" (clip 3); mỗi clip nhiều nhất một câu, chỉ Anh Tư nói.",
           "- **Mỗi clip một người nói**; cảnh T (thuyền giam) khóa chung bối cảnh cho clip 2, 3, 5, 8, 11.",
           "- **Tôn trọng tù binh:** không trêu, không đánh, không bêu riếu; không nhắc chuyện Ô Mã Nhi chết đuối về sau. Vua Trần, Hưng Đạo vương không xuất hiện; Thoát Hoan chỉ thấy từ sau lưng.", "",
           "**Lịch sử:**",
           "- **Sử chép (A):** trận Bạch Đằng tháng 4/1288 quân Trần bắt được hơn 400 chiến thuyền, bắt sống Ô Mã Nhi cùng nhiều tướng (*Đại Việt sử ký toàn thư*). Thoát Hoan đem bộ binh rút qua Lạng Sơn, bị chặn đánh dọc đường, chạy về nước; Hốt Tất Liệt cho ra trấn Dương Châu, suốt đời không cho vào chầu (*Nguyên sử*).",
-          "- **✱ Mức C (truyền tụng):** câu Ô Mã Nhi năm 1285 nói \"lên trời cũng đuổi\". Soát ngày 29/11/2026 chưa thấy nguyên văn trong *Toàn thư*, nên video chỉ để người dẫn nói **\"tương truyền\"**, Ô Mã Nhi không tự nói câu này trên hình. Nếu tìm được nguyên văn thì đổi thành \"theo Toàn thư chép\".",
+          "- **Sử chép (A):** năm 1285 Ô Mã Nhi đem thủy quân đuổi theo vua Trần ra biển. Câu truyền tụng \"lên trời cũng đuổi\" (chưa thấy nguyên văn trong *Toàn thư*, mức C) **không dùng** trong bản sửa.",
           "- **Dựng lại:** cách kéo thuyền vào bờ, cảnh phục kích gỗ đá lăn, con đường về Dương Châu. **Hư cấu:** Anh Tư, cai đội, mọi lời thoại, bát nước.", "",
           "## Xem nhanh: toàn bộ hội thoại", "", "| Clip | Cảnh | Người nói (duy nhất) | Câu |", "|---|---|---|---|"]
     md += [f"| {i} | {c['scene']} · {SCENES[c['scene']]['name']} | {NAME[c['who']]} | {spoken(c['line'][2])} |"

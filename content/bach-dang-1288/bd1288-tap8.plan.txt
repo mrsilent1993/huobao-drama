@@ -1,6 +1,6 @@
 # Dựng: python3 ../tools/tiktok.py bd1288-tap8.plan.txt bd1288-tap8.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
 hook: POV: Bạn được giao / làm cây thước đo nước / cho cả trận Bạch Đằng
-end: Follow để xem / Người từng đòi lên trời →
+end: Follow để xem / Canh tướng Ô Mã Nhi →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3

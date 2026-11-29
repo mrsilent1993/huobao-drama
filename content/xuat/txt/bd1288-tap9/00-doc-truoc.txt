@@ -1,4 +1,4 @@
-Bạch Đằng 1288, tập 9: Người từng đòi lên trời · 12 clip × 10 giây (Muse)
+Bạch Đằng 1288, tập 9: Canh một vị tướng (bản sửa: tôn trọng Ô Mã Nhi) · 12 clip × 10 giây (Muse)
 
 1. Tạo ảnh khung đầu từng cảnh trước (anh-canh-*.txt), mỗi cảnh một lần, dùng chung cho các clip cùng cảnh.
 2. Mỗi clip: dán nội dung clip-NN.txt vào Muse, đính kèm ảnh khung đầu của cảnh đó + anh_tu_ref.png (clip có Anh Tư).

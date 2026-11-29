@@ -297,7 +297,7 @@ Cả đạo quân có trống, có cung… còn Anh Tư được giao làm cây 
 
 **Bình luận ghim:**
 ```
-Tập 9 ngày mai 19h: Anh Tư được giao canh một ông tướng… người từng đòi "lên trời cũng đuổi theo" 👀 Follow để không lỡ tập nào!
+Tập 9 ngày mai 19h: Anh Tư được giao canh tướng Ô Mã Nhi bị bắt sống 👀 Follow để không lỡ tập nào!
 ```
 
 **Mẫu trả lời 60 phút đầu:**
@@ -352,7 +352,7 @@ Cả nhà đoán ông quan ấy sẽ ra sao? 👇
 ```
 # Dựng: python3 ../tools/tiktok.py bd1288-tap8.plan.txt bd1288-tap8.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
 hook: POV: Bạn được giao / làm cây thước đo nước / cho cả trận Bạch Đằng
-end: Follow để xem / Người từng đòi lên trời →
+end: Follow để xem / Canh tướng Ô Mã Nhi →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3
