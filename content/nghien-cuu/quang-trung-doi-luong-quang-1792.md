@@ -26,3 +26,7 @@ Soát ngày 29/11/2026 cho video `lq1792` (câu "sử ta và giáo sĩ phương 
 - "Sino-Vietnamese relations, 1771–1802" (ResearchGate): https://www.researchgate.net/publication/303370241_SINO-VIETNAMESE_RELATIONS_1771-1802_FROM_CONTENTION_TO_FAITHFUL_CORRELATION
 - Revue Péninsule, "De Cochinchine à Macao, lettre de l'évêque de Gortyne": https://www.revue-peninsule.fr/wa_files/P%C3%A9ninsule%2042-02.pdf
 - *Nouvelles lettres édifiantes* (archive.org): https://archive.org/stream/nouvelleslettre03eastgoog/nouvelleslettre03eastgoog_djvu.txt
+
+## Ghi chú thêm (29/11)
+- Đại Việt sử ký toàn thư chỉ chép đến năm 1675, nên không thể ghi việc năm 1792.
+- Người xem đã bắt lỗi câu "giáo sĩ phương Tây có chép" trong video; đã soạn phản hồi đính chính và thêm quy định nói nguồn vào tiêu chuẩn.
