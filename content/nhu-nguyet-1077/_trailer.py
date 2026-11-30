@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Trailer "Như Nguyệt 1077" bản điện ảnh (làm lại 30/11, theo skill shortfilm-prompt mẫu movie-trailer và cách làm của
-trailer Bạch Đằng 1288). 8 clip Muse, khoảng 76 giây.
+trailer Bạch Đằng 1288). 8 clip Muse, khoảng 79 giây.
 Nguyên tắc: một tông màu khóa cho cả trailer; lời dẫn ít chữ, ngắt dài như kể huyền sử; nhịp dồn dần (giữ lâu → cắt
 nhanh → cắt đen im lặng); âm thanh viết cho từng nhịp; gợi chứ không kể hết; kết bằng một câu khô của Anh Tư.
 Chạy: python3 _trailer.py → nn1077-trailer.md + nn1077-trailer.plan.txt + Word + zip prompt txt
@@ -145,7 +145,7 @@ def main():
             f"hook: {HOOK}", f"end: {END}", "end_giay: 2.0", "nhan: AI tái hiện · dựa trên sử liệu", ""]
     subs = []
     md = ["# Trailer \"Như Nguyệt 1077\" (làm lại, bản điện ảnh)", "",
-          f"**{len(CLIPS)} clip Muse, khoảng 76 giây.** Làm lại 30/11 theo skill *shortfilm-prompt* (mẫu movie-trailer) và "
+          f"**{len(CLIPS)} clip Muse, khoảng 79 giây.** Làm lại 30/11 theo skill *shortfilm-prompt* (mẫu movie-trailer) và "
           "cách làm của trailer Bạch Đằng 1288:", "",
           "- **Một tông màu khóa** cho cả 8 clip (bóng xanh thép, ánh lửa ấm, hạt phim), ghi rõ máy quay và ống kính.",
           "- **Lời dẫn như kể huyền sử:** ít chữ, ngắt dài (trailer không theo quy định 20–24 chữ mỗi clip).",

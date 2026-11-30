@@ -1,6 +1,6 @@
 # Trailer "Như Nguyệt 1077" (làm lại, bản điện ảnh)
 
-**8 clip Muse, khoảng 76 giây.** Làm lại 30/11 theo skill *shortfilm-prompt* (mẫu movie-trailer) và cách làm của trailer Bạch Đằng 1288:
+**8 clip Muse, khoảng 79 giây.** Làm lại 30/11 theo skill *shortfilm-prompt* (mẫu movie-trailer) và cách làm của trailer Bạch Đằng 1288:
 
 - **Một tông màu khóa** cho cả 8 clip (bóng xanh thép, ánh lửa ấm, hạt phim), ghi rõ máy quay và ống kính.
 - **Lời dẫn như kể huyền sử:** ít chữ, ngắt dài (trailer không theo quy định 20–24 chữ mỗi clip).
