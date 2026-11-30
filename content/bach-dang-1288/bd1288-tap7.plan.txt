@@ -5,28 +5,28 @@ nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3
 
-clip: bd1288-tap7-1.mp4 | Trước trận Bạch Đằng
-clip: bd1288-tap7-2.mp4 | 
+clip: bd1288-tap7-1.mp4 | Cửa sông Bạch Đằng · rạng sáng 9/4/1288
+clip: bd1288-tap7-2.mp4 | Hồi tưởng · nồi nước thơm | chuyen=fadewhite:0.4
 clip: bd1288-tap7-3.mp4 | 
-clip: bd1288-tap7-4.mp4 | Đầu tháng 4/1288 | chuyen=fadeblack:0.6
+clip: bd1288-tap7-4.mp4 |  | chuyen=fade:0.5
 clip: bd1288-tap7-5.mp4 | 
 clip: bd1288-tap7-6.mp4 | 
-clip: bd1288-tap7-7.mp4 | Rạng sáng 9/4/1288 | chuyen=fadeblack:0.6
+clip: bd1288-tap7-7.mp4 |  | chuyen=fadewhite:0.4
 clip: bd1288-tap7-8.mp4 | 
-clip: bd1288-tap7-9.mp4 |  | chuyen=fade:0.3
+clip: bd1288-tap7-9.mp4 | 
 clip: bd1288-tap7-10.mp4 | 
 clip: bd1288-tap7-11.mp4 |  | chuyen=fade:0.5
-clip: bd1288-tap7-12.mp4 | 
+clip: bd1288-tap7-12.mp4 |  | chuyen=fadeblack:0.6
 
-sub: 1 | 0.4-9.2 | Nồi nước thơm thế này… / em xin tắm trước, / người ta bảo: / ủa rồi ai mượn? / Thôi em đun tiếp.
-sub: 2 | 0.8-9.2 | Hưng Đạo vương / và Thượng tướng / Quang Khải / vốn không hòa thuận… / vậy mà ông tự tay / tắm cho Quang Khải.
+sub: 1 | 0.4-9.2 | Hôm nay được lệnh thua. / Tập lần cuối: / mặt hoảng, tay run, / làm rơi mái chèo… / Ơ, rơi thật rồi!
+sub: 2 | 0.8-9.2 | Sử chép, / Hưng Đạo vương / với Quang Khải / vốn không hòa thuận. / Ông tự tay tắm / cho Quang Khải, làm lành.
 sub: 3 | 0.4-9.2 | Giận nhau mấy chục năm… / làm lành bằng chậu nước. / Em với vợ giận nhau, / đun cả nồi, / vợ vẫn chưa thèm nhìn.
-sub: 4 | 0.8-9.2 | Đầu tháng tư năm 1288, / Hưng Đạo vương / dẫn quân ra Bạch Đằng. / Qua sông Hóa…
+sub: 4 | 0.8-9.2 | Rồi Hưng Đạo vương / dẫn quân ra Bạch Đằng. / Qua sông Hóa, / trước hàng vạn quân, / ông thề.
 sub: 5 | 1.2-8.8 | Trần Hưng Đạo: / Trận này không phá xong / giặc Nguyên… / thì ta không về / đến sông này nữa!
-sub: 6 | 0.4-9.2 | Ông thề không về / khúc sông này… / Em chèo về một mình / giữa đêm… / tới công chuyện rồi.
-sub: 7 | 0.4-9.2 | Sáng nay đi thua. / Thua cho giống, / chạy cho chậm. / Ai lỡ thắng / thì về chịu phạt!
-sub: 8 | 0.4-9.2 | Cả quân thề thắng… / mỗi em được giao thua. / Đúng nhận, sai cãi… / mà lệnh thì / em không dám cãi.
-sub: 9 | 0.8-9.2 | Thuyền nhẹ ra khiêu chiến / rồi giả thua. / Hạm đội Ô Mã Nhi / đuổi theo… / vào thẳng sông Bạch Đằng.
-sub: 10 | 0.4-9.2 | Chạy chậm thôi các bác… / họ theo thật rồi! / Trăm thuyền đuổi / một thuyền em… / Nín. Chèo tiếp.
-sub: 11 | 0.8-9.2 | Nước triều đang lên, / che kín bãi cọc. / Không ai trên thuyền giặc / biết thứ đang chờ / dưới mặt sông.
-sub: 12 | 0.4-9.2 | Được lệnh thua… / mà phải thua cho khéo. / Giặc hỏi dưới sông / có gì à? / Dạ… gỗ lim ạ.
+sub: 6 | 0.4-9.2 | Ông thề không về / khúc sông này… / còn em / tối phải chèo đò về. / Thề thì oai, / chèo thì mỏi.
+sub: 7 | 0.8-9.2 | Sáng 9 tháng 4, / từ phía biển, / hạm đội Ô Mã Nhi / hiện ra trong sương. / Quân Thánh Dực / của Nguyễn Khoái chờ sẵn.
+sub: 8 | 0.4-9.2 | Người ta đi đánh / thì hô xung phong… / bọn em đi đánh / để chuẩn bị chạy. / Căng đét!
+sub: 9 | 0.8-9.2 | Bắn vài loạt tên, / quân Trần quay thuyền / giả thua bỏ chạy. / Hạm đội giặc / đuổi theo vào sông.
+sub: 10 | 0.4-9.2 | Chạy chậm thôi các bác! / Chạy nhanh quá / giặc lại không theo. / Trăm thuyền đuổi / một thuyền em… / thua cũng phải có nghề.
+sub: 11 | 0.8-9.2 | Nước triều đang lên, / che kín bãi cọc. / Cả hạm đội / đi qua / mà không ai biết / dưới mặt sông có gì.
+sub: 12 | 1.4-9.3 | Được lệnh thua… / mà phải thua cho khéo. / Thua xong rồi đấy. / Giờ đến lượt / nước sông làm việc.
