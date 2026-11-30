@@ -41,4 +41,4 @@ sub: 14 | 0.4-9.2 | Sáng em đo nước… / giờ em lội bùn. / Tên cắm 
 sub: 15 | 0.8-9.2 | Càng cố lùi ra, / thuyền càng lún sâu. / Cột buồm gãy, / thuyền nọ đè thuyền kia / giữa rừng cọc.
 sub: 16 | 0.8-9.2 | Lính Nguyên bỏ thuyền / lội bùn chạy vào bờ… / nhưng hai bờ / đã có quân mai phục.
 sub: 17 | 0.8-9.2 | Theo Nguyên sử, / trận đánh / từ sáng đến chiều tối. / Ô Mã Nhi bị bắt sống, / hơn 400 chiến thuyền / bị bắt.
-sub: 18 | 1.4-9.3 | Sáng nước đến ngực, / trưa đến đầu gối, / chiều cả sông / thành rừng cọc. / Sử ghi trận này… / có cả em đứng đo nước.
+sub: 18 | 1.4-9.3 | Sáng nước đến ngực, / trưa đến đầu gối, / chiều cả sông / thành rừng cọc. / Sử ghi trận này… / có cả em đo nước.

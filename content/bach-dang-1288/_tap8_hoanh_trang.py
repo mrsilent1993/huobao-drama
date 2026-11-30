@@ -179,7 +179,7 @@ CLIPS = [
       "slow grand aerial at sunset, see the spectacle below", chuyen="fade:0.6", ent=["fleet", "river"],
       spec="a slow high aerial along three kilometres of river glowing orange: hundreds of stuck tilted junks among the stakes all the way to the sea mouth, thin smoke rising, small Trần boats moving calmly between them, long lines of prisoners sitting on the banks",
       end="the river full of stuck junks at sunset"),
-    C("E", "tu", 1.4, 9.3, "Sáng nước đến ngực, / trưa đến đầu gối, / chiều cả sông / thành rừng cọc. / Sử ghi trận này… / có cả em đứng đo nước.",
+    C("E", "tu", 1.4, 9.3, "Sáng nước đến ngực, / trưa đến đầu gối, / chiều cả sông / thành rừng cọc. / Sử ghi trận này… / có cả em đo nước.",
       "drone rise and settle, see the spectacle below; when Anh Tư speaks he is in a medium shot standing ankle-deep, wringing water out of his tunic, then looks at the camera, calm, a faint smile", chuyen="fadeblack:0.6",
       spec="0-1.4s the drone rises from behind Anh Tư standing ankle-deep, revealing the stuck fleet at sunset, then settles back on him",
       end="Anh Tư ankle-deep at sunset, the stuck fleet behind him"),
