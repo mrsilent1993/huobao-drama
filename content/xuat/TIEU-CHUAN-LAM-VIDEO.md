@@ -131,6 +131,15 @@ Gốc từ video Bạch Đằng 938 "Cắm cọc cả buổi sáng" (1,7 triệu
 - **Rồng thời Lý:** thân mảnh uốn khúc như rắn, đầu nhỏ, không sừng (`DRAGON_SPEC`). Tốt nhất không quay cận cảnh rồng.
 - **Quân Thanh, Tây Sơn, Nguyên, Minh, Nam Hán, quan Hán–Đường:** mức ⚠️ hiểu biết chung. Không gán màu áo khi chưa có nguồn.
 
+### Cảnh giao tranh (từ 30/11/2026, anh góp ý tập 8 Bạch Đằng: đánh nhau không thật)
+
+- Video AI dựng giao tranh giả chủ yếu vì **múa vũ khí** và **vũ khí chạm người**. Prompt clip giao tranh phải có khối `COMBAT REALISM` (mẫu: `bach-dang-1288/_tap8_hoanh_trang.py`), đặt ngay sau lời thoại.
+- **Quay như phóng sự:** máy cầm tay ngang ngực, rung, bị khói, khiên, người che bớt; ánh sáng tự nhiên, màu xỉn.
+- **Cận cảnh chỉ 3–6 người**; đám đông chỉ xuất hiện ở cảnh rộng, ở xa.
+- **Thể hiện bằng sức ép và hậu quả:** khiên đẩy khiên, cán giáo gõ vào khiên, tên cắm vào gỗ, trượt bùn, kéo nhau dậy, thở dốc. Ném móc thì phần lớn trượt.
+- **Cấm:** múa kiếm, vũ khí chạm người, đấu tay đôi, xoay người, nhảy, quay chậm tạo dáng, sức mạnh phi thường.
+- Clip giao tranh **bỏ khối thực thể có số đo và khối kỹ thuật** để prompt không quá dài (dưới khoảng 750 chữ).
+
 ### Nối cảnh
 
 - **Hai clip liền nhau cùng một cảnh:** đánh dấu `noi=True`.
