@@ -1,0 +1,8 @@
+Bạch Đằng 1288, tập 8 bản hoành tráng: Trận Bạch Đằng · 18 clip × 10 giây (Muse)
+
+1. Tạo ảnh khung đầu từng cảnh trước (anh-canh-*.txt), mỗi cảnh một lần, dùng chung cho các clip cùng cảnh.
+2. Mỗi clip: dán nội dung clip-NN.txt vào Muse, đính kèm ảnh khung đầu của cảnh đó + anh_tu_ref.png (clip có Anh Tư).
+3. Clip có cọc: đính kèm thêm ảnh cọc mẫu để cọc ra đúng độ to.
+4. Đặt tên file Muse đúng như kịch bản (bd1288-tap8-hoanh-trang-1.mp4 …), bỏ vào một thư mục Drive mới rồi gửi link để kiểm tra.
+
+Cảnh của từng clip: 1 U · 2 N · 3 R · 4 A · 5 A · 6 F · 7 B · 8 B · 9 R · 10 N · 11 C · 12 M · 13 G · 14 M · 15 C · 16 M · 17 E · 18 E
