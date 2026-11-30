@@ -6,7 +6,7 @@ end_giay: 1.6
 chuyen: fade 0.3
 
 clip: bd1288-tap8-hoanh-trang-1.mp4 | Sông Bạch Đằng · đêm 8/4/1288
-clip: bd1288-tap8-hoanh-trang-2.mp4 | 
+clip: bd1288-tap8-hoanh-trang-2.mp4 |  | chuyen=fade:0.5
 clip: bd1288-tap8-hoanh-trang-3.mp4 | 
 clip: bd1288-tap8-hoanh-trang-4.mp4 |  | chuyen=fade:0.5
 clip: bd1288-tap8-hoanh-trang-5.mp4 | 
@@ -14,10 +14,10 @@ clip: bd1288-tap8-hoanh-trang-6.mp4 |
 clip: bd1288-tap8-hoanh-trang-7.mp4 |  | chuyen=fade:0.5
 clip: bd1288-tap8-hoanh-trang-8.mp4 | 
 clip: bd1288-tap8-hoanh-trang-9.mp4 | 
-clip: bd1288-tap8-hoanh-trang-10.mp4 |  | chuyen=fadewhite:0.3
-clip: bd1288-tap8-hoanh-trang-11.mp4 | 
-clip: bd1288-tap8-hoanh-trang-12.mp4 |  | chuyen=fade:0.3
-clip: bd1288-tap8-hoanh-trang-13.mp4 | 
+clip: bd1288-tap8-hoanh-trang-10.mp4 | 
+clip: bd1288-tap8-hoanh-trang-11.mp4 |  | chuyen=fade:0.3
+clip: bd1288-tap8-hoanh-trang-12.mp4 |  | chuyen=fadewhite:0.3
+clip: bd1288-tap8-hoanh-trang-13.mp4 |  | chuyen=fade:0.3
 clip: bd1288-tap8-hoanh-trang-14.mp4 | 
 clip: bd1288-tap8-hoanh-trang-15.mp4 | 
 clip: bd1288-tap8-hoanh-trang-16.mp4 | 
@@ -25,20 +25,20 @@ clip: bd1288-tap8-hoanh-trang-17.mp4 |  | chuyen=fade:0.6
 clip: bd1288-tap8-hoanh-trang-18.mp4 |  | chuyen=fadeblack:0.6
 
 sub: 1 | 0.8-9.2 | Đêm trước trận, / hàng nghìn cọc gỗ / đã nằm sẵn / dưới nước triều. / Giặc đi trên mặt nước… / không ai nhìn thấy.
-sub: 2 | 0.8-9.2 | Rạng sáng / ngày 9 tháng 4, / Hưng Đạo vương / đứng trên núi / nhìn xuống khúc sông / đã bày trận.
-sub: 3 | 0.4-9.2 | Tướng nhìn bản đồ, / quân nhìn giặc, / còn em / nhìn đầu gối mình. / Nước đến gối / là em hô.
-sub: 4 | 0.8-9.2 | Thuyền nhẹ quân Trần / ra khiêu chiến / rồi giả thua. / Hạm đội Ô Mã Nhi / đuổi theo vào sông.
-sub: 5 | 0.8-9.2 | Hơn 400 chiến thuyền / phủ kín mặt sông / lúc triều lên. / Cả hạm đội / đi thẳng vào bãi cọc.
-sub: 6 | 0.6-8.8 | Đuổi theo! / Sông rộng thế này, / mấy chiếc thuyền nhỏ / chạy đâu cho thoát! / Nhanh lên!
+sub: 2 | 0.4-9.2 | Tướng nhìn bản đồ, / quân nhìn giặc, / còn em / nhìn đầu gối mình. / Nước đến gối / là em hô.
+sub: 3 | 0.8-9.2 | Rạng sáng / ngày 9 tháng 4, / Hưng Đạo vương / đứng trên núi / nhìn xuống khúc sông / đã bày trận.
+sub: 4 | 0.8-9.2 | Thuyền nhẹ giả thua / nhử giặc vào sông. / Hơn 400 chiến thuyền / đuổi theo, / phủ kín mặt nước.
+sub: 5 | 0.6-8.8 | Ha! Người Nam kia / đứng ngâm nước làm gì? / Tắm sáng à? / Kệ nó… / đuổi tiếp, đuổi tiếp!
+sub: 6 | 0.4-9.2 | Dạ không tắm ạ, / em đo nước. / Ông cứ đi tiếp, / đừng để ý em. / Lát nữa / ông sẽ để ý.
 sub: 7 | 0.8-9.2 | Rồi thủy triều đổi chiều. / Nước rút rất nhanh. / Cọc gỗ / nhô lên khắp mặt sông / như hàm răng.
 sub: 8 | 0.8-9.2 | Thuyền đầu / trồi lên cọc, / thủng ván. / Thuyền sau / đâm vào đuôi, / cả đoàn kẹt cứng.
 sub: 9 | 0.4-9.2 | Đầu gối rồi! / Đầu gối rồi! / Đánh đi các bác… / em ngâm từ sáng, / da nhăn như quả táo tàu!
-sub: 10 | 0.8-9.2 | Trống trận trên núi / nổi lên. / Từ thượng lưu / và hai bên bờ, / quân Trần / đồng loạt đánh ra.
-sub: 11 | 0.8-9.2 | Tên nỏ / bắn từ hai bờ / như mưa. / Thuyền giặc to, / mắc cọc, / không quay đầu được.
-sub: 12 | 0.8-9.2 | Nước cạn đến đâu, / quân Trần lội bùn / áp sát đến đó, / quăng móc sắt, / leo lên mạn thuyền.
-sub: 13 | 0.4-9.2 | Giữ chắc đầu thang! / Đừng đuổi xuống bùn! / Bắt sống, trói lại, / đừng để đứa nào / chạy lên bờ!
+sub: 10 | 0.4-9.2 | Thằng Tư! / Đừng ngâm nước nữa! / Lên thuyền đánh! / Mày định đứng đấy / đo đến tối à?
+sub: 11 | 0.4-9.2 | Ngâm từ sáng, / chân tê như khúc gỗ… / lên thuyền / mà các bác cứ tưởng / em cũng là cái cọc.
+sub: 12 | 0.8-9.2 | Trống trận trên núi / nổi lên. / Từ thượng lưu / và hai bên bờ, / quân Trần / đồng loạt đánh ra.
+sub: 13 | 0.8-9.2 | Nước cạn đến đâu, / quân Trần lội bùn / áp sát đến đó, / quăng móc sắt, / leo lên mạn thuyền.
 sub: 14 | 0.4-9.2 | Sáng em đo nước… / giờ em lội bùn. / Tên cắm vào khiên / phập phập… / cái khiên này / đáng tiền nhất đời em.
-sub: 15 | 0.8-9.2 | Càng cố lùi ra, / thuyền càng lún sâu. / Cột buồm gãy, / thuyền nọ đè thuyền kia / giữa rừng cọc.
-sub: 16 | 0.8-9.2 | Lính Nguyên bỏ thuyền / lội bùn chạy vào bờ… / nhưng hai bờ / đã có quân mai phục.
+sub: 15 | 0.4-9.2 | Lên được boong rồi… / boong nghiêng quá. / Em trượt, / lính Nguyên cũng trượt, / hai đứa cùng ôm / một cái cột buồm.
+sub: 16 | 0.8-9.2 | Càng cố lùi ra, / thuyền càng lún sâu. / Cột buồm gãy, / lính Nguyên bỏ thuyền / chạy vào bờ… / gặp quân mai phục.
 sub: 17 | 0.8-9.2 | Theo Nguyên sử, / trận đánh / từ sáng đến chiều tối. / Ô Mã Nhi bị bắt sống, / hơn 400 chiến thuyền / bị bắt.
 sub: 18 | 1.4-9.3 | Sáng nước đến ngực, / trưa đến đầu gối, / chiều cả sông / thành rừng cọc. / Sử ghi trận này… / có cả em đo nước.

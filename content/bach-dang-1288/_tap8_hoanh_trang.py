@@ -76,6 +76,17 @@ SCENES = {
                    "boats charging from upstream and from creeks on both banks, big wooden junks stuck among thick stake "
                    "logs, arrows over the water, smoke drifting, realistic, vertical 9:16."),
               amb=f"thundering war drums, hundreds of oars, battle cries, {EPIC} at full power"),
+    "K": dict(name="Trên thuyền nhỏ xông trận",
+              lock=("SCENE K (keep IDENTICAL in every clip of this scene): inside a small light Trần war boat, about 6 m "
+                    "long, charging through the battle at noon, six rowers pulling hard, spray over the bow; around it other "
+                    "small boats charge toward the big Yuan junks stuck among the stakes, smoke and arrows in the air; the "
+                    "squad leader in a dark tunic stands at the bow with a short sabre; Anh Tư, soaking wet, red cloth bands "
+                    "still on his knees, sits at an oar."),
+              img=("Cinematic shot inside a small wooden war boat charging through a river battle at noon, six rowers "
+                   "pulling hard, spray over the bow, big junks stuck among stakes ahead, smoke and arrows in the air, a "
+                   "gruff squad leader with a short sabre at the bow, {FACE}, soaking wet with red cloth bands on his knees, "
+                   "at an oar, realistic, vertical 9:16."),
+              amb=f"oars, splashing, war drums, shouts, {EPIC} driving"),
     "M": dict(name="Bãi bùn quanh thuyền mắc cọc",
               lock=("SCENE M (keep IDENTICAL in every clip of this scene): low tide around the stuck Yuan junks: wide "
                     "grey-brown mud flats, knee-deep mud and shallow channels, thick stake logs, the big tilted junks "
@@ -116,25 +127,24 @@ CLIPS = [
       "underwater then breaking the surface, see the spectacle below", label="Sông Bạch Đằng · đêm 8/4/1288", ent=["stake", "river"],
       spec="0-5s the camera glides UNDER the dark water between rows of thick stake logs, each as thick as a man's thigh, slanting downstream, moonlight rippling on them from above, small fish passing; 5-10s it rises slowly and breaks the surface: only calm silver water and black karsts, nothing visible, the stakes completely hidden",
       end="calm silver water under the moon, nothing visible"),
+    C("R", "tu", 0.4, 9.2, "Tướng nhìn bản đồ, / quân nhìn giặc, / còn em / nhìn đầu gối mình. / Nước đến gối / là em hô.",
+      "medium shot of Anh Tư standing CHEST-DEEP in the river at dawn facing the camera, whispering, he points down at his submerged knees, shivering a little; the soldiers in the reeds behind him stay still; only Anh Tư speaks",
+      chuyen="fade:0.5", end="Anh Tư chest-deep, pointing down"),
     C("N", "narr", 0.8, 9.2, "Rạng sáng / ngày 9 tháng 4, / Hưng Đạo vương / đứng trên núi / nhìn xuống khúc sông / đã bày trận.",
       "slow crane from behind the figure over his shoulder down to the river, see the spectacle below; he is seen ONLY from behind", ent=["hill", "river"],
       spec="0-4s close behind the dark cloak moving in the wind, the figure perfectly still; 4-10s the camera rises past his shoulder and over the cliff edge, revealing the whole river bend 600 m wide at full high tide in golden mist, small boats hidden in every creek along both banks, troops lying in the mangroves",
       end="the whole river bend below the hill in golden mist"),
-    C("R", "tu", 0.4, 9.2, "Tướng nhìn bản đồ, / quân nhìn giặc, / còn em / nhìn đầu gối mình. / Nước đến gối / là em hô.",
-      "medium shot of Anh Tư standing CHEST-DEEP in the river facing the camera, whispering, he points down at his submerged knees; the soldiers in the reeds behind him stay still; only Anh Tư speaks",
-      end="Anh Tư chest-deep, pointing down"),
     # HỒI 2 · NHỬ ĐỊCH
-    C("A", "narr", 0.8, 9.2, "Thuyền nhẹ quân Trần / ra khiêu chiến / rồi giả thua. / Hạm đội Ô Mã Nhi / đuổi theo vào sông.",
-      "low racing camera on the water then a sweeping aerial, see the spectacle below", chuyen="fade:0.5", ent=["boats", "fleet"],
-      spec="0-4s the camera races just above the water beside a few small Trần boats, oars flashing, spray across the lens, men looking back over their shoulders; 4-10s it lifts and turns to reveal, right behind them, the bows of dozens of 30 m Yuan junks in pursuit, sails full, filling the river from bank to bank",
-      end="the small boats fleeing ahead of the wall of junks"),
-    C("A", "narr", 0.8, 9.2, "Hơn 400 chiến thuyền / phủ kín mặt sông / lúc triều lên. / Cả hạm đội / đi thẳng vào bãi cọc.",
-      "grand high aerial, see the spectacle below", ent=["fleet", "river"],
-      spec="0-4s a bird's-eye view straight down: the river is covered by junks in columns, their sails like hundreds of brown leaves on the water; 4-10s the camera tilts to the horizon: the fleet stretches back kilometres to the sea mouth between the karsts, all sailing upriver into the bend",
-      end="the endless fleet filling the river toward the bend"),
-    C("F", "quan", 0.6, 8.8, "Đuổi theo! / Sông rộng thế này, / mấy chiếc thuyền nhỏ / chạy đâu cho thoát! / Nhanh lên!",
-      "the Yuan officer at the rail points his sword upriver at the fleeing boats, confident, shouting to his men; nobody else in frame speaks",
-      end="the officer pointing his sword upriver"),
+    C("A", "narr", 0.8, 9.2, "Thuyền nhẹ giả thua / nhử giặc vào sông. / Hơn 400 chiến thuyền / đuổi theo, / phủ kín mặt nước.",
+      "low racing camera on the water then a grand high aerial, see the spectacle below", chuyen="fade:0.5", ent=["boats", "fleet"],
+      spec="0-4s the camera races just above the water beside a few small Trần boats fleeing upriver, oars flashing, spray across the lens, men looking back; 4-10s it lifts high and turns: right behind them the river is covered bank to bank by junks in columns, their sails like hundreds of brown leaves, stretching back kilometres to the sea",
+      end="the endless fleet filling the river behind the small boats"),
+    C("F", "quan", 0.6, 8.8, "Ha! Người Nam kia / đứng ngâm nước làm gì? / Tắm sáng à? / Kệ nó… / đuổi tiếp, đuổi tiếp!",
+      "the Yuan officer at the rail looks down toward the far bank, laughs and points, then waves his sword upriver; nobody else in frame speaks",
+      end="the officer laughing, sword pointing upriver"),
+    C("R", "tu", 0.4, 9.2, "Dạ không tắm ạ, / em đo nước. / Ông cứ đi tiếp, / đừng để ý em. / Lát nữa / ông sẽ để ý.",
+      "same framing as before but now the water is only WAIST-DEEP; Anh Tư politely nods toward the passing fleet, then turns to the camera with a mild knowing smile; only Anh Tư speaks",
+      end="Anh Tư waist-deep, the fleet passing behind the reeds"),
     # HỒI 3 · NƯỚC RÚT
     C("B", "narr", 0.8, 9.2, "Rồi thủy triều đổi chiều. / Nước rút rất nhanh. / Cọc gỗ / nhô lên khắp mặt sông / như hàm răng.",
       "one continuous move from high aerial down to water level, see the spectacle below", chuyen="fade:0.5", ent=["stake", "fleet"],
@@ -145,35 +155,33 @@ CLIPS = [
       spec="the lead junk's bow rides UP onto three thick stake logs that pierce its planks and lift it, it stops dead, its mast whips forward, a 20 m sail tears; the second junk rams its stern, then the third into the second, a chain of collisions rolling back down the column; soldiers stumble and grab the rails; nobody falls into the water",
       end="the lead junk impaled, a chain of jammed junks behind it"),
     C("R", "tu", 0.4, 9.2, "Đầu gối rồi! / Đầu gối rồi! / Đánh đi các bác… / em ngâm từ sáng, / da nhăn như quả táo tàu!",
-      "same framing as before but now the water is only KNEE-DEEP, exactly at the red cloth bands; Anh Tư points at his knees and calls out urgently toward the reeds; only Anh Tư speaks",
+      "same framing but now the water is only KNEE-DEEP, exactly at the red cloth bands; Anh Tư points at his knees and calls out urgently toward the reeds, then looks at his wrinkled fingers; only Anh Tư speaks",
       end="Anh Tư knee-deep pointing at the red band"),
+    C("R", "cai", 0.4, 9.2, "Thằng Tư! / Đừng ngâm nước nữa! / Lên thuyền đánh! / Mày định đứng đấy / đo đến tối à?",
+      "a small Trần war boat swings in beside the reeds; the squad leader at its bow leans out, shouts at Anh Tư out of frame and holds out his hand to haul him in; Anh Tư is out of frame",
+      end="the squad leader holding out his hand from the boat"),
+    C("K", "tu", 0.4, 9.2, "Ngâm từ sáng, / chân tê như khúc gỗ… / lên thuyền / mà các bác cứ tưởng / em cũng là cái cọc.",
+      "medium shot: Anh Tư is hauled over the side and flops into the boat like a wet log, legs stiff, then sits up at an oar, dripping, and speaks to the camera with a mild smile while the rowers pull hard; only Anh Tư speaks",
+      chuyen="fade:0.3", end="Anh Tư rowing, dripping wet"),
     C("N", "narr", 0.8, 9.2, "Trống trận trên núi / nổi lên. / Từ thượng lưu / và hai bên bờ, / quân Trần / đồng loạt đánh ra.",
       "from the drum on the hill, a diving drone move, see the spectacle below; Hưng Đạo vương stays far away and seen only from behind", chuyen="fadewhite:0.3", ent=["drum", "boats"],
-      spec="0-3s the 2 m war drum is struck, its skin shudders and dust jumps off it; 3-10s the drone dives off the hilltop toward the river: hundreds of small boats burst out at once from the upstream bend and from creeks on both banks, drawing hundreds of white wakes that converge like three arrows on the stuck fleet",
+      spec="0-3s the 2 m war drum is struck, its skin shudders and dust jumps off it; 3-10s the drone dives off the hilltop toward the river: hundreds of small boats burst out at once from the upstream bend and from creeks on both banks, drawing hundreds of white wakes that converge like three arrows on the stuck fleet while volleys of arrows arc from both banks",
       end="top-down view of three fans of white wakes closing on the fleet"),
     # HỒI 4 · GIAO TRANH
-    C("C", "narr", 0.8, 9.2, "Tên nỏ / bắn từ hai bờ / như mưa. / Thuyền giặc to, / mắc cọc, / không quay đầu được.",
-      "wide then from the bank, see the spectacle below", ent=["fleet", "boats"],
-      spec="lines of crossbowmen kneel along both banks and shoot volleys together; dark clouds of bolts arc over the water and thud into hulls, sails and raised shields; on the stuck junks soldiers crouch behind shields; the big ships try to turn but their hulls grind on the stakes and do not move",
-      end="volleys arcing over the stuck junks"),
     C("M", "narr", 0.8, 9.2, "Nước cạn đến đâu, / quân Trần lội bùn / áp sát đến đó, / quăng móc sắt, / leo lên mạn thuyền.",
       "low handheld in the mud, see the spectacle below", combat=True, chuyen="fade:0.3", ent=["stake"],
-      spec="hundreds of Trần soldiers wade knee-deep through the mud toward the tilted junks holding rattan shields over their heads; grappling hooks fly up and catch the rails; ladders are pulled tight; men slip in the mud, get up and keep going; arrows from the decks thud into the mud and shields",
+      spec="hundreds of Trần soldiers wade knee-deep through the mud toward the tilted junks holding rattan shields over their heads; grappling hooks fly up and catch the rails; ladders are pulled tight; Yuan soldiers thrust long spears down and the points knock on the shields; men slip in the mud, get up and keep going",
       end="ladders hooked on the rail of a tilted junk"),
-    C("G", "cai", 0.4, 9.2, "Giữ chắc đầu thang! / Đừng đuổi xuống bùn! / Bắt sống, trói lại, / đừng để đứa nào / chạy lên bờ!",
-      "the squad leader, just over the rail, blocks a Yuan spear with his rattan shield, pushes the shaft aside and shoves the soldier back, then turns and gives the order to the men coming up; short, heavy, realistic moves; Anh Tư is out of frame", combat=True,
-      end="the squad leader holding the top of the ladders"),
     C("M", "tu", 0.4, 9.2, "Sáng em đo nước… / giờ em lội bùn. / Tên cắm vào khiên / phập phập… / cái khiên này / đáng tiền nhất đời em.",
       "handheld close-up of Anh Tư wading knee-deep in the mud behind his round rattan shield; two arrows thud into it and stick there; he glances at them, keeps wading and speaks to the camera, out of breath; only Anh Tư speaks", combat=True,
       end="Anh Tư behind a shield with two arrows in it"),
-    C("C", "narr", 0.8, 9.2, "Càng cố lùi ra, / thuyền càng lún sâu. / Cột buồm gãy, / thuyền nọ đè thuyền kia / giữa rừng cọc.",
+    C("G", "tu", 0.4, 9.2, "Lên được boong rồi… / boong nghiêng quá. / Em trượt, / lính Nguyên cũng trượt, / hai đứa cùng ôm / một cái cột buồm.",
+      "on the steeply tilted deck Anh Tư and a Yuan soldier both lose their footing at the same moment and slide into the same leaning mast, grabbing it from opposite sides, face to face, frozen; then Trần soldiers come over the rail behind and the Yuan soldier slowly lets go of his spear; realistic, heavy, nobody hurt; only Anh Tư speaks", combat=True,
+      end="Anh Tư and the Yuan soldier both hugging the mast, the spear on the deck"),
+    C("C", "narr", 0.8, 9.2, "Càng cố lùi ra, / thuyền càng lún sâu. / Cột buồm gãy, / lính Nguyên bỏ thuyền / chạy vào bờ… / gặp quân mai phục.",
       "from the mud up along a hull, then rising aerial, see the spectacle below", ent=["fleet", "stake"],
-      spec="the camera lies on the mud looking up: a 30 m hull rests on three stake logs; the crew back-paddles and the ship jerks backward and sinks deeper, a crack climbs the planks; a tall mast leans, snaps and falls slowly across the deck of the next junk; the camera rises to reveal dozens of junks tilted at the same angle like a fallen forest; nobody is crushed",
-      end="aerial of dozens of junks tilted among the stakes"),
-    C("M", "narr", 0.8, 9.2, "Lính Nguyên bỏ thuyền / lội bùn chạy vào bờ… / nhưng hai bờ / đã có quân mai phục.",
-      "wide aerial then low along the bank, see the spectacle below", combat=True, ent=["fleet"],
-      spec="Yuan soldiers drop their spears, climb down from the tilted junks into the mud and struggle toward the banks; at the reeds, rows of Trần soldiers rise from the mangroves with spears lowered and crossbows aimed; the Yuan soldiers stop, raise empty hands and kneel in the mud; no blood, nobody killed",
-      end="Yuan soldiers kneeling in the mud before the Trần line"),
+      spec="the camera lies on the mud looking up: a 30 m hull rests on three stake logs; the crew back-paddles and the ship sinks deeper; a tall mast snaps and falls slowly across the next junk; the camera rises to reveal dozens of junks tilted like a fallen forest, Yuan soldiers wading toward the reeds where rows of Trần soldiers rise with spears lowered; they kneel and raise empty hands; nobody is crushed, no blood",
+      end="aerial of dozens of tilted junks, kneeling men at the reeds"),
     # HỒI 5 · KẾT
     C("E", "narr", 0.8, 9.2, "Theo Nguyên sử, / trận đánh / từ sáng đến chiều tối. / Ô Mã Nhi bị bắt sống, / hơn 400 chiến thuyền / bị bắt.",
       "slow grand aerial at sunset, see the spectacle below", chuyen="fade:0.6", ent=["fleet", "river"],
@@ -188,13 +196,13 @@ CLIPS = [
 WHO = {"tu": "ANH TƯ", "cai": "THE SQUAD LEADER", "quan": "THE YUAN OFFICER", "narr": "the NARRATOR (off-screen voice-over)"}
 NAME = {"tu": "Anh Tư", "cai": "Cai đội", "quan": "Quan Nguyên", "narr": "Dẫn chuyện"}
 VOICE = {"tu": V_TU, "cai": V_CAI, "quan": V_QUAN, "narr": V_NARR}
-HOI = {1: "Hồi 1 · Bày trận", 4: "Hồi 2 · Nhử địch", 7: "Hồi 3 · Nước rút", 11: "Hồi 4 · Giao tranh", 17: "Hồi 5 · Kết"}
+HOI = {1: "Hồi 1 · Bày trận", 4: "Hồi 2 · Nhử địch", 7: "Hồi 3 · Nước rút", 13: "Hồi 4 · Giao tranh", 17: "Hồi 5 · Kết"}
 
 
 def video_prompt(c):
     a, b, text = c["line"]
     sc = SCENES[c["scene"]]
-    face = FACE + "." if c["who"] == "tu" or "Anh Tư" in c["cam"] or "{FACE}" in sc["img"] and c["scene"] in ("R", "E") else ""
+    face = FACE + "." if c["who"] == "tu" or "Anh Tư" in c["cam"] or c["scene"] in ("R", "E", "K") else ""
     return " ".join(x for x in [
         tieng_viet(WHO[c["who"]], VOICE[c["who"]], loi_muse(text), a, b),
         "One continuous 10-second shot, no cut.", f"Camera: {c['cam']}.",
@@ -296,17 +304,14 @@ def main():
     md = ["# Bạch Đằng 1288, tập 8 bản hoành tráng: Trận Bạch Đằng", "",
           f"**{n} clip, khoảng {int(total // 60)} phút {int(total % 60)} giây** (tập 8 được phép đến 3 phút) · **{len(big)}/{n} clip là "
           f"cảnh lớn** (clip {', '.join(map(str, big))}) · một bản dùng chung TikTok, YouTube, Facebook.", "",
-          "**So với bản tập 8 cũ** (`bd1288-tap8-song-thanh-rung.md`, giữ nguyên để anh chọn): bỏ bớt các clip đối thoại cận mặt, "
-          "thêm cảnh cọc nằm dưới nước đêm trước trận, Hưng Đạo vương (từ phía sau) trên núi nhìn xuống, thuyền nhẹ giả thua, "
-          "400 chiến thuyền phủ kín sông, trống trận trên núi, tên nỏ hai bờ như mưa, cột buồm gãy đè thuyền bên cạnh, cảnh kết "
-          "3 km sông lúc hoàng hôn. Anh Tư còn 4 clip (thước đo nước, khiên cắm tên, câu kết).", "",
+          "**Làm lại 30/11 theo ý anh:** thêm cảnh **cai đội gọi \"Thằng Tư! Đừng ngâm nước nữa! Lên thuyền đánh!\"** (clip 10) và rải đoạn hài khoảng mỗi 20–30 giây để giữ chân người xem: Anh Tư nhìn đầu gối (clip 2), quan Nguyên \"tắm sáng à?\" và Anh Tư \"lát nữa ông sẽ để ý\" (clip 5–6), \"da nhăn như quả táo tàu\" (clip 9), bị kéo lên thuyền như khúc gỗ \"các bác cứ tưởng em cũng là cái cọc\" (clip 11), khiên cắm tên (clip 14), trượt trên boong nghiêng cùng ôm một cột buồm với lính Nguyên (clip 15). Tập 8 bản cũ (`bd1288-tap8-song-thanh-rung.md`) vẫn giữ để anh chọn.", "",
           "## Năm hồi", "",
-          "- **Hồi 1 · Bày trận (clip 1–3):** cọc nằm dưới nước triều; Hưng Đạo vương trên núi; Anh Tư ngâm nước đến ngực.",
-          "- **Hồi 2 · Nhử địch (clip 4–6):** thuyền nhẹ giả thua; 400 chiến thuyền phủ kín sông; quan Nguyên: \"đuổi theo!\".",
-          "- **Hồi 3 · Nước rút (clip 7–10):** cọc nhô lên như hàm răng; thuyền đầu trồi lên cọc, cả đoàn đâm nhau; Anh Tư: \"đầu gối rồi!\"; trống trận, ba mũi đánh ra.",
-          "- **Hồi 4 · Giao tranh (clip 11–16):** tên nỏ hai bờ; lội bùn, quăng móc, leo mạn (giao tranh thực tế như bản cũ); cai đội \"bắt sống\"; khiên cắm tên; cột buồm gãy, thuyền lún; lính Nguyên chạy vào bờ gặp mai phục.",
-          "- **Hồi 5 · Kết (clip 17–18):** 3 km sông thành rừng cọc lúc hoàng hôn; Ô Mã Nhi bị bắt sống, hơn 400 chiến thuyền bị bắt; Anh Tư: \"sử ghi trận này, em chỉ xin ghi: em có mặt\".",
-          "- **An toàn:** không máu, không xác, không ai rơi xuống nước sâu, không ai bị đè; không cờ; Hưng Đạo vương chỉ từ phía sau, rất xa.", "",
+          "- **Hồi 1 · Bày trận (clip 1–3):** cọc nằm dưới nước triều; Anh Tư ngâm nước đến ngực; Hưng Đạo vương (từ phía sau) trên núi nhìn xuống.",
+          "- **Hồi 2 · Nhử địch (clip 4–6):** thuyền nhẹ giả thua, 400 chiến thuyền phủ kín sông; quan Nguyên cười \"tắm sáng à?\"; nước còn đến thắt lưng.",
+          "- **Hồi 3 · Nước rút (clip 7–12):** cọc nhô lên như hàm răng; thuyền đầu trồi lên cọc, cả đoàn đâm nhau; \"đầu gối rồi!\"; cai đội gọi lên thuyền; trống trận, ba mũi đánh ra.",
+          "- **Hồi 4 · Giao tranh (clip 13–16):** lội bùn, quăng móc, leo mạn (thực tế, không máu); khiên cắm tên; trượt trên boong nghiêng; cột buồm gãy, lính Nguyên chạy vào bờ gặp mai phục.",
+          "- **Hồi 5 · Kết (clip 17–18):** 3 km sông thành rừng cọc lúc hoàng hôn; Ô Mã Nhi bị bắt sống; \"sử ghi trận này… có cả em đo nước\".",
+          "- **An toàn:** không máu, không xác, không ai rơi xuống nước sâu, không ai bị đè; không cờ; Hưng Đạo vương chỉ từ phía sau, rất xa; lính Nguyên không bị bêu riếu (cảnh cột buồm: cả hai cùng trượt).", "",
           "**Lịch sử (A):** sáng 9/4/1288 (8/3 âm lịch Mậu Tý), thuyền nhẹ quân Trần khiêu chiến rồi giả thua, nhử hạm đội Ô Mã "
           "Nhi vào sông lúc triều lên; triều rút, thuyền mắc cọc. Quân Trần đánh từ thượng lưu và hai bên, bộ binh mai phục hai "
           "bờ. Theo *Nguyên sử*, trận đánh từ giờ Mão đến giờ Dậu. *Toàn thư*: bắt sống Ô Mã Nhi, bắt hơn 400 chiến thuyền. "
