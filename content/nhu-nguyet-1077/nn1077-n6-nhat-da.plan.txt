@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-n6-nhat-da.plan.txt nn1077-n6-nhat-da.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Giặc ném đá sang / bạn nhặt về / xây chuồng lợn
+end: Tối nay 19h / Nam quốc sơn hà →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-n6-nhat-da-1.mp4 | Như Nguyệt · đầu năm 1077
+clip: nn1077-n6-nhat-da-2.mp4 | 
+clip: nn1077-n6-nhat-da-3.mp4 | 
+clip: nn1077-n6-nhat-da-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.8-9.2 | Máy bắn đá của quân Tống / ngày nào cũng ném sang / bờ nam / từng tảng đá to / bằng cái cối giã gạo.
+sub: 2 | 0.4-9.2 | Đá rơi xong / em đi nhặt. / Đá giặc gửi sang / đem về xây chuồng lợn… / đá tốt lắm.
+sub: 3 | 0.4-9.2 | Chuồng lợn để sau! / Nhặt đá / về đắp lũy! / Giặc gửi đá sang, / mình lấy đá ấy / chặn chính nó.
+sub: 4 | 0.4-9.2 | Thế là / lũy nhà mình / cao thêm một gang. / Cảm ơn / quân Tống / đã gửi vật liệu.

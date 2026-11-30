@@ -1,0 +1,28 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-c2-kham-chau-liem-chau.plan.txt nn1077-c2-kham-chau-liem-chau.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Đến trước giờ giặc dậy / là thắng một nửa
+end: Follow để xem / 42 ngày vây Ung Châu →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-c2-kham-chau-liem-chau-1.mp4 | Khâm Châu · cuối năm 1075
+clip: nn1077-c2-kham-chau-liem-chau-2.mp4 | 
+clip: nn1077-c2-kham-chau-liem-chau-3.mp4 | 
+clip: nn1077-c2-kham-chau-liem-chau-4.mp4 | 
+clip: nn1077-c2-kham-chau-liem-chau-5.mp4 | 
+clip: nn1077-c2-kham-chau-liem-chau-6.mp4 |  | chuyen=fade:0.5
+clip: nn1077-c2-kham-chau-liem-chau-7.mp4 |  | chuyen=fade:0.5
+clip: nn1077-c2-kham-chau-liem-chau-8.mp4 | 
+clip: nn1077-c2-kham-chau-liem-chau-9.mp4 | 
+clip: nn1077-c2-kham-chau-liem-chau-10.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Cuối năm 1075, / thủy quân Lý / đổ bộ Khâm Châu / lúc trời chưa sáng.
+sub: 2 | 0.4-9.2 | Nhảy xuống nước / sâu đến ngực… / quen rồi. / Hai trăm năm nữa / em còn ngâm / ở Bạch Đằng cơ.
+sub: 3 | 0.8-9.2 | Quân Tống không ngờ / giặc đến từ biển. / Thành Khâm Châu / bị chiếm gần như / không kịp chống cự.
+sub: 4 | 0.4-9.2 | Không ai được / cướp nhà dân! / Kho lương thì giữ, / dân thì để yên. / Đứa nào làm trái, / tao xử.
+sub: 5 | 0.4-9.2 | Em tưởng / đánh thành là khó lắm. / Hóa ra / đến sớm hơn giặc dậy / là thắng một nửa.
+sub: 6 | 0.8-9.2 | Ba ngày sau, / Liêm Châu cũng thất thủ. / Hai thành ven biển / đã nằm trong tay quân Lý.
+sub: 7 | 0.8-9.2 | Bộ binh của Tông Đản / vượt núi từ biên giới. / Hai đạo quân / hẹn nhau / vây Ung Châu.
+sub: 8 | 0.4-9.2 | Thủy quân / đi bộ lên núi… / Mít ơi, / chân tao quen chèo, / chưa quen leo dốc / chút nào.
+sub: 9 | 0.4-9.2 | Ung Châu / thành cao, hào sâu. / Tướng giữ thành / là Tô Giám, / không dễ đâu. / Chuẩn bị đánh lâu.
+sub: 10 | 0.4-9.2 | Hai thành đầu / dễ như ăn kẹo. / Thành thứ ba… / cai đội bảo / chuẩn bị đánh lâu. / Mai em kể.

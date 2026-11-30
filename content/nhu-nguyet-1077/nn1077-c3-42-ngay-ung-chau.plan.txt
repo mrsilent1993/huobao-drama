@@ -1,0 +1,30 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-c3-42-ngay-ung-chau.plan.txt nn1077-c3-42-ngay-ung-chau.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Bạn gánh đất / 42 ngày liền / để leo một bức tường
+end: Follow để xem / Phòng tuyến Như Nguyệt →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-c3-42-ngay-ung-chau-1.mp4 | Ung Châu · đầu năm 1076
+clip: nn1077-c3-42-ngay-ung-chau-2.mp4 | 
+clip: nn1077-c3-42-ngay-ung-chau-3.mp4 | 
+clip: nn1077-c3-42-ngay-ung-chau-4.mp4 | 
+clip: nn1077-c3-42-ngay-ung-chau-5.mp4 | 
+clip: nn1077-c3-42-ngay-ung-chau-6.mp4 | 
+clip: nn1077-c3-42-ngay-ung-chau-7.mp4 | 
+clip: nn1077-c3-42-ngay-ung-chau-8.mp4 |  | chuyen=fade:0.5
+clip: nn1077-c3-42-ngay-ung-chau-9.mp4 | 
+clip: nn1077-c3-42-ngay-ung-chau-10.mp4 | 
+clip: nn1077-c3-42-ngay-ung-chau-11.mp4 |  | chuyen=fadeblack:0.6
+
+sub: 1 | 0.4-9.2 | Đây là / thành Ung Châu. / Tường cao gấp năm lần em. / Em đứng / ngửa cổ nhìn / mỏi cả gáy.
+sub: 2 | 0.8-9.2 | Đầu năm 1076, / quân Lý / vây kín Ung Châu. / Tô Giám / đóng chặt cổng, / quyết giữ thành.
+sub: 3 | 0.8-9.2 | Thành cao, / quân Lý / dựng thang mây, / chất từng bao đất / sát chân tường / cao dần lên mỗi ngày.
+sub: 4 | 0.4-9.2 | Ngày nào cũng gánh đất. / Hôm qua gánh ba mươi bao… / hôm nay / tay em / tự giơ lên / như đang gánh.
+sub: 5 | 0.4-9.2 | Gánh tiếp! / Ụ đất cao bằng tường / là leo được. / Thấp một gang / là leo… / không tới.
+sub: 6 | 0.8-9.2 | Trên tường, quân Tống / bắn tên, thả đá / ngày đêm. / Hai bên giằng co / suốt hơn một tháng.
+sub: 7 | 0.4-9.2 | Đá rơi cộp cộp / lên khiên. / Em đếm / được hai mươi viên… / rồi chuyển sang / đếm sao cho đỡ sợ.
+sub: 8 | 0.8-9.2 | Ngày thứ 42, / ụ đất / đã cao bằng mặt thành. / Quân Lý / leo lên được.
+sub: 9 | 0.8-9.2 | Thành Ung Châu thất thủ. / Quân Lý phá kho, / phá lũy, / nơi quân Tống / tích lương / để đánh sang.
+sub: 10 | 0.4-9.2 | Bốn mươi hai ngày / gánh đất… / đứng trên tường rồi / mới thấy / mình gánh / cả một quả đồi.
+sub: 11 | 0.8-9.2 | Đánh xong, / quân Lý rút về nước. / Lý Thường Kiệt biết: / nhà Tống / sẽ sang báo thù.

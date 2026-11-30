@@ -1,0 +1,28 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-c1-ngoi-yen-doi-giac.plan.txt nn1077-c1-ngoi-yen-doi-giac.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Giặc sắp sang / mà tướng mình bảo / sang đánh trước
+end: Follow để xem / Khâm Châu, Liêm Châu →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-c1-ngoi-yen-doi-giac-1.mp4 | Thăng Long · năm 1075
+clip: nn1077-c1-ngoi-yen-doi-giac-2.mp4 | 
+clip: nn1077-c1-ngoi-yen-doi-giac-3.mp4 |  | chuyen=fade:0.5
+clip: nn1077-c1-ngoi-yen-doi-giac-4.mp4 | 
+clip: nn1077-c1-ngoi-yen-doi-giac-5.mp4 |  | chuyen=fade:0.3
+clip: nn1077-c1-ngoi-yen-doi-giac-6.mp4 |  | chuyen=fade:0.5
+clip: nn1077-c1-ngoi-yen-doi-giac-7.mp4 | 
+clip: nn1077-c1-ngoi-yen-doi-giac-8.mp4 | 
+clip: nn1077-c1-ngoi-yen-doi-giac-9.mp4 | 
+clip: nn1077-c1-ngoi-yen-doi-giac-10.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.4-9.2 | Có tin từ biên giới: / nhà Tống tích lương, / luyện quân, / đóng thuyền. / Sắp sang đánh mình rồi.
+sub: 2 | 0.4-9.2 | Giặc sắp sang / thì mình đóng cửa, / giấu gạo, / chạy lên núi… / em thuộc bài này rồi / các bác ạ.
+sub: 3 | 0.8-9.2 | Nhưng Thái úy / Lý Thường Kiệt / không chờ giặc đến. / Ông tâu với triều đình / một câu / mà sử còn chép lại.
+sub: 4 | 1.2-8.8 | Ngồi yên đợi giặc / không bằng / đem quân ra trước / để chặn / mũi nhọn của giặc.
+sub: 5 | 0.4-9.2 | Đánh sang trước à? / Em tưởng / chỉ được giữ nhà. / Hóa ra giữ nhà / cũng có nhiều kiểu. / Căng đét!
+sub: 6 | 0.8-9.2 | Cuối năm 1075, / quân Lý chia hai đường: / thủy quân vượt biển, / bộ binh / vượt núi biên giới.
+sub: 7 | 0.4-9.2 | Thằng Tư / theo thuyền đi biển. / Say sóng / thì nôn ra ngoài mạn, / đừng nôn vào thuyền!
+sub: 8 | 0.4-9.2 | Trên bờ / em đánh giặc giỏi lắm… / lên thuyền / em đánh nhau / với chính cái bụng mình.
+sub: 9 | 0.8-9.2 | Hàng trăm chiến thuyền / rẽ sóng lên phía bắc. / Đích đến: / Khâm Châu, Liêm Châu, / rồi Ung Châu.
+sub: 10 | 0.4-9.2 | Đi đánh / mà như đi cứu nhà mình. / Chặn từ cửa / thì trong nhà / mới yên. / Mai em kể tiếp.

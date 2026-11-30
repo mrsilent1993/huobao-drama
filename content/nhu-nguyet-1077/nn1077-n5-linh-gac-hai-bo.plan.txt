@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-n5-linh-gac-hai-bo.plan.txt nn1077-n5-linh-gac-hai-bo.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Lính gác hai bờ / ngáp cùng một lúc
+end: Tối nay 19h / Đêm quân Tống vượt sông →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-n5-linh-gac-hai-bo-1.mp4 | Như Nguyệt · đầu năm 1077
+clip: nn1077-n5-linh-gac-hai-bo-2.mp4 | 
+clip: nn1077-n5-linh-gac-hai-bo-3.mp4 | 
+clip: nn1077-n5-linh-gac-hai-bo-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.8-9.2 | Có những ngày / hai bên không đánh. / Lính gác hai bờ / đứng nhìn nhau / cách một dòng sông.
+sub: 2 | 0.4-9.2 | Ông lính bên kia / ngáp. / Tao cũng ngáp. / Ông ấy gãi đầu, / tao cũng gãi đầu. / Như soi gương.
+sub: 3 | 0.4-9.2 | Hai bên / đánh nhau thì đánh… / nhưng buồn ngủ / thì giống hệt nhau. / Chắc ông ấy / cũng nhớ nhà.
+sub: 4 | 0.4-9.2 | Tư! / Gác chứ không phải / soi gương! / Ngáp thì / ngáp vào trong lũy! / Mở to mắt ra!

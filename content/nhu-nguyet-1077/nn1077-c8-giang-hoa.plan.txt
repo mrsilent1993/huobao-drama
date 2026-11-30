@@ -1,0 +1,28 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-c8-giang-hoa.plan.txt nn1077-c8-giang-hoa.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Đang thắng thế / mà xin hòa?
+end: Hết loạt Như Nguyệt / Cảm ơn cả nhà!
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-c8-giang-hoa-1.mp4 | Như Nguyệt · mùa xuân năm 1077
+clip: nn1077-c8-giang-hoa-2.mp4 | 
+clip: nn1077-c8-giang-hoa-3.mp4 | 
+clip: nn1077-c8-giang-hoa-4.mp4 |  | chuyen=fade:0.5
+clip: nn1077-c8-giang-hoa-5.mp4 |  | chuyen=fade:0.5
+clip: nn1077-c8-giang-hoa-6.mp4 | 
+clip: nn1077-c8-giang-hoa-7.mp4 |  | chuyen=fadeblack:0.5
+clip: nn1077-c8-giang-hoa-8.mp4 | 
+clip: nn1077-c8-giang-hoa-9.mp4 | 
+clip: nn1077-c8-giang-hoa-10.mp4 |  | chuyen=fadeblack:0.6
+
+sub: 1 | 0.8-9.2 | Mùa xuân 1077, / Lý Thường Kiệt / sai người / sang trại Tống / xin giảng hòa.
+sub: 2 | 0.4-9.2 | Đang thắng thế / mà xin hòa? / Ở làng em / thắng ván cờ / là bắt người thua / khao một chầu.
+sub: 3 | 0.4-9.2 | Mày ngốc lắm! / Giặc thua / mà không có đường về / thì nó liều. / Mở cho nó / một con đường.
+sub: 4 | 0.8-9.2 | Quách Quỳ / nhận lời ngay. / Quân Tống / được rút về nước / mà vẫn giữ được thể diện.
+sub: 5 | 0.8-9.2 | Quân Tống nhổ trại, / rút lên phía bắc. / Thăng Long / vẫn yên, / quân Tống / không qua được sông.
+sub: 6 | 0.4-9.2 | Nhìn họ đi / mà thấy… / cũng mệt như mình. / Về nhà đi các bác, / ở nhà / có người chờ.
+sub: 7 | 0.8-9.2 | Nhưng quân Tống / vẫn chiếm Quảng Nguyên / ở biên giới. / Nhà Lý / kiên trì đòi lại / bằng ngoại giao.
+sub: 8 | 0.8-9.2 | Năm 1079, / sau nhiều lần đi sứ, / nhà Tống / trả lại Quảng Nguyên.
+sub: 9 | 0.4-9.2 | Đánh thì / mấy tháng, / đòi đất / thì mấy năm. / Ông cha mình / kiên nhẫn thật các bác ạ.
+sub: 10 | 1.4-9.3 | Sông Như Nguyệt / giờ hiền khô. / Có ai qua sông Cầu / thì nhớ: / gần nghìn năm trước, / ở đây có một bài thơ.

@@ -1,0 +1,762 @@
+#!/usr/bin/env python3
+"""Loạt "Như Nguyệt 1075–1077": 8 tập chính (19h, dưới 2 phút) + 8 tập nhỏ (12h, 4 clip, khoảng 39 giây).
+Dùng chung khung dựng `../bach-dang-1288/_nt_engine.py`.
+Chạy: python3 _nguon.py            → dựng cả 16 tập
+      python3 _nguon.py c3 n5       → chỉ dựng tập chính 3 và tập nhỏ 5
+"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "bach-dang-1288"))
+
+import _nt_engine as E  # noqa: E402
+from _nt_engine import EPIC, build  # noqa: E402
+
+E.WHO.update(lk="LÝ THƯỜNG KIỆT (seen only from behind)", than="a SOLEMN OFF-SCREEN VOICE reciting a poem")
+E.NAME.update(lk="Lý Thường Kiệt", than="Giọng đọc thơ")
+E.VOICE.update(
+    lk=("a deep, steady, commanding male voice in his late 50s, Northern Vietnamese accent, calm and absolutely certain; "
+        "he is seen ONLY from behind, his face and mouth never visible"),
+    than=("a deep, echoing, solemn male voice reciting slowly like a temple chant, OFF-SCREEN; nobody on screen moves "
+          "their lips"))
+
+BASE_LY = ("Epic cinematic historical film, live-action, photorealistic, sweeping aerial and crane shots, vertical 9:16. "
+           "Đại Việt, Lý dynasty, {era}: Lý soldiers with topknots, black-lacquered teeth, brown and indigo cotton tunics, "
+           "round rattan shields, spears, crossbows, small wooden war boats; Song Chinese soldiers in iron lamellar armor "
+           "with tall wooden shields, crossbows and wooden stone-throwing trebuchets. The young Lý king never appears; "
+           "General Lý Thường Kiệt and every real general are seen ONLY from behind or far away. Song soldiers are shown "
+           "as tired human beings, never as a joke. No text, no subtitles, no readable writing anywhere (papers and "
+           "boards show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no "
+           "dead bodies, nobody killed on screen, no children.")
+MIT = "his fellow soldier Mít, a thin young Lý soldier about 20, who only listens and reacts and never speaks"
+CAI = "the squad leader, a gruff Lý soldier in his 40s in a dark tunic with a short sabre and a rattan shield"
+LTK = ("General Lý Thường Kiệt, a broad-shouldered man near sixty in a dark robe over armor, seen ONLY from behind, "
+       "his face never visible")
+
+
+def S(name, lock, img, amb):
+    return dict(name=name, lock=lock, img=img + ", realistic, vertical 9:16.", amb=amb)
+
+
+def C(scene, who, a, b, text, cam, **kw):
+    return dict(scene=scene, who=who, line=(a, b, text), cam=cam, **kw)
+
+
+# ───────────────────────── Thư viện bối cảnh ─────────────────────────
+SC = {
+    "TR": S("Doanh trại Thăng Long năm 1075",
+            f"SCENE TR (keep IDENTICAL in every clip of this scene): a Lý army camp outside Thăng Long in 1075, thatched "
+            f"barracks, weapon racks, soldiers sharpening spears in warm afternoon light; {CAI} stands by a weapon rack; "
+            f"Anh Tư sits on a log beside {MIT}.",
+            "Cinematic shot of an army camp of thatched barracks and weapon racks in warm afternoon light, soldiers "
+            "sharpening spears, a gruff squad leader in a dark tunic by a weapon rack, {FACE}, sitting on a log beside a "
+            "thin young soldier",
+            f"whetstones on iron, voices, birds, {EPIC} low"),
+    "CD": S("Điện triều Lý",
+            f"SCENE CD (keep IDENTICAL in every clip of this scene): a great wooden hall of the Lý court with red-lacquered "
+            f"pillars and a tiled roof, morning light through the doors, rows of officials in dark robes kneeling on mats "
+            f"on both sides; in the middle {LTK} steps forward and bows toward the empty raised dais.",
+            "Epic cinematic shot of a great wooden hall with red-lacquered pillars, morning light through the doors, rows "
+            "of officials in dark robes kneeling on both sides, a broad general in a dark robe over armor seen only from "
+            "behind stepping forward in the middle toward an empty raised dais",
+            f"silence, rustling robes, a single bell, {EPIC} solemn"),
+    "BT": S("Cửa biển, thủy quân lên đường",
+            "SCENE BT: a wide river mouth at dawn opening to the sea, hundreds of Lý wooden war boats with rowers and "
+            "matting sails pushing off from the beach in long lines, mist on the water, green mountains behind.",
+            "Epic cinematic shot of a wide river mouth at dawn opening to the sea, hundreds of wooden war boats with rowers "
+            "and matting sails pushing off from the beach in long lines, mist, green mountains behind",
+            f"surf, hundreds of oars, shouted commands, {EPIC} rising"),
+    "SB": S("Trên thuyền giữa biển",
+            f"SCENE SB (keep IDENTICAL in every clip of this scene): on board a Lý war boat about 15 m long on a choppy grey "
+            f"sea, rowers pulling, spray over the side, other boats around; {CAI} stands at the bow; Anh Tư sits at an oar "
+            f"beside {MIT}, looking seasick.",
+            "Cinematic shot on board a wooden war boat on a choppy grey sea, rowers pulling, spray over the side, other "
+            "boats around, a gruff squad leader at the bow, {FACE}, at an oar looking seasick beside a thin young soldier",
+            "waves, creaking oars, wind"),
+    "KC": S("Khâm Châu lúc rạng sáng",
+            "SCENE KC (keep IDENTICAL in every clip of this scene): the walled port town of Khâm Châu on the Song coast at "
+            "grey dawn, a beach with landed Lý war boats, a brick town gate standing open, a few Song guards in lamellar "
+            "armor half asleep; Lý soldiers wade ashore with shields and spears.",
+            "Epic cinematic shot at grey dawn of a walled Chinese port town with an open brick gate, a beach with landed "
+            "wooden war boats, a few sleepy guards in lamellar armor, soldiers with rattan shields wading ashore",
+            f"surf, footsteps in sand, a startled dog, {EPIC} tense"),
+    "DN": S("Đường núi biên giới",
+            f"SCENE DN (keep IDENTICAL in every clip of this scene): a mountain road through green limestone hills on the "
+            f"northern border, a long column of Lý foot soldiers marching; at the roadside a wooden notice board with a "
+            f"sheet of paper showing only blurred ink marks; Anh Tư and {MIT} at the roadside with a pot of glue and a "
+            f"roll of papers; {CAI} nearby.",
+            "Cinematic shot of a mountain road through green limestone hills, a long column of foot soldiers marching, a "
+            "wooden notice board at the roadside with a paper showing only blurred marks, {FACE}, with a pot of glue and a "
+            "roll of papers beside a thin young soldier, a gruff squad leader nearby",
+            f"marching feet, birds, wind, {EPIC} steady"),
+    "UC": S("Chân thành Ung Châu",
+            f"SCENE UC (keep IDENTICAL in every clip of this scene): the foot of the tall grey brick walls of Ung Châu, "
+            f"about 10 m high, five times a man's height, with crenellations; the Lý siege camp spread before it, piles of "
+            f"earth sacks, siege ladders on wheels, soldiers behind rattan shields; {CAI} directs the work; Anh Tư carries "
+            f"earth sacks on a shoulder pole beside {MIT}.",
+            "Epic cinematic shot at the foot of tall grey brick city walls about 10 m high with crenellations, a siege "
+            "camp before it with piles of earth sacks and wheeled siege ladders, soldiers behind rattan shields, a gruff "
+            "squad leader, {FACE}, carrying earth sacks on a shoulder pole beside a thin young soldier",
+            f"shovels, shouted orders, distant drums, {EPIC} grim"),
+    "UT": S("Trên mặt thành Ung Châu",
+            "SCENE UT: dawn on top of the brick wall of Ung Châu after the siege, the long earth ramp reaching up to the "
+            "crenellations, the Lý camp below, smoke from the town; Anh Tư stands on the wall, exhausted.",
+            "Cinematic dawn shot on top of a brick city wall, a long earth ramp reaching up to the crenellations, a siege "
+            "camp below, smoke from the town, {FACE}, standing exhausted on the wall",
+            f"wind, distant voices, the bamboo flute motif of {EPIC}"),
+    "NS": S("Sông Như Nguyệt nhìn từ trên cao",
+            "SCENE NS: the Như Nguyệt river (a stretch of the Cầu river) winding through a green plain, about 100 m wide; "
+            "along the whole south bank a long earth rampart with many rows of sharpened bamboo fences; on the north bank "
+            "the vast Song camp with tents and wooden trebuchets.",
+            "Epic aerial of a winding river about 100 m wide through a green plain, a long earth rampart with many rows of "
+            "sharpened bamboo fences along the south bank, a vast army camp with tents and wooden trebuchets on the north "
+            "bank",
+            f"wind, distant drums from both banks, {EPIC} wide and tense"),
+    "NB": S("Lũy bờ nam Như Nguyệt",
+            f"SCENE NB (keep IDENTICAL in every clip of this scene): on the earth rampart along the south bank of the Như "
+            f"Nguyệt river, about 3 m high, topped and fronted by many rows of sharpened bamboo fences; Lý soldiers with "
+            f"rattan shields and crossbows behind it; across the 100 m river the Song camp; {CAI} on the rampart; Anh Tư "
+            f"beside {MIT}.",
+            "Cinematic shot on a 3 m earth rampart along a river bank fronted by rows of sharpened bamboo fences, soldiers "
+            "with rattan shields and crossbows behind it, an army camp across the river, a gruff squad leader, {FACE}, "
+            "beside a thin young soldier",
+            f"wind in bamboo, river, distant camp noise, {EPIC} low"),
+    "TB": S("Trại Tống bờ bắc",
+            "SCENE TB (keep IDENTICAL in every clip of this scene): the large Song army camp on the north bank of the Như "
+            "Nguyệt, rows of grey tents, horse lines, wooden trebuchets aimed across the river, Song soldiers in iron "
+            "lamellar armor, some tired and sick sitting by small cooking fires.",
+            "Epic cinematic shot of a large army camp on a river bank, rows of grey tents, horse lines, wooden trebuchets "
+            "aimed across the river, soldiers in iron lamellar armor, some tired and sick by small cooking fires",
+            f"creaking trebuchets, horses, coughing, wind, {EPIC} heavy"),
+    "BI": S("Biển, thủy quân Lý Kế Nguyên",
+            "SCENE BI: the open sea off the northern coast, grey waves, a line of Lý war boats commanded by Lý Kế Nguyên "
+            "(seen only from far away) blocking a fleet of big Song ships with matting sails.",
+            "Epic cinematic shot of the open sea with grey waves, a line of wooden war boats blocking a fleet of big ships "
+            "with matting sails",
+            f"wind, waves, drums, {EPIC} driving"),
+    "DT": S("Đền bên sông ban đêm",
+            f"SCENE DT (keep IDENTICAL in every clip of this scene): night at a small old temple on the river bank behind "
+            f"the rampart, a curved tiled roof, incense smoke drifting out of the open doors in warm candlelight, an altar "
+            f"inside with no statue visible; Lý soldiers kneel quietly outside listening; Anh Tư kneels among them beside "
+            f"{MIT}.",
+            "Cinematic night shot of a small old temple with a curved tiled roof on a river bank, incense smoke drifting "
+            "out of open doors in warm candlelight, soldiers kneeling quietly outside, {FACE}, kneeling among them beside "
+            "a thin young soldier",
+            f"crickets, the river, a faint temple bell, {EPIC} very soft and sacred"),
+    "GH": S("Bến sông giảng hòa",
+            f"SCENE GH (keep IDENTICAL in every clip of this scene): a misty spring morning on the Như Nguyệt river, a "
+            f"small Lý boat with two envoys in dark robes crossing toward the north bank; on the south rampart {CAI}, "
+            f"Anh Tư and {MIT} watch.",
+            "Cinematic misty spring morning on a river, a small boat with two envoys in dark robes crossing toward the far "
+            "bank, on the near rampart a gruff squad leader, {FACE}, and a thin young soldier watching",
+            f"soft water, birds, {EPIC} gentle"),
+    "HB": S("Bờ biển nước nông, học bơi",
+            f"SCENE HB (keep IDENTICAL in every clip of this scene): a calm shallow beach at sunset, waist-deep water; "
+            f"Anh Tư tries to learn to swim while {MIT} holds him up; war boats pulled up on the sand behind.",
+            "Cinematic sunset shot of a calm shallow beach, {FACE}, waist-deep in the water trying to swim while a thin "
+            "young soldier holds him up, wooden war boats pulled up on the sand behind",
+            "gentle surf, splashing, gulls"),
+}
+
+
+def scenes_for(clips):
+    return {k: SC[k] for k in dict.fromkeys(c["scene"] for c in clips)}
+
+
+def dang(tieu_de, mo_ta, hoi, ghim, tra_loi, the, nguon="Đại Việt sử ký toàn thư, Việt sử lược, Tống sử",
+         icon="⚔️", alt=None, fb=None, tag_tt="#lythuongkiet"):
+    return dict(tieu_de=tieu_de, icon=icon, tag_tt=tag_tt, hook_alt=alt or [tieu_de], mo_ta=mo_ta, hoi=hoi, ghim=ghim,
+                tra_loi=tra_loi, nguon=nguon, the=the + ", lý thường kiệt, nhà lý, kháng chiến chống tống",
+                fb=fb or mo_ta)
+
+
+COMMON = dict(loat="Như Nguyệt 1077", loat_tag="#nhunguyet1077", loat_fb="#NhuNguyet1077", tag="#lythuongkiet",
+              tag_fb="#LyThuongKiet", base_t=BASE_LY, dir=HERE)
+
+
+def ep(key, so, slug, title, era, hook, end, clips, mach, lich_su, d, nho=False):
+    e = dict(COMMON, so=so, base=f"nn1077-{key}-{slug}", title=title, era=era, hook=hook, end=end, clips=clips,
+             scenes=scenes_for(clips), mach=mach, lich_su=lich_su, dang=d,
+             loai="tập nhỏ" if nho else "tập", tong="/8", gio="12h trưa" if nho else "19h tối",
+             dat_xem=("tập nhỏ, đăng 12h" if nho else "tập chính, đăng 19h") + f" · {len(clips)} clip")
+    return e
+
+
+EPS = {}
+
+# ═════════════════════════ TẬP CHÍNH ═════════════════════════
+EPS["c1"] = ep("c1", "1", "ngoi-yen-doi-giac", "Ngồi yên đợi giặc?", "1075, the eve of the war with the Song",
+               "POV: Giặc sắp sang / mà tướng mình bảo / sang đánh trước", "Follow để xem / Khâm Châu, Liêm Châu →", [
+    C("TR", "cai", 0.4, 9.2, "Có tin từ biên giới: / nhà Tống tích lương, / luyện quân, / đóng thuyền. / Sắp sang đánh mình rồi.",
+      "the squad leader by the weapon rack gives the news to the soldiers in a low, grim voice; Anh Tư is out of frame",
+      label="Thăng Long · năm 1075", end="the squad leader by the weapon rack"),
+    C("TR", "tu", 0.4, 9.2, "Giặc sắp sang / thì mình đóng cửa, / giấu gạo, / chạy lên núi… / em thuộc bài này rồi / các bác ạ.",
+      "medium shot of Anh Tư on the log whispering to Mít, counting the steps on his fingers with a confident mild smile; only Anh Tư speaks",
+      end="Anh Tư counting on his fingers"),
+    C("CD", "narr", 0.8, 9.2, "Nhưng Thái úy / Lý Thường Kiệt / không chờ giặc đến. / Ông tâu với triều đình / một câu / mà sử còn chép lại.",
+      "slow push-in down the hall between the kneeling officials toward the general, see the spectacle below; he is seen only from behind",
+      chuyen="fade:0.5", spec="0-4s close on rows of officials' hands resting on their knees, utterly still; 4-10s the camera glides down the length of the hall as the general steps forward alone into a shaft of morning light and bows toward the empty dais",
+      end="the general from behind in the shaft of light"),
+    C("CD", "lk", 1.2, 8.8, "Ngồi yên đợi giặc / không bằng / đem quân ra trước / để chặn / mũi nhọn của giặc.",
+      "from behind Lý Thường Kiệt as he raises his head and speaks each word slowly and firmly to the hall; the officials look up; his face never visible"),
+    C("TR", "tu", 0.4, 9.2, "Đánh sang trước à? / Em tưởng / chỉ được giữ nhà. / Hóa ra giữ nhà / cũng có nhiều kiểu. / Căng đét!",
+      "medium shot of Anh Tư jumping up from the log, eyes wide, whispering to Mít, then a mild excited smile; only Anh Tư speaks",
+      chuyen="fade:0.3", end="Anh Tư standing, excited"),
+    C("BT", "narr", 0.8, 9.2, "Cuối năm 1075, / quân Lý chia hai đường: / thủy quân vượt biển, / bộ binh / vượt núi biên giới.",
+      "grand aerial at dawn, see the spectacle below", chuyen="fade:0.5",
+      spec="0-4s low over the surf as the bows of war boats push off the sand one after another; 4-10s the drone rises to reveal hundreds of boats in long lines heading out to sea, and far inland a long column of foot soldiers winding into the mountains",
+      end="the fleet heading out to sea, the column in the mountains"),
+    C("SB", "cai", 0.4, 9.2, "Thằng Tư / theo thuyền đi biển. / Say sóng / thì nôn ra ngoài mạn, / đừng nôn vào thuyền!",
+      "the squad leader at the bow turns and points sternly over the side, then back at the deck; Anh Tư is out of frame",
+      end="the squad leader pointing over the side"),
+    C("SB", "tu", 0.4, 9.2, "Trên bờ / em đánh giặc giỏi lắm… / lên thuyền / em đánh nhau / với chính cái bụng mình.",
+      "medium shot of Anh Tư pale at his oar, clutching his stomach, speaking weakly to the camera while Mít pats his back; only Anh Tư speaks",
+      end="Anh Tư clutching his stomach"),
+    C("BT", "narr", 0.8, 9.2, "Hàng trăm chiến thuyền / rẽ sóng lên phía bắc. / Đích đến: / Khâm Châu, Liêm Châu, / rồi Ung Châu.",
+      "sweeping aerial over the sea, see the spectacle below",
+      spec="the fleet in long lines cuts through grey waves along a green coast, the sun breaking through clouds; the camera races low between two boats as rowers pull in rhythm, then climbs high to show the coast stretching north",
+      end="the fleet along the coast heading north"),
+    C("SB", "tu", 0.4, 9.2, "Đi đánh / mà như đi cứu nhà mình. / Chặn từ cửa / thì trong nhà / mới yên. / Mai em kể tiếp.",
+      "medium shot of Anh Tư at his oar, recovered, looking out at the coast, then at the camera, calm, faint smile; only Anh Tư speaks",
+      chuyen="fadeblack:0.5", end="Anh Tư at his oar looking out to sea"),
+], ["**Mở bằng cai đội** báo tin nhà Tống chuẩn bị đánh; Anh Tư tưởng lại \"giấu gạo, chạy lên núi\"; Lý Thường Kiệt (chỉ từ phía sau) tâu câu nổi tiếng; Anh Tư: \"hóa ra giữ nhà cũng có nhiều kiểu\".",
+    "**Cảnh lớn:** điện triều (clip 3); thủy quân lên đường, bộ binh vào núi (clip 6); hạm đội dọc bờ biển (clip 9).",
+    "**Trò cười:** say sóng: \"lên thuyền em đánh nhau với chính cái bụng mình\"."],
+   ["**✱ Sử chép (B, đối chiếu nguyên văn trước khi quay):** Lý Thường Kiệt chủ trương \"ngồi yên đợi giặc không bằng đem quân ra trước để chặn mũi nhọn của giặc\" (*Việt sử lược*, *Toàn thư*).",
+    "**Sử chép (A):** cuối năm 1075 quân Lý chia đường thủy, đường bộ đánh sang đất Tống (Khâm Châu, Liêm Châu, Ung Châu); sử Tống cũng chép. Số quân các nguồn ghi khác nhau, video không nêu số.",
+    "**Hư cấu:** Anh Tư, Mít, cai đội, lời thoại ngoài câu của Lý Thường Kiệt."],
+   dang("Ngồi yên đợi giặc?", "Năm 1075, có tin nhà Tống tích lương, luyện quân chuẩn bị đánh Đại Việt. Thái úy Lý Thường Kiệt không chờ: \"ngồi yên đợi giặc không bằng đem quân ra trước để chặn mũi nhọn của giặc\" ⚔️ Anh Tư thì… say sóng ngay chuyến đầu.",
+        "Theo bạn, đánh trước để giữ nhà là đúng hay liều?", "Tập 2 ngày mai 19h: Khâm Châu, Liêm Châu. 12h trưa mai có tập nhỏ: dán bố cáo dọc đường 📜",
+        ["(Về câu nói) \"Câu 'ngồi yên đợi giặc không bằng đem quân ra trước để chặn mũi nhọn của giặc' được sử chép là chủ trương của Lý Thường Kiệt năm 1075.\"",
+         "(Về số quân) \"Các nguồn ghi số quân khác nhau nên video không nêu con số.\""],
+        "ngồi yên đợi giặc, tiên phát chế nhân, 1075", alt=["Ngồi yên đợi giặc / không bằng / đánh trước", "POV: Lần đầu đi biển / đánh nhau với cái bụng"]))
+
+EPS["c2"] = ep("c2", "2", "kham-chau-liem-chau", "Khâm Châu, Liêm Châu", "late 1075 to early 1076, on the Song coast",
+               "Đến trước giờ giặc dậy / là thắng một nửa", "Follow để xem / 42 ngày vây Ung Châu →", [
+    C("KC", "narr", 0.8, 9.2, "Cuối năm 1075, / thủy quân Lý / đổ bộ Khâm Châu / lúc trời chưa sáng.",
+      "low on the water then rising, see the spectacle below", label="Khâm Châu · cuối năm 1075",
+      spec="0-4s close on the water as dozens of boat bows slide silently onto the sand in the grey mist; 4-10s the camera rises as hundreds of soldiers jump into the shallows and wade ashore holding shields over their heads toward the dark town walls",
+      end="soldiers wading ashore toward the town walls"),
+    C("KC", "tu", 0.4, 9.2, "Nhảy xuống nước / sâu đến ngực… / quen rồi. / Hai trăm năm nữa / em còn ngâm / ở Bạch Đằng cơ.",
+      "medium shot of Anh Tư wading chest-deep toward the beach holding his shield up, speaking to the camera with a mild knowing smile; Mít beside him; only Anh Tư speaks",
+      end="Anh Tư wading ashore"),
+    C("KC", "narr", 0.8, 9.2, "Quân Tống không ngờ / giặc đến từ biển. / Thành Khâm Châu / bị chiếm gần như / không kịp chống cự.",
+      "handheld through the open gate, see the spectacle below", combat=True,
+      spec="Lý soldiers run through the open brick gate; the half-asleep Song guards stand up, see the shields and spears filling the street and slowly put down their weapons; Song officials come out of a hall in sleeping robes and stop, stunned; nobody is hurt",
+      end="Song guards laying down their spears in the street"),
+    C("KC", "cai", 0.4, 9.2, "Không ai được / cướp nhà dân! / Kho lương thì giữ, / dân thì để yên. / Đứa nào làm trái, / tao xử.",
+      "the squad leader stands in the street of the captured town and gives the order firmly to his men; Anh Tư is out of frame",
+      end="the squad leader in the street"),
+    C("KC", "tu", 0.4, 9.2, "Em tưởng / đánh thành là khó lắm. / Hóa ra / đến sớm hơn giặc dậy / là thắng một nửa.",
+      "medium shot of Anh Tư standing in the quiet street at sunrise, yawning, then speaking to the camera; only Anh Tư speaks",
+      end="Anh Tư yawning in the street"),
+    C("KC", "narr", 0.8, 9.2, "Ba ngày sau, / Liêm Châu cũng thất thủ. / Hai thành ven biển / đã nằm trong tay quân Lý.",
+      "aerial along the coast, see the spectacle below", chuyen="fade:0.5",
+      spec="a high aerial follows the coast from one walled town to the next, the Lý war boats now lining both beaches, smoke from cooking fires, the sea calm",
+      end="two walled towns on the coast, boats on the beaches"),
+    C("DN", "narr", 0.8, 9.2, "Bộ binh của Tông Đản / vượt núi từ biên giới. / Hai đạo quân / hẹn nhau / vây Ung Châu.",
+      "grand aerial over the mountains, see the spectacle below", chuyen="fade:0.5",
+      spec="a long column of foot soldiers winds through green limestone mountains; the drone follows it over a ridge where, in the valley beyond, a second column from the coast comes to meet it at a river crossing",
+      end="the two columns meeting at the river crossing"),
+    C("DN", "tu", 0.4, 9.2, "Thủy quân / đi bộ lên núi… / Mít ơi, / chân tao quen chèo, / chưa quen leo dốc / chút nào.",
+      "medium shot of Anh Tư climbing the mountain road beside Mít, panting, rubbing his calves; only Anh Tư speaks",
+      end="Anh Tư rubbing his calves on the road"),
+    C("DN", "cai", 0.4, 9.2, "Ung Châu / thành cao, hào sâu. / Tướng giữ thành / là Tô Giám, / không dễ đâu. / Chuẩn bị đánh lâu.",
+      "the squad leader stops on the road and points ahead toward the distant valley, grim; Anh Tư is out of frame",
+      end="the squad leader pointing ahead"),
+    C("DN", "tu", 0.4, 9.2, "Hai thành đầu / dễ như ăn kẹo. / Thành thứ ba… / cai đội bảo / chuẩn bị đánh lâu. / Mai em kể.",
+      "medium shot of Anh Tư on the road looking toward the distant valley, the smile fading, then speaking to the camera; only Anh Tư speaks",
+      chuyen="fadeblack:0.5", end="Anh Tư looking ahead, serious"),
+], ["**Mở bằng cảnh lớn** đổ bộ lúc trời chưa sáng; câu nối loạt cũ: \"hai trăm năm nữa em còn ngâm ở Bạch Đằng cơ\".",
+    "**Không bạo lực:** chiếm thành gần như không kịp chống cự, lính Tống hạ vũ khí; cai đội cấm cướp nhà dân (hư cấu, hợp tinh thần bố cáo).",
+    "**Kết bằng mồi:** \"thành thứ ba… chuẩn bị đánh lâu\"."],
+   ["**Sử chép (A):** cuối năm 1075 quân Lý chiếm Khâm Châu, vài ngày sau chiếm Liêm Châu; bộ binh do Tông Đản chỉ huy tiến từ biên giới; hai đạo hội lại vây Ung Châu (*Việt sử lược*, *Toàn thư*, *Tống sử*). Nhiều tài liệu ghi Khâm Châu mất ngày 30/12/1075, Liêm Châu ngày 2/1/1076.",
+    "**Hư cấu:** lệnh của cai đội, Anh Tư, Mít, lời thoại."],
+   dang("Khâm Châu, Liêm Châu", "Cuối năm 1075, thủy quân Lý đổ bộ Khâm Châu lúc trời chưa sáng; ba ngày sau Liêm Châu cũng thất thủ 🌊 Anh Tư: hóa ra đến sớm hơn giặc dậy là thắng một nửa.",
+        "Bạn có biết Khâm Châu, Liêm Châu nay thuộc tỉnh nào của Trung Quốc không?", "Tập 3 ngày mai 19h: 42 ngày vây Ung Châu. 12h trưa mai: tập nhỏ \"thang mây\" 🪜",
+        ["(Về thời gian) \"Nhiều tài liệu ghi Khâm Châu mất ngày 30/12/1075, Liêm Châu ngày 2/1/1076.\"",
+         "(Về địa danh) \"Khâm Châu, Liêm Châu, Ung Châu nay thuộc Quảng Tây, Trung Quốc.\""],
+        "khâm châu, liêm châu, tông đản, 1075", alt=["POV: Đổ bộ / lúc giặc còn ngủ", "Hai thành / trong ba ngày"]))
+
+EPS["c3"] = ep("c3", "3", "42-ngay-ung-chau", "42 ngày vây Ung Châu", "early 1076, the siege of Ung Châu",
+               "POV: Bạn gánh đất / 42 ngày liền / để leo một bức tường", "Follow để xem / Phòng tuyến Như Nguyệt →", [
+    C("UC", "tu", 0.4, 9.2, "Đây là / thành Ung Châu. / Tường cao gấp năm lần em. / Em đứng / ngửa cổ nhìn / mỏi cả gáy.",
+      "medium shot of Anh Tư at the foot of the wall, tilting his head far back to look up at the crenellations, rubbing his neck, then speaking to the camera; only Anh Tư speaks",
+      label="Ung Châu · đầu năm 1076", end="Anh Tư rubbing his neck under the wall"),
+    C("UC", "narr", 0.8, 9.2, "Đầu năm 1076, / quân Lý / vây kín Ung Châu. / Tô Giám / đóng chặt cổng, / quyết giữ thành.",
+      "grand aerial around the city, see the spectacle below",
+      spec="a slow circling aerial: the square walled city with its gates shut tight, the Lý siege camp ringing it completely, tents and smoke on every side, soldiers on the walls watching",
+      end="the walled city completely ringed by the siege camp"),
+    C("UC", "narr", 0.8, 9.2, "Thành cao, / quân Lý / dựng thang mây, / chất từng bao đất / sát chân tường / cao dần lên mỗi ngày.",
+      "time-lapse feel at the foot of the wall, see the spectacle below",
+      spec="day after day in quick dissolves, lines of soldiers carry earth sacks on shoulder poles and stack them against the wall; the earth ramp grows higher with each dissolve; wheeled siege ladders are pushed up beside it",
+      end="a tall earth ramp against the wall"),
+    C("UC", "tu", 0.4, 9.2, "Ngày nào cũng gánh đất. / Hôm qua gánh ba mươi bao… / hôm nay / tay em / tự giơ lên / như đang gánh.",
+      "medium shot of Anh Tư with no load at all, his arms still raised in the carrying position by habit, Mít staring at him; only Anh Tư speaks",
+      end="Anh Tư's arms raised with nothing to carry"),
+    C("UC", "cai", 0.4, 9.2, "Gánh tiếp! / Ụ đất cao bằng tường / là leo được. / Thấp một gang / là leo… / không tới.",
+      "the squad leader on the ramp measures the gap to the wall top with his hand and shouts down; Anh Tư is out of frame",
+      end="the squad leader measuring the gap with his hand"),
+    C("UC", "narr", 0.8, 9.2, "Trên tường, quân Tống / bắn tên, thả đá / ngày đêm. / Hai bên giằng co / suốt hơn một tháng.",
+      "handheld at the foot of the ramp, see the spectacle below", combat=True,
+      spec="from the wall Song soldiers shoot crossbows and drop stones; the Lý soldiers raise rattan shields over their heads in a tight roof, stones bounce off with dull thuds, men keep stacking sacks under the shields; nobody is hurt on screen",
+      end="a roof of rattan shields under falling stones"),
+    C("UC", "tu", 0.4, 9.2, "Đá rơi cộp cộp / lên khiên. / Em đếm / được hai mươi viên… / rồi chuyển sang / đếm sao cho đỡ sợ.",
+      "night, under the roof of shields: Anh Tư crouches with his shield over his head, flinching at each thud, then looks up at the stars between the shields; only Anh Tư speaks",
+      combat=True, end="Anh Tư looking at the stars under his shield"),
+    C("UC", "narr", 0.8, 9.2, "Ngày thứ 42, / ụ đất / đã cao bằng mặt thành. / Quân Lý / leo lên được.",
+      "low angle up the ramp, see the spectacle below", chuyen="fade:0.5", combat=True,
+      spec="at dawn the earth ramp finally reaches the crenellations; Lý soldiers with shields charge up the ramp and over the top in a thick column; the Song defenders step back from the wall and lower their weapons; nobody is hurt on screen",
+      end="Lý soldiers pouring over the top of the wall"),
+    C("UT", "narr", 0.8, 9.2, "Thành Ung Châu thất thủ. / Quân Lý phá kho, / phá lũy, / nơi quân Tống / tích lương / để đánh sang.",
+      "aerial from the wall over the town, see the spectacle below",
+      spec="from the top of the wall the camera rises over the town: Lý soldiers open great granaries and carry out supplies, workers pull down wooden siege stores and stockades, smoke rising; the townspeople watch from doorways, unharmed",
+      end="granaries opened and stockades pulled down"),
+    C("UT", "tu", 0.4, 9.2, "Bốn mươi hai ngày / gánh đất… / đứng trên tường rồi / mới thấy / mình gánh / cả một quả đồi.",
+      "medium shot of Anh Tư on top of the wall at dawn, looking down at the huge ramp, then at his own shoulders, then at the camera; only Anh Tư speaks",
+      end="Anh Tư on the wall looking down at the ramp"),
+    C("UT", "narr", 0.8, 9.2, "Đánh xong, / quân Lý rút về nước. / Lý Thường Kiệt biết: / nhà Tống / sẽ sang báo thù.",
+      "slow wide shot of the Lý army marching away south from the town, then the general far away on a hill seen only from behind looking north",
+      chuyen="fadeblack:0.6", end="the general far away on a hill, seen from behind"),
+], ["**Mở bằng Anh Tư** ngửa cổ nhìn tường thành (khác tập 1, 2).",
+    "**Trò cười:** \"tường cao gấp năm lần em\"; gánh đất quen tay, không gánh gì tay vẫn giơ lên; \"thấp một gang là leo… không tới\"; đếm đá rơi rồi chuyển sang đếm sao.",
+    "**Cảnh lớn:** vây kín thành (clip 2); ụ đất cao dần (clip 3); mái khiên dưới mưa đá (clip 6); leo qua mặt thành (clip 8). Không cảnh chết, không nhắc số người chết."],
+   ["**Sử chép (A):** quân Lý vây Ung Châu khoảng 42 ngày (nhiều tài liệu ghi từ 18/1 đến 1/3/1076); tướng giữ thành là Tô Giám; thành thất thủ (*Việt sử lược*, *Toàn thư*, *Tống sử*).",
+    "**✱ Dựng lại (B/C):** thang mây và chất bao đất làm ụ leo thành theo các bài viết dẫn sử Tống; đối chiếu thêm trước khi quay. Mục đích phá kho tàng, căn cứ chuẩn bị đánh sang là cách hiểu phổ biến của sử học Việt Nam.",
+    "**Không nêu:** số người chết (sử Tống chép con số rất lớn, có tranh cãi), cái chết của Tô Giám.",
+    "**Hư cấu:** Anh Tư, Mít, cai đội, lời thoại."],
+   dang("42 ngày vây Ung Châu", "Ung Châu thành cao, hào sâu, Tô Giám quyết giữ. Quân Lý vây 42 ngày, chất từng bao đất làm ụ cao bằng mặt thành 🧱 Anh Tư gánh đất quen tay đến mức không gánh gì tay vẫn giơ lên.",
+        "Nếu là bạn, bạn chọn leo thang mây hay leo ụ đất?", "Tập 4 ngày mai 19h: phòng tuyến sông Như Nguyệt. 12h trưa mai: tập nhỏ \"sông Như Nguyệt bây giờ ở đâu?\" 🗺️",
+        ["(Về thời gian vây) \"Nhiều tài liệu ghi quân Lý vây Ung Châu khoảng 42 ngày, từ 18/1 đến 1/3/1076.\"",
+         "(Về cách đánh) \"Cảnh chất bao đất làm ụ là dựng lại theo sử chép về cách công thành; chi tiết từng ngày là hình dung.\""],
+        "ung châu, tô giám, vây thành, 1076", alt=["Tường cao / gấp năm lần em", "42 ngày / gánh cả một quả đồi"]))
+
+EPS["c4"] = ep("c4", "4", "phong-tuyen-nhu-nguyet", "Phòng tuyến sông Như Nguyệt", "1076, the Như Nguyệt (Cầu) river defense line",
+               "POV: Bạn được giao / chặt tre / cho cả một phòng tuyến", "Follow để xem / Đêm quân Tống vượt sông →", [
+    C("NS", "narr", 0.8, 9.2, "Về nước, Lý Thường Kiệt / chọn sông Như Nguyệt / làm phòng tuyến, / chặn đường quân Tống / xuống Thăng Long.",
+      "grand aerial along the river, see the spectacle below", label="Sông Như Nguyệt · năm 1076",
+      spec="0-4s the drone skims low over the brown river; 4-10s it rises to reveal the south bank: a long earth rampart following every bend of the river as far as the eye can see, crowded with workers and soldiers, the plain and Thăng Long's direction behind it",
+      end="the rampart following the river bends"),
+    C("NB", "tu", 0.4, 9.2, "Sông Như Nguyệt / bây giờ gọi là sông Cầu. / Người ta / hát quan họ ở đây… / còn em / đắp lũy ở đây.",
+      "medium shot of Anh Tư on the half-built rampart with a basket of earth, gesturing at the river, speaking to the camera with a mild smile; only Anh Tư speaks",
+      end="Anh Tư with a basket of earth on the rampart"),
+    C("NS", "narr", 0.8, 9.2, "Dọc bờ nam, / quân dân / đắp lũy đất cao, / cắm nhiều lớp rào tre, / chặn mọi bến đò.",
+      "crane down to the bank, see the spectacle below", chuyen="fade:0.5",
+      spec="soldiers and villagers in long lines pass baskets of earth up the rampart; others drive rows of sharpened bamboo stakes into the slope in tight layers; at an old ferry landing the boats are dragged away and the landing is blocked with stakes",
+      end="rows of sharpened bamboo along the rampart"),
+    C("NB", "cai", 0.4, 9.2, "Tư, Mít! / Cắm dày vào! / Thưa một gang / là giặc lách qua được. / Tre đâu, / chặt thêm tre!",
+      "the squad leader shakes a loose bamboo stake, frowns and shouts toward Anh Tư and Mít out of frame; Anh Tư is out of frame",
+      end="the squad leader shaking a loose stake"),
+    C("NB", "tu", 0.4, 9.2, "Em chặt tre / cả buổi sáng, / tay phồng như bánh bao. / Tre làng em / chắc trọc hết rồi.",
+      "medium shot of Anh Tư showing his blistered palms to the camera, a big pile of cut bamboo behind him, Mít still chopping; only Anh Tư speaks",
+      end="Anh Tư showing his blistered palms"),
+    C("BI", "narr", 0.8, 9.2, "Ngoài biển, / Lý Kế Nguyên / chặn thủy quân Tống, / để quân bộ của giặc / không có thuyền / vượt sông.",
+      "grand sea aerial, see the spectacle below", chuyen="fade:0.5",
+      spec="on the open sea a line of Lý war boats spreads across a channel between islands; the big Song ships with matting sails appear, slow and turn back as the line closes; the camera rises to show the channel blocked",
+      end="the Song ships turning back before the line of boats"),
+    C("NS", "narr", 0.8, 9.2, "Cuối năm 1076, / Quách Quỳ, Triệu Tiết / dẫn quân Tống / kéo đến bờ bắc.",
+      "grand aerial over the north bank, see the spectacle below", chuyen="fade:0.5",
+      spec="a vast Song army in iron lamellar armor marches out of the hills onto the north bank, column after column, horses and carts, and begins pitching rows of grey tents and raising wooden trebuchets facing the rampart across the river",
+      end="the Song camp spreading along the north bank"),
+    C("NB", "tu", 0.4, 9.2, "Bên kia / trại giặc san sát / như cái chợ. / Bên này / tụi em nấp sau lũy / như nấp sau quầy hàng.",
+      "medium shot of Anh Tư peeking over the rampart at the camp across the river, then ducking down beside Mít and speaking to the camera; only Anh Tư speaks",
+      end="Anh Tư ducking behind the rampart"),
+    C("NB", "cai", 0.4, 9.2, "Không ai / được bơi sang / khiêu khích! / Giữ lũy. / Giặc muốn qua sông / thì để nó tự tìm thuyền.",
+      "the squad leader walks along the rampart behind his men and gives the order in a low voice; Anh Tư is out of frame",
+      end="the squad leader walking along the rampart"),
+    C("NB", "tu", 1.4, 9.3, "Hai bên / nhìn nhau qua sông. / Ai sang trước / người ấy thiệt. / Thế là / cả hai cùng… chờ.",
+      "drone rise and settle, see the spectacle below; when Anh Tư speaks he is in a medium shot on the rampart at sunset, chin on his hands, looking across the river, then at the camera",
+      chuyen="fadeblack:0.5", spec="0-1.4s the drone rises over the river at sunset showing the two banks facing each other, then settles on Anh Tư",
+      end="Anh Tư on the rampart at sunset"),
+], ["**Mở bằng cảnh lớn** dọc phòng tuyến; Anh Tư nói từ góc nhìn hôm nay: \"sông Như Nguyệt bây giờ gọi là sông Cầu… người ta hát quan họ ở đây, còn em đắp lũy ở đây\".",
+    "**Trò cười:** chặt tre tay phồng như bánh bao, tre làng trọc hết; trại giặc như cái chợ, bên này nấp sau lũy như nấp sau quầy hàng; \"ai sang trước người ấy thiệt, thế là cả hai cùng… chờ\".",
+    "**Cảnh lớn:** lũy theo khúc sông (clip 1, 3); Lý Kế Nguyên chặn thủy quân ngoài biển (clip 6); quân Tống kéo đến bờ bắc (clip 7)."],
+   ["**Sử chép (A):** Lý Thường Kiệt lập phòng tuyến dọc sông Như Nguyệt (một khúc sông Cầu); Lý Kế Nguyên chặn thủy quân Tống ngoài biển; cuối năm 1076 quân Tống do Quách Quỳ, Triệu Tiết chỉ huy kéo đến bờ bắc (*Toàn thư*, *Việt sử lược*, *Tống sử*).",
+    "**Dựng lại:** hình dáng lũy đất, các lớp rào tre (sử nói có đắp lũy, đóng cọc; chi tiết là hình dung).",
+    "**Hư cấu:** Anh Tư, Mít, cai đội, lời thoại."],
+   dang("Phòng tuyến sông Như Nguyệt", "Về nước, Lý Thường Kiệt chọn sông Như Nguyệt (nay là sông Cầu) làm phòng tuyến chặn đường quân Tống xuống Thăng Long 🎋 Quân dân đắp lũy, cắm rào tre nhiều lớp; Anh Tư chặt tre đến phồng cả tay.",
+        "Quê bạn có gần sông Cầu không?", "Tập 5 ngày mai 19h: đêm quân Tống vượt sông. 12h trưa mai: tập nhỏ \"lính gác hai bờ\" 👀",
+        ["(Về vị trí) \"Sông Như Nguyệt là một khúc sông Cầu, nay thuộc đất Bắc Ninh.\"",
+         "(Về Lý Kế Nguyên) \"Lý Kế Nguyên chỉ huy thủy quân chặn đường thủy quân Tống ngoài biển, nên quân Tống trên bộ thiếu thuyền vượt sông.\""],
+        "sông như nguyệt, sông cầu, phòng tuyến, lý kế nguyên, quách quỳ, 1076", alt=["POV: Chặt tre / cho cả một phòng tuyến", "Bên kia như cái chợ / bên này như quầy hàng"]))
+
+EPS["c5"] = ep("c5", "5", "dem-vuot-song", "Đêm quân Tống vượt sông", "early 1077, the Song crossing of the Như Nguyệt",
+               "Đá to bằng cái nồi / bay qua sông / suốt ngày đêm", "Follow để xem / Nam quốc sơn hà →", [
+    C("TB", "narr", 0.8, 9.2, "Quân Tống / dựng máy bắn đá / bờ bắc, / ném đá / sang lũy bên này / suốt ngày đêm.",
+      "grand shot along the trebuchets, see the spectacle below", label="Như Nguyệt · đầu năm 1077",
+      spec="a row of huge wooden trebuchets on the north bank; teams of Song soldiers haul on the ropes, the long arms swing up and hurl stones the size of cooking pots high across the river; the camera follows one stone arcing over the water toward the rampart",
+      end="a stone arcing across the river"),
+    C("NB", "tu", 0.4, 9.2, "Đá to bằng cái nồi / bay qua sông. / Em nấp sau lũy / mà nghe / như trời đang ném / cả cái bếp.",
+      "medium shot of Anh Tư crouching behind the rampart with his hands over his head as stones thud into the earth nearby, then peeking at the camera; only Anh Tư speaks",
+      combat=True, end="Anh Tư crouching, a stone embedded in the earth nearby"),
+    C("TB", "narr", 0.8, 9.2, "Rồi một đêm, / quân Tống / kết bè, bắc cầu, / lặng lẽ / vượt sông Như Nguyệt, / đánh thẳng vào lũy.",
+      "night, low on the water, see the spectacle below", chuyen="fadeblack:0.4", combat=True,
+      spec="in the dark Song soldiers push bamboo rafts and a floating bridge of lashed boats across the river; hundreds cross silently, shields raised, and climb the south bank toward the bamboo fences; torches flare up on the rampart as the alarm is raised",
+      end="Song soldiers reaching the bamboo fences in the torchlight"),
+    C("NB", "cai", 0.4, 9.2, "Giặc lên bờ rồi! / Giữ hàng rào! / Khiên lên trước, / giáo theo sau! / Không ai được lùi!",
+      "night, torchlight: the squad leader on the rampart raises his shield and shouts the order, pushing his men into line; Anh Tư is out of frame",
+      combat=True, end="the squad leader with his shield raised in the torchlight"),
+    C("NB", "narr", 0.8, 9.2, "Quân Tống / phá được mấy lớp rào, / tràn qua lũy. / Quân Lý / phải lùi lại / một đoạn.",
+      "handheld at shoulder height in the dark, see the spectacle below", combat=True,
+      spec="the Song soldiers hack through the bamboo fences and push over the rampart with tall shields; the Lý line bends and steps back in order, shields locked, spears forward; torches fall and flicker on the ground; heavy, clumsy, realistic; nobody is shown hurt",
+      end="the Lý shield line stepping back in order"),
+    C("NB", "tu", 0.4, 9.2, "Lùi! Lùi! / Không phải chạy, / là lùi có hàng lối. / Cai đội dặn: / lùi mà không vỡ / mới là lùi giỏi.",
+      "handheld close on Anh Tư in the shield line, stepping backward with Mít shoulder to shoulder, out of breath; only Anh Tư speaks",
+      combat=True, end="Anh Tư and Mít stepping back shoulder to shoulder"),
+    C("NB", "narr", 0.8, 9.2, "Lý Thường Kiệt / tung quân / đánh vào hai bên sườn. / Quân Tống / bị dồn / ra sát bờ sông.",
+      "wide night shot from above, see the spectacle below; the general is seen only from behind, far away", combat=True,
+      spec="from both flanks fresh Lý troops with torches pour along the rampart and close in on the Song force like two arms; the general, seen only from behind, points with his sword from a mound; the Song soldiers are pressed back toward the water's edge",
+      end="the Song force pressed against the river"),
+    C("TB", "narr", 0.8, 9.2, "Quân Tống / phải xuống bè / rút về bờ bắc / trước khi trời sáng. / Lũy / lại về tay quân Lý.",
+      "dawn over the river, see the spectacle below", chuyen="fade:0.5", combat=True,
+      spec="in the grey dawn the Song soldiers climb back onto the rafts and pole across to the north bank; the floating bridge is cut loose and drifts; on the south bank the Lý soldiers stand along the broken fences; nobody falls into the water",
+      end="rafts reaching the north bank at dawn"),
+    C("NB", "tu", 0.4, 9.2, "Sáng ra / lại cắm tre. / Đêm qua / giặc nhổ mười cây, / sáng nay / em cắm hai mươi.",
+      "morning: Anh Tư hammers new bamboo stakes into the broken fence beside Mít, then turns to the camera; only Anh Tư speaks",
+      end="Anh Tư hammering a new stake"),
+    C("NB", "cai", 0.4, 9.2, "Cắm thêm tre, / đắp lại lũy. / Nó qua được một lần / thì sẽ thử lần nữa. / Đêm nay / không ai được ngủ say.",
+      "the squad leader walks along the repaired fence, checks each stake, and speaks low and grim; Anh Tư is out of frame",
+      end="the squad leader checking the repaired fence"),
+    C("NB", "tu", 0.4, 9.2, "Đánh đêm / chẳng thấy mặt ai. / Sáng ra chỉ thấy / tre gãy, khiên mẻ… / và chân em / vẫn còn đủ hai.",
+      "medium shot of Anh Tư sitting on the rampart, looking at his dented shield, then checking his own two feet, then at the camera with a tired mild smile; only Anh Tư speaks",
+      chuyen="fadeblack:0.5", end="Anh Tư looking at his feet"),
+], ["**Mở bằng máy bắn đá** (cảnh lớn); giao tranh thực tế như tập 8 Bạch Đằng: máy cầm tay ngang vai, nặng, vụng, không máu, không ai chết.",
+    "**Trung thực với sử:** quân Tống có lúc phá được rào, tràn qua lũy, quân Lý phải lùi rồi mới phản công (không tô hồng).",
+    "**Trò cười:** đá to bằng cái nồi \"như trời đang ném cả cái bếp\"; \"lùi mà không vỡ mới là lùi giỏi\"; giặc nhổ mười cây, em cắm hai mươi; \"chân em vẫn còn đủ hai\"."],
+   ["**Sử chép (A):** quân Tống dùng máy bắn đá, làm cầu, bè vượt sông Như Nguyệt, có lúc phá được phòng tuyến; quân Lý phản công đẩy lui (*Toàn thư*, *Việt sử lược*, *Tống sử*; các nguồn chép chi tiết khác nhau).",
+    "**Dựng lại:** diễn biến từng giờ trong đêm, cách vượt sông bằng bè và cầu thuyền.",
+    "**Không nêu:** tên và cái chết của các tướng hai bên trong các trận này.",
+    "**Hư cấu:** Anh Tư, Mít, cai đội, lời thoại."],
+   dang("Đêm quân Tống vượt sông", "Quân Tống ném đá sang suốt ngày đêm, rồi một đêm kết bè, bắc cầu vượt sông Như Nguyệt, phá được mấy lớp rào… Lý Thường Kiệt tung quân đánh hai bên sườn, dồn giặc về bè trước khi trời sáng 🌙",
+        "Theo bạn, giữ phòng tuyến khó nhất là lúc nào?", "Tập 6 ngày mai 19h: Nam quốc sơn hà. 12h trưa mai: tập nhỏ \"nhặt đá giặc ném\" 🪨",
+        ["(Về diễn biến) \"Sử chép quân Tống có lúc vượt sông phá được phòng tuyến, quân Lý phải phản công mới đẩy lui được; các nguồn chép chi tiết khác nhau.\""],
+        "vượt sông như nguyệt, máy bắn đá, cầu phao, 1077", alt=["Đá to bằng cái nồi / bay qua sông", "Lùi mà không vỡ / mới là lùi giỏi"]))
+
+EPS["c6"] = ep("c6", "6", "nam-quoc-son-ha", "Nam quốc sơn hà", "early 1077, a night on the Như Nguyệt front",
+               "Bài thơ / vang lên giữa đêm / bên sông Như Nguyệt", "Follow để xem / Đêm vượt sông tập kích →", [
+    C("NB", "tu", 0.4, 9.2, "Đêm nay / quân mình đang mỏi. / Người ta đồn / trong đền bên sông / có tiếng đọc thơ. / Em đi xem.",
+      "night on the rampart: Anh Tư whispers to Mít, nodding toward a faint glow of a temple behind the rampart, then gets up; only Anh Tư speaks",
+      label="Như Nguyệt · đầu năm 1077 · theo truyền tụng", end="Anh Tư getting up and looking toward the temple glow"),
+    C("DT", "narr", 0.8, 9.2, "Tương truyền, / giữa lúc giằng co, / trong đền thờ / Trương Hống, Trương Hát / bên sông / vang lên bài thơ.",
+      "slow push-in from the kneeling soldiers toward the open temple doors and the drifting incense smoke; nobody's lips move", chuyen="fade:0.5",
+      end="incense smoke drifting out of the temple doors"),
+    C("DT", "than", 1.5, 8.5, "Nam quốc sơn hà / Nam đế cư. / Tiệt nhiên định phận / tại thiên thư.",
+      "very slow push-in through the incense smoke into the candlelit temple, the altar glowing, no statue visible; the kneeling soldiers outside lift their heads; nobody on screen moves their lips"),
+    C("DT", "than", 1.5, 8.5, "Như hà nghịch lỗ / lai xâm phạm? / Nhữ đẳng hành khan / thủ bại hư.",
+      "the camera turns from the altar to the soldiers kneeling outside in the dark, faces lit by candlelight, perfectly still, listening; nobody on screen moves their lips"),
+    C("DT", "narr", 0.8, 9.2, "Nghĩa là: / sông núi nước Nam / vua Nam ở, / sách trời đã định. / Giặc nào xâm phạm / sẽ chuốc lấy bại vong.",
+      "slow crane up from the temple roof over the rampart and the river in the moonlight, the enemy camp fires on the far bank; nobody's lips move",
+      end="the rampart and the river in the moonlight"),
+    C("DT", "tu", 0.4, 9.2, "Tao không biết chữ Hán… / nhưng nghe đến đâu / nổi da gà đến đó. / Mày nhìn tay tao này.",
+      "medium shot of Anh Tư kneeling, whispering to Mít and showing him the goosebumps on his forearm, very serious; only Anh Tư speaks",
+      end="Anh Tư showing his forearm"),
+    C("NB", "narr", 0.8, 9.2, "Tương truyền / nghe bài thơ, / quân Lý / ai cũng phấn chấn. / Quân Tống / thì thêm lo sợ.",
+      "dawn, grand slow aerial along the rampart, see the spectacle below", chuyen="fade:0.5",
+      spec="at sunrise the whole length of the rampart is lined with Lý soldiers standing straight, shields up; across the river the Song sentries look over at them uneasily; mist lifts off the water between",
+      end="the rampart lined with soldiers at sunrise"),
+    C("NB", "narr", 0.8, 9.2, "Bài thơ / được gọi là / bản tuyên ngôn độc lập / đầu tiên. / Còn ai là tác giả, / sử học vẫn đang bàn.",
+      "slow push-in on an old bamboo stake in the rampart with the river behind, morning light"),
+    C("NB", "cai", 0.4, 9.2, "Thơ thì để đền đọc. / Còn mình / giữ lũy cho chắc. / Thơ hay đến mấy / mà lũy vỡ / thì cũng thành thơ buồn.",
+      "the squad leader, gruff but moved, walks past his men on the rampart and slaps a shoulder; Anh Tư is out of frame",
+      end="the squad leader on the rampart"),
+    C("NB", "tu", 0.4, 9.2, "Từ hôm ấy, / mỗi lần cắm tre / em lại lẩm nhẩm: / Nam quốc sơn hà… / rồi quên mất câu sau.",
+      "medium shot of Anh Tư hammering a bamboo stake, mouthing the first words, then stopping, frowning, scratching his head, then a mild smile to the camera; only Anh Tư speaks",
+      chuyen="fadeblack:0.5", end="Anh Tư scratching his head"),
+], ["**Tập trang nghiêm nhất loạt:** bài thơ đọc bằng nguyên văn Hán Việt (giọng vang, không ai mấp máy môi), rồi người dẫn giảng nghĩa bằng lời phỏng ý (không dùng bản dịch có bản quyền).",
+    "**Gắn nhãn truyền tụng** ngay clip 1 và nói \"tương truyền\" ở clip 2, 7; clip 8 nói rõ tác giả còn đang bàn.",
+    "**Trò cười nhẹ, đúng mực:** chỉ ở clip cuối (\"lẩm nhẩm Nam quốc sơn hà… rồi quên mất câu sau\") và câu cai đội \"thơ hay đến mấy mà lũy vỡ thì cũng thành thơ buồn\"."],
+   ["**Truyền tụng (C):** chuyện bài thơ vang lên từ đền thờ Trương Hống, Trương Hát bên sông Như Nguyệt trong cuộc kháng chiến chống Tống (các sách như *Việt điện u linh*, *Lĩnh Nam chích quái* chép; có bản gắn với thời Lê Hoàn).",
+    "**Nguyên văn bài thơ** (Hán Việt) là văn bản cổ, không có bản quyền. Lời giảng nghĩa trong video là phỏng ý.",
+    "**Hư cấu:** Anh Tư, Mít, cai đội, lời thoại."],
+   dang("Nam quốc sơn hà", "Tương truyền, giữa lúc giằng co trên sông Như Nguyệt, trong đền thờ bên sông vang lên bài thơ: \"Nam quốc sơn hà Nam đế cư…\" 🇻🇳 Anh Tư không biết chữ Hán, nhưng nghe đến đâu nổi da gà đến đó.",
+        "Bạn còn thuộc nguyên văn bài Nam quốc sơn hà không? Viết thử câu thứ ba nhé!", "Tập 7 ngày mai 19h: đêm vượt sông tập kích. 12h trưa mai: tập nhỏ \"bài thơ ai viết?\" 📜",
+        ["(Về tác giả) \"Bài thơ thường được gắn với Lý Thường Kiệt, nhưng sách cũ không ghi tên người viết và có bản gắn với thời Lê Hoàn; video nói 'tương truyền'.\"",
+         "(Về nguyên văn) \"Nam quốc sơn hà Nam đế cư / Tiệt nhiên định phận tại thiên thư / Như hà nghịch lỗ lai xâm phạm / Nhữ đẳng hành khan thủ bại hư.\""],
+        "nam quốc sơn hà, bài thơ thần, tuyên ngôn độc lập đầu tiên, đền trương hống trương hát", icon="📜",
+        alt=["Nam quốc sơn hà / Nam đế cư", "Không biết chữ Hán / mà nổi da gà"],
+        nguon="Việt điện u linh, Lĩnh Nam chích quái (truyền tụng); Đại Việt sử ký toàn thư"))
+
+EPS["c7"] = ep("c7", "7", "tap-kich-dem", "Đêm vượt sông tập kích", "early 1077, the Lý night raid across the Như Nguyệt",
+               "Gần sáu mươi tuổi / ông vẫn đích thân / vượt sông đánh đêm", "Follow để xem / tập cuối: Giảng hòa →", [
+    C("TB", "narr", 0.8, 9.2, "Bờ bắc, / trại Tống / ngày một im lặng. / Thuyền không tới, / lương cạn dần, / bệnh dịch lan ra.",
+      "slow sad crane over the Song camp, see the spectacle below", label="Bờ bắc Như Nguyệt · đầu năm 1077",
+      spec="the once crowded camp is quiet: soldiers sit wrapped in blankets coughing by tiny fires, empty rice sacks, thin horses, a long line waiting at a small pot; on the river no boats arrive",
+      end="tired Song soldiers by tiny fires"),
+    C("NB", "tu", 0.4, 9.2, "Mày thấy không, / khói bếp bên kia / mỗi ngày một ít. / Hồi ở Ung Châu / tao cũng đói thế. / Thương thì thương…",
+      "medium shot of Anh Tư on the rampart beside Mít, looking at the thin smoke across the river, serious, whispering; only Anh Tư speaks",
+      end="Anh Tư looking at the thin smoke across the river"),
+    C("NB", "cai", 0.4, 9.2, "Đêm nay / Thái úy / đích thân dẫn quân / vượt sông / đánh vào trại giặc. / Đội mình đi theo.",
+      "dusk: the squad leader gathers his men behind the rampart and gives the order in a low voice, pointing across the river; Anh Tư is out of frame",
+      chuyen="fade:0.5", end="the squad leader pointing across the river"),
+    C("NB", "tu", 0.4, 9.2, "Đi đánh đêm / phải im lặng. / Mà tim em / đập to quá… / chắc bên kia / nghe thấy mất.",
+      "night, in a small boat crossing the dark river: close on Anh Tư pressing a hand on his own chest, whispering to the camera; Mít rows silently; only Anh Tư speaks",
+      end="Anh Tư with his hand on his chest in the boat"),
+    C("TB", "narr", 0.8, 9.2, "Quân Lý / vượt sông trong đêm, / đánh thẳng vào trại / của Triệu Tiết / khi quân Tống còn ngủ.",
+      "night, low on the water then over the palisade, see the spectacle below; the general is seen only from behind", combat=True, chuyen="fadeblack:0.4",
+      spec="dozens of small dark boats slide onto the north bank; Lý soldiers climb the camp palisade in silence; the general, seen only from behind, raises his sword; drums suddenly boom and torches flare all along the palisade",
+      end="torches flaring along the palisade"),
+    C("TB", "narr", 0.8, 9.2, "Trại giặc rối loạn. / Lửa cháy kho cỏ, / ngựa sổng chuồng, / quân Tống / chạy ra / mà không thấy địch đâu.",
+      "handheld through the camp at shoulder height, see the spectacle below", combat=True,
+      spec="hay stores catch fire and light up the tents, horses break loose and gallop between the rows, half-dressed Song soldiers stumble out with spears looking in every direction; the Lý raiders move fast in small groups and vanish into the smoke; nobody is shown hurt",
+      end="loose horses galloping through the smoky camp"),
+    C("TB", "tu", 0.4, 9.2, "Ngựa sổng / chạy qua mặt em. / Em định bắt / một con về cày ruộng… / cai đội lườm, / em buông.",
+      "handheld: a loose horse rushes past Anh Tư, he grabs its halter by reflex, then sees the squad leader glaring off-screen and lets go sheepishly; only Anh Tư speaks",
+      combat=True, end="Anh Tư letting go of the horse"),
+    C("TB", "cai", 0.4, 9.2, "Đánh xong rút ngay! / Không lấy ngựa, / không lấy đồ! / Lấy được / bao nhiêu lo sợ của giặc / là đủ.",
+      "the squad leader in the firelight waves his men back toward the boats; Anh Tư is out of frame", combat=True,
+      end="the squad leader waving his men back"),
+    C("NS", "narr", 0.8, 9.2, "Sau trận ấy, / quân Tống / ngày càng mỏi, càng đói. / Đánh không được, / rút về thì mất mặt.",
+      "dawn aerial over the river, see the spectacle below", chuyen="fade:0.5",
+      spec="at dawn the camera rises over the river: thin smoke from the burnt stores on the north bank, the Song camp quiet and battered; on the south bank the rampart stands intact, small boats pulled up behind it",
+      end="the battered Song camp and the intact rampart at dawn"),
+    C("NB", "tu", 0.4, 9.2, "Đánh không được, / rút thì sợ mất mặt… / Thế khó nhất / là thế này đây. / Mai xem / Thái úy gỡ thế nào.",
+      "medium shot of Anh Tư back on the rampart at dawn, soot on his face, looking across the river, then at the camera; only Anh Tư speaks",
+      chuyen="fadeblack:0.5", end="Anh Tư with soot on his face"),
+], ["**Mở bằng trại Tống** đói, bệnh (dựng thông cảm, không bêu riếu): Anh Tư \"hồi ở Ung Châu tao cũng đói thế, thương thì thương…\".",
+    "**Cảnh lớn:** vượt sông tập kích, đuốc bùng dọc hàng rào (clip 5); trại giặc rối loạn, ngựa sổng (clip 6). Giao tranh thực tế, không máu.",
+    "**Trò cười:** tim đập to sợ bên kia nghe thấy; định bắt ngựa về cày ruộng, cai đội lườm thì buông; \"lấy được bao nhiêu lo sợ của giặc là đủ\"."],
+   ["**Sử chép (A):** quân Tống ở bờ bắc thiếu lương, thủy quân không tới, bệnh dịch, khí hậu khắc nghiệt (*Tống sử*, *Toàn thư*).",
+    "**✱ Sử chép (B, đối chiếu trước khi quay):** Lý Thường Kiệt dẫn quân vượt sông đánh vào doanh trại Triệu Tiết (theo các bài nghiên cứu dẫn sử cũ); chi tiết đốt kho cỏ, ngựa sổng là dựng lại.",
+    "**Hư cấu:** Anh Tư, Mít, cai đội, lời thoại."],
+   dang("Đêm vượt sông tập kích", "Bờ bắc, trại Tống ngày một im lặng: thuyền không tới, lương cạn, bệnh dịch lan. Một đêm, Lý Thường Kiệt đích thân dẫn quân vượt sông đánh vào trại giặc 🔥 Anh Tư thì suýt bắt một con ngựa sổng về cày ruộng.",
+        "Theo bạn, đánh mà không được, rút thì mất mặt: nếu là tướng Tống bạn làm gì?", "Tập cuối ngày mai 19h: giảng hòa. 12h trưa mai: tập nhỏ \"Thái úy gần sáu mươi tuổi\" 💪",
+        ["(Về trại Tống) \"Sử Tống cũng chép quân Tống ở Như Nguyệt thiếu lương, bệnh dịch, thủy quân không tới được.\"",
+         "(Về trận tập kích) \"Chi tiết đốt kho cỏ, ngựa sổng là dựng lại cho dễ hình dung.\""],
+        "tập kích đêm, triệu tiết, quách quỳ, trại tống, 1077", icon="🔥",
+        alt=["POV: Đi đánh đêm / mà tim đập to quá", "Ngựa sổng / định bắt về cày ruộng"]))
+
+EPS["c8"] = ep("c8", "8", "giang-hoa", "Giảng hòa", "spring 1077 to 1079, the end of the war with the Song",
+               "Đang thắng thế / mà xin hòa?", "Hết loạt Như Nguyệt / Cảm ơn cả nhà!", [
+    C("GH", "narr", 0.8, 9.2, "Mùa xuân 1077, / Lý Thường Kiệt / sai người / sang trại Tống / xin giảng hòa.",
+      "misty river, slow tracking beside the envoys' boat, see the spectacle below", label="Như Nguyệt · mùa xuân năm 1077",
+      spec="a small boat with two envoys in dark robes glides across the misty river; on the south rampart hundreds of Lý soldiers watch in silence; on the north bank Song soldiers gather at the water's edge to see it come",
+      end="the envoys' boat nearing the north bank"),
+    C("GH", "tu", 0.4, 9.2, "Đang thắng thế / mà xin hòa? / Ở làng em / thắng ván cờ / là bắt người thua / khao một chầu.",
+      "medium shot of Anh Tư on the rampart, puzzled, whispering to Mít while watching the envoys' boat; only Anh Tư speaks",
+      end="Anh Tư puzzled on the rampart"),
+    C("GH", "cai", 0.4, 9.2, "Mày ngốc lắm! / Giặc thua / mà không có đường về / thì nó liều. / Mở cho nó / một con đường.",
+      "the squad leader taps Anh Tư's helmet out of frame and explains in a low gruff voice, looking at the far bank; Anh Tư is out of frame",
+      end="the squad leader looking at the far bank"),
+    C("TB", "narr", 0.8, 9.2, "Quách Quỳ / nhận lời ngay. / Quân Tống / được rút về nước / mà vẫn giữ được thể diện.",
+      "inside the Song camp, see the spectacle below; the Song generals are seen only from far away", chuyen="fade:0.5",
+      spec="at the edge of the Song camp the envoys bow to a group of Song officers far away; a commander nods; word spreads down the rows of tents and tired soldiers stand up, looking at each other with relief",
+      end="tired Song soldiers standing up with relief"),
+    C("NS", "narr", 0.8, 9.2, "Quân Tống nhổ trại, / rút lên phía bắc. / Thăng Long / vẫn yên, / quân Tống / không qua được sông.",
+      "grand aerial over the north bank, see the spectacle below", chuyen="fade:0.5",
+      spec="the vast camp comes down tent by tent; long columns of Song soldiers, carts and thin horses wind away north into the hills; the trebuchets stand abandoned; on the south bank the rampart lined with Lý soldiers watches them go",
+      end="long columns winding away north, the rampart watching"),
+    C("GH", "tu", 0.4, 9.2, "Nhìn họ đi / mà thấy… / cũng mệt như mình. / Về nhà đi các bác, / ở nhà / có người chờ.",
+      "medium shot of Anh Tư on the rampart watching the columns leave, quiet and kind, speaking softly; Mít nods beside him; only Anh Tư speaks",
+      end="Anh Tư watching the columns leave"),
+    C("NS", "narr", 0.8, 9.2, "Nhưng quân Tống / vẫn chiếm Quảng Nguyên / ở biên giới. / Nhà Lý / kiên trì đòi lại / bằng ngoại giao.",
+      "slow aerial over green border mountains, a small walled town in a valley, then an envoy column on a mountain road", chuyen="fadeblack:0.5",
+      end="an envoy column on a mountain road"),
+    C("NS", "narr", 0.8, 9.2, "Năm 1079, / sau nhiều lần đi sứ, / nhà Tống / trả lại Quảng Nguyên.",
+      "the same small walled town in the valley at sunrise; Lý soldiers walk in through its gate peacefully as Song soldiers walk out the other way"),
+    C("GH", "tu", 0.4, 9.2, "Đánh thì / mấy tháng, / đòi đất / thì mấy năm. / Ông cha mình / kiên nhẫn thật các bác ạ.",
+      "medium shot of Anh Tư on the rampart, counting months and years on his fingers, then speaking to the camera with respect; only Anh Tư speaks",
+      end="Anh Tư counting on his fingers"),
+    C("NS", "tu", 1.4, 9.3, "Sông Như Nguyệt / giờ hiền khô. / Có ai qua sông Cầu / thì nhớ: / gần nghìn năm trước, / ở đây có một bài thơ.",
+      "drone rise and settle, see the spectacle below; when Anh Tư speaks he is in a medium shot on the old rampart at sunset, the calm river behind, looking at the camera, warm faint smile",
+      chuyen="fadeblack:0.6", spec="0-1.4s the drone glides along the calm river at sunset past the old rampart and settles on Anh Tư",
+      end="Anh Tư on the rampart at sunset, the calm river behind"),
+], ["**Kết loạt trung thực:** Lý Thường Kiệt chủ động giảng hòa, mở đường cho quân Tống rút mà giữ thể diện; nói rõ quân Tống còn chiếm Quảng Nguyên và nhà Lý đòi lại bằng ngoại giao (không tô hồng).",
+    "**Trò cười:** \"đang thắng thế mà xin hòa? ở làng em thắng ván cờ là bắt người thua khao một chầu\"; cai đội: \"mày ngốc lắm\".",
+    "**Tôn trọng:** quân Tống rút đi là những người mệt mỏi: \"về nhà đi các bác, ở nhà có người chờ\".",
+    "**Kết:** \"có ai qua sông Cầu thì nhớ: gần nghìn năm trước, ở đây có một bài thơ\"."],
+   ["**Sử chép (A):** mùa xuân 1077 Lý Thường Kiệt chủ động đề nghị giảng hòa, Quách Quỳ chấp nhận, quân Tống rút; quân Tống vẫn giữ một số vùng biên giới như Quảng Nguyên (*Toàn thư*, *Việt sử lược*, *Tống sử*).",
+    "**✱ Sử chép (A, đối chiếu năm trước khi quay):** sau các lần đi sứ, khoảng năm 1079 nhà Tống trả lại Quảng Nguyên (đổi tù binh); việc định biên giới còn kéo đến năm 1084.",
+    "**Lưu ý:** một số sách nước ngoài coi kết cục là chưa ngã ngũ; video chỉ nói điều chắc chắn: quân Tống không qua được sông, phải rút.",
+    "**Hư cấu:** Anh Tư, Mít, cai đội, lời thoại."],
+   dang("Giảng hòa", "Mùa xuân 1077, đang thắng thế, Lý Thường Kiệt lại chủ động sai người sang xin giảng hòa 🤝 Quân Tống rút về mà vẫn giữ thể diện; Quảng Nguyên thì nhà Lý kiên trì đòi lại bằng ngoại giao. Tập cuối loạt Như Nguyệt 1077.",
+        "Theo bạn, đang thắng mà chủ động giảng hòa là khôn hay là hiền?", "Cảm ơn cả nhà đã theo loạt Như Nguyệt 🙏 12h trưa mai: tập nhỏ cuối \"Anh Tư hỏi cả nhà\" 👇",
+        ["(Về giảng hòa) \"Lý Thường Kiệt chủ động đề nghị giảng hòa, Quách Quỳ chấp nhận ngay vì quân Tống đói, bệnh, không qua được sông.\"",
+         "(Về Quảng Nguyên) \"Quân Tống còn chiếm Quảng Nguyên; nhà Lý đòi lại bằng ngoại giao, khoảng năm 1079 nhà Tống trả lại.\"",
+         "(Về kết cục) \"Có sách nước ngoài coi kết cục là chưa ngã ngũ; điều chắc chắn là quân Tống không qua được sông Như Nguyệt và phải rút.\""],
+        "giảng hòa 1077, quảng nguyên, quách quỳ, ngoại giao nhà lý", icon="🤝",
+        alt=["Đang thắng thế / mà xin hòa?", "Thắng ván cờ / thì bắt người thua khao"]))
+
+# ═════════════════════════ TẬP NHỎ (4 clip) ═════════════════════════
+EPS["n1"] = ep("n1", "1", "hoc-boi", "Học bơi trước khi ra biển", "1075, before the sea expedition",
+               "POV: Mai đi đánh / bằng đường biển / mà chưa biết bơi", "Tối nay 19h / Ngồi yên đợi giặc? →", [
+    C("HB", "tu", 0.4, 9.2, "Mai lên thuyền / vượt biển đánh Tống… / mà em / chưa biết bơi. / Mít ơi, / dạy tao bơi nhanh!",
+      "medium shot of Anh Tư standing waist-deep in the calm water at sunset, panicking a little, grabbing Mít's arm; only Anh Tư speaks",
+      label="Bờ biển · năm 1075", end="Anh Tư grabbing Mít's arm"),
+    C("HB", "narr", 0.8, 9.2, "Đánh bằng đường biển / cần lính quen sóng nước. / Cả bãi biển / tập chèo, / tập bơi / từ sáng đến tối.",
+      "wide sunset shot: further along the beach, rows of soldiers practise rowing in boats pulled up on the sand, others swim in lines in the shallows",
+      end="soldiers practising in the shallows at sunset"),
+    C("HB", "tu", 0.4, 9.2, "Mít bảo: / nằm ngửa, thả lỏng / là tự nổi lên. / Tao nằm ngửa, / thả lỏng hết cỡ… / tao chìm.",
+      "Anh Tư lies back in the water as Mít holds him, Mít lets go, Anh Tư sinks slowly with a resigned face, then splutters up; shallow water, safe; only Anh Tư speaks",
+      end="Anh Tư spluttering up from the water"),
+    C("HB", "tu", 0.4, 9.2, "Thôi, / tao không bơi nữa. / Tao ôm chặt mái chèo. / Mái chèo nổi / thì tao nổi. / Đơn giản!",
+      "medium shot of Anh Tư dripping, hugging a long wooden oar tightly with both arms, nodding firmly to the camera; Mít laughs silently; only Anh Tư speaks",
+      chuyen="fadeblack:0.4", end="Anh Tư hugging the oar"),
+], ["Tập nhỏ mở màn, đăng 12h ngày 1, dẫn vào tập chính 19h."],
+   ["**Dựng lại:** việc luyện thủy quân trước khi vượt biển là hình dung, sử không ghi chi tiết.", "**Hư cấu:** toàn bộ tình huống."],
+   dang("Học bơi trước khi ra biển", "Mai lên thuyền vượt biển đánh Tống… mà Anh Tư chưa biết bơi 😅 Mít dạy: nằm ngửa thả lỏng là nổi. Anh Tư nằm ngửa… và chìm.",
+        "Bạn biết bơi từ năm mấy tuổi?", "Tối nay 19h: tập 1 \"Ngồi yên đợi giặc?\" ⚔️",
+        ["(Về chuyện thật hay không) \"Tập nhỏ này là tình huống tưởng tượng cho vui trước chuyến vượt biển năm 1075.\""],
+        "học bơi, thủy quân nhà lý, 1075", icon="🏊", nguon="tình huống tưởng tượng", alt=["Nằm ngửa thả lỏng / là nổi… / tao chìm"]),
+   nho=True)
+
+EPS["n2"] = ep("n2", "2", "dan-bo-cao", "Dán bố cáo dọc đường", "early 1076, on the march to Ung Châu",
+               "POV: Bạn được giao / dán bố cáo / mà không biết chữ", "Tối nay 19h / Khâm Châu, Liêm Châu →", [
+    C("DN", "cai", 0.4, 9.2, "Dán cái này / dọc đường đi. / Dân Tống / đọc được / thì họ biết / mình sang làm gì.",
+      "the squad leader hands a roll of papers toward Anh Tư out of frame and points at the roadside board; Anh Tư is out of frame",
+      label="Đường sang Ung Châu · năm 1076", end="the squad leader pointing at the board"),
+    C("DN", "tu", 0.4, 9.2, "Em dán mà / không đọc được chữ nào. / Lỡ dán ngược / thì dân người ta / đọc kiểu gì?",
+      "Anh Tư brushes glue on the board, sticks the paper on, tilts his head, turns the paper around, tilts his head the other way; Mít watches; only Anh Tư speaks",
+      end="Anh Tư tilting his head at the paper"),
+    C("DN", "narr", 0.8, 9.2, "Đó là / Phạt Tống lộ bố văn. / Lý Thường Kiệt / sai yết dọc đường, / nói rõ lý do / đem quân sang.",
+      "slow push-in on the paper on the board, only blurred ink marks visible, the column marching past behind",
+      end="the paper on the board"),
+    C("DN", "tu", 0.4, 9.2, "Đánh trận / mà còn viết / thư giải thích / cho dân bên kia. / Ông cha mình / lịch sự thật.",
+      "medium shot of Anh Tư smoothing the paper flat with respect, then speaking to the camera with a mild smile; only Anh Tư speaks",
+      chuyen="fadeblack:0.4", end="Anh Tư smoothing the paper"),
+], ["Tập nhỏ đăng 12h ngày 2, trước tập chính \"Khâm Châu, Liêm Châu\"."],
+   ["**Sử chép (A/B):** Lý Thường Kiệt cho yết bài *Phạt Tống lộ bố văn* dọc đường, nêu lý do đem quân sang (sử Tống và sử Việt đều nhắc).", "**Hư cấu:** Anh Tư dán ngược, lời thoại."],
+   dang("Dán bố cáo dọc đường", "Anh Tư được giao dán bố cáo dọc đường… mà không biết chữ 😅 Đó là Phạt Tống lộ bố văn: Lý Thường Kiệt sai yết dọc đường để nói rõ lý do đem quân sang.",
+        "Bạn có biết Phạt Tống lộ bố văn nói gì không?", "Tối nay 19h: tập 2 \"Khâm Châu, Liêm Châu\" 🌊",
+        ["(Về bố cáo) \"Phạt Tống lộ bố văn được yết dọc đường quân Lý đi qua, nói rõ lý do đem quân sang đất Tống.\""],
+        "phạt tống lộ bố văn, bố cáo, 1076", icon="📜", alt=["Dán bố cáo / mà dán ngược"]),
+   nho=True)
+
+EPS["n3"] = ep("n3", "3", "thang-may", "Thang mây là gì?", "early 1076, the siege of Ung Châu",
+               "POV: Bạn sợ độ cao / mà được giao / trèo thang mây đầu tiên", "Tối nay 19h / 42 ngày vây Ung Châu →", [
+    C("UC", "tu", 0.4, 9.2, "Cái này / gọi là thang mây. / Cao gần bằng tường thành. / Em được giao / trèo lên đầu tiên.",
+      "medium shot of Anh Tư at the foot of a tall wheeled siege ladder, looking up at it, swallowing, then speaking to the camera; only Anh Tư speaks",
+      label="Ung Châu · năm 1076", end="Anh Tư looking up at the siege ladder"),
+    C("UC", "narr", 0.8, 9.2, "Thang mây / là thang lớn / đặt trên bánh xe, / đẩy sát tường thành / cho quân leo lên.",
+      "wide shot: a team of soldiers pushes a tall wheeled siege ladder slowly toward the wall under the cover of shields",
+      end="the siege ladder rolling toward the wall"),
+    C("UC", "tu", 0.4, 9.2, "Lên được nửa đường… / nhìn xuống / thấy Mít / nhỏ như con kiến. / Mít ơi, / giữ chặt chân thang!",
+      "high angle: Anh Tư halfway up the ladder clinging to a rung, looking down at tiny Mít holding the base; only Anh Tư speaks",
+      end="Anh Tư clinging halfway up the ladder"),
+    C("UC", "cai", 0.4, 9.2, "Tư! / Leo nhanh lên! / Phía sau còn cả đội! / Leo chậm / thì người ta / leo lên đầu mày đấy!",
+      "the squad leader at the foot of the ladder shouts up, while a line of soldiers waits impatiently on the rungs below Anh Tư; Anh Tư is out of frame",
+      chuyen="fadeblack:0.4", end="soldiers waiting on the rungs"),
+], ["Tập nhỏ đăng 12h ngày 3, trước tập chính \"42 ngày vây Ung Châu\"."],
+   ["**Dựng lại:** thang mây (thang lớn có bánh xe) là khí cụ công thành thời ấy; hình dáng cụ thể là hình dung.", "**Hư cấu:** Anh Tư, lời thoại."],
+   dang("Thang mây là gì?", "Thang mây là thang lớn đặt trên bánh xe, đẩy sát tường thành cho quân leo lên 🪜 Anh Tư sợ độ cao mà được giao trèo đầu tiên.",
+        "Bạn có sợ độ cao không?", "Tối nay 19h: tập 3 \"42 ngày vây Ung Châu\" 🧱",
+        ["(Về thang mây) \"Thang mây là thang công thành lớn, đặt trên bánh xe; hình dáng trong video là dựng lại.\""],
+        "thang mây, công thành, ung châu", icon="🪜", alt=["Leo chậm / thì người ta leo lên đầu mày"]),
+   nho=True)
+
+EPS["n4"] = ep("n4", "4", "nhu-nguyet-bay-gio", "Sông Như Nguyệt bây giờ ở đâu?", "1076, the Như Nguyệt river",
+               "Sông Như Nguyệt / bây giờ / ở đâu?", "Tối nay 19h / Phòng tuyến / sông Như Nguyệt →", [
+    C("NS", "narr", 0.8, 9.2, "Sông Như Nguyệt / là một khúc sông Cầu, / nay thuộc đất Bắc Ninh. / Ngày ấy, đây là / cửa ngõ Thăng Long.",
+      "grand slow aerial along the winding river through the green plain, the rampart on the south bank",
+      label="Sông Như Nguyệt · sông Cầu", end="the winding river through the plain"),
+    C("NB", "tu", 0.4, 9.2, "Từ đây / về Thăng Long / gần lắm. / Giặc qua được sông này / là chỉ còn / một ngày đường.",
+      "medium shot of Anh Tư on the rampart pointing south behind him, then at the river, speaking to the camera; only Anh Tư speaks",
+      end="Anh Tư pointing south"),
+    C("NS", "narr", 0.8, 9.2, "Vì thế / Lý Thường Kiệt / chọn chặn ở đây: / giặc muốn về kinh / thì buộc phải / vượt qua khúc sông này.",
+      "aerial from the north bank across the river to the rampart and the plain beyond, showing the river as the last barrier",
+      end="the river as the last barrier before the plain"),
+    C("NB", "tu", 0.4, 9.2, "Lần sau / các bác qua sông Cầu / thì vẫy tay / chào mấy cái lũy cũ / giùm em nhé.",
+      "medium shot of Anh Tư on the rampart waving at the camera with a warm mild smile, Mít waving too; only Anh Tư speaks",
+      chuyen="fadeblack:0.4", end="Anh Tư and Mít waving"),
+], ["Tập nhỏ đăng 12h ngày 4, trước tập chính \"Phòng tuyến sông Như Nguyệt\"."],
+   ["**Sử chép (A):** sông Như Nguyệt là một khúc sông Cầu, nay thuộc đất Bắc Ninh; phòng tuyến chặn đường quân Tống về Thăng Long.",
+    "**Lưu ý:** \"một ngày đường\" là ước lượng cho dễ hình dung."],
+   dang("Sông Như Nguyệt bây giờ ở đâu?", "Sông Như Nguyệt là một khúc sông Cầu, nay thuộc đất Bắc Ninh 🗺️ Ngày ấy, đây là cửa ngõ cuối cùng trước Thăng Long.",
+        "Bạn đã từng đi qua sông Cầu chưa?", "Tối nay 19h: tập 4 \"Phòng tuyến sông Như Nguyệt\" 🎋",
+        ["(Về vị trí) \"Như Nguyệt là một khúc sông Cầu, nay thuộc đất Bắc Ninh.\""],
+        "sông như nguyệt ở đâu, sông cầu, bắc ninh", icon="🗺️", alt=["Qua sông Cầu / nhớ vẫy tay chào lũy cũ"]),
+   nho=True)
+
+EPS["n5"] = ep("n5", "5", "linh-gac-hai-bo", "Lính gác hai bờ", "early 1077, quiet days on the Như Nguyệt front",
+               "POV: Lính gác hai bờ / ngáp cùng một lúc", "Tối nay 19h / Đêm quân Tống vượt sông →", [
+    C("NB", "narr", 0.8, 9.2, "Có những ngày / hai bên không đánh. / Lính gác hai bờ / đứng nhìn nhau / cách một dòng sông.",
+      "wide shot across the river: a Lý sentry on the rampart and a Song sentry on the far bank, both standing still with spears, the river flowing between",
+      label="Như Nguyệt · đầu năm 1077", end="two sentries facing each other across the river"),
+    C("NB", "tu", 0.4, 9.2, "Ông lính bên kia / ngáp. / Tao cũng ngáp. / Ông ấy gãi đầu, / tao cũng gãi đầu. / Như soi gương.",
+      "Anh Tư on guard whispers to Mít while across the river the Song sentry yawns and scratches his head, and Anh Tư unconsciously does exactly the same at the same moment; only Anh Tư speaks",
+      end="Anh Tư and the far sentry scratching their heads at the same time"),
+    C("NB", "tu", 0.4, 9.2, "Hai bên / đánh nhau thì đánh… / nhưng buồn ngủ / thì giống hệt nhau. / Chắc ông ấy / cũng nhớ nhà.",
+      "medium shot of Anh Tư leaning on his spear, looking across at the far sentry with a quiet kind face; only Anh Tư speaks",
+      end="Anh Tư leaning on his spear"),
+    C("NB", "cai", 0.4, 9.2, "Tư! / Gác chứ không phải / soi gương! / Ngáp thì / ngáp vào trong lũy! / Mở to mắt ra!",
+      "the squad leader appears behind the sentry post and snaps the order toward Anh Tư out of frame; Anh Tư is out of frame",
+      chuyen="fadeblack:0.4", end="the squad leader glaring"),
+], ["Tập nhỏ đăng 12h ngày 5, trước tập chính \"Đêm quân Tống vượt sông\". Lính Tống dựng thông cảm, không bêu riếu; Anh Tư không nói chuyện với lính Tống."],
+   ["**Dựng lại:** những ngày giằng co hai bờ (sử chép hai bên cầm cự nhiều tuần).", "**Hư cấu:** toàn bộ tình huống."],
+   dang("Lính gác hai bờ", "Có những ngày hai bên không đánh, lính gác hai bờ Như Nguyệt chỉ đứng nhìn nhau 👀 Bên kia ngáp, bên này ngáp; bên kia gãi đầu, bên này gãi đầu… như soi gương.",
+        "Bạn nghĩ lính hai bên lúc ấy có nhớ nhà không?", "Tối nay 19h: tập 5 \"Đêm quân Tống vượt sông\" 🌙",
+        ["(Về chuyện thật hay không) \"Tình huống ngáp cùng lúc là tưởng tượng; việc hai bên giằng co nhiều tuần trên hai bờ là sử chép.\""],
+        "lính gác, hai bờ như nguyệt, giằng co", icon="👀", nguon="tình huống tưởng tượng dựa trên sử chép", alt=["Ngáp cùng lúc / như soi gương"]),
+   nho=True)
+
+EPS["n6"] = ep("n6", "6", "nhat-da", "Nhặt đá giặc ném", "early 1077, the Như Nguyệt front under bombardment",
+               "POV: Giặc ném đá sang / bạn nhặt về / xây chuồng lợn", "Tối nay 19h / Nam quốc sơn hà →", [
+    C("TB", "narr", 0.8, 9.2, "Máy bắn đá của quân Tống / ngày nào cũng ném sang / bờ nam / từng tảng đá to / bằng cái cối giã gạo.",
+      "the trebuchets on the north bank swing and hurl stones across the river in a slow arc",
+      label="Như Nguyệt · đầu năm 1077", end="a stone arcing across the river"),
+    C("NB", "tu", 0.4, 9.2, "Đá rơi xong / em đi nhặt. / Đá giặc gửi sang / đem về xây chuồng lợn… / đá tốt lắm.",
+      "Anh Tư walks behind the rampart with a basket, picking up the thrown stones one by one with satisfaction, showing one to the camera; only Anh Tư speaks",
+      end="Anh Tư showing a stone to the camera"),
+    C("NB", "cai", 0.4, 9.2, "Chuồng lợn để sau! / Nhặt đá / về đắp lũy! / Giặc gửi đá sang, / mình lấy đá ấy / chặn chính nó.",
+      "the squad leader grabs the basket from Anh Tư out of frame and points at a gap in the rampart; Anh Tư is out of frame",
+      end="the squad leader pointing at the gap"),
+    C("NB", "tu", 0.4, 9.2, "Thế là / lũy nhà mình / cao thêm một gang. / Cảm ơn / quân Tống / đã gửi vật liệu.",
+      "Anh Tư and Mít stack the stones into the gap of the rampart, then Anh Tư pats the new stones and bows slightly toward the far bank with a mild smile; only Anh Tư speaks",
+      chuyen="fadeblack:0.4", end="Anh Tư patting the new stones"),
+], ["Tập nhỏ đăng 12h ngày 6, trước tập chính \"Nam quốc sơn hà\"."],
+   ["**Sử chép (A):** quân Tống dùng máy bắn đá ở Như Nguyệt.", "**Hư cấu:** nhặt đá đắp lũy, lời thoại."],
+   dang("Nhặt đá giặc ném", "Máy bắn đá quân Tống ngày nào cũng ném sang những tảng đá to bằng cái cối 🪨 Anh Tư định nhặt về xây chuồng lợn, cai đội bắt đem đắp lũy: lấy đá giặc chặn chính nó.",
+        "Nếu được nhặt đá giặc ném sang, bạn sẽ đem về làm gì?", "Tối nay 19h: tập 6 \"Nam quốc sơn hà\" 📜",
+        ["(Về máy bắn đá) \"Sử chép quân Tống dùng máy bắn đá ở Như Nguyệt; việc nhặt đá đắp lũy là tưởng tượng cho vui.\""],
+        "máy bắn đá, quân tống, như nguyệt", icon="🪨", alt=["Cảm ơn quân Tống / đã gửi vật liệu"]),
+   nho=True)
+
+EPS["n7"] = ep("n7", "7", "bai-tho-ai-viet", "Bài thơ ai viết?", "a short source-check episode",
+               "Nam quốc sơn hà / có phải / Lý Thường Kiệt viết?", "Tối nay 19h / Đêm vượt sông tập kích →", [
+    C("NB", "tu", 0.4, 9.2, "Nhiều bác hỏi: / Nam quốc sơn hà / có phải Lý Thường Kiệt / viết không? / Em trả lời thật nhé.",
+      "medium shot of Anh Tư sitting on the rampart like a host answering viewers, holding up one finger; only Anh Tư speaks",
+      label="Anh Tư trả lời bình luận", end="Anh Tư holding up one finger"),
+    C("DT", "narr", 0.8, 9.2, "Các sách cũ / chép chuyện bài thơ / vang lên từ đền thờ / thần sông, / không ghi tên người viết.",
+      "slow push-in on the temple at night, incense smoke drifting out of the doors; nobody's lips move",
+      end="the temple doors with incense smoke"),
+    C("DT", "narr", 0.8, 9.2, "Có sách / gắn bài thơ / với thời Lê Hoàn / đánh Tống, / có sách gắn với / trận Như Nguyệt.",
+      "slow sideways move along the kneeling soldiers outside the temple, candlelight on their faces; nobody's lips move",
+      end="kneeling soldiers in candlelight"),
+    C("NB", "tu", 0.4, 9.2, "Nên em chỉ dám nói: / tương truyền / gắn với Lý Thường Kiệt. / Sử chưa chắc / thì em không nói chắc.",
+      "medium shot of Anh Tư back on the rampart, speaking to the camera seriously and honestly, then a small nod; only Anh Tư speaks",
+      chuyen="fadeblack:0.4", end="Anh Tư nodding"),
+], ["Tập nhỏ đăng 12h ngày 7: tập \"soát nguồn\" để giữ uy tín kênh (bài học vụ người xem bắt lỗi nguồn video Quang Trung)."],
+   ["**Sử chép:** các sách cũ (*Việt điện u linh*, *Lĩnh Nam chích quái*…) chép chuyện bài thơ thần, không ghi tác giả; có bản gắn với Lê Hoàn chống Tống năm 981, có bản gắn với Như Nguyệt. Giới sử học còn bàn về tác giả."],
+   dang("Bài thơ ai viết?", "Nam quốc sơn hà có phải Lý Thường Kiệt viết không? 🤔 Các sách cũ chép chuyện bài thơ vang lên từ đền thờ thần sông, không ghi tên người viết; có sách gắn với thời Lê Hoàn, có sách gắn với Như Nguyệt.",
+        "Bạn được học bài thơ này là của ai?", "Tối nay 19h: tập 7 \"Đêm vượt sông tập kích\" 🔥",
+        ["(Về tác giả) \"Sách cũ không ghi tên tác giả; gắn với Lý Thường Kiệt là theo truyền tụng và cách dạy phổ biến; có bản gắn với Lê Hoàn năm 981.\""],
+        "nam quốc sơn hà tác giả, bài thơ thần, lê hoàn, lý thường kiệt", icon="🤔",
+        nguon="Việt điện u linh, Lĩnh Nam chích quái", alt=["Sử chưa chắc / thì em không nói chắc"]),
+   nho=True)
+
+EPS["n8"] = ep("n8", "8", "thai-uy-60-tuoi", "Thái úy gần sáu mươi tuổi", "1077 and after, about Lý Thường Kiệt",
+               "Gần sáu mươi tuổi / vẫn vượt sông / đánh đêm", "Tối nay 19h / tập cuối: Giảng hòa →", [
+    C("NB", "tu", 0.4, 9.2, "Các bác biết không, / hồi trận Như Nguyệt, / Thái úy Lý Thường Kiệt / đã gần sáu mươi tuổi rồi.",
+      "medium shot of Anh Tư on the rampart, leaning toward the camera as if sharing a secret; only Anh Tư speaks",
+      label="Anh Tư kể chuyện", end="Anh Tư leaning toward the camera"),
+    C("NS", "narr", 0.8, 9.2, "Ông sống / đến năm 1105, / thọ hơn tám mươi tuổi, / làm tướng / qua ba đời vua.",
+      "slow wide shot: the general far away on a hill above the river at sunrise, seen ONLY from behind, his cloak moving in the wind",
+      end="the general from behind on the hill"),
+    C("NB", "tu", 0.4, 9.2, "Gần sáu mươi tuổi / còn vượt sông đánh đêm. / Tao mới hai mươi mấy / leo cái thang / đã run.",
+      "medium shot of Anh Tư whispering to Mít, then mimicking his own shaking hands on a ladder, embarrassed mild smile; only Anh Tư speaks",
+      end="Anh Tư mimicking shaking hands"),
+    C("NB", "tu", 0.4, 9.2, "Hết loạt Như Nguyệt rồi. / Các bác muốn / Anh Tư đi tiếp / trận nào nữa, / bình luận nhé!",
+      "medium shot of Anh Tư on the rampart at sunset with Mít, looking at the camera, warm faint smile, raising his hand in a small goodbye; only Anh Tư speaks",
+      chuyen="fadeblack:0.5", end="Anh Tư raising his hand in goodbye"),
+], ["Tập nhỏ đăng 12h ngày 8, trước tập cuối \"Giảng hòa\"; kêu gọi bình luận chọn loạt tiếp theo."],
+   ["**✱ Sử chép (A/B):** Lý Thường Kiệt mất năm 1105, thọ hơn tám mươi (năm sinh thường ghi 1019, có tài liệu khác); làm quan qua ba đời vua Lý Thái Tông, Lý Thánh Tông, Lý Nhân Tông."],
+   dang("Thái úy gần sáu mươi tuổi", "Trận Như Nguyệt, Lý Thường Kiệt đã gần sáu mươi tuổi, vẫn đích thân vượt sông đánh đêm 💪 Ông sống đến năm 1105, thọ hơn tám mươi, làm tướng qua ba đời vua.",
+        "Bạn muốn Anh Tư đi tiếp trận nào? Bình luận nhé!", "Tối nay 19h: tập cuối \"Giảng hòa\" 🤝",
+        ["(Về tuổi) \"Năm sinh của Lý Thường Kiệt thường ghi là 1019 (có tài liệu khác), mất năm 1105.\""],
+        "lý thường kiệt bao nhiêu tuổi, tiểu sử lý thường kiệt", icon="💪", alt=["Hai mươi mấy tuổi / leo thang đã run"]),
+   nho=True)
+
+
+if __name__ == "__main__":
+    for k in (sys.argv[1:] or list(EPS)):
+        build(EPS[k])

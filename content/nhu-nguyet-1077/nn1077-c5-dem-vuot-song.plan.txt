@@ -1,0 +1,30 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-c5-dem-vuot-song.plan.txt nn1077-c5-dem-vuot-song.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Đá to bằng cái nồi / bay qua sông / suốt ngày đêm
+end: Follow để xem / Nam quốc sơn hà →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-c5-dem-vuot-song-1.mp4 | Như Nguyệt · đầu năm 1077
+clip: nn1077-c5-dem-vuot-song-2.mp4 | 
+clip: nn1077-c5-dem-vuot-song-3.mp4 |  | chuyen=fadeblack:0.4
+clip: nn1077-c5-dem-vuot-song-4.mp4 | 
+clip: nn1077-c5-dem-vuot-song-5.mp4 | 
+clip: nn1077-c5-dem-vuot-song-6.mp4 | 
+clip: nn1077-c5-dem-vuot-song-7.mp4 | 
+clip: nn1077-c5-dem-vuot-song-8.mp4 |  | chuyen=fade:0.5
+clip: nn1077-c5-dem-vuot-song-9.mp4 | 
+clip: nn1077-c5-dem-vuot-song-10.mp4 | 
+clip: nn1077-c5-dem-vuot-song-11.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Quân Tống / dựng máy bắn đá / bờ bắc, / ném đá / sang lũy bên này / suốt ngày đêm.
+sub: 2 | 0.4-9.2 | Đá to bằng cái nồi / bay qua sông. / Em nấp sau lũy / mà nghe / như trời đang ném / cả cái bếp.
+sub: 3 | 0.8-9.2 | Rồi một đêm, / quân Tống / kết bè, bắc cầu, / lặng lẽ / vượt sông Như Nguyệt, / đánh thẳng vào lũy.
+sub: 4 | 0.4-9.2 | Giặc lên bờ rồi! / Giữ hàng rào! / Khiên lên trước, / giáo theo sau! / Không ai được lùi!
+sub: 5 | 0.8-9.2 | Quân Tống / phá được mấy lớp rào, / tràn qua lũy. / Quân Lý / phải lùi lại / một đoạn.
+sub: 6 | 0.4-9.2 | Lùi! Lùi! / Không phải chạy, / là lùi có hàng lối. / Cai đội dặn: / lùi mà không vỡ / mới là lùi giỏi.
+sub: 7 | 0.8-9.2 | Lý Thường Kiệt / tung quân / đánh vào hai bên sườn. / Quân Tống / bị dồn / ra sát bờ sông.
+sub: 8 | 0.8-9.2 | Quân Tống / phải xuống bè / rút về bờ bắc / trước khi trời sáng. / Lũy / lại về tay quân Lý.
+sub: 9 | 0.4-9.2 | Sáng ra / lại cắm tre. / Đêm qua / giặc nhổ mười cây, / sáng nay / em cắm hai mươi.
+sub: 10 | 0.4-9.2 | Cắm thêm tre, / đắp lại lũy. / Nó qua được một lần / thì sẽ thử lần nữa. / Đêm nay / không ai được ngủ say.
+sub: 11 | 0.4-9.2 | Đánh đêm / chẳng thấy mặt ai. / Sáng ra chỉ thấy / tre gãy, khiên mẻ… / và chân em / vẫn còn đủ hai.

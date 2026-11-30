@@ -1,0 +1,8 @@
+Như Nguyệt 1077, tập 4: Phòng tuyến sông Như Nguyệt · 10 clip × 10 giây (Muse)
+
+1. Tạo ảnh khung đầu từng cảnh trước (anh-canh-*.txt), mỗi cảnh một lần, dùng chung cho các clip cùng cảnh.
+2. Mỗi clip: dán nội dung clip-NN.txt vào Muse, đính kèm ảnh khung đầu của cảnh đó + anh_tu_ref.png (clip có Anh Tư).
+3. Clip có cọc: đính kèm thêm ảnh cọc mẫu để cọc ra đúng độ to.
+4. Đặt tên file Muse đúng như kịch bản (nn1077-c4-phong-tuyen-nhu-nguyet-1.mp4 …), bỏ vào một thư mục Drive mới rồi gửi link để kiểm tra.
+
+Cảnh của từng clip: 1 N · 2 N · 3 N · 4 N · 5 N · 6 B · 7 N · 8 N · 9 N · 10 N

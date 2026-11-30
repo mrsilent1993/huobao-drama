@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-n4-nhu-nguyet-bay-gio.plan.txt nn1077-n4-nhu-nguyet-bay-gio.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Sông Như Nguyệt / bây giờ / ở đâu?
+end: Tối nay 19h / Phòng tuyến / sông Như Nguyệt →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-n4-nhu-nguyet-bay-gio-1.mp4 | Sông Như Nguyệt · sông Cầu
+clip: nn1077-n4-nhu-nguyet-bay-gio-2.mp4 | 
+clip: nn1077-n4-nhu-nguyet-bay-gio-3.mp4 | 
+clip: nn1077-n4-nhu-nguyet-bay-gio-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.8-9.2 | Sông Như Nguyệt / là một khúc sông Cầu, / nay thuộc đất Bắc Ninh. / Ngày ấy, đây là / cửa ngõ Thăng Long.
+sub: 2 | 0.4-9.2 | Từ đây / về Thăng Long / gần lắm. / Giặc qua được sông này / là chỉ còn / một ngày đường.
+sub: 3 | 0.8-9.2 | Vì thế / Lý Thường Kiệt / chọn chặn ở đây: / giặc muốn về kinh / thì buộc phải / vượt qua khúc sông này.
+sub: 4 | 0.4-9.2 | Lần sau / các bác qua sông Cầu / thì vẫy tay / chào mấy cái lũy cũ / giùm em nhé.

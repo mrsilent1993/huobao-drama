@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-n2-dan-bo-cao.plan.txt nn1077-n2-dan-bo-cao.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Bạn được giao / dán bố cáo / mà không biết chữ
+end: Tối nay 19h / Khâm Châu, Liêm Châu →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-n2-dan-bo-cao-1.mp4 | Đường sang Ung Châu · năm 1076
+clip: nn1077-n2-dan-bo-cao-2.mp4 | 
+clip: nn1077-n2-dan-bo-cao-3.mp4 | 
+clip: nn1077-n2-dan-bo-cao-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Dán cái này / dọc đường đi. / Dân Tống / đọc được / thì họ biết / mình sang làm gì.
+sub: 2 | 0.4-9.2 | Em dán mà / không đọc được chữ nào. / Lỡ dán ngược / thì dân người ta / đọc kiểu gì?
+sub: 3 | 0.8-9.2 | Đó là / Phạt Tống lộ bố văn. / Lý Thường Kiệt / sai yết dọc đường, / nói rõ lý do / đem quân sang.
+sub: 4 | 0.4-9.2 | Đánh trận / mà còn viết / thư giải thích / cho dân bên kia. / Ông cha mình / lịch sự thật.

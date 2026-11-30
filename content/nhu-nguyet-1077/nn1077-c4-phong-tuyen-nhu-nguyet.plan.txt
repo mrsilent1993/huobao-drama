@@ -1,0 +1,28 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-c4-phong-tuyen-nhu-nguyet.plan.txt nn1077-c4-phong-tuyen-nhu-nguyet.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Bạn được giao / chặt tre / cho cả một phòng tuyến
+end: Follow để xem / Đêm quân Tống vượt sông →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-c4-phong-tuyen-nhu-nguyet-1.mp4 | Sông Như Nguyệt · năm 1076
+clip: nn1077-c4-phong-tuyen-nhu-nguyet-2.mp4 | 
+clip: nn1077-c4-phong-tuyen-nhu-nguyet-3.mp4 |  | chuyen=fade:0.5
+clip: nn1077-c4-phong-tuyen-nhu-nguyet-4.mp4 | 
+clip: nn1077-c4-phong-tuyen-nhu-nguyet-5.mp4 | 
+clip: nn1077-c4-phong-tuyen-nhu-nguyet-6.mp4 |  | chuyen=fade:0.5
+clip: nn1077-c4-phong-tuyen-nhu-nguyet-7.mp4 |  | chuyen=fade:0.5
+clip: nn1077-c4-phong-tuyen-nhu-nguyet-8.mp4 | 
+clip: nn1077-c4-phong-tuyen-nhu-nguyet-9.mp4 | 
+clip: nn1077-c4-phong-tuyen-nhu-nguyet-10.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Về nước, Lý Thường Kiệt / chọn sông Như Nguyệt / làm phòng tuyến, / chặn đường quân Tống / xuống Thăng Long.
+sub: 2 | 0.4-9.2 | Sông Như Nguyệt / bây giờ gọi là sông Cầu. / Người ta / hát quan họ ở đây… / còn em / đắp lũy ở đây.
+sub: 3 | 0.8-9.2 | Dọc bờ nam, / quân dân / đắp lũy đất cao, / cắm nhiều lớp rào tre, / chặn mọi bến đò.
+sub: 4 | 0.4-9.2 | Tư, Mít! / Cắm dày vào! / Thưa một gang / là giặc lách qua được. / Tre đâu, / chặt thêm tre!
+sub: 5 | 0.4-9.2 | Em chặt tre / cả buổi sáng, / tay phồng như bánh bao. / Tre làng em / chắc trọc hết rồi.
+sub: 6 | 0.8-9.2 | Ngoài biển, / Lý Kế Nguyên / chặn thủy quân Tống, / để quân bộ của giặc / không có thuyền / vượt sông.
+sub: 7 | 0.8-9.2 | Cuối năm 1076, / Quách Quỳ, Triệu Tiết / dẫn quân Tống / kéo đến bờ bắc.
+sub: 8 | 0.4-9.2 | Bên kia / trại giặc san sát / như cái chợ. / Bên này / tụi em nấp sau lũy / như nấp sau quầy hàng.
+sub: 9 | 0.4-9.2 | Không ai / được bơi sang / khiêu khích! / Giữ lũy. / Giặc muốn qua sông / thì để nó tự tìm thuyền.
+sub: 10 | 1.4-9.3 | Hai bên / nhìn nhau qua sông. / Ai sang trước / người ấy thiệt. / Thế là / cả hai cùng… chờ.

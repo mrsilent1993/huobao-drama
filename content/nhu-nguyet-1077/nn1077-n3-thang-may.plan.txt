@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-n3-thang-may.plan.txt nn1077-n3-thang-may.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Bạn sợ độ cao / mà được giao / trèo thang mây đầu tiên
+end: Tối nay 19h / 42 ngày vây Ung Châu →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-n3-thang-may-1.mp4 | Ung Châu · năm 1076
+clip: nn1077-n3-thang-may-2.mp4 | 
+clip: nn1077-n3-thang-may-3.mp4 | 
+clip: nn1077-n3-thang-may-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Cái này / gọi là thang mây. / Cao gần bằng tường thành. / Em được giao / trèo lên đầu tiên.
+sub: 2 | 0.8-9.2 | Thang mây / là thang lớn / đặt trên bánh xe, / đẩy sát tường thành / cho quân leo lên.
+sub: 3 | 0.4-9.2 | Lên được nửa đường… / nhìn xuống / thấy Mít / nhỏ như con kiến. / Mít ơi, / giữ chặt chân thang!
+sub: 4 | 0.4-9.2 | Tư! / Leo nhanh lên! / Phía sau còn cả đội! / Leo chậm / thì người ta / leo lên đầu mày đấy!

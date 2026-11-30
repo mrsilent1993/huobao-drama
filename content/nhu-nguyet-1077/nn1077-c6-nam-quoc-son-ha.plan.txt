@@ -1,0 +1,28 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-c6-nam-quoc-son-ha.plan.txt nn1077-c6-nam-quoc-son-ha.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Bài thơ / vang lên giữa đêm / bên sông Như Nguyệt
+end: Follow để xem / Đêm vượt sông tập kích →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-c6-nam-quoc-son-ha-1.mp4 | Như Nguyệt · đầu năm 1077 · theo truyền tụng
+clip: nn1077-c6-nam-quoc-son-ha-2.mp4 |  | chuyen=fade:0.5
+clip: nn1077-c6-nam-quoc-son-ha-3.mp4 | 
+clip: nn1077-c6-nam-quoc-son-ha-4.mp4 | 
+clip: nn1077-c6-nam-quoc-son-ha-5.mp4 | 
+clip: nn1077-c6-nam-quoc-son-ha-6.mp4 | 
+clip: nn1077-c6-nam-quoc-son-ha-7.mp4 |  | chuyen=fade:0.5
+clip: nn1077-c6-nam-quoc-son-ha-8.mp4 | 
+clip: nn1077-c6-nam-quoc-son-ha-9.mp4 | 
+clip: nn1077-c6-nam-quoc-son-ha-10.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.4-9.2 | Đêm nay / quân mình đang mỏi. / Người ta đồn / trong đền bên sông / có tiếng đọc thơ. / Em đi xem.
+sub: 2 | 0.8-9.2 | Tương truyền, / giữa lúc giằng co, / trong đền thờ / Trương Hống, Trương Hát / bên sông / vang lên bài thơ.
+sub: 3 | 1.5-8.5 | Nam quốc sơn hà / Nam đế cư. / Tiệt nhiên định phận / tại thiên thư.
+sub: 4 | 1.5-8.5 | Như hà nghịch lỗ / lai xâm phạm? / Nhữ đẳng hành khan / thủ bại hư.
+sub: 5 | 0.8-9.2 | Nghĩa là: / sông núi nước Nam / vua Nam ở, / sách trời đã định. / Giặc nào xâm phạm / sẽ chuốc lấy bại vong.
+sub: 6 | 0.4-9.2 | Tao không biết chữ Hán… / nhưng nghe đến đâu / nổi da gà đến đó. / Mày nhìn tay tao này.
+sub: 7 | 0.8-9.2 | Tương truyền / nghe bài thơ, / quân Lý / ai cũng phấn chấn. / Quân Tống / thì thêm lo sợ.
+sub: 8 | 0.8-9.2 | Bài thơ / được gọi là / bản tuyên ngôn độc lập / đầu tiên. / Còn ai là tác giả, / sử học vẫn đang bàn.
+sub: 9 | 0.4-9.2 | Thơ thì để đền đọc. / Còn mình / giữ lũy cho chắc. / Thơ hay đến mấy / mà lũy vỡ / thì cũng thành thơ buồn.
+sub: 10 | 0.4-9.2 | Từ hôm ấy, / mỗi lần cắm tre / em lại lẩm nhẩm: / Nam quốc sơn hà… / rồi quên mất câu sau.

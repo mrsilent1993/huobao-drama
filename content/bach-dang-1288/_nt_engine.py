@@ -44,7 +44,7 @@ def video_prompt(ep, c):
         (COMBAT if c.get("combat") else ""),
         (GIA_TUONG if c.get("nhan") else ""),
         (f"THE ONE SPECTACLE of this clip, cause and effect in order: {c['spec']}." if c.get("spec") else ""),
-        " ".join(ep.get("ent", {})[k] for k in c.get("ent", [])), sc["lock"], face, BASE_T.format(era=ep["era"]),
+        " ".join(ep.get("ent", {})[k] for k in c.get("ent", [])), sc["lock"], face, ep.get("base_t", BASE_T).format(era=ep["era"]),
         AUDIO.format(amb=sc["amb"]), TECH if c.get("spec") else "",
         (f"Final frame: {c['end']}, stable and clean." if c.get("end") else ""), SO_RULE] if x)
 
@@ -52,6 +52,7 @@ def video_prompt(ep, c):
 def dang_bai(ep):
     d = ep["dang"]
     loai, tag = ep.get("loai", "ngoại truyện"), ep.get("tag", "#ngoaitruyen")
+    L, LT = ep.get("loat", "Bạch Đằng 1288"), ep.get("loat_tag", "#bachdang1288")
     tra_loi = "\n".join(f"{i}. {x}" for i, x in enumerate(d["tra_loi"], 1))
     alt = "\n".join(d["hook_alt"])
     return f"""## Đăng TikTok
@@ -68,13 +69,13 @@ Hook dự phòng:
 
 **Tiêu đề:**
 ```
-{d['tieu_de']} | Bạch Đằng 1288 {loai}
+{d['tieu_de']} | {L} {loai}
 ```
 
 **Mô tả và hashtag:**
 ```
-{d['mo_ta']} Đây là {loai} của loạt Bạch Đằng 1288. {d['hoi']} 👇
-#povlichsu #POV #lichsuvietnam #xuhuong #fyp #bachdang1288 {tag} #anhtu {d['tag_tt']}
+{d['mo_ta']} Đây là {loai} của loạt {L}. {d['hoi']} 👇
+#povlichsu #POV #lichsuvietnam #xuhuong #fyp {LT} {tag} #anhtu {d['tag_tt']}
 ```
 
 **Bình luận ghim:**
@@ -91,16 +92,16 @@ Khi đăng: bật nhãn "Nội dung do AI tạo".
 
 **Tiêu đề:**
 ```
-{d['tieu_de']} | Bạch Đằng 1288 {loai} #Shorts
+{d['tieu_de']} | {L} {loai} #Shorts
 ```
 
 **Mô tả:**
 ```
-{d['mo_ta']} {loai.capitalize()} của loạt Bạch Đằng 1288.
+{d['mo_ta']} {loai.capitalize()} của loạt {L}.
 
 Video do AI tạo, dựa trên sử liệu ({d['nguon']}); nhân vật Anh Tư và lời thoại là hư cấu.
 
-#Shorts #povlichsu #lichsuvietnam #bachdang1288 #anhtu {d['tag_tt']}
+#Shorts #povlichsu #lichsuvietnam {LT} #anhtu {d['tag_tt']}
 ```
 
 **Thẻ:**
@@ -114,13 +115,13 @@ Mục **"Sử dụng AI"** (AI use) trong phần Thuộc tính chọn **Có**.
 
 **Caption:**
 ```
-Cả nhà ơi, {ep.get('gio', '12h trưa')} nay có {loai} Bạch Đằng 1288: {d['tieu_de'].lower()} {d['icon']}
+Cả nhà ơi, {ep.get('gio', '12h trưa')} nay có {loai} {L}: {d['tieu_de'].lower()} {d['icon']}
 
 {d['fb']}
 
 {d['hoi']} 👇
 
-#BachDang1288 {ep.get('tag_fb', '#NgoaiTruyen')} #POVMotNgayODaiViet #LichSuVietNam
+{ep.get('loat_fb', '#BachDang1288')} {ep.get('tag_fb', '#NgoaiTruyen')} #POVMotNgayODaiViet #LichSuVietNam
 ```
 
 Đăng dạng **Reel**, cùng một bản với TikTok và YouTube. Bật "Thông tin về AI"."""
@@ -128,6 +129,7 @@ Cả nhà ơi, {ep.get('gio', '12h trưa')} nay có {loai} Bạch Đằng 1288: 
 
 def build(ep):
     base, clips, scenes = ep["base"], ep["clips"], ep["scenes"]
+    out_dir = ep.get("dir", HERE)
     md_name = base + ".md"
     plan = [f"# Dựng: python3 ../tools/tiktok.py {base}.plan.txt {base}.mp4  (một bản dùng chung TikTok, YouTube, Facebook)",
             f"hook: {ep['hook']}", f"end: {ep.get('end', 'Follow để xem thêm / ngoại truyện Bạch Đằng →')}",
@@ -137,8 +139,9 @@ def build(ep):
     total = n * 10 - sum(float(c["chuyen"].split(":")[1]) if c.get("chuyen") else 0.3 for c in clips[1:])
     speakers = sorted({c["who"] for c in clips}, key=list(NAME).index)
     loai = ep.get("loai", "ngoại truyện")
-    md = [f"# Bạch Đằng 1288, {loai} {ep['so']}: {ep['title']}", "",
-          f"**Loạt:** Bạch Đằng 1288, {loai} {ep['so']}{ep.get('tong', '/10')} · **{n} clip, khoảng {int(total // 60)} phút "
+    L = ep.get("loat", "Bạch Đằng 1288")
+    md = [f"# {L}, {loai} {ep['so']}: {ep['title']}", "",
+          f"**Loạt:** {L}, {loai} {ep['so']}{ep.get('tong', '/10')} · **{n} clip, khoảng {int(total // 60)} phút "
           f"{int(total % 60)} giây**, một bản dùng chung TikTok, YouTube, Facebook · **{ep['dat_xem']}**", "",
           f"**File Muse đặt tên:** `{base}-1..{n}.mp4` · **Người nói:** " + ", ".join(NAME[s] for s in speakers)
           + ". Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc trầm. Mít (đồng đội trẻ) không bao giờ nói.", "",
@@ -166,11 +169,11 @@ def build(ep):
     plan += [""] + subs
     md += [dang_bai(ep), "", "## Chữ trên video (mình chèn ở hậu kỳ)", "", "```", "\n".join(plan).strip(), "```", ""]
     for name, lines in ((md_name, md), (base + ".plan.txt", plan)):
-        with open(os.path.join(HERE, name), "w", encoding="utf-8") as fh:
+        with open(os.path.join(out_dir, name), "w", encoding="utf-8") as fh:
             fh.write("\n".join(lines) + "\n")
     print(base, round(total, 1))
     sys.path.insert(0, os.path.join(HERE, "..", "tools"))
     import xuat_word
-    xuat_word.convert(os.path.join(HERE, md_name))
-    subprocess.run([sys.executable, os.path.join(HERE, "..", "tools", "xuat_txt.py"), md_name, base], cwd=HERE,
+    xuat_word.convert(os.path.join(out_dir, md_name))
+    subprocess.run([sys.executable, os.path.join(HERE, "..", "tools", "xuat_txt.py"), md_name, base], cwd=out_dir,
                    check=True, capture_output=True)
