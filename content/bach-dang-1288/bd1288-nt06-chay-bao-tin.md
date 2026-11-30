@@ -202,7 +202,7 @@ Video do AI tạo, dựa trên sử liệu (Đại Việt sử ký toàn thư; p
 tin thắng trận, bạch đằng 9/4/1288, làng quê, khói bếp, bạch đằng 1288, kháng chiến chống nguyên, nhà trần, lịch sử việt nam, pov lịch sử, anh tư, đại việt, shorts
 ```
 
-Mục "Nội dung bị thay đổi" chọn **Có**.
+Mục **"Sử dụng AI"** (AI use) trong phần Thuộc tính chọn **Có**.
 
 ## Đăng Facebook
 

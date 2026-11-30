@@ -32,10 +32,10 @@ Agent **Kiểm duyệt nội quy** dùng bảng này ở 2 cổng: duyệt kịc
 
 | # | Mục | Đạt khi |
 |---|---|---|
-| C1 | **Nội dung bị thay đổi hoặc tổng hợp** (Altered or synthetic content) | Chọn **Có** khi tải lên |
+| C1 | **Khai báo AI**: mục "Sử dụng AI" (AI use) trong Thuộc tính (trước gọi là "Nội dung bị thay đổi hoặc tổng hợp") | Chọn **Có** khi tải lên. Không khai báo nhiều lần có thể bị gỡ video hoặc đình chỉ YPP; YouTube cũng tự gắn nhãn khi phát hiện AI (soát 30/11/2026) |
 | C2 | **Dành cho trẻ em** | Chọn **"Không, nội dung này không dành cho trẻ em"**, vì có chủ đề chiến tranh và người xem chính là người lớn (86% dưới 35 tuổi, chủ yếu từ 18 tuổi trở lên) |
 | C3 | **Bạo lực trong bối cảnh giáo dục** | Mô tả nêu rõ bối cảnh lịch sử và giáo dục; không có hình ghê sợ, để tránh bị giới hạn độ tuổi |
-| C4 | **Nội dung hàng loạt, thiếu tính nguyên bản** (chính sách kiếm tiền YPP, siết từ 15/7/2025) | Mỗi video có kịch bản, nhân vật, câu chốt riêng; không đăng nhiều video gần giống nhau; không đăng lại clip cũ chỉ thay chữ. Đây là điều kiện để được và giữ quyền kiếm tiền |
+| C4 | **Nội dung không nguyên bản** (inauthentic content, chính sách kiếm tiền YPP, đổi tên 15/7/2025) | Mỗi video có kịch bản, nhân vật, câu chốt riêng; **cấu trúc các tập không giống một khuôn** (đổi số clip, cách mở, cách kết); có nguồn sử trong mô tả; không đăng nhiều video gần giống nhau; không đăng lại clip cũ chỉ thay chữ. YouTube xét **cả kênh**. Đây là điều kiện để được và giữ quyền kiếm tiền |
 | C5 | **Siêu dữ liệu** | Tiêu đề, mô tả, thẻ đúng nội dung; không nhồi thẻ không liên quan; thẻ dưới 500 ký tự |
 | C6 | **Định dạng Shorts** | Dọc, tối đa 3 phút; video dài hơn sẽ thành video thường |
 

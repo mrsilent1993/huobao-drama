@@ -195,7 +195,7 @@ Bảng kiểm đầy đủ theo nội quy TikTok, YouTube và luật Việt Nam:
 - **Quốc kỳ:** không để cờ hiện đại xuất hiện, nhất là trên thuyền giặc.
 - **Nhãn AI:**
   - TikTok bật "Nội dung do AI tạo".
-  - YouTube mục "Nội dung bị thay đổi" chọn **Có**.
+  - YouTube (từ 30/11/2026, theo trang chính thức): mục **"Sử dụng AI" (AI use) trong phần Thuộc tính** khi tải lên chọn **Có** (trước gọi là "Nội dung bị thay đổi"). Bắt buộc vì cảnh AI như thật có người thật trong sử; khai báo không làm giảm lượt xem hay quyền kiếm tiền, còn không khai báo nhiều lần có thể bị đình chỉ khỏi YPP. Chi tiết: `nghien-cuu/chinh-sach-youtube-2026.md`.
   - Video có nhãn "AI tái hiện" ở đầu.
 - **Kiểm duyệt của TikTok:** tự hại, máu me, trẻ em, thù ghét, nhãn AI, thông tin sai: kiểm từng tập trước khi đăng.
 
@@ -215,6 +215,10 @@ Bảng kiểm đầy đủ theo nội quy TikTok, YouTube và luật Việt Nam:
 - Mô tả: thêm dòng "video do AI tạo, nhân vật và lời thoại hư cấu". Bỏ `#fyp #xuhuong`.
 - **Thẻ:** viết có dấu, ngăn cách bằng dấu phẩy, không có dấu #.
 - Bình luận ghim: đổi "Follow" thành "Đăng ký".
+- **Chính sách YouTube (soát 30/11/2026, chi tiết `nghien-cuu/chinh-sach-youtube-2026.md`):**
+  - **Tránh "nội dung không nguyên bản"** (điều kiện kiếm tiền, xét cả kênh): không để các tập trông như làm từ một khuôn. Mỗi tập đổi cấu trúc (số clip 8–14, người mở đầu, kiểu kết; không phải tập nào cũng mở và kết bằng máy bay), có phần nguồn sử riêng trong mô tả; không đăng lại video cũ hay bản cắt của video đã đăng.
+  - **Ngưỡng kiếm tiền:** hiện nay 1.000 người đăng ký + 10 triệu lượt xem Shorts/90 ngày (hoặc 4.000 giờ xem video dài/12 tháng); **kênh mới từ 1/2/2027 phải 20 triệu lượt xem Shorts hoặc 8.000 giờ**. Kênh đã vào YPP trước ngày đó giữ nguyên. Mức thấp (Super Thanks, hội viên): 500 người đăng ký + 3 triệu lượt xem Shorts/90 ngày, không đổi.
+  - **Giữ kênh hoạt động:** ít nhất 5 Shorts mỗi 90 ngày.
 
 **Quy tắc chung:**
 - **Tiêu đề và hook KHÔNG lộ cú lật ở cuối.**
