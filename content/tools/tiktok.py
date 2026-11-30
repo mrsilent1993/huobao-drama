@@ -20,6 +20,7 @@ Phụ đề tự cắt và dời theo đoạn được giữ.
 Chuyển cảnh (mặc định "fade 0.4": hòa hình và hòa tiếng 0,4 giây giữa hai clip; "cat" = cắt thẳng):
     chuyen: fade 0.4                                   # mặc định cho mọi chỗ nối
     clip: bd-4.mp4 | Đêm hôm ấy | chuyen=fadeblack:0.8 # riêng chỗ nối VÀO clip này
+Nhãn giữ suốt clip (dạng "Nếu như"): clip: wi-3.mp4 | | nhan=GIẢ TƯỞNG  → nhãn hiện cả clip, hình chuyển màu lạnh
 Kiểu hay dùng: fade (hòa hình), fadeblack (tối dần rồi sáng, hợp khi nhảy thời gian),
 fadewhite (lóe trắng, hợp trailer), dissolve, smoothleft/smoothright (lướt ngang),
 zoomin, hblur, cat (cắt thẳng). Mỗi chỗ chuyển cảnh làm video ngắn đi đúng bằng thời lượng chuyển.
@@ -119,7 +120,7 @@ def parse(plan_path):
     base = os.path.dirname(os.path.abspath(plan_path))
     plan = {"hook": "", "end": "", "end_secs": 3.0, "max_secs": None, "trans": ("fade", 0.4),
             "tag": "AI tái hiện · lời thoại hư cấu",
-            "clips": [], "subs": []}
+            "clips": [], "subs": [], "badges": {}}
     with open(plan_path, encoding="utf-8") as fh:
         for n, raw in enumerate(fh, 1):
             line = raw.strip()
@@ -146,6 +147,9 @@ def parse(plan_path):
                     k, _, v = extra.partition("=")
                     if k.strip() == "chuyen":
                         trans = parse_trans(v.strip(), n)
+                        continue
+                    if k.strip() == "nhan":     # nhãn giữ suốt clip + màu lạnh (đoạn giả tưởng)
+                        plan["badges"][len(plan["clips"]) + 1] = v.strip()
                         continue
                     if k.strip() != "tiktok":
                         die(f"dòng {n}: không hiểu '{extra}'")
@@ -252,6 +256,10 @@ def render(plan, out, version):
         d = q(b - a)
         v = [f"trim=start={a}:end={a + d},setpts=PTS-STARTPTS,"
              f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,fps={FPS}"]
+        badge = plan["badges"].get(idx)
+        if badge:                       # đoạn giả tưởng: màu lạnh, nhạt; nhãn nằm suốt clip
+            v.append("eq=saturation=0.55:brightness=-0.03,colorbalance=bs=0.18:bm=0.08:bh=0.05")
+            v.append(drawtext(badge, 44, f"{SAFE_TOP + 150}", "1", box=True))
         if cap:
             v.append(drawtext(cap, 50, SAFE_TOP, "lt(t,3)", box=True))
         if i == 0 and plan["tag"]:

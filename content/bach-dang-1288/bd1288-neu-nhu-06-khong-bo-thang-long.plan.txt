@@ -1,0 +1,26 @@
+# Dựng: python3 ../tools/tiktok.py bd1288-neu-nhu-06-khong-bo-thang-long.plan.txt bd1288-neu-nhu-06-khong-bo-thang-long.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Nếu năm 1288 / nhà Trần không bỏ thành / mà đánh trực diện?
+end: Follow để xem / Nếu như tiếp theo →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: bd1288-neu-nhu-06-khong-bo-thang-long-1.mp4 | Nếu như… · Thăng Long 1288
+clip: bd1288-neu-nhu-06-khong-bo-thang-long-2.mp4 | 
+clip: bd1288-neu-nhu-06-khong-bo-thang-long-3.mp4 |  | chuyen=fadewhite:0.4
+clip: bd1288-neu-nhu-06-khong-bo-thang-long-4.mp4 |  | chuyen=fadewhite:0.4 | nhan=GIẢ TƯỞNG
+clip: bd1288-neu-nhu-06-khong-bo-thang-long-5.mp4 |  | nhan=GIẢ TƯỞNG
+clip: bd1288-neu-nhu-06-khong-bo-thang-long-6.mp4 |  | nhan=GIẢ TƯỞNG
+clip: bd1288-neu-nhu-06-khong-bo-thang-long-7.mp4 |  | chuyen=fade:0.5 | nhan=GIẢ TƯỞNG
+clip: bd1288-neu-nhu-06-khong-bo-thang-long-8.mp4 |  | chuyen=fadeblack:0.5
+clip: bd1288-neu-nhu-06-khong-bo-thang-long-9.mp4 | 
+
+sub: 1 | 0.4-9.2 | Hỏi thật các bác: / giặc sang mà / bỏ trống cả kinh đô, / có hèn không? / Thử chơi lại / kiểu khác xem.
+sub: 2 | 0.8-9.2 | Sự thật: / cả ba lần / quân Nguyên sang, / nhà Trần đều / bỏ trống Thăng Long, / mang hết lương thực đi.
+sub: 3 | 0.8-9.2 | Năm 1258, / vua Trần từng / đánh thẳng / ở Bình Lệ Nguyên, / bị thua, / phải rút.
+sub: 4 | 0.4-9.2 | Giờ thử giả tưởng: / năm 1288 / không bỏ thành, / dàn quân / đánh trực diện / ngoài đồng.
+sub: 5 | 0.8-9.2 | Đồng bằng trống trải / là sở trường / của kỵ binh Nguyên. / Kinh thành còn lương, / giặc chiếm được / là có ăn.
+sub: 6 | 0.4-9.2 | Giặc chiếm kinh thành / có gạo, có nhà. / Không đói / thì không vội rút… / không rút / thì bãi cọc bỏ không.
+sub: 7 | 0.4-9.2 | Thằng Tư! / Cọc đóng xong rồi / mà giặc không đến. / Mày ra / đứng đo nước / cho cọc đỡ buồn.
+sub: 8 | 0.8-9.2 | Nhưng sử chép: / bỏ trống kinh thành / để giặc đói, / đánh tiêu hao, / rồi chọn nơi đánh / là sông Bạch Đằng.
+sub: 9 | 0.4-9.2 | Bỏ thành / không phải là hèn. / Là chọn chỗ / mình mạnh nhất để đánh. / Các bác thấy / có đúng không?

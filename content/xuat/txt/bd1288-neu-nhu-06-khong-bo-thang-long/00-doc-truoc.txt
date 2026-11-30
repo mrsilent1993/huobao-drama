@@ -1,0 +1,8 @@
+Bạch Đằng 1288, Nếu như 06: Nếu nhà Trần không bỏ trống Thăng Long? · 9 clip × 10 giây (Muse)
+
+1. Tạo ảnh khung đầu từng cảnh trước (anh-canh-*.txt), mỗi cảnh một lần, dùng chung cho các clip cùng cảnh.
+2. Mỗi clip: dán nội dung clip-NN.txt vào Muse, đính kèm ảnh khung đầu của cảnh đó + anh_tu_ref.png (clip có Anh Tư).
+3. Clip có cọc: đính kèm thêm ảnh cọc mẫu để cọc ra đúng độ to.
+4. Đặt tên file Muse đúng như kịch bản (bd1288-neu-nhu-06-khong-bo-thang-long-1.mp4 …), bỏ vào một thư mục Drive mới rồi gửi link để kiểm tra.
+
+Cảnh của từng clip: 1 T · 2 Q · 3 L · 4 G · 5 G · 6 G · 7 C · 8 E · 9 E
