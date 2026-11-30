@@ -6,10 +6,11 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
 - **Tập nhỏ** (`n1`–`n8`): 4 clip, khoảng 39 giây, đăng **12h**, dẫn vào tập chính tối cùng ngày.
 - Theo tiêu chuẩn chống "nội dung không nguyên bản" của YouTube: mỗi tập chính mở theo cách khác nhau (cai đội, cảnh lớn, Anh Tư, máy bắn đá, cảnh trại giặc…), số clip khác nhau; tập nhỏ có các dạng khác nhau (tình huống, giải thích khí cụ, địa lý hôm nay, trả lời bình luận về nguồn).
 
-## Lịch đăng 8 ngày
+## Lịch đăng: ngày 0 trailer, rồi 8 ngày
 
 | Ngày | 12h trưa (tập nhỏ) | 19h tối (tập chính) |
 |---|---|---|
+| 0 | (không đăng) | **tr · Trailer "Như Nguyệt 1077"** (68,9 giây), ghim lên đầu trang |
 | 1 | n1 · Học bơi trước khi ra biển | c1 · Ngồi yên đợi giặc? |
 | 2 | n2 · Dán bố cáo dọc đường | c2 · Khâm Châu, Liêm Châu |
 | 3 | n3 · Thang mây là gì? | c3 · 42 ngày vây Ung Châu |
