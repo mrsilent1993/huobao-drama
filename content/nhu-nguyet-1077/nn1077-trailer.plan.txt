@@ -1,22 +1,29 @@
 # Dựng: python3 ../tools/tiktok.py nn1077-trailer.plan.txt nn1077-trailer.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: Gần nghìn năm trước / trên một khúc sông Cầu…
+hook: Hai trăm năm / trước Bạch Đằng…
 end: NHƯ NGUYỆT 1077 / Follow để xem tập 1 →
-nhan: AI tái hiện · lời thoại hư cấu
-end_giay: 1.6
-chuyen: fade 0.3
+end_giay: 2.0
+nhan: AI tái hiện · dựa trên sử liệu
 
 clip: nn1077-trailer-1.mp4 | Năm 1075
-clip: nn1077-trailer-2.mp4 |  | chuyen=cat:0
-clip: nn1077-trailer-3.mp4 |  | chuyen=cat:0
-clip: nn1077-trailer-4.mp4 |  | chuyen=cat:0
-clip: nn1077-trailer-5.mp4 | Theo truyền tụng | chuyen=fadeblack:0.5
-clip: nn1077-trailer-6.mp4 |  | chuyen=cat:0
-clip: nn1077-trailer-7.mp4 |  | chuyen=fadeblack:0.6
+clip: nn1077-trailer-2.mp4 |  | chuyen=cat
+clip: nn1077-trailer-3.mp4 | Ung Châu | chuyen=cat
+clip: nn1077-trailer-4.mp4 | Sông Như Nguyệt | chuyen=cat
+clip: nn1077-trailer-5.mp4 |  | chuyen=cat
+clip: nn1077-trailer-6.mp4 |  | chuyen=cat
+clip: nn1077-trailer-7.mp4 | Theo truyền tụng | chuyen=cat
+clip: nn1077-trailer-8.mp4 |  | chuyen=fadeblack:0.6
 
-sub: 1 | 0.8-9.2 | Năm 1075, / nhà Tống / đang chuẩn bị / đánh xuống phương Nam.
-sub: 2 | 0.8-9.2 | Có một người / không ngồi chờ giặc đến. / Ông đem quân / vượt biển, vượt núi, / đánh sang trước.
-sub: 3 | 0.8-9.2 | Bốn mươi hai ngày / vây một tòa thành… / rồi rút về, / dựng một bức tường / dọc một dòng sông.
-sub: 4 | 0.8-9.2 | Rồi họ đến. / Đông như kiến, / với máy bắn đá, / bè, cầu, / và cả một mùa đông.
-sub: 5 | 1.5-8.5 | Nam quốc sơn hà / Nam đế cư. / Tiệt nhiên định phận / tại thiên thư.
-sub: 6 | 0.4-9.2 | Giặc lên bờ rồi! / Giữ hàng rào! / Khiên lên trước, / giáo theo sau! / Không ai được lùi!
-sub: 7 | 0.4-9.2 | Em chỉ chặt tre, / gánh đất, gác sông… / mà được nghe / bài thơ hay nhất đời. / Mai bảy giờ tối, / xem tập một nhé.
+sub: 1 | 1.0-4.8 | Năm 1075… / phương Bắc mài gươm.
+sub: 1 | 5.6-9.4 | Họ nhìn xuống / phương Nam.
+sub: 2 | 0.8-5.0 | Có một người… / không đợi giặc đến cửa.
+sub: 2 | 5.8-9.2 | Ông đi trước… / một bước.
+sub: 3 | 1.0-3.6 | Bốn mươi hai ngày…
+sub: 3 | 4.0-6.6 | một tòa thành đứng vững…
+sub: 3 | 7.2-8.6 | rồi đổ.
+sub: 4 | 1.2-3.8 | Rồi ông trở về…
+sub: 4 | 4.4-7.4 | và chọn một dòng sông.
+sub: 5 | 1.0-4.4 | Họ kéo đến… / như mây đen.
+sub: 5 | 5.4-7.0 | Bên kia sông.
+sub: 6 | 0.8-3.6 | Một đêm… / họ vượt sông.
+sub: 7 | 2.0-7.0 | Nam quốc sơn hà / Nam đế cư.
+sub: 8 | 1.6-7.6 | Em không biết chữ Hán… / mà câu đó, / em nghe là hiểu.

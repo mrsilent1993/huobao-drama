@@ -1,8 +1,8 @@
-Như Nguyệt 1077, trailer : Như Nguyệt 1077 · 7 clip × 10 giây (Muse)
+Trailer "Như Nguyệt 1077" (làm lại, bản điện ảnh) · 8 clip × 10 giây (Muse)
 
 1. Tạo ảnh khung đầu từng cảnh trước (anh-canh-*.txt), mỗi cảnh một lần, dùng chung cho các clip cùng cảnh.
 2. Mỗi clip: dán nội dung clip-NN.txt vào Muse, đính kèm ảnh khung đầu của cảnh đó + anh_tu_ref.png (clip có Anh Tư).
 3. Clip có cọc: đính kèm thêm ảnh cọc mẫu để cọc ra đúng độ to.
 4. Đặt tên file Muse đúng như kịch bản (nn1077-trailer-1.mp4 …), bỏ vào một thư mục Drive mới rồi gửi link để kiểm tra.
 
-Cảnh của từng clip: 1 N · 2 C · 3 U · 4 N · 5 D · 6 N · 7 N
+Cảnh của từng clip: 1 A · 2 B · 3 C · 4 D · 5 E · 6 F · 7 G · 8 H

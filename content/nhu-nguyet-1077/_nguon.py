@@ -756,49 +756,7 @@ EPS["n8"] = ep("n8", "8", "thai-uy-60-tuoi", "Thái úy gần sáu mươi tuổi
         "lý thường kiệt bao nhiêu tuổi, tiểu sử lý thường kiệt", icon="💪", alt=["Hai mươi mấy tuổi / leo thang đã run"]),
    nho=True)
 
-# ═════════════════════════ TRAILER ═════════════════════════
-EPS["tr"] = dict(COMMON, so="", tong="", loai="trailer", gio="19h tối", base="nn1077-trailer", title="Như Nguyệt 1077",
-                 era="1075 to 1077, the war between Đại Việt and the Song",
-                 hook="Gần nghìn năm trước / trên một khúc sông Cầu…", end="NHƯ NGUYỆT 1077 / Follow để xem tập 1 →",
-                 dat_xem="trailer · 7 clip · đăng 19h ngày 0 (trước ngày 1 của lịch đăng), ghim lên đầu trang",
-                 clips=[
-    C("NS", "narr", 0.8, 9.2, "Năm 1075, / nhà Tống / đang chuẩn bị / đánh xuống phương Nam.",
-      "grand dark aerial, see the spectacle below", label="Năm 1075",
-      spec="0-4s close on mountains of grain sacks in a vast Song granary, torches; 4-10s the drone rises over a huge Song border camp at dusk, thousands of soldiers drilling in rows, ships being built on a river, smoke from forges",
-      end="the vast Song camp at dusk"),
-    C("CD", "narr", 0.8, 9.2, "Có một người / không ngồi chờ giặc đến. / Ông đem quân / vượt biển, vượt núi, / đánh sang trước.",
-      "slow push-in from behind the general in the shaft of light, then a hard cut feel at the end; he is seen only from behind", chuyen="cat:0",
-      spec="the general, seen only from behind, stands alone in the great hall; he turns slowly toward the open doors, and through them the camera flies out over the sea where hundreds of war boats are already under sail",
-      end="the fleet under sail beyond the palace doors"),
-    C("UC", "narr", 0.8, 9.2, "Bốn mươi hai ngày / vây một tòa thành… / rồi rút về, / dựng một bức tường / dọc một dòng sông.",
-      "grand siege shot, see the spectacle below", chuyen="cat:0", combat=True,
-      spec="0-5s the tall brick walls of Ung Châu under a storm of arrows, a roof of rattan shields below, the earth ramp rising; 5-10s the camera whips up and away as the Lý army marches south and, in a dissolve, a long earth rampart with bamboo fences rises along a river",
-      end="the rampart rising along the river"),
-    C("NS", "narr", 0.8, 9.2, "Rồi họ đến. / Đông như kiến, / với máy bắn đá, / bè, cầu, / và cả một mùa đông.",
-      "grand aerial over the north bank, see the spectacle below", chuyen="cat:0",
-      spec="column after column of Song soldiers in iron armor pours onto the north bank under a grey winter sky; huge wooden trebuchets are raised one by one; the first stone is hurled across the river toward the rampart",
-      end="a stone flying across the river"),
-    C("DT", "than", 1.5, 8.5, "Nam quốc sơn hà / Nam đế cư. / Tiệt nhiên định phận / tại thiên thư.",
-      "very slow push-in through the incense smoke into the candlelit temple at night; the kneeling soldiers outside lift their heads; nobody on screen moves their lips",
-      label="Theo truyền tụng", chuyen="fadeblack:0.5", end="the candlelit temple doors"),
-    C("NB", "cai", 0.4, 9.2, "Giặc lên bờ rồi! / Giữ hàng rào! / Khiên lên trước, / giáo theo sau! / Không ai được lùi!",
-      "night, torchlight: the squad leader on the rampart raises his shield and shouts; behind him Song soldiers climb through the bamboo fences; realistic, heavy; Anh Tư is out of frame",
-      chuyen="cat:0", combat=True, end="the squad leader with his shield raised"),
-    C("NB", "tu", 0.4, 9.2, "Em chỉ chặt tre, / gánh đất, gác sông… / mà được nghe / bài thơ hay nhất đời. / Mai bảy giờ tối, / xem tập một nhé.",
-      "dawn after the battle: medium shot of Anh Tư sitting on the rampart, soot on his face, the river calm behind, speaking to the camera, a faint smile; only Anh Tư speaks",
-      chuyen="fadeblack:0.6", end="Anh Tư on the rampart at dawn"),
-                 ],
-                 mach=["**Trailer kiểu điện ảnh** như trailer Bạch Đằng 1288: cắt cảnh dứt khoát (cat), người dẫn kể, bài thơ vang lên ở giữa, kết bằng câu của Anh Tư hẹn tập 1.",
-                       "**Năm cảnh lớn:** kho lương và trại Tống (clip 1), từ điện triều bay ra biển (clip 2), Ung Châu dưới mưa tên rồi lũy mọc dọc sông (clip 3), quân Tống tràn bờ bắc, máy bắn đá (clip 4), đền đêm (clip 5).",
-                       "Đăng 19h ngày 0 rồi ghim lên đầu trang; trên YouTube để đầu danh sách phát \"Như Nguyệt 1077\"."],
-                 lich_su=["Tóm lược cả loạt; chi tiết nguồn từng việc xem `README.md`. Bài thơ gắn nhãn \"theo truyền tụng\" (mức C)."],
-                 dang=dang("Như Nguyệt 1077 · Trailer", "Năm 1075, nhà Tống chuẩn bị đánh xuống phương Nam. Có một người không ngồi chờ giặc đến… 8 tập chính 19h, 8 tập nhỏ 12h, bắt đầu từ ngày mai ⚔️",
-                           "Bạn đoán xem: người \"không ngồi chờ giặc đến\" là ai?", "Mai 12h tập nhỏ đầu tiên, 19h tập 1 \"Ngồi yên đợi giặc?\". Follow để không lỡ tập nào!",
-                           ["(Về loạt) \"Loạt Như Nguyệt 1077 kể cuộc kháng chiến chống Tống thời Lý 1075–1077 qua mắt Anh Tư; nguồn từng tập ghi trong mô tả.\""],
-                           "trailer như nguyệt 1077, sông như nguyệt, nam quốc sơn hà", icon="🎬",
-                           alt=["Có một người / không ngồi chờ giặc đến", "Gần nghìn năm trước / trên sông Cầu"]))
-
-EPS["tr"]["scenes"] = scenes_for(EPS["tr"]["clips"])
+# Trailer: xem _trailer.py (làm lại 30/11 theo kiểu trailer điện ảnh).
 
 if __name__ == "__main__":
     for k in (sys.argv[1:] or list(EPS)):
