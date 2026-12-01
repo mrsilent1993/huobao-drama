@@ -36,6 +36,14 @@ STYLE = ("Visual style, locked for every clip (bản 4): the cinematic reveal-tr
          "fire; shallow depth of field; rich film grain; warm-orange and teal grade; IMAX anamorphic look, 24mm wides, 50mm "
          "and 85mm closer shots, 100mm macro inserts. Handheld shot. Throughout, maintain an extremely subtle, breath-like "
          "camera float to enhance presence.")
+STYLE_DAY = ("Visual style for this DAYTIME clip (bản 5, 02/12): the daylight reveal-trailer look of a big-budget "
+             "historical strategy game, but photorealistic live-action: warm golden-beige dusty light, soft haze and heat "
+             "shimmer, low contrast, desaturated earth tones with dull red-brown accents; long telephoto lenses (200-400mm) "
+             "that compress massed formations into a wall of men; very shallow depth of field, the background a soft blur "
+             "of ranks; slow lateral tracking and slow push-ins; rich film grain, IMAX anamorphic look. Handheld shot. "
+             "Throughout, maintain an extremely subtle, breath-like camera float to enhance presence.")
+DAY = {"B", "D", "E", "H"}  # cảnh ngày theo kiểu trailer ban ngày; còn lại giữ kiểu đêm ánh đuốc (bản 4)
+
 SLOW = ("SLOW MOTION: the whole clip is shot at a high frame rate and played about four times slower: embers drift, "
         "smoke curls, sparks and water drops hang in the air, cloth and hair move heavily; the narration stays at normal "
         "speed over the slow images.")
@@ -120,20 +128,26 @@ CLIPS = [
     dict(k="E", name="Như mây đen", label="", chuyen="cat", who=N, voice=NARR, multi=True,
          line=(1.0, 7.0, "Họ kéo đến… như mây đen. Bên kia sông."),
          subs=[(1.0, 4.4, "Họ kéo đến… / như mây đen."), (5.4, 7.0, "Bên kia sông.")],
-         img=("From behind bamboo stakes on an earth rampart, across a 100 m river a vast Song army in dull red-brown padded coats (a few dark iron lamellar vests) "
-              "pouring over a ridge under a grey winter sky, huge wooden traction trebuchets being raised, realistic, vertical 9:16."),
-         story=("The Song army arrives on the far bank and opens fire. Function: Pressure, escalating. Emotion: the cold "
-                "weight of numbers. Cause and effect: twenty men haul, the 12 m arm swings, a stone flies across the river."),
-         shots=[(0.0, 4.0, "Over-the-shoulder, 50mm, from behind the bamboo stakes in the foreground (bottom of frame): a Lý "
-                           "soldier's hand grips a stake, knuckles white; across the river at the top of the frame a vast "
-                           "Song army in dull red-brown padded coats pours over the ridge like a dark cloud."),
-                (4.0, 7.0, "Cut to. Medium, 35mm, on the far bank: twenty men haul on the ropes of a 12 m wooden "
-                           "trebuchet, rope fibres straining, backs arched, boots sliding in the mud."),
-                (7.0, 10.0, "Cut to. Wide, 24mm: the long arm swings up and releases; a stone the size of a cooking pot "
-                            "flies across the river straight toward the camera.")],
-         audio="marching like distant thunder, rope creak, ONE metallic clang as the trebuchet's iron latch releases (the "
-               "iron motif returns), the whoosh of the stone; drums and choir rise sharply",
-         final="the stone in mid-air coming toward the camera"),
+         img=("Golden dusty daylight on the north bank of a river, telephoto shot: in the foreground, in profile, an unnamed "
+              "Song commander in ornate dark iron lamellar armor with a long black cloak and a tall black Song official's hat, "
+              "a thin grey beard, standing still; beside him, lower in the frame, a young aide in a pale blue robe; behind "
+              "them, compressed by the long lens into a soft blur, endless ranks of Song soldiers in red-brown padded coats "
+              "and wide-brimmed hats filling the plain in dust haze, no flags, realistic, vertical 9:16."),
+         story=("The Song army arrives on the far bank. Function: Power then Pressure. Emotion: the cold weight of numbers. "
+                "Staging: an unnamed Song commander (not a real named general) stands in profile in the foreground, his aide "
+                "beside him; the endless army behind him."),
+         shots=[(0.0, 5.0, "Telephoto, 300mm, slow lateral track: in the foreground, in profile, the Song commander in ornate "
+                           "dark iron lamellar armor, long black cloak and tall black hat stands still, chin raised, eyes "
+                           "narrowed against the dust; the young aide in a pale blue robe glances up at him and lowers his head; "
+                           "behind them endless ranks of soldiers in red-brown padded coats fill the plain, a soft blur in the "
+                           "golden haze."),
+                (5.0, 7.5, "Cut to. Telephoto, 400mm, compressed: the front ranks march forward in step toward the river "
+                           "bank, dust rising from thousands of feet, wide-brimmed hats bobbing, crossbows on shoulders."),
+                (7.5, 10.0, "Cut to. Medium, 50mm: twenty men haul on the ropes of a 12 m wooden traction trebuchet, its long "
+                            "arm swings up and a stone the size of a cooking pot flies toward the river; cut on the release.")],
+         audio="marching like distant thunder, the creak of armor and leather, rope creak, the whoosh of the stone; drums and "
+               "choir rise sharply",
+         final="the stone in mid-air over the river, the endless army behind"),
     dict(k="F", name="Một đêm, họ vượt sông", label="", chuyen="cat", who=N, voice=NARR, multi=True,
          line=(0.8, 3.6, "Một đêm… họ vượt sông."), subs=[(0.8, 3.6, "Một đêm… / họ vượt sông.")],
          img=("Night on a river, bamboo rafts crowded with soldiers holding tall shields crossing toward an earth rampart "
@@ -204,7 +218,7 @@ def video_prompt(c):
          if c.get("face") else ""),
         f"Generate a 10-second {'multi-shot' if c['multi'] else 'single-shot'} historical war film trailer clip, "
         "photorealistic live-action, vertical 9:16, staircase editing: long, shorter, pause, impact.",
-        f"Story: {c['story']}", STYLE, GEO, f"Timeline: {timeline}",
+        f"Story: {c['story']}", STYLE_DAY if c["k"] in DAY else STYLE, GEO, f"Timeline: {timeline}",
         f"Audio, in order: {c['audio']}; no song, the music always stays under the voice.",
         f"Final frame: {c['final']}, stable and clean.", GUARD, SO_RULE] if x)
 
@@ -213,7 +227,12 @@ def main():
     plan = [f"# Dựng: python3 ../tools/tiktok.py {BASE}.plan.txt {BASE}.mp4  (một bản dùng chung TikTok, YouTube, Facebook)",
             f"hook: {HOOK}", f"end: {END}", "end_giay: 2.0", "nhan: AI tái hiện · dựa trên sử liệu", ""]
     subs = []
-    md = ["# Trailer \"Như Nguyệt 1077\" (bản 4: trailer điện ảnh kiểu game chiến thuật, quay chậm)", "",
+    md = ["# Trailer \"Như Nguyệt 1077\" (bản 5: trailer điện ảnh kiểu game chiến thuật, ngày và đêm, quay chậm)", "",
+          "**Bản 5 (02/12, theo ảnh thứ hai anh gửi):** thêm kiểu **trailer ban ngày**: nắng vàng nâu bụi mờ, ống kính tele ép "
+          "đội hình hàng vạn quân thành một bức tường, tiền cảnh rõ, hậu cảnh nhòe. Clip 2, 4, 5, 8 dùng kiểu ngày; clip 1, 3, 6, 7 "
+          "giữ kiểu đêm ánh đuốc. **Clip 5** dựng theo bố cục ảnh mẫu: một **tướng Tống không tên** (không phải tướng có thật) "
+          "đứng nghiêng ở tiền cảnh trong giáp vảy sắt và áo choàng đen, người hầu áo lam bên cạnh, phía sau là đội hình quân Tống "
+          "áo bông đỏ nâu ép dày trong bụi. Không cờ; Lý Thường Kiệt chỉ từ phía sau.", "",
           "**Bản 4 (01/12, theo ảnh anh gửi):** không khí trailer điện ảnh của game chiến thuật: ban đêm, rừng đuốc, khói và "
           "tàn lửa bay, ánh lửa cam đối ánh trăng xanh, bóng đen sâu, **quay chậm khoảng 4 lần** ở clip 1–7 (lời dẫn vẫn tốc độ "
           "thường); clip 8 Anh Tư tốc độ thường để khớp miệng. **Khung chủ đạo** (clip 7): Lý Thường Kiệt từ phía sau, đứng "
