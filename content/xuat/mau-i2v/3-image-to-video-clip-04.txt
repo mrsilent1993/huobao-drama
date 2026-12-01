@@ -1,0 +1,13 @@
+SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear Northern Vietnamese pronunciation, every syllable and tone clear, never English, never Chinese, never gibberish. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Ngày nào cũng gánh đất. Hôm qua gánh ba mươi bao, hôm nay tay em tự giơ lên như đang gánh." Voice: the same warm, slightly husky male voice of a man around 30, medium-low pitch, natural Hà Nội accent, relaxed pace, gentle dry humor. Nobody else speaks; the young soldier keeps his mouth closed.
+
+Image-to-video: the attached image is the first frame. Keep the place, the people, their faces, clothes and the light exactly as in the image; Anh Tư's face stays the face from anh_tu_ref.png. Animate only what is written below.
+
+Action, in order: 0-2s: Anh Tư bends his knees and sets the shoulder pole and the two earth sacks down on the ground; dust puffs up from the sacks. 2-4s: he straightens up, but his empty arms stay raised at shoulder height in the carrying position, fingers still curled around a pole that is no longer there. 4-9s: he notices, looks at his raised hands, flexes his fingers once, tilts his head, then looks at the camera and speaks with a faint dry smile; his arms stay up. Beside him the young soldier stops, stares at Anh Tư's raised arms and slowly shakes his head. Behind them soldiers keep passing sacks; dust drifts across.
+
+Camera: medium shot, 50mm, a slow push-in from waist to chest that starts at 4s when he notices his raised hands. Handheld shot. Throughout, maintain an extremely subtle, breath-like camera float to enhance presence.
+
+Sound: shovels scraping, a distant drum, the soft creak of the bamboo pole as it touches the ground; any music very low under the voice.
+
+Final frame: Anh Tư with his empty arms still raised, the young soldier shaking his head beside him, stable and clean.
+
+Rules: photorealistic live-action, same colours and light as the image; natural small reactions, no grinning, no winking; no text, no flags, no blood. Numbers in the dialogue are written in Vietnamese words: read them exactly as written.

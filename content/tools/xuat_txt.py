@@ -17,7 +17,7 @@ def main(md, name):
     for f in os.listdir(out):
         os.remove(os.path.join(out, f))
     canh = []
-    for m in re.finditer(r"## Clip (\d+) · cảnh (\w)", s):
+    for m in re.finditer(r"## Clip (\d+) · cảnh (\w+)", s):
         n = int(m.group(1))
         j = s.index("**Video (Muse)**", m.end())
         k = s.index("```", j) + 3
@@ -25,7 +25,7 @@ def main(md, name):
         open(f"{out}/clip-{n:02d}.txt", "w", encoding="utf-8").write(s[k:e].strip() + "\n")
         canh.append(f"{n} {m.group(2)}")
     sec = s[s.index("## Ảnh khung đầu từng cảnh"):s.index("## Clip 1 ")]
-    for m in re.finditer(r"\*\*Cảnh (\w) · ([^*]+)\*\* \(clip ([^)]*)\)[^\n]*\n```\n(.*?)\n```", sec, re.S):
+    for m in re.finditer(r"\*\*Cảnh (\w+) · ([^*]+)\*\* \(clip ([^)]*)\)[^\n]*\n```\n(.*?)\n```", sec, re.S):
         open(f"{out}/anh-canh-{m.group(1)}.txt", "w", encoding="utf-8").write(
             f"# Cảnh {m.group(1)} · {m.group(2).strip()} · dùng cho clip {m.group(3)}\n{m.group(4).strip()}\n")
     title = s.splitlines()[0].lstrip("# ").strip()
