@@ -1,29 +1,28 @@
 # Dựng: python3 ../tools/tiktok.py nn1077-trailer.plan.txt nn1077-trailer.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: Hai trăm năm / trước Bạch Đằng…
+hook: Năm 1075 / nhà Tống tin rằng / Đại Việt chỉ có ba đường…
 end: NHƯ NGUYỆT 1077 / Follow để xem tập 1 →
 end_giay: 2.0
 nhan: AI tái hiện · dựa trên sử liệu
 
-clip: nn1077-trailer-1.mp4 | Năm 1075
+clip: nn1077-trailer-1.mp4 | Biện Kinh · năm 1075 · dựng lại
 clip: nn1077-trailer-2.mp4 |  | chuyen=cat
-clip: nn1077-trailer-3.mp4 | Ung Châu | chuyen=cat
-clip: nn1077-trailer-4.mp4 | Sông Như Nguyệt | chuyen=cat
-clip: nn1077-trailer-5.mp4 |  | chuyen=cat
-clip: nn1077-trailer-6.mp4 |  | chuyen=cat
-clip: nn1077-trailer-7.mp4 | Theo truyền tụng | chuyen=cat
-clip: nn1077-trailer-8.mp4 |  | chuyen=fadeblack:0.6
+clip: nn1077-trailer-3.mp4 |  | chuyen=cat
+clip: nn1077-trailer-4.mp4 | Khâm Châu · cuối năm 1075 | chuyen=cat
+clip: nn1077-trailer-5.mp4 | Biện Kinh | chuyen=cat
+clip: nn1077-trailer-6.mp4 | Bờ bắc sông Như Nguyệt · năm 1076 | chuyen=fadeblack:0.5
+clip: nn1077-trailer-7.mp4 |  | chuyen=cat
+clip: nn1077-trailer-8.mp4 | Theo truyền tụng | chuyen=cat
+clip: nn1077-trailer-9.mp4 |  | chuyen=fadeblack:0.5
+clip: nn1077-trailer-10.mp4 |  | chuyen=fadeblack:0.6
 
-sub: 1 | 1.0-4.8 | Năm 1075… / phương Bắc mài gươm.
-sub: 1 | 5.6-9.4 | Họ nhìn xuống / phương Nam.
-sub: 2 | 0.8-5.0 | Có một người… / không đợi giặc đến cửa.
-sub: 2 | 5.8-9.2 | Ông đi trước… / một bước.
-sub: 3 | 1.0-3.6 | Bốn mươi hai ngày…
-sub: 3 | 4.0-6.6 | một tòa thành đứng vững…
-sub: 3 | 7.2-8.6 | rồi đổ.
-sub: 4 | 1.2-3.8 | Rồi ông trở về…
-sub: 4 | 4.4-7.4 | và chọn một dòng sông.
-sub: 5 | 1.0-4.4 | Họ kéo đến… / như mây đen.
-sub: 5 | 5.4-7.0 | Bên kia sông.
-sub: 6 | 0.8-3.6 | Một đêm… / họ vượt sông.
-sub: 7 | 2.0-7.0 | Nam quốc sơn hà / Nam đế cư.
-sub: 8 | 1.6-7.6 | Em không biết chữ Hán… / mà câu đó, / em nghe là hiểu.
+sub: 1 | 0.4-9.2 | Quan Tống: / Giao Chỉ là nước nhỏ. / Ta đánh xuống, họ chỉ có / ba đường: giữ thành, / xin hàng, / hoặc chạy lên núi.
+sub: 2 | 0.8-4.4 | Nhưng họ không nghĩ đến / đường thứ tư.
+sub: 2 | 5.0-9.2 | Có một người / không chờ giặc đến cửa.
+sub: 3 | 0.4-9.2 | Quan Tống: / Đánh sang đất Tống ư? / Một nước nhỏ / mà dám đánh trước? / Chuyện đó / không bao giờ xảy ra.
+sub: 4 | 0.8-9.2 | Cuối năm 1075, / Khâm Châu, / rồi Liêm Châu, / thất thủ / chỉ trong vài ngày.
+sub: 5 | 0.4-9.2 | Lính báo tin: / Bẩm! Khâm Châu, / Liêm Châu đã mất. / Quân Giao Chỉ / vây Ung Châu / đã hơn một tháng!
+sub: 6 | 0.4-9.2 | Tướng Tống: / Lần này ta đem đại quân. / Trước mặt chúng / chỉ còn một con sông. / Qua sông, là Thăng Long.
+sub: 7 | 0.8-8.4 | Nhưng con sông ấy / có cọc tre, có nỏ… / và có một bài thơ.
+sub: 8 | 2.0-7.0 | Nam quốc sơn hà / Nam đế cư.
+sub: 9 | 0.4-9.2 | Tướng Tống: / Một nước nhỏ / mà dám đánh trước, / giữ được cả một con sông. / Ta đã đoán sai / ngay từ đầu.
+sub: 10 | 1.6-7.6 | Em không biết chữ Hán… / mà câu đó, / em nghe là hiểu.
