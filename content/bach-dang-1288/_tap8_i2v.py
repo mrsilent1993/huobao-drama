@@ -237,7 +237,7 @@ def main():
     md_path = os.path.join(HERE, NAME + ".md")
     open(md_path, "w", encoding="utf-8").write("\n".join(md) + "\n")
     import shutil
-    shutil.copy(os.path.join(HERE, "..", "nhan-vat", "anh_tu_ref.png"), os.path.join(OUT, "anh_tu_ref.png"))
+    shutil.copy(os.path.join(HERE, "..", "nhan-vat", "anh_tu_ref.jpg"), os.path.join(OUT, "anh_tu_ref.jpg"))
     z = os.path.join(OUT, "..", f"{NAME}-prompt-txt.zip")
     with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
         for f in sorted(os.listdir(OUT)):

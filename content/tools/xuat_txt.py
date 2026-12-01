@@ -39,7 +39,7 @@ def main(md, name):
     # Có cảnh Anh Tư thì bỏ sẵn ảnh mẫu vào gói để đính kèm khi tạo ảnh và video trong Muse
     if "Anh Tư" in s:
         import shutil
-        shutil.copy(os.path.join(ROOT, "nhan-vat", "anh_tu_ref.png"), os.path.join(out, "anh_tu_ref.png"))
+        shutil.copy(os.path.join(ROOT, "nhan-vat", "anh_tu_ref.jpg"), os.path.join(out, "anh_tu_ref.jpg"))
     z = os.path.join(ROOT, "xuat", "txt", f"{name}-prompt-txt.zip")
     with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
         for f in sorted(os.listdir(out)):
