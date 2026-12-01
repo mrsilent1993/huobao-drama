@@ -2,7 +2,7 @@
 """Tập 8 Bạch Đằng 1288 (bản hoành tráng) dạng IMAGE TO VIDEO.
 - 12 clip image to video: mỗi clip một ảnh khung đầu RIÊNG (đúng cỡ cảnh, đúng tư thế ngay trước hành động) + prompt chỉ tả
   chuyển động, máy quay, âm thanh, khung cuối (skill cinematic-director-video: không tả lại thứ đã có trong ảnh).
-- 6 clip text to video (cảnh máy bay lớn, lặn dưới nước, lao từ núi xuống): giữ nguyên prompt đầy đủ của bản hoành tráng.
+- 01/12: theo ý anh, cả 18 clip đều image to video (6 cảnh máy bay lớn cũng có ảnh khung đầu riêng).
 Lời thoại, phụ đề, thời lượng giữ nguyên `_tap8_hoanh_trang.py`.
 Chạy: python3 _tap8_i2v.py → content/xuat/txt/bd1288-tap8-i2v/ + zip + md + Word
 """
@@ -18,9 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 NAME = "bd1288-tap8-i2v"
 OUT = os.path.join(HERE, "..", "xuat", "txt", NAME)
 
-T2V = {1: "máy lặn dưới nước rồi trồi lên mặt sông", 3: "máy nâng qua vai Hưng Đạo vương lộ ra cả khúc sông",
-       4: "máy chạy sát mặt nước rồi bay vút lên lộ ra hạm đội", 7: "máy hạ từ trên cao xuống mặt nước lúc nước rút",
-       12: "trống trên núi rồi máy lao xuống sông", 17: "máy bay ngang 3 km sông lúc hoàng hôn"}
+T2V = {}  # 01/12: anh muốn cả 18 clip đều image to video
 
 IMG_TAIL = ("Photorealistic live-action film still, overcast natural light unless stated, desaturated steel-blue and earth "
             "tones, 35mm film grain, vertical 9:16. Trần dynasty Vietnam, 1288: topknots, black-lacquered teeth, brown "
@@ -40,6 +38,29 @@ FIGHT = ("Combat realism: like documentary footage, slow heavy movement in mud, 
 
 # số clip: (ảnh khung đầu, hành động theo giây, máy quay, âm thanh, khung cuối, có Anh Tư?, giao tranh?)
 I2V = {
+    1: ("Underwater shot at night, 24mm, in dark greenish river water: rows of thick dark stake logs slanting downstream, "
+        "moonlight rippling down on them from the surface above, a few small fish between them, silt drifting. " + STAKE,
+        "0-5s: the camera glides slowly forward between the rows of stakes, moonlight rippling over the wood, a fish darts "
+        "away. 5-10s: the camera rises slowly toward the silver surface and breaks through it: above the water there is only "
+        "a calm silver river and black limestone karsts under the moon; the stakes are completely hidden.",
+        "slow underwater glide, 24mm, then rising through the surface", "muffled underwater hush, a slow heartbeat drum, "
+        "then night air and quiet water", "calm silver water under the moon, nothing visible", False, False),
+    3: ("Medium shot from directly behind, 50mm, at dawn on a bare rock hilltop: a broad figure in a dark cloak (Trần Hưng "
+        "Đạo, seen ONLY from behind, face never visible) stands perfectly still at the cliff edge; a few officers behind him; "
+        "below, part of a wide river in golden mist is visible beyond his shoulder.",
+        "0-4s: wind moves the cloak; the figure does not move. 4-10s: the camera rises slowly past his shoulder and over the "
+        "cliff edge, revealing the whole river bend about 600 m wide at full high tide in golden mist, small boats hidden in "
+        "every creek along both banks, troops lying in the mangroves.",
+        "from behind, 50mm, a slow rise over his shoulder motivated by what he is looking at", "wind on the hilltop, distant "
+        "birds, low strings rising", "the whole river bend below the hill in golden mist", False, False),
+    4: ("Low shot just above the water, 24mm, in morning golden mist on a wide river between karsts: a few small Trần boats "
+        "with six rowers each flee upriver toward the camera, oars flashing, men looking back over their shoulders; right "
+        "behind them the tall bows of big Yuan junks with brown matting sails fill the background.",
+        "0-4s: the boats race toward and past the camera, spray across the lens. 4-10s: the camera lifts and turns to look "
+        "back: the river behind them is covered bank to bank by junks in columns, their sails like hundreds of brown "
+        "leaves, stretching back toward the sea.",
+        "racing low over the water, 24mm, then lifting and turning back toward the fleet", "rushing water, oars, creaking "
+        "sails, the fleet's drums", "the endless fleet filling the river behind the small boats", False, False),
     2: ("Medium shot, 50mm. Dawn mist at the muddy edge of the wide Bạch Đằng river behind tall reeds. Anh Tư stands "
         "CHEST-DEEP in the calm water facing the camera, arms wrapped around himself against the cold; under the clear water "
         "a thin red cloth band is tied around each knee. Behind him Trần soldiers lie flat in the reeds with bows; beyond "
@@ -66,6 +87,13 @@ I2V = {
         "low close shot, 35mm, a slow slide along the row of hidden soldiers", "water lapping on the roots, insects, the "
         "creak of passing hulls, the fleet's drums passing", "the row of hidden soldiers, a huge hull passing beyond the trunks",
         False, False),
+    7: ("High wide shot, 24mm, over the Bạch Đằng river between karsts at late morning: the great Yuan fleet in the middle "
+        "of the river; the water is still high but brown mud flats are just starting to show along both banks.",
+        "0-4s: the water visibly drops more than a metre, the mud flats spread wider along both banks. 4-10s: as the camera "
+        "descends toward the water, row after row of thick dark stake logs breaks the surface across the whole river in "
+        "front of the fleet, like teeth; a soldier on the mud beside the nearest stake shows the scale. " + STAKE,
+        "high wide shot, 24mm, a slow descent toward water level", "draining water, a grinding crunch of wood, shouts on "
+        "the decks, drums rising", "rows of stakes across the whole river in front of the fleet", False, False),
     8: ("Low wide shot at water level, 35mm, mid-river between limestone karsts as the tide falls. The bow of the lead "
         "Yuan war junk, 30 m long, its rail 5 m above the water, is about to ride onto three thick dark stake logs whose "
         "tips have just broken the surface; a second junk follows close behind; mud flats appearing on the banks. " + STAKE,
@@ -95,6 +123,16 @@ I2V = {
          "sits up at an oar, dripping. 5-9s: he speaks to the camera with a mild smile and starts rowing.",
          "handheld medium shot inside the boat, 35mm", "splashing, oars, a thud on the boards, drums",
          "Anh Tư rowing, dripping wet", True, False),
+    12: ("Medium shot, 35mm, at dawn on a bare hilltop 80 m above the river: a bronze-studded war drum about 2 m across on a "
+         "wooden frame, two drummers with long sticks raised; far below, the river with the stuck Yuan fleet among the "
+         "stakes; far away and seen only from behind, a broad figure in a dark cloak watching.",
+         "0-3s: the drummers strike; the drum skin shudders and dust jumps off it. 3-10s: the camera pushes past the drum and "
+         "tilts down over the cliff edge toward the river: hundreds of small Trần boats burst out at once from the upstream "
+         "bend and from creeks on both banks, drawing white wakes that converge like three arrows on the stuck fleet, while "
+         "volleys of arrows arc from both banks.",
+         "medium shot, 35mm, then a push past the drum and a tilt down over the cliff edge", "three huge drum beats, "
+         "hundreds of oars, battle cries, drums at full power", "three fans of white wakes closing on the stuck fleet",
+         False, False),
     13: ("Long-lens shot, 85mm, from the reeds through smoke and haze: wide knee-deep grey mud flats at low tide; loose groups "
          "of Trần soldiers with round rattan shields wade toward a tilted 30 m Yuan junk resting on thick stake logs; "
          "several carry ropes with iron hooks. " + STAKE,
@@ -126,6 +164,13 @@ I2V = {
          "soldiers rise with spears lowered and the Yuan soldiers drop their weapons and kneel in the mud. Nobody is crushed.",
          "low angle from the mud, 24mm, a slow tilt up following the falling mast", "groaning timber, a loud crack, the "
          "mast crashing, distant shouts", "dozens of tilted junks, kneeling men at the reeds", False, True),
+    17: ("High wide shot, 24mm, at sunset over the Bạch Đằng river glowing orange between karsts: hundreds of stuck Yuan "
+         "junks tilted among the stakes all the way to the sea mouth, thin smoke rising, small Trần boats between them, long "
+         "lines of prisoners sitting on the banks.",
+         "0-10s: the camera glides slowly along the river toward the sea; thin smoke drifts across the sun; small boats move "
+         "calmly between the tilted junks; on the banks the prisoners sit quietly in long lines.",
+         "slow high glide along the river, 24mm", "calm water, gulls, distant voices, a low orchestral swell",
+         "the river full of stuck junks at sunset", False, False),
     18: ("Medium shot, 50mm, at sunset: Anh Tư stands ankle-deep in the shallows at the river's edge, the red cloth bands "
          "still on his knees, holding the wet hem of his tunic; behind him, under a burning orange sky, hundreds of big "
          "junks sit stuck and tilted among thick stake logs, thin smoke rising.",

@@ -6,32 +6,40 @@ Lời thoại, phụ đề, thời lượng giữ nguyên bản hoành tráng (`
 
 | Clip | Cách làm | Người nói | Lý do |
 |---|---|---|---|
-| 1 | **Text to video** | Dẫn chuyện | máy lặn dưới nước rồi trồi lên mặt sông |
+| 1 | Image to video | Dẫn chuyện | ảnh khung đầu riêng |
 | 2 | Image to video | Anh Tư | ảnh khung đầu riêng, kèm `anh_tu_ref.png` |
-| 3 | **Text to video** | Dẫn chuyện | máy nâng qua vai Hưng Đạo vương lộ ra cả khúc sông |
-| 4 | **Text to video** | Dẫn chuyện | máy chạy sát mặt nước rồi bay vút lên lộ ra hạm đội |
+| 3 | Image to video | Dẫn chuyện | ảnh khung đầu riêng |
+| 4 | Image to video | Dẫn chuyện | ảnh khung đầu riêng |
 | 5 | Image to video | Quan Nguyên | ảnh khung đầu riêng |
 | 6 | Image to video | Dẫn chuyện | ảnh khung đầu riêng |
-| 7 | **Text to video** | Dẫn chuyện | máy hạ từ trên cao xuống mặt nước lúc nước rút |
+| 7 | Image to video | Dẫn chuyện | ảnh khung đầu riêng |
 | 8 | Image to video | Dẫn chuyện | ảnh khung đầu riêng |
 | 9 | Image to video | Dẫn chuyện | ảnh khung đầu riêng |
 | 10 | Image to video | Cai đội | ảnh khung đầu riêng |
 | 11 | Image to video | Anh Tư | ảnh khung đầu riêng, kèm `anh_tu_ref.png` |
-| 12 | **Text to video** | Dẫn chuyện | trống trên núi rồi máy lao xuống sông |
+| 12 | Image to video | Dẫn chuyện | ảnh khung đầu riêng |
 | 13 | Image to video | Dẫn chuyện | ảnh khung đầu riêng |
 | 14 | Image to video | Anh Tư | ảnh khung đầu riêng, kèm `anh_tu_ref.png` |
 | 15 | Image to video | Anh Tư | ảnh khung đầu riêng, kèm `anh_tu_ref.png` |
 | 16 | Image to video | Dẫn chuyện | ảnh khung đầu riêng |
-| 17 | **Text to video** | Dẫn chuyện | máy bay ngang 3 km sông lúc hoàng hôn |
+| 17 | Image to video | Dẫn chuyện | ảnh khung đầu riêng |
 | 18 | Image to video | Anh Tư | ảnh khung đầu riêng, kèm `anh_tu_ref.png` |
 
 Các file prompt nằm trong `content/xuat/txt/bd1288-tap8-i2v/` và zip cùng tên.
 
-## Clip 1 · text to video
+## Clip 1 · image to video
 
 **Lời (Dẫn chuyện):** Đêm trước trận, / hàng nghìn cọc gỗ / đã nằm sẵn / dưới nước triều. / Giặc đi trên mặt nước… / không ai nhìn thấy.
 
-Dùng prompt đầy đủ trong `clip-01-text-to-video.txt` (giống bản hoành tráng).
+**Ảnh khung đầu**
+```
+Underwater shot at night, 24mm, in dark greenish river water: rows of thick dark stake logs slanting downstream, moonlight rippling down on them from the surface above, a few small fish between them, silt drifting. Each stake is one whole stripped tree trunk as thick as a man's thigh, crude sharpened tip, slanting downstream, about one metre apart. Photorealistic live-action film still, overcast natural light unless stated, desaturated steel-blue and earth tones, 35mm film grain, vertical 9:16. Trần dynasty Vietnam, 1288: topknots, black-lacquered teeth, brown cotton tunics. No text, no flags or banners, no blood.
+```
+
+**Video (Muse, image to video)**
+```
+SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Đêm trước trận, hàng nghìn cọc gỗ đã nằm sẵn dưới nước triều. Giặc đi trên mặt nước, không ai nhìn thấy." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. Image-to-video: the attached image is the first frame. Keep the place, the people, their faces, clothes and the light exactly as in the image. Animate only what is written below. Action, in order: 0-5s: the camera glides slowly forward between the rows of stakes, moonlight rippling over the wood, a fish darts away. 5-10s: the camera rises slowly toward the silver surface and breaks through it: above the water there is only a calm silver river and black limestone karsts under the moon; the stakes are completely hidden. Camera: slow underwater glide, 24mm, then rising through the surface. Handheld shot. Throughout, maintain an extremely subtle, breath-like camera float to enhance presence. Sound: muffled underwater hush, a slow heartbeat drum, then night air and quiet water; any music very low under the voice. Final frame: calm silver water under the moon, nothing visible, stable and clean. Rules: photorealistic live-action, same colours and light as the image; natural small reactions, no grinning; no text, no flags or banners, no blood, no dead bodies, nobody falls into deep water. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
+```
 
 ## Clip 2 · image to video
 
@@ -47,17 +55,33 @@ Medium shot, 50mm. Dawn mist at the muddy edge of the wide Bạch Đằng river 
 SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Tướng nhìn bản đồ, quân nhìn giặc, còn em nhìn đầu gối mình. Nước đến gối là em hô." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. Image-to-video: the attached image is the first frame. Keep the place, the people, their faces, clothes and the light exactly as in the image; Anh Tư's face stays the face from anh_tu_ref.png. Animate only what is written below. Action, in order: 0-2s: he shivers and rubs his arms under the water, ripples spreading around his chest. 2-9s: he whispers to the camera and points down at his submerged knees with one finger. The soldiers in the reeds stay completely still. Camera: static medium shot, 50mm; a very slight push-in starts when he points down. Handheld shot. Throughout, maintain an extremely subtle, breath-like camera float to enhance presence. Sound: lapping water, rustling reeds, distant drums of the fleet; any music very low under the voice. Final frame: Anh Tư chest-deep, pointing down, stable and clean. Rules: photorealistic live-action, same colours and light as the image; natural small reactions, no grinning; no text, no flags or banners, no blood, no dead bodies, nobody falls into deep water. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
 ```
 
-## Clip 3 · text to video
+## Clip 3 · image to video
 
 **Lời (Dẫn chuyện):** Rạng sáng / ngày 9 tháng 4, / Hưng Đạo vương / đứng trên núi / nhìn xuống khúc sông / đã bày trận.
 
-Dùng prompt đầy đủ trong `clip-03-text-to-video.txt` (giống bản hoành tráng).
+**Ảnh khung đầu**
+```
+Medium shot from directly behind, 50mm, at dawn on a bare rock hilltop: a broad figure in a dark cloak (Trần Hưng Đạo, seen ONLY from behind, face never visible) stands perfectly still at the cliff edge; a few officers behind him; below, part of a wide river in golden mist is visible beyond his shoulder. Photorealistic live-action film still, overcast natural light unless stated, desaturated steel-blue and earth tones, 35mm film grain, vertical 9:16. Trần dynasty Vietnam, 1288: topknots, black-lacquered teeth, brown cotton tunics. No text, no flags or banners, no blood.
+```
 
-## Clip 4 · text to video
+**Video (Muse, image to video)**
+```
+SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Rạng sáng ngày chín tháng bốn, Hưng Đạo vương đứng trên núi nhìn xuống khúc sông đã bày trận." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. Image-to-video: the attached image is the first frame. Keep the place, the people, their faces, clothes and the light exactly as in the image. Animate only what is written below. Action, in order: 0-4s: wind moves the cloak; the figure does not move. 4-10s: the camera rises slowly past his shoulder and over the cliff edge, revealing the whole river bend about 600 m wide at full high tide in golden mist, small boats hidden in every creek along both banks, troops lying in the mangroves. Camera: from behind, 50mm, a slow rise over his shoulder motivated by what he is looking at. Handheld shot. Throughout, maintain an extremely subtle, breath-like camera float to enhance presence. Sound: wind on the hilltop, distant birds, low strings rising; any music very low under the voice. Final frame: the whole river bend below the hill in golden mist, stable and clean. Rules: photorealistic live-action, same colours and light as the image; natural small reactions, no grinning; no text, no flags or banners, no blood, no dead bodies, nobody falls into deep water. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
+```
+
+## Clip 4 · image to video
 
 **Lời (Dẫn chuyện):** Thuyền nhẹ giả thua / nhử giặc vào sông. / Hơn 400 chiến thuyền / đuổi theo, / phủ kín mặt nước.
 
-Dùng prompt đầy đủ trong `clip-04-text-to-video.txt` (giống bản hoành tráng).
+**Ảnh khung đầu**
+```
+Low shot just above the water, 24mm, in morning golden mist on a wide river between karsts: a few small Trần boats with six rowers each flee upriver toward the camera, oars flashing, men looking back over their shoulders; right behind them the tall bows of big Yuan junks with brown matting sails fill the background. Photorealistic live-action film still, overcast natural light unless stated, desaturated steel-blue and earth tones, 35mm film grain, vertical 9:16. Trần dynasty Vietnam, 1288: topknots, black-lacquered teeth, brown cotton tunics. No text, no flags or banners, no blood.
+```
+
+**Video (Muse, image to video)**
+```
+SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Thuyền nhẹ giả thua nhử giặc vào sông. Hơn bốn trăm chiến thuyền đuổi theo, phủ kín mặt nước." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. Image-to-video: the attached image is the first frame. Keep the place, the people, their faces, clothes and the light exactly as in the image. Animate only what is written below. Action, in order: 0-4s: the boats race toward and past the camera, spray across the lens. 4-10s: the camera lifts and turns to look back: the river behind them is covered bank to bank by junks in columns, their sails like hundreds of brown leaves, stretching back toward the sea. Camera: racing low over the water, 24mm, then lifting and turning back toward the fleet. Handheld shot. Throughout, maintain an extremely subtle, breath-like camera float to enhance presence. Sound: rushing water, oars, creaking sails, the fleet's drums; any music very low under the voice. Final frame: the endless fleet filling the river behind the small boats, stable and clean. Rules: photorealistic live-action, same colours and light as the image; natural small reactions, no grinning; no text, no flags or banners, no blood, no dead bodies, nobody falls into deep water. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
+```
 
 ## Clip 5 · image to video
 
@@ -87,11 +111,19 @@ Low close shot, 35mm, inside dense mangroves at high tide: tangled roots in brow
 SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Hai bên bờ, quân Trần nằm phục trong rừng đước, nhìn hạm đội giặc đi qua ngay trước mặt." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. Image-to-video: the attached image is the first frame. Keep the place, the people, their faces, clothes and the light exactly as in the image. Animate only what is written below. Action, in order: 0-4s: the nearest soldier does not blink; a drop of sweat runs down his temple; his finger stays still on the trigger. 4-10s: the shadow of the passing hull slides over the row of hidden soldiers through the trunks, then another hull, and another; nobody moves. Camera: low close shot, 35mm, a slow slide along the row of hidden soldiers. Handheld shot. Throughout, maintain an extremely subtle, breath-like camera float to enhance presence. Sound: water lapping on the roots, insects, the creak of passing hulls, the fleet's drums passing; any music very low under the voice. Final frame: the row of hidden soldiers, a huge hull passing beyond the trunks, stable and clean. Rules: photorealistic live-action, same colours and light as the image; natural small reactions, no grinning; no text, no flags or banners, no blood, no dead bodies, nobody falls into deep water. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
 ```
 
-## Clip 7 · text to video
+## Clip 7 · image to video
 
 **Lời (Dẫn chuyện):** Rồi thủy triều đổi chiều. / Nước rút rất nhanh. / Cọc gỗ / nhô lên khắp mặt sông / như hàm răng.
 
-Dùng prompt đầy đủ trong `clip-07-text-to-video.txt` (giống bản hoành tráng).
+**Ảnh khung đầu**
+```
+High wide shot, 24mm, over the Bạch Đằng river between karsts at late morning: the great Yuan fleet in the middle of the river; the water is still high but brown mud flats are just starting to show along both banks. Photorealistic live-action film still, overcast natural light unless stated, desaturated steel-blue and earth tones, 35mm film grain, vertical 9:16. Trần dynasty Vietnam, 1288: topknots, black-lacquered teeth, brown cotton tunics. No text, no flags or banners, no blood.
+```
+
+**Video (Muse, image to video)**
+```
+SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Rồi thủy triều đổi chiều. Nước rút rất nhanh. Cọc gỗ nhô lên khắp mặt sông như hàm răng." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. Image-to-video: the attached image is the first frame. Keep the place, the people, their faces, clothes and the light exactly as in the image. Animate only what is written below. Action, in order: 0-4s: the water visibly drops more than a metre, the mud flats spread wider along both banks. 4-10s: as the camera descends toward the water, row after row of thick dark stake logs breaks the surface across the whole river in front of the fleet, like teeth; a soldier on the mud beside the nearest stake shows the scale. Each stake is one whole stripped tree trunk as thick as a man's thigh, crude sharpened tip, slanting downstream, about one metre apart. Camera: high wide shot, 24mm, a slow descent toward water level. Handheld shot. Throughout, maintain an extremely subtle, breath-like camera float to enhance presence. Sound: draining water, a grinding crunch of wood, shouts on the decks, drums rising; any music very low under the voice. Final frame: rows of stakes across the whole river in front of the fleet, stable and clean. Rules: photorealistic live-action, same colours and light as the image; natural small reactions, no grinning; no text, no flags or banners, no blood, no dead bodies, nobody falls into deep water. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
+```
 
 ## Clip 8 · image to video
 
@@ -149,11 +181,19 @@ Medium shot, 35mm, inside the small Trần war boat: Anh Tư, soaking wet, red c
 SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Ngâm từ sáng, chân tê như khúc gỗ, lên thuyền mà các bác cứ tưởng em cũng là cái cọc." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. Image-to-video: the attached image is the first frame. Keep the place, the people, their faces, clothes and the light exactly as in the image; Anh Tư's face stays the face from anh_tu_ref.png. Animate only what is written below. Action, in order: 0-3s: the rowers haul him over the side and he flops onto the bottom boards like a wet log, legs stiff. 3-5s: he sits up at an oar, dripping. 5-9s: he speaks to the camera with a mild smile and starts rowing. Camera: handheld medium shot inside the boat, 35mm. Handheld shot. Throughout, maintain an extremely subtle, breath-like camera float to enhance presence. Sound: splashing, oars, a thud on the boards, drums; any music very low under the voice. Final frame: Anh Tư rowing, dripping wet, stable and clean. Rules: photorealistic live-action, same colours and light as the image; natural small reactions, no grinning; no text, no flags or banners, no blood, no dead bodies, nobody falls into deep water. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
 ```
 
-## Clip 12 · text to video
+## Clip 12 · image to video
 
 **Lời (Dẫn chuyện):** Trống trận trên núi / nổi lên. / Từ thượng lưu / và hai bên bờ, / quân Trần / đồng loạt đánh ra.
 
-Dùng prompt đầy đủ trong `clip-12-text-to-video.txt` (giống bản hoành tráng).
+**Ảnh khung đầu**
+```
+Medium shot, 35mm, at dawn on a bare hilltop 80 m above the river: a bronze-studded war drum about 2 m across on a wooden frame, two drummers with long sticks raised; far below, the river with the stuck Yuan fleet among the stakes; far away and seen only from behind, a broad figure in a dark cloak watching. Photorealistic live-action film still, overcast natural light unless stated, desaturated steel-blue and earth tones, 35mm film grain, vertical 9:16. Trần dynasty Vietnam, 1288: topknots, black-lacquered teeth, brown cotton tunics. No text, no flags or banners, no blood.
+```
+
+**Video (Muse, image to video)**
+```
+SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Trống trận trên núi nổi lên. Từ thượng lưu và hai bên bờ, quân Trần đồng loạt đánh ra." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. Image-to-video: the attached image is the first frame. Keep the place, the people, their faces, clothes and the light exactly as in the image. Animate only what is written below. Action, in order: 0-3s: the drummers strike; the drum skin shudders and dust jumps off it. 3-10s: the camera pushes past the drum and tilts down over the cliff edge toward the river: hundreds of small Trần boats burst out at once from the upstream bend and from creeks on both banks, drawing white wakes that converge like three arrows on the stuck fleet, while volleys of arrows arc from both banks. Camera: medium shot, 35mm, then a push past the drum and a tilt down over the cliff edge. Handheld shot. Throughout, maintain an extremely subtle, breath-like camera float to enhance presence. Sound: three huge drum beats, hundreds of oars, battle cries, drums at full power; any music very low under the voice. Final frame: three fans of white wakes closing on the stuck fleet, stable and clean. Rules: photorealistic live-action, same colours and light as the image; natural small reactions, no grinning; no text, no flags or banners, no blood, no dead bodies, nobody falls into deep water. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
+```
 
 ## Clip 13 · image to video
 
@@ -211,11 +251,19 @@ Low angle from the mud looking up, 24mm: the hull of a 30 m Yuan junk resting on
 SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Càng cố lùi ra, thuyền càng lún sâu. Cột buồm gãy, lính Nguyên bỏ thuyền chạy vào bờ, gặp quân mai phục." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. Image-to-video: the attached image is the first frame. Keep the place, the people, their faces, clothes and the light exactly as in the image. Animate only what is written below. Action, in order: 0-4s: the crew back-paddles, the ship jerks backward and sinks deeper onto the stakes; the crack climbs the planks. 4-7s: the mast snaps and falls slowly across the deck of the next junk. 7-10s: far away at the reeds, rows of Trần soldiers rise with spears lowered and the Yuan soldiers drop their weapons and kneel in the mud. Nobody is crushed. Camera: low angle from the mud, 24mm, a slow tilt up following the falling mast. Handheld shot. Throughout, maintain an extremely subtle, breath-like camera float to enhance presence. Combat realism: like documentary footage, slow heavy movement in mud, few men in close view, no sword fencing, no weapon touching a body, nobody hurt. Sound: groaning timber, a loud crack, the mast crashing, distant shouts; any music very low under the voice. Final frame: dozens of tilted junks, kneeling men at the reeds, stable and clean. Rules: photorealistic live-action, same colours and light as the image; natural small reactions, no grinning; no text, no flags or banners, no blood, no dead bodies, nobody falls into deep water. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
 ```
 
-## Clip 17 · text to video
+## Clip 17 · image to video
 
 **Lời (Dẫn chuyện):** Theo Nguyên sử, / trận đánh / từ sáng đến chiều tối. / Ô Mã Nhi bị bắt sống, / hơn 400 chiến thuyền / bị bắt.
 
-Dùng prompt đầy đủ trong `clip-17-text-to-video.txt` (giống bản hoành tráng).
+**Ảnh khung đầu**
+```
+High wide shot, 24mm, at sunset over the Bạch Đằng river glowing orange between karsts: hundreds of stuck Yuan junks tilted among the stakes all the way to the sea mouth, thin smoke rising, small Trần boats between them, long lines of prisoners sitting on the banks. Photorealistic live-action film still, overcast natural light unless stated, desaturated steel-blue and earth tones, 35mm film grain, vertical 9:16. Trần dynasty Vietnam, 1288: topknots, black-lacquered teeth, brown cotton tunics. No text, no flags or banners, no blood.
+```
+
+**Video (Muse, image to video)**
+```
+SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Theo Nguyên sử, trận đánh từ sáng đến chiều tối. Ô Mã Nhi bị bắt sống, hơn bốn trăm chiến thuyền bị bắt." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. Image-to-video: the attached image is the first frame. Keep the place, the people, their faces, clothes and the light exactly as in the image. Animate only what is written below. Action, in order: 0-10s: the camera glides slowly along the river toward the sea; thin smoke drifts across the sun; small boats move calmly between the tilted junks; on the banks the prisoners sit quietly in long lines. Camera: slow high glide along the river, 24mm. Handheld shot. Throughout, maintain an extremely subtle, breath-like camera float to enhance presence. Sound: calm water, gulls, distant voices, a low orchestral swell; any music very low under the voice. Final frame: the river full of stuck junks at sunset, stable and clean. Rules: photorealistic live-action, same colours and light as the image; natural small reactions, no grinning; no text, no flags or banners, no blood, no dead bodies, nobody falls into deep water. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
+```
 
 ## Clip 18 · image to video
 
