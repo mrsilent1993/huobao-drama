@@ -210,6 +210,8 @@ Bảng kiểm đầy đủ theo nội quy TikTok, YouTube và luật Việt Nam:
 
 ---
 
+**File Word (.docx) của mọi kịch bản tạo video (từ 01/12/2026):** ngoài ảnh Anh Tư ở đầu file, **mỗi clip có Anh Tư và mỗi cảnh có Anh Tư đều chèn ảnh Anh Tư cỡ nhỏ ngay tại chỗ**, kèm dòng nhắc đính kèm ảnh khi tạo trong Muse (công cụ `tools/xuat_word.py` tự làm). Gói zip prompt txt có cảnh Anh Tư kèm sẵn `anh_tu_ref.jpg`. Prompt không ghi tên file ảnh (Muse sẽ đi tìm file và báo thiếu hình).
+
 ## 8. Thông tin đăng (có sẵn trong mỗi file .md)
 
 **TikTok:**

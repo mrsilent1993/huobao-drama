@@ -102,6 +102,26 @@ def header_block(doc):
                "File ảnh gốc: `content/nhan-vat/anh_tu_ref.png`.", size=9)
 
 
+def anh_tu_nho(doc, note):
+    """Ảnh Anh Tư cỡ nhỏ đặt ngay tại clip/cảnh có Anh Tư (anh dặn 01/12: chèn hình Anh Tư vào kịch bản tạo video)."""
+    if not os.path.exists(ANH_TU):
+        return
+    p = doc.add_paragraph()
+    p.add_run().add_picture(_jpg(ANH_TU), height=Cm(4))
+    cap = doc.add_paragraph()
+    add_inline(cap, note, size=9)
+
+
+def _co_anh_tu(lines, i):
+    """Đoạn từ dòng i đến tiêu đề ## kế tiếp (hoặc hết khối ``` kế tiếp với dòng **Cảnh) có nhắc Anh Tư không."""
+    j = i + 1
+    while j < len(lines) and not lines[j].startswith("## "):
+        if "Anh Tư" in lines[j] or "anh_tu_ref" in lines[j]:
+            return True
+        j += 1
+    return False
+
+
 def convert(md_path):
     lines = open(md_path, encoding="utf-8").read().split("\n")
     doc = Document()
@@ -132,6 +152,8 @@ def convert(md_path):
         if m:
             level = len(m.group(1))
             doc.add_heading(re.sub(r"[`*]", "", m.group(2)), level=level)
+            if level == 2 and m.group(2).startswith("Clip ") and _co_anh_tu(lines, i):
+                anh_tu_nho(doc, "**Clip có Anh Tư:** đính kèm ảnh này (`anh_tu_ref`) khi tạo ảnh khung đầu và khi tạo video.")
             if level == 1 and first_h1:
                 header_block(doc)
                 first_h1 = False
@@ -139,6 +161,10 @@ def convert(md_path):
             add_inline(doc.add_paragraph(style="List Bullet"), ln.strip()[2:])
         elif re.match(r"^\d+\. ", ln):
             add_inline(doc.add_paragraph(style="List Number"), re.sub(r"^\d+\. ", "", ln))
+        elif ln.startswith("**Cảnh ") and i + 2 < len(lines) and lines[i + 1].startswith("```") and (
+                "Anh Tư" in lines[i + 2] or "FACE" in lines[i + 2] or "anh_tu_ref" in ln):
+            add_inline(doc.add_paragraph(), ln)
+            anh_tu_nho(doc, "Cảnh có Anh Tư: đính kèm ảnh này khi tạo ảnh khung đầu của cảnh.")
         elif ln.strip():
             add_inline(doc.add_paragraph(), ln)
         i += 1
