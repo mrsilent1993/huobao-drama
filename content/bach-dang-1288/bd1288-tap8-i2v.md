@@ -89,7 +89,7 @@ SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietn
 
 **Ảnh khung đầu**
 ```
-Medium low-angle shot, 50mm, on the bow deck of a big Yuan wooden war junk sailing upriver, tall brown bamboo-mat sails behind, rows of soldiers in iron lamellar armor, limestone cliffs passing. At the rail stands the Yuan officer: a tall man in his 40s with a thin mustache, lamellar armor with bronze plates, a round helmet with a red tassel, a sword in his hand, squinting toward the far bank. Photorealistic live-action film still, overcast natural light unless stated, desaturated steel-blue and earth tones, 35mm film grain, vertical 9:16. Trần dynasty Vietnam, 1288: topknots, black-lacquered teeth, brown cotton tunics. No text, no flags or banners, no blood.
+Medium low-angle shot, 50mm, on the bow deck of a big Yuan wooden war junk sailing upriver, tall brown bamboo-mat sails behind, rows of soldiers in leather lamellar armor and round helmets, limestone cliffs passing. At the rail stands the Yuan officer: a tall man in his 40s with a thin mustache, lamellar armor with bronze plates, a round helmet with a red tassel, a sword in his hand, squinting toward the far bank. Photorealistic live-action film still, overcast natural light unless stated, desaturated steel-blue and earth tones, 35mm film grain, vertical 9:16. Trần dynasty Vietnam, 1288: topknots, black-lacquered teeth, brown cotton tunics. No text, no flags or banners, no blood.
 ```
 
 **Video (Muse, image to video)**
@@ -145,7 +145,7 @@ SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietn
 
 **Ảnh khung đầu**
 ```
-Medium wide shot, 35mm, on the crowded deck of a big Yuan junk stuck on the stakes as the tide falls, the deck tilting; six Yuan soldiers in iron lamellar armor brace their feet and shove a long bamboo pole down against a thick stake log; others hold axes by the ropes; crates and sacks stacked by the rail; other stuck junks all around. Photorealistic live-action film still, overcast natural light unless stated, desaturated steel-blue and earth tones, 35mm film grain, vertical 9:16. Trần dynasty Vietnam, 1288: topknots, black-lacquered teeth, brown cotton tunics. No text, no flags or banners, no blood.
+Medium wide shot, 35mm, on the crowded deck of a big Yuan junk stuck on the stakes as the tide falls, the deck tilting; six Yuan soldiers in leather lamellar armor and round helmets brace their feet and shove a long bamboo pole down against a thick stake log; others hold axes by the ropes; crates and sacks stacked by the rail; other stuck junks all around. Photorealistic live-action film still, overcast natural light unless stated, desaturated steel-blue and earth tones, 35mm film grain, vertical 9:16. Trần dynasty Vietnam, 1288: topknots, black-lacquered teeth, brown cotton tunics. No text, no flags or banners, no blood.
 ```
 
 **Video (Muse, image to video)**
@@ -229,7 +229,7 @@ SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietn
 
 **Ảnh khung đầu**
 ```
-Medium wide shot, 35mm, on the wet deck of a stuck Yuan junk tilted about 20 degrees: Anh Tư is climbing over the rail; a few steps away a tired Yuan soldier in iron lamellar armor holds a spear; a leaning mast stands between them; hands of Trần soldiers appear on the rail behind. Use anh_tu_ref.png for Anh Tư's face, hair and clothes: a lean Vietnamese man around 30, deeply tanned, small topknot above a faded brown cloth headband, thin mustache and stubble, black-lacquered teeth, thin scar near the eyebrow, coarse dark-brown cotton tunic with a brown sash. Photorealistic live-action film still, overcast natural light unless stated, desaturated steel-blue and earth tones, 35mm film grain, vertical 9:16. Trần dynasty Vietnam, 1288: topknots, black-lacquered teeth, brown cotton tunics. No text, no flags or banners, no blood.
+Medium wide shot, 35mm, on the wet deck of a stuck Yuan junk tilted about 20 degrees: Anh Tư is climbing over the rail; a few steps away a tired Yuan soldier in leather lamellar armor and round helmets holds a spear; a leaning mast stands between them; hands of Trần soldiers appear on the rail behind. Use anh_tu_ref.png for Anh Tư's face, hair and clothes: a lean Vietnamese man around 30, deeply tanned, small topknot above a faded brown cloth headband, thin mustache and stubble, black-lacquered teeth, thin scar near the eyebrow, coarse dark-brown cotton tunic with a brown sash. Photorealistic live-action film still, overcast natural light unless stated, desaturated steel-blue and earth tones, 35mm film grain, vertical 9:16. Trần dynasty Vietnam, 1288: topknots, black-lacquered teeth, brown cotton tunics. No text, no flags or banners, no blood.
 ```
 
 **Video (Muse, image to video)**

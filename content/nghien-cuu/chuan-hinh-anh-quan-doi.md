@@ -63,10 +63,26 @@ Mức kiểm chứng:
 - **Dân Giao Chỉ:** tóc cắt ngắn hoặc búi, răng nhuộm đen, chân đất, áo vải trơn quấn quanh người.
 - **Cấm:** chữ trên sổ sách, biển và cuộn văn, cờ các loại, quần áo và giáp kiểu châu Âu.
 
+### Quân Lý (1075–1077) ⚠️ (thêm 01/12/2026, anh góp ý trailer Như Nguyệt: đồng phục quân đội không đúng)
+
+- **Lính:** búi tóc hoặc tóc ngắn, răng nhuộm đen, chân đất; áo cánh ngắn và quần ngắn vải nâu, nâu sẫm, chàm, sờn vá. **Phần lớn không mặc giáp.**
+- **Sĩ quan (ít):** áo giáp vảy da sẫm màu đơn giản, **bao tay và bao ống chân bằng đồng, đai lưng đồng** (hiện vật khai quật thời Lý còn lại chủ yếu là mảnh giáp, đai đồng, bao ống tay, bao ống chân bằng đồng).
+- **Vũ khí:** giáo dài, đao một lưỡi, nỏ, khiên mây tròn.
+- **Cấm quân** thích lên trán ba chữ "Thiên tử quân" (✅ *Toàn thư*), nhưng **không đưa lên hình** (Muse viết chữ sai).
+- **Cấm:** mũ sắt, giáp tấm, áo dài thụng cho lính, giáp kiểu Trung Hoa hay Nhật cho quân Lý. Giáp trên tượng Kim Cương thời Lý là giáp lễ phục, không phải giáp chiến.
+
+### Quân Tống (Bắc Tống, 1076–1077) ⚠️
+
+- **Lính thường:** áo bông độn dài quá gối màu đỏ nâu, nâu, xám (không đồng màu), thắt đai; **nón rộng vành** (nón tre hoặc nón dạ) hoặc mũ vải mềm; xà cạp vải. Lính nỏ quàng khăn cổ, đeo đao một lưỡi.
+- **Bộ binh nặng (ít):** giáp vảy sắt sẫm màu gồm mũ có che gáy, giáp thân, giáp đùi (kiểu "bộ nhân giáp" theo *Vũ kinh tổng yếu*, 1044).
+- **Vũ khí:** nỏ lớn, cung, giáo dài. **Máy bắn đá là loại kéo dây** (đội người kéo), **không có đối trọng**: máy bắn đá đối trọng chỉ vào Trung Hoa từ thập niên 1270.
+- **Cấm:** giáp tấm, đuôi sam (thời Thanh), mũ lông nhọn kiểu Mông Cổ, chữ trên áo (lính Tống có thích chữ trên mặt, không đưa lên hình).
+- **Nguồn:** Baidu "Infantry Armor of the Song Dynasty", blog Dragon's Armory (nguồn thứ cấp); nên đối chiếu tranh minh họa *Vũ kinh tổng yếu*.
+
 ### Quân Mông Cổ (1258), quân Nguyên (1285–1288), quân Minh (1426–1427) ⚠️
 
 - **Quân Mông Cổ:** áo dài viền lông (deel) hoặc giáp vảy da, mũ lông nhọn hoặc mũ tròn, cung sừng, ngựa thấp.
-- **Quân Nguyên:** giáp vảy da, mũ tròn. Thuyền lương là thuyền gỗ lớn kiểu Trung Hoa, buồm cót.
+- **Quân Nguyên:** giáp vảy da, mũ tròn. (01/12/2026: tập 8 Bạch Đằng đã sửa "giáp vảy sắt" thành "giáp vảy da, mũ tròn" cho lính Nguyên; quan Nguyên giữ giáp nạm đồng.) Thuyền lương là thuyền gỗ lớn kiểu Trung Hoa, buồm cót.
 - **Quân Minh:** áo bông độn màu đỏ, mũ sắt tròn có tua đỏ, một số mặc giáp đinh. Quan mặc áo cổ tròn, đội mũ sa đen.
 - **Quân Trần:** búi tóc, răng đen, áo vải nâu sẫm, chân đất. Năm 1285 có hình xăm "Sát Thát" ở cánh tay: chữ Hán **殺韃** xăm rõ bằng mực đen, không máu (anh duyệt 19/11/2026, tập "Pha mực Sát Thát"); ngoài hai chữ này không có chữ nào khác.
 - **Quân Tống lưu vong (Triệu Trung, 1285):** giáp vảy kiểu Tống, mũ có chóp, áo đỏ nâu.

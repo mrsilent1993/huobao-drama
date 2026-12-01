@@ -22,9 +22,10 @@ E.VOICE.update(
           "their lips"))
 
 BASE_LY = ("Epic cinematic historical film, live-action, photorealistic, sweeping aerial and crane shots, vertical 9:16. "
-           "Đại Việt, Lý dynasty, {era}: Lý soldiers with topknots, black-lacquered teeth, brown and indigo cotton tunics, "
-           "round rattan shields, spears, crossbows, small wooden war boats; Song Chinese soldiers in iron lamellar armor "
-           "with tall wooden shields, crossbows and wooden stone-throwing trebuchets. The young Lý king never appears; "
+           "Đại Việt, Lý dynasty, {era}. "
+           "LÝ ARMY 1075-1077: topknot or short hair, black-lacquered teeth, bare feet, short brown and indigo cotton jackets and knee-length trousers; mostly NO armor (a few officers: dark leather lamellar vest, bronze arm and shin guards); long spears, single-edged sabres, crossbows, round rattan shields. NO metal helmets, NO plate armor on Lý soldiers. "
+           "SONG ARMY 1076-1077: knee-length padded cloth coats in dull red-brown, brown and grey with a sash, wide-brimmed hats or soft cloth caps; only a few heavy infantry in dark iron lamellar with neck-guard helmets; large crossbows, long spears; wooden TRACTION trebuchets pulled by men on ropes, NO counterweight. NO plate armor, NO queue, NO Mongol fur hats, NO writing on clothes. "
+           "The young Lý king never appears; "
            "General Lý Thường Kiệt and every real general are seen ONLY from behind or far away. Song soldiers are shown "
            "as tired human beings, never as a joke. No text, no subtitles, no readable writing anywhere (papers and "
            "boards show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no "
@@ -76,10 +77,10 @@ SC = {
             "waves, creaking oars, wind"),
     "KC": S("Khâm Châu lúc rạng sáng",
             "SCENE KC (keep IDENTICAL in every clip of this scene): the walled port town of Khâm Châu on the Song coast at "
-            "grey dawn, a beach with landed Lý war boats, a brick town gate standing open, a few Song guards in lamellar "
-            "armor half asleep; Lý soldiers wade ashore with shields and spears.",
+            "grey dawn, a beach with landed Lý war boats, a brick town gate standing open, a few Song guards in red-brown padded "
+            "coats half asleep; Lý soldiers wade ashore with shields and spears.",
             "Epic cinematic shot at grey dawn of a walled Chinese port town with an open brick gate, a beach with landed "
-            "wooden war boats, a few sleepy guards in lamellar armor, soldiers with rattan shields wading ashore",
+            "wooden war boats, a few sleepy guards in padded coats, soldiers with rattan shields wading ashore",
             f"surf, footsteps in sand, a startled dog, {EPIC} tense"),
     "DN": S("Đường núi biên giới",
             f"SCENE DN (keep IDENTICAL in every clip of this scene): a mountain road through green limestone hills on the "
@@ -108,9 +109,9 @@ SC = {
     "NS": S("Sông Như Nguyệt nhìn từ trên cao",
             "SCENE NS: the Như Nguyệt river (a stretch of the Cầu river) winding through a green plain, about 100 m wide; "
             "along the whole south bank a long earth rampart with many rows of sharpened bamboo fences; on the north bank "
-            "the vast Song camp with tents and wooden trebuchets.",
+            "the vast Song camp with tents and wooden traction trebuchets.",
             "Epic aerial of a winding river about 100 m wide through a green plain, a long earth rampart with many rows of "
-            "sharpened bamboo fences along the south bank, a vast army camp with tents and wooden trebuchets on the north "
+            "sharpened bamboo fences along the south bank, a vast army camp with tents and wooden traction trebuchets on the north "
             "bank",
             f"wind, distant drums from both banks, {EPIC} wide and tense"),
     "NB": S("Lũy bờ nam Như Nguyệt",
@@ -124,10 +125,10 @@ SC = {
             f"wind in bamboo, river, distant camp noise, {EPIC} low"),
     "TB": S("Trại Tống bờ bắc",
             "SCENE TB (keep IDENTICAL in every clip of this scene): the large Song army camp on the north bank of the Như "
-            "Nguyệt, rows of grey tents, horse lines, wooden trebuchets aimed across the river, Song soldiers in iron "
-            "lamellar armor, some tired and sick sitting by small cooking fires.",
-            "Epic cinematic shot of a large army camp on a river bank, rows of grey tents, horse lines, wooden trebuchets "
-            "aimed across the river, soldiers in iron lamellar armor, some tired and sick by small cooking fires",
+            "Nguyệt, rows of grey tents, horse lines, wooden traction trebuchets aimed across the river, Song soldiers in red-brown "
+            "padded coats, some tired and sick sitting by small cooking fires.",
+            "Epic cinematic shot of a large army camp on a river bank, rows of grey tents, horse lines, wooden traction trebuchets "
+            "aimed across the river, soldiers in dull red-brown padded coats (a few dark iron lamellar vests), some tired and sick by small cooking fires",
             f"creaking trebuchets, horses, coughing, wind, {EPIC} heavy"),
     "BI": S("Biển, thủy quân Lý Kế Nguyên",
             "SCENE BI: the open sea off the northern coast, grey waves, a line of Lý war boats commanded by Lý Kế Nguyên "
@@ -357,7 +358,7 @@ EPS["c4"] = ep("c4", "4", "phong-tuyen-nhu-nguyet", "Phòng tuyến sông Như N
       end="the Song ships turning back before the line of boats"),
     C("NS", "narr", 0.8, 9.2, "Cuối năm 1076, / Quách Quỳ, Triệu Tiết / dẫn quân Tống / kéo đến bờ bắc.",
       "grand aerial over the north bank, see the spectacle below", chuyen="fade:0.5",
-      spec="a vast Song army in iron lamellar armor marches out of the hills onto the north bank, column after column, horses and carts, and begins pitching rows of grey tents and raising wooden trebuchets facing the rampart across the river",
+      spec="a vast Song army in dull red-brown padded coats (a few dark iron lamellar vests) marches out of the hills onto the north bank, column after column, horses and carts, and begins pitching rows of grey tents and raising wooden traction trebuchets facing the rampart across the river",
       end="the Song camp spreading along the north bank"),
     C("NB", "tu", 0.4, 9.2, "Bên kia / trại giặc san sát / như cái chợ. / Bên này / tụi em nấp sau lũy / như nấp sau quầy hàng.",
       "medium shot of Anh Tư peeking over the rampart at the camp across the river, then ducking down beside Mít and speaking to the camera; only Anh Tư speaks",
@@ -385,7 +386,7 @@ EPS["c5"] = ep("c5", "5", "dem-vuot-song", "Đêm quân Tống vượt sông", "
                "Đá to bằng cái nồi / bay qua sông / suốt ngày đêm", "Follow để xem / Nam quốc sơn hà →", [
     C("TB", "narr", 0.8, 9.2, "Quân Tống / dựng máy bắn đá / bờ bắc, / ném đá / sang lũy bên này / suốt ngày đêm.",
       "grand shot along the trebuchets, see the spectacle below", label="Như Nguyệt · đầu năm 1077",
-      spec="a row of huge wooden trebuchets on the north bank; teams of Song soldiers haul on the ropes, the long arms swing up and hurl stones the size of cooking pots high across the river; the camera follows one stone arcing over the water toward the rampart",
+      spec="a row of huge wooden traction trebuchets on the north bank; teams of Song soldiers haul on the ropes, the long arms swing up and hurl stones the size of cooking pots high across the river; the camera follows one stone arcing over the water toward the rampart",
       end="a stone arcing across the river"),
     C("NB", "tu", 0.4, 9.2, "Đá to bằng cái nồi / bay qua sông. / Em nấp sau lũy / mà nghe / như trời đang ném / cả cái bếp.",
       "medium shot of Anh Tư crouching behind the rampart with his hands over his head as stones thud into the earth nearby, then peeking at the camera; only Anh Tư speaks",

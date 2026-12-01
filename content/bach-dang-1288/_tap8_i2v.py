@@ -70,7 +70,7 @@ I2V = {
         "static medium shot, 50mm; a very slight push-in starts when he points down",
         "lapping water, rustling reeds, distant drums of the fleet", "Anh Tư chest-deep, pointing down", True, False),
     5: ("Medium low-angle shot, 50mm, on the bow deck of a big Yuan wooden war junk sailing upriver, tall brown bamboo-mat "
-        "sails behind, rows of soldiers in iron lamellar armor, limestone cliffs passing. At the rail stands the Yuan "
+        "sails behind, rows of soldiers in leather lamellar armor and round helmets, limestone cliffs passing. At the rail stands the Yuan "
         "officer: a tall man in his 40s with a thin mustache, lamellar armor with bronze plates, a round helmet with a red "
         "tassel, a sword in his hand, squinting toward the far bank.",
         "0-3s: he leans on the rail and squints down toward the far bank. 3-6s: he laughs and points with his sword. 6-9s: he "
@@ -103,7 +103,7 @@ I2V = {
         "static, low at water level, 35mm, slow motion", "grinding crunch of wood on wood, cracking planks, tearing canvas, "
         "shouts", "the lead junk impaled, a chain of jammed junks behind it", False, False),
     9: ("Medium wide shot, 35mm, on the crowded deck of a big Yuan junk stuck on the stakes as the tide falls, the deck "
-        "tilting; six Yuan soldiers in iron lamellar armor brace their feet and shove a long bamboo pole down against a thick "
+        "tilting; six Yuan soldiers in leather lamellar armor and round helmets brace their feet and shove a long bamboo pole down against a thick "
         "stake log; others hold axes by the ropes; crates and sacks stacked by the rail; other stuck junks all around.",
         "0-4s: the six men heave on the pole, it bends, and snaps. 4-7s: others cut the ropes and heave crates over the side; "
         "they splash into the shallow water. 7-10s: the deck tilts a little more, men grab the rail; the ship does not move "
@@ -149,7 +149,7 @@ I2V = {
          "handheld at chest height beside him, 50mm", "sucking mud, two dull arrow thuds, heavy breathing",
          "Anh Tư behind a shield with two arrows in it", True, True),
     15: ("Medium wide shot, 35mm, on the wet deck of a stuck Yuan junk tilted about 20 degrees: Anh Tư is climbing over the "
-         "rail; a few steps away a tired Yuan soldier in iron lamellar armor holds a spear; a leaning mast stands between "
+         "rail; a few steps away a tired Yuan soldier in leather lamellar armor and round helmets holds a spear; a leaning mast stands between "
          "them; hands of Trần soldiers appear on the rail behind.",
          "0-3s: Anh Tư's feet slide on the wet planks; the Yuan soldier's feet slide too. 3-6s: both drift down slowly on "
          "their backsides into the same leaning mast and grab it from opposite sides, out of breath, staring at each other. "

@@ -30,22 +30,21 @@ MULTI = ("Important direction: this must be a clearly edited multi-shot sequence
          "shots listed below. Do not generate a single continuous take. Each shot has a different camera angle and "
          "framing. The tone is an epic historical war trailer.")
 SINGLE = "Important direction: one continuous take, no cuts, slow and quiet."
-STYLE = ("Visual style, locked for every clip of this trailer (bản 4, 01/12): shot like the cinematic reveal trailer of a "
-         "big-budget historical strategy game, but photorealistic live-action with real actors, real extras, real fire "
-         "and real mud: night, dusk and dawn; deep black shadows; warm orange torchlight and firelight against cold blue "
-         "moonlight; thick wood smoke, floating embers, volumetric god rays through smoke; dramatic silhouettes against fire; "
-         "shallow depth of field, subtle anamorphic flares from torches; slow dolly, crane and push-in moves; rich film "
-         "grain, crushed blacks, warm-orange and teal grade. Camera: simulated IMAX film camera with Panavision C-series "
-         "anamorphic lenses (24mm wides, 50mm and 85mm closer shots, 100mm macro inserts). Handheld shot. Throughout, "
-         "maintain an extremely subtle, breath-like camera float to enhance presence.")
+STYLE = ("Visual style, locked for every clip (bản 4): the cinematic reveal-trailer look of a big-budget historical "
+         "strategy game, but photorealistic live-action with real actors, real fire and mud: night, dusk or dawn; deep black "
+         "shadows; warm torchlight against cold blue moonlight; thick smoke, floating embers, god rays; silhouettes against "
+         "fire; shallow depth of field; rich film grain; warm-orange and teal grade; IMAX anamorphic look, 24mm wides, 50mm "
+         "and 85mm closer shots, 100mm macro inserts. Handheld shot. Throughout, maintain an extremely subtle, breath-like "
+         "camera float to enhance presence.")
 SLOW = ("SLOW MOTION: the whole clip is shot at a high frame rate and played about four times slower: embers drift, "
         "smoke curls, sparks and water drops hang in the air, cloth and hair move heavily; the narration stays at normal "
         "speed over the slow images.")
 GEO = ("Geography, kept in every shot: the Song side is always far away or at the top of the frame; the Lý earth rampart "
        "with bamboo stakes is always in the foreground at the bottom of the frame; the river runs across the frame "
        "between them.")
-GUARD = ("Vietnam, Lý dynasty: soldiers with topknots and black-lacquered teeth, brown and indigo cotton tunics patched at "
-         "the elbows; Song soldiers in rusted iron lamellar armor. The young Lý king never appears; General Lý Thường Kiệt "
+GUARD = ("LÝ ARMY 1075-1077: topknot or short hair, black-lacquered teeth, bare feet, short brown and indigo cotton jackets and knee-length trousers; mostly NO armor (a few officers: dark leather lamellar vest, bronze arm and shin guards); long spears, single-edged sabres, crossbows, round rattan shields. NO metal helmets, NO plate armor on Lý soldiers. "
+         "SONG ARMY 1076-1077: knee-length padded cloth coats in dull red-brown, brown and grey with a sash, wide-brimmed hats or soft cloth caps; only a few heavy infantry in dark iron lamellar with neck-guard helmets; large crossbows, long spears; wooden TRACTION trebuchets pulled by men on ropes, NO counterweight. NO plate armor, NO queue, NO Mongol fur hats, NO writing on clothes. "
+         "The young Lý king never appears; General Lý Thường Kiệt "
          "is seen ONLY from behind. No text, no subtitles, no logos, NO FLAGS OR BANNERS, no blood, no gore, no dead "
          "bodies, nobody killed on screen, no children, no game-engine look, no plastic skin, no posing for the camera, "
          "no sword fencing, no weapon touching a body.")
@@ -67,7 +66,7 @@ CLIPS = [
                            "orange sparks; the smith's scarred knuckles whiten on the tongs; his breath steams in the cold air."),
                 (3.5, 10.0, "Cut to. Wide, 24mm, slow crane up and back, motivated by the reveal: the forge is one of "
                             "hundreds; torches fill the valley to the horizon; granaries piled with grain sacks under "
-                            "thatch; rows of soldiers asleep in their armor; the whole camp spreads toward the bottom of the "
+                            "thatch; rows of soldiers asleep in their padded coats; the whole camp spreads toward the bottom of the "
                             "frame, toward the south.")],
          audio="near silence, cold wind, ONE metallic hammer clang on the anvil (the iron motif), then a very low sub-bass hum",
          final="the valley full of torches, spreading toward the bottom of the frame"),
@@ -121,13 +120,13 @@ CLIPS = [
     dict(k="E", name="Như mây đen", label="", chuyen="cat", who=N, voice=NARR, multi=True,
          line=(1.0, 7.0, "Họ kéo đến… như mây đen. Bên kia sông."),
          subs=[(1.0, 4.4, "Họ kéo đến… / như mây đen."), (5.4, 7.0, "Bên kia sông.")],
-         img=("From behind bamboo stakes on an earth rampart, across a 100 m river a vast Song army in iron lamellar armor "
-              "pouring over a ridge under a grey winter sky, huge wooden trebuchets being raised, realistic, vertical 9:16."),
+         img=("From behind bamboo stakes on an earth rampart, across a 100 m river a vast Song army in dull red-brown padded coats (a few dark iron lamellar vests) "
+              "pouring over a ridge under a grey winter sky, huge wooden traction trebuchets being raised, realistic, vertical 9:16."),
          story=("The Song army arrives on the far bank and opens fire. Function: Pressure, escalating. Emotion: the cold "
                 "weight of numbers. Cause and effect: twenty men haul, the 12 m arm swings, a stone flies across the river."),
          shots=[(0.0, 4.0, "Over-the-shoulder, 50mm, from behind the bamboo stakes in the foreground (bottom of frame): a Lý "
                            "soldier's hand grips a stake, knuckles white; across the river at the top of the frame a vast "
-                           "Song army in rusted iron armor pours over the ridge like a dark cloud."),
+                           "Song army in dull red-brown padded coats pours over the ridge like a dark cloud."),
                 (4.0, 7.0, "Cut to. Medium, 35mm, on the far bank: twenty men haul on the ropes of a 12 m wooden "
                            "trebuchet, rope fibres straining, backs arched, boots sliding in the mud."),
                 (7.0, 10.0, "Cut to. Wide, 24mm: the long arm swings up and releases; a stone the size of a cooking pot "

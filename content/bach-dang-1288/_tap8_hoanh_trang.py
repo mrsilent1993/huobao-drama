@@ -118,10 +118,10 @@ SCENES = {
     "X": dict(name="Boong thuyền giặc hỗn loạn",
               lock=("SCENE X (keep IDENTICAL in every clip of this scene): the crowded deck of a big Yuan junk stuck on the "
                     "stakes as the tide falls, the deck tilting more and more, coils of rope, sacks and crates; Yuan soldiers "
-                    "in iron lamellar armor shove long bamboo poles against the stake logs below, others cut ropes and throw "
+                    "in leather lamellar armor and round helmets shove long bamboo poles against the stake logs below, others cut ropes and throw "
                     "crates overboard; an officer shouts orders; other stuck junks all around."),
               img=("Cinematic shot on the crowded tilting deck of a big wooden war junk stuck on thick stake logs at falling "
-                   "tide, soldiers in iron lamellar armor shoving long bamboo poles against the stakes below, others throwing "
+                   "tide, soldiers in leather lamellar armor and round helmets shoving long bamboo poles against the stakes below, others throwing "
                    "crates overboard, coils of rope and sacks, other stuck junks all around, realistic, vertical 9:16."),
               amb=f"shouts, creaking and groaning timber, poles scraping on wood, splashes of crates, {EPIC} tense"),
     "G": dict(name="Mạn và boong thuyền giặc",
