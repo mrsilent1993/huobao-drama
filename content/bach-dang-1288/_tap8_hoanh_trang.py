@@ -15,15 +15,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # Làm lại 30/11 (anh góp ý: cảnh đánh nhau không thật). Video AI dựng giao tranh giả vì múa vũ khí và vũ khí chạm người;
 # nên quay như phóng sự, ít người trong cận cảnh, thể hiện trận đánh bằng sức ép và hậu quả.
-COMBAT = ("COMBAT REALISM (most important): film it like real documentary footage by a cameraman caught inside the "
-          "battle, NOT a choreographed action scene. Handheld camera at chest height that shakes, stumbles and is often "
-          "partly blocked by shields, smoke, spray and other men; dull natural light, muted colours, motion blur. Show the "
-          "fighting through PRESSURE and CONSEQUENCES: men leaning their whole weight into rattan shields, spear shafts "
-          "knocking on shields, arrows thudding into wood, mud sucking at legs, men slipping and pulling each other up, "
-          "heavy breathing, long pauses. Close shots hold only 3 to 6 people; big crowds appear only far away in wide "
-          "shots. Everyone moves slowly and heavily like tired men in knee-deep mud. NO sword fencing, NO weapon touching a "
-          "body, NO one-on-one duels, NO spinning, jumping or acrobatics, NO slow-motion hero poses, NO clean "
-          "choreography, NO superhuman strength. No blood, no wounds, nobody killed, nobody falls into deep water.")
+COMBAT = ("COMBAT REALISM (most important): like documentary footage by a cameraman caught inside the battle, not "
+          "choreography. Handheld at chest height, shaking, partly blocked by shields and smoke. Show the fight through "
+          "pressure and consequences: men leaning into rattan shields, spear shafts knocking on shields, arrows thudding "
+          "into wood, mud sucking at legs, men slipping and pulling each other up. Only 3 to 6 people in close shots; "
+          "everyone moves slowly and heavily. NO sword fencing, NO weapon touching a body, NO duels, NO jumping or "
+          "spinning, NO posing. No blood, no wounds, nobody killed, nobody falls into deep water.")
 
 ENT = dict(ENT)
 ENT["drum"] = ("WAR DRUM: a bronze-studded war drum about 2 m across on a wooden frame on a hilltop 80 m above the river, "
@@ -231,17 +228,29 @@ VOICE = {"tu": V_TU, "cai": V_CAI, "quan": V_QUAN, "narr": V_NARR}
 HOI = {1: "Hồi 1 · Bày trận", 4: "Hồi 2 · Nhử địch", 7: "Hồi 3 · Nước rút", 13: "Hồi 4 · Giao tranh", 17: "Hồi 5 · Kết"}
 
 
+# Bản 01/12: kiểu trailer điện ảnh của game chiến thuật (như trailer Như Nguyệt bản 4), người đóng thật.
+GAME = ("Visual style, locked for every clip: the cinematic reveal-trailer look of a big-budget historical strategy game, "
+        "but photorealistic live-action with real actors, ships, mud and fire: deep shadows, low sun or firelight raking "
+        "through thick smoke, god rays, floating dust and embers, silhouettes against smoke, shallow depth of field, rich "
+        "film grain, warm-orange and teal grade, IMAX anamorphic look.")
+SLOW = ("SLOW MOTION: the whole clip is shot at a high frame rate and played about four times slower: spray, splinters, "
+        "smoke, embers and dust hang in the air, sails and cloth move heavily; the narration stays at normal speed over the "
+        "slow images.")
+NO_SLOW = {13}  # lội bùn, ném móc: giữ tốc độ thật như phóng sự
+
+
 def video_prompt(c):
     a, b, text = c["line"]
+    slow = c["who"] == "narr" and CLIPS.index(c) + 1 not in NO_SLOW
     sc = SCENES[c["scene"]]
     face = FACE + "." if c["who"] == "tu" or "Anh Tư" in c["cam"] or c["scene"] in ("R", "E", "K") else ""
     return " ".join(x for x in [
         tieng_viet(WHO[c["who"]], VOICE[c["who"]], loi_muse(text), a, b),
-        "One continuous 10-second shot, no cut.", f"Camera: {c['cam']}.",
+        "One continuous 10-second shot, no cut.", SLOW if slow else "", f"Camera: {c['cam']}.",
         (COMBAT if c.get("combat") else ""),
         (f"THE ONE SPECTACLE of this clip, cause and effect in order: {c['spec']}." if c.get("spec") else ""),
-        " ".join(ENT[k] for k in c.get("ent", [])), sc["lock"], face, BASE,
-        AUDIO.format(amb=sc["amb"]), TECH if c.get("spec") and not c.get("combat") else "",
+        " ".join(ENT[k] for k in c.get("ent", [])), sc["lock"], face, BASE, GAME,
+        AUDIO.format(amb=sc["amb"]),
         (f"Final frame: {c['end']}, stable and clean." if c.get("end") else ""), SO_RULE] if x)
 
 
@@ -339,6 +348,7 @@ def main():
           "**Làm lại 30/11 theo ý anh:** thêm cảnh **cai đội gọi \"Thằng Tư! Đừng ngâm nước nữa! Lên thuyền đánh!\"** (clip 10) và rải đoạn hài khoảng mỗi 20–30 giây để giữ chân người xem: Anh Tư nhìn đầu gối (clip 2), quan Nguyên \"tắm sáng à?\" (clip 5), bị kéo lên thuyền như khúc gỗ \"các bác cứ tưởng em cũng là cái cọc\" (clip 11), khiên cắm tên (clip 14), trượt trên boong nghiêng cùng ôm một cột buồm với lính Nguyên (clip 15). Tập 8 bản cũ (`bd1288-tap8-song-thanh-rung.md`) vẫn giữ để anh chọn.", "",
           "**Sửa 01/12 theo ý anh:** bỏ clip 6 (Anh Tư ngâm nước đến thắt lưng) và clip 9 (Anh Tư ngâm nước đến đầu gối), thay bằng **hai cảnh chiến trường**: clip 6 quân Trần nằm phục trong rừng đước nhìn hạm đội đi qua ngay trước mặt; clip 9 trên boong thuyền giặc hỗn loạn, lấy sào đẩy cọc, chặt dây, vứt hàng mà thuyền không nhúc nhích.", "",
           "**Sửa 30/11 (cảnh đánh nhau không thật):** các clip giao tranh (13–16) viết lại theo kiểu phóng sự chiến trường: máy cầm tay rung, bị khói, khiên che bớt; cận cảnh chỉ 3–6 người; trận đánh thể hiện bằng sức ép và hậu quả (khiên đẩy khiên, cán giáo gõ vào khiên, tên cắm vào gỗ, trượt bùn, kéo nhau dậy); cấm múa kiếm, cấm vũ khí chạm người, cấm đấu tay đôi, cấm quay chậm tạo dáng. Đoạn quy tắc này đặt ngay sau lời thoại trong prompt.", "",
+          "**Bản 01/12 (kiểu trailer điện ảnh game chiến thuật, như trailer Như Nguyệt bản 4):** khối kiểu hình khóa chung cho cả 18 clip: nắng thấp hoặc ánh lửa xuyên khói dày, tia sáng, bụi và tàn lửa lơ lửng, bóng người nổi trên nền khói và trời, bóng đen sâu, màu cam pha xanh. **Quay chậm khoảng 4 lần ở các clip người dẫn kể** (1, 3, 4, 6, 7, 8, 9, 12, 16, 17; lời dẫn vẫn tốc độ thường); clip có người nói trên hình (Anh Tư, cai đội, quan Nguyên) và clip 13 (lội bùn, ném móc, kiểu phóng sự) giữ tốc độ thường. Không cờ, Hưng Đạo vương chỉ từ phía sau như cũ.", "",
           "## Năm hồi", "",
           "- **Hồi 1 · Bày trận (clip 1–3):** cọc nằm dưới nước triều; Anh Tư ngâm nước đến ngực; Hưng Đạo vương (từ phía sau) trên núi nhìn xuống.",
           "- **Hồi 2 · Nhử địch (clip 4–6):** thuyền nhẹ giả thua, 400 chiến thuyền phủ kín sông; quan Nguyên cười \"tắm sáng à?\"; quân Trần nằm phục trong rừng đước hai bên bờ.",
