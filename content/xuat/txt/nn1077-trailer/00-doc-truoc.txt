@@ -1,4 +1,4 @@
-Trailer "Như Nguyệt 1077" (làm lại lần 3, theo skill cinematic director) · 8 clip × 10 giây (Muse)
+Trailer "Như Nguyệt 1077" (bản 4: trailer điện ảnh kiểu game chiến thuật, quay chậm) · 8 clip × 10 giây (Muse)
 
 1. Tạo ảnh khung đầu từng cảnh trước (anh-canh-*.txt), mỗi cảnh một lần, dùng chung cho các clip cùng cảnh.
 2. Mỗi clip: dán nội dung clip-NN.txt vào Muse, đính kèm ảnh khung đầu của cảnh đó + anh_tu_ref.png (clip có Anh Tư).

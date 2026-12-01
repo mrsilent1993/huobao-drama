@@ -28,22 +28,26 @@ BASE = "nn1077-trailer"
 
 MULTI = ("Important direction: this must be a clearly edited multi-shot sequence with visible hard cuts between the "
          "shots listed below. Do not generate a single continuous take. Each shot has a different camera angle and "
-         "framing. The tone is serious historical war drama, documentary realism.")
+         "framing. The tone is an epic historical war trailer.")
 SINGLE = "Important direction: one continuous take, no cuts, slow and quiet."
-STYLE = ("Visual style, locked for every clip of this trailer: photorealistic live-action historical war film, real "
-         "locations, real extras, full-size boats, real mud and fire; desaturated steel-blue shadows with warm firelight "
-         "highlights, low contrast, organic 35mm film grain, volumetric mist and wood smoke; worn textures: frayed rattan, "
-         "rust spots on iron lamellar armor, soot, wet mud, chipped lacquer. Camera: simulated IMAX film camera with "
-         "Panavision C-series anamorphic lenses for wides (24mm), Sony Venice with Canon K-35 for medium and close shots "
-         "(50mm, 85mm), 100mm macro for inserts. Handheld shot. Throughout, maintain an extremely subtle, breath-like "
-         "camera float to enhance presence.")
+STYLE = ("Visual style, locked for every clip of this trailer (bản 4, 01/12): shot like the cinematic reveal trailer of a "
+         "big-budget historical strategy game, but photorealistic live-action with real actors, real extras, real fire "
+         "and real mud: night, dusk and dawn; deep black shadows; warm orange torchlight and firelight against cold blue "
+         "moonlight; thick wood smoke, floating embers, volumetric god rays through smoke; dramatic silhouettes against fire; "
+         "shallow depth of field, subtle anamorphic flares from torches; slow dolly, crane and push-in moves; rich film "
+         "grain, crushed blacks, warm-orange and teal grade. Camera: simulated IMAX film camera with Panavision C-series "
+         "anamorphic lenses (24mm wides, 50mm and 85mm closer shots, 100mm macro inserts). Handheld shot. Throughout, "
+         "maintain an extremely subtle, breath-like camera float to enhance presence.")
+SLOW = ("SLOW MOTION: the whole clip is shot at a high frame rate and played about four times slower: embers drift, "
+        "smoke curls, sparks and water drops hang in the air, cloth and hair move heavily; the narration stays at normal "
+        "speed over the slow images.")
 GEO = ("Geography, kept in every shot: the Song side is always far away or at the top of the frame; the Lý earth rampart "
        "with bamboo stakes is always in the foreground at the bottom of the frame; the river runs across the frame "
        "between them.")
 GUARD = ("Vietnam, Lý dynasty: soldiers with topknots and black-lacquered teeth, brown and indigo cotton tunics patched at "
          "the elbows; Song soldiers in rusted iron lamellar armor. The young Lý king never appears; General Lý Thường Kiệt "
          "is seen ONLY from behind. No text, no subtitles, no logos, NO FLAGS OR BANNERS, no blood, no gore, no dead "
-         "bodies, nobody killed on screen, no children, no game-engine look, no plastic skin, no slow-motion hero poses, "
+         "bodies, nobody killed on screen, no children, no game-engine look, no plastic skin, no posing for the camera, "
          "no sword fencing, no weapon touching a body.")
 NARR = V_NARR + "; a grave legend-teller who leaves long silences between phrases, the SAME narrator voice in every clip"
 CHANT = ("a deep, echoing, solemn male voice reciting slowly like a temple chant, OFF-SCREEN; nobody on screen moves "
@@ -152,21 +156,23 @@ CLIPS = [
     dict(k="G", name="Nam quốc sơn hà", label="Theo truyền tụng", chuyen="cat", who="a SOLEMN OFF-SCREEN VOICE reciting a poem",
          voice=CHANT, multi=True, line=(2.0, 7.0, "Nam quốc sơn hà, Nam đế cư."),
          subs=[(2.0, 7.0, "Nam quốc sơn hà / Nam đế cư.")],
-         img=("Night, a small old temple with a curved tiled roof on a river bank, incense smoke drifting out of open doors "
-              "in warm candlelight, soldiers with soot on their faces kneeling outside, realistic, vertical 9:16."),
-         story=("Out of the silence a verse is heard from the riverside temple (according to legend), and at dawn the line "
-                "stands again; the cracked stake is bound with fresh rope. Function: Shift. Emotion: resolve reborn."),
-         shots=[(0.0, 2.0, "Macro, 100mm, static: total darkness, then one candle flame catches and steadies."),
-                (2.0, 6.5, "Cut to. Medium, 50mm, slow push-in motivated by the voice: incense smoke drifts out of the "
-                           "doors of a small old temple; outside, a kneeling soldier with soot-streaked cheeks lifts his "
-                           "head, his eyes open, his lips stay closed."),
-                (6.5, 10.0, "Cut to. Wide, 24mm, dawn: along the rampart the whole line of soldiers is standing again, "
-                            "shields up; in the foreground a hand ties fresh rope around the cracked bamboo stake and pulls "
-                            "it tight.")],
-         audio="silence, ONE temple bell, the chant echoes; at the dawn shot ONE wooden mallet knock on bamboo (the bamboo "
-               "motif returns) and the choir swells once and holds",
-         final="the cracked stake bound with fresh rope, the line of soldiers standing behind it at dawn"),
-    dict(k="H", name="Anh Tư", label="", chuyen="fadeblack:0.6", who="ANH TƯ", voice=V_TU, multi=False, face=True,
+         img=("Night, seen from directly behind a broad general in a dark cloak over worn armor standing on top of an earth "
+              "rampart with his arms spread wide, facing thousands of soldiers below holding torches that fill the whole "
+              "field like a sea of fire, embers and smoke in the air, no flags, realistic, vertical 9:16."),
+         story=("Out of the silence a verse is heard (according to legend) and the army rises. Function: Shift, the emotional "
+                "peak. Emotion: resolve reborn. The general is Lý Thường Kiệt, seen ONLY from behind, his face never visible."),
+         shots=[(0.0, 2.0, "Macro, 100mm, static: total darkness, then one candle flame catches and steadies, embers drifting "
+                           "upward in slow motion."),
+                (2.0, 6.5, "Cut to. Wide, 24mm, from directly behind the general standing on top of the earth rampart at "
+                           "night: in slow motion he spreads his arms wide; below him thousands of Lý soldiers holding "
+                           "torches fill the whole field like a sea of fire, smoke and embers rising, his frayed cloak "
+                           "lifting in the hot wind; the camera pushes slowly toward his back, motivated by the voice."),
+                (6.5, 10.0, "Cut to. Medium, 50mm, low among the soldiers: in slow motion they raise their rattan shields "
+                            "and spears together, torchlight flaring on soot-streaked faces with set jaws, lips closed.")],
+         audio="silence, ONE temple bell, the chant echoes over the field; on the raised shields ONE deep drum hit and the "
+               "choir swells once and holds",
+         final="thousands of torches and raised shields below the general's back"),
+    dict(k="H", name="Anh Tư", label="", chuyen="fadeblack:0.6", who="ANH TƯ", voice=V_TU, multi=False, face=True, slow=False,
          line=(1.6, 7.6, "Em không biết chữ Hán… mà câu đó, em nghe là hiểu."),
          subs=[(1.6, 7.6, "Em không biết chữ Hán… / mà câu đó, / em nghe là hiểu.")],
          img=("Quiet misty dawn on an earth rampart by a river, {FACE}, sitting on the rampart beside a cracked bamboo stake "
@@ -194,7 +200,7 @@ def video_prompt(c):
     timeline = " ".join(f"Shot {i}, {s:.1f}-{e:.1f}s: {d}" for i, (s, e, d) in enumerate(c["shots"], 1))
     return " ".join(x for x in [
         tieng_viet(c["who"], c["voice"], loi_muse(text), a, b),
-        MULTI if c["multi"] else SINGLE,
+        MULTI if c["multi"] else SINGLE, SLOW if c.get("slow", True) else "",
         (f"Character lock: Anh Tư is the person in the reference photo, the same face, hair and clothes: {FACE}."
          if c.get("face") else ""),
         f"Generate a 10-second {'multi-shot' if c['multi'] else 'single-shot'} historical war film trailer clip, "
@@ -208,7 +214,12 @@ def main():
     plan = [f"# Dựng: python3 ../tools/tiktok.py {BASE}.plan.txt {BASE}.mp4  (một bản dùng chung TikTok, YouTube, Facebook)",
             f"hook: {HOOK}", f"end: {END}", "end_giay: 2.0", "nhan: AI tái hiện · dựa trên sử liệu", ""]
     subs = []
-    md = ["# Trailer \"Như Nguyệt 1077\" (làm lại lần 3, theo skill cinematic director)", "",
+    md = ["# Trailer \"Như Nguyệt 1077\" (bản 4: trailer điện ảnh kiểu game chiến thuật, quay chậm)", "",
+          "**Bản 4 (01/12, theo ảnh anh gửi):** không khí trailer điện ảnh của game chiến thuật: ban đêm, rừng đuốc, khói và "
+          "tàn lửa bay, ánh lửa cam đối ánh trăng xanh, bóng đen sâu, **quay chậm khoảng 4 lần** ở clip 1–7 (lời dẫn vẫn tốc độ "
+          "thường); clip 8 Anh Tư tốc độ thường để khớp miệng. **Khung chủ đạo** (clip 7): Lý Thường Kiệt từ phía sau, đứng "
+          "trên lũy **dang tay trước ba quân** cầm đuốc như biển lửa. Không chép cảnh của trailer nào; **không cờ** (thay bằng "
+          "rừng đuốc); không đưa tên trò chơi vào prompt.", "",
           f"**{len(CLIPS)} clip Muse, khoảng 79 giây.** Viết theo skill *cinematic-director-video* (smixs/visual-skills, "
           "tác giả Serge Shima, CC BY 4.0): **dàn dựng trước, cú pháp sau**; giữ phần khóa tông màu và âm thanh từng nhịp "
           "(skill *shortfilm-prompt*) và khoảnh khắc nguyên nhân → kết quả (skill *Seedance*).", "",
