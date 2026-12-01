@@ -12,10 +12,10 @@ clip: nn1077-trailer-5.mp4 |  | chuyen=cat
 clip: nn1077-trailer-6.mp4 | Biện Kinh | chuyen=cat
 clip: nn1077-trailer-7.mp4 |  | chuyen=cat
 clip: nn1077-trailer-8.mp4 |  | chuyen=cat
-clip: nn1077-trailer-9.mp4 | Bờ bắc sông Như Nguyệt · năm 1076 | chuyen=fadeblack:0.5
-clip: nn1077-trailer-10.mp4 |  | chuyen=cat
-clip: nn1077-trailer-11.mp4 | Theo truyền tụng | chuyen=cat
-clip: nn1077-trailer-12.mp4 |  | chuyen=fadeblack:0.6
+clip: nn1077-trailer-9.mp4 | Biện Kinh · năm 1076 | chuyen=fadeblack:0.5
+clip: nn1077-trailer-10.mp4 | Sông Như Nguyệt · đầu năm 1077 | chuyen=cat
+clip: nn1077-trailer-11.mp4 | Biện Kinh · mùa xuân năm 1077 | chuyen=cat
+clip: nn1077-trailer-12.mp4 |  | chuyen=cat
 
 sub: 1 | 0.4-9.2 | Quan chủ chiến: / Bệ hạ, Giao Chỉ nhỏ bé. / Một trận là xong, / mở đất phương Nam, / công lớn muôn đời. / Thần xin cầm quân!
 sub: 2 | 0.4-8.8 | Quan chủ hòa: / Phía bắc còn Liêu, / phía tây còn Tây Hạ. / Dồn quân xuống nam / là bỏ trống cửa nhà!
@@ -26,7 +26,7 @@ sub: 5 | 5.0-9.2 | Có một người / không chờ giặc đến cửa.
 sub: 6 | 0.4-9.2 | Lính báo tin: / Bẩm! Khâm Châu, / Liêm Châu đã mất. / Quân Giao Chỉ / vây Ung Châu / đã hơn một tháng!
 sub: 7 | 0.4-8.4 | Quan chủ chiến: / Là lỗi biên quan! / Quân giữ biên ăn hại, / để giặc vào / như chỗ không người!
 sub: 8 | 0.4-9.2 | Quan chủ hòa: / Không phải lỗi biên quan. / Lỗi là ở đây, / ở chính cái bàn này, / nơi ta coi thường họ.
-sub: 9 | 0.4-9.2 | Tướng Tống: / Lần này ta đem đại quân. / Trước mặt chúng / chỉ còn một con sông. / Qua sông, là Thăng Long.
-sub: 10 | 0.8-8.4 | Nhưng con sông ấy / có cọc tre, có nỏ… / và có một bài thơ.
-sub: 11 | 2.0-7.0 | Nam quốc sơn hà / Nam đế cư.
-sub: 12 | 1.6-7.6 | Em không biết chữ Hán… / mà câu đó, / em nghe là hiểu.
+sub: 9 | 0.4-8.8 | Quan chủ chiến: / Bệ hạ đã quyết. / Lần này đem đại quân, / đánh thẳng Thăng Long, / không cho chúng / kịp trở tay.
+sub: 10 | 0.8-9.0 | Đại quân Tống / kéo đến sông Như Nguyệt… / rồi dừng lại / trước một hàng cọc tre.
+sub: 11 | 0.4-9.2 | Quan đọc tấu: / Bẩm, quân ta / không qua được sông. / Thuyền không tới, / lương cạn, / bệnh dịch lan khắp trại.
+sub: 12 | 0.8-9.0 | Lão thần: / Ba đường ta tính cho họ… / họ không đi đường nào. / Giờ thì ta… / chỉ còn một đường: / giảng hòa.

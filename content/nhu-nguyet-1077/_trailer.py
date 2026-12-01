@@ -42,7 +42,7 @@ STYLE_DAY = ("Visual style for this DAYTIME clip (bản 5, 02/12): the daylight 
              "that compress massed formations into a wall of men; very shallow depth of field, the background a soft blur "
              "of ranks; slow lateral tracking and slow push-ins; rich film grain, IMAX anamorphic look. Handheld shot. "
              "Throughout, maintain an extremely subtle, breath-like camera float to enhance presence.")
-DAY = {"A", "B", "C", "D", "F", "G", "H", "I", "M"}  # cảnh ngày theo kiểu trailer ban ngày; còn lại giữ kiểu đêm ánh đuốc (bản 4)
+DAY = {"A", "B", "C", "D", "F", "G", "H", "N", "O", "P", "Q"}  # cảnh ngày theo kiểu trailer ban ngày; còn lại giữ kiểu đêm ánh đuốc (bản 4)
 
 SLOW = ("SLOW MOTION: the whole clip is shot at a high frame rate and played about four times slower: embers drift, "
         "smoke curls, sparks and water drops hang in the air, cloth and hair move heavily; the narration stays at normal "
@@ -336,118 +336,138 @@ CLIPS = [{'k': 'A',
              'throne far behind the curtain.')],
   'audio': 'one finger tapping paper, a distant drum, silence',
   'final': 'the silent hall around the map table'},
- {'k': 'I',
-  'name': 'Chỉ một con sông',
-  'label': 'Bờ bắc sông Như Nguyệt · năm 1076',
+ {'k': 'N',
+  'name': 'Bệ hạ đã quyết',
+  'label': 'Biện Kinh · năm 1076',
   'chuyen': 'fadeblack:0.5',
-  'who': 'THE SONG COMMANDER (an unnamed fictional commander)',
-  'voice': 'a deep, hard, measured male voice of a commander in his 50s speaking Vietnamese with a slight foreign '
-           'accent, every word clear',
-  'multi': False,
+  'who': 'THE WAR-PARTY MINISTER (unnamed, fictional)',
+  'voice': 'a loud, forceful, ambitious male voice of a Song minister in his 40s speaking Vietnamese with a slight '
+           'foreign accent, every word clear',
+  'multi': True,
   'slow': False,
-  'geo': True,
-  'pre': 'Tướng Tống: / ',
-  'line': (0.4, 9.2, 'Lần này ta đem đại quân. Trước mặt chúng chỉ còn một con sông. Qua sông, là Thăng Long.'),
+  'line': (0.4,
+           8.8,
+           'Bệ hạ đã quyết. Lần này đem đại quân, đánh thẳng Thăng Long, không cho chúng kịp trở tay.'),
   'subs': [(0.4,
-            9.2,
-            'Tướng Tống: / Lần này ta đem đại quân. / Trước mặt chúng / chỉ còn một con sông. / Qua sông, là Thăng '
-            'Long.')],
-  'img': 'Golden dusty daylight on the north bank of a river, telephoto shot: in the foreground, in profile, an '
-         'unnamed Song commander in ornate dark iron lamellar armor, a long black cloak and a tall black hat, a thin '
-         'grey beard; beside him a young aide in a pale blue robe; behind them, compressed into a soft blur, endless '
-         'ranks of Song soldiers in red-brown padded coats and wide-brimmed hats filling the plain in dust haze, no '
-         'flags, realistic, vertical 9:16.',
-  'story': 'A year later the Song army reaches the river. Function: Power. Emotion: overwhelming confidence. The '
-           'commander is an unnamed fictional character, not a real named general.',
+            8.8,
+            'Quan chủ chiến: / Bệ hạ đã quyết. / Lần này đem đại quân, / đánh thẳng Thăng Long, / không cho '
+            'chúng / kịp trở tay.')],
+  'img': 'Cold grey winter light in a great Song palace hall in Biện Kinh: tall red lacquered pillars; a long low '
+         'table with a large painted map of rivers and mountains (only blurred ink marks, no writing); the war party '
+         'in dark-red robes on the LEFT, the peace party in green robes on the RIGHT, all with black winged hats; '
+         'far behind, an empty raised throne behind a half-drawn gauze curtain (the emperor is never seen); incense '
+         'smoke; the broad war-party minister in a dark-red robe stands triumphant at the map, the peace party bowed '
+         'and silent, realistic, vertical 9:16.',
+  'story': 'Months later the war party has won the argument. Function: Power. Emotion: triumph on one side, silence '
+           'on the other. Unnamed fictional ministers in the same hall as clips 1-8; historical basis: in 1076 the '
+           'Song sent a great army; in early 1077 it could not cross the Như Nguyệt river, short of food and boats '
+           'and struck by disease, and the war ended in a negotiated peace.',
   'shots': [(0.0,
+             7.5,
+             'Medium, 50mm, low angle: in cold grey winter light the war-party minister stands at the head of the '
+             'map table, chin raised, and speaks loudly; he sweeps his hand across the map from north to south; the '
+             'red-robed men behind him straighten with pride.'),
+            (7.5,
              10.0,
-             'Telephoto, 300mm, slow lateral track: the commander stands in profile looking across the river, chin '
-             'raised; his aide glances up at him; behind them the endless ranks fill the plain in the golden dust; '
-             'he speaks without turning his head, slowly, certain.')],
-  'audio': 'wind, the creak of armor and leather, thousands of feet marching in the distance, low drums',
-  'final': 'the commander in profile, the endless army behind him'},
- {'k': 'K',
-  'name': 'Con sông có người giữ',
-  'label': '',
+             'Cut to. Medium close, 85mm: across the table the old green-robed minister bows his head and closes his '
+             'eyes; the very old minister at the far end does not move.')],
+  'audio': 'a heavy palace gong, a hand sweeping across paper, the low war drums starting far away',
+  'final': 'the old green-robed minister with his eyes closed, the war party standing proud behind'},
+ {'k': 'O',
+  'name': 'Dừng lại trước một dòng sông',
+  'label': 'Sông Như Nguyệt · đầu năm 1077',
   'chuyen': 'cat',
   'who': 'the NARRATOR (off-screen voice-over)',
   'voice': None,
   'multi': True,
-  'geo': True,
-  'combat': True,
-  'line': (0.8, 8.4, 'Nhưng con sông ấy có cọc tre, có nỏ… và có một bài thơ.'),
-  'subs': [(0.8, 8.4, 'Nhưng con sông ấy / có cọc tre, có nỏ… / và có một bài thơ.')],
-  'img': 'Night on a river, bamboo rafts crowded with Song soldiers holding tall shields crossing toward an earth '
-         'rampart lined with sharpened bamboo stakes, torches flaring, realistic, vertical 9:16.',
-  'story': 'The crossing fails against the bamboo line. Function: Crack. Emotion: the confidence breaks. Documentary '
-           'realism in the fight, slow motion on the spectacle.',
+  'line': (0.8, 9.0, 'Đại quân Tống kéo đến sông Như Nguyệt… rồi dừng lại trước một hàng cọc tre.'),
+  'subs': [(0.8, 9.0, 'Đại quân Tống / kéo đến sông Như Nguyệt… / rồi dừng lại / trước một hàng cọc tre.')],
+  'img': 'Golden dusty daylight, long-lens shot from the south bank of a 100 m wide river: in the foreground an '
+         'earth rampart with rows of sharpened bamboo stakes; across the river an endless Song army in red-brown '
+         'padded coats and wide-brimmed hats halted along the north bank in dust haze, no flags, realistic, vertical '
+         '9:16.',
+  'story': 'The great army arrives and stops before the river line. Function: Pressure meets the obstacle. Emotion: '
+           'the huge advance frozen.',
   'shots': [(0.0,
-             3.5,
-             'Wide, 24mm, slow motion: rafts crowded with Song soldiers pole across the black water toward the '
-             'torchlit rampart.'),
-            (3.5,
+             5.0,
+             'Telephoto, 400mm, compressed, slow motion: column after column of Song soldiers in red-brown padded '
+             'coats pours down the plain toward the river in golden dust, wide-brimmed hats bobbing.'),
+            (5.0,
+             10.0,
+             'Cut to. Wide, 24mm, from behind the bamboo stakes on the south rampart, slow motion: across the 100 m '
+             "river the whole front rank halts at the water's edge; the army stops and spreads along the bank as far "
+             "as the eye can see; a bamboo stake in the foreground, a Lý soldier's hand resting on it, knuckles "
+             'white.')],
+  'audio': 'marching like thunder, then it stops; wind over the water; one wooden knock on bamboo',
+  'final': 'the Song army halted along the far bank behind the bamboo stakes',
+  'geo': True},
+ {'k': 'P',
+  'name': 'Tin bại trận',
+  'label': 'Biện Kinh · mùa xuân năm 1077',
+  'chuyen': 'cat',
+  'who': 'THE OFFICIAL READING THE REPORT (unnamed, fictional)',
+  'voice': 'a trembling, tired male voice of a Song court official in his 50s reading a report, speaking Vietnamese '
+           'with a slight foreign accent, every word clear',
+  'multi': True,
+  'slow': False,
+  'line': (0.4, 9.2, 'Bẩm, quân ta không qua được sông. Thuyền không tới, lương cạn, bệnh dịch lan khắp trại.'),
+  'subs': [(0.4,
+            9.2,
+            'Quan đọc tấu: / Bẩm, quân ta / không qua được sông. / Thuyền không tới, / lương cạn, / bệnh dịch lan '
+            'khắp trại.')],
+  'img': 'Dim grey light in a great Song palace hall in Biện Kinh: tall red lacquered pillars; a long low table with '
+         'a large painted map of rivers and mountains (only blurred ink marks, no writing); the war party in '
+         'dark-red robes on the LEFT, the peace party in green robes on the RIGHT, all with black winged hats; far '
+         'behind, an empty raised throne behind a half-drawn gauze curtain (the emperor is never seen); incense '
+         'smoke; an official in a dark robe stands in the middle holding an unrolled report with only blurred marks, '
+         'the ministers on both sides listening in silence, realistic, vertical 9:16.',
+  'story': 'The report from the river reaches the same hall. Function: Impact. Emotion: dread, then shame. Unnamed '
+           'fictional ministers in the same hall as clips 1-8; historical basis: in 1076 the Song sent a great army; '
+           'in early 1077 it could not cross the Như Nguyệt river, short of food and boats and struck by disease, '
+           'and the war ended in a negotiated peace.',
+  'shots': [(0.0,
              7.0,
-             'Cut to. Handheld at chest height, 35mm: at the bamboo fence two shield lines lean into each other, '
-             "spear shafts knock on rattan, a Lý soldier's heels slide in the mud; a bamboo stake bends and cracks; "
-             'only three or four men in frame; no fencing, no weapon touching a body.'),
+             'Medium wide, 35mm, slow push-in: in dim grey light an official stands between the two factions and '
+             'reads from an unrolled report, his hands trembling; nobody moves.'),
             (7.0,
              10.0,
-             'Cut to. Wide, 24mm, slow motion: a volley of crossbow bolts rises from the rampart against the moon; '
-             'then cut to black and silence at 9.0s.')],
-  'audio': 'water and rafts, a sudden roar, shields knocking, the crack of bamboo, the whistle of bolts, then total '
-           'silence',
-  'final': 'black, silence'},
- {'k': 'L',
-  'name': 'Nam quốc sơn hà',
-  'label': 'Theo truyền tụng',
-  'chuyen': 'cat',
-  'who': 'a SOLEMN OFF-SCREEN VOICE reciting a poem',
-  'voice': None,
-  'multi': True,
-  'line': (2.0, 7.0, 'Nam quốc sơn hà, Nam đế cư.'),
-  'subs': [(2.0, 7.0, 'Nam quốc sơn hà / Nam đế cư.')],
-  'img': 'Night, seen from directly behind a broad general in a dark cloak over worn armor standing on top of an '
-         'earth rampart with his arms spread wide, facing thousands of soldiers below holding torches like a sea of '
-         'fire, embers and smoke, no flags, realistic, vertical 9:16.',
-  'story': 'Out of the silence the verse is heard (according to legend) and the army rises. Function: Shift, '
-           'emotional peak. Emotion: resolve reborn. Lý Thường Kiệt seen ONLY from behind.',
-  'shots': [(0.0, 2.0, 'Macro, 100mm: darkness, then one candle flame catches; embers drift up in slow motion.'),
-            (2.0,
-             6.5,
-             'Cut to. Wide, 24mm, from directly behind the general on the rampart: in slow motion he spreads his '
-             'arms wide before thousands of soldiers holding torches like a sea of fire; his frayed cloak lifts in '
-             'the hot wind.'),
-            (6.5,
-             10.0,
-             'Cut to. Medium, 50mm, low among the soldiers: in slow motion they raise shields and spears together, '
-             'torchlight on soot-streaked faces with set jaws, lips closed.')],
-  'audio': 'silence, ONE temple bell, the chant echoes over the field, ONE deep drum hit, the choir swells and holds',
-  'final': "thousands of torches and raised shields below the general's back"},
- {'k': 'M',
-  'name': 'Anh Tư',
+             'Cut to. Medium, 50mm: the war-party minister, who stood proudly before, slowly sits down on his heels, '
+             'his fist opening on the map.')],
+  'audio': 'rain on the roof tiles, the rustle of the report, a trembling voice, then silence',
+  'final': 'the war-party minister sitting down, his open hand on the map'},
+ {'k': 'Q',
+  'name': 'Một đường',
   'label': '',
-  'chuyen': 'fadeblack:0.6',
-  'who': 'ANH TƯ',
-  'voice': "Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male "
-           'voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed '
-           'conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never '
-           "whispery, never a different accent, never a different man's voice",
-  'multi': False,
-  'face': True,
+  'chuyen': 'cat',
+  'who': 'THE OLD MINISTER (unnamed, fictional)',
+  'voice': 'a very quiet, slow, dry voice of a very old Song minister in his 70s speaking Vietnamese with a slight '
+           'foreign accent, every word clear; the hall falls silent around him',
+  'multi': True,
   'slow': False,
-  'line': (1.6, 7.6, 'Em không biết chữ Hán… mà câu đó, em nghe là hiểu.'),
-  'subs': [(1.6, 7.6, 'Em không biết chữ Hán… / mà câu đó, / em nghe là hiểu.')],
-  'img': 'Quiet misty dawn on an earth rampart by a river, {FACE}, sitting beside a cracked bamboo stake bound with '
-         'fresh rope, soot on his face, a torn sleeve, a wooden mallet across his knees, realistic, vertical 9:16.',
-  'story': 'Exit. An ordinary soldier sits by the repaired stake and says one dry line. Function: Aftermath and '
-           'final image. Emotion: quiet pride, deadpan.',
+  'line': (0.8, 9.0, 'Ba đường ta tính cho họ, họ không đi đường nào. Giờ thì ta… chỉ còn một đường: giảng hòa.'),
+  'subs': [(0.8,
+            9.0,
+            'Lão thần: / Ba đường ta tính cho họ… / họ không đi đường nào. / Giờ thì ta… / chỉ còn một đường: / '
+            'giảng hòa.')],
+  'img': 'Dim evening light in a great Song palace hall in Biện Kinh: tall red lacquered pillars; a long low table '
+         'with a large painted map of rivers and mountains (only blurred ink marks, no writing); the war party in '
+         'dark-red robes on the LEFT, the peace party in green robes on the RIGHT, all with black winged hats; far '
+         'behind, an empty raised throne behind a half-drawn gauze curtain (the emperor is never seen); incense '
+         'smoke; the very old minister in a grey robe at the far end of the table, the painted map before him, a '
+         'cold cup of tea, the hall almost empty, realistic, vertical 9:16.',
+  'story': 'Callback to clip 3 and 4: the three ways. Function: Aftermath and final image. Emotion: quiet defeat, '
+           'respected, not mocked. Historical: the war ended in a negotiated peace in 1077.',
   'shots': [(0.0,
+             7.0,
+             'Medium close, 85mm, static: in dim evening light the very old minister sits alone at the end of the '
+             'map table; he lifts the brush handle that tapped the three ways in clip 3 and lays it across the map, '
+             'then speaks very quietly.'),
+            (7.0,
              10.0,
-             'One continuous medium shot, 50mm: Anh Tư sits on the rampart beside the cracked bamboo stake bound '
-             'with fresh rope, soot on his cheeks, looks out at the misty river, exhales once, turns to the camera '
-             'and speaks deadpan, the faintest smile; after the line he rests his palm on the stake.')],
-  'audio': 'birdsong, gentle water, one distant wooden mallet knock on bamboo, a soft bamboo flute',
-  'final': "Anh Tư's palm resting on the rope-bound bamboo stake, the misty river behind"}]
+             'Cut to. Wide, 24mm, high angle: the long hall almost empty, the map on the table, the empty throne '
+             'behind the curtain; the light fades.')],
+  'audio': 'evening wind through the hall, a brush laid on paper, one distant bell, the bamboo flute motif',
+  'final': 'the almost empty hall, the brush lying across the map, the light fading'}]
 
 
 HOOK = "Năm 1075 / triều Tống cãi nhau / về một nước nhỏ…"
@@ -474,15 +494,15 @@ def main():
     plan = [f"# Dựng: python3 ../tools/tiktok.py {BASE}.plan.txt {BASE}.mp4  (một bản dùng chung TikTok, YouTube, Facebook)",
             f"hook: {HOOK}", f"end: {END}", "end_giay: 2.0", "nhan: AI tái hiện · dựa trên sử liệu", ""]
     subs = []
-    md = ["# Trailer \"Như Nguyệt 1077\" (bản 7: triều Tống tranh cãi, kiểu trailer \"Hannibal\")", "",
-          f"**{len(CLIPS)} clip Muse, khoảng 1 phút 57 giây.** Bản 7 (02/12, anh góp ý: phải có sự tranh cãi của các quyền thần "
+    md = ["# Trailer \"Như Nguyệt 1077\" (bản 8: triều Tống tranh cãi từ đầu đến cuối, kiểu trailer \"Hannibal\")", "",
+          f"**{len(CLIPS)} clip Muse, khoảng 1 phút 59 giây.** Bản 7 (02/12, anh góp ý: phải có sự tranh cãi của các quyền thần "
           "triều Tống): triều đình chia **hai phe đối mặt qua bàn bản đồ**: phe chủ chiến (áo đỏ sẫm, bên trái) và phe chủ hòa "
           "(áo lục, bên phải); ngai vua trống ở xa sau rèm (không thấy vua). Mỗi lời có cảnh phản ứng của phe kia ngay sau.", "",
           "## Cốt chuyện", "",
           "- **Cãi nhau trước trận (clip 1–4):** chủ chiến \"Giao Chỉ nhỏ bé, một trận là xong, mở đất phương Nam, thần xin cầm quân!\" → chủ hòa \"phía bắc còn Liêu, phía tây còn Tây Hạ, dồn quân xuống nam là bỏ trống cửa nhà!\" → quan trẻ chủ chiến \"ngài sợ cái gì? họ chỉ có ba đường\" → lão thần đặt chén trà xuống: \"nếu họ chọn đường thứ tư… thì sao?\", cả điện im bặt.",
           "- **Đường thứ tư (clip 5):** bàn tay Lý Thường Kiệt (từ phía sau) vạch qua bản đồ, hạm đội ra khơi.",
           "- **Tin dữ và đổ lỗi (clip 6–8):** lính báo tin \"Khâm Châu, Liêm Châu đã mất\" → chủ chiến gạt bút xuống đất \"là lỗi biên quan!\" → chủ hòa gõ ngón tay lên bản đồ: \"lỗi là ở chính cái bàn này, nơi ta coi thường họ\".",
-          "- **Như Nguyệt (clip 9–12):** tướng Tống \"trước mặt chúng chỉ còn một con sông\" → đêm vượt sông, cọc tre nứt, cắt đen → Nam quốc sơn hà, Lý Thường Kiệt dang tay trước biển đuốc → Anh Tư chốt.",
+          "- **Kết (clip 9–12, viết lại 02/12):** quay về chính điện triều Tống: chủ chiến thắng thế \"bệ hạ đã quyết, lần này đem đại quân\" → đại quân Tống kéo đến sông Như Nguyệt… rồi dừng lại trước một hàng cọc tre → quan đọc tấu \"quân ta không qua được sông, thuyền không tới, lương cạn, bệnh dịch\", quan chủ chiến ngồi sụp xuống → lão thần đặt cây bút đã gõ \"ba đường\" ngang bản đồ: \"ba đường ta tính cho họ, họ không đi đường nào; giờ thì ta chỉ còn một đường: giảng hòa\".",
           "- **Nhân vật triều Tống đều không tên, hư cấu**; cơ sở lịch sử: triều Tống chia phe tân pháp và cựu đảng, phía bắc có Liêu, phía tây có Tây Hạ. Dựng nghiêm túc, không bêu riếu. Không cờ; Lý Thường Kiệt chỉ từ phía sau; quân phục đúng thời.", "",
           "**Lịch sử:** 1075 nhà Tống chuẩn bị đánh Đại Việt; Lý Thường Kiệt đem quân đánh trước; Ung Châu bị vây khoảng 42 ngày "
           "rồi thất thủ; phòng tuyến sông Như Nguyệt; quân Tống vượt sông ban đêm. Bài thơ: theo truyền tụng (mức C), có nhãn. "
