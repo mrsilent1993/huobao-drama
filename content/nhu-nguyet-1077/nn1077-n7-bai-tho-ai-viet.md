@@ -123,7 +123,7 @@ Video do AI tạo, dựa trên sử liệu (Việt điện u linh, Lĩnh Nam ch�
 
 **Thẻ:**
 ```
-nam quốc sơn hà tác giả, bài thơ thần, lê hoàn, lý thường kiệt, lý thường kiệt, nhà lý, kháng chiến chống tống, bạch đằng 1288, kháng chiến chống nguyên, nhà trần, lịch sử việt nam, pov lịch sử, anh tư, đại việt, shorts
+nam quốc sơn hà tác giả, bài thơ thần, lê hoàn, lý thường kiệt, lý thường kiệt, nhà lý, kháng chiến chống tống, như nguyệt 1077, sông như nguyệt, lịch sử việt nam, pov lịch sử, anh tư, đại việt, shorts
 ```
 
 Mục **"Sử dụng AI"** (AI use) trong phần Thuộc tính chọn **Có**.

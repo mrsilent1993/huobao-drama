@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Loạt "Như Nguyệt 1075–1077": 8 tập chính (19h, dưới 2 phút) + 8 tập nhỏ (12h, 4 clip, khoảng 39 giây).
 Dùng chung khung dựng `../bach-dang-1288/_nt_engine.py`.
-Chạy: python3 _nguon.py            → dựng cả 16 tập
-      python3 _nguon.py c3 n5       → chỉ dựng tập chính 3 và tập nhỏ 5
+Tập chính c1–c8 làm lại 02/12 theo kiểu trailer: nội dung clip ở `_tap_chinh.py` (phần c1–c8 dưới đây chỉ còn
+dùng cho nguồn sử, đăng bài, tên file).
+Chạy: python3 _nguon.py            → dựng 8 tập nhỏ n1–n8
+      python3 _nguon.py c3 n5       → tập chính 3 (qua _tap_chinh.py) và tập nhỏ 5
 """
 import os
 import sys
@@ -173,7 +175,8 @@ def dang(tieu_de, mo_ta, hoi, ghim, tra_loi, the, nguon="Đại Việt sử ký 
 
 
 COMMON = dict(loat="Như Nguyệt 1077", loat_tag="#nhunguyet1077", loat_fb="#NhuNguyet1077", tag="#lythuongkiet",
-              tag_fb="#LyThuongKiet", base_t=BASE_LY, dir=HERE)
+              tag_fb="#LyThuongKiet", base_t=BASE_LY, dir=HERE,
+              the_duoi="như nguyệt 1077, sông như nguyệt")
 
 
 def ep(key, so, slug, title, era, hook, end, clips, mach, lich_su, d, nho=False):
@@ -760,5 +763,12 @@ EPS["n8"] = ep("n8", "8", "thai-uy-60-tuoi", "Thái úy gần sáu mươi tuổi
 # Trailer: xem _trailer.py (làm lại 30/11 theo kiểu trailer điện ảnh).
 
 if __name__ == "__main__":
-    for k in (sys.argv[1:] or list(EPS)):
-        build(EPS[k])
+    # Tập chính c1–c8 đã làm lại theo kiểu trailer (02/12): dựng bằng _tap_chinh.py; ở đây chỉ còn giữ nguồn sử,
+    # phần đăng bài, tên file của tập chính để _tap_chinh.py dùng lại.
+    keys = sys.argv[1:] or [k for k in EPS if k.startswith("n")]
+    for k in keys:
+        if k.startswith("c"):
+            import _tap_chinh
+            _tap_chinh.build(k)
+        else:
+            build(EPS[k])

@@ -124,7 +124,7 @@ Video do AI tạo, dựa trên sử liệu (Đại Việt sử ký toàn thư, V
 
 **Thẻ:**
 ```
-máy bắn đá, quân tống, như nguyệt, lý thường kiệt, nhà lý, kháng chiến chống tống, bạch đằng 1288, kháng chiến chống nguyên, nhà trần, lịch sử việt nam, pov lịch sử, anh tư, đại việt, shorts
+máy bắn đá, quân tống, như nguyệt, lý thường kiệt, nhà lý, kháng chiến chống tống, như nguyệt 1077, sông như nguyệt, lịch sử việt nam, pov lịch sử, anh tư, đại việt, shorts
 ```
 
 Mục **"Sử dụng AI"** (AI use) trong phần Thuộc tính chọn **Có**.

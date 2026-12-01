@@ -1,0 +1,750 @@
+#!/usr/bin/env python3
+"""8 tập chính "Như Nguyệt 1077" (làm lại 02/12) theo phong cách trailer bản 8 (`_trailer.py`):
+- xen cảnh triều Tống tranh cãi (phe chủ chiến áo đỏ sẫm bên TRÁI, phe chủ hòa áo lục bên PHẢI, lão thần áo xám cuối bàn,
+  ngai vua trống sau rèm) với phía nhà Lý; nhân vật triều Tống đều không tên, hư cấu, dựng nghiêm túc, không bêu riếu;
+- hình kiểu trailer điện ảnh: ban ngày nắng vàng bụi, ống kính tele; ban đêm ánh đuốc; cảnh lớn của dẫn chuyện quay chậm,
+  clip có lời thoại giữ tốc độ thường;
+- Anh Tư vẫn là người lính dẫn chuyện phía Lý, chỉ đùa với Mít hoặc tự trêu mình.
+Tập nhỏ n1–n8 vẫn dựng bằng `_nguon.py`; nội dung đăng bài, nguồn sử của tập chính lấy lại từ `_nguon.py` rồi sửa ở đây.
+Chạy: python3 _tap_chinh.py          → dựng cả 8 tập chính
+      python3 _tap_chinh.py c3 c5    → chỉ dựng tập 3 và 5
+"""
+import os
+import re
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "bach-dang-1288"))
+
+import _nguon as NG  # noqa: E402
+import _trailer as TR  # noqa: E402
+from _nt_engine import dang_bai  # noqa: E402
+from _tap3 import FACE, V_TU, SO_RULE  # noqa: E402
+from _tap8 import V_CAI  # noqa: E402
+from series import loi_muse, tieng_viet  # noqa: E402
+
+# ───────────────────────── Người nói ─────────────────────────
+# khóa: (tên trong prompt, giọng, tiền tố phụ đề, tên trong bảng, bên Tống?)
+SP = {
+    "chien": ("THE WAR-PARTY MINISTER (unnamed, fictional)", TR.CLIPS[0]["voice"], "Quan chủ chiến: / ", "Quan chủ chiến", True),
+    "hoa": ("THE PEACE-PARTY MINISTER (unnamed, fictional)", TR.CLIPS[1]["voice"], "Quan chủ hòa: / ", "Quan chủ hòa", True),
+    "tre": ("THE YOUNG WAR-PARTY OFFICIAL (unnamed, fictional)", TR.CLIPS[2]["voice"], "Quan trẻ chủ chiến: / ",
+            "Quan trẻ chủ chiến", True),
+    "lao": ("THE OLD MINISTER (unnamed, fictional)", TR.CLIPS[3]["voice"], "Lão thần: / ", "Lão thần", True),
+    "msg": ("THE SONG MESSENGER (unnamed)", TR.V_MSG, "Lính báo tin: / ", "Lính báo tin", True),
+    "tau": ("THE OFFICIAL READING THE REPORT (unnamed, fictional)",
+            "a trembling, tired male voice of a Song court official in his 50s reading a report, speaking Vietnamese with "
+            "a slight foreign accent, every word clear", "Quan đọc tấu: / ", "Quan đọc tấu", True),
+    "qt": ("THE SONG STAFF OFFICER (an unnamed fictional officer)", TR.V_GEN, "Quan quân Tống: / ", "Quan quân Tống", True),
+    "lt": ("THE OLD SONG SOLDIER (unnamed)",
+           "a low, tired, gentle male voice of an old foot soldier in his 50s speaking Vietnamese with a slight foreign "
+           "accent, every word clear, homesick", "Lính Tống: / ", "Lính Tống già", True),
+    "tu": ("ANH TƯ", V_TU, "", "Anh Tư", False),
+    "cai": ("THE SQUAD LEADER", V_CAI, "", "Cai đội", False),
+    "narr": (TR.N, TR.NARR, "", "Dẫn chuyện", False),
+    "lk": ("LÝ THƯỜNG KIỆT (seen only from behind)", NG.E.VOICE["lk"], "Thái úy Lý Thường Kiệt: / ", "Lý Thường Kiệt", False),
+    "than": ("a SOLEMN OFF-SCREEN VOICE reciting a poem", TR.CHANT, "", "Giọng đọc thơ", False),
+}
+
+# ───────────────────────── Bối cảnh ─────────────────────────
+COURT = ("a great Song palace hall in Biện Kinh: tall red lacquered pillars; a long low table with a large painted map of "
+         "rivers and mountains (only blurred ink marks, no writing); the war party in dark-red round-collared robes on the "
+         "LEFT, the peace party in green robes on the RIGHT, all with black winged hats; far behind, an empty raised throne "
+         "behind a half-drawn gauze curtain (the emperor is never seen); incense smoke")
+CAST = ("Court cast, the SAME four men in every court clip of the series: the WAR-PARTY MINISTER, a broad man in his 40s "
+        "with a full black beard, dark-red robe, always on the LEFT; the YOUNG OFFICIAL, a lean man in his 30s with a short "
+        "black beard, dark-red robe, on the LEFT beside him; the PEACE-PARTY MINISTER, a man in his 60s with a long white "
+        "beard, green robe, always on the RIGHT; the OLD MINISTER, a very thin man in his 70s in a grey robe, sitting alone "
+        "at the far end of the table with a teacup. Song court officials, not soldiers: no armor in the hall.")
+CAST_IMG = ("on the left a broad minister with a full black beard and a lean young official with a short beard, both in "
+            "dark-red robes; on the right an old minister with a long white beard in a green robe; at the far end a very "
+            "thin old man in a grey robe with a teacup")
+COURT_AMB = "silk rustling, incense, distant palace bells, a low drum"
+
+
+def court(k, name, light):
+    return NG.S(name, f"SCENE {k} (keep IDENTICAL in every clip of this scene): {light} in {COURT}. {CAST}",
+                f"{light.capitalize()} in {COURT}; {CAST_IMG}", COURT_AMB)
+
+
+NB_LOCK = NG.SC["NB"]["lock"].replace("across the 100 m river the Song camp", "the 100 m wide river in front of it")
+NB_IMG = NG.SC["NB"]["img"].replace("an army camp across the river", "a wide river in front")
+SC = dict(NG.SC)
+SC.update({
+    "TT": court("TT", "Triều Tống, nắng vàng (dựng lại)", "warm golden daylight in the sun shafts"),
+    "TX": court("TX", "Triều Tống, mùa đông xám (dựng lại)", "cold grey winter light"),
+    "TD": court("TD", "Triều Tống, chiều mưa tối (dựng lại)", "dim grey light of a rainy evening, rain on the roof tiles"),
+    "NB": dict(NG.SC["NB"], lock=NB_LOCK, img=NB_IMG),
+    "NX": NG.S("Bờ sông Như Nguyệt khi giặc chưa đến",
+               "SCENE NX: the Như Nguyệt river (a stretch of the Cầu river), about 100 m wide, winding through a green plain; "
+               "along the south bank thousands of Lý soldiers and villagers in brown and indigo cotton raise a long earth "
+               "rampart and plant rows of sharpened bamboo stakes; the north bank is still EMPTY.",
+               "Epic aerial of a winding river about 100 m wide through a green plain, thousands of people in brown and "
+               "indigo cotton clothes raising a long earth rampart and planting rows of sharpened bamboo stakes along the "
+               "south bank, the north bank empty",
+               "wind, thousands of hoes and mallets, work chants, low strings"),
+    "TL": NG.S("Lều chỉ huy quân Tống bờ bắc",
+               "SCENE TL (keep IDENTICAL in every clip of this scene): a large Song command tent on the north bank of the "
+               "Như Nguyệt river: oil lamps, a low table with a map (only blurred ink marks), the SONG STAFF OFFICER, an "
+               "unnamed fictional officer in his 50s with a grey-streaked beard in a dark padded coat over dark iron "
+               "lamellar and a neck-guard helmet under his arm, two tired aides in red-brown padded coats; through the "
+               "open flap, the river and the Lý rampart far away.",
+               "Cinematic shot inside a large army command tent on a river bank, oil lamps, a low table with a map showing "
+               "only blurred marks, an officer in his 50s with a grey-streaked beard in a dark padded coat over dark iron "
+               "lamellar, two tired aides in red-brown padded coats, through the open flap a river and a far earth rampart",
+               "canvas flapping, lamp hiss, distant coughing, a low drum"),
+    "TN": NG.S("Bên đống lửa trại Tống ban đêm",
+               "SCENE TN: night in the Song camp on the north bank, a small cooking fire between grey tents; an OLD SONG "
+               "SOLDIER in his 50s in a worn red-brown padded coat and a soft cloth cap warms his hands beside a young "
+               "Song soldier; across the dark river, the faint glow of the Lý rampart.",
+               "Cinematic night shot of a small cooking fire between grey army tents, an old soldier in a worn red-brown "
+               "padded coat and soft cloth cap warming his hands beside a young soldier, across a dark river the faint "
+               "glow of torches on a far rampart",
+               "a crackling fire, crickets, the river, distant coughing"),
+    "VS": NG.S("Vượt sông ban đêm",
+               "SCENE VS (keep IDENTICAL in every clip of this scene): night on the Như Nguyệt river in thin mist, dozens "
+               "of small Lý boats crossing silently toward the dark north bank, oars wrapped in cloth, soldiers crouched "
+               "with rattan shields and spears; in one boat Anh Tư sits pressed against his fellow soldier Mít, a thin "
+               "young Lý soldier about 20, who only listens and reacts and never speaks; the squad leader at the bow.",
+               "Cinematic night shot of dozens of small wooden boats crossing a misty river silently, oars wrapped in "
+               "cloth, soldiers crouched with rattan shields and spears, {FACE}, in one boat pressed against a thin young "
+               "soldier, a gruff squad leader at the bow",
+               "muffled oars, water, heavy breathing, a low pulse"),
+    "SU": NG.S("Đường núi đi sứ",
+               "SCENE SU: a mountain road through green limestone hills on the northern border, a small embassy of Lý "
+               "envoys in dark robes on horseback with a few guards, golden light, mist in the valleys.",
+               "Epic cinematic shot of a mountain road through green limestone hills in golden light, a small embassy "
+               "of envoys in dark robes on horseback with a few guards, mist in the valleys",
+               "hooves on stone, wind, birds, the bamboo flute motif"),
+})
+DEM = {"KC", "UT", "DT", "TN", "VS", "BT"}  # cảnh mặc định ánh đêm, rạng sáng (khối STYLE); còn lại khối STYLE_DAY
+TONG = {"TT", "TX", "TD", "TL", "TN", "TB"}
+
+
+def K(sc, who, text, shots, audio, final, fn, dem=None, slow=None, label="", chuyen=None, geo=False, combat=False):
+    """Một clip 10 giây. text có ' / ' để ngắt dòng phụ đề; thời điểm lời tự tính theo khoảng 2,5 chữ mỗi giây."""
+    n = len(re.findall(r"\w+", text))
+    a = 1.2 if who == "lk" else (0.8 if who in ("narr", "than") else 0.4)
+    b = round(min(9.2, a + n / 2.5), 1)
+    if isinstance(shots, str):
+        shots = [shots]
+    if not isinstance(shots[0], tuple):
+        cuts = {1: [0, 10], 2: [0, 7, 10], 3: [0, 4, 7.5, 10]}[len(shots)]
+        shots = [(cuts[i], cuts[i + 1], s) for i, s in enumerate(shots)]
+    return dict(sc=sc, who=who, text=text, line=(a, b), shots=shots, audio=audio, final=final, fn=fn,
+                dem=(sc in DEM) if dem is None else dem, slow=(who in ("narr", "than")) if slow is None else slow,
+                label=label, chuyen=chuyen, geo=geo, combat=combat)
+
+
+COMBAT = ("Combat realism: documentary style, men push and shove with shields, spears thrust between shields, nobody "
+          "fences; at most 4 to 6 people in any close shot; no weapon touches a body.")
+CROWD_NOTE = ("Historical basis for the court scenes: the Song court really was split between a war party and a peace "
+              "party, with the Liao in the north and the Western Xia in the west; the ministers here are unnamed and "
+              "fictional and are shown with respect, never as a joke.")
+
+
+STYLE_NIGHT = re.sub(r" \(bản[^)]*\)", "", TR.STYLE)
+STYLE_DAY = re.sub(r" \(bản[^)]*\)", "", TR.STYLE_DAY)
+GUARD_LY, _rest = TR.GUARD.split("SONG ARMY", 1)
+GUARD_SONG, GUARD_COURT = ("SONG ARMY" + _rest).split("The young Lý king ", 1)
+GUARD_COURT = "The young Lý king " + GUARD_COURT
+
+
+def guard(c, timeline):
+    """Chỉ mô tả quân phục bên nào có mặt trong clip (cho prompt gọn); luật chung luôn giữ."""
+    if c["sc"] in ("TT", "TX", "TD"):
+        return GUARD_COURT
+    ly = c["sc"] not in TONG or "Lý" in timeline
+    song = c["sc"] in TONG or "Song" in timeline or c["sc"] in ("NS", "KC", "BI")
+    return (GUARD_LY if ly else "") + (GUARD_SONG if song else "") + GUARD_COURT
+
+
+def video_prompt(ep, c):
+    a, b = c["line"]
+    who, voice = SP[c["who"]][:2]
+    sc = SC[c["sc"]]
+    multi = len(c["shots"]) > 1
+    timeline = " ".join(f"Shot {i}, {s:.1f}-{e:.1f}s: {d}" for i, (s, e, d) in enumerate(c["shots"], 1))
+    tu = c["who"] == "tu" or "Anh Tư" in timeline or "Anh Tư" in sc["lock"]
+    return " ".join(x for x in [
+        tieng_viet(who, voice, loi_muse(c["text"]), a, b),
+        TR.MULTI if multi else "Important direction: one continuous 10-second take, no cuts.",
+        TR.SLOW if c["slow"] else "",
+        FACE + "." if tu else "",
+        f"Generate a 10-second {'multi-shot' if multi else 'single-shot'} historical war film clip, photorealistic "
+        "live-action, vertical 9:16, in the style of an epic historical film trailer.",
+        f"Story: {c['fn']}" + (f" {CROWD_NOTE}" if c["sc"] in ("TT", "TX", "TD") else ""),
+        f"Setting: {sc['lock']} Period: Đại Việt and Northern Song, {ep['era']}.",
+        STYLE_NIGHT if c["dem"] else STYLE_DAY, TR.GEO if c["geo"] else "", COMBAT if c["combat"] else "",
+        f"Timeline: {timeline}",
+        f"Audio, in order: {c['audio']}; under it {sc['amb']}; no song, the music always stays under the voice.",
+        f"Final frame: {c['final']}, stable and clean.",
+        guard(c, timeline), SO_RULE] if x)
+
+
+def subtitle(c):
+    return SP[c["who"]][2] + c["text"]
+
+
+# ═════════════════════════ 8 TẬP CHÍNH ═════════════════════════
+B = "Biện Kinh · dựng lại"
+EPS = {}
+
+EPS["c1"] = dict(
+    hook="Năm 1075 / bên kia tính ba đường / cho mình…", end="Follow để xem / Khâm Châu, Liêm Châu →",
+    era="1075, on the eve of the war",
+    mach=["**Mở ở triều Tống:** phe chủ chiến khoe đã tích lương, đóng thuyền; quan trẻ chủ chiến cười: \"Giao Chỉ biết tin thì đóng cửa, giấu gạo, chạy lên núi\".",
+          "**Đối chiếu hài:** Anh Tư cũng vừa nói đúng câu ấy với Mít (\"em thuộc bài này rồi\"), rồi Lý Thường Kiệt (chỉ từ phía sau) tâu \"ngồi yên đợi giặc không bằng đem quân ra trước\".",
+          "**Cảnh lớn quay chậm:** điện triều Lý, thủy quân ra khơi, bộ binh vào núi. Kết: \"bên kia tính ba đường cho mình, mình đi đường thứ tư: đường biển\"."],
+    mo_ta="Năm 1075, triều Tống tính sẵn ba đường cho Đại Việt: giữ thành, xin hàng hoặc chạy lên núi. Thái úy Lý Thường Kiệt chọn đường thứ tư: \"ngồi yên đợi giặc không bằng đem quân ra trước\" ⚔️ Anh Tư thì… say sóng ngay chuyến đầu.",
+    clips=[
+        K("TT", "chien", "Lương đã tích, / thuyền đang đóng, / quân đang luyện. / Sang năm ta xuống nam, / một trận là xong!",
+          ["Medium, 50mm, from the right side of the table: the war-party minister stands at the map and stabs a brush handle at three places along the southern border, one per phrase, then sweeps it down toward the south; the red-robed men behind him nod.",
+           "Cut to. Medium close, 85mm: across the table the peace-party minister in green slowly lifts his eyes from the map and says nothing."],
+          "a brush handle tapping wood, murmurs of agreement, a low drum", "the peace-party minister lifting his eyes",
+          "Function: Setup, the threat. Emotion: confidence and pride on the Song side.", label="Biện Kinh · năm 1075 · dựng lại"),
+        K("TR", "cai", "Có tin từ biên giới: / nhà Tống tích lương, / luyện quân, / đóng thuyền. / Sắp sang đánh mình rồi.",
+          "Medium, 50mm, slow push-in: the squad leader by the weapon rack gives the news to the soldiers sharpening spears in a low, grim voice; the whetstones stop one by one; Anh Tư is not in this shot.",
+          "whetstones on iron stopping one by one, birds falling silent", "the squad leader, the soldiers frozen with their whetstones",
+          "Function: The same news reaches the Lý side. Emotion: grim alarm.", label="Thăng Long · năm 1075"),
+        K("TR", "tu", "Giặc sắp sang / thì mình đóng cửa, / giấu gạo, / chạy lên núi… / em thuộc bài này rồi / các bác ạ.",
+          ["Medium, 50mm: on the log Anh Tư whispers to Mít, counting the steps on his fingers one by one with a confident mild smile; only Anh Tư speaks.",
+           "Cut to. Close, 85mm: Mít nods slowly, impressed."],
+          "camp voices, a whetstone, a soft plucked string", "Mít nodding, impressed",
+          "Function: Comic relief, the old habit. Emotion: naive confidence."),
+        K("TT", "tre", "Giao Chỉ biết tin / thì làm gì? / Đóng cửa, giấu gạo, / chạy lên núi. / Ta cứ thong thả mà đánh.",
+          ["Medium close, 85mm: the young official on the left laughs once and taps three places on the map with a brush handle, one per option, smiling mockingly at the peace party; the red-robed men chuckle behind their sleeves.",
+           "Cut to. Wide, 35mm: at the far end of the table the old minister in grey sips his tea without looking up."],
+          "a brush handle tapping wood three times, chuckles, rising murmurs", "the old minister sipping tea at the far end",
+          "Function: Mirror of the previous clip: the enemy expects exactly the same old habit. Emotion: mockery."),
+        K("CD", "narr", "Nhưng Thái úy / Lý Thường Kiệt / không chờ giặc đến. / Ông tâu với triều đình / một câu / mà sử còn chép lại.",
+          ["Close, 100mm macro: rows of officials' hands resting on their knees, utterly still, a shaft of morning light moving over them.",
+           "Cut to. Wide, 24mm, slow push-in down the length of the hall: General Lý Thường Kiệt, seen only from behind, steps forward alone into the shaft of light and bows toward the empty dais."],
+          "silence, rustling robes, one deep drum beat as he steps forward, a single bell", "the general from behind in the shaft of light",
+          "Function: Shift, the fourth way. Emotion: cold resolve. General Lý Thường Kiệt is seen ONLY from behind.", chuyen="fade:0.5"),
+        K("CD", "lk", "Ngồi yên đợi giặc / không bằng / đem quân ra trước / để chặn / mũi nhọn của giặc.",
+          [(0, 7.5, "Medium, 50mm, from directly behind Lý Thường Kiệt: he raises his head and speaks each word slowly and firmly toward the empty dais; his face and mouth are never visible."),
+           (7.5, 10, "Cut to. Wide, 35mm, still from behind him: the officials on both sides slowly raise their heads and look at his back.")],
+          "his voice in the silent hall, a distant drum, the bamboo flute motif", "the officials looking up at the general's back",
+          "Function: The decision. Emotion: certainty. Historical: the line is recorded in Vietnamese chronicles."),
+        K("TR", "tu", "Đánh sang trước à? / Em tưởng / chỉ được giữ nhà. / Hóa ra giữ nhà / cũng có nhiều kiểu. / Căng đét!",
+          "Medium, 50mm, handheld: Anh Tư jumps up from the log, eyes wide, whispers to Mít, then breaks into a mild excited smile; Mít scrambles up too; only Anh Tư speaks.",
+          "camp noise, a drum roll starting far away", "Anh Tư and Mít standing, excited",
+          "Function: Comic reaction. Emotion: surprise turning into excitement."),
+        K("TT", "hoa", "Các ngài cứ cười đi. / Kẻ bị dồn vào góc / hiếm khi ngồi yên / chờ ta đến tận cửa.",
+          ["Medium, 50mm: the peace-party minister in green raises one hand and the chuckling stops; he speaks slowly, looking straight at the young official.",
+           "Cut to. Medium close, 85mm: the young official's smile fades a little; he looks down at the map."],
+          "the chuckling dying out, silk rustling, a low drone", "the young official looking down at the map",
+          "Function: Warning, foreshadowing. Emotion: unease."),
+        K("BT", "narr", "Cuối năm 1075, / quân Lý chia hai đường: / thủy quân vượt biển, / bộ binh / vượt núi biên giới.",
+          ["Low over the surf, 35mm: the bows of war boats push off the sand one after another, spray hanging in the air.",
+           "Cut to. Aerial, 24mm, rising: hundreds of boats in long lines head out to sea in golden dawn haze, and far inland a long column of foot soldiers winds into the mountains."],
+          "surf, hundreds of oars, a low male choir rising", "the fleet heading out to sea, the column in the mountains",
+          "Function: Spectacle, the march begins. Emotion: awe.", label="Cửa biển · cuối năm 1075"),
+        K("SB", "tu", "Trên bờ / em đánh giặc giỏi lắm… / lên thuyền / em đánh nhau / với chính cái bụng mình.",
+          ["Medium, 50mm, handheld on the rocking boat: Anh Tư, pale at his oar, clutches his stomach and speaks weakly to the camera while Mít pats his back; only Anh Tư speaks.",
+           "Cut to. Wide, 24mm: the squad leader at the bow glances back and points sternly over the side."],
+          "waves, creaking oars, a groan, wind", "the squad leader pointing over the side",
+          "Function: Comic relief, seasick. Emotion: misery played lightly."),
+        K("SB", "tu", "Bên kia / họ tính ba đường / cho mình. / Mình đi đường thứ tư: / đường biển. / Mai em kể tiếp.",
+          "Medium close, 85mm: Anh Tư, recovered, at his oar looks out at the green coast in late golden light, then at the camera, calm, faint smile; the fleet in long lines behind him.",
+          "waves, oars in rhythm, the bamboo flute motif", "Anh Tư at his oar, the fleet behind him",
+          "Function: Ending and hook to the next episode. Emotion: quiet resolve.", chuyen="fadeblack:0.5"),
+    ])
+
+EPS["c2"] = dict(
+    hook="Họ đánh thành của ta… / rồi bảo thương dân ta?", end="Follow để xem / 42 ngày vây Ung Châu →",
+    era="late 1075 to early 1076, on the Song coast",
+    mach=["**Mở bằng cảnh lớn quay chậm:** thủy quân đổ bộ Khâm Châu lúc trời chưa sáng; Anh Tư ngâm nước đến ngực (\"hai trăm năm nữa em còn ngâm ở Bạch Đằng cơ\"); thành mất gần như không kịp chống cự; cai đội cấm cướp nhà dân.",
+          "**Triều Tống:** lính báo tin giữa lúc các quan đang uống trà; phe chủ chiến gạt đi \"một thành nhỏ ven biển thì đã sao\"; quan đọc tấu đọc bố cáo của quân Lý (sang để hỏi tội kẻ bày phép mới làm khổ dân); phe chủ hòa: \"đối thủ này không tầm thường\".",
+          "**Kết:** Liêm Châu thất thủ, bộ binh Tông Đản vượt núi, hẹn nhau ở Ung Châu; Anh Tư: \"hai thành đầu dễ như ăn kẹo, thành thứ ba…\"."],
+    mo_ta="Cuối năm 1075, thủy quân Lý đổ bộ Khâm Châu lúc trời chưa sáng; vài ngày sau Liêm Châu cũng thất thủ 🌊 Ở Biện Kinh, triều Tống vừa nghe tin mất thành, vừa phải đọc bố cáo của quân Lý: sang đây là để hỏi tội kẻ bày phép mới làm khổ dân.",
+    clips=[
+        K("KC", "narr", "Cuối năm 1075, / thủy quân Lý / đổ bộ Khâm Châu / lúc trời chưa sáng.",
+          ["Close on the water, 35mm: dozens of boat bows slide silently onto the sand in the grey mist.",
+           "Cut to. Wide, 24mm, crane rising: hundreds of soldiers jump into the chest-deep shallows and wade ashore holding rattan shields over their heads toward the dark town walls."],
+          "surf, the hiss of hulls on sand, splashing, low strings", "soldiers wading ashore toward the town walls",
+          "Function: Opening spectacle, the landing. Emotion: tension in silence.", label="Khâm Châu · cuối năm 1075"),
+        K("KC", "tu", "Nhảy xuống nước / sâu đến ngực… / quen rồi. / Hai trăm năm nữa / em còn ngâm / ở Bạch Đằng cơ.",
+          "Medium, 50mm, handheld at water level: Anh Tư wades chest-deep toward the beach holding his shield up and speaks to the camera with a mild knowing smile; Mít struggles beside him; only Anh Tư speaks.",
+          "splashing, heavy breathing, surf", "Anh Tư wading ashore", "Function: Comic relief, a wink to the Bạch Đằng series. Emotion: dry humor."),
+        K("KC", "narr", "Quân Tống không ngờ / giặc đến từ biển. / Thành Khâm Châu / bị chiếm gần như / không kịp chống cự.",
+          ["Handheld, 35mm, through the open brick gate: Lý soldiers run in; the half-asleep Song guards in padded coats stand up, see the shields and spears filling the street and slowly put down their spears.",
+           "Cut to. Medium, 50mm: Song officials come out of a hall in sleeping robes and stop, stunned; nobody is hurt."],
+          "running feet on stone, a dropped spear clattering, a startled dog, then silence", "Song guards laying down their spears in the street",
+          "Function: Swift victory without bloodshed. Emotion: surprise."),
+        K("KC", "cai", "Không ai được / cướp nhà dân! / Kho lương thì giữ, / dân thì để yên. / Đứa nào làm trái, / tao xử.",
+          "Medium, 50mm: in the street of the captured town at sunrise the squad leader stops his men with a raised hand and gives the order firmly; behind him townspeople peek out of doorways; Anh Tư is not in this shot.",
+          "the order echoing in the street, a door creaking", "the squad leader in the street, townspeople peeking out",
+          "Function: Discipline, the army does not harm civilians. Emotion: firmness."),
+        K("TT", "msg", "Bẩm! / Khâm Châu đã mất! / Giặc đến từ biển, / lúc trời chưa sáng!",
+          "Medium wide, 35mm, from the end of the map table: the ministers are taking tea and fruit when a mud-stained messenger bursts in and drops to his knees at the door, panting; the young official's cup stops halfway to his lips; a brush rolls across the map.",
+          "running footsteps, a door thrown open, panting, a cup set down", "the officials frozen around the map table",
+          "Function: Impact on the Song side. Emotion: shock.", label=B),
+        K("TT", "chien", "Một thành nhỏ / ven biển thì đã sao? / Sai biên quan / đánh đuổi là xong!",
+          ["Medium, 50mm: the war-party minister waves the news away with one hand and keeps peeling a fruit, speaking loudly and dismissively.",
+           "Cut to. Medium close, 85mm: the peace-party minister watches him, unblinking."],
+          "a fruit peeled, a loud voice, silence after it", "the peace-party minister watching, unblinking",
+          "Function: Denial. Emotion: arrogance."),
+        K("DN", "narr", "Dọc đường, / quân Lý dán bố cáo: / đem quân sang / là để hỏi tội / kẻ bày phép mới / làm khổ dân.",
+          ["Medium, 50mm: Anh Tư slaps glue on a wooden board at the roadside and Mít presses a sheet of paper on it (only blurred ink marks); dust from the marching column drifts past.",
+           "Cut to. Wide, 24mm: Song villagers in plain clothes gather in front of the board, an old man leaning close to read it."],
+          "a brush of glue, paper smoothed by hand, marching feet, murmurs", "villagers gathered in front of the notice board",
+          "Function: The war of words. Emotion: curiosity.", dem=False),
+        K("TT", "tau", "Bẩm… họ còn dán / bố cáo khắp nơi, / nói sang đây là để / cứu dân ta / khỏi phép mới.",
+          ["Medium wide, 35mm, slow push-in: an official in a dark robe stands between the two factions holding a torn-down copy of the notice (only blurred marks) and reads it out, his voice unsure.",
+           "Cut to. Medium, 50mm: the war-party minister drops the fruit; the red-robed men stare at one another."],
+          "paper rustling, a fruit dropping on wood, a sharp intake of breath", "the war party staring at one another",
+          "Function: The enemy's proclamation reaches the court. Emotion: humiliation."),
+        K("TT", "hoa", "Đánh thành của ta, / rồi nói thương dân ta. / Đối thủ này… / không tầm thường đâu.",
+          ["Medium close, 85mm: the peace-party minister speaks quietly, half to himself, one finger resting on the southern edge of the map.",
+           "Cut to. Wide, 24mm, high angle: the whole hall silent around the map table, the empty throne behind the curtain."],
+          "one finger on paper, a distant bell, silence", "the silent hall around the map table",
+          "Function: Respect for the opponent. Emotion: unease."),
+        K("DN", "narr", "Ba ngày sau, / Liêm Châu cũng thất thủ. / Bộ binh Tông Đản / vượt núi. / Hai đạo quân / hẹn nhau ở Ung Châu.",
+          ["Aerial, 24mm: a long column of Lý foot soldiers winds through green limestone mountains in golden haze.",
+           "Cut to. Wide, 24mm: on the coast, Lý war boats line the beach below a second walled town, cooking smoke rising."],
+          "marching feet, wind, drums building", "the boats on the beach below the second town",
+          "Function: The two armies converge. Emotion: momentum.", chuyen="fade:0.5"),
+        K("DN", "tu", "Hai thành đầu / dễ như ăn kẹo. / Thành thứ ba… / cai đội bảo / chuẩn bị đánh lâu. / Mai em kể tiếp.",
+          "Medium, 50mm: on the mountain road Anh Tư walks beside Mít in the marching column, glue pot in hand, and speaks to the camera; the squad leader's hand thumps his shoulder and points ahead; Anh Tư's smile fades.",
+          "marching feet, birds, a heavy hand on a shoulder", "Anh Tư looking ahead, his smile gone",
+          "Function: Ending and hook. Emotion: easy confidence meeting a warning.", chuyen="fadeblack:0.5"),
+    ])
+
+EPS["c3"] = dict(
+    hook="Họ bảo: / cứ để chúng vây / cho mỏi tay…", end="Follow để xem / Phòng tuyến Như Nguyệt →",
+    era="early 1076, the siege of Ung Châu",
+    mach=["**Mở bằng Anh Tư** dưới chân tường Ung Châu (\"tường cao gấp năm lần em\"); triều Tống ung dung: \"cứ để chúng vây cho mỏi tay\".",
+          "**Đếm ngày:** gánh đất làm ụ (quay chậm), tay Anh Tư tự giơ lên như đang gánh; cai đội \"thấp một gang là leo… không tới\"; tin quân cứu viện bị chặn ở đèo; phe chủ hòa hỏi lại \"giờ ai mỏi hơn?\".",
+          "**Đêm đá rơi, ngày thứ 42:** ụ đất cao bằng mặt thành, thành thất thủ (không có cảnh chém giết); lão thần: \"các ngài còn gọi họ là nước nhỏ nữa không?\"."],
+    mo_ta="Ung Châu thành cao, hào sâu, có Tô Giám giữ; triều Tống bảo \"cứ để chúng vây cho mỏi tay\". Quân Lý vây 42 ngày, chất từng bao đất làm ụ cao bằng mặt thành 🧱 Anh Tư gánh đất quen tay đến mức không gánh gì tay vẫn giơ lên.",
+    clips=[
+        K("UC", "tu", "Đây là / thành Ung Châu. / Tường cao gấp năm lần em. / Em đứng ngửa cổ nhìn / mỏi cả gáy.",
+          "Low angle, 24mm, slow tilt up from Anh Tư to the top of the wall: Anh Tư stands at the foot of the tall grey wall with a shoulder pole, cranes his neck, then rubs the back of his neck and speaks to the camera; Mít cranes beside him.",
+          "wind along the wall, distant drums", "Anh Tư rubbing his neck at the foot of the wall",
+          "Function: Scale and a comic opening. Emotion: awe played lightly.", label="Ung Châu · đầu năm 1076"),
+        K("TT", "tre", "Ung Châu tường cao, / hào sâu, / có Tô Giám giữ. / Cứ để chúng vây / cho mỏi tay.",
+          ["Medium close, 85mm: the young official leans back at ease, teacup in hand, and speaks with a light smile; the red-robed men nod.",
+           "Cut to. Medium, 50mm: at the far end the old minister sets his cup down a little too hard."],
+          "tea poured, an easy laugh, a cup set down hard", "the old minister's cup on the table",
+          "Function: Song confidence. Emotion: complacency.", label=B),
+        K("UC", "narr", "Quân Lý vây kín thành, / rồi chất từng bao đất / sát chân tường, / cao dần lên / từng ngày.",
+          ["Telephoto, 300mm, compressed: a chain of soldiers carries earth sacks on shoulder poles up a growing ramp against the wall, dust hanging in the golden air.",
+           "Cut to. Close, 100mm macro: a sack drops onto the ramp and bursts a puff of dust."],
+          "shovels, creaking shoulder poles, a work chant, a thud of earth", "the earth ramp growing against the wall",
+          "Function: The method, patience as a weapon. Emotion: grim endurance."),
+        K("UC", "tu", "Ngày nào cũng gánh đất. / Hôm qua gánh ba mươi bao… / hôm nay tay em / tự giơ lên / như đang gánh.",
+          "Medium, 50mm: in the evening Anh Tư sits by the ramp with an empty shoulder pole; his arms keep rising on their own as if carrying; he stares at them and speaks to the camera; Mít laughs silently.",
+          "evening insects, a creaking pole, a soft plucked string", "Anh Tư staring at his own raised arms",
+          "Function: Comic relief. Emotion: exhausted humor."),
+        K("UC", "cai", "Gánh tiếp! / Ụ đất cao bằng tường / là leo được. / Thấp một gang / là leo… / không tới.",
+          ["Medium, 50mm: the squad leader at the foot of the ramp claps his hands and gives the order; behind him Anh Tư and Mít pick up their poles again.",
+           "Cut to. Close, 85mm: the squad leader holds up one hand, a hand-span between thumb and finger."],
+          "a clap, poles lifted, a groan", "the squad leader's hand showing a hand-span",
+          "Function: Discipline with dry humor. Emotion: determination."),
+        K("TT", "msg", "Bẩm! / Quân cứu viện / bị chặn ở đèo, / không đến được / Ung Châu!",
+          "Medium wide, 35mm: a dust-covered messenger runs in and drops to his knees at the door, panting; at the table the young official's teacup stops halfway to his lips.",
+          "running footsteps, panting, a cup stopping", "the young official's cup frozen in mid-air",
+          "Function: Reversal on the Song side. Emotion: alarm. Historical: the Song relief force was stopped in the passes."),
+        K("TT", "hoa", "Ngài bảo / vây cho chúng mỏi. / Giờ thì ai mỏi hơn: / chúng… / hay thành của ta?",
+          ["Medium, 50mm: the peace-party minister turns slowly to the young official and speaks quietly.",
+           "Cut to. Medium close, 85mm: the young official puts the cup down and says nothing."],
+          "a quiet voice, a cup set down, silence", "the young official silent, cup on the table",
+          "Function: The argument turns. Emotion: cold reproach."),
+        K("UC", "narr", "Trên tường, / quân Tống bắn tên, / thả đá ngày đêm. / Hai bên giằng co / hơn một tháng.",
+          ["Wide, 24mm, night: torches along the wall, stones and arrows falling onto raised rattan shields, sparks and dust hanging in the air.",
+           "Cut to. Medium, 50mm: a row of soldiers crouched under shields; a stone bounces off a shield."],
+          "thuds on rattan, arrows hissing, a deep drum", "soldiers crouched under shields in the torchlight",
+          "Function: Endurance under fire. Emotion: dread.", dem=True, chuyen="fade:0.5", combat=True),
+        K("UC", "tu", "Đá rơi cộp cộp / lên khiên. / Em đếm được / hai mươi viên… / rồi chuyển sang đếm sao / cho đỡ sợ.",
+          "Medium close, 85mm, night: Anh Tư crouches under his rattan shield beside Mít, flinching at each thud and whispering, then looks up at the stars between the shields with a faint smile.",
+          "thuds on rattan, crickets between the thuds", "Anh Tư looking up at the stars between the shields",
+          "Function: Comic relief in fear. Emotion: nervous calm.", dem=True),
+        K("UT", "narr", "Ngày thứ 42, / ụ đất / đã cao bằng mặt thành. / Thành Ung Châu / thất thủ.",
+          ["Wide, 24mm, dawn: the earth ramp now reaches the crenellations; soldiers climb up through smoke and dust.",
+           "Cut to. Crane rising: dawn on top of the wall, the Lý camp below, smoke rising from the town; no fighting visible."],
+          "a deep drum, wind on the wall, low male choir", "dawn on top of the wall, the camp below",
+          "Function: Climax. Emotion: exhausted triumph, no celebration of death."),
+        K("TD", "lao", "Một thành tường cao, / hào sâu… / bốn mươi hai ngày. / Các ngài còn gọi họ / là nước nhỏ nữa không?",
+          ["Medium close, 85mm, static: the old minister speaks very quietly without raising his eyes from his cup.",
+           "Cut to. Wide, 24mm, high angle: both factions silent; nobody answers."],
+          "rain on the roof, a very quiet voice, silence", "the silent hall in the rain",
+          "Function: Aftermath on the Song side. Emotion: sober respect.", label=B),
+        K("UT", "tu", "Bốn mươi hai ngày / gánh đất… / đứng trên tường rồi / mới thấy mình gánh / cả một quả đồi. / Giờ thì về giữ nhà.",
+          "Medium, 50mm, dawn: Anh Tư stands exhausted on top of the wall, looks down the long ramp, then at the camera with a faint proud smile; Mít sits on the parapet behind him.",
+          "wind, the bamboo flute motif", "Anh Tư on the wall at dawn",
+          "Function: Ending and hook. Emotion: tired pride.", chuyen="fadeblack:0.5"),
+    ])
+
+EPS["c4"] = dict(
+    hook="Lần này / họ đem đại quân… / còn mình có tre", end="Follow để xem / Đêm quân Tống vượt sông →",
+    era="1076, the Như Nguyệt river line",
+    mach=["**Mở ở triều Tống (mùa đông xám):** phe chủ chiến thắng thế, \"lần này đem đại quân, có ngựa, có thuyền\"; phe chủ hòa nhắc: \"đại quân thì cần lương, đường xuống phương Nam xa lắm\".",
+          "**Phía Lý:** đắp lũy, cắm tre bên sông Như Nguyệt; cai đội \"thưa một gang là giặc lách qua\"; tay Anh Tư phồng như bánh bao; Lý Kế Nguyên chặn thủy quân Tống ngoài biển (quay chậm).",
+          "**Đại quân đến và dừng lại** (quay chậm, tele); quan quân Tống bên bờ bắc: \"thuyền của ta vẫn chưa tới\"; kết: hai bên nhìn nhau qua sông, \"cả hai cùng… chờ\"."],
+    mo_ta="Năm 1076, triều Tống quyết đem đại quân đánh thẳng Thăng Long. Lý Thường Kiệt chọn sông Như Nguyệt (một khúc sông Cầu) làm phòng tuyến 🎋 Quân dân đắp lũy, cắm tre nhiều lớp; Lý Kế Nguyên chặn thủy quân Tống ngoài biển. Đại quân đến… rồi dừng lại.",
+    clips=[
+        K("TX", "chien", "Lần này / không đánh nhỏ nữa. / Đem đại quân, / có ngựa, có thuyền, / đánh thẳng Thăng Long!",
+          ["Medium, 50mm, low angle: the war-party minister stands at the head of the map table, chin raised, sweeping his hand from north to south across the map; the red-robed men straighten with pride.",
+           "Cut to. Medium close, 85mm: across the table the peace-party minister bows his head."],
+          "a heavy palace gong, a hand sweeping across paper, war drums starting far away", "the peace-party minister bowing his head",
+          "Function: Escalation. Emotion: triumph on one side, silence on the other.", label="Biện Kinh · năm 1076 · dựng lại"),
+        K("TX", "hoa", "Đại quân thì cần lương. / Lương thì phải chở. / Đường xuống phương Nam… / xa lắm đấy.",
+          ["Medium close, 85mm: the peace-party minister, still bowed, speaks quietly, tracing with one finger a long road on the map from north to south.",
+           "Cut to. Close, 100mm macro: his finger stops at a river near the southern edge of the map."],
+          "a finger sliding on paper, wind at the doors", "his finger stopped at the river on the map",
+          "Function: Foreshadowing: supply will decide the war. Emotion: weary warning."),
+        K("NX", "narr", "Còn Lý Thường Kiệt / chọn sông Như Nguyệt / làm phòng tuyến, / chặn đường / xuống Thăng Long.",
+          ["Aerial, 24mm, golden haze: the river winding through the green plain; along the south bank thousands of men and women raise a long earth rampart.",
+           "Cut to. Telephoto, 300mm: a row of sharpened bamboo stakes being hammered in, one after another, dust hanging in the light."],
+          "thousands of mallets in rhythm, a work chant, low strings", "the rampart and stakes along the empty river",
+          "Function: The answer from the Lý side. Emotion: calm resolve.", label="Sông Như Nguyệt · năm 1076", geo=True),
+        K("NB", "cai", "Tư, Mít! / Cắm dày vào! / Thưa một gang / là giặc lách qua được. / Tre đâu, / chặt thêm tre!",
+          ["Medium, 50mm: on the rampart the squad leader walks along a row of sharpened bamboo stakes, kicks one that stands too far from the next and barks at Anh Tư and Mít.",
+           "Cut to. Medium, 50mm: Anh Tư and Mít hurry past with a bundle of bamboo on their shoulders."],
+          "a kick on bamboo, a bark, hurried feet", "Anh Tư and Mít hurrying with bamboo",
+          "Function: Work and discipline. Emotion: urgency."),
+        K("NB", "tu", "Em chặt tre / cả buổi sáng, / tay phồng như bánh bao. / Tre làng em / chắc trọc hết rồi.",
+          "Medium close, 85mm: Anh Tư sits on the rampart and shows his blistered palms to the camera with a pained mild smile while Mít blows on his own hands; only Anh Tư speaks.",
+          "mallets in the distance, wind in bamboo", "Anh Tư showing his palms",
+          "Function: Comic relief. Emotion: tired humor."),
+        K("BI", "narr", "Ngoài biển, / Lý Kế Nguyên / chặn thủy quân Tống, / để quân bộ của giặc / không có thuyền / qua sông.",
+          ["Wide, 24mm: a line of Lý war boats rows hard into grey waves toward a fleet of big Song ships with matting sails; Lý Kế Nguyên is only a far figure at a stern.",
+           "Cut to. Medium, 50mm: spray bursts over a Lý bow; in the distance the big Song ships turn away."],
+          "wind, waves, drums, oars", "the Song ships turning away",
+          "Function: The hidden key, no boats for the Song. Emotion: driving energy.", chuyen="fade:0.5"),
+        K("NS", "narr", "Cuối năm 1076, / đại quân Tống / kéo đến bờ bắc… / rồi dừng lại / trước dòng sông.",
+          ["Telephoto, 400mm, compressed: column after column of Song soldiers in red-brown padded coats pours across the plain toward the river in golden dust, wide-brimmed hats bobbing.",
+           "Cut to. Wide, 24mm, from behind the bamboo stakes on the south rampart: across the river the front rank halts at the water's edge and spreads along the bank as far as the eye can see."],
+          "marching like thunder, then it stops; wind over the water", "the Song army halted along the far bank",
+          "Function: The great army meets the river. Emotion: the huge advance frozen.", geo=True),
+        K("TL", "qt", "Bờ bên kia / toàn lũy đất, cọc tre. / Còn thuyền của ta… / vẫn chưa tới.",
+          ["Medium, 50mm, golden daylight at the open flap of the command tent: the Song staff officer lowers the hand shading his eyes from the river and speaks flatly to two aides.",
+           "Cut to. Telephoto, 300mm, his point of view: the Lý rampart across the river, rows of bamboo stakes, not a single boat on the water."],
+          "canvas flapping, wind, a flat voice", "the Lý rampart across the empty river",
+          "Function: The Song problem from inside. Emotion: frustration.", dem=False, label="Bờ bắc · trại Tống"),
+        K("NB", "tu", "Bên kia trại giặc / san sát như cái chợ. / Bên này / tụi em nấp sau lũy / như nấp sau quầy hàng.",
+          "Medium, 50mm: Anh Tư peeks over the rampart at the vast camp spreading across the far bank, ducks back down beside Mít and speaks to the camera with a mild grin; only Anh Tư speaks.",
+          "a distant camp din across the water, wind in bamboo", "Anh Tư crouched behind the rampart",
+          "Function: Comic relief. Emotion: nervous humor."),
+        K("NB", "cai", "Không ai / được bơi sang / khiêu khích! / Giữ lũy. / Muốn qua sông / thì để nó tự tìm cách.",
+          "Medium, 50mm: the squad leader grabs a young soldier who is pulling off his jacket to swim across, pushes him back behind the stakes and gives the order to the whole row.",
+          "a scuffle of feet, a firm voice", "the squad leader facing the row of soldiers",
+          "Function: The strategy in one order: make the enemy come. Emotion: firmness."),
+        K("NB", "tu", "Hai bên / nhìn nhau qua sông. / Ai sang trước / người ấy thiệt. / Thế là cả hai / cùng… chờ.",
+          "Wide, 35mm, dusk: Anh Tư and Mít sit on the rampart, chins on their arms, staring across the river; on the far bank tiny figures sit staring back; Anh Tư turns his head to the camera and speaks slowly.",
+          "evening insects, the river, the bamboo flute motif", "the two banks facing each other at dusk",
+          "Function: Ending and hook. Emotion: suspense.", chuyen="fadeblack:0.5"),
+    ])
+
+EPS["c5"] = dict(
+    hook="Đá to bằng cái nồi / bay qua sông / suốt ngày đêm", end="Follow để xem / Nam quốc sơn hà →",
+    era="early 1077, the Song crossing of the Như Nguyệt",
+    mach=["**Mở bằng máy bắn đá kéo tay bên Tống** (đêm, quay chậm); Anh Tư: \"nghe như trời đang ném cả cái bếp\".",
+          "**Lều chỉ huy Tống:** \"thuyền không tới thì ta kết bè, đêm nay vượt sông\"; quân Tống vượt sông, phá mấy lớp rào; cai đội \"khiên lên trước, giáo theo sau\"; Anh Tư \"lùi mà không vỡ mới là giỏi\"; Lý Thường Kiệt đánh hai bên sườn (không lên hình), dồn giặc về bè.",
+          "**Triều Tống:** tin \"đã qua sông nhưng không giữ được bờ nam\"; phe chủ chiến \"qua được một lần thì qua được lần nữa\". **Kết:** Anh Tư cắm lại gấp đôi tre: \"muốn qua lần nữa thì… mời\"."],
+    mo_ta="Quân Tống ném đá sang suốt ngày đêm, rồi một đêm kết bè vượt sông Như Nguyệt, phá được mấy lớp rào… Quân Lý lùi có hàng lối, rồi đánh hai bên sườn, dồn giặc về bè trước khi trời sáng 🌙 Ở Biện Kinh, phe chủ chiến chỉ nói một câu: đánh tiếp!",
+    clips=[
+        K("TB", "narr", "Quân Tống / dựng máy bắn đá / bờ bắc, / ném đá sang lũy / suốt ngày đêm.",
+          ["Wide, 24mm, night: dozens of Song soldiers haul on ropes and the arm of a wooden traction trebuchet whips up, its sling releasing a stone into the dark.",
+           "Cut to. Medium, 50mm: the stone lands on the far rampart, earth and splinters of bamboo hanging in the torchlight."],
+          "men grunting on ropes, the creak and whip of the arm, a distant crash", "earth and bamboo splinters hanging in the torchlight",
+          "Function: Opening spectacle, pressure. Emotion: menace.", dem=True, label="Bờ bắc Như Nguyệt · đầu năm 1077"),
+        K("NB", "tu", "Đá to bằng cái nồi / bay qua sông. / Em nấp sau lũy / mà nghe như trời / đang ném cả cái bếp.",
+          "Medium close, 85mm, night: Anh Tư crouches behind the rampart beside Mít, flinching at each distant thud, and whispers to the camera with a nervous mild grin.",
+          "distant thuds, falling earth, a nervous breath", "Anh Tư crouched beside Mít",
+          "Function: Comic relief under fire. Emotion: nervous humor.", dem=True),
+        K("TL", "qt", "Thuyền không tới / thì ta kết bè. / Đêm nay vượt sông. / Sáng ra / phải đứng ở bờ nam.",
+          ["Medium, 50mm, night, inside the command tent by oil lamps: the Song staff officer slams his palm on the map table and gives the order to his aides.",
+           "Cut to. Wide, 24mm, night, outside: soldiers lash logs and bamboo into rafts at the water's edge by shaded lanterns."],
+          "a palm on wood, lamp hiss, ropes creaking on logs", "soldiers lashing rafts by shaded lanterns",
+          "Function: The Song decision. Emotion: hard determination.", dem=True),
+        K("NB", "narr", "Rồi một đêm, / quân Tống / lặng lẽ vượt sông / trên bè, / đánh thẳng vào lũy.",
+          ["Wide, 24mm, from the south rampart, night: dark shapes of rafts packed with Song soldiers glide out of the mist toward the bank.",
+           "Cut to. Close, 85mm: a Lý sentry's eyes widen behind a bamboo stake; he raises a horn to his lips."],
+          "water lapping, silence, then one horn blast", "the sentry blowing the horn",
+          "Function: The attack begins. Emotion: dread.", dem=True, geo=True, chuyen="fade:0.5"),
+        K("NB", "cai", "Giặc lên bờ rồi! / Giữ hàng rào! / Khiên lên trước, / giáo theo sau! / Không ai được lùi!",
+          ["Medium, 50mm, handheld, night: the squad leader runs along the rampart shouting orders; soldiers lock rattan shields behind the bamboo fence, spears lowered over the top.",
+           "Cut to. Wide, 24mm: torches flare one after another along the whole rampart."],
+          "shouted orders, shields knocking together, torches catching", "torches along the whole rampart",
+          "Function: The defense. Emotion: urgency.", dem=True),
+        K("NB", "narr", "Quân Tống / phá được mấy lớp rào, / tràn qua lũy. / Quân Lý / phải lùi lại một đoạn.",
+          ["Wide, 24mm, night: Song soldiers in padded coats pull down bamboo fences with ropes and hooks and push through the gap behind shields; the Lý shield lines step back in order.",
+           "Cut to. Medium, 50mm: sparks and dust hang in the torchlight over two shield lines pressing against each other, 4 to 6 men in frame."],
+          "bamboo cracking, ropes straining, shields grinding, deep drums", "the two shield lines pressing in the torchlight",
+          "Function: The line breaks. Emotion: shock.", dem=True, combat=True),
+        K("NB", "tu", "Lùi! Lùi! / Không phải chạy, / là lùi có hàng lối. / Lùi mà không vỡ / mới là giỏi.",
+          "Medium, 50mm, handheld, night: Anh Tư steps back in line with his shield raised beside Mít, whispering to Mít between breaths, eyes on the front.",
+          "heavy breathing, shields knocking, steps in rhythm", "Anh Tư and Mít stepping back in line",
+          "Function: Discipline seen from inside. Emotion: fear held in check.", dem=True),
+        K("NB", "narr", "Lý Thường Kiệt / tung quân đánh / vào hai bên sườn. / Quân Tống bị dồn / ra sát bờ sông, / phải rút về bờ bắc.",
+          ["Wide, 24mm, night: from both ends of the rampart columns of Lý soldiers with torches pour in from the sides; the Song shield line bends back toward the river.",
+           "Cut to. Wide, 35mm, before dawn: Song soldiers climb back onto the rafts and push off into the mist."],
+          "drums from both sides, running feet, then oars in the mist", "the rafts pushing off into the mist",
+          "Function: The counterattack. Emotion: relief. General Lý Thường Kiệt does not appear.", dem=True, combat=True),
+        K("TT", "msg", "Bẩm! / Quân ta đã qua sông… / nhưng không giữ được / bờ nam, / phải rút về!",
+          "Medium wide, 35mm: a messenger kneels at the door and reports; at the table the war-party minister half rises, and the young official exchanges a look with him.",
+          "a door, panting, a chair scraping", "the war-party minister half risen",
+          "Function: The news in the court. Emotion: frustration.", label=B),
+        K("TT", "chien", "Qua được một lần / thì qua được lần nữa! / Bảo họ / đánh tiếp!",
+          ["Medium, 50mm: the war-party minister slams his fist on the map and shouts the order toward the door.",
+           "Cut to. Medium close, 85mm: the old minister at the far end closes his eyes."],
+          "a fist on wood, a shout echoing in the hall", "the old minister closing his eyes",
+          "Function: Pride over reality. Emotion: stubborn anger."),
+        K("NB", "tu", "Đêm qua / giặc nhổ mười cây tre, / sáng nay em cắm hai mươi. / Bên kia / muốn qua lần nữa / thì… mời.",
+          "Medium, 50mm, morning mist: Anh Tư hammers a new bamboo stake into the rampart with a wooden mallet, then looks across the river and at the camera with a tired, stubborn smile; Mít carries more stakes behind him.",
+          "a wooden mallet on bamboo, birds, the river", "Anh Tư beside the new stake",
+          "Function: Ending and hook. Emotion: tired defiance.", chuyen="fadeblack:0.5"),
+    ])
+
+EPS["c6"] = dict(
+    hook="Bài thơ / vang lên giữa đêm / bên sông Như Nguyệt", end="Follow để xem / Đêm vượt sông tập kích →",
+    era="early 1077, nights on the Như Nguyệt",
+    mach=["**Mở bằng Anh Tư trên lũy ban đêm** (\"người ta đồn trong đền có tiếng đọc thơ\"); theo truyền tụng (mức C), bài Nam quốc sơn hà vang lên từ đền bên sông; nguyên văn bốn câu và lời giảng nghĩa.",
+          "**Bên kia sông:** một người lính Tống già bên đống lửa: \"đêm nào ta cũng nhớ nhà\" (nhân đạo, không giễu). **Triều Tống:** lão thần nhắc lại ba đường: \"họ không giữ thành, không xin hàng, không chạy lên núi; họ đứng ở bờ sông và không lùi\".",
+          "**Kết:** Anh Tư lẩm nhẩm Nam quốc sơn hà khi cắm tre… rồi quên câu sau."],
+    mo_ta="Tương truyền, giữa lúc giằng co trên sông Như Nguyệt, trong đền thờ bên sông vang lên bài thơ \"Nam quốc sơn hà Nam đế cư…\" 🇻🇳 Bên kia sông, người lính Tống già chỉ nhớ nhà. Ở Biện Kinh, lão thần nói: họ không giữ thành, không xin hàng, không chạy lên núi.",
+    clips=[
+        K("NB", "tu", "Đêm nay / quân mình đang mỏi. / Người ta đồn / trong đền bên sông / có tiếng đọc thơ. / Em đi nghe thử.",
+          "Medium, 50mm, night: on the dark rampart Anh Tư whispers to Mít, nods toward a faint candlelight behind them, then the two slip away down the back of the rampart.",
+          "crickets, the river, a faint bell far away", "Anh Tư and Mít slipping away toward the candlelight",
+          "Function: Quiet opening, curiosity. Emotion: weariness and hope.", dem=True, label="Lũy Như Nguyệt · đêm"),
+        K("DT", "narr", "Tương truyền, / giữa lúc giằng co, / trong đền thờ / Trương Hống, Trương Hát / bên sông, / vang lên tiếng đọc thơ.",
+          ["Wide, 24mm, night: the small temple on the river bank, incense smoke drifting out of the open doors in candlelight, soldiers kneeling outside one by one.",
+           "Cut to. Close, 100mm macro: a candle flame bending in a breath of wind."],
+          "crickets, a temple bell, a breath of wind", "the candle flame bending",
+          "Function: The legend begins (told as legend). Emotion: awe."),
+        K("DT", "than", "Nam quốc sơn hà / Nam đế cư. / Tiệt nhiên định phận / tại thiên thư.",
+          "Slow push-in, 35mm, night: from behind the kneeling soldiers toward the open temple doors and the glowing altar; nobody on screen moves their lips.",
+          "the chanting voice, a low male choir under it, the temple bell", "the glowing altar through the open doors",
+          "Function: The poem, part one. Emotion: sacred awe."),
+        K("DT", "than", "Như hà nghịch lỗ / lai xâm phạm? / Nhữ đẳng hành khan / thủ bại hư.",
+          "Medium close, 85mm, night: the faces of the kneeling soldiers in candlelight, an old soldier closing his eyes, a young one lifting his chin; nobody on screen moves their lips.",
+          "the chanting voice, the choir rising, then silence", "the young soldier lifting his chin",
+          "Function: The poem, part two. Emotion: resolve."),
+        K("DT", "narr", "Nghĩa là: / sông núi nước Nam / vua Nam ở, / sách trời đã định. / Giặc nào xâm phạm / sẽ chuốc lấy bại vong.",
+          ["Aerial, 24mm, night: from the temple roof out over the rampart lined with torches and the dark river.",
+           "Cut to. Wide: the dark mass of the Song camp on the far bank, a few small fires."],
+          "the river, the bamboo flute motif, low strings", "the two banks at night, torches and small fires",
+          "Function: Meaning of the poem. Emotion: pride."),
+        K("DT", "tu", "Tao không biết chữ Hán… / nhưng nghe đến đâu / nổi da gà đến đó. / Mày nhìn tay tao này.",
+          "Medium close, 85mm, night: Anh Tư, kneeling, whispers to Mít and holds out his forearm, then rubs it; Mít shows his own arm; candlelight on their faces; only Anh Tư speaks.",
+          "crickets, a whisper, the bell fading", "Anh Tư and Mít comparing their arms",
+          "Function: Human reaction with light humor. Emotion: goosebumps."),
+        K("TN", "lt", "Bên kia sông / đêm nào cũng có tiếng. / Còn ta… / đêm nào cũng nhớ nhà.",
+          ["Medium, 50mm, night: by a small cooking fire the old Song soldier warms his hands and speaks quietly to the young soldier next to him, looking across the river.",
+           "Cut to. Close, 85mm: the young soldier pulls his padded coat tighter and stares into the fire."],
+          "a crackling fire, crickets, distant coughing", "the young Song soldier staring into the fire",
+          "Function: The enemy as tired human beings. Emotion: homesickness, shown with respect.", label="Bờ bắc · trại Tống"),
+        K("TD", "lao", "Họ không giữ thành, / không xin hàng, / không chạy lên núi. / Họ đứng ở bờ sông… / và không lùi.",
+          ["Medium close, 85mm, static: the old minister speaks to the half-empty hall, slowly turning his cold teacup.",
+           "Cut to. Medium, 50mm: the young official, who once mocked the three ways, lowers his eyes."],
+          "rain on the roof, a cup turned on wood, silence", "the young official lowering his eyes",
+          "Function: Callback to the three ways. Emotion: sober understanding.", label=B),
+        K("NB", "narr", "Bài thơ / được gọi là / bản tuyên ngôn độc lập / đầu tiên. / Còn ai là tác giả, / sử học vẫn còn bàn.",
+          "Wide, 24mm, dawn: mist lifting off the river, the rampart and its bamboo stakes emerging, soldiers standing up along it.",
+          "birds at dawn, the river, the bamboo flute motif", "the rampart emerging from the mist",
+          "Function: Context and honesty about sources. Emotion: calm pride.", dem=False, chuyen="fade:0.5"),
+        K("NB", "tu", "Từ hôm ấy, / mỗi lần cắm tre / em lại lẩm nhẩm: / Nam quốc sơn hà… / rồi quên mất câu sau.",
+          "Medium, 50mm, morning: Anh Tư hammers a stake, murmuring to himself, stops, frowns trying to remember, then shrugs at the camera with a sheepish smile; Mít rolls his eyes behind him.",
+          "a mallet on bamboo, a murmur, birds", "Anh Tư shrugging sheepishly",
+          "Function: Ending with light humor. Emotion: warmth.", chuyen="fadeblack:0.5"),
+    ])
+
+EPS["c7"] = dict(
+    hook="Đánh không qua được / rút thì mất mặt… / họ phải làm sao?", end="Follow để xem / tập cuối: Giảng hòa →",
+    era="early 1077, the night raid across the Như Nguyệt",
+    mach=["**Mở ở triều Tống (chiều mưa):** quan đọc tấu \"lương chỉ còn ít ngày, thuyền chưa tới, trong trại đã có dịch\"; bờ bắc khói bếp thưa dần; Anh Tư thương bên kia: \"hồi ở Ung Châu tao cũng đói thế\".",
+          "**Đêm tập kích:** cai đội báo Thái úy đích thân dẫn quân; Anh Tư \"tim em đập to quá\"; vượt sông, đánh vào trại Triệu Tiết, kho cỏ cháy, ngựa sổng (quay chậm, không có cảnh chết); Anh Tư suýt bắt ngựa về cày; cai đội \"không lấy ngựa, không lấy đồ\".",
+          "**Triều Tống:** phe chủ chiến ngồi sụp xuống: \"đánh không qua được, rút về thì mất mặt, các ngài bảo ta phải làm sao?\"."],
+    mo_ta="Bờ bắc, trại Tống ngày một im lặng: thuyền không tới, lương cạn, bệnh dịch lan. Một đêm, Lý Thường Kiệt đích thân dẫn quân vượt sông đánh vào trại giặc 🔥 Ở Biện Kinh, phe chủ chiến lần đầu hỏi: giờ ta phải làm sao? Anh Tư thì suýt bắt một con ngựa sổng về cày ruộng.",
+    clips=[
+        K("TD", "tau", "Bẩm, lương ở bờ bắc / chỉ còn ít ngày. / Thuyền vẫn chưa tới. / Trong trại / đã có dịch.",
+          ["Medium wide, 35mm, slow push-in: an official reads from an unrolled report (only blurred marks), his hands trembling; nobody moves.",
+           "Cut to. Medium, 50mm: the war-party minister grips the edge of the table."],
+          "rain on the roof, the rustle of the report, a trembling voice", "the war-party minister gripping the table",
+          "Function: Opening with the Song crisis. Emotion: dread.", label="Biện Kinh · đầu năm 1077 · dựng lại"),
+        K("TB", "narr", "Bờ bắc, / trại Tống / ngày một im lặng. / Khói bếp thưa dần, / tiếng ho / thì dày thêm.",
+          ["Telephoto, 300mm, hazy grey daylight: thin smoke from only a few cooking fires among the rows of grey tents.",
+           "Cut to. Medium, 50mm: tired Song soldiers wrapped in padded coats sit by a cold fire, one coughing into his sleeve."],
+          "wind, coughing, a horse snorting, low strings", "tired Song soldiers by a cold fire",
+          "Function: The enemy's suffering, shown with respect. Emotion: pity."),
+        K("NB", "tu", "Mày thấy không, / khói bếp bên kia / mỗi ngày một ít. / Hồi ở Ung Châu / tao cũng đói thế.",
+          "Medium, 50mm: Anh Tư points across the river with his chin, speaking quietly to Mít without a smile; Mít looks and nods slowly.",
+          "wind in bamboo, the river", "Mít nodding slowly", "Function: Empathy across the river. Emotion: quiet pity."),
+        K("NB", "cai", "Đêm nay / Thái úy đích thân / dẫn quân vượt sông / đánh vào trại giặc. / Đội mình đi theo.",
+          "Medium close, 85mm, night: the squad leader crouches before his men behind the rampart and speaks in a low voice; Anh Tư and Mít listen, faces lit by a shaded lantern.",
+          "a low voice, a lantern shutter, crickets", "Anh Tư and Mít listening by the lantern",
+          "Function: The plan. Emotion: tension.", dem=True, chuyen="fade:0.5"),
+        K("VS", "tu", "Đi đánh đêm / phải im lặng. / Mà tim em / đập to quá… / chắc bên kia / nghe thấy mất.",
+          "Close, 85mm, night: in the small boat Anh Tư, pressed against Mít, puts a hand on his chest and whispers to the camera; dark water, cloth-wrapped oars dipping.",
+          "muffled oars, a heartbeat-like drum", "Anh Tư with his hand on his chest",
+          "Function: Comic relief in tension. Emotion: nervous."),
+        K("VS", "narr", "Quân Lý / vượt sông trong đêm, / đánh thẳng vào trại / của Triệu Tiết / khi quân Tống / còn chưa kịp dậy.",
+          ["Wide, 24mm, night: dozens of dark boats slide out of the mist onto the north bank; soldiers climb out silently.",
+           "Cut to. Medium, 50mm: the first torches flare at the edge of the sleeping Song camp."],
+          "boats grinding on mud, silence, then a torch catching", "torches flaring at the edge of the camp",
+          "Function: The raid begins. Emotion: suspense."),
+        K("TB", "narr", "Trại giặc rối loạn. / Lửa cháy kho cỏ, / ngựa sổng chuồng, / quân Tống chạy ra / mà không biết / giặc ở đâu.",
+          ["Wide, 24mm, night: a hay store bursts into flame, sparks and embers hanging in the air; loose horses gallop between the tents.",
+           "Cut to. Medium, 50mm: Song soldiers stumble out of tents half dressed, looking around in confusion; nobody is hurt on screen."],
+          "fire roaring, horses neighing, shouts, war drums", "confused Song soldiers in the firelight",
+          "Function: Chaos in the camp. Emotion: spectacle without cruelty.", dem=True, combat=True),
+        K("TB", "tu", "Ngựa sổng / chạy qua mặt em. / Em định bắt / một con về cày ruộng… / cai đội lườm, / em buông.",
+          "Medium, 50mm, handheld, night: a loose horse gallops past; Anh Tư grabs its halter for a second, sees something off-screen, lets go at once and speaks to the camera sheepishly; Mít pulls him along.",
+          "hooves, fire crackling, a sheepish laugh", "Anh Tư letting go of the halter",
+          "Function: Comic relief. Emotion: sheepish humor.", dem=True),
+        K("TB", "cai", "Đánh xong rút ngay! / Không lấy ngựa, / không lấy đồ! / Lấy được bao nhiêu / lo sợ của giặc / là đủ.",
+          "Medium, 50mm, night: by the burning hay store the squad leader waves his men back toward the river and gives the order sharply.",
+          "fire, a sharp order, running feet toward the water", "the squad leader waving his men back",
+          "Function: Discipline, the goal is fear not loot. Emotion: firmness.", dem=True),
+        K("TD", "chien", "Đánh thì không qua được. / Rút về… / thì mất mặt triều đình. / Các ngài bảo ta / phải làm sao?",
+          ["Medium, 50mm: the war-party minister, who once stood so proudly, slowly sits down on his heels and speaks, his fist opening on the map.",
+           "Cut to. Wide, 24mm, high angle: nobody on either side answers."],
+          "rain on the roof, a heavy breath, silence", "the silent hall, nobody answering",
+          "Function: The Song dilemma at its peak. Emotion: defeat, shown with respect.", label=B),
+        K("NB", "tu", "Bên kia đánh không được, / rút thì ngại. / Em mà là họ… / em cũng khó xử. / Mai xem Thái úy / mở đường nào.",
+          "Medium, 50mm, dawn: back on the rampart, smoke still rising across the river, Anh Tư sits down heavily beside Mít and speaks to the camera, thoughtful.",
+          "birds at dawn, distant smoke, the bamboo flute motif", "Anh Tư and Mít on the rampart, smoke across the river",
+          "Function: Ending and hook to the finale. Emotion: thoughtful.", chuyen="fadeblack:0.5"),
+    ])
+
+EPS["c8"] = dict(
+    hook="Đang thắng thế / mà xin hòa?", end="Hết loạt Như Nguyệt / Cảm ơn cả nhà!",
+    era="spring 1077 to 1079, the peace",
+    mach=["**Mở bằng con thuyền sứ giả** qua sông trong sương (quay chậm); Anh Tư ngạc nhiên \"đang thắng thế mà xin hòa?\"; cai đội: \"mở cho nó một con đường\".",
+          "**Triều Tống lần cuối:** lão thần \"người biết thắng như thế mới đáng sợ\"; phe chủ chiến \"thần biết ăn nói sao với thiên hạ?\"; phe chủ hòa đặt tay lên vai: \"cứ nói thật: ta đã đưa được quân về nhà\". Hai phe lần đầu không giận nhau.",
+          "**Kết loạt:** quân Tống rút (quay chậm, tele); Anh Tư \"về nhà đi các bác\"; Quảng Nguyên đòi lại bằng đi sứ, năm 1079; Anh Tư đặt tay lên một cây cọc tre cũ: \"gần nghìn năm trước, ở đây có hàng cọc tre\"."],
+    mo_ta="Mùa xuân 1077, đang thắng thế, Lý Thường Kiệt lại chủ động sai người sang xin giảng hòa 🤝 Ở Biện Kinh, hai phe cãi nhau suốt hai năm lần đầu ngồi lặng cạnh nhau. Quân Tống rút về; Quảng Nguyên thì nhà Lý kiên trì đòi lại bằng đi sứ. Tập cuối loạt Như Nguyệt 1077.",
+    ghim="Cảm ơn cả nhà đã theo loạt Như Nguyệt 🙏 Bạn muốn Anh Tư đi tiếp trận nào? Bình luận nhé 👇",
+    clips=[
+        K("GH", "narr", "Mùa xuân 1077, / Lý Thường Kiệt / sai người / sang trại Tống / xin giảng hòa.",
+          ["Wide, 24mm, misty spring morning: a small Lý boat with two envoys in dark robes pushes off from the south bank.",
+           "Cut to. Telephoto, 300mm: the boat crossing the mist toward the silent Song camp."],
+          "soft water, a single oar, birds, low strings", "the boat disappearing into the mist",
+          "Function: The unexpected move. Emotion: quiet surprise.", label="Như Nguyệt · mùa xuân 1077"),
+        K("GH", "tu", "Đang thắng thế / mà xin hòa? / Ở làng em / thắng ván cờ / là bắt người thua / khao một chầu.",
+          "Medium, 50mm: on the rampart Anh Tư turns to Mít, puzzled, and speaks with a mild frown, gesturing toward the boat.",
+          "birds, the river", "Anh Tư gesturing toward the boat", "Function: The question the viewer has. Emotion: puzzled humor."),
+        K("GH", "cai", "Mày ngốc lắm! / Giặc thua / mà không có đường về / thì nó liều. / Mở cho nó / một con đường.",
+          ["Medium, 50mm: the squad leader flicks Anh Tư's ear lightly and speaks firmly, pointing at the river.",
+           "Cut to. Close, 85mm: Anh Tư rubs his ear and looks back at the boat, thinking."],
+          "a light flick, a firm voice, the river", "Anh Tư looking at the boat, thinking",
+          "Function: The strategy explained. Emotion: wisdom with a smile."),
+        K("TD", "lao", "Họ đang thắng / mà mở cho ta / một con đường về. / Người biết thắng như thế… / mới đáng sợ.",
+          ["Medium close, 85mm, static, dim evening light: the old minister holds a letter (only blurred marks) and speaks very quietly.",
+           "Cut to. Medium, 50mm: the war-party minister and the peace-party minister look at each other across the map, for the first time without anger."],
+          "evening rain, paper unfolding, a very quiet voice", "the two ministers looking at each other across the map",
+          "Function: The Song side understands. Emotion: respect.", label=B),
+        K("TD", "chien", "Rút về thế này… / thần biết ăn nói sao / với thiên hạ?",
+          "Medium close, 85mm: the war-party minister, sitting, speaks low, his voice cracking, looking at the empty throne behind the curtain.",
+          "rain, a cracking voice, silence", "the war-party minister looking at the empty throne",
+          "Function: Pride at its end. Emotion: shame, shown with respect."),
+        K("TD", "hoa", "Cứ nói thật: / ta đã đưa được / quân về nhà. / Thế là đủ.",
+          ["Medium, 50mm: the peace-party minister places a hand on the war-party minister's shoulder and speaks gently.",
+           "Cut to. Wide, 24mm, high angle: the long hall, the two men side by side at the map, the light fading."],
+          "rain easing, a gentle voice, one distant bell", "the two ministers side by side, the light fading",
+          "Function: Resolution of the court conflict. Emotion: humane closure."),
+        K("NS", "narr", "Quân Tống nhổ trại, / rút lên phía bắc. / Thăng Long vẫn yên. / Quân Tống / không qua được sông.",
+          ["Telephoto, 400mm, golden dusty light: long lines of Song soldiers in padded coats walk away north across the plain, carts creaking, dust hanging in the air.",
+           "Cut to. Wide, 24mm: the empty north bank, trampled earth, a lone trebuchet frame left standing."],
+          "carts creaking, slow footsteps fading, wind", "the empty north bank and the lone trebuchet frame",
+          "Function: The outcome. Emotion: quiet victory, no gloating.", chuyen="fade:0.5"),
+        K("GH", "tu", "Nhìn họ đi / mà thấy… / cũng mệt như mình. / Về nhà đi các bác, / ở nhà có người chờ.",
+          "Medium close, 85mm: Anh Tư on the rampart watches the far bank empty out, speaks softly, then raises a hand in a small, quiet wave; Mít beside him.",
+          "wind, the bamboo flute motif", "Anh Tư raising his hand in a quiet wave",
+          "Function: Humanity toward the enemy. Emotion: tenderness."),
+        K("SU", "narr", "Nhưng quân Tống / vẫn giữ Quảng Nguyên. / Nhà Lý kiên trì / đòi lại bằng đi sứ. / Năm 1079, / Tống trả đất.",
+          ["Wide, 24mm: a small embassy of Lý envoys in dark robes rides north along the mountain road in golden light.",
+           "Cut to. Wide, 24mm: the same road in another season, the envoys riding back south, mist in the hills."],
+          "hooves on stone, wind, the bamboo flute motif", "the envoys riding back south in the mist",
+          "Function: The long diplomatic tail. Emotion: patience."),
+        K("GH", "tu", "Đánh thì mấy tháng, / đòi đất / thì mấy năm. / Ông cha mình / kiên nhẫn thật / các bác ạ.",
+          "Medium, 50mm: Anh Tư sits on the rampart beside Mít and speaks to the camera with a warm, admiring smile.",
+          "birds, the river", "Anh Tư smiling at the camera", "Function: The lesson, lightly. Emotion: admiration."),
+        K("NB", "tu", "Sông Như Nguyệt / giờ hiền khô. / Ai qua sông Cầu / thì nhớ: / gần nghìn năm trước, / ở đây có hàng cọc tre.",
+          "Medium, 50mm, sunset: Anh Tư sits on the rampart beside a single old bamboo stake, rests his hand on it, looks at the calm river and then at the camera with a warm faint smile.",
+          "the calm river, the bamboo flute motif closing", "Anh Tư's hand on the old bamboo stake, the calm river at sunset",
+          "Function: Ending of the series. Emotion: warmth and pride.", chuyen="fadeblack:0.5"),
+    ])
+
+# Kiểm tra chặt: mọi cảnh phải có trong thư viện
+for _k, _e in EPS.items():
+    for _c in _e["clips"]:
+        assert _c["sc"] in SC and _c["who"] in SP, (_k, _c["sc"], _c["who"])
+
+
+def build(key):
+    old = NG.EPS[key]
+    e = EPS[key]
+    base, clips = old["base"], e["clips"]
+    n = len(clips)
+
+    def joins(c):
+        return 0.0 if c["chuyen"] == "cat" else float((c["chuyen"] or "fade:0.3").split(":")[1])
+
+    # nối giữa hai phía (triều Tống ↔ nhà Lý) cắt thẳng kiểu trailer; còn lại hòa hình 0,3 giây
+    for i in range(1, n):
+        if clips[i]["chuyen"] is None and (clips[i]["sc"] in TONG) != (clips[i - 1]["sc"] in TONG):
+            clips[i]["chuyen"] = "cat"
+    total = n * 10 - sum(joins(c) for c in clips[1:])
+    d = dict(old["dang"], mo_ta=e["mo_ta"], fb=e["mo_ta"], **({"ghim": e["ghim"]} if e.get("ghim") else {}))
+    ep = dict(old, hook=e["hook"], end=e["end"], era=e["era"], dang=d, dat_xem=f"tập chính, đăng 19h · {n} clip")
+    plan = [f"# Dựng: python3 ../tools/tiktok.py {base}.plan.txt {base}.mp4  (một bản dùng chung TikTok, YouTube, Facebook)",
+            f"hook: {e['hook']}", f"end: {e['end']}", "nhan: AI tái hiện · lời thoại hư cấu", "end_giay: 1.6",
+            "chuyen: fade 0.3", ""]
+    subs = []
+    speakers = list(dict.fromkeys(SP[c["who"]][3] for c in clips))
+    scenes = list(dict.fromkeys(c["sc"] for c in clips))
+    md = [f"# Như Nguyệt 1077, tập {old['so']}: {old['title']}", "",
+          f"**Loạt:** Như Nguyệt 1077, tập {old['so']}/8 · **{n} clip, khoảng {int(total // 60)} phút {int(total % 60)} giây**, "
+          "một bản dùng chung TikTok, YouTube, Facebook · **tập chính, đăng 19h** · làm lại 02/12 theo phong cách trailer bản 8", "",
+          f"**File Muse đặt tên:** `{base}-1..{n}.mp4` · **Người nói:** " + ", ".join(speakers)
+          + ". Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc trầm; người triều Tống nói tiếng Việt hơi lơ lớ. "
+          "Mít (đồng đội trẻ) không bao giờ nói. Nhân vật triều Tống đều không tên, hư cấu.", "",
+          "**Phong cách:** cảnh triều Tống (phe chủ chiến áo đỏ sẫm bên trái, phe chủ hòa áo lục bên phải, lão thần áo xám "
+          "cuối bàn, ngai trống sau rèm) xen với phía nhà Lý, chỗ nối hai phía cắt thẳng. Ban ngày: nắng vàng bụi, ống tele; "
+          "ban đêm: ánh đuốc. Cảnh lớn của dẫn chuyện quay chậm khoảng 4 lần, clip có lời thoại giữ tốc độ thường.", "",
+          "## Mạch tập", ""] + [f"- {x}" for x in e["mach"]] + ["", "**Lịch sử:**"] + [f"- {x}" for x in old["lich_su"]] + [
+          "- **Hư cấu (dựng lại):** các cuộc tranh cãi ở triều Tống và mọi lời của quan Tống, lính báo tin, quan quân Tống, "
+          "lính Tống; cơ sở: triều Tống thời ấy chia phe chủ chiến và phe thận trọng, phía bắc có Liêu, phía tây có Tây Hạ.",
+          "", "## Xem nhanh: toàn bộ hội thoại", "", "| Clip | Cảnh | Người nói (duy nhất) | Câu | Chức năng |",
+          "|---|---|---|---|---|"]
+    md += [f"| {i} | {c['sc']} · {SC[c['sc']]['name']} | {SP[c['who']][3]} | {loi_muse(c['text'])} | "
+           f"{c['fn'].split('Function: ')[1].split('.')[0]} |" for i, c in enumerate(clips, 1)] + [""]
+    md += ["## Ảnh khung đầu từng cảnh (tạo một lần, dùng chung cho các clip cùng cảnh; cảnh có Anh Tư kèm `anh_tu_ref.png`)", ""]
+    for k in scenes:
+        idx = ", ".join(str(i) for i, c in enumerate(clips, 1) if c["sc"] == k)
+        md += [f"**Cảnh {k} · {SC[k]['name']}** (clip {idx}): lưu thành `{base}-canh-{k}.png`", "```",
+               SC[k]["img"].format(FACE=FACE), "```", ""]
+    for i, c in enumerate(clips, 1):
+        f = f"{base}-{i}.mp4"
+        a, b = c["line"]
+        prompt = video_prompt(ep, c)
+        md += [f"## Clip {i} · cảnh {c['sc']} · {SC[c['sc']]['name']}",
+               f"File Muse đặt tên: `{f}` · Ảnh khung đầu: `{base}-canh-{c['sc']}.png`"
+               + (" + `anh_tu_ref.png`" if "Anh Tư" in prompt.split("Final frame")[0] and FACE in prompt else ""), "",
+               f"**Chỉ {SP[c['who']][3]} nói ({a:.1f}–{b:.1f}s):** \"{loi_muse(c['text'])}\" · "
+               f"{'quay chậm' if c['slow'] else 'tốc độ thường'} · {'đêm, ánh đuốc' if c['dem'] else 'ngày, nắng vàng'}", "",
+               "**Video (Muse)**", "```", prompt, "```", ""]
+        plan.append(f"clip: {f} | {c['label']}" + (f" | chuyen={c['chuyen']}" if c["chuyen"] else ""))
+        subs.append(f"sub: {i} | {a}-{b} | {subtitle(c)}")
+    plan += [""] + subs
+    md += [dang_bai(ep), "", "## Chữ trên video (mình chèn ở hậu kỳ)", "", "```", "\n".join(plan).strip(), "```", ""]
+    for name, lines in ((base + ".md", md), (base + ".plan.txt", plan)):
+        with open(os.path.join(HERE, name), "w", encoding="utf-8") as fh:
+            fh.write("\n".join(lines) + "\n")
+    print(base, n, "clip", round(total, 1), "giây")
+    sys.path.insert(0, os.path.join(HERE, "..", "tools"))
+    import xuat_word
+    xuat_word.convert(os.path.join(HERE, base + ".md"))
+    subprocess.run([sys.executable, os.path.join(HERE, "..", "tools", "xuat_txt.py"), base + ".md", base], cwd=HERE,
+                   check=True, capture_output=True)
+
+
+if __name__ == "__main__":
+    for k in (sys.argv[1:] or list(EPS)):
+        build(k)

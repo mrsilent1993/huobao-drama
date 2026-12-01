@@ -119,7 +119,7 @@ Video do AI tạo, dựa trên sử liệu (tình huống tưởng tượng); nh
 
 **Thẻ:**
 ```
-học bơi, thủy quân nhà lý, 1075, lý thường kiệt, nhà lý, kháng chiến chống tống, bạch đằng 1288, kháng chiến chống nguyên, nhà trần, lịch sử việt nam, pov lịch sử, anh tư, đại việt, shorts
+học bơi, thủy quân nhà lý, 1075, lý thường kiệt, nhà lý, kháng chiến chống tống, như nguyệt 1077, sông như nguyệt, lịch sử việt nam, pov lịch sử, anh tư, đại việt, shorts
 ```
 
 Mục **"Sử dụng AI"** (AI use) trong phần Thuộc tính chọn **Có**.

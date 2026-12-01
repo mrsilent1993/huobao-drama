@@ -106,7 +106,7 @@ Video do AI tạo, dựa trên sử liệu ({d['nguon']}); nhân vật Anh Tư v
 
 **Thẻ:**
 ```
-{d['the']}, bạch đằng 1288, kháng chiến chống nguyên, nhà trần, lịch sử việt nam, pov lịch sử, anh tư, đại việt, shorts
+{d['the']}, {ep.get('the_duoi', 'bạch đằng 1288, kháng chiến chống nguyên, nhà trần')}, lịch sử việt nam, pov lịch sử, anh tư, đại việt, shorts
 ```
 
 Mục **"Sử dụng AI"** (AI use) trong phần Thuộc tính chọn **Có**.
