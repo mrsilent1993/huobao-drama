@@ -36,6 +36,10 @@ def main(md, name):
         "3. Clip có cọc: đính kèm thêm ảnh cọc mẫu để cọc ra đúng độ to.\n"
         f"4. Đặt tên file Muse đúng như kịch bản ({name}-1.mp4 …), bỏ vào một thư mục Drive mới rồi gửi link để kiểm tra.\n\n"
         "Cảnh của từng clip: " + " · ".join(canh) + "\n")
+    # Có cảnh Anh Tư thì bỏ sẵn ảnh mẫu vào gói để đính kèm khi tạo ảnh và video trong Muse
+    if "Anh Tư" in s:
+        import shutil
+        shutil.copy(os.path.join(ROOT, "nhan-vat", "anh_tu_ref.png"), os.path.join(out, "anh_tu_ref.png"))
     z = os.path.join(ROOT, "xuat", "txt", f"{name}-prompt-txt.zip")
     with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
         for f in sorted(os.listdir(out)):

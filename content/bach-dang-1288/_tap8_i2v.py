@@ -23,7 +23,7 @@ T2V = {}  # 01/12: anh muốn cả 18 clip đều image to video
 IMG_TAIL = ("Photorealistic live-action film still, overcast natural light unless stated, desaturated steel-blue and earth "
             "tones, 35mm film grain, vertical 9:16. Trần dynasty Vietnam, 1288: topknots, black-lacquered teeth, brown "
             "cotton tunics. No text, no flags or banners, no blood.")
-TU_IMG = ("Use anh_tu_ref.png for Anh Tư's face, hair and clothes: a lean Vietnamese man around 30, deeply tanned, small "
+TU_IMG = ("Use the attached reference photo of Anh Tư (if attached) for his face, hair and clothes: a lean Vietnamese man around 30, deeply tanned, small "
           "topknot above a faded brown cloth headband, thin mustache and stubble, black-lacquered teeth, thin scar near the "
           "eyebrow, coarse dark-brown cotton tunic with a brown sash.")
 STAKE = ("Each stake is one whole stripped tree trunk as thick as a man's thigh, crude sharpened tip, slanting downstream, "
@@ -185,7 +185,7 @@ def i2v_prompt(n, c):
     a, b, text = c["line"]
     return " ".join(x for x in [
         tieng_viet(H.WHO[c["who"]], H.VOICE[c["who"]], loi_muse(text), a, b),
-        HEAD.format(tu="; Anh Tư's face stays the face from anh_tu_ref.png" if tu else ""),
+        HEAD.format(tu="; Anh Tư's face stays the same face as in the image" if tu else ""),
         f"Action, in order: {act}", f"Camera: {cam}. {FLOAT}", FIGHT if fight else "",
         f"Sound: {sound}; any music very low under the voice.", f"Final frame: {final}, stable and clean.",
         RULES, SO_RULE] if x)
@@ -236,6 +236,8 @@ def main():
                    f"Dùng prompt đầy đủ trong `clip-{n:02d}-text-to-video.txt` (giống bản hoành tráng).", ""]
     md_path = os.path.join(HERE, NAME + ".md")
     open(md_path, "w", encoding="utf-8").write("\n".join(md) + "\n")
+    import shutil
+    shutil.copy(os.path.join(HERE, "..", "nhan-vat", "anh_tu_ref.png"), os.path.join(OUT, "anh_tu_ref.png"))
     z = os.path.join(OUT, "..", f"{NAME}-prompt-txt.zip")
     with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
         for f in sorted(os.listdir(OUT)):

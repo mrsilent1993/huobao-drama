@@ -26,8 +26,8 @@ STAKE_SPEC = ("The stakes are massive: whole ironwood tree trunks about 20 to 30
 DRAGON_SPEC = ("Any dragon shown is in Lý dynasty style: a slender, sinuous, snake-like body in continuous wave-like "
                "loops, a small head with a long curling crest and no horns; never a heavy horned Chinese Qing dragon.")
 # MẶT ANH TƯ: khớp ảnh mẫu content/nhan-vat/anh_tu_ref.png (anh gửi 26/11/2026), dán y nguyên mọi clip.
-ANH_TU_FACE = ("Anh Tư: the SAME man as in the attached reference image anh_tu_ref.png (same face, same age, same scar, same "
-        "teeth, same hair, same clothes): a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot "
+ANH_TU_FACE = ("Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, "
+        "same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot "
         "above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, "
         "black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a "
         "brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, "
