@@ -3,6 +3,6 @@ Bạch Đằng 1288 · tập 8 bản hoành tráng · bản image to video · 18
 1. Clip image to video: tạo ảnh từ clip-NN-anh-khung-dau.txt (kèm anh_tu_ref.png nếu có Anh Tư), soát ảnh, rồi đưa ảnh vào Muse chế độ image to video và dán clip-NN-image-to-video.txt.
 2. Clip text to video: dán clip-NN-text-to-video.txt (đính kèm ảnh cọc mẫu nếu có cọc).
 3. Đặt tên file Muse: bd1288-tap8-hoanh-trang-1.mp4 … -18.mp4, bỏ vào một thư mục Drive mới rồi gửi link để kiểm tra.
-4. Clip 2, 6, 9 cùng chỗ đứng nhưng mực nước khác (ngực, thắt lưng, đầu gối): mỗi clip một ảnh riêng, giữ y nguyên góc máy và bụi lau.
+4. Clip 6 (mai phục rừng đước) và clip 9 (boong thuyền giặc) là hai cảnh chiến trường thay cho hai clip Anh Tư ngâm nước (sửa 01/12).
 
 Cách làm từng clip: 1 text to video · 2 image to video · 3 text to video · 4 text to video · 5 image to video · 6 image to video · 7 text to video · 8 image to video · 9 image to video · 10 image to video · 11 image to video · 12 text to video · 13 image to video · 14 image to video · 15 image to video · 16 image to video · 17 text to video · 18 image to video

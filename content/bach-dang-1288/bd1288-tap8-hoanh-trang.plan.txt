@@ -10,7 +10,7 @@ clip: bd1288-tap8-hoanh-trang-2.mp4 |  | chuyen=fade:0.5
 clip: bd1288-tap8-hoanh-trang-3.mp4 | 
 clip: bd1288-tap8-hoanh-trang-4.mp4 |  | chuyen=fade:0.5
 clip: bd1288-tap8-hoanh-trang-5.mp4 | 
-clip: bd1288-tap8-hoanh-trang-6.mp4 | 
+clip: bd1288-tap8-hoanh-trang-6.mp4 |  | chuyen=fade:0.3
 clip: bd1288-tap8-hoanh-trang-7.mp4 |  | chuyen=fade:0.5
 clip: bd1288-tap8-hoanh-trang-8.mp4 | 
 clip: bd1288-tap8-hoanh-trang-9.mp4 | 
@@ -29,10 +29,10 @@ sub: 2 | 0.4-9.2 | Tướng nhìn bản đồ, / quân nhìn giặc, / còn em /
 sub: 3 | 0.8-9.2 | Rạng sáng / ngày 9 tháng 4, / Hưng Đạo vương / đứng trên núi / nhìn xuống khúc sông / đã bày trận.
 sub: 4 | 0.8-9.2 | Thuyền nhẹ giả thua / nhử giặc vào sông. / Hơn 400 chiến thuyền / đuổi theo, / phủ kín mặt nước.
 sub: 5 | 0.6-8.8 | Ha! Người Nam kia / đứng ngâm nước làm gì? / Tắm sáng à? / Kệ nó… / đuổi tiếp, đuổi tiếp!
-sub: 6 | 0.4-9.2 | Dạ không tắm ạ, / em đo nước. / Ông cứ đi tiếp, / đừng để ý em. / Lát nữa / ông sẽ để ý.
+sub: 6 | 0.8-9.2 | Hai bên bờ, / quân Trần nằm phục / trong rừng đước, / nhìn hạm đội giặc / đi qua ngay trước mặt.
 sub: 7 | 0.8-9.2 | Rồi thủy triều đổi chiều. / Nước rút rất nhanh. / Cọc gỗ / nhô lên khắp mặt sông / như hàm răng.
 sub: 8 | 0.8-9.2 | Thuyền đầu / trồi lên cọc, / thủng ván. / Thuyền sau / đâm vào đuôi, / cả đoàn kẹt cứng.
-sub: 9 | 0.4-9.2 | Đầu gối rồi! / Đầu gối rồi! / Đánh đi các bác… / em ngâm từ sáng, / da nhăn như quả táo tàu!
+sub: 9 | 0.8-9.2 | Lính Nguyên / lấy sào đẩy cọc, / chặt dây, vứt hàng / xuống sông… / thuyền vẫn / không nhúc nhích.
 sub: 10 | 0.4-9.2 | Thằng Tư! / Đừng ngâm nước nữa! / Lên thuyền đánh! / Mày định đứng đấy / đo đến tối à?
 sub: 11 | 0.4-9.2 | Ngâm từ sáng, / chân tê như khúc gỗ… / lên thuyền / mà các bác cứ tưởng / em cũng là cái cọc.
 sub: 12 | 0.8-9.2 | Trống trận trên núi / nổi lên. / Từ thượng lưu / và hai bên bờ, / quân Trần / đồng loạt đánh ra.

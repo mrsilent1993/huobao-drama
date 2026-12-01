@@ -56,13 +56,16 @@ I2V = {
         "turns and waves the sword upriver at his men; two soldiers behind him glance at each other.",
         "medium low angle, 50mm, a slow pan following his sword from the bank to upriver",
         "wind in the sails, creaking timber, the fleet's drums", "the officer laughing, sword pointing upriver", False, False),
-    6: ("Medium shot, 50mm. The same muddy river edge behind tall reeds, morning light now brighter. Anh Tư stands "
-        "WAIST-DEEP in the water facing the camera, the red cloth bands just under the surface at his knees; behind the "
-        "reeds, closer now, big brown matting sails of the fleet slide past upriver.",
-        "0-3s: he watches the sails pass behind him and nods politely toward them. 3-9s: he turns to the camera and speaks "
-        "with a mild knowing smile; the water gurgles and drops a little around his waist.",
-        "static medium shot, 50mm", "water gurgling, creaking hulls passing, drums", "Anh Tư waist-deep, the fleet passing "
-        "behind the reeds", True, False),
+    6: ("Low close shot, 35mm, inside dense mangroves at high tide: tangled roots in brown water, green shade; a row of Trần "
+        "soldiers lies flat among the roots with loaded crossbows and spears, leaves tucked into their tunics; the nearest "
+        "soldier's finger rests on the crossbow trigger, sweat on his temple; through gaps between the trunks, 30 m away, the "
+        "dark wooden hull of a big Yuan junk slides past.",
+        "0-4s: the nearest soldier does not blink; a drop of sweat runs down his temple; his finger stays still on the "
+        "trigger. 4-10s: the shadow of the passing hull slides over the row of hidden soldiers through the trunks, then "
+        "another hull, and another; nobody moves.",
+        "low close shot, 35mm, a slow slide along the row of hidden soldiers", "water lapping on the roots, insects, the "
+        "creak of passing hulls, the fleet's drums passing", "the row of hidden soldiers, a huge hull passing beyond the trunks",
+        False, False),
     8: ("Low wide shot at water level, 35mm, mid-river between limestone karsts as the tide falls. The bow of the lead "
         "Yuan war junk, 30 m long, its rail 5 m above the water, is about to ride onto three thick dark stake logs whose "
         "tips have just broken the surface; a second junk follows close behind; mud flats appearing on the banks. " + STAKE,
@@ -71,13 +74,14 @@ I2V = {
         "second junk rams its stern, then a third rams the second. Nobody falls into the water.",
         "static, low at water level, 35mm, slow motion", "grinding crunch of wood on wood, cracking planks, tearing canvas, "
         "shouts", "the lead junk impaled, a chain of jammed junks behind it", False, False),
-    9: ("Medium shot, 50mm. The same muddy river edge behind tall reeds, late morning. Anh Tư stands only KNEE-DEEP, the "
-        "water exactly at the red cloth bands on his knees; mud flats spread on both banks; far away big junks sit tilted "
-        "and stuck in the river.",
-        "0-4s: he points at the red band on his knee and calls out urgently toward the reeds behind him. 4-9s: he looks at "
-        "his wrinkled fingers and shows them to the camera, exasperated.",
-        "static medium shot, 50mm", "draining water, distant crunching of hulls, shouts", "Anh Tư knee-deep pointing at the "
-        "red band", True, False),
+    9: ("Medium wide shot, 35mm, on the crowded deck of a big Yuan junk stuck on the stakes as the tide falls, the deck "
+        "tilting; six Yuan soldiers in iron lamellar armor brace their feet and shove a long bamboo pole down against a thick "
+        "stake log; others hold axes by the ropes; crates and sacks stacked by the rail; other stuck junks all around.",
+        "0-4s: the six men heave on the pole, it bends, and snaps. 4-7s: others cut the ropes and heave crates over the side; "
+        "they splash into the shallow water. 7-10s: the deck tilts a little more, men grab the rail; the ship does not move "
+        "at all; on the junk beside them other soldiers are doing the same.",
+        "medium wide, 35mm, handheld on the tilting deck", "shouts, groaning timber, the crack of the snapping pole, splashes",
+        "the tilted deck, a snapped pole, the ship still stuck", False, True),
     10: ("Low shot from water level, 35mm, from where Anh Tư stands in the reeds: a small Trần war boat about 6 m long with "
          "six rowers swings in beside the reeds; the squad leader, a gruff man in his 40s in a dark tunic with a short sabre "
          "and a round rattan shield on his back, leans out over the bow with one hand stretched toward the camera.",
@@ -173,8 +177,8 @@ def main():
         "đưa ảnh vào Muse chế độ image to video và dán clip-NN-image-to-video.txt.\n"
         "2. Clip text to video: dán clip-NN-text-to-video.txt (đính kèm ảnh cọc mẫu nếu có cọc).\n"
         "3. Đặt tên file Muse: bd1288-tap8-hoanh-trang-1.mp4 … -18.mp4, bỏ vào một thư mục Drive mới rồi gửi link để kiểm tra.\n"
-        "4. Clip 2, 6, 9 cùng chỗ đứng nhưng mực nước khác (ngực, thắt lưng, đầu gối): mỗi clip một ảnh riêng, giữ y nguyên "
-        "góc máy và bụi lau.\n\nCách làm từng clip: " + " · ".join(rows) + "\n")
+        "4. Clip 6 (mai phục rừng đước) và clip 9 (boong thuyền giặc) là hai cảnh chiến trường thay cho hai clip Anh Tư ngâm "
+        "nước (sửa 01/12).\n\nCách làm từng clip: " + " · ".join(rows) + "\n")
     md += ["", "Các file prompt nằm trong `content/xuat/txt/bd1288-tap8-i2v/` và zip cùng tên.", ""]
     for n, c in enumerate(H.CLIPS, 1):
         if n in I2V:
