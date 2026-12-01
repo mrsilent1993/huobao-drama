@@ -250,7 +250,7 @@ def main():
             f"hook: {HOOK}", f"end: {END}", "end_giay: 2.0", "nhan: AI tái hiện · dựa trên sử liệu", ""]
     subs = []
     md = ["# Trailer \"Như Nguyệt 1077\" (bản 6: cốt chuyện kiểu trailer \"Hannibal\", triều Tống đoán sai)", "",
-          f"**{len(CLIPS)} clip Muse, khoảng {len(CLIPS) * 10 - 4} giây.** Bản 6 (02/12) theo **cốt chuyện** trailer Hannibal anh gửi "
+          f"**{len(CLIPS)} clip Muse, khoảng 98 giây.** Bản 6 (02/12) theo **cốt chuyện** trailer Hannibal anh gửi "
           "(không chép hình, lời hay cảnh): bên kia ngồi bàn chắc chắn đối thủ chỉ có vài đường → cắt sang chính người họ coi "
           "thường đang làm đúng điều họ cho là không thể → tin dữ báo về → cao trào → bên kia tự nhận đã đoán sai.", "",
           "## Cốt chuyện cắt xen", "",

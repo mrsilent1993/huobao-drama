@@ -10,7 +10,7 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
 
 | Ngày | 12h trưa (tập nhỏ) | 19h tối (tập chính) |
 |---|---|---|
-| 0 | (không đăng) | **Trailer "Như Nguyệt 1077"** (`_trailer.py`, khoảng 1 phút 36 giây, bản 6: cốt chuyện kiểu trailer Hannibal, triều Tống đoán sai), ghim lên đầu trang |
+| 0 | (không đăng) | **Trailer "Như Nguyệt 1077"** (`_trailer.py`, khoảng 1 phút 38 giây, bản 6: cốt chuyện kiểu trailer Hannibal, triều Tống đoán sai), ghim lên đầu trang |
 | 1 | n1 · Học bơi trước khi ra biển | c1 · Ngồi yên đợi giặc? |
 | 2 | n2 · Dán bố cáo dọc đường | c2 · Khâm Châu, Liêm Châu |
 | 3 | n3 · Thang mây là gì? | c3 · 42 ngày vây Ung Châu |

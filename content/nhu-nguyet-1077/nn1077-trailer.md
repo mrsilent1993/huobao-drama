@@ -1,6 +1,6 @@
 # Trailer "Như Nguyệt 1077" (bản 6: cốt chuyện kiểu trailer "Hannibal", triều Tống đoán sai)
 
-**10 clip Muse, khoảng 96 giây.** Bản 6 (02/12) theo **cốt chuyện** trailer Hannibal anh gửi (không chép hình, lời hay cảnh): bên kia ngồi bàn chắc chắn đối thủ chỉ có vài đường → cắt sang chính người họ coi thường đang làm đúng điều họ cho là không thể → tin dữ báo về → cao trào → bên kia tự nhận đã đoán sai.
+**10 clip Muse, khoảng 98 giây.** Bản 6 (02/12) theo **cốt chuyện** trailer Hannibal anh gửi (không chép hình, lời hay cảnh): bên kia ngồi bàn chắc chắn đối thủ chỉ có vài đường → cắt sang chính người họ coi thường đang làm đúng điều họ cho là không thể → tin dữ báo về → cao trào → bên kia tự nhận đã đoán sai.
 
 ## Cốt chuyện cắt xen
 
