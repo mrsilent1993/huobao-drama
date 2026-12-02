@@ -103,7 +103,7 @@ Giảng hòa | Như Nguyệt 1077 tập
 
 **Mô tả và hashtag:**
 ```
-Mùa xuân 1077, đang thắng thế, Lý Thường Kiệt lại chủ động sai người sang xin giảng hòa 🤝 Mở cho giặc một đường về, quân Tống rút, Thăng Long yên; Quảng Nguyên thì nhà Lý kiên trì đòi lại bằng đi sứ, năm 1079 nhà Tống trả. Tập cuối loạt Như Nguyệt 1077. Đây là tập của loạt Như Nguyệt 1077. Theo bạn, đang thắng mà chủ động giảng hòa là khôn hay là hiền? 👇
+Mùa xuân 1077, đang thắng thế, Lý Thường Kiệt lại chủ động sai người sang xin giảng hòa 🤝 Mở cho giặc một đường về, quân Tống rút, Thăng Long yên; Quảng Nguyên thì nhà Lý kiên trì đòi lại bằng đi sứ, khoảng năm 1079 (theo sử Việt) nhà Tống trả. Tập cuối loạt Như Nguyệt 1077. Đây là tập của loạt Như Nguyệt 1077. Theo bạn, đang thắng mà chủ động giảng hòa là khôn hay là hiền? 👇
 #povlichsu #POV #lichsuvietnam #xuhuong #fyp #nhunguyet1077 #lythuongkiet #anhtu #lythuongkiet
 ```
 
@@ -128,7 +128,7 @@ Giảng hòa | Như Nguyệt 1077 tập #Shorts
 
 **Mô tả:**
 ```
-Mùa xuân 1077, đang thắng thế, Lý Thường Kiệt lại chủ động sai người sang xin giảng hòa 🤝 Mở cho giặc một đường về, quân Tống rút, Thăng Long yên; Quảng Nguyên thì nhà Lý kiên trì đòi lại bằng đi sứ, năm 1079 nhà Tống trả. Tập cuối loạt Như Nguyệt 1077. Tập của loạt Như Nguyệt 1077.
+Mùa xuân 1077, đang thắng thế, Lý Thường Kiệt lại chủ động sai người sang xin giảng hòa 🤝 Mở cho giặc một đường về, quân Tống rút, Thăng Long yên; Quảng Nguyên thì nhà Lý kiên trì đòi lại bằng đi sứ, khoảng năm 1079 (theo sử Việt) nhà Tống trả. Tập cuối loạt Như Nguyệt 1077. Tập của loạt Như Nguyệt 1077.
 
 Video do AI tạo, dựa trên sử liệu (Đại Việt sử ký toàn thư, Việt sử lược, Tống sử); nhân vật Anh Tư và lời thoại là hư cấu.
 
@@ -148,7 +148,7 @@ Mục **"Sử dụng AI"** (AI use) trong phần Thuộc tính chọn **Có**.
 ```
 Cả nhà ơi, 19h tối nay có tập Như Nguyệt 1077: giảng hòa 🤝
 
-Mùa xuân 1077, đang thắng thế, Lý Thường Kiệt lại chủ động sai người sang xin giảng hòa 🤝 Mở cho giặc một đường về, quân Tống rút, Thăng Long yên; Quảng Nguyên thì nhà Lý kiên trì đòi lại bằng đi sứ, năm 1079 nhà Tống trả. Tập cuối loạt Như Nguyệt 1077.
+Mùa xuân 1077, đang thắng thế, Lý Thường Kiệt lại chủ động sai người sang xin giảng hòa 🤝 Mở cho giặc một đường về, quân Tống rút, Thăng Long yên; Quảng Nguyên thì nhà Lý kiên trì đòi lại bằng đi sứ, khoảng năm 1079 (theo sử Việt) nhà Tống trả. Tập cuối loạt Như Nguyệt 1077.
 
 Theo bạn, đang thắng mà chủ động giảng hòa là khôn hay là hiền? 👇
 

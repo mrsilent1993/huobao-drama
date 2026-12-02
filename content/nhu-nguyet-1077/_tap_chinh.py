@@ -385,7 +385,7 @@ EPS["c4"] = dict(
     mach=["**Mở ở triều Tống (mùa đông xám):** phe chủ chiến thắng thế, \"lần này đem đại quân, có ngựa, có thuyền\"; phe chủ hòa nhắc: \"đại quân thì cần lương, đường xuống phương Nam xa lắm\".",
           "**Phía Lý:** đắp lũy, cắm tre bên sông Như Nguyệt; cai đội \"thưa một gang là giặc lách qua\"; tay Anh Tư phồng như bánh bao; Lý Kế Nguyên chặn thủy quân Tống ngoài biển (quay chậm).",
           "**Đại quân đến và dừng lại** (quay chậm, tele); quan quân Tống bên bờ bắc: \"thuyền của ta vẫn chưa tới\"; kết: hai bên nhìn nhau qua sông, \"cả hai cùng… chờ\"."],
-    mo_ta="Năm 1076, triều Tống quyết đem đại quân đánh thẳng Thăng Long. Lý Thường Kiệt chọn sông Như Nguyệt (một khúc sông Cầu) làm phòng tuyến 🎋 Quân dân đắp lũy, cắm tre nhiều lớp; Lý Kế Nguyên chặn thủy quân Tống ngoài biển. Đại quân đến… rồi dừng lại.",
+    mo_ta="Năm 1076, triều Tống quyết đem đại quân đánh thẳng Thăng Long. Lý Thường Kiệt chọn sông Như Nguyệt (một khúc sông Cầu) làm phòng tuyến 🎋 Quân dân đắp lũy, cắm tre nhiều lớp; Lý Kế Nguyên chặn thủy quân Tống ngoài biển. Đầu năm 1077 đại quân đến… rồi dừng lại.",
     clips=[
         K("TX", "chien", "Lần này / không đánh nhỏ nữa. / Đem đại quân, / có ngựa, có thuyền, / đánh thẳng Thăng Long!",
           ["Medium, 50mm, low angle: the war-party minister stands at the head of the map table, chin raised, sweeping his hand from north to south across the map; the red-robed men straighten with pride.",
@@ -416,7 +416,7 @@ EPS["c4"] = dict(
            "Cut to. Medium, 50mm: spray bursts over a Lý bow; in the distance the big Song ships turn away."],
           "wind, waves, drums, oars", "the Song ships turning away",
           "Function: The hidden key, no boats for the Song. Emotion: driving energy.", chuyen="fade:0.5"),
-        K("NS", "narr", "Cuối năm 1076, / đại quân Tống / kéo đến bờ bắc… / rồi dừng lại / trước dòng sông.",
+        K("NS", "narr", "Đầu năm 1077, / đại quân Tống / kéo đến bờ bắc… / rồi dừng lại / trước dòng sông.",
           ["Telephoto, 400mm, compressed: column after column of Song soldiers in red-brown padded coats pours across the plain toward the river in golden dust, wide-brimmed hats bobbing.",
            "Cut to. Wide, 24mm, from behind the bamboo stakes on the south rampart: across the river the front rank halts at the water's edge and spreads along the bank as far as the eye can see."],
           "marching like thunder, then it stops; wind over the water", "the Song army halted along the far bank",
@@ -717,7 +717,7 @@ MO_TA_NGAN = {
     "c4": "Năm 1076, triều Tống quyết đem đại quân đánh thẳng Thăng Long. Lý Thường Kiệt chọn sông Như Nguyệt (một khúc sông Cầu) làm phòng tuyến 🎋 Quân dân đắp lũy, cắm tre nhiều lớp. Đại quân kéo đến… rồi dừng lại trước dòng sông.",
     "c5": "Thuyền không tới, quân Tống kết bè vượt sông Như Nguyệt ban đêm, phá được mấy lớp rào… Quân Lý đánh hai bên sườn, dồn giặc về bè trước khi trời sáng 🌙 Sáng ra Anh Tư cắm lại gấp đôi tre.",
     "c6": "Tương truyền, giữa lúc giằng co trên sông Như Nguyệt, trong đền thờ bên sông vang lên bài thơ \"Nam quốc sơn hà Nam đế cư…\" 🇻🇳 Nghĩa là: sông núi nước Nam vua Nam ở, sách trời đã định; giặc nào xâm phạm sẽ chuốc lấy bại vong. Tác giả bài thơ, sử học vẫn còn bàn.",
-    "c8": "Mùa xuân 1077, đang thắng thế, Lý Thường Kiệt lại chủ động sai người sang xin giảng hòa 🤝 Mở cho giặc một đường về, quân Tống rút, Thăng Long yên; Quảng Nguyên thì nhà Lý kiên trì đòi lại bằng đi sứ, năm 1079 nhà Tống trả. Tập cuối loạt Như Nguyệt 1077.",
+    "c8": "Mùa xuân 1077, đang thắng thế, Lý Thường Kiệt lại chủ động sai người sang xin giảng hòa 🤝 Mở cho giặc một đường về, quân Tống rút, Thăng Long yên; Quảng Nguyên thì nhà Lý kiên trì đòi lại bằng đi sứ, khoảng năm 1079 (theo sử Việt) nhà Tống trả. Tập cuối loạt Như Nguyệt 1077.",
 }
 for _k, _m in MO_TA_NGAN.items():
     EPS[_k]["mo_ta"] = _m
