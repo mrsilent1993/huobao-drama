@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-trailer-ngan.plan.txt nn1077-trailer-ngan.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Năm 1075 / triều Tống cãi nhau / về một nước nhỏ…
+end: NHƯ NGUYỆT 1077 / Follow để xem tập 1 →
+end_giay: 2.0
+nhan: AI tái hiện · dựa trên sử liệu
+
+clip: nn1077-trailer-ngan-1.mp4 | Biện Kinh · năm 1075 · dựng lại | chuyen=cat
+clip: nn1077-trailer-ngan-2.mp4 |  | chuyen=cat
+clip: nn1077-trailer-ngan-3.mp4 |  | chuyen=cat
+clip: nn1077-trailer-ngan-4.mp4 | Sông Như Nguyệt · đầu năm 1077 | chuyen=fadeblack:0.5
+
+sub: 1 | 0.4-8.8 | Quan chủ chiến: / Ngài sợ cái gì? / Họ chỉ có ba đường: / giữ thành, xin hàng, / hoặc chạy lên núi.
+sub: 2 | 0.8-8.4 | Lão thần: / Các ngài chỉ tính / ba đường của họ. / Nếu họ / chọn đường thứ tư… / thì sao?
+sub: 3 | 0.8-4.4 | Nhưng họ không nghĩ đến / đường thứ tư.
+sub: 3 | 5.0-9.2 | Có một người / không chờ giặc đến cửa.
+sub: 4 | 0.8-9.0 | Đại quân Tống / kéo đến sông Như Nguyệt… / rồi dừng lại / trước một hàng cọc tre.

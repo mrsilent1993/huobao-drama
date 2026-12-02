@@ -8,7 +8,7 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
   - Dàn nhân vật triều Tống cố định, không tên, hư cấu: quan chủ chiến, quan trẻ chủ chiến (áo đỏ sẫm, bên trái), quan chủ hòa (áo lục, bên phải), lão thần (áo xám, cuối bàn); ngai vua trống sau rèm. Phụ đề người triều Tống có tên vai ở dòng đầu.
   - Mỗi tập có đủ: một câu mở gây tò mò, một câu đùa của Anh Tư, một nhịp đảo chiều, câu cuối dẫn sang tập sau.
 - **Tập nhỏ** (`n1`–`n8`): 4 clip, khoảng 39 giây, đăng **12h**. Sửa trong `_nguon.py`, chạy `python3 _nguon.py`.
-- Trailer (`_trailer.py`) vẫn là bản 1 phút 57 giây.
+- **Trailer ngắn** (`_trailer_ngan.py`, khoảng 40 giây, 4 clip lấy nguyên từ trailer bản 8): quan trẻ triều Tống "họ chỉ có ba đường" → lão thần "nếu họ chọn đường thứ tư thì sao?" → bàn tay Lý Thường Kiệt, hạm đội ra khơi → đại quân Tống dừng trước hàng cọc tre. Đăng ngày 0. Trailer đầy đủ (`_trailer.py`, 1 phút 57 giây) giữ làm bản dự phòng hoặc đăng YouTube dài.
 
 | Tập | 4 clip | Thời lượng |
 |---|---|---|
@@ -25,7 +25,7 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
 
 | Ngày | 12h trưa (tập nhỏ) | 19h tối (tập chính) |
 |---|---|---|
-| 0 | (không đăng) | **Trailer "Như Nguyệt 1077"** (`_trailer.py`, khoảng 1 phút 57 giây, bản 8: triều Tống tranh cãi từ đầu đến cuối, kiểu trailer Hannibal), ghim lên đầu trang |
+| 0 | (không đăng) | **Trailer ngắn "Như Nguyệt 1077"** (`_trailer_ngan.py`, khoảng 40 giây), ghim lên đầu trang |
 | 1 | n1 · Học bơi trước khi ra biển | c1 · Ngồi yên đợi giặc? |
 | 2 | n2 · Dán bố cáo dọc đường | c2 · Khâm Châu, Liêm Châu |
 | 3 | n3 · Thang mây là gì? | c3 · 42 ngày vây Ung Châu |

@@ -490,12 +490,13 @@ def video_prompt(c):
         f"Final frame: {c['final']}, stable and clean.", GUARD, SO_RULE] if x)
 
 
-def main():
-    plan = [f"# Dựng: python3 ../tools/tiktok.py {BASE}.plan.txt {BASE}.mp4  (một bản dùng chung TikTok, YouTube, Facebook)",
+def main(clips=None, base=None, ngan=False):
+    clips, base = clips or CLIPS, base or BASE
+    plan = [f"# Dựng: python3 ../tools/tiktok.py {base}.plan.txt {base}.mp4  (một bản dùng chung TikTok, YouTube, Facebook)",
             f"hook: {HOOK}", f"end: {END}", "end_giay: 2.0", "nhan: AI tái hiện · dựa trên sử liệu", ""]
     subs = []
     md = ["# Trailer \"Như Nguyệt 1077\" (bản 8: triều Tống tranh cãi từ đầu đến cuối, kiểu trailer \"Hannibal\")", "",
-          f"**{len(CLIPS)} clip Muse, khoảng 1 phút 59 giây.** Bản 7 (02/12, anh góp ý: phải có sự tranh cãi của các quyền thần "
+          f"**{len(clips)} clip Muse, khoảng 1 phút 59 giây.** Bản 7 (02/12, anh góp ý: phải có sự tranh cãi của các quyền thần "
           "triều Tống): triều đình chia **hai phe đối mặt qua bàn bản đồ**: phe chủ chiến (áo đỏ sẫm, bên trái) và phe chủ hòa "
           "(áo lục, bên phải); ngai vua trống ở xa sau rèm (không thấy vua). Mỗi lời có cảnh phản ứng của phe kia ngay sau.", "",
           "## Cốt chuyện", "",
@@ -508,28 +509,41 @@ def main():
           "rồi thất thủ; phòng tuyến sông Như Nguyệt; quân Tống vượt sông ban đêm. Bài thơ: theo truyền tụng (mức C), có nhãn. "
           "Cây cọc nứt và Anh Tư là hư cấu.", "",
           "## Xem nhanh", "", "| Clip | Cảnh | Lời | Chức năng | Âm thanh |", "|---|---|---|---|---|"]
+    if ngan:
+        md = ["# Trailer ngắn \"Như Nguyệt 1077\" (khoảng 40 giây, 02/12)", "",
+              f"**{len(clips)} clip Muse, khoảng 40 giây.** Rút từ trailer bản 8 (`{BASE}.md`) cho hợp video ngắn 30–45 giây. "
+              "Dùng lại nguyên prompt của 4 clip trong bản 8; nếu đã tạo clip bản 8 thì lấy lại đúng các clip ấy, chỉ đổi tên file.", "",
+              "## Cốt chuyện", "",
+              "- **Clip 1:** quan trẻ chủ chiến triều Tống cười: \"họ chỉ có ba đường: giữ thành, xin hàng, hoặc chạy lên núi\".",
+              "- **Clip 2:** lão thần đặt chén trà xuống: \"nếu họ chọn đường thứ tư… thì sao?\", cả điện im bặt.",
+              "- **Clip 3:** đường thứ tư: bàn tay Lý Thường Kiệt (chỉ từ phía sau) vạch qua bản đồ, hạm đội ra khơi (quay chậm).",
+              "- **Clip 4:** đại quân Tống kéo đến sông Như Nguyệt… rồi dừng lại trước một hàng cọc tre (quay chậm).",
+              "- Nhân vật triều Tống không tên, hư cấu; dựng nghiêm túc, không bêu riếu. Không cờ; quân phục đúng thời.", "",
+              "## Xem nhanh", "", "| Clip | Cảnh | Lời | Chức năng | Âm thanh |", "|---|---|---|---|---|"]
     md += [f"| {i} | {c['name']} | {c['line'][2]} | {c['story'].split('Function: ')[1].split('.')[0]} | {c['audio']} |"
-           for i, c in enumerate(CLIPS, 1)] + [""]
+           for i, c in enumerate(clips, 1)] + [""]
     md += ["## Ảnh khung đầu từng cảnh (mỗi clip một cảnh; clip 8 kèm `anh_tu_ref.png`)", ""]
-    for i, c in enumerate(CLIPS, 1):
-        md += [f"**Cảnh {c['k']} · {c['name']}** (clip {i}): lưu thành `{BASE}-canh-{c['k']}.png`", "```",
+    for i, c in enumerate(clips, 1):
+        md += [f"**Cảnh {c['k']} · {c['name']}** (clip {i}): lưu thành `{base}-canh-{c['k']}.png`", "```",
                c["img"].format(FACE=FACE), "```", ""]
-    for i, c in enumerate(CLIPS, 1):
-        f = f"{BASE}-{i}.mp4"
+    for i, c in enumerate(clips, 1):
+        f = f"{base}-{i}.mp4"
         md += [f"## Clip {i} · cảnh {c['k']} · {c['name']}",
-               f"File Muse đặt tên: `{f}` · Ảnh khung đầu: `{BASE}-canh-{c['k']}.png`" + (" + `anh_tu_ref.png`" if c.get("face") else ""),
+               f"File Muse đặt tên: `{f}` · Ảnh khung đầu: `{base}-canh-{c['k']}.png`" + (" + `anh_tu_ref.png`" if c.get("face") else ""),
                "", "**Video (Muse)**", "```", video_prompt(c), "```", ""]
         plan.append(f"clip: {f} | {c['label']}" + (f" | chuyen={c['chuyen']}" if c.get("chuyen") else ""))
         subs += [f"sub: {i} | {a}-{b} | {t}" for a, b, t in c["subs"]]
     plan += [""] + subs
-    cap = ("Hai trăm năm trước Bạch Đằng 1288… có một người không đợi giặc đến cửa. Ông đi trước một bước, rồi trở về và "
+    cap = ("Năm 1075, triều Tống tính sẵn ba đường cho Đại Việt… nhưng có một người không đợi giặc đến cửa." if ngan else
+           "Hai trăm năm trước Bạch Đằng 1288… có một người không đợi giặc đến cửa.")
+    cap += (" Ông đi trước một bước, rồi trở về và "
            "chọn một dòng sông 🌊 Như Nguyệt 1077: 8 tập chính 19h, 8 tập nhỏ 12h, bắt đầu từ ngày mai. Bạn đoán xem người "
            "ấy là ai? 👇")
     md += ["## Đăng TikTok", "", "**Mô tả và hashtag:**", "```", cap,
            "#povlichsu #POV #lichsuvietnam #xuhuong #fyp #nhunguyet1077 #lythuongkiet #namquocsonha #anhtu", "```", "",
            "**Bình luận ghim:**", "```", "Mai 12h tập nhỏ đầu tiên, 19h tập 1 \"Ngồi yên đợi giặc?\" ⚔️ Follow để không lỡ tập nào!", "```", "",
            "Không trả lời đáp án \"người ấy là ai\" trong bình luận. Bật nhãn \"Nội dung do AI tạo\".", "",
-           "## Đăng YouTube Shorts", "", "**Tiêu đề:**", "```", "NHƯ NGUYỆT 1077 | Trailer | Hai trăm năm trước Bạch Đằng #Shorts", "```", "",
+           "## Đăng YouTube Shorts", "", "**Tiêu đề:**", "```", ("NHƯ NGUYỆT 1077 | Trailer | Đường thứ tư #Shorts" if ngan else "NHƯ NGUYỆT 1077 | Trailer | Hai trăm năm trước Bạch Đằng #Shorts"), "```", "",
            "**Mô tả:**", "```", cap, "",
            "Video do AI tạo, dựa trên sử liệu (Đại Việt sử ký toàn thư, Việt sử lược, Tống sử); bài thơ theo truyền tụng; nhân vật Anh Tư là hư cấu.",
            "", "#Shorts #povlichsu #lichsuvietnam #nhunguyet1077 #lythuongkiet #anhtu", "```", "",
@@ -537,14 +551,14 @@ def main():
            "Mục **\"Sử dụng AI\"** (AI use) trong phần Thuộc tính chọn **Có**.", "",
            "## Đăng Facebook", "", "Dùng mô tả TikTok, bỏ `#fyp #xuhuong`; đăng 19h ngày 0, ghim lên đầu trang; bật \"Thông tin về AI\".", "",
            "## Chữ trên video (mình chèn ở hậu kỳ)", "", "```", "\n".join(plan).strip(), "```", ""]
-    for name, lines in ((BASE + ".md", md), (BASE + ".plan.txt", plan)):
+    for name, lines in ((base + ".md", md), (base + ".plan.txt", plan)):
         with open(os.path.join(HERE, name), "w", encoding="utf-8") as fh:
             fh.write("\n".join(lines) + "\n")
         print(name)
     sys.path.insert(0, os.path.join(HERE, "..", "tools"))
     import xuat_word
-    print(xuat_word.convert(os.path.join(HERE, BASE + ".md")))
-    subprocess.run([sys.executable, os.path.join(HERE, "..", "tools", "xuat_txt.py"), BASE + ".md", BASE], cwd=HERE, check=True)
+    print(xuat_word.convert(os.path.join(HERE, base + ".md")))
+    subprocess.run([sys.executable, os.path.join(HERE, "..", "tools", "xuat_txt.py"), base + ".md", base], cwd=HERE, check=True)
 
 
 if __name__ == "__main__":
