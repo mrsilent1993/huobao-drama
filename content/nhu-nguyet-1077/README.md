@@ -2,24 +2,24 @@
 
 Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất Tống trước (Khâm Châu, Liêm Châu, Ung Châu), về giữ phòng tuyến sông Như Nguyệt, bài thơ Nam quốc sơn hà (truyền tụng), giảng hòa.
 
-- **Tập chính** (`c1`–`c8`, **làm lại 02/12 theo phong cách trailer bản 8**): 10–12 clip, khoảng 1 phút 37 giây đến 1 phút 58 giây, đăng **19h**. Nội dung clip ở `_tap_chinh.py`, chạy `python3 _tap_chinh.py` (hoặc `python3 _tap_chinh.py c3`).
-  - Xen cảnh **triều Tống tranh cãi** với phía nhà Lý, chỗ nối hai phía cắt thẳng. Dàn nhân vật triều Tống cố định, không tên, hư cấu: quan chủ chiến (áo đỏ sẫm, râu đen, bên trái), quan trẻ chủ chiến (áo đỏ sẫm, bên trái), quan chủ hòa (áo lục, râu trắng, bên phải), lão thần (áo xám, cuối bàn, chén trà); ngai vua trống sau rèm. Thêm lính báo tin, quan đọc tấu, một quan quân Tống ở bờ bắc và một lính Tống già (nhân đạo, không giễu).
-  - Mạch xuyên loạt: "ba đường" triều Tống tính cho Đại Việt (giữ thành, xin hàng, chạy lên núi) ở tập 1 → lão thần nhắc lại ở tập 3, tập 6 → tập 8 hai phe lần đầu lặng lẽ ngồi cạnh nhau.
-  - Hình kiểu trailer điện ảnh: ban ngày nắng vàng bụi, ống tele; ban đêm ánh đuốc. Cảnh lớn của dẫn chuyện quay chậm khoảng 4 lần; clip có lời thoại giữ tốc độ thường.
-  - Phụ đề người triều Tống có tên vai ở dòng đầu ("Quan chủ chiến:", "Lão thần:"…); Lý Thường Kiệt có "Thái úy Lý Thường Kiệt:".
-- **Tập nhỏ** (`n1`–`n8`): 4 clip, khoảng 39 giây, đăng **12h**, dẫn vào tập chính tối cùng ngày. Sửa trong `_nguon.py`, chạy `python3 _nguon.py`.
-- Theo tiêu chuẩn chống "nội dung không nguyên bản" của YouTube: mỗi tập chính mở theo cách khác nhau (triều Tống, cảnh lớn đổ bộ, Anh Tư dưới chân thành, máy bắn đá ban đêm, Anh Tư trên lũy, quan đọc tấu, thuyền sứ giả), số clip khác nhau.
+**Từ 02/12 cả loạt là video ngắn 30–45 giây** (anh quyết định sau khi chuỗi Bạch Đằng dài 1,5–3 phút ít view).
 
-| Tập | Mở bằng | Clip | Thời lượng |
-|---|---|---|---|
-| c1 · Ngồi yên đợi giặc? | Quan chủ chiến khoe tích lương | 11 | 1:48 |
-| c2 · Khâm Châu, Liêm Châu | Cảnh lớn đổ bộ lúc chưa sáng | 11 | 1:47 |
-| c3 · 42 ngày vây Ung Châu | Anh Tư dưới chân tường | 12 | 1:57 |
-| c4 · Phòng tuyến sông Như Nguyệt | Triều Tống quyết đem đại quân | 11 | 1:47 |
-| c5 · Đêm quân Tống vượt sông | Máy bắn đá kéo tay ban đêm | 11 | 1:47 |
-| c6 · Nam quốc sơn hà | Anh Tư trên lũy ban đêm | 10 | 1:37 |
-| c7 · Đêm vượt sông tập kích | Quan đọc tấu: lương cạn, có dịch | 11 | 1:47 |
-| c8 · Giảng hòa | Thuyền sứ giả trong sương | 11 | 1:46 |
+- **Tập chính** (`c1`–`c8`): **4 clip, khoảng 39 giây**, đăng **19h**, phong cách trailer bản 8: xen cảnh triều Tống tranh cãi với phía nhà Lý, chỗ nối hai phía cắt thẳng; ngày nắng vàng bụi, đêm ánh đuốc; cảnh lớn quay chậm. Nội dung ở `_tap_chinh.py` (bảng `NGAN` chọn 4 clip từ bản đầy đủ 10–12 clip, bản đầy đủ vẫn giữ trong file). Chạy `python3 _tap_chinh.py`.
+  - Dàn nhân vật triều Tống cố định, không tên, hư cấu: quan chủ chiến, quan trẻ chủ chiến (áo đỏ sẫm, bên trái), quan chủ hòa (áo lục, bên phải), lão thần (áo xám, cuối bàn); ngai vua trống sau rèm. Phụ đề người triều Tống có tên vai ở dòng đầu.
+  - Mỗi tập có đủ: một câu mở gây tò mò, một câu đùa của Anh Tư, một nhịp đảo chiều, câu cuối dẫn sang tập sau.
+- **Tập nhỏ** (`n1`–`n8`): 4 clip, khoảng 39 giây, đăng **12h**. Sửa trong `_nguon.py`, chạy `python3 _nguon.py`.
+- Trailer (`_trailer.py`) vẫn là bản 1 phút 57 giây.
+
+| Tập | 4 clip | Thời lượng |
+|---|---|---|
+| c1 · Ngồi yên đợi giặc? | Quan trẻ Tống cười "chạy lên núi" → Anh Tư nói đúng câu ấy → Lý Thường Kiệt "ngồi yên đợi giặc…" → "đường thứ tư: đường biển" | 0:39 |
+| c2 · Khâm Châu, Liêm Châu | Đổ bộ lúc chưa sáng → Anh Tư ngâm nước → triều Tống nghe tin và đọc bố cáo → "đối thủ này không tầm thường" | 0:39 |
+| c3 · 42 ngày vây Ung Châu | Anh Tư dưới chân tường → "cứ để chúng vây cho mỏi tay" → tay tự giơ lên → lão thần "còn gọi họ là nước nhỏ?" | 0:40 |
+| c4 · Phòng tuyến sông Như Nguyệt | Triều Tống đem đại quân → chọn sông làm phòng tuyến → tay phồng như bánh bao → đại quân dừng trước sông | 0:39 |
+| c5 · Đêm quân Tống vượt sông | "Đêm nay vượt sông" → "giữ hàng rào!" → đánh hai bên sườn → "muốn qua lần nữa thì… mời" | 0:39 |
+| c6 · Nam quốc sơn hà | Tương truyền tiếng thơ trong đền → bốn câu thơ (2 clip) → "nổi da gà" | 0:39 |
+| c7 · Đêm vượt sông tập kích | Lương cạn, có dịch → vượt sông đánh trại → ngựa sổng → "rút về thì mất mặt, phải làm sao?" | 0:40 |
+| c8 · Giảng hòa | "Đang thắng mà xin hòa?" → "mở cho nó một con đường" → lão thần "người biết thắng như thế mới đáng sợ" → cọc tre cũ | 0:39 |
 
 ## Lịch đăng: ngày 0 trailer, rồi 8 ngày
 

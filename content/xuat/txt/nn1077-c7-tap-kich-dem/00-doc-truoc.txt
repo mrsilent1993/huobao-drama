@@ -1,8 +1,8 @@
-Như Nguyệt 1077, tập 7: Đêm vượt sông tập kích · 11 clip × 10 giây (Muse)
+Như Nguyệt 1077, tập 7: Đêm vượt sông tập kích · 4 clip × 10 giây (Muse)
 
 1. Tạo ảnh khung đầu từng cảnh trước (anh-canh-*.txt), mỗi cảnh một lần, dùng chung cho các clip cùng cảnh.
 2. Mỗi clip: dán nội dung clip-NN.txt vào Muse, đính kèm ảnh khung đầu của cảnh đó + anh_tu_ref.png (clip có Anh Tư).
 3. Clip có cọc: đính kèm thêm ảnh cọc mẫu để cọc ra đúng độ to.
 4. Đặt tên file Muse đúng như kịch bản (nn1077-c7-tap-kich-dem-1.mp4 …), bỏ vào một thư mục Drive mới rồi gửi link để kiểm tra.
 
-Cảnh của từng clip: 1 TD · 2 TB · 3 NB · 4 NB · 5 VS · 6 VS · 7 TB · 8 TB · 9 TB · 10 TD · 11 NB
+Cảnh của từng clip: 1 TD · 2 VS · 3 TB · 4 TD

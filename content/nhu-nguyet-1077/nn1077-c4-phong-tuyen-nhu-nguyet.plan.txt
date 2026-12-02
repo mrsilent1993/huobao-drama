@@ -6,25 +6,11 @@ end_giay: 1.6
 chuyen: fade 0.3
 
 clip: nn1077-c4-phong-tuyen-nhu-nguyet-1.mp4 | Biện Kinh · năm 1076 · dựng lại
-clip: nn1077-c4-phong-tuyen-nhu-nguyet-2.mp4 | 
-clip: nn1077-c4-phong-tuyen-nhu-nguyet-3.mp4 | Sông Như Nguyệt · năm 1076 | chuyen=cat
-clip: nn1077-c4-phong-tuyen-nhu-nguyet-4.mp4 | 
-clip: nn1077-c4-phong-tuyen-nhu-nguyet-5.mp4 | 
-clip: nn1077-c4-phong-tuyen-nhu-nguyet-6.mp4 |  | chuyen=fade:0.5
-clip: nn1077-c4-phong-tuyen-nhu-nguyet-7.mp4 | 
-clip: nn1077-c4-phong-tuyen-nhu-nguyet-8.mp4 | Bờ bắc · trại Tống | chuyen=cat
-clip: nn1077-c4-phong-tuyen-nhu-nguyet-9.mp4 |  | chuyen=cat
-clip: nn1077-c4-phong-tuyen-nhu-nguyet-10.mp4 | 
-clip: nn1077-c4-phong-tuyen-nhu-nguyet-11.mp4 |  | chuyen=fadeblack:0.5
+clip: nn1077-c4-phong-tuyen-nhu-nguyet-2.mp4 | Sông Như Nguyệt · năm 1076 | chuyen=cat
+clip: nn1077-c4-phong-tuyen-nhu-nguyet-3.mp4 | 
+clip: nn1077-c4-phong-tuyen-nhu-nguyet-4.mp4 |  | chuyen=fadeblack:0.5
 
 sub: 1 | 0.4-7.2 | Quan chủ chiến: / Lần này / không đánh nhỏ nữa. / Đem đại quân, / có ngựa, có thuyền, / đánh thẳng Thăng Long!
-sub: 2 | 0.4-6.8 | Quan chủ hòa: / Đại quân thì cần lương. / Lương thì phải chở. / Đường xuống phương Nam… / xa lắm đấy.
-sub: 3 | 0.8-7.2 | Còn Lý Thường Kiệt / chọn sông Như Nguyệt / làm phòng tuyến, / chặn đường / xuống Thăng Long.
-sub: 4 | 0.4-7.6 | Tư, Mít! / Cắm dày vào! / Thưa một gang / là giặc lách qua được. / Tre đâu, / chặt thêm tre!
-sub: 5 | 0.4-7.6 | Em chặt tre / cả buổi sáng, / tay phồng như bánh bao. / Tre làng em / chắc trọc hết rồi.
-sub: 6 | 0.8-8.4 | Ngoài biển, / Lý Kế Nguyên / chặn thủy quân Tống, / để quân bộ của giặc / không có thuyền / qua sông.
-sub: 7 | 0.8-7.2 | Cuối năm 1076, / đại quân Tống / kéo đến bờ bắc… / rồi dừng lại / trước dòng sông.
-sub: 8 | 0.4-6.4 | Quan quân Tống: / Bờ bên kia / toàn lũy đất, cọc tre. / Còn thuyền của ta… / vẫn chưa tới.
-sub: 9 | 0.4-8.8 | Bên kia trại giặc / san sát như cái chợ. / Bên này / tụi em nấp sau lũy / như nấp sau quầy hàng.
-sub: 10 | 0.4-7.6 | Không ai / được bơi sang / khiêu khích! / Giữ lũy. / Muốn qua sông / thì để nó tự tìm cách.
-sub: 11 | 0.4-7.6 | Hai bên / nhìn nhau qua sông. / Ai sang trước / người ấy thiệt. / Thế là cả hai / cùng… chờ.
+sub: 2 | 0.8-7.2 | Còn Lý Thường Kiệt / chọn sông Như Nguyệt / làm phòng tuyến, / chặn đường / xuống Thăng Long.
+sub: 3 | 0.4-7.6 | Em chặt tre / cả buổi sáng, / tay phồng như bánh bao. / Tre làng em / chắc trọc hết rồi.
+sub: 4 | 0.8-7.2 | Cuối năm 1076, / đại quân Tống / kéo đến bờ bắc… / rồi dừng lại / trước dòng sông.

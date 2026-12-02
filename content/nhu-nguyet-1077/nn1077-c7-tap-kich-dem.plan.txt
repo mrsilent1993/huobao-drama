@@ -6,25 +6,11 @@ end_giay: 1.6
 chuyen: fade 0.3
 
 clip: nn1077-c7-tap-kich-dem-1.mp4 | Biện Kinh · đầu năm 1077 · dựng lại
-clip: nn1077-c7-tap-kich-dem-2.mp4 | 
+clip: nn1077-c7-tap-kich-dem-2.mp4 |  | chuyen=cat
 clip: nn1077-c7-tap-kich-dem-3.mp4 |  | chuyen=cat
-clip: nn1077-c7-tap-kich-dem-4.mp4 |  | chuyen=fade:0.5
-clip: nn1077-c7-tap-kich-dem-5.mp4 | 
-clip: nn1077-c7-tap-kich-dem-6.mp4 | 
-clip: nn1077-c7-tap-kich-dem-7.mp4 |  | chuyen=cat
-clip: nn1077-c7-tap-kich-dem-8.mp4 | 
-clip: nn1077-c7-tap-kich-dem-9.mp4 | 
-clip: nn1077-c7-tap-kich-dem-10.mp4 | Biện Kinh · dựng lại
-clip: nn1077-c7-tap-kich-dem-11.mp4 |  | chuyen=fadeblack:0.5
+clip: nn1077-c7-tap-kich-dem-4.mp4 | Biện Kinh · dựng lại | chuyen=fadeblack:0.5
 
 sub: 1 | 0.4-7.6 | Quan đọc tấu: / Bẩm, lương ở bờ bắc / chỉ còn ít ngày. / Thuyền vẫn chưa tới. / Trong trại / đã có dịch.
-sub: 2 | 0.8-7.6 | Bờ bắc, / trại Tống / ngày một im lặng. / Khói bếp thưa dần, / tiếng ho / thì dày thêm.
-sub: 3 | 0.4-8.0 | Mày thấy không, / khói bếp bên kia / mỗi ngày một ít. / Hồi ở Ung Châu / tao cũng đói thế.
-sub: 4 | 0.4-7.6 | Đêm nay / Thái úy đích thân / dẫn quân vượt sông / đánh vào trại giặc. / Đội mình đi theo.
-sub: 5 | 0.4-7.6 | Đi đánh đêm / phải im lặng. / Mà tim em / đập to quá… / chắc bên kia / nghe thấy mất.
-sub: 6 | 0.8-8.8 | Quân Lý / vượt sông trong đêm, / đánh thẳng vào trại / của Triệu Tiết / khi quân Tống / còn chưa kịp dậy.
-sub: 7 | 0.8-9.2 | Trại giặc rối loạn. / Lửa cháy kho cỏ, / ngựa sổng chuồng, / quân Tống chạy ra / mà không biết / giặc ở đâu.
-sub: 8 | 0.4-8.0 | Ngựa sổng / chạy qua mặt em. / Em định bắt / một con về cày ruộng… / cai đội lườm, / em buông.
-sub: 9 | 0.4-8.4 | Đánh xong rút ngay! / Không lấy ngựa, / không lấy đồ! / Lấy được bao nhiêu / lo sợ của giặc / là đủ.
-sub: 10 | 0.4-8.0 | Quan chủ chiến: / Đánh thì không qua được. / Rút về… / thì mất mặt triều đình. / Các ngài bảo ta / phải làm sao?
-sub: 11 | 0.4-9.2 | Bên kia đánh không được, / rút thì ngại. / Em mà là họ… / em cũng khó xử. / Mai xem Thái úy / mở đường nào.
+sub: 2 | 0.8-8.8 | Quân Lý / vượt sông trong đêm, / đánh thẳng vào trại / của Triệu Tiết / khi quân Tống / còn chưa kịp dậy.
+sub: 3 | 0.4-8.0 | Ngựa sổng / chạy qua mặt em. / Em định bắt / một con về cày ruộng… / cai đội lườm, / em buông.
+sub: 4 | 0.4-8.0 | Quan chủ chiến: / Đánh thì không qua được. / Rút về… / thì mất mặt triều đình. / Các ngài bảo ta / phải làm sao?

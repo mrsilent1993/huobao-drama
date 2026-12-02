@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""8 tập chính "Như Nguyệt 1077" (làm lại 02/12) theo phong cách trailer bản 8 (`_trailer.py`):
+"""8 tập chính "Như Nguyệt 1077" theo phong cách trailer bản 8 (`_trailer.py`). Từ 02/12 xuất BẢN NGẮN 4 clip (30–45 giây,
+xem NGAN ở cuối file); bản đầy đủ 10–12 clip vẫn giữ trong EPS[...]["clips_day_du"]:
 - xen cảnh triều Tống tranh cãi (phe chủ chiến áo đỏ sẫm bên TRÁI, phe chủ hòa áo lục bên PHẢI, lão thần áo xám cuối bàn,
   ngai vua trống sau rèm) với phía nhà Lý; nhân vật triều Tống đều không tên, hư cấu, dựng nghiêm túc, không bêu riếu;
 - hình kiểu trailer điện ảnh: ban ngày nắng vàng bụi, ống kính tele; ban đêm ánh đuốc; cảnh lớn của dẫn chuyện quay chậm,
@@ -671,6 +672,56 @@ EPS["c8"] = dict(
           "Function: Ending of the series. Emotion: warmth and pride.", chuyen="fadeblack:0.5"),
     ])
 
+
+# ═════════════ BẢN NGẮN 30–45 GIÂY (02/12): mỗi tập chính 4 clip, chọn từ bản đầy đủ ở trên ═════════════
+# (số thứ tự clip trong bản đầy đủ, các trường sửa lại). Bản đầy đủ giữ nguyên để dùng lại khi cần.
+NGAN = {
+    "c1": ([(4, dict(label="Biện Kinh · năm 1075 · dựng lại", fn="Function: Hook, the Song court mocks Đại Việt's old habit. Emotion: mockery.")),
+            (3, dict(label="Thăng Long · năm 1075", fn="Function: Comic mirror: Anh Tư says exactly what the enemy expects. Emotion: naive confidence.")),
+            (6, dict(fn="Function: The decision, the fourth way. Emotion: certainty. Historical: the line is recorded in Vietnamese chronicles.")),
+            (11, {})],
+           ["Quan trẻ triều Tống cười: \"Giao Chỉ biết tin thì đóng cửa, giấu gạo, chạy lên núi\" → Anh Tư nói đúng câu ấy với Mít → Lý Thường Kiệt (chỉ từ phía sau): \"ngồi yên đợi giặc không bằng đem quân ra trước\" → Anh Tư: \"mình đi đường thứ tư: đường biển\"."]),
+    "c2": ([(1, {}), (2, {}),
+            (8, dict(text="Bẩm, Khâm Châu đã mất. / Họ còn dán bố cáo, / nói sang đây là để / cứu dân ta / khỏi phép mới.", label=B)),
+            (9, {})],
+           ["Đổ bộ Khâm Châu lúc trời chưa sáng (quay chậm) → Anh Tư ngâm nước đến ngực → triều Tống nghe tin mất thành và bố cáo của quân Lý → quan chủ hòa: \"đánh thành của ta, rồi nói thương dân ta; đối thủ này không tầm thường\"."]),
+    "c3": ([(1, {}), (2, {}), (4, {}),
+            (11, dict(text="Thành cao, hào sâu… / bốn mươi hai ngày / là mất. / Các ngài còn gọi họ / là nước nhỏ nữa không?"))],
+           ["Anh Tư dưới chân tường Ung Châu → quan trẻ triều Tống: \"cứ để chúng vây cho mỏi tay\" → Anh Tư gánh đất đến mức tay tự giơ lên → lão thần: \"bốn mươi hai ngày là mất, các ngài còn gọi họ là nước nhỏ nữa không?\"."]),
+    "c4": ([(1, {}), (3, {}), (5, {}), (7, {})],
+           ["Triều Tống quyết đem đại quân → Lý Thường Kiệt chọn sông Như Nguyệt làm phòng tuyến (quay chậm) → Anh Tư chặt tre phồng tay → đại quân Tống kéo đến… rồi dừng lại trước dòng sông."]),
+    "c5": ([(3, dict(label="Bờ bắc Như Nguyệt · đầu năm 1077")), (5, {}), (8, {}), (11, {})],
+           ["Quan quân Tống: \"thuyền không tới thì ta kết bè, đêm nay vượt sông\" → cai đội \"giặc lên bờ rồi, giữ hàng rào\" → quân Lý đánh hai bên sườn, dồn giặc về bè (quay chậm) → Anh Tư: \"đêm qua giặc nhổ mười cây, sáng nay em cắm hai mươi; muốn qua lần nữa thì… mời\"."]),
+    "c6": ([(2, dict(label="Theo truyền tụng")), (3, {}), (4, {}), (6, {})],
+           ["Theo truyền tụng (mức C): tiếng đọc thơ từ đền bên sông → nguyên văn bốn câu Nam quốc sơn hà (hai clip) → Anh Tư: \"tao không biết chữ Hán, nhưng nghe đến đâu nổi da gà đến đó\". Lời giảng nghĩa để trong mô tả bài đăng."]),
+    "c7": ([(1, {}), (6, {}), (8, {}), (10, {})],
+           ["Quan đọc tấu: lương cạn, thuyền chưa tới, có dịch → quân Lý vượt sông đánh trại Triệu Tiết (quay chậm) → Anh Tư suýt bắt ngựa sổng về cày → quan chủ chiến ngồi sụp: \"đánh không qua được, rút về thì mất mặt, phải làm sao?\"."]),
+    "c8": ([(2, dict(label="Như Nguyệt · mùa xuân 1077")), (3, {}), (4, {}), (11, {})],
+           ["Anh Tư: \"đang thắng thế mà xin hòa?\" → cai đội: \"mở cho nó một con đường\" → lão thần triều Tống: \"người biết thắng như thế mới đáng sợ\" → Anh Tư đặt tay lên cọc tre cũ, khép loạt."]),
+}
+for _k, (_chon, _mach) in NGAN.items():
+    _full = EPS[_k]["clips"]
+    _new = []
+    for _i, _sua in _chon:
+        _c = dict(_full[_i - 1], chuyen=None)
+        if "text" in _sua:
+            _c.update(K(_c["sc"], _c["who"], _sua["text"], _c["shots"], _c["audio"], _c["final"], _c["fn"],
+                        dem=_c["dem"], slow=_c["slow"], label=_c["label"], geo=_c["geo"], combat=_c["combat"]))
+        _c.update({x: v for x, v in _sua.items() if x != "text"})
+        _new.append(_c)
+    _new[-1]["chuyen"] = "fadeblack:0.5"
+    EPS[_k] = dict(EPS[_k], clips_day_du=_full, clips=_new, mach=_mach)
+
+MO_TA_NGAN = {
+    "c1": "Năm 1075, triều Tống tính sẵn cho Đại Việt: biết tin thì đóng cửa, giấu gạo, chạy lên núi. Thái úy Lý Thường Kiệt chọn đường thứ tư: \"ngồi yên đợi giặc không bằng đem quân ra trước để chặn mũi nhọn của giặc\" ⚔️",
+    "c4": "Năm 1076, triều Tống quyết đem đại quân đánh thẳng Thăng Long. Lý Thường Kiệt chọn sông Như Nguyệt (một khúc sông Cầu) làm phòng tuyến 🎋 Quân dân đắp lũy, cắm tre nhiều lớp. Đại quân kéo đến… rồi dừng lại trước dòng sông.",
+    "c5": "Thuyền không tới, quân Tống kết bè vượt sông Như Nguyệt ban đêm, phá được mấy lớp rào… Quân Lý đánh hai bên sườn, dồn giặc về bè trước khi trời sáng 🌙 Sáng ra Anh Tư cắm lại gấp đôi tre.",
+    "c6": "Tương truyền, giữa lúc giằng co trên sông Như Nguyệt, trong đền thờ bên sông vang lên bài thơ \"Nam quốc sơn hà Nam đế cư…\" 🇻🇳 Nghĩa là: sông núi nước Nam vua Nam ở, sách trời đã định; giặc nào xâm phạm sẽ chuốc lấy bại vong. Tác giả bài thơ, sử học vẫn còn bàn.",
+    "c8": "Mùa xuân 1077, đang thắng thế, Lý Thường Kiệt lại chủ động sai người sang xin giảng hòa 🤝 Mở cho giặc một đường về, quân Tống rút, Thăng Long yên; Quảng Nguyên thì nhà Lý kiên trì đòi lại bằng đi sứ, năm 1079 nhà Tống trả. Tập cuối loạt Như Nguyệt 1077.",
+}
+for _k, _m in MO_TA_NGAN.items():
+    EPS[_k]["mo_ta"] = _m
+
 # Kiểm tra chặt: mọi cảnh phải có trong thư viện
 for _k, _e in EPS.items():
     for _c in _e["clips"]:
@@ -701,7 +752,7 @@ def build(key):
     scenes = list(dict.fromkeys(c["sc"] for c in clips))
     md = [f"# Như Nguyệt 1077, tập {old['so']}: {old['title']}", "",
           f"**Loạt:** Như Nguyệt 1077, tập {old['so']}/8 · **{n} clip, khoảng {int(total // 60)} phút {int(total % 60)} giây**, "
-          "một bản dùng chung TikTok, YouTube, Facebook · **tập chính, đăng 19h** · làm lại 02/12 theo phong cách trailer bản 8", "",
+          "một bản dùng chung TikTok, YouTube, Facebook · **tập chính, đăng 19h** · bản ngắn 30–45 giây (02/12), phong cách trailer bản 8", "",
           f"**File Muse đặt tên:** `{base}-1..{n}.mp4` · **Người nói:** " + ", ".join(speakers)
           + ". Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc trầm; người triều Tống nói tiếng Việt hơi lơ lớ. "
           "Mít (đồng đội trẻ) không bao giờ nói. Nhân vật triều Tống đều không tên, hư cấu.", "",

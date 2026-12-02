@@ -7,24 +7,10 @@ chuyen: fade 0.3
 
 clip: nn1077-c5-dem-vuot-song-1.mp4 | Bờ bắc Như Nguyệt · đầu năm 1077
 clip: nn1077-c5-dem-vuot-song-2.mp4 |  | chuyen=cat
-clip: nn1077-c5-dem-vuot-song-3.mp4 |  | chuyen=cat
-clip: nn1077-c5-dem-vuot-song-4.mp4 |  | chuyen=fade:0.5
-clip: nn1077-c5-dem-vuot-song-5.mp4 | 
-clip: nn1077-c5-dem-vuot-song-6.mp4 | 
-clip: nn1077-c5-dem-vuot-song-7.mp4 | 
-clip: nn1077-c5-dem-vuot-song-8.mp4 | 
-clip: nn1077-c5-dem-vuot-song-9.mp4 | Biện Kinh · dựng lại | chuyen=cat
-clip: nn1077-c5-dem-vuot-song-10.mp4 | 
-clip: nn1077-c5-dem-vuot-song-11.mp4 |  | chuyen=fadeblack:0.5
+clip: nn1077-c5-dem-vuot-song-3.mp4 | 
+clip: nn1077-c5-dem-vuot-song-4.mp4 |  | chuyen=fadeblack:0.5
 
-sub: 1 | 0.8-6.8 | Quân Tống / dựng máy bắn đá / bờ bắc, / ném đá sang lũy / suốt ngày đêm.
-sub: 2 | 0.4-8.8 | Đá to bằng cái nồi / bay qua sông. / Em nấp sau lũy / mà nghe như trời / đang ném cả cái bếp.
-sub: 3 | 0.4-7.6 | Quan quân Tống: / Thuyền không tới / thì ta kết bè. / Đêm nay vượt sông. / Sáng ra / phải đứng ở bờ nam.
-sub: 4 | 0.8-6.8 | Rồi một đêm, / quân Tống / lặng lẽ vượt sông / trên bè, / đánh thẳng vào lũy.
-sub: 5 | 0.4-7.2 | Giặc lên bờ rồi! / Giữ hàng rào! / Khiên lên trước, / giáo theo sau! / Không ai được lùi!
-sub: 6 | 0.8-7.6 | Quân Tống / phá được mấy lớp rào, / tràn qua lũy. / Quân Lý / phải lùi lại một đoạn.
-sub: 7 | 0.4-7.2 | Lùi! Lùi! / Không phải chạy, / là lùi có hàng lối. / Lùi mà không vỡ / mới là giỏi.
-sub: 8 | 0.8-9.2 | Lý Thường Kiệt / tung quân đánh / vào hai bên sườn. / Quân Tống bị dồn / ra sát bờ sông, / phải rút về bờ bắc.
-sub: 9 | 0.4-6.4 | Lính báo tin: / Bẩm! / Quân ta đã qua sông… / nhưng không giữ được / bờ nam, / phải rút về!
-sub: 10 | 0.4-5.6 | Quan chủ chiến: / Qua được một lần / thì qua được lần nữa! / Bảo họ / đánh tiếp!
-sub: 11 | 0.4-8.8 | Đêm qua / giặc nhổ mười cây tre, / sáng nay em cắm hai mươi. / Bên kia / muốn qua lần nữa / thì… mời.
+sub: 1 | 0.4-7.6 | Quan quân Tống: / Thuyền không tới / thì ta kết bè. / Đêm nay vượt sông. / Sáng ra / phải đứng ở bờ nam.
+sub: 2 | 0.4-7.2 | Giặc lên bờ rồi! / Giữ hàng rào! / Khiên lên trước, / giáo theo sau! / Không ai được lùi!
+sub: 3 | 0.8-9.2 | Lý Thường Kiệt / tung quân đánh / vào hai bên sườn. / Quân Tống bị dồn / ra sát bờ sông, / phải rút về bờ bắc.
+sub: 4 | 0.4-8.8 | Đêm qua / giặc nhổ mười cây tre, / sáng nay em cắm hai mươi. / Bên kia / muốn qua lần nữa / thì… mời.
