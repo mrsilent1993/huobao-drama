@@ -908,14 +908,14 @@ SUA_HAI = {
     ("n1", 4): ("Cơm nhạt / em chịu được. / Nhưng bên kia / thu thuyền luyện quân… / Họ đang dọn mâm, / muối để nêm mình.",
                 "medium shot of Anh Tư sitting on a log in the camp in the evening, chewing a mouthful of plain rice with a shrug, then stopping, looking down at his bowl, then north toward the mountains, and speaking to the camera, half joking, half serious; only Anh Tư speaks",
                 "Anh Tư looking north with his bowl of plain rice"),
-    ("n2", 1): ("Mai lên thuyền / vượt biển. / Em chưa biết bơi. / Còn một đêm / để học… / hoặc để cầu khấn.",
+    ("n2", 1): ("Mai vượt biển. / Cả đội biết bơi, / riêng em biết chìm. / Còn một đêm / để học… / hoặc để khấn.",
                 "medium shot of Anh Tư standing alone waist-deep in the calm water at sunset, arms stiff, eyeing the small waves nervously, then pressing his palms together toward the sky; only Anh Tư speaks",
                 "Anh Tư with his palms pressed together"),
     ("n2", 3): ("Người ta bảo: / nằm ngửa, thả lỏng / là tự nổi. / Em nằm ngửa, / thả lỏng hết cỡ… / em chìm rất thả lỏng.",
                 "Anh Tư lies back in the shallow water, arms spread, eyes shut, perfectly relaxed, and sinks slowly and calmly out of sight, then splutters up; shallow water, safe; only Anh Tư speaks",
                 "Anh Tư spluttering up from the water"),
-    ("n2", 4): ("Thôi, / em không bơi nữa. / Em ôm mái chèo. / Mái chèo nổi / thì em nổi. / Khoa học cả đấy.",
-                "medium shot of Anh Tư dripping, hugging a long wooden oar tightly with both arms, tapping his temple and nodding to the camera with confidence; only Anh Tư speaks",
+    ("n2", 4): ("Thôi, em ôm mái chèo. / Chèo nổi thì em nổi. / Cả đội biết bơi, / riêng em… / biết bám.",
+                "medium shot of Anh Tư dripping, hugging a long wooden oar tightly with both arms, floating on it in the shallows, nodding to the camera with calm confidence; only Anh Tư speaks",
                 "Anh Tư hugging the oar"),
     ("n3", 2): ("Em không biết chữ. / Dán xong, xoay ba kiểu, / kiểu nào cũng đẹp. / Chắc bố cáo này / đọc ngược / cũng ra ý.",
                 "Anh Tư brushes glue on the board, sticks the paper on, steps back, turns it sideways, then upside down, admiring each way with satisfaction; only Anh Tư speaks",
@@ -974,9 +974,11 @@ EPS["n1"].update(scenes=scenes_for(EPS["n1"]["clips"]), hook="POV: Đi ba ngày 
 EPS["n1"]["dang"].update(mo_ta="Năm 1074, Anh Tư đi ba ngày đường xuống chợ biên giới mua muối cho cả đội… thì chợ đóng cửa 🧂 Quan Tống ở biên giới cấm dân hai bên buôn bán, thu cả thuyền muối của các động đem về luyện thủy quân. Muối duy nhất Anh Tư mang về được là… trên cái áo.",
                          hook_alt=["Ngày ba tới nơi… / chợ vừa đóng", "Muối đâu? / Em chìa cái áo"])
 EPS["n1"]["dang"]["fb"] = EPS["n1"]["dang"]["mo_ta"]
-EPS["n2"]["dang"].update(mo_ta="Mai lên thuyền vượt biển đánh Tống… mà Anh Tư chưa biết bơi 😅 Người ta bảo nằm ngửa thả lỏng là nổi. Anh Tư nằm ngửa, thả lỏng hết cỡ… và chìm rất thả lỏng.",
+EPS["n2"]["dang"].update(mo_ta="Mai vượt biển đánh Tống. Cả đội biết bơi, riêng Anh Tư biết… chìm 😅 Người ta bảo nằm ngửa thả lỏng là nổi. Anh Tư nằm ngửa, thả lỏng hết cỡ… và chìm rất thả lỏng.",
                          hook_alt=["Nằm ngửa thả lỏng / là nổi… / em chìm"])
 EPS["n2"]["dang"]["fb"] = EPS["n2"]["dang"]["mo_ta"]
+EPS["n2"]["mach"] = ["Tập nhỏ 12h ngày 2: đêm trước khi thủy quân ra khơi, cả bãi biển tập chèo, tập bơi.",
+                    "**Mạch đùa (funny-reels + standup):** \"cả đội biết bơi, riêng em biết chìm\" (tương phản) → \"em chìm rất thả lỏng\" (lạc hướng) → kết gọi lại câu mở: \"cả đội biết bơi, riêng em… biết bám\" (callback)."]
 EPS["n7"]["dang"]["hook_alt"] = ["Lợn nhà em / chờ trận sau nhé"]
 for _k, _e in EPS.items():
     if _k.startswith("n"):
