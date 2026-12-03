@@ -1,0 +1,15 @@
+# Dựng: python3 ../tools/tiktok.py --chi tiktok nn1077-tlm-trailer-thien-menh.plan.txt nn1077-tlm-trailer-thien-menh.mp4  (ra nn1077-tlm-trailer-thien-menh-tiktok.mp4)
+hook: 
+end: NHƯ NGUYỆT 1077 / Nam quốc sơn hà
+nhan: AI tái hiện
+end_giay: 4
+chuyen: fade 0.4
+
+clip: nn1077-tlm-trailer-thien-menh-1.mp4 |  | tiktok=0-6
+clip: nn1077-tlm-trailer-thien-menh-2.mp4 |  | tiktok=0-5.5
+clip: nn1077-tlm-trailer-thien-menh-3.mp4 |  | tiktok=0-5.5
+clip: nn1077-tlm-trailer-thien-menh-4.mp4 |  | tiktok=0-5.5
+clip: nn1077-tlm-trailer-thien-menh-5.mp4 |  | tiktok=0-8
+clip: nn1077-tlm-trailer-thien-menh-6.mp4 |  | chuyen=fadeblack:0.5 | tiktok=0-4.5
+
+sub: 1 | 1.2-5.8 | Ngồi yên đợi giặc, / sao bằng / đem quân ra trước / chặn mũi nhọn của giặc. / Lý Thường Kiệt
