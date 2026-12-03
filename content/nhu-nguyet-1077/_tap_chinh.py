@@ -52,8 +52,9 @@ SP = {
 # ───────────────────────── Bối cảnh ─────────────────────────
 COURT = ("a great Song palace hall in Biện Kinh: tall red lacquered pillars; a long low table with a large painted map of "
          "rivers and mountains (only blurred ink marks, no writing); the war party in dark-red round-collared robes on the "
-         "LEFT, the peace party in green robes on the RIGHT, all with black winged hats; far behind, an empty raised throne "
-         "behind a half-drawn gauze curtain (the emperor is never seen); incense smoke")
+         "LEFT, the peace party in green robes on the RIGHT, all with black winged hats; far behind, on a raised golden throne "
+         "behind a half-drawn gauze curtain, the Song emperor in a yellow robe sits very far away and out of focus, only a soft "
+         "blurred figure, his face never sharp or visible, he does not speak; incense smoke")
 CAST = ("Court cast, the SAME four men in every court clip of the series: the WAR-PARTY MINISTER, a broad man in his 40s "
         "with a full black beard, dark-red robe, always on the LEFT; the YOUNG OFFICIAL, a lean man in his 30s with a short "
         "black beard, dark-red robe, on the LEFT beside him; the PEACE-PARTY MINISTER, a man in his 60s with a long white "
@@ -160,6 +161,9 @@ STYLE_DAY = re.sub(r" \(bản[^)]*\)", "", TR.STYLE_DAY)
 GUARD_LY, _rest = TR.GUARD.split("SONG ARMY", 1)
 GUARD_SONG, GUARD_COURT = ("SONG ARMY" + _rest).split("The young Lý king ", 1)
 GUARD_COURT = "The young Lý king " + GUARD_COURT
+# 03/12: anh dặn cảnh triều đình phải có vua ngồi trên ngai, xa và mờ (cả triều Lý lẫn triều Tống)
+GUARD_COURT = re.sub(r"^The young Lý king[^;.]*[;.] ?", "In court scenes the king or emperor is always on the throne, but only far away and out of focus, a small blurred figure in a yellow robe, face never sharp or visible, he does not speak. ", GUARD_COURT)
+GUARD_COURT = GUARD_COURT.replace("no children,", "no children (except the boy king of Lý, only as a far, blurred figure on the throne),")
 
 
 def guard(c, timeline):
@@ -231,11 +235,11 @@ EPS["c1"] = dict(
           "Function: Mirror of the previous clip: the enemy expects exactly the same old habit. Emotion: mockery."),
         K("CD", "narr", "Nhưng Thái úy / Lý Thường Kiệt / không chờ giặc đến. / Ông tâu với triều đình / một câu / mà sử còn chép lại.",
           ["Close, 100mm macro: rows of officials' hands resting on their knees, utterly still, a shaft of morning light moving over them.",
-           "Cut to. Wide, 24mm, slow push-in down the length of the hall: General Lý Thường Kiệt, seen only from behind, steps forward alone into the shaft of light and bows toward the empty dais."],
+           "Cut to. Wide, 24mm, slow push-in down the length of the hall: General Lý Thường Kiệt, seen only from behind, steps forward alone into the shaft of light and bows toward the dais, where the boy king sits far away on the golden throne, a small blurred figure."],
           "silence, rustling robes, one deep drum beat as he steps forward, a single bell", "the general from behind in the shaft of light",
           "Function: Shift, the fourth way. Emotion: cold resolve. General Lý Thường Kiệt is seen ONLY from behind.", chuyen="fade:0.5"),
         K("CD", "lk", "Ngồi yên đợi giặc / không bằng / đem quân ra trước / để chặn / mũi nhọn của giặc.",
-          [(0, 7.5, "Medium, 50mm, from directly behind Lý Thường Kiệt: he raises his head and speaks each word slowly and firmly toward the empty dais; his face and mouth are never visible."),
+          [(0, 7.5, "Medium, 50mm, from directly behind Lý Thường Kiệt: he raises his head and speaks each word slowly and firmly toward the dais, where the boy king sits far away on the golden throne, a small blurred figure; his face and mouth are never visible."),
            (7.5, 10, "Cut to. Wide, 35mm, still from behind him: the officials on both sides slowly raise their heads and look at his back.")],
           "his voice in the silent hall, a distant drum, the bamboo flute motif", "the officials looking up at the general's back",
           "Function: The decision. Emotion: certainty. Historical: the line is recorded in Vietnamese chronicles."),
@@ -310,7 +314,7 @@ EPS["c2"] = dict(
           "Function: The enemy's proclamation reaches the court. Emotion: humiliation."),
         K("TT", "hoa", "Đánh thành của ta, / rồi nói thương dân ta. / Đối thủ này… / không tầm thường đâu.",
           ["Medium close, 85mm: the peace-party minister speaks quietly, half to himself, one finger resting on the southern edge of the map.",
-           "Cut to. Wide, 24mm, high angle: the whole hall silent around the map table, the empty throne behind the curtain."],
+           "Cut to. Wide, 24mm, high angle: the whole hall silent around the map table, the emperor far behind the curtain, a small blurred figure on the throne."],
           "one finger on paper, a distant bell, silence", "the silent hall around the map table",
           "Function: Respect for the opponent. Emotion: unease."),
         K("DN", "narr", "Ba ngày sau, / Liêm Châu cũng thất thủ. / Bộ binh Tông Đản / vượt núi. / Hai đạo quân / hẹn nhau ở Ung Châu.",
@@ -651,8 +655,8 @@ EPS["c10"] = dict(
           "evening rain, paper unfolding, a very quiet voice", "the two ministers looking at each other across the map",
           "Function: The Song side understands. Emotion: respect.", label=B),
         K("TD", "chien", "Rút về thế này… / thần biết ăn nói sao / với thiên hạ?",
-          "Medium close, 85mm: the war-party minister, sitting, speaks low, his voice cracking, looking at the empty throne behind the curtain.",
-          "rain, a cracking voice, silence", "the war-party minister looking at the empty throne",
+          "Medium close, 85mm: the war-party minister, sitting, speaks low, his voice cracking, looking toward the throne far behind the curtain, where the emperor sits as a small blurred figure.",
+          "rain, a cracking voice, silence", "the war-party minister looking toward the blurred throne",
           "Function: Pride at its end. Emotion: shame, shown with respect."),
         K("TD", "hoa", "Cứ nói thật: / ta đã đưa được / quân về nhà. / Thế là đủ.",
           ["Medium, 50mm: the peace-party minister places a hand on the war-party minister's shoulder and speaks gently.",

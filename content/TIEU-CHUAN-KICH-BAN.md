@@ -284,3 +284,8 @@ Tài liệu: `content/HOOK-VIRAL.md`.
 - Tập chính rút còn 6 clip, khoảng 58 giây; tập nhỏ giữ 4 clip, 39 giây.
 - Caption: dòng đầu là câu hook; ảnh bìa dùng chữ hook.
 - **Thuần Việt (03/12, anh dặn):** bỏ hết câu đùa liên quan tiếng Anh: không từ mượn hay chêm tiếng Anh (capybara, deadline, ship, slay, flex, wow, check, fen, bro, VIP, OK…), không đọc bồi tiếng Anh (gét gô, mai đẹt ti ni, fishu, vuýp), không "vs" trên chữ màn hình. Chỉ dùng câu trend thuần Việt.
+
+### Vua trong cảnh triều đình (03/12/2026, anh dặn)
+- Cảnh quan trong triều bàn bạc (cả triều Tống lẫn triều Lý) phải có vua ngồi trên ngai vàng ở cuối điện: chỉ thấy rất xa và mờ (ngoài vùng nét), áo vàng, không rõ mặt, không nói. Không còn "ngai trống".
+- Triều Lý năm 1075–1077: vua Lý Nhân Tông còn nhỏ (khoảng 10 tuổi), nên dựng là cậu bé ngồi ngai, xa và mờ; đây là ngoại lệ duy nhất của luật "không có trẻ em".
+- Áp từ nay về sau: khối luật chung (BASE_LY, GUARD_COURT), bối cảnh triều Tống (COURT) và điện triều Lý (CD) đã sửa; tập nào dựng lại sẽ tự có.

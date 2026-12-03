@@ -27,11 +27,11 @@ BASE_LY = ("Epic cinematic historical film, live-action, photorealistic, sweepin
            "Đại Việt, Lý dynasty, {era}. "
            "LÝ ARMY 1075-1077: topknot or short hair, black-lacquered teeth, bare feet, short brown and indigo cotton jackets and knee-length trousers; mostly NO armor (a few officers: dark leather lamellar vest, bronze arm and shin guards); long spears, single-edged sabres, crossbows, round rattan shields. NO metal helmets, NO plate armor on Lý soldiers. "
            "SONG ARMY 1076-1077: knee-length padded cloth coats in dull red-brown, brown and grey with a sash, wide-brimmed hats or soft cloth caps; only a few heavy infantry in dark iron lamellar with neck-guard helmets; large crossbows, long spears; wooden TRACTION trebuchets pulled by men on ropes, NO counterweight. NO plate armor, NO queue, NO Mongol fur hats, NO writing on clothes. "
-           "The young Lý king never appears; "
+           "In court scenes the king is always present but only far away and out of focus: a small blurred figure in a yellow robe on a raised golden throne at the far end of the hall, face never sharp or visible, he does not speak; "
            "General Lý Thường Kiệt and every real general are seen ONLY from behind or far away. Song soldiers are shown "
            "as tired human beings, never as a joke. No text, no subtitles, no readable writing anywhere (papers and "
            "boards show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no "
-           "dead bodies, nobody killed on screen, no children.")
+           "dead bodies, nobody killed on screen, no children (except the boy king of Lý, only as that far, blurred figure on the throne).")
 # 03/12: bỏ nhân vật Mít; Anh Tư không có đồng đội đi kèm, nói thẳng với người xem.
 # 03/12: Muse chèn ảnh mẫu Anh Tư vào chỗ chuyển cảnh → chỉ dùng ảnh mẫu lúc tạo ảnh khung đầu, và cấm trong prompt.
 KHONG_ANH_MAU = ("Frame rule: the video starts exactly on the attached first-frame image of this scene and stays inside this scene for all 10 seconds. Never insert a still photo or a posed portrait: never show Anh Tư standing still full-body facing the camera holding a spear, never cut or fade to a riverbank with reeds and a grey sky; at every cut the next shot continues in the same scene, same light, same action.")
@@ -61,10 +61,10 @@ SC = {
     "CD": S("Điện triều Lý",
             f"SCENE CD (keep IDENTICAL in every clip of this scene): a great wooden hall of the Lý court with red-lacquered "
             f"pillars and a tiled roof, morning light through the doors, rows of officials in dark robes kneeling on mats "
-            f"on both sides; in the middle {LTK} steps forward and bows toward the empty raised dais.",
+            f"on both sides; in the middle {LTK} steps forward and bows toward the raised dais at the far end, where the young Lý king, a boy of about ten in a yellow robe, sits on a golden throne, very small, far away and out of focus, a soft blur, his face never visible.",
             "Epic cinematic shot of a great wooden hall with red-lacquered pillars, morning light through the doors, rows "
             "of officials in dark robes kneeling on both sides, a broad general in a dark robe over armor seen only from "
-            "behind stepping forward in the middle toward an empty raised dais",
+            "behind stepping forward in the middle toward a raised dais at the far end where a small boy king in a yellow robe sits on a golden throne, far away, out of focus, a soft blur",
             f"silence, rustling robes, a single bell, {EPIC} solemn"),
     "BT": S("Cửa biển, thủy quân lên đường",
             "SCENE BT: a wide river mouth at dawn opening to the sea, hundreds of Lý wooden war boats with rowers and "
@@ -198,7 +198,7 @@ EPS["c1"] = ep("c1", "1", "ngoi-yen-doi-giac", "Ngồi yên đợi giặc?", "10
       end="Anh Tư counting on his fingers"),
     C("CD", "narr", 0.8, 9.2, "Nhưng Thái úy / Lý Thường Kiệt / không chờ giặc đến. / Ông tâu với triều đình / một câu / mà sử còn chép lại.",
       "slow push-in down the hall between the kneeling officials toward the general, see the spectacle below; he is seen only from behind",
-      chuyen="fade:0.5", spec="0-4s close on rows of officials' hands resting on their knees, utterly still; 4-10s the camera glides down the length of the hall as the general steps forward alone into a shaft of morning light and bows toward the empty dais",
+      chuyen="fade:0.5", spec="0-4s close on rows of officials' hands resting on their knees, utterly still; 4-10s the camera glides down the length of the hall as the general steps forward alone into a shaft of morning light and bows toward the dais, where the boy king sits far away on the golden throne, a small blurred figure",
       end="the general from behind in the shaft of light"),
     C("CD", "lk", 1.2, 8.8, "Ngồi yên đợi giặc / không bằng / đem quân ra trước / để chặn / mũi nhọn của giặc.",
       "from behind Lý Thường Kiệt as he raises his head and speaks each word slowly and firmly to the hall; the officials look up; his face never visible"),
