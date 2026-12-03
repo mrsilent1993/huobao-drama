@@ -30,61 +30,83 @@ T.SP["lkvo"] = ("the OFF-SCREEN VOICE-OVER of General Lý Thường Kiệt (he i
                 "", "Lý Thường Kiệt (lời dựng lại)", False)
 
 
-def vo(sc, text, shots, audio, final, fn, giu, **kw):
-    return dict(K(sc, "lkvo", text, nhanh(*shots), audio, final, fn, slow=False, **kw), giu=giu)
+CHAM = ("BUILD-UP PACING: one long, slow, majestic shot (or two), heavy and patient like the calm before a storm; the music "
+        "and drums build underneath; no fast cutting yet. ")
 
+
+def vo(sc, text, shots, audio, final, fn, giu, nhanh_=True, who="lkvo", **kw):
+    shots = nhanh(*shots) if nhanh_ else [(a, b, (CHAM if i == 0 else "") + t) for i, (a, b, t) in enumerate(shots)]
+    return dict(K(sc, who, text, shots, audio, final, fn, slow=False, **kw), giu=giu)
+
+
+# 03/12: anh gửi 3 ảnh đoạn 1:21-2:00 của trailer mẫu: đại quân tập võ đồng loạt dưới nắng vàng bụi (nhìn từ trên cao,
+# bóng đổ dài) → tướng đứng xem sau đám cỏ cao, tiền cảnh lính nhòe → tướng đi dọc hàng giáo lúc hoàng hôn, núi đá phía
+# sau → chuẩn bị xung trận; có giọng đọc, nhạc trống hào hùng, một cảnh dồn lên rồi mới bùng nổ.
+T.SC.update({
+    "LV": NG.S("Bãi luyện quân nhà Lý, nắng vàng bụi",
+               "SCENE LV (keep IDENTICAL in every clip of this scene): a wide beaten-earth training ground of the Lý army in "
+               "1075, framed by a low wooden fence, green limestone hills in the golden haze behind; hundreds of Lý foot "
+               "soldiers in short brown and indigo cotton jackets, barefoot, topknots, stand in perfectly straight rows and "
+               "drill spear stances in unison, long spears all at the same angle; low golden sun, dust hanging in the air, "
+               "long hard shadows on the ground.",
+               "Epic high-angle cinematic shot of a wide beaten-earth training ground framed by a low wooden fence, hundreds "
+               "of foot soldiers in perfectly straight rows in the same lunging spear stance, long spears all at the same "
+               "angle, low golden sun, dust in the air, long hard shadows, green limestone hills in the haze behind",
+               "a war drum on every movement, a hundred voices shouting one syllable at once, wind"),
+    "HQ": NG.S("Đại quân dàn trận lúc hoàng hôn, núi đá vôi",
+               "SCENE HQ (keep IDENTICAL in every clip of this scene): dusk on a grassy plain before towering limestone "
+               "karst mountains in blue haze, a lone pine on the left; blocks of Lý spearmen with round rattan shields stand "
+               "in silent ranks, spears upright like a forest; tall wild grass in the foreground; warm low sun from the "
+               "left, cool blue shadows; a Lý officer (fictional, not a real general) in a dark leather lamellar vest over an "
+               "indigo jacket, no helmet, walks slowly along the front of the ranks.",
+               "Epic cinematic dusk shot of a grassy plain before towering limestone karst mountains in blue haze, a lone pine "
+               "tree, blocks of spearmen with round rattan shields standing in silent ranks with spears upright like a "
+               "forest, tall wild grass in the foreground, an officer in a dark leather lamellar vest walking along the front",
+               "wind in the grass, a slow deep drum, a horse snorting far away"),
+})
 
 CLIPS = [
-    vo("TT", "Họ bảo ta / chỉ có ba đường.",
-       [(0, 1.3, "Extreme close-up, 100mm: a brush handle taps the painted map three times, ink marks blurred."),
-        (1.3, 2.8, "Cut to. Medium, 85mm, fast push-in: the young war-party official in a dark-red robe smiles with contempt, his mouth closed."),
-        (2.8, 4.2, "Cut to. Wide, 24mm, slow: the whole golden hall, and far behind the gauze curtain the emperor on the golden throne, small, blurred, out of focus."),
-        (4.2, 10, "Cut to. Slow push-in on the map, the officials murmuring silently.")],
-       "three taps on wood, a low drone, a single war drum hit on the last cut", "the hall and the blurred emperor far away",
-       "Function: Hook, the enemy's contempt. Emotion: cold, ominous.", (0, 4.2), label="Lời Lý Thường Kiệt · dựng lại"),
-    vo("HK", "Ngồi yên đợi giặc… / sao bằng / đem quân ra trước",
-       [(0, 1.6, "Aerial, 24mm, fast dive through the white sea mist."),
-        (1.6, 3.3, "Cut to. Low over the water, 35mm, snap zoom: the first bow of the Lý fleet bursts out of the mist."),
-        (3.3, 5, "Cut to. Aerial, fast pull back: dozens of war boats in long lines racing toward the dark walls of Khâm Châu."),
-        (5, 10, "Cut to. The fleet glides on toward the walls.")],
-       "drums starting, oars, surf, strings rising", "the fleet racing toward the dark walls",
-       "Function: The turn, the fourth road. Emotion: resolve, momentum.", (0, 5)),
-    vo("KC", "chặn mũi nhọn / của giặc.",
-       [(0, 1.3, "Wide, 24mm, fast crane: hundreds of Lý soldiers leap from the boats into the chest-deep surf one after another."),
-        (1.3, 2.7, "Cut to. Low tracking, 35mm: a wall of rattan shields over heads wading fast toward the open brick gate at grey dawn."),
-        (2.7, 3.8, "Cut to. Close, 85mm: bare feet hit the wet sand running."),
-        (3.8, 10, "Cut to. The soldiers flood through the open gate.")],
-       "splashing, running feet, drums faster", "the shields flooding toward the gate",
-       "Function: Momentum. Emotion: tension.", (0, 3.8)),
-    vo("UA", "Thành họ cao… / ta đắp đất cao hơn.",
-       [(0, 1.3, "Close, 85mm: rows of drummers strike the huge war drums at once, dust jumping off the skins."),
-        (1.3, 2.9, "Cut to. Aerial, top-down, fast: thousands of men passing earth sacks hand to hand, the ramp rising against the wall."),
-        (2.9, 4.5, "Cut to. Wide, 24mm, fast tracking up the ramp: the wall of Lý rattan shields surges over the crenellations, the defenders step back and lower their spears; no weapon touches a body, nobody falls."),
-        (4.5, 10, "Cut to. The sun breaking over the wall, smoke drifting.")],
-       "huge war drums, a rising roar, a low choir", "the shield wall on top of the wall at sunrise",
-       "Function: Escalation. Emotion: overwhelming power, no celebration of death.", (0, 4.5), combat=True),
-    vo("NS", "Giặc muốn qua sông… / phải qua chúng ta.",
-       [(0, 1.5, "Aerial, 24mm, night, fast push: on the north bank the vast Song army halted in a sea of torches at the edge of the river."),
-        (1.5, 3, "Cut to. Low, 35mm, night: rows of sharpened bamboo stakes on the dark rampart, the torches reflected in the black water."),
-        (3, 4.5, "Cut to. Night, fast lateral: a long line of Lý shields and crossbows behind the rampart, silent, waiting."),
-        (4.5, 10, "Cut to. Slow aerial over the river and the two banks in the night.")],
-       "drums suddenly stopping, wind over the water, crackling torches far away", "the two armies facing each other across the river",
-       "Function: The wall that does not move. Emotion: tension, resolve.", (0, 4.5), dem=True),
-    dict(K("NS", "than", "Nam quốc sơn hà / Nam đế cư.",
-           nhanh((0, 2, "Night, slow push-in: a small old temple on the south bank glowing with candlelight, incense smoke drifting out of its doors."),
-                 (2, 3.4, "Cut to. Close, 85mm, night: kneeling Lý soldiers lift their heads, candlelight on their faces."),
-                 (3.4, 4.6, "Cut to. Aerial, night, fast rise: the whole river line, torches on one bank, candlelight on the other."),
-                 (4.6, 10, "Cut to. Slow aerial over the river in the night.")),
-           "a deep temple bell, the solemn chant, drums building again underneath", "the candlelit temple behind the rampart",
-           "Function: The poem, the turning point. Emotion: awe.", dem=True, slow=False), giu=(0, 4.6)),
-    vo("NB", "Đất này… / có chủ.",
-       [(0, 1.5, "Wide, 24mm, dawn mist: General Lý Thường Kiệt, a broad-shouldered man near sixty in a dark robe over armor, seen ONLY from behind, stands alone on top of the rampart facing the river."),
-        (1.5, 3, "Cut to. Low angle from behind him, 35mm, slow push: beyond him the misty river and the halted Song camp on the far bank; behind him the Lý line rises to its feet."),
-        (3, 5.5, "Cut to. Aerial, slow rise: the whole rampart line in the dawn mist, the river below; the music hits and holds."),
-        (5.5, 10, "Cut to. Stillness, mist drifting over the water.")],
-       "one huge final drum hit, the choir holding a chord, then wind", "the rampart line in the dawn mist from above",
-       "Function: Ending and title. Emotion: certainty, awe.", (0, 6), dem=True),
+    vo("LV", "Ngồi yên đợi giặc…",
+       [(0, 10, "High angle, 24mm, very slow crane down and sideways: hundreds of Lý soldiers in straight rows thrust their spears in perfect unison, step, turn and thrust again, each movement on one drum beat with one shout; their long shadows sweep across the golden dust together.")],
+       "a war drum on every movement, a hundred voices shouting one syllable at once, heroic strings starting low",
+       "the rows of soldiers frozen in the same spear stance, long shadows", "Function: Build-up, discipline. Emotion: awe, calm power.",
+       (0, 7), nhanh_=False, label="Đại Việt · năm 1075"),
+    vo("HQ", "sao bằng / đem quân ra trước",
+       [(0, 10, "Telephoto, 200mm, very shallow depth of field, through the tall wild grass: in the out-of-focus foreground the heads of soldiers in the ranks; in sharp focus behind them two Lý officers (fictional, no helmets, dark leather lamellar vests) stand among the grass and watch the army in grave silence, the low sun on their faces.")],
+       "wind in the grass, a slow deep drum, the music rising", "the two officers watching in the low sun",
+       "Function: Build-up, the commanders. Emotion: gravity, resolve.", (0, 5), nhanh_=False),
+    vo("HQ", "chặn mũi nhọn / của giặc.",
+       [(0, 10, "Low angle, 35mm, slow tracking beside him: the Lý officer walks slowly along the front of the silent ranks of spearmen at dusk, the towering limestone karst mountains in blue haze behind, spears upright like a forest; he does not speak.")],
+       "footsteps in the grass, the drum getting faster, the choir entering", "the officer before the ranks and the mountains",
+       "Function: Build-up peak. Emotion: tension rising.", (0, 5), nhanh_=False),
+    vo("HQ", "Giáo… / hạ!",
+       [(0, 1.6, "Medium, 50mm: the squad leader turns to the ranks and roars the order."),
+        (1.6, 3.5, "Cut to. Wide, 24mm, low: the whole front of the army lowers its spears at once in one wave, a forest of points tipping forward toward the camera."),
+        (3.5, 10, "Cut to. The ranks hold, spears levelled, breathing.")],
+       "a roar, a hundred spears clattering down at once, the music hits", "the levelled spears pointing at the camera",
+       "Function: The trigger. Emotion: explosion begins.", (0, 3.5), who="cai"),
+    vo("HQ", "Đất này…",
+       [(0, 1, "Close, 85mm: rows of drummers strike huge war drums at once."),
+        (1, 2, "Cut to. Wide, 24mm, low: the ranks break into a run across the plain, dust exploding up."),
+        (2, 3, "Cut to. Aerial, fast: the whole army pours across the grass toward the mountains like a flood."),
+        (3, 10, "Cut to. The army running on in the dust.")],
+       "the drums at full speed, a huge roar, the choir at full strength", "the army pouring across the plain",
+       "Function: Explosion. Emotion: overwhelming power.", (0, 3)),
+    vo("UA", "có chủ.",
+       [(0, 1, "Wide, 24mm, fast tracking up the earth ramp at dawn: the wall of Lý rattan shields surges toward the crenellations."),
+        (1, 2, "Cut to. Close, 50mm: bare feet driving up the earth ramp, dust flying."),
+        (2, 3.2, "Cut to. Crane rising over the parapet: the shield wall pours over the top, the defenders step back and lower their spears; no weapon touches a body, nobody falls."),
+        (3.2, 10, "Cut to. The sun breaking over the wall.")],
+       "drums, a roar, the choir", "the shield wall on top of the wall at sunrise",
+       "Function: Explosion, the walls fall. Emotion: overwhelming power, no celebration of death.", (0, 3.2), combat=True),
+    dict(K("HQ", "than", "Nam quốc sơn hà / Nam đế cư.",
+           [(0, 10, "Aerial, 24mm, slow rise: the whole Lý army stands still again in endless ranks on the plain at dusk before the limestone mountains, spears upright, dust settling in the last golden light.")],
+           "the music cutting to silence, then a deep temple bell and the solemn chant, one final drum", "the whole army before the mountains at dusk",
+           "Function: Ending and title. Emotion: awe, certainty.", slow=False), giu=(0, 5.5)),
 ]
+# dồn nén: giọng vào muộn hơn, để cảnh đứng một nhịp trước đã
+for _c in CLIPS[:3]:
+    _c["line"] = (round(_c["line"][0] + 1.6, 1), round(_c["line"][1] + 1.6, 1))
 
 NG.EPS[KEY] = NG.ep(KEY, "", "trailer-30-giay", "Đất này có chủ (trailer 30 giây)",
                     "1075-1077, Đại Việt and Song", "", "", [], [],
@@ -102,16 +124,16 @@ NG.EPS[KEY] = NG.ep(KEY, "", "trailer-30-giay", "Đất này có chủ (trailer 
                              "(Về bài thơ) \"Nam quốc sơn hà gắn với trận Như Nguyệt theo truyền thuyết; nguồn gốc còn bàn.\""],
                             "như nguyệt 1077, lý thường kiệt, nam quốc sơn hà, trailer", icon="🎬",
                             alt=["Ba đường / hay đường thứ tư?"]))
-NG.EPS[KEY].update(loai="trailer", so_tieu_de=False, dat_xem_db="trailer 30 giây kiểu trailer ra mắt game chiến lược, đăng ngày 0, ghim đầu trang · 7 clip")
+NG.EPS[KEY].update(loai="trailer", so_tieu_de=False, dat_xem_db="trailer 30 giây dồn nén rồi bùng nổ (theo trailer mẫu), đăng ngày 0, ghim đầu trang · 7 clip")
 
 T.EPS[KEY] = dict(
     clips=[dict(c, chuyen=None) for c in CLIPS], chuyen_chung="cat",
     hook="Như Nguyệt 1077", end="Như Nguyệt 1077 / 19h mỗi tối →",
     era="1075-1077, Đại Việt and Song",
     mo_ta=NG.EPS[KEY]["dang"]["mo_ta"], ghim=NG.EPS[KEY]["dang"]["ghim"],
-    mach=["**30 giây, kiểu trailer ra mắt Total War (mẫu anh gửi):** một giọng độc thoại xuyên suốt là giọng Lý Thường Kiệt ngoài hình (lời dựng lại; câu 2-3 theo lời sử chép \"ngồi yên đợi giặc, sao bằng đem quân ra trước chặn mũi nhọn của giặc\"), cảnh lớn cắt nhanh 1-1,5 giây một cú máy, trống dâng dần, không nhịp cười, kết chữ tựa.",
-          "\"Họ bảo ta chỉ có ba đường\" (triều Tống, vua xa mờ) → \"ngồi yên đợi giặc… sao bằng đem quân ra trước\" (hạm đội ra khỏi sương) → \"chặn mũi nhọn của giặc\" (đổ bộ) → \"thành họ cao… ta đắp đất cao hơn\" (Ung Châu) → \"giặc muốn qua sông… phải qua chúng ta\" (trống tắt, hai bờ nhìn nhau).",
-          "Giọng đọc thơ \"Nam quốc sơn hà / Nam đế cư\" (đền bên sông) → rạng sáng, Lý Thường Kiệt (chỉ từ phía sau) đứng trên lũy: \"đất này… có chủ\", trống cuối, chữ kết. Mỗi clip Muse vẫn tạo 10 giây, trailer chỉ lấy đoạn đầu (`tiktok=a-b`, dựng bằng `--chi tiktok`)."],
+    mach=["**30 giây, theo đoạn 1:21-2:00 của trailer mẫu anh gửi (dồn nén rồi bùng nổ):** giọng Lý Thường Kiệt ngoài hình đọc liền một câu theo lời sử chép \"ngồi yên đợi giặc, sao bằng đem quân ra trước chặn mũi nhọn của giặc\", nhạc trống hào hùng dâng dần.",
+          "Dồn nén (3 cảnh dài, chậm): đại quân tập giáo đồng loạt trên bãi luyện nắng vàng bụi, bóng đổ dài (quay từ trên cao) → hai quan võ nhìn qua đám cỏ cao, tiền cảnh lính nhòe → một quan võ đi dọc hàng giáo lúc hoàng hôn, núi đá vôi phía sau.",
+          "Bùng nổ (cắt 1 giây một cú máy): cai đội hô \"giáo… hạ!\", cả rừng giáo hạ xuống → trống, đại quân lao đi trong bụi: \"đất này…\" → tường khiên tràn lên thành Ung Châu: \"có chủ\" → nhạc tắt, toàn quân đứng lặng trước núi, giọng đọc \"Nam quốc sơn hà / Nam đế cư\", chữ kết."],
 )
 T.EPS[KEY]["clips"][-1]["chuyen"] = "fadeblack:0.5"
 
