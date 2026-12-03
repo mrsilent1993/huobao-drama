@@ -35,12 +35,13 @@ Gốc từ video Bạch Đằng 938 "Cắm cọc cả buổi sáng" (1,7 triệu
 - **Hài kiểu tỉnh bơ, có nhắc lại** (câu ở clip 1 quay lại ở clip cuối), nhắc chéo giữa các tập (ví dụ "cấm đập muỗi" xuất hiện lại ở tập khác).
 - **Từ hiện đại** (KPI, ship, CV, đổi tên công ty, thẻ căn cước): **tối đa một từ mỗi tập**, đặt ở câu chốt hài. Người xem chia hai phe, phần đông đùa theo.
 - **Câu đùa chỉ nhắm vào:** Anh Tư, việc vô lý, quan tham.
+- **Bỏ Mít, Anh Tư hài hơn (anh chốt 03/12/2026, từ loạt Như Nguyệt):** Anh Tư **đi một mình, không có đồng đội đi kèm**; nói thẳng với người xem ("các bác"), xưng "em", không "mày, tao". Không viết Mít vào bối cảnh, cảnh quay, lời thoại. **Mỗi câu của Anh Tư phải có một cú chốt ở cuối**, không chỉ kể: đảo ý ("em chìm rất thả lỏng"), so sánh cụ thể ("tỉ số: bụng hai, em không"), phóng đại tỉnh bơ ("ăn cơm em gánh luôn cái bát"), nhắc lại câu trước ("cái cọc còn nợ em một phát"). Cảnh quay kèm một động tác hài khớp câu chốt. Cai đội được trêu Anh Tư.
 - **KHÔNG đùa về:**
   - Anh hùng dân tộc, vua chúa, thần Phật.
   - Dân tộc thiểu số.
   - Nước khác hoặc người nước khác (quân Xiêm, Thanh, Nguyên chỉ là bối cảnh, không bêu riếu).
   - Cái chết, chiến tranh.
-- **Tướng giặc bị bắt, tù binh (từ 29/11/2026, góp ý tập 9 Bạch Đằng):** dựng tôn trọng, điềm tĩnh, có lễ; không để họ thành trò cười. Anh Tư **không đùa trực tiếp với họ**: câu đùa là thì thầm với đồng đội hoặc tự trêu mình; khi nói với tướng giặc thì nghiêm túc, lễ phép. Không dùng lời khoác lác truyền tụng để chế giễu họ.
+- **Tướng giặc bị bắt, tù binh (từ 29/11/2026, góp ý tập 9 Bạch Đằng):** dựng tôn trọng, điềm tĩnh, có lễ; không để họ thành trò cười. Anh Tư **không đùa trực tiếp với họ**: câu đùa là tự trêu mình (từ 03/12 không còn đồng đội đi kèm); khi nói với tướng giặc thì nghiêm túc, lễ phép. Không dùng lời khoác lác truyền tụng để chế giễu họ.
 - **Vua và danh nhân dựng trang trọng:** Nguyễn Huệ / Quang Trung, Lê Lợi… **chỉ xuất hiện từ phía sau hoặc từ xa**.
 
 ### Chọn đề tài

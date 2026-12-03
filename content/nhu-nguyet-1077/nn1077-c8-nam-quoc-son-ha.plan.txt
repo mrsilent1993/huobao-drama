@@ -15,6 +15,6 @@ clip: nn1077-c8-nam-quoc-son-ha-6.mp4 | Biện Kinh · dựng lại | chuyen=fad
 sub: 1 | 0.8-8.8 | Tương truyền, / giữa lúc giằng co, / trong đền thờ / Trương Hống, Trương Hát / bên sông, / vang lên tiếng đọc thơ.
 sub: 2 | 0.8-6.4 | Nam quốc sơn hà / Nam đế cư. / Tiệt nhiên định phận / tại thiên thư.
 sub: 3 | 0.8-6.4 | Như hà nghịch lỗ / lai xâm phạm? / Nhữ đẳng hành khan / thủ bại hư.
-sub: 4 | 0.4-8.0 | Tao không biết chữ Hán… / nhưng nghe đến đâu / nổi da gà đến đó. / Mày nhìn tay tao này.
+sub: 4 | 0.4-9.2 | Chữ Hán em không biết. / Nghe đến đâu / nổi da gà đến đó. / Các bác xem tay em: / nguyên một chuồng gà.
 sub: 5 | 0.4-6.4 | Lính Tống: / Bên kia sông / đêm nào cũng có tiếng. / Còn ta… / đêm nào cũng nhớ nhà.
 sub: 6 | 0.4-8.0 | Lão thần: / Họ không giữ thành, / không xin hàng, / không chạy lên núi. / Họ đứng ở bờ sông… / và không lùi.

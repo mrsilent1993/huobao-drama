@@ -11,6 +11,6 @@ clip: nn1077-n3-dan-bo-cao-3.mp4 |
 clip: nn1077-n3-dan-bo-cao-4.mp4 |  | chuyen=fadeblack:0.4
 
 sub: 1 | 0.4-9.2 | Dán cái này / dọc đường đi. / Dân Tống / đọc được / thì họ biết / mình sang làm gì.
-sub: 2 | 0.4-9.2 | Em dán mà / không đọc được chữ nào. / Lỡ dán ngược / thì dân người ta / đọc kiểu gì?
+sub: 2 | 0.4-9.2 | Em không biết chữ. / Dán xong, xoay ba kiểu, / kiểu nào cũng đẹp. / Chắc bố cáo này / đọc ngược / cũng ra ý.
 sub: 3 | 0.8-9.2 | Đó là / Phạt Tống lộ bố văn. / Lý Thường Kiệt / sai yết dọc đường, / nói rõ lý do / đem quân sang.
-sub: 4 | 0.4-9.2 | Đánh trận / mà còn viết / thư giải thích / cho dân bên kia. / Ông cha mình / lịch sự thật.
+sub: 4 | 0.4-9.2 | Đánh trận / mà còn viết thư / giải thích cho dân. / Lịch sự đến thế… / em đi đánh nhau / còn phải chải đầu.

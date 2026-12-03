@@ -19,4 +19,4 @@ sub: 3 | 0.8-9.2 | Ở ải Quyết Lý, / quân Thân Cảnh Phúc / dùng voi 
 sub: 4 | 0.4-8.8 | Tin từ Chi Lăng: / quân Thân Cảnh Phúc / đánh chặn rồi lui / vào rừng. / Giặc đang kéo / về phía sông mình.
 sub: 5 | 0.8-7.2 | Mười ngày sau, / đại quân Tống / kéo đến bờ bắc… / rồi dừng lại / trước dòng sông.
 sub: 6 | 0.4-6.4 | Quan quân Tống: / Bờ bên kia / toàn lũy đất, cọc tre. / Còn thuyền của ta… / vẫn chưa tới.
-sub: 7 | 0.4-7.6 | Hai bên / nhìn nhau qua sông. / Ai sang trước / người ấy thiệt. / Thế là cả hai / cùng… chờ.
+sub: 7 | 0.4-9.2 | Hai bên / nhìn nhau qua sông. / Ai sang trước thì thiệt. / Thế là cùng chờ. / Chờ lâu đến mức / em mọc râu.

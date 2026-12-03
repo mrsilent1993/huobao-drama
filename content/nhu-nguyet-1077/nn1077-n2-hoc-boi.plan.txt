@@ -10,7 +10,7 @@ clip: nn1077-n2-hoc-boi-2.mp4 |
 clip: nn1077-n2-hoc-boi-3.mp4 | 
 clip: nn1077-n2-hoc-boi-4.mp4 |  | chuyen=fadeblack:0.4
 
-sub: 1 | 0.4-9.2 | Mai lên thuyền / vượt biển đánh Tống… / mà em / chưa biết bơi. / Mít ơi, / dạy tao bơi nhanh!
+sub: 1 | 0.4-9.2 | Mai lên thuyền / vượt biển. / Em chưa biết bơi. / Còn một đêm / để học… / hoặc để cầu khấn.
 sub: 2 | 0.8-9.2 | Đánh bằng đường biển / cần lính quen sóng nước. / Cả bãi biển / tập chèo, / tập bơi / từ sáng đến tối.
-sub: 3 | 0.4-9.2 | Mít bảo: / nằm ngửa, thả lỏng / là tự nổi lên. / Tao nằm ngửa, / thả lỏng hết cỡ… / tao chìm.
-sub: 4 | 0.4-9.2 | Thôi, / tao không bơi nữa. / Tao ôm chặt mái chèo. / Mái chèo nổi / thì tao nổi. / Đơn giản!
+sub: 3 | 0.4-9.2 | Người ta bảo: / nằm ngửa, thả lỏng / là tự nổi. / Em nằm ngửa, / thả lỏng hết cỡ… / em chìm rất thả lỏng.
+sub: 4 | 0.4-9.2 | Thôi, / em không bơi nữa. / Em ôm mái chèo. / Mái chèo nổi / thì em nổi. / Khoa học cả đấy.

@@ -10,7 +10,7 @@ clip: nn1077-n1-cho-bien-gioi-2.mp4 |
 clip: nn1077-n1-cho-bien-gioi-3.mp4 | 
 clip: nn1077-n1-cho-bien-gioi-4.mp4 |  | chuyen=fadeblack:0.4
 
-sub: 1 | 0.4-9.2 | Em xuống chợ biên giới / mua muối cho cả đội. / Đến nơi… / chợ đóng cửa. / Muối thì / bên kia giữ hết.
+sub: 1 | 0.4-9.2 | Cả đội giao em / đi mua muối. / Đi ba ngày đường, / đến nơi… chợ đóng. / Muối còn mỗi / trên áo em.
 sub: 2 | 0.8-9.2 | Từ năm 1073, / quan Tống ở biên giới / cấm dân hai bên / buôn bán, / thu cả thuyền muối / của các động.
 sub: 3 | 0.8-9.2 | Thuyền thu được / đem về luyện thủy quân. / Ai cũng hiểu: / bên kia đang chuẩn bị / một trận lớn.
-sub: 4 | 0.4-9.2 | Cơm không muối / thì em vẫn ăn. / Nhưng chợ đóng, / thuyền bị thu… / thì em hiểu: / sắp có chuyện lớn rồi.
+sub: 4 | 0.4-9.2 | Cơm nhạt / em vẫn nuốt. / Nhưng chợ đóng, / thuyền bị thu… / thì món sắp dọn ra / là cả một trận lớn.

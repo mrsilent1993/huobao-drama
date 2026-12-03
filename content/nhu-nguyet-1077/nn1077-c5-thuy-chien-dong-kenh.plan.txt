@@ -15,6 +15,6 @@ clip: nn1077-c5-thuy-chien-dong-kenh-6.mp4 |  | chuyen=fadeblack:0.5
 sub: 1 | 0.8-8.8 | Cùng lúc ấy, / thủy quân Tống / từ Lôi Châu / vượt biển xuống nam, / định chở quân / vào sông nước ta.
 sub: 2 | 0.4-8.0 | Quan chủ chiến: / Thủy quân đi biển, / bộ binh đi núi. / Gặp nhau bên sông / là Thăng Long / chỉ còn một bước!
 sub: 3 | 0.8-8.8 | Nhưng ngoài biển, / Lý Kế Nguyên / đem thủy quân chặn đánh / hơn mười trận. / Thuyền Tống / không vào được sông.
-sub: 4 | 0.4-9.2 | Nghe tin thuyền giặc / bị chặn ngoài biển, / em mừng quá / ôm luôn cái cọc tre. / Cọc nó chọc / vào bụng em.
+sub: 4 | 0.4-9.2 | Nghe tin thuyền giặc / bị chặn ngoài biển, / em mừng quá / ôm cái cọc tre. / Cọc cũng mừng… / chọc em một phát.
 sub: 5 | 0.4-7.2 | Thuyền không tới / thì giặc đi bộ tới. / Đừng mừng sớm! / Cắm thêm tre, / cắm dày vào!
-sub: 6 | 0.4-8.4 | Ngoài biển / có Lý Kế Nguyên giữ cửa. / Trên bờ / có em giữ… / cái cọc này. / Mai em kể tiếp.
+sub: 6 | 0.4-9.2 | Ngoài biển / Lý Kế Nguyên giữ cửa. / Trên bờ / em giữ cái cọc này… / vì nó vẫn còn / nợ em một phát.

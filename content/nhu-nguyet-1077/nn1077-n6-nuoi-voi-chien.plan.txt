@@ -10,7 +10,7 @@ clip: nn1077-n6-nuoi-voi-chien-2.mp4 |
 clip: nn1077-n6-nuoi-voi-chien-3.mp4 | 
 clip: nn1077-n6-nuoi-voi-chien-4.mp4 |  | chuyen=fadeblack:0.4
 
-sub: 1 | 0.4-9.2 | Hôm nay em được giao / cho voi ăn. / Một con voi / ăn bằng / cả đội em / ăn ba ngày.
+sub: 1 | 0.4-9.2 | Voi ăn một bữa / bằng cả đội em / ăn ba ngày. / Thế mà nhìn nó / vẫn có vẻ / chưa no.
 sub: 2 | 0.8-9.2 | Voi chiến / được đưa lên biên giới / cho quân Thân Cảnh Phúc / giữ các cửa ải / phía bắc.
 sub: 3 | 0.4-9.2 | Voi không phải trâu! / Đứng xa ra, / đưa chuối / bằng sào! / Nó giẫm một cái / là mày thành bánh đa.
-sub: 4 | 0.4-9.2 | Con voi nhìn em / bằng con mắt / rất hiền. / Mong là / lúc gặp giặc / nó bớt hiền đi một chút.
+sub: 4 | 0.4-9.2 | Con voi nhìn em / hiền khô. / Mong là gặp giặc / nó bớt hiền… / chứ hiền thế này / em sợ nó xin hàng.

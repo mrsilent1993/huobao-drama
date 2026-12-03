@@ -9,6 +9,7 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
   - Mỗi tập có đủ: một câu mở gây tò mò, một câu đùa của Anh Tư, một nhịp đảo chiều, câu cuối dẫn sang tập sau.
 - **Tập nhỏ** (`n1`–`n10`): 4 clip, khoảng 39 giây, đăng **12h**, mỗi tập một chi tiết nhỏ của đúng ngày ấy. Sửa trong `_nguon.py`, chạy `python3 _nguon.py`. Tướng Tống là người thật (Quách Quỳ, Triệu Tiết) chỉ quay từ phía sau; lính hầu Tống là nhân vật hư cấu, dựng thông cảm.
 - **Trailer ngắn** (`_trailer_ngan.py`, khoảng 40 giây): đăng ngày 0, ghim lên đầu trang. Trailer đầy đủ (`_trailer.py`, 1 phút 57 giây) giữ làm bản dự phòng hoặc đăng YouTube dài.
+- **03/12: bỏ nhân vật Mít, viết lại mọi câu Anh Tư cho hài hơn** (mỗi câu một cú chốt, Anh Tư đi một mình, nói thẳng với người xem). Bảng sửa: `SUA_HAI` trong `_tap_chinh.py` và `_nguon.py`.
 - Bỏ 3 tập nhỏ cũ: "Thang mây là gì?", "Lính gác hai bờ", "Bài thơ ai viết?" (nội dung soát nguồn bài thơ vẫn nằm trong mô tả tập "Nam quốc sơn hà").
 
 ## Lịch đăng: ngày 0 trailer, rồi 10 ngày

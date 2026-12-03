@@ -145,7 +145,8 @@ def build(ep):
           f"**Loạt:** {L}, {loai} {ep['so']}{ep.get('tong', '/10')} · **{n} clip, khoảng {int(total // 60)} phút "
           f"{int(total % 60)} giây**, một bản dùng chung TikTok, YouTube, Facebook · **{ep['dat_xem']}**", "",
           f"**File Muse đặt tên:** `{base}-1..{n}.mp4` · **Người nói:** " + ", ".join(NAME[s] for s in speakers)
-          + ". Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc trầm. Mít (đồng đội trẻ) không bao giờ nói.", "",
+          + ". Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc trầm. "
+          + ("Anh Tư đi một mình, nói thẳng với người xem." if ep.get("khong_mit") else "Mít (đồng đội trẻ) không bao giờ nói."), "",
           "## Mạch tập", ""] + [f"- {x}" for x in ep["mach"]] + ["", "**Lịch sử:**"] + [f"- {x}" for x in ep["lich_su"]] + [
           "", "## Xem nhanh: toàn bộ hội thoại", "", "| Clip | Cảnh | Người nói (duy nhất) | Câu |", "|---|---|---|---|"]
     md += [f"| {i}{' (giả tưởng)' if c.get('nhan') else ''} | {c['scene']} · {scenes[c['scene']]['name']} | {NAME[c['who']]} | {spoken(c['line'][2])} |"

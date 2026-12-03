@@ -11,6 +11,6 @@ clip: nn1077-n4-nhu-nguyet-bay-gio-3.mp4 |
 clip: nn1077-n4-nhu-nguyet-bay-gio-4.mp4 |  | chuyen=fadeblack:0.4
 
 sub: 1 | 0.8-9.2 | Sông Như Nguyệt / là một khúc sông Cầu, / nay thuộc đất Bắc Ninh. / Ngày ấy, đây là / cửa ngõ Thăng Long.
-sub: 2 | 0.4-9.2 | Từ đây / về Thăng Long / gần lắm. / Giặc qua được sông này / là chỉ còn / một ngày đường.
+sub: 2 | 0.4-9.2 | Từ đây / về Thăng Long / một ngày đường. / Em đi thì một ngày, / giặc đi… / thì không có ngày đó.
 sub: 3 | 0.8-9.2 | Vì thế / Lý Thường Kiệt / chọn chặn ở đây: / giặc muốn về kinh / thì buộc phải / vượt qua khúc sông này.
-sub: 4 | 0.4-9.2 | Lần sau / các bác qua sông Cầu / thì vẫy tay / chào mấy cái lũy cũ / giùm em nhé.
+sub: 4 | 0.4-9.2 | Lần sau / các bác qua sông Cầu / thì vẫy tay chào lũy cũ. / Lũy không vẫy lại đâu, / em đắp chắc lắm.

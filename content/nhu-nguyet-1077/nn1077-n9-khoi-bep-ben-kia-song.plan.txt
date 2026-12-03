@@ -10,7 +10,7 @@ clip: nn1077-n9-khoi-bep-ben-kia-song-2.mp4 |
 clip: nn1077-n9-khoi-bep-ben-kia-song-3.mp4 | 
 clip: nn1077-n9-khoi-bep-ben-kia-song-4.mp4 |  | chuyen=fadeblack:0.4
 
-sub: 1 | 0.4-9.2 | Sáng nào em cũng / đếm khói bếp / bên kia sông. / Hôm qua hai mươi đám. / Hôm nay… / còn mười hai.
+sub: 1 | 0.4-9.2 | Sáng sáng em / đếm khói bên kia. / Hôm qua hai mươi. / Nay còn mười hai. / Em đếm giỏi lên… / mà chẳng vui gì.
 sub: 2 | 0.8-9.2 | Trại Tống / thiếu lương, / lại gặp khí hậu / nóng ẩm phương nam. / Dịch bệnh / lan trong trại.
 sub: 3 | 0.8-8.0 | Lính phương bắc / chưa quen / nắng ẩm, nước độc. / Lính ốm / nằm kín các lều.
 sub: 4 | 0.4-9.2 | Khói bếp ít đi / là bên kia đói. / Em cũng từng đói / ở Ung Châu… / nên em không vui / như em tưởng.
