@@ -1,5 +1,5 @@
 # Dựng: python3 ../tools/tiktok.py nn1077-n1-cho-bien-gioi.plan.txt nn1077-n1-cho-bien-gioi.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: POV: Đi chợ mua muối / mà chợ biên giới / đóng cửa
+hook: POV: Đi ba ngày mua muối / mà chợ biên giới / đóng cửa
 end: Tối nay 19h / Ngồi yên đợi giặc? →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
@@ -10,7 +10,7 @@ clip: nn1077-n1-cho-bien-gioi-2.mp4 |
 clip: nn1077-n1-cho-bien-gioi-3.mp4 | 
 clip: nn1077-n1-cho-bien-gioi-4.mp4 |  | chuyen=fadeblack:0.4
 
-sub: 1 | 0.4-9.2 | Cả đội giao em / đi mua muối. / Đi ba ngày đường, / đến nơi… chợ đóng. / Muối còn mỗi / trên áo em.
+sub: 1 | 0.4-9.2 | Em đi ba ngày / mua muối cho cả đội. / Đến nơi, chợ đóng. / Giờ về tay không, / cả đội / sẽ muối em.
 sub: 2 | 0.8-9.2 | Từ năm 1073, / quan Tống ở biên giới / cấm dân hai bên / buôn bán, / thu cả thuyền muối / của các động.
-sub: 3 | 0.8-9.2 | Thuyền thu được / đem về luyện thủy quân. / Ai cũng hiểu: / bên kia đang chuẩn bị / một trận lớn.
-sub: 4 | 0.4-9.2 | Cơm nhạt / em vẫn nuốt. / Nhưng chợ đóng, / thuyền bị thu… / thì món sắp dọn ra / là cả một trận lớn.
+sub: 3 | 0.4-9.2 | Về trại, / cả đội hỏi: muối đâu? / Em chìa cái áo / ướt mồ hôi ba ngày. / Cai đội ngửi… / bảo: mặn thật.
+sub: 4 | 0.4-9.2 | Mất chợ thì ăn nhạt. / Nhưng bên kia thu thuyền / để luyện thủy quân… / em hiểu: / món sắp tới / không nhạt đâu.
