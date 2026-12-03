@@ -1,0 +1,20 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-tl-trailer-60-giay.plan.txt nn1077-tl-trailer-60-giay.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Ba đường / hay đường thứ tư?
+end: Như Nguyệt 1077 / 19h mỗi tối →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-tl-trailer-60-giay-1.mp4 | Biện Kinh · năm 1075 · dựng lại
+clip: nn1077-tl-trailer-60-giay-2.mp4 | Biển Khâm Châu · cuối năm 1075 | chuyen=cat
+clip: nn1077-tl-trailer-60-giay-3.mp4 | Ung Châu · năm 1076
+clip: nn1077-tl-trailer-60-giay-4.mp4 | Sông Như Nguyệt · đầu năm 1077
+clip: nn1077-tl-trailer-60-giay-5.mp4 | 
+clip: nn1077-tl-trailer-60-giay-6.mp4 | Biện Kinh · năm 1077 · dựng lại | chuyen=fadeblack:0.5
+
+sub: 1 | 0.4-7.2 | Quan trẻ chủ chiến: / Giao Chỉ nhỏ bé. / Họ chỉ có ba đường: / giữ thành, xin hàng, / hoặc chạy lên núi.
+sub: 2 | 0.8-7.2 | Nhưng họ chọn / đường thứ tư: / không chờ giặc đến cửa, / mà sang tận nhà giặc.
+sub: 3 | 0.8-7.6 | Khâm Châu, Liêm Châu / thất thủ. / Ung Châu / bị vây bốn mươi hai ngày… / rồi cũng mất.
+sub: 4 | 0.8-6.4 | Nam quốc sơn hà / Nam đế cư. / Tiệt nhiên định phận / tại thiên thư.
+sub: 5 | 0.4-9.2 | Đi đánh Tống / em mang ba thứ: / cái khiên, nồi hồ / và cái bụng đói. / Về nhà… / còn mỗi cái bụng đói.
+sub: 6 | 0.4-8.4 | Lão thần: / Ba đường / ta tính cho họ, / họ không đi đường nào. / Giờ thì ta… / chỉ còn một đường: / giảng hòa.
