@@ -265,3 +265,8 @@ Bảng kiểm đầy đủ theo nội quy TikTok, YouTube và luật Việt Nam:
 5. **Anh tạo clip trên Muse** (chú ý nối cảnh, nghe lại giọng, xem lại cờ, chữ, trang phục), rồi gửi Drive.
 6. **Dựng ra 2 bản**, kiểm thời lượng, chữ, âm lượng, rồi gửi anh.
 7. **Đăng** theo mục 8. Sau 1–2 ngày, đọc bình luận và số liệu, đưa bài học mới vào file này.
+
+
+### Câu trending (03/12/2026)
+- Kho câu: `content/cau-trending-anh-tu.md`. Chỉ Anh Tư nói, tối đa 1 câu trend mỗi clip, 2–3 câu mỗi tập (thay quy tắc cũ "tối đa 1 từ hiện đại mỗi tập").
+- Đổi sang giọng Bắc, xưng "em"; câu trend phải mọc từ cảnh và vẫn tự trêu mình. Dùng xong thì ghi vào mục "Đã dùng" để không lặp.
