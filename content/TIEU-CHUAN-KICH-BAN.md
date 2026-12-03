@@ -30,6 +30,8 @@ Gốc từ video Bạch Đằng 938 "Cắm cọc cả buổi sáng" (1,7 triệu
    - Màn hình kết: "Follow để xem [tập hoặc mốc tiếp theo] →". Bản YouTube tự đổi "Follow" thành "Đăng ký".
    - Bình luận ghim nhắc tập trước, để người xem đi tìm cả loạt.
 
+- **Ảnh mẫu Anh Tư bị chèn vào video (anh báo 03/12/2026):** khi đính kèm `anh_tu_ref` lúc tạo video, Muse chèn nguyên ảnh mẫu (Anh Tư đứng cầm giáo bên bờ sông) vào chỗ chuyển cảnh. Từ nay: **ảnh mẫu chỉ đính kèm khi tạo ảnh khung đầu**; tạo video chỉ đính kèm ảnh khung đầu của cảnh. Mọi clip có Anh Tư phải có cảnh mà ảnh khung đầu có sẵn Anh Tư; prompt video có câu cấm chèn ảnh tĩnh, chân dung đứng thẳng, nền bờ sông lau sậy.
+
 ### Chất hài
 
 - **Hài kiểu tỉnh bơ, có nhắc lại** (câu ở clip 1 quay lại ở clip cuối), nhắc chéo giữa các tập (ví dụ "cấm đập muỗi" xuất hiện lại ở tập khác).

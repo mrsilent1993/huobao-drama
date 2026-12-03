@@ -32,11 +32,13 @@ def main(md, name):
     open(f"{out}/00-doc-truoc.txt", "w", encoding="utf-8").write(
         f"{title} · {len(canh)} clip × 10 giây (Muse)\n\n"
         "1. Tạo ảnh khung đầu từng cảnh trước (anh-canh-*.txt), mỗi cảnh một lần, dùng chung cho các clip cùng cảnh.\n"
-        "2. Mỗi clip: dán nội dung clip-NN.txt vào Muse, đính kèm ảnh khung đầu của cảnh đó + anh_tu_ref.png (clip có Anh Tư).\n"
+        "1b. Cảnh có Anh Tư: đính kèm anh_tu_ref.jpg KHI TẠO ẢNH KHUNG ĐẦU (để Anh Tư đúng mặt, đúng áo).\n"
+        "2. Mỗi clip: dán nội dung clip-NN.txt vào Muse, CHỈ đính kèm ảnh khung đầu của cảnh đó. KHÔNG đính kèm anh_tu_ref khi tạo video "
+        "(Muse sẽ chèn nguyên ảnh mẫu vào chỗ chuyển cảnh). Anh Tư đã có sẵn trong ảnh khung đầu nên vẫn giữ đúng mặt.\n"
         "3. Clip có cọc: đính kèm thêm ảnh cọc mẫu để cọc ra đúng độ to.\n"
         f"4. Đặt tên file Muse đúng như kịch bản ({name}-1.mp4 …), bỏ vào một thư mục Drive mới rồi gửi link để kiểm tra.\n\n"
         "Cảnh của từng clip: " + " · ".join(canh) + "\n")
-    # Có cảnh Anh Tư thì bỏ sẵn ảnh mẫu vào gói để đính kèm khi tạo ảnh và video trong Muse
+    # Có cảnh Anh Tư thì bỏ sẵn ảnh mẫu vào gói để đính kèm khi tạo ảnh khung đầu (không đính kèm khi tạo video)
     if "Anh Tư" in s:
         import shutil
         shutil.copy(os.path.join(ROOT, "nhan-vat", "anh_tu_ref.jpg"), os.path.join(out, "anh_tu_ref.jpg"))

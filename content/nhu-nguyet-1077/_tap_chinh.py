@@ -118,8 +118,19 @@ SC.update({
                "of envoys in dark robes on horseback with a few guards, mist in the valleys",
                "hooves on stone, wind, birds, the bamboo flute motif"),
 })
-DEM = {"KC", "UT", "DT", "TN", "VS", "BT"}  # cảnh mặc định ánh đêm, rạng sáng (khối STYLE); còn lại khối STYLE_DAY
-TONG = {"TT", "TX", "TD", "TL", "TN", "TB", "AQ", "TQ"}
+SC.update({
+    "KT": NG.S("Khâm Châu lúc rạng sáng, Anh Tư lội vào bờ",
+               SC["KC"]["lock"].replace("SCENE KC", "SCENE KT") + " In the foreground Anh Tư wades chest-deep with his rattan shield over his head.",
+               SC["KC"]["img"] + ", in the foreground {FACE}, wading chest-deep with a rattan shield over his head", SC["KC"]["amb"]),
+    "TA": NG.S("Trại Tống trong đêm tập kích, Anh Tư",
+               "SCENE TA: night in the Song camp on the north bank during the Lý night raid: grey tents, a burning hay store far "
+               "behind, loose horses running between the tents; Anh Tư stands among the tents with his spear.",
+               "Cinematic night shot of a large army camp of grey tents, a burning hay store far behind, loose horses running "
+               "between the tents, {FACE}, standing among the tents with a spear",
+               "hooves, fire crackling, shouts far away, a low pulse"),
+})
+DEM = {"KC", "KT", "UT", "DT", "TN", "VS", "BT", "TA"}  # cảnh mặc định ánh đêm, rạng sáng (khối STYLE); còn lại khối STYLE_DAY
+TONG = {"TT", "TX", "TD", "TL", "TN", "TB", "AQ", "TQ", "TA"}
 
 
 def K(sc, who, text, shots, audio, final, fn, dem=None, slow=None, label="", chuyen=None, geo=False, combat=False):
@@ -171,7 +182,7 @@ def video_prompt(ep, c):
         tieng_viet(who, voice, loi_muse(c["text"]), a, b),
         TR.MULTI if multi else "Important direction: one continuous 10-second take, no cuts.",
         TR.SLOW if c["slow"] else "",
-        FACE + "." if tu else "",
+        FACE + "." if tu else "", NG.KHONG_ANH_MAU if tu else "",
         f"Generate a 10-second {'multi-shot' if multi else 'single-shot'} historical war film clip, photorealistic "
         "live-action, vertical 9:16, in the style of an epic historical film trailer.",
         f"Story: {c['fn']}" + (f" {CROWD_NOTE}" if c["sc"] in ("TT", "TX", "TD") else ""),
@@ -841,7 +852,7 @@ SUA_HAI = {
     ("c1", 11): dict(text="Bên kia tính cho mình / ba đường. / Mình đi đường thứ tư: / đường biển. / Bụng em thì / tự mở đường thứ năm.",
                      shots="Medium, 50mm: Anh Tư at his oar, looking out at the coast, speaks to the camera with a proud face, then his cheeks puff, he clamps a hand over his mouth and lurches toward the side of the boat; only Anh Tư speaks.",
                      final="Anh Tư leaning over the side of the boat, seen from behind"),
-    ("c2", 2): dict(text="Lệnh: lội vào bờ / thật nhẹ nhàng. / Nước đến ngực, / khiên trên đầu, / em nhẹ nhàng… / như con trâu tắm.",
+    ("c2", 2): dict(sc="KT", dem=True, text="Lệnh: lội vào bờ / thật nhẹ nhàng. / Nước đến ngực, / khiên trên đầu, / em nhẹ nhàng… / như con trâu tắm.",
                     shots="Medium, 50mm, handheld at water level, grey dawn: the other soldiers glide silently through the chest-deep water; Anh Tư splashes loudly with his shield over his head, freezes as the men around him glare, then speaks to the camera in a whisper; only Anh Tư speaks.",
                     final="Anh Tư frozen in the water, shield over his head"),
     ("c2", 11): dict(text="Hai thành đầu / dễ như ăn kẹo. / Thành thứ ba / cai đội bảo: / mang theo cuốc. / Kẹo gì mà phải cuốc?",
@@ -880,7 +891,7 @@ SUA_HAI = {
     ("c9", 5): dict(text="Lệnh: / tuyệt đối im lặng. / Cả thuyền im phăng phắc… / trừ tim em. / Tim em đập / như đánh trống trận.",
                     shots="Close, 85mm, night: in the small boat Anh Tư presses both hands on his chest as if to muffle it and whispers to the camera; dark water, cloth-wrapped oars dipping; only Anh Tư speaks.",
                     final="Anh Tư pressing both hands on his chest"),
-    ("c9", 8): dict(text="Ngựa sổng qua mặt em. / Em túm một con, / định dắt về cày. / Cai đội lườm. / Em buông… / buông cả giấc mơ.",
+    ("c9", 8): dict(sc="TA", dem=True, text="Ngựa sổng qua mặt em. / Em túm một con, / định dắt về cày. / Cai đội lườm. / Em buông… / buông cả giấc mơ.",
                     shots="Medium, 50mm, handheld, night: a loose horse gallops past; Anh Tư grabs its halter and pats it, already dreaming, then sees the squad leader's glare off-screen, lets go at once, watches the horse run off and speaks to the camera with a sigh; only Anh Tư speaks.",
                     final="Anh Tư watching the horse run off"),
     ("c10", 2): dict(text="Đang thắng mà xin hòa? / Ở làng em / thắng ván cờ / là bắt người thua / khao rượu, / rửa bát ba ngày.",
@@ -977,7 +988,7 @@ def build(key):
         prompt = video_prompt(ep, c)
         md += [f"## Clip {i} · cảnh {c['sc']} · {SC[c['sc']]['name']}",
                f"File Muse đặt tên: `{f}` · Ảnh khung đầu: `{base}-canh-{c['sc']}.png`"
-               + (" + `anh_tu_ref.png`" if "Anh Tư" in prompt.split("Final frame")[0] and FACE in prompt else ""), "",
+               + (" (tạo video: **không** đính kèm ảnh mẫu Anh Tư)" if FACE in prompt else ""), "",
                f"**Chỉ {SP[c['who']][3]} nói ({a:.1f}–{b:.1f}s):** \"{loi_muse(c['text'])}\" · "
                f"{'quay chậm' if c['slow'] else 'tốc độ thường'} · {'đêm, ánh đuốc' if c['dem'] else 'ngày, nắng vàng'}", "",
                "**Video (Muse)**", "```", prompt, "```", ""]

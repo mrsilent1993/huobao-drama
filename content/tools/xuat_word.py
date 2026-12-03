@@ -98,7 +98,7 @@ def header_block(doc):
         p.add_run().add_picture(_jpg(ANH_TU_MAT), height=Cm(5))
     cap = doc.add_paragraph()
     cap.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    add_inline(cap, "**Anh Tư** · ảnh mẫu `anh_tu_ref.png`: đính kèm ảnh này ở **mọi clip** có Anh Tư (ảnh khung đầu và video). "
+    add_inline(cap, "**Anh Tư** · ảnh mẫu `anh_tu_ref.png`: đính kèm ảnh này **chỉ khi tạo ảnh khung đầu** của cảnh có Anh Tư. **Khi tạo video: không đính kèm ảnh mẫu**, chỉ đính kèm ảnh khung đầu (nếu đính kèm, Muse chèn nguyên ảnh mẫu vào chỗ chuyển cảnh). "
                "File ảnh gốc: `content/nhan-vat/anh_tu_ref.png`.", size=9)
 
 
@@ -153,7 +153,7 @@ def convert(md_path):
             level = len(m.group(1))
             doc.add_heading(re.sub(r"[`*]", "", m.group(2)), level=level)
             if level == 2 and m.group(2).startswith("Clip ") and _co_anh_tu(lines, i):
-                anh_tu_nho(doc, "**Clip có Anh Tư:** đính kèm ảnh này (`anh_tu_ref`) khi tạo ảnh khung đầu và khi tạo video.")
+                anh_tu_nho(doc, "**Clip có Anh Tư:** tạo video chỉ đính kèm ảnh khung đầu của cảnh; **không** đính kèm ảnh mẫu này (Muse sẽ chèn nó vào chỗ chuyển cảnh).")
             if level == 1 and first_h1:
                 header_block(doc)
                 first_h1 = False

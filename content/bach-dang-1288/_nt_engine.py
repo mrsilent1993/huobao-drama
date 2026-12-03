@@ -44,7 +44,7 @@ def video_prompt(ep, c):
         (COMBAT if c.get("combat") else ""),
         (GIA_TUONG if c.get("nhan") else ""),
         (f"THE ONE SPECTACLE of this clip, cause and effect in order: {c['spec']}." if c.get("spec") else ""),
-        " ".join(ep.get("ent", {})[k] for k in c.get("ent", [])), sc["lock"], face, ep.get("base_t", BASE_T).format(era=ep["era"]),
+        " ".join(ep.get("ent", {})[k] for k in c.get("ent", [])), sc["lock"], face, (ep.get("khong_anh_mau", "") if face else ""), ep.get("base_t", BASE_T).format(era=ep["era"]),
         AUDIO.format(amb=sc["amb"]), TECH if c.get("spec") else "",
         (f"Final frame: {c['end']}, stable and clean." if c.get("end") else ""), SO_RULE] if x)
 
@@ -128,6 +128,10 @@ Cả nhà ơi, {ep.get('gio', '12h trưa')} nay có {loai} {L}: {d['tieu_de'].lo
 Đăng dạng **Reel**, cùng một bản với TikTok và YouTube. Bật "Thông tin về AI"."""
 
 
+def face_in(c, scenes):
+    return c["who"] == "tu" or "Anh Tư" in c["cam"] or "{FACE}" in scenes[c["scene"]]["img"]
+
+
 def build(ep):
     base, clips, scenes = ep["base"], ep["clips"], ep["scenes"]
     out_dir = ep.get("dir", HERE)
@@ -161,7 +165,8 @@ def build(ep):
         a, b, text = c["line"]
         md += [f"## Clip {i} · cảnh {c['scene']} · {scenes[c['scene']]['name']}",
                f"File Muse đặt tên: `{f}` · Ảnh khung đầu: `{base}-canh-{c['scene']}.png`"
-               + (" + `anh_tu_ref.png`" if c["who"] == "tu" or "{FACE}" in scenes[c["scene"]]["img"] else ""), "",
+               + ("" if ep.get("khong_anh_mau") else (" + `anh_tu_ref.png`" if c["who"] == "tu" or "{FACE}" in scenes[c["scene"]]["img"] else ""))
+               + (" (tạo video: **không** đính kèm ảnh mẫu Anh Tư)" if ep.get("khong_anh_mau") and face_in(c, scenes) else ""), "",
                f"**Chỉ {NAME[c['who']]} nói ({a:.1f}–{b:.1f}s):** \"{spoken(text)}\""
                + (f" · *Muse đọc:* \"{noi(text)}\"" if noi(text) != spoken(text) else ""), "",
                "**Video (Muse)**", "```", video_prompt(ep, c), "```", ""]

@@ -33,6 +33,8 @@ BASE_LY = ("Epic cinematic historical film, live-action, photorealistic, sweepin
            "boards show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no "
            "dead bodies, nobody killed on screen, no children.")
 # 03/12: bỏ nhân vật Mít; Anh Tư không có đồng đội đi kèm, nói thẳng với người xem.
+# 03/12: Muse chèn ảnh mẫu Anh Tư vào chỗ chuyển cảnh → chỉ dùng ảnh mẫu lúc tạo ảnh khung đầu, và cấm trong prompt.
+KHONG_ANH_MAU = ("Frame rule: the video starts exactly on the attached first-frame image of this scene and stays inside this scene for all 10 seconds. Never insert a still photo or a posed portrait: never show Anh Tư standing still full-body facing the camera holding a spear, never cut or fade to a riverbank with reeds and a grey sky; at every cut the next shot continues in the same scene, same light, same action.")
 CAI = "the squad leader, a gruff Lý soldier in his 40s in a dark tunic with a short sabre and a rattan shield"
 LTK = ("General Lý Thường Kiệt, a broad-shouldered man near sixty in a dark robe over armor, seen ONLY from behind, "
        "his face never visible")
@@ -172,7 +174,7 @@ def dang(tieu_de, mo_ta, hoi, ghim, tra_loi, the, nguon="Đại Việt sử ký 
 
 COMMON = dict(loat="Như Nguyệt 1077", loat_tag="#nhunguyet1077", loat_fb="#NhuNguyet1077", tag="#lythuongkiet",
               tag_fb="#LyThuongKiet", base_t=BASE_LY, dir=HERE,
-              the_duoi="như nguyệt 1077, sông như nguyệt", so_tieu_de=True, khong_mit=True)
+              the_duoi="như nguyệt 1077, sông như nguyệt", so_tieu_de=True, khong_mit=True, khong_anh_mau=KHONG_ANH_MAU)
 
 
 def ep(key, so, slug, title, era, hook, end, clips, mach, lich_su, d, nho=False):
