@@ -35,6 +35,19 @@ BASE_LY = ("Epic cinematic historical film, live-action, photorealistic, sweepin
 # 03/12: bỏ nhân vật Mít; Anh Tư không có đồng đội đi kèm, nói thẳng với người xem.
 # 03/12: Muse chèn ảnh mẫu Anh Tư vào chỗ chuyển cảnh → chỉ dùng ảnh mẫu lúc tạo ảnh khung đầu, và cấm trong prompt.
 KHONG_ANH_MAU = ("Frame rule: the video starts exactly on the attached first-frame image of this scene and stays inside this scene for all 10 seconds. Never insert a still photo or a posed portrait: never show Anh Tư standing still full-body facing the camera holding a spear, never cut or fade to a riverbank with reeds and a grey sky; at every cut the next shot continues in the same scene, same light, same action.")
+# 03/12 tối (mẹo từ muse-video-prompt-skill): luật cấm tách thành đoạn riêng đặt ĐẦU prompt video (Muse hay bỏ qua
+# lệnh nằm lẫn trong đoạn dài); prompt ảnh khung đầu khai báo ảnh mẫu chỉ dùng để lấy mặt và trang phục.
+_CAM = ("HARD RULES, highest priority, never break any of them:\n"
+        "- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; "
+        "at every cut the next shot continues in the same place, same light, same action.\n"
+        "- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.\n")
+CAM_DAU_TU = (_CAM + "- Never show Anh Tư standing still full-body facing the camera holding a spear; never show a riverbank "
+              "with reeds and a grey sky unless this scene is one.\n- No flags or banners, no on-screen text, no blood.")
+CAM_DAU = _CAM + "- No flags or banners, no on-screen text, no blood."
+KHONG_ANH_MAU = CAM_DAU_TU
+REF_SCOPE = (" Reference photo rule: use the attached photo of Anh Tư ONLY for his face, hair, headband and clothes. Do NOT "
+             "copy its background (no riverbank, no reeds, no grey sky), do NOT copy its pose (he is not standing still "
+             "holding a spear), do NOT copy its framing or light: place him inside THIS scene, doing what this prompt describes.")
 CAI = "the squad leader, a gruff Lý soldier in his 40s in a dark tunic with a short sabre and a rattan shield"
 LTK = ("General Lý Thường Kiệt, a broad-shouldered man near sixty in a dark robe over armor, seen ONLY from behind, "
        "his face never visible")
@@ -174,7 +187,8 @@ def dang(tieu_de, mo_ta, hoi, ghim, tra_loi, the, nguon="Đại Việt sử ký 
 
 COMMON = dict(loat="Như Nguyệt 1077", loat_tag="#nhunguyet1077", loat_fb="#NhuNguyet1077", tag="#lythuongkiet",
               tag_fb="#LyThuongKiet", base_t=BASE_LY, dir=HERE,
-              the_duoi="như nguyệt 1077, sông như nguyệt", so_tieu_de=True, khong_mit=True, khong_anh_mau=KHONG_ANH_MAU)
+              the_duoi="như nguyệt 1077, sông như nguyệt", so_tieu_de=True, khong_mit=True, khong_anh_mau=KHONG_ANH_MAU,
+              cam_dau=CAM_DAU, ref_scope=REF_SCOPE)
 
 
 def ep(key, so, slug, title, era, hook, end, clips, mach, lich_su, d, nho=False):

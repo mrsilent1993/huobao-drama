@@ -38,13 +38,14 @@ def video_prompt(ep, c):
     a, b, text = c["line"]
     sc = ep["scenes"][c["scene"]]
     face = FACE + "." if c["who"] == "tu" or "Anh Tư" in c["cam"] or "Anh Tư" in sc["lock"] else ""
-    return " ".join(x for x in [
+    dau = (ep["khong_anh_mau"] if face else ep["cam_dau"]) + "\n\n" if ep.get("cam_dau") else ""
+    return dau + " ".join(x for x in [
         tieng_viet(WHO[c["who"]], VOICE[c["who"]], loi_muse(text), a, b),
         "One continuous 10-second shot, no cut.", f"Camera: {c['cam']}.",
         (COMBAT if c.get("combat") else ""),
         (GIA_TUONG if c.get("nhan") else ""),
         (f"THE ONE SPECTACLE of this clip, cause and effect in order: {c['spec']}." if c.get("spec") else ""),
-        " ".join(ep.get("ent", {})[k] for k in c.get("ent", [])), sc["lock"], face, (ep.get("khong_anh_mau", "") if face else ""), ep.get("base_t", BASE_T).format(era=ep["era"]),
+        " ".join(ep.get("ent", {})[k] for k in c.get("ent", [])), sc["lock"], face, (ep.get("khong_anh_mau", "") if face and not ep.get("cam_dau") else ""), ep.get("base_t", BASE_T).format(era=ep["era"]),
         AUDIO.format(amb=sc["amb"]), TECH if c.get("spec") else "",
         (f"Final frame: {c['end']}, stable and clean." if c.get("end") else ""), SO_RULE] if x)
 
@@ -159,7 +160,7 @@ def build(ep):
     for k, sc in scenes.items():
         idx = ", ".join(str(i) for i, c in enumerate(clips, 1) if c["scene"] == k)
         md += [f"**Cảnh {k} · {sc['name']}** (clip {idx}): lưu thành `{base}-canh-{k}.png`", "```",
-               sc["img"].format(FACE=FACE), "```", ""]
+               sc["img"].format(FACE=FACE) + (ep.get("ref_scope", "") if "{FACE}" in sc["img"] else ""), "```", ""]
     for i, c in enumerate(clips, 1):
         f = f"{base}-{i}.mp4"
         a, b, text = c["line"]

@@ -182,11 +182,11 @@ def video_prompt(ep, c):
     multi = len(c["shots"]) > 1
     timeline = " ".join(f"Shot {i}, {s:.1f}-{e:.1f}s: {d}" for i, (s, e, d) in enumerate(c["shots"], 1))
     tu = c["who"] == "tu" or "Anh Tư" in timeline or "Anh Tư" in sc["lock"]
-    return " ".join(x for x in [
+    return (NG.CAM_DAU_TU if tu else NG.CAM_DAU) + "\n\n" + " ".join(x for x in [
         tieng_viet(who, voice, loi_muse(c["text"]), a, b),
         TR.MULTI if multi else "Important direction: one continuous 10-second take, no cuts.",
         TR.SLOW if c["slow"] else "",
-        FACE + "." if tu else "", NG.KHONG_ANH_MAU if tu else "",
+        FACE + "." if tu else "",
         f"Generate a 10-second {'multi-shot' if multi else 'single-shot'} historical war film clip, photorealistic "
         "live-action, vertical 9:16, in the style of an epic historical film trailer.",
         f"Story: {c['fn']}" + (f" {CROWD_NOTE}" if c["sc"] in ("TT", "TX", "TD") else ""),
@@ -992,7 +992,7 @@ def build(key):
     for k in scenes:
         idx = ", ".join(str(i) for i, c in enumerate(clips, 1) if c["sc"] == k)
         md += [f"**Cảnh {k} · {SC[k]['name']}** (clip {idx}): lưu thành `{base}-canh-{k}.png`", "```",
-               SC[k]["img"].format(FACE=FACE), "```", ""]
+               SC[k]["img"].format(FACE=FACE) + (NG.REF_SCOPE if "{FACE}" in SC[k]["img"] else ""), "```", ""]
     for i, c in enumerate(clips, 1):
         f = f"{base}-{i}.mp4"
         a, b = c["line"]

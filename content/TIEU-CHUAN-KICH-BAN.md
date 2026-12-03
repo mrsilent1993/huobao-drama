@@ -289,3 +289,8 @@ Tài liệu: `content/HOOK-VIRAL.md`.
 - Cảnh quan trong triều bàn bạc (cả triều Tống lẫn triều Lý) phải có vua ngồi trên ngai vàng ở cuối điện: chỉ thấy rất xa và mờ (ngoài vùng nét), áo vàng, không rõ mặt, không nói. Không còn "ngai trống".
 - Triều Lý năm 1075–1077: vua Lý Nhân Tông còn nhỏ (khoảng 10 tuổi), nên dựng là cậu bé ngồi ngai, xa và mờ; đây là ngoại lệ duy nhất của luật "không có trẻ em".
 - Áp từ nay về sau: khối luật chung (BASE_LY, GUARD_COURT), bối cảnh triều Tống (COURT) và điện triều Lý (CD) đã sửa; tập nào dựng lại sẽ tự có.
+
+### Prompt Muse: luật cấm đặt đầu, khai báo phạm vi ảnh mẫu (03/12/2026, mẹo từ muse-video-prompt-skill)
+- Mỗi prompt video mở bằng đoạn riêng "HARD RULES" (gạch đầu dòng): video bắt đầu đúng ảnh khung đầu và ở yên trong cảnh; không chèn ảnh tĩnh, chân dung, khung đứng hình; (có Anh Tư) không cảnh Anh Tư đứng thẳng cầm giáo, không bờ sông lau sậy trời xám; không cờ, chữ, máu. Lệnh cấm lẫn trong đoạn dài hay bị Muse bỏ qua.
+- Prompt ảnh khung đầu có Anh Tư kết bằng "Reference photo rule": ảnh mẫu chỉ để lấy mặt, tóc, khăn, quần áo; không lấy nền, tư thế, bố cục, ánh sáng.
+- Code: `CAM_DAU_TU`, `CAM_DAU`, `REF_SCOPE` trong `nhu-nguyet-1077/_nguon.py`; dùng ở `_tap_chinh.py` và `bach-dang-1288/_nt_engine.py` (bật bằng khóa `cam_dau`, `ref_scope`, loạt cũ không đổi).
