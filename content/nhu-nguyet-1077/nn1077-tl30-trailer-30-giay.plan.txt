@@ -1,0 +1,22 @@
+# Dựng: python3 ../tools/tiktok.py --chi tiktok nn1077-tl30-trailer-30-giay.plan.txt nn1077-tl30-trailer-30-giay.mp4  (ra nn1077-tl30-trailer-30-giay-tiktok.mp4, bản ngắn dùng chung TikTok, YouTube, Facebook)
+hook: Ba đường / hay đường thứ tư?
+end: Như Nguyệt 1077 / 19h mỗi tối →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: cat
+
+clip: nn1077-tl30-trailer-30-giay-1.mp4 | Biện Kinh · 1075 | tiktok=0-4.2
+clip: nn1077-tl30-trailer-30-giay-2.mp4 | Khâm Châu · 1075 | chuyen=cat | tiktok=0-4
+clip: nn1077-tl30-trailer-30-giay-3.mp4 |  | tiktok=0-4
+clip: nn1077-tl30-trailer-30-giay-4.mp4 | Ung Châu · 1076 | tiktok=0-4.5
+clip: nn1077-tl30-trailer-30-giay-5.mp4 | Sông Như Nguyệt · 1077 | tiktok=0-4.5
+clip: nn1077-tl30-trailer-30-giay-6.mp4 | Đêm vượt sông | tiktok=0-4.6
+clip: nn1077-tl30-trailer-30-giay-7.mp4 | Biện Kinh · 1077 | chuyen=fadeblack:0.5 | tiktok=0-6
+
+sub: 1 | 0.4-3.6 | Quan trẻ chủ chiến: / Giao Chỉ nhỏ bé. / Chỉ có ba đường.
+sub: 2 | 0.8-2.8 | Họ chọn / đường thứ tư.
+sub: 3 | 0.4-2.8 | Lên bờ! / Không ai được la!
+sub: 4 | 0.8-4.0 | Ung Châu: / bốn mươi hai ngày… / thất thủ.
+sub: 5 | 0.8-3.6 | Nam quốc sơn hà / Nam đế cư.
+sub: 6 | 0.4-4.4 | Tim em đập to quá… / bên kia chắc nghe thấy.
+sub: 7 | 0.4-4.4 | Lão thần: / Họ không đi đường nào… / Ta chỉ còn một đường.

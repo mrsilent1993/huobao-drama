@@ -1002,13 +1002,16 @@ def build(key):
     for i in range(1, n):
         if clips[i]["chuyen"] is None and (clips[i]["sc"] in TONG) != (clips[i - 1]["sc"] in TONG):
             clips[i]["chuyen"] = "cat"
-    total = n * 10 - sum(joins(c) for c in clips[1:])
+    # 03/12: trailer dồn dập dùng "giu"=(a, b): chỉ lấy một đoạn ngắn của mỗi clip 10 giây (tiktok.py: tiktok=a-b)
+    cat_ngan = any(c.get("giu") for c in clips)
+    total = sum((c["giu"][1] - c["giu"][0]) if c.get("giu") else 10 for c in clips) - sum(joins(c) for c in clips[1:])
     d = dict(old["dang"], mo_ta=e["mo_ta"], fb=e["mo_ta"], **({"ghim": e["ghim"]} if e.get("ghim") else {}))
     ep = dict(old, hook=e["hook"], end=e["end"], era=e["era"], dang=d, dat_xem=old.get("dat_xem_db") or f"tập chính, đăng 19h · {n} clip")
     ten_tap = f"{old['loai']} {old['so']}".strip()
-    plan = [f"# Dựng: python3 ../tools/tiktok.py {base}.plan.txt {base}.mp4  (một bản dùng chung TikTok, YouTube, Facebook)",
+    plan = [(f"# Dựng: python3 ../tools/tiktok.py --chi tiktok {base}.plan.txt {base}.mp4  (ra {base}-tiktok.mp4, bản ngắn dùng chung TikTok, YouTube, Facebook)"
+             if cat_ngan else f"# Dựng: python3 ../tools/tiktok.py {base}.plan.txt {base}.mp4  (một bản dùng chung TikTok, YouTube, Facebook)"),
             f"hook: {e['hook']}", f"end: {e['end']}", "nhan: AI tái hiện · lời thoại hư cấu", "end_giay: 1.6",
-            "chuyen: fade 0.3", ""]
+            f"chuyen: {e.get('chuyen_chung', 'fade 0.3')}", ""]
     subs = []
     speakers = list(dict.fromkeys(SP[c["who"]][3] for c in clips))
     scenes = list(dict.fromkeys(c["sc"] for c in clips))
@@ -1019,7 +1022,7 @@ def build(key):
           + ". Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc trầm; người triều Tống nói tiếng Việt hơi lơ lớ. "
           "Anh Tư đi một mình, nói thẳng với người xem. Nhân vật triều Tống đều không tên, hư cấu.", "",
           "**Phong cách:** cảnh triều Tống (phe chủ chiến áo đỏ sẫm bên trái, phe chủ hòa áo lục bên phải, lão thần áo xám "
-          "cuối bàn, ngai trống sau rèm) xen với phía nhà Lý, chỗ nối hai phía cắt thẳng. Ban ngày: nắng vàng bụi, ống tele; "
+          "cuối bàn; vua ngồi trên ngai sau rèm, xa và mờ) xen với phía nhà Lý, chỗ nối hai phía cắt thẳng. Ban ngày: nắng vàng bụi, ống tele; "
           "ban đêm: ánh đuốc. Cảnh lớn của dẫn chuyện quay chậm khoảng 4 lần, clip có lời thoại giữ tốc độ thường.", "",
           "## Mạch tập", ""] + [f"- {x}" for x in e["mach"]] + ["", "**Lịch sử:**"] + [f"- {x}" for x in old["lich_su"] + e.get("lich_su_them", [])] + [
           "- **Hư cấu (dựng lại):** các cuộc tranh cãi ở triều Tống và mọi lời của quan Tống, lính báo tin, quan quân Tống, "
@@ -1041,9 +1044,11 @@ def build(key):
                f"File Muse đặt tên: `{f}` · Ảnh khung đầu: `{base}-canh-{c['sc']}.png`"
                + (" (tạo video: **không** đính kèm ảnh mẫu Anh Tư)" if FACE in prompt else ""), "",
                f"**Chỉ {SP[c['who']][3]} nói ({a:.1f}–{b:.1f}s):** \"{loi_muse(c['text'])}\" · "
-               f"{'quay chậm' if c['slow'] else 'tốc độ thường'} · {'đêm, ánh đuốc' if c['dem'] else 'ngày, nắng vàng'}", "",
+               f"{'quay chậm' if c['slow'] else 'tốc độ thường'} · {'đêm, ánh đuốc' if c['dem'] else 'ngày, nắng vàng'}"
+               + (f" · **trailer chỉ dùng đoạn {c['giu'][0]:g}–{c['giu'][1]:g}s**" if c.get("giu") else ""), "",
                "**Video (Muse)**", "```", prompt, "```", ""]
-        plan.append(f"clip: {f} | {c['label']}" + (f" | chuyen={c['chuyen']}" if c["chuyen"] else ""))
+        plan.append(f"clip: {f} | {c['label']}" + (f" | chuyen={c['chuyen']}" if c["chuyen"] else "")
+                    + (f" | tiktok={c['giu'][0]:g}-{c['giu'][1]:g}" if c.get("giu") else ""))
         subs.append(f"sub: {i} | {a}-{b} | {subtitle(c)}")
     plan += [""] + subs
     md += [dang_bai(ep), "", "## Chữ trên video (mình chèn ở hậu kỳ)", "", "```", "\n".join(plan).strip(), "```", ""]
