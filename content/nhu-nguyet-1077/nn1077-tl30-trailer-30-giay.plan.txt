@@ -1,22 +1,22 @@
 # Dựng: python3 ../tools/tiktok.py --chi tiktok nn1077-tl30-trailer-30-giay.plan.txt nn1077-tl30-trailer-30-giay.mp4  (ra nn1077-tl30-trailer-30-giay-tiktok.mp4, bản ngắn dùng chung TikTok, YouTube, Facebook)
-hook: Ba đường / hay đường thứ tư?
+hook: Như Nguyệt 1077
 end: Như Nguyệt 1077 / 19h mỗi tối →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: cat
 
-clip: nn1077-tl30-trailer-30-giay-1.mp4 | Biện Kinh · 1075 | tiktok=0-4.2
-clip: nn1077-tl30-trailer-30-giay-2.mp4 | Khâm Châu · 1075 | chuyen=cat | tiktok=0-4
-clip: nn1077-tl30-trailer-30-giay-3.mp4 |  | tiktok=0-4
-clip: nn1077-tl30-trailer-30-giay-4.mp4 | Ung Châu · 1076 | tiktok=0-4.5
-clip: nn1077-tl30-trailer-30-giay-5.mp4 | Sông Như Nguyệt · 1077 | tiktok=0-4.5
-clip: nn1077-tl30-trailer-30-giay-6.mp4 | Đêm vượt sông | tiktok=0-4.6
-clip: nn1077-tl30-trailer-30-giay-7.mp4 | Biện Kinh · 1077 | chuyen=fadeblack:0.5 | tiktok=0-6
+clip: nn1077-tl30-trailer-30-giay-1.mp4 | Lời Lý Thường Kiệt · dựng lại | tiktok=0-4.2
+clip: nn1077-tl30-trailer-30-giay-2.mp4 |  | chuyen=cat | tiktok=0-5
+clip: nn1077-tl30-trailer-30-giay-3.mp4 |  | tiktok=0-3.8
+clip: nn1077-tl30-trailer-30-giay-4.mp4 |  | tiktok=0-4.5
+clip: nn1077-tl30-trailer-30-giay-5.mp4 |  | tiktok=0-4.5
+clip: nn1077-tl30-trailer-30-giay-6.mp4 |  | tiktok=0-4.6
+clip: nn1077-tl30-trailer-30-giay-7.mp4 |  | chuyen=fadeblack:0.5 | tiktok=0-6
 
-sub: 1 | 0.4-3.6 | Quan trẻ chủ chiến: / Giao Chỉ nhỏ bé. / Chỉ có ba đường.
-sub: 2 | 0.8-2.8 | Họ chọn / đường thứ tư.
-sub: 3 | 0.4-2.8 | Lên bờ! / Không ai được la!
-sub: 4 | 0.8-4.0 | Ung Châu: / bốn mươi hai ngày… / thất thủ.
-sub: 5 | 0.8-3.6 | Nam quốc sơn hà / Nam đế cư.
-sub: 6 | 0.4-4.4 | Tim em đập to quá… / bên kia chắc nghe thấy.
-sub: 7 | 0.4-4.4 | Lão thần: / Họ không đi đường nào… / Ta chỉ còn một đường.
+sub: 1 | 0.4-3.2 | Họ bảo ta / chỉ có ba đường.
+sub: 2 | 0.4-4.4 | Ngồi yên đợi giặc… / sao bằng / đem quân ra trước
+sub: 3 | 0.4-2.4 | chặn mũi nhọn / của giặc.
+sub: 4 | 0.4-3.6 | Thành họ cao… / ta đắp đất cao hơn.
+sub: 5 | 0.4-3.6 | Giặc muốn qua sông… / phải qua chúng ta.
+sub: 6 | 0.8-3.6 | Nam quốc sơn hà / Nam đế cư.
+sub: 7 | 0.4-2.0 | Đất này… / có chủ.
