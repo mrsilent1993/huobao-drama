@@ -123,6 +123,24 @@ SC.update({
     "KT": NG.S("Khâm Châu lúc rạng sáng, Anh Tư lội vào bờ",
                SC["KC"]["lock"].replace("SCENE KC", "SCENE KT") + " In the foreground Anh Tư wades chest-deep with his rattan shield over his head.",
                SC["KC"]["img"] + ", in the foreground {FACE}, wading chest-deep with a rattan shield over his head", SC["KC"]["amb"]),
+    "UA": NG.S("Rạng sáng ngày thứ 42, tổng công thành Ung Châu",
+               "SCENE UA (keep IDENTICAL in every clip of this scene): grey-gold dawn at the tall grey brick walls of Ung Châu; "
+               "the long Lý earth ramp now reaches the crenellations; rows of big war drums on the ground before the ramp; a "
+               "dense wall of Lý round rattan shields with spears stands at the foot of the ramp; on the parapet Song defenders "
+               "in red-brown padded coats and dark iron lamellar hold spears behind the merlons; smoke and dust in the low sun.",
+               "Epic cinematic dawn shot of tall grey brick city walls, a long earth ramp reaching up to the crenellations, rows "
+               "of big war drums on the ground, a dense wall of round rattan shields with spears at the foot of the ramp, "
+               "defenders in padded coats on the parapet, smoke and dust in the low golden sun",
+               "huge war drums, a rising roar, wind, a low male choir"),
+    "CN": NG.S("Ải Côn Lôn, viện binh Tống bị chặn",
+               "SCENE CN (keep IDENTICAL in every clip of this scene): a narrow mountain pass between steep green limestone "
+               "ridges in morning haze (Côn Lôn pass); a long Song relief column in red-brown padded coats with spears and a "
+               "few horsemen winds up the road; on both ridges above, lines of Lý soldiers with round rattan shields and "
+               "crossbows stand up out of the brush; the Lý commander is never shown; no one is hurt.",
+               "Epic aerial cinematic shot of a narrow mountain pass between steep green limestone ridges in morning haze, a long "
+               "column of soldiers in red-brown padded coats with spears winding up the road, lines of soldiers with round "
+               "rattan shields and crossbows standing up on both ridges above",
+               "drums echoing off the cliffs, horses neighing, wind, a low choir"),
     "TA": NG.S("Trại Tống trong đêm tập kích, Anh Tư",
                "SCENE TA: night in the Song camp on the north bank during the Lý night raid: grey tents, a burning hay store far "
                "behind, loose horses running between the tents; Anh Tư stands among the tents with his spear.",
@@ -130,7 +148,7 @@ SC.update({
                "between the tents, {FACE}, standing among the tents with a spear",
                "hooves, fire crackling, shouts far away, a low pulse"),
 })
-DEM = {"KC", "KT", "UT", "DT", "TN", "VS", "BT", "TA"}  # cảnh mặc định ánh đêm, rạng sáng (khối STYLE); còn lại khối STYLE_DAY
+DEM = {"KC", "KT", "UT", "UA", "DT", "TN", "VS", "BT", "TA"}  # cảnh mặc định ánh đêm, rạng sáng (khối STYLE); còn lại khối STYLE_DAY
 TONG = {"TT", "TX", "TD", "TL", "TN", "TB", "AQ", "TQ", "TA"}
 
 
@@ -740,13 +758,20 @@ NOI_DUNG = {
                      "Triều Tống nghe tin mất thành và bố cáo của quân Lý → quan chủ hòa: \"đánh thành của ta, rồi nói thương dân ta; đối thủ này không tầm thường\".",
                      "Liêm Châu thất thủ, hai đạo quân hẹn nhau ở Ung Châu → Anh Tư được phát cuốc: \"kẹo gì mà phải cuốc?\" (lạc hướng), tag không lời: lặng lẽ lấy nắm cơm ra ăn vì lo (callback tập 1)."]),
     "c3": dict(chon=[("c3", 1, {}), ("c3", 2, {}), ("c3", 3, {}), ("c3", 4, {}),
-                     ("c3", 6, dict(text="Bẩm! / Quân cứu viện / bị chặn ở ải Côn Lôn, / không đến được / Ung Châu!")),
+                     K("CN", "narr", "Viện binh Tống / từ Quế Châu kéo xuống. / Ở ải Côn Lôn, / quân Lý đã chờ sẵn. / Ung Châu / chỉ còn một mình.",
+                       [(0, 4, "Aerial, 24mm, slow push through the morning haze: the long Song relief column in red-brown coats winds up the narrow pass between the limestone ridges, a few horsemen at its head."),
+                        (4, 7.5, "Cut to. Low angle, 35mm, slow motion: on both ridges hundreds of Lý soldiers stand up out of the brush at once, rattan shields raised, a war drum booms and echoes off the cliffs."),
+                        (7.5, 10, "Cut to. Wide, 50mm: at the head of the column the Song horsemen rein in, horses rearing; the officer looks up at the ridges, steady and grim, and raises his hand to halt the column; nobody is hurt.")],
+                       "drums echoing off the cliffs, horses neighing, wind, a low choir",
+                       "the Song column halted under the ridges lined with shields",
+                       "Function: The relief army is blocked; the city is alone. Emotion: awe, inevitability.",
+                       label="Ải Côn Lôn", geo=True),
                      ("c3", 10, {}),
                      ("c3", 11, dict(text="Thành cao, hào sâu… / bốn mươi hai ngày / là mất. / Các ngài còn gọi họ / là nước nhỏ nữa không?")),
                      ("c3", 12, {})],
-               mach=["Anh Tư dưới chân tường: \"đắp đến khi nào? đến khi em cao bằng nó\" (gieo) → quan trẻ triều Tống: \"cứ để chúng vây cho mỏi tay\" (gieo câu của đối phương) → quân Lý chất bao đất (quay chậm) → Anh Tư: \"bên kia bảo vây cho mỏi tay; đúng thế, tối về cầm bát cơm mà tay vẫn gánh\" (callback câu đối phương + phóng đại bằng hình).",
-                     "Lính báo tin: quân cứu viện bị chặn ở ải Côn Lôn → ngày thứ 42 ụ đất cao bằng mặt thành → lão thần: \"các ngài còn gọi họ là nước nhỏ nữa không?\".",
-                     "Kết (callback clip 1 + tag): \"em cao bằng thành rồi… nhờ đứng trên đống đất tự gánh. Cai đội bảo: mai gánh xuống.\""],
+               mach=["**Bản hoành tráng (03/12):** mở bằng cảnh trên cao: thành Ung Châu bị trại Lý vây kín bốn phía, máy lao xuống chân tường, nơi Anh Tư bé tí: \"đắp đến khi nào? đến khi em cao bằng nó\" (gieo) → quan trẻ triều Tống: \"cứ để chúng vây cho mỏi tay\" (gieo câu đối phương).",
+                     "Ngày đêm hàng vạn bao đất chuyền tay, tên đá trút xuống mái khiên, không ai trúng (quay chậm) → Anh Tư: \"tối về cầm bát cơm mà tay vẫn gánh\" (callback câu đối phương) → ải Côn Lôn: quân Lý đứng dậy trên hai sườn núi, viện binh Tống dừng lại, \"Ung Châu chỉ còn một mình\".",
+                     "Rạng sáng ngày thứ 42: trống trận, tường khiên tràn lên ụ đất, quân giữ thành bị đẩy lùi rồi hạ giáo, không ai ngã → lão thần: \"các ngài còn gọi họ là nước nhỏ nữa không?\" → kết (callback clip 1 + tag): \"em cao bằng thành rồi… cai đội bảo: mai gánh xuống.\""],
                lich_su_them=["**Sử chép (A/B):** viện binh Tống từ Quế Châu bị quân Lý chặn ở ải Côn Lôn, không đến được Ung Châu (video không nêu tên, không nêu số người chết)."]),
     "c4": dict(chon=[("c4", 1, {}), ("c4", 2, {}), ("c4", 3, {}), ("c4", 4, {}), ("c4", 5, {}),
                      K("NX", "narr", "Phòng tuyến dài / chừng ba mươi cây số. / Dưới nước cắm cọc ngầm, / bến đò nào / cũng có quân giữ.",
@@ -870,8 +895,22 @@ SUA_HAI = {
                      shots="Medium, 50mm: on the mountain road Anh Tư walks in the marching column; the squad leader hands him a hoe without a word; Anh Tư stares at it and speaks to the camera, puzzled; then, silently, he takes a rice ball from his pouch and starts eating it, worried; only Anh Tư speaks.",
                      final="Anh Tư holding the hoe, eating a rice ball, worried"),
     ("c3", 1): dict(text="Thành cao gấp năm lần em. / Cai đội bảo: / không trèo, mình đắp. / Đắp đến khi nào? / Đến khi… / em cao bằng nó.",
-                    shots="Low angle, 24mm, slow tilt: Anh Tư stands at the foot of the tall grey wall with a shoulder pole, cranes his neck all the way up, then measures himself against the wall with a flat hand over his head and speaks to the camera, deadpan; only Anh Tư speaks.",
+                    shots=[(0, 3, "Aerial, 24mm, epic crane down from high above: the tall grey walls of Ung Châu ringed on all sides by the vast Lý siege camp, thousands of tents, cooking smoke and dust; the camera dives along the wall toward its foot, where one tiny soldier stands with a shoulder pole; Anh Tư's voice begins off screen."),
+                           (3, 10, "Cut to. Low angle, 24mm, slow tilt: Anh Tư stands at the foot of the tall grey wall with a shoulder pole, cranes his neck all the way up, then measures himself against the wall with a flat hand over his head and speaks to the camera, deadpan; only Anh Tư speaks.")],
                     final="Anh Tư with his hand flat over his head, the tall wall behind"),
+    ("c3", 3): dict(text="Ngày đêm, / hàng vạn bao đất / chất sát chân tường. / Trên thành, / tên đá trút xuống, / ụ đất vẫn cao lên.",
+                    shots=[(0, 4, "Aerial, 24mm, top-down, very slow: thousands of Lý soldiers in long human chains pass earth sacks hand to hand toward the wall, the ramp growing like a hill against the bricks; the light shifts from day to torchlit night and back to day."),
+                           (4, 7.5, "Cut to. Medium, 50mm, slow motion, under a roof of raised rattan shields: Song arrows and stones rain down and thud into the shields; dust shakes loose; the men keep passing sacks underneath; nobody is hit."),
+                           (7.5, 10, "Cut to. Close, 100mm macro, slow motion: a sack drops onto the ramp and bursts a golden puff of dust; pull back to reveal the ramp nearly at the crenellations.")],
+                    final="the ramp nearly at the crenellations, dust in the golden light"),
+    ("c3", 10): dict(sc="UA", combat=True, slow=True,
+                     text="Ngày thứ 42, / ụ đất cao bằng mặt thành. / Trống trận nổi lên, / quân Lý tràn lên tường. / Ung Châu / thất thủ.",
+                     shots=[(0, 3.5, "Close, 85mm, slow motion, dawn: rows of drummers strike the huge war drums at once, dust jumping off the drum skins, the low sun behind them."),
+                            (3.5, 7, "Cut to. Wide, 24mm, slow motion, tracking up the ramp: the dense wall of Lý rattan shields surges up the earth ramp toward the crenellations like a wave, bamboo ladders rising on both sides."),
+                            (7, 10, "Cut to. Crane rising over the parapet: the shield wall pushes over the top; the Song defenders are shoved back step by step behind their spears, then lower them; the sun breaks over the wall; no weapon touches a body, nobody falls.")],
+                     audio="huge war drums, a rising roar, wind, a low male choir",
+                     final="the shield wall on top of the wall, the sun breaking behind",
+                     fn="Function: Climax, the final assault. Emotion: overwhelming power, no celebration of death."),
     ("c3", 4): dict(text="Bên kia bảo: / vây cho mỏi tay. / Đúng thế. / Tối về / em cầm bát cơm… / mà tay vẫn gánh.",
                     shots="Medium, 50mm, evening by a cooking fire: Anh Tư sits with a bowl of rice, but his arms rise on their own to shoulder height as if carrying a pole, lifting the bowl with them; he stares at the bowl, then at the camera; only Anh Tư speaks.",
                     final="Anh Tư holding the rice bowl up like a shoulder pole"),
