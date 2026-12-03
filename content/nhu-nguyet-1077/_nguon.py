@@ -1045,6 +1045,52 @@ EPS["n3"]["dang"].update(mo_ta="Anh Tư bị dúi cho bó giấy với nồi h�
                          hook_alt=["Dân nghiêng đầu đọc… / em mới biết / mình dán ngược"])
 EPS["n3"]["dang"]["fb"] = EPS["n3"]["dang"]["mo_ta"]
 
+# 03/12 tối: anh bảo làm lại tập nhỏ 2, cùng kiểu tập nhỏ 3 đã duyệt: cai đội giao việc xong, Anh Tư vừa đi dọc bãi vừa nói.
+# Gieo "bơi như trâu" để tập 2 (clip "cả đội lướt như cá, em như trâu tắm") gọi lại.
+SC["HB"] = S("Bãi biển hoàng hôn, trước ngày vượt biển",
+             f"SCENE HB (keep IDENTICAL in every clip of this scene): a long calm beach at sunset on the Đại Việt coast in 1075; "
+             f"wooden war boats pulled up on the sand in a long row; further out, lines of Lý soldiers practise rowing and "
+             f"swimming in the shallows; Anh Tư, wet to the waist, walks along the waterline; {CAI} at the start.",
+             "Cinematic sunset shot of a long calm beach with a row of wooden war boats pulled up on the sand, lines of "
+             "soldiers practising rowing and swimming in the shallows, {FACE}, wet to the waist, walking along the waterline",
+             "gentle surf, oars and splashing far away, gulls, a work chant")
+WALK2 = ("walk-and-talk: the camera tracks backward in front of Anh Tư at walking pace, 35mm, smooth handheld, golden "
+         "sunset light, while he walks barefoot along the wet sand at the waterline past the row of war boats and talks "
+         "to the camera like telling a friend; ")
+N2 = [
+    ("Cai đội bảo: / mai đổ bộ, / nước ngập đến ngực. / Ai chưa biết bơi… / tối nay học. / Em đang đi học đây.", 1.5,
+     "medium shot, 50mm, the first 1.5 seconds: by the boats the squad leader points at Anh Tư, then at the sea, and gives "
+     "him a hard push toward the water without a word; Anh Tư turns toward the camera and sets off along the waterline; "
+     "then " + WALK2 + "only Anh Tư speaks, the squad leader never speaks",
+     "Anh Tư setting off along the waterline toward the sea"),
+    ("Thầy dạy em / là một ông chài. / Ông bảo: bơi như cá. / Em bơi thử… / ông bảo: / thôi, bơi như trâu.", 0.4,
+     WALK2 + "behind him in the shallows a grey-haired Đại Việt fisherman in a plain brown tunic shows the soldiers a smooth "
+     "fish-like stroke; Anh Tư glances back at him, mimes the smooth stroke with one arm, then shrugs and mimes a heavy "
+     "clumsy paddle on the last words; only Anh Tư speaks",
+     "Anh Tư miming a clumsy paddle, the fisherman behind"),
+    ("Bơi như trâu / thì chậm, / nhưng chắc. / Trâu nhà em / qua sông mấy lần / chưa chìm lần nào.", 0.4,
+     WALK2 + "he wades a few steps into the knee-deep water while walking, demonstrates the buffalo paddle with his head held "
+     "stiffly high above the water and his arms pawing slowly, then steps back onto the sand, dripping and proud; shallow "
+     "water, safe; only Anh Tư speaks",
+     "Anh Tư dripping and proud, head held high"),
+    ("Mai đổ bộ, / cả đội lướt như cá, / em bơi như trâu. / Cai đội gật gù: / được, / mai mày đi cuối.", 0.4,
+     WALK2 + "he walks back toward the boats where the squad leader stands with folded arms; the squad leader nods slowly and "
+     "points to the last boat in the row; Anh Tư's proud face drops, he looks at the camera and trudges toward the last boat; "
+     "only Anh Tư speaks, the squad leader never speaks",
+     "Anh Tư trudging toward the last boat in the row"),
+]
+for _i, (_t, _a, _cam, _end) in enumerate(N2):
+    EPS["n2"]["clips"][_i].update(scene="HB", who="tu", line=(_a, 9.2, _t), cam=_cam, end=_end, chuyen=None)
+EPS["n2"]["clips"][-1]["chuyen"] = "fadeblack:0.4"
+EPS["n2"]["clips"][0]["label"] = "Bờ biển Đại Việt · cuối năm 1075"
+EPS["n2"]["scenes"] = scenes_for(EPS["n2"]["clips"])
+EPS["n2"]["hook"] = "POV: Mai đổ bộ / mà chưa biết bơi"
+EPS["n2"]["mach"] = ["Tập nhỏ 12h ngày 2: chiều trước ngày thủy quân ra khơi, cả bãi biển tập chèo, tập bơi.",
+                     "**Mạch (bản mới, cả 4 clip Anh Tư vừa đi dọc bãi vừa nói, như tập nhỏ 3):** cai đội đẩy ra biển: \"ai chưa biết bơi, tối nay học; em đang đi học đây\" → ông chài dạy bơi như cá, \"em bơi thử… ông bảo: thôi, bơi như trâu\" (lạc hướng) → \"bơi như trâu thì chậm nhưng chắc; trâu nhà em chưa chìm lần nào\" (tự an ủi) → kết: \"cả đội lướt như cá, em bơi như trâu; cai đội gật gù: được, mai mày đi cuối\" (callback). Gieo sẵn cho tập 2: \"cả đội lướt như cá, em như trâu tắm\"."]
+EPS["n2"]["dang"].update(mo_ta="Mai đổ bộ, nước ngập đến ngực… mà Anh Tư chưa biết bơi 😅 Ông chài dạy bơi như cá, Anh Tư bơi thử xong ông bảo: thôi, bơi như trâu. Chậm nhưng chắc! Cai đội gật gù: được, mai mày đi cuối.",
+                         hook_alt=["Ông chài bảo: / thôi, bơi như trâu"])
+EPS["n2"]["dang"]["fb"] = EPS["n2"]["dang"]["mo_ta"]
+
 for _k, _e in EPS.items():
     if _k.startswith("n"):
         for _c in _e["clips"]:
