@@ -294,3 +294,9 @@ Tài liệu: `content/HOOK-VIRAL.md`.
 - Mỗi prompt video mở bằng đoạn riêng "HARD RULES" (gạch đầu dòng): video bắt đầu đúng ảnh khung đầu và ở yên trong cảnh; không chèn ảnh tĩnh, chân dung, khung đứng hình; (có Anh Tư) không cảnh Anh Tư đứng thẳng cầm giáo, không bờ sông lau sậy trời xám; không cờ, chữ, máu. Lệnh cấm lẫn trong đoạn dài hay bị Muse bỏ qua.
 - Prompt ảnh khung đầu có Anh Tư kết bằng "Reference photo rule": ảnh mẫu chỉ để lấy mặt, tóc, khăn, quần áo; không lấy nền, tư thế, bố cục, ánh sáng.
 - Code: `CAM_DAU_TU`, `CAM_DAU`, `REF_SCOPE` trong `nhu-nguyet-1077/_nguon.py`; dùng ở `_tap_chinh.py` và `bach-dang-1288/_nt_engine.py` (bật bằng khóa `cam_dau`, `ref_scope`, loạt cũ không đổi).
+
+## Quân phục đúng thời, đồng nhất mọi ảnh (03/12/2026)
+- Luật quân phục (khối LÝ ARMY / SONG ARMY) phải có ở **cả prompt video lẫn prompt ảnh khung đầu**. Ảnh khung đầu quyết định trang phục cả clip, nên mọi ảnh có lính, thuyền chèo hay Anh Tư đều kèm câu `QUAN_PHUC` (tự thêm trong `S()` của `_nguon.py`), giống hệt nhau ở mọi tập.
+- Quân Lý: áo ngắn vải nâu/chàm, quần lửng hoặc quần sẫm, chân đất, búi tóc hoặc khăn vấn, gần như không giáp (chỉ cai/quan: áo giáp vảy da sẫm), khiên mây tròn, **không mũ sắt**. Cai đội mô tả cố định như vậy, không viết "dark tunic" chung chung.
+- Quân Tống: áo bông dài đến gối màu nâu đỏ/nâu/xám, thắt đai, nón rộng vành hoặc mũ vải; chỉ vài lính nặng mặc giáp vảy sắt sẫm, mũ có che gáy.
+- Không cờ, không giáp tấm, không chữ đọc được. Không viết lời dẫn kiểu "gõ vào mũ" cho lính Lý.

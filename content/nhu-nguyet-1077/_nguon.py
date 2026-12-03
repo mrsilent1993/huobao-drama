@@ -7,6 +7,7 @@ Chạy: python3 _nguon.py            → dựng 10 tập nhỏ n1–n10
       python3 _nguon.py c3 n5       → tập chính 3 (qua _tap_chinh.py) và tập nhỏ 5
 """
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -25,7 +26,7 @@ E.VOICE.update(
 
 BASE_LY = ("Epic cinematic historical film, live-action, photorealistic, sweeping aerial and crane shots, vertical 9:16. "
            "Đại Việt, Lý dynasty, {era}. "
-           "LÝ ARMY 1075-1077: topknot or short hair, black-lacquered teeth, bare feet, short brown and indigo cotton jackets and knee-length trousers; mostly NO armor (a few officers: dark leather lamellar vest, bronze arm and shin guards); long spears, single-edged sabres, crossbows, round rattan shields. NO metal helmets, NO plate armor on Lý soldiers. "
+           "LÝ ARMY 1075-1077: topknot or short hair, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, knee-length or loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest, bronze arm and shin guards); long spears, single-edged sabres, crossbows, round rattan shields. NO metal helmets, NO plate armor on Lý soldiers. "
            "SONG ARMY 1076-1077: knee-length padded cloth coats in dull red-brown, brown and grey with a sash, wide-brimmed hats or soft cloth caps; only a few heavy infantry in dark iron lamellar with neck-guard helmets; large crossbows, long spears; wooden TRACTION trebuchets pulled by men on ropes, NO counterweight. NO plate armor, NO queue, NO Mongol fur hats, NO writing on clothes. "
            "In court scenes the king is always present but only far away and out of focus: a small blurred figure in a yellow robe on a raised golden throne at the far end of the hall, face never sharp or visible, he does not speak; "
            "General Lý Thường Kiệt and every real general are seen ONLY from behind or far away. Song soldiers are shown "
@@ -48,13 +49,26 @@ KHONG_ANH_MAU = CAM_DAU_TU
 REF_SCOPE = (" Reference photo rule: use the attached photo of Anh Tư ONLY for his face, hair, headband and clothes. Do NOT "
              "copy its background (no riverbank, no reeds, no grey sky), do NOT copy its pose (he is not standing still "
              "holding a spear), do NOT copy its framing or light: place him inside THIS scene, doing what this prompt describes.")
-CAI = "the squad leader, a gruff Lý soldier in his 40s in a dark tunic with a short sabre and a rattan shield"
+CAI = ("the squad leader, a gruff Lý soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather "
+       "lamellar vest, knee-length trousers, barefoot, with a short sabre and a rattan shield, no helmet")
 LTK = ("General Lý Thường Kiệt, a broad-shouldered man near sixty in a dark robe over armor, seen ONLY from behind, "
        "his face never visible")
 
 
+# 03/12 tối: anh hỏi đồng nhất quân phục đúng thời → luật quân phục trước chỉ có trong prompt video, ảnh khung đầu
+# (quyết định trang phục cả clip) chưa có; nay mọi ảnh có lính đều kèm câu quân phục ngắn, giống hệt nhau.
+QUAN_PHUC = (" Period costume, the same in every image of this series (1075-1077): Lý soldiers wear short brown or indigo "
+             "cotton jackets, knee-length or loose dark trousers, bare feet, topknots or cloth headbands, mostly no armor "
+             "(only officers: a dark leather lamellar vest), round rattan shields, long spears, sabres, crossbows, NO metal "
+             "helmets; Song soldiers wear knee-length padded cloth coats in dull red-brown, brown or grey with a sash, "
+             "wide-brimmed hats or soft cloth caps, only a few in dark iron lamellar with neck-guard helmets; no plate "
+             "armor, no flags or banners, no readable writing")
+_CO_LINH = re.compile(r"soldier|squad leader|\{FACE\}|column|defenders|guards|army|camp|garrison|troops|horsemen|aide|rowers|war boats", re.I)
+
+
 def S(name, lock, img, amb):
-    return dict(name=name, lock=lock, img=img + ", realistic, vertical 9:16.", amb=amb)
+    them = QUAN_PHUC if _CO_LINH.search(img) else ""
+    return dict(name=name, lock=lock, img=img + "," + them + (", " if them else " ") + "realistic, vertical 9:16.", amb=amb)
 
 
 def C(scene, who, a, b, text, cam, **kw):
@@ -68,7 +82,7 @@ SC = {
             f"barracks, weapon racks, soldiers sharpening spears in warm afternoon light; {CAI} stands by a weapon rack; "
             "Anh Tư sits alone on a log.",
             "Cinematic shot of an army camp of thatched barracks and weapon racks in warm afternoon light, soldiers "
-            "sharpening spears, a gruff squad leader in a dark tunic by a weapon rack, {FACE}, sitting on a log beside a "
+            "sharpening spears, a gruff squad leader in a dark leather lamellar vest by a weapon rack, {FACE}, sitting on a log beside a "
             "",
             f"whetstones on iron, voices, birds, {EPIC} low"),
     "CD": S("Điện triều Lý",
@@ -552,7 +566,7 @@ EPS["c10"] = ep("c10", "10", "giang-hoa", "Giảng hòa", "spring 1077 to 1079, 
       "medium shot of Anh Tư on the rampart, puzzled, whispering to Mít while watching the envoys' boat; only Anh Tư speaks",
       end="Anh Tư puzzled on the rampart"),
     C("GH", "cai", 0.4, 9.2, "Mày ngốc lắm! / Giặc thua / mà không có đường về / thì nó liều. / Mở cho nó / một con đường.",
-      "the squad leader taps Anh Tư's helmet out of frame and explains in a low gruff voice, looking at the far bank; Anh Tư is out of frame",
+      "the squad leader taps Anh Tư on the head out of frame and explains in a low gruff voice, looking at the far bank; Anh Tư is out of frame",
       end="the squad leader looking at the far bank"),
     C("TB", "narr", 0.8, 9.2, "Quách Quỳ / nhận lời ngay. / Quân Tống / được rút về nước / mà vẫn giữ được thể diện.",
       "inside the Song camp, see the spectacle below; the Song generals are seen only from far away", chuyen="fade:0.5",
@@ -995,24 +1009,29 @@ EPS["n2"]["mach"] = ["Tập nhỏ 12h ngày 2: đêm trước khi thủy quân r
                     "**Mạch đùa (funny-reels + standup):** \"cả đội biết bơi, riêng em biết chìm\" (tương phản) → \"em chìm rất thả lỏng\" (lạc hướng) → kết gọi lại câu mở: \"cả đội biết bơi, riêng em… biết bám\" (callback)."]
 EPS["n7"]["dang"]["hook_alt"] = ["Lợn nhà em / chờ trận sau nhé"]
 # 03/12 tối: ngày 3 viết lại theo funny-reels + standup-script
-EPS["n3"]["clips"][0].update(line=(0.4, 9.2, "Tư, dán cái này / dọc đường. / Dân Tống đọc / là hiểu mình sang làm gì. / Mày không đọc được… / thì dán cho thẳng."),
-                             cam="the squad leader hands a roll of papers toward Anh Tư out of frame, points at the roadside board, then gives a dry look toward Anh Tư out of frame on the last words; Anh Tư is out of frame")
+# 03/12 tối (bản 2): anh dặn Anh Tư nhận lệnh xong thì vừa đi vừa kể (walk-and-talk), cả 3 clip sau đều là Anh Tư
+WALK = ("walk-and-talk: the camera tracks backward in front of Anh Tư at walking pace, 35mm, handheld but smooth, while he "
+        "walks along the mountain road beside the marching column and talks to the camera like telling a friend; ")
+EPS["n3"]["clips"][0].update(line=(0.4, 9.2, "Tư! Cầm lấy. / Dán dọc đường, / làng nào cũng một tờ. / Mày không đọc được… / thì dán cho thẳng."),
+                             cam="medium two-shot, 50mm: the squad leader slaps a roll of papers and a glue pot into Anh Tư's arms and points down the road; Anh Tư takes them, nods quickly with his mouth closed, gets a dry look from the squad leader on the last words, then turns and sets off down the road at a brisk walk; only the squad leader speaks, Anh Tư never moves his lips",
+                             end="Anh Tư setting off down the road with the roll of papers")
 SUA_HAI_3 = {
     1: ("Em không biết chữ, / nhờ một bác bên đường / đọc hộ. / Bác đọc xong, gật gù… / rồi mời em / bát nước.", 8.8,
-        "Anh Tư, glue pot in hand, beckons a grey-bearded Song villager in a plain brown farmer's tunic and conical hat at the roadside; the old man squints at the paper, reads it moving his lips silently, nods slowly, then hands Anh Tư a bowl of water from his gourd; Anh Tư takes it, surprised, and speaks to the camera; only Anh Tư speaks",
-        "the old villager handing Anh Tư a bowl of water"),
-    2: ("Đó là / Phạt Tống lộ bố văn: / quân Lý sang / để hỏi tội / phép mới / làm khổ dân Tống.", None,
-        "slow push-in on the paper on the board, only blurred ink marks visible, the column marching past behind, a few Song villagers stopping to look at it",
-        "the paper on the board, villagers looking"),
+        WALK + "he slaps a paper onto a roadside board without stopping; behind him we see a grey-bearded Song villager in a plain brown farmer's tunic and conical hat reading it and nodding; Anh Tư walks on holding a bowl of water the old man gave him, takes a sip, and keeps talking; only Anh Tư speaks",
+        "Anh Tư walking with the bowl of water, the old villager nodding behind"),
+    2: ("Bác bảo giấy ấy nói: / quân Lý sang / hỏi tội phép mới / làm khổ dân Tống. / Bác rót thêm / bát nữa.", 8.8,
+        WALK + "he walks past a village gate, sticks another paper on a wall as he passes, a few Song villagers gather to look at it behind him; he lifts the bowl, now full again, toward the camera with a pleased look on the last words; only Anh Tư speaks",
+        "Anh Tư walking on, lifting the refilled bowl, villagers reading behind"),
     3: ("Bác ấy dặn: / dán cho thẳng nhé. / Đi thêm ba làng, / em mới biết… / mười tờ đầu / em dán ngược.", None,
-        "medium shot of Anh Tư walking with the column, glancing at a board where another soldier's paper hangs straight, then looking back down the road at his own boards, realizing; he stops, looks at the camera and starts jogging back with his glue pot; only Anh Tư speaks",
+        WALK + "he passes a board where another soldier's paper hangs straight, slows down, looks back over his shoulder down the long road at his own boards, realizes, stops dead and looks at the camera; then he turns and starts jogging back the way he came with his glue pot; only Anh Tư speaks",
         "Anh Tư jogging back down the road with the glue pot"),
 }
 for _i, (_t, _b, _cam, _end) in SUA_HAI_3.items():
     _c = EPS["n3"]["clips"][_i]
-    _c.update(line=(_c["line"][0], _b or _c["line"][1], _t), cam=_cam, end=_end)
+    _c.update(who="tu", line=(0.4, _b or _c["line"][1], _t), cam=_cam, end=_end)
+EPS["n3"]["clips"][2]["label"] = "Phạt Tống lộ bố văn"
 EPS["n3"]["mach"] = ["Tập nhỏ đăng 12h ngày 3, trước tập chính \"42 ngày vây Ung Châu\".",
-                     "**Mạch đùa (funny-reels + standup):** cai đội: \"không đọc được thì dán cho thẳng\" (gieo) → Anh Tư nhờ một bác dân Tống đọc hộ, bác gật gù rồi mời bát nước (lạc hướng: tưởng bị đuổi, hóa ra được mời) → bố cáo hỏi tội phép mới làm khổ dân Tống (trả lời vì sao bác gật gù) → kết: \"bác ấy dặn dán cho thẳng… mười tờ đầu em dán ngược\" (callback, tự trào)."]
+                     "**Mạch (bản 2, vừa đi vừa kể):** cai đội giao lệnh, Anh Tư nhận giấy rồi lên đường: \"không đọc được thì dán cho thẳng\" (gieo) → ba clip sau Anh Tư vừa đi dọc đoàn quân vừa kể với máy: nhờ một bác dân Tống đọc hộ, bác gật gù rồi mời bát nước (lạc hướng) → \"bác bảo giấy ấy nói: quân Lý sang hỏi tội phép mới làm khổ dân Tống; bác rót thêm bát nữa\" (trả lời vì sao bác gật gù) → kết: \"bác ấy dặn dán cho thẳng… mười tờ đầu em dán ngược\" (callback, tự trào)."]
 EPS["n3"]["dang"].update(mo_ta="Anh Tư được giao dán bố cáo mà không biết chữ, đành nhờ một bác dân Tống đọc hộ. Bác đọc xong… gật gù, rồi mời Anh Tư bát nước 😅 Đó là Phạt Tống lộ bố văn: quân Lý sang để hỏi tội phép mới làm khổ dân Tống. Còn Anh Tư: mười tờ đầu dán ngược.")
 EPS["n3"]["dang"]["fb"] = EPS["n3"]["dang"]["mo_ta"]
 

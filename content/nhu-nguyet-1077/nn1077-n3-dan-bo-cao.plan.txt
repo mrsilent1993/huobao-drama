@@ -7,10 +7,10 @@ chuyen: fade 0.3
 
 clip: nn1077-n3-dan-bo-cao-1.mp4 | Đường sang Ung Châu · năm 1076
 clip: nn1077-n3-dan-bo-cao-2.mp4 | 
-clip: nn1077-n3-dan-bo-cao-3.mp4 | 
+clip: nn1077-n3-dan-bo-cao-3.mp4 | Phạt Tống lộ bố văn
 clip: nn1077-n3-dan-bo-cao-4.mp4 |  | chuyen=fadeblack:0.4
 
-sub: 1 | 0.4-9.2 | Tư, dán cái này / dọc đường. / Dân Tống đọc / là hiểu mình sang làm gì. / Mày không đọc được… / thì dán cho thẳng.
+sub: 1 | 0.4-9.2 | Tư! Cầm lấy. / Dán dọc đường, / làng nào cũng một tờ. / Mày không đọc được… / thì dán cho thẳng.
 sub: 2 | 0.4-8.8 | Em không biết chữ, / nhờ một bác bên đường / đọc hộ. / Bác đọc xong, gật gù… / rồi mời em / bát nước.
-sub: 3 | 0.8-9.2 | Đó là / Phạt Tống lộ bố văn: / quân Lý sang / để hỏi tội / phép mới / làm khổ dân Tống.
+sub: 3 | 0.4-8.8 | Bác bảo giấy ấy nói: / quân Lý sang / hỏi tội phép mới / làm khổ dân Tống. / Bác rót thêm / bát nữa.
 sub: 4 | 0.4-9.2 | Bác ấy dặn: / dán cho thẳng nhé. / Đi thêm ba làng, / em mới biết… / mười tờ đầu / em dán ngược.
