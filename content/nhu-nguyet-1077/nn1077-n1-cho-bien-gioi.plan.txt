@@ -1,16 +1,16 @@
 # Dựng: python3 ../tools/tiktok.py nn1077-n1-cho-bien-gioi.plan.txt nn1077-n1-cho-bien-gioi.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: POV: Đi ba ngày mua muối / mà chợ biên giới / đóng cửa
-end: Tối nay 19h / Ngồi yên đợi giặc? →
+hook: 3 ngày đi bộ / → chợ đóng
+end: Tối nay 19h / Đánh trước khi bị đánh →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3
 
-clip: nn1077-n1-cho-bien-gioi-1.mp4 | Chợ biên giới · năm 1074
-clip: nn1077-n1-cho-bien-gioi-2.mp4 | 
-clip: nn1077-n1-cho-bien-gioi-3.mp4 | 
+clip: nn1077-n1-cho-bien-gioi-1.mp4 | 
+clip: nn1077-n1-cho-bien-gioi-2.mp4 | Chợ biên giới · năm 1074
+clip: nn1077-n1-cho-bien-gioi-3.mp4 | Doanh trại · Thăng Long
 clip: nn1077-n1-cho-bien-gioi-4.mp4 |  | chuyen=fadeblack:0.4
 
-sub: 1 | 0.4-9.2 | Đi bộ ba ngày / mua muối cho cả đội. / Đến nơi, / chợ vừa đóng. / Hên lắm / mới xui được như vậy.
-sub: 2 | 0.8-9.2 | Từ năm 1073, / quan Tống ở biên giới / cấm dân hai bên / buôn bán, / thu cả thuyền muối / của các động.
+sub: 1 | 0.4-9.2 | Ba ngày đi bộ, / đến nơi chợ vừa đóng. / Muối nằm ngay sau cổng. / Hên lắm / mới xui được như vậy.
+sub: 2 | 0.8-9.2 | Từ năm 1073, / quan Tống ở biên giới / cấm buôn bán, / thu thuyền của các động / đem về luyện thủy quân.
 sub: 3 | 0.4-9.2 | Cả đội hỏi: muối đâu? / Em chìa cái áo / ướt mồ hôi ba ngày. / Cai đội ngửi xong, / chấm: mười điểm / không có nhưng.
 sub: 4 | 0.4-9.2 | Mất chợ thì ăn nhạt, kệ. / Hệ tư tưởng capybara. / Nhưng bên kia thu thuyền / luyện thủy quân… / thì hết kệ được.
