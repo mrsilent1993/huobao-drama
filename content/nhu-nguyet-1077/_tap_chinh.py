@@ -965,16 +965,17 @@ def build(key):
             clips[i]["chuyen"] = "cat"
     total = n * 10 - sum(joins(c) for c in clips[1:])
     d = dict(old["dang"], mo_ta=e["mo_ta"], fb=e["mo_ta"], **({"ghim": e["ghim"]} if e.get("ghim") else {}))
-    ep = dict(old, hook=e["hook"], end=e["end"], era=e["era"], dang=d, dat_xem=f"tập chính, đăng 19h · {n} clip")
+    ep = dict(old, hook=e["hook"], end=e["end"], era=e["era"], dang=d, dat_xem=old.get("dat_xem_db") or f"tập chính, đăng 19h · {n} clip")
+    ten_tap = f"{old['loai']} {old['so']}".strip()
     plan = [f"# Dựng: python3 ../tools/tiktok.py {base}.plan.txt {base}.mp4  (một bản dùng chung TikTok, YouTube, Facebook)",
             f"hook: {e['hook']}", f"end: {e['end']}", "nhan: AI tái hiện · lời thoại hư cấu", "end_giay: 1.6",
             "chuyen: fade 0.3", ""]
     subs = []
     speakers = list(dict.fromkeys(SP[c["who"]][3] for c in clips))
     scenes = list(dict.fromkeys(c["sc"] for c in clips))
-    md = [f"# Như Nguyệt 1077, tập {old['so']}: {old['title']}", "",
-          f"**Loạt:** Như Nguyệt 1077, tập {old['so']}/10 · **{n} clip, khoảng {int(total // 60)} phút {int(total % 60)} giây**, "
-          "một bản dùng chung TikTok, YouTube, Facebook · **tập chính, đăng 19h** · lịch 10 ngày (03/12): tập chính 50–80 giây, phong cách trailer bản 8", "",
+    md = [f"# Như Nguyệt 1077, {ten_tap}: {old['title']}", "",
+          f"**Loạt:** Như Nguyệt 1077, {ten_tap}{'/10' if old['so'] else ''} · **{n} clip, khoảng {int(total // 60)} phút {int(total % 60)} giây**, "
+          f"một bản dùng chung TikTok, YouTube, Facebook · **{ep['dat_xem']}** · phong cách trailer bản 8", "",
           f"**File Muse đặt tên:** `{base}-1..{n}.mp4` · **Người nói:** " + ", ".join(speakers)
           + ". Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc trầm; người triều Tống nói tiếng Việt hơi lơ lớ. "
           "Anh Tư đi một mình, nói thẳng với người xem. Nhân vật triều Tống đều không tên, hư cấu.", "",

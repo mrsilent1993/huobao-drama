@@ -1,0 +1,20 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-db1-dac-biet-cong-thanh-kham-chau-liem-chau.plan.txt nn1077-db1-dac-biet-cong-thanh-kham-chau-liem-chau.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Hai thành Tống / thất thủ / trong mấy ngày
+end: Follow để xem / loạt Như Nguyệt 1077 →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-db1-dac-biet-cong-thanh-kham-chau-liem-chau-1.mp4 | Khâm Châu · cuối năm 1075
+clip: nn1077-db1-dac-biet-cong-thanh-kham-chau-liem-chau-2.mp4 | 
+clip: nn1077-db1-dac-biet-cong-thanh-kham-chau-liem-chau-3.mp4 | 
+clip: nn1077-db1-dac-biet-cong-thanh-kham-chau-liem-chau-4.mp4 | 
+clip: nn1077-db1-dac-biet-cong-thanh-kham-chau-liem-chau-5.mp4 | Liêm Châu · mấy ngày sau
+clip: nn1077-db1-dac-biet-cong-thanh-kham-chau-liem-chau-6.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Cuối năm 1075, / trong sương sớm, / chiến thuyền Lý / áp sát Khâm Châu. / Bên kia, không ai ngờ / giặc đến từ biển.
+sub: 2 | 0.4-6.8 | Lên bờ! / Khiên trên đầu, / không ai được la! / Đến cổng thành / trước khi trời sáng!
+sub: 3 | 0.8-6.8 | Quân Tống / không kịp đóng cổng. / Khi trời vừa sáng, / Khâm Châu / đã đổi chủ.
+sub: 4 | 0.8-7.6 | Không dừng lại, / thuyền đi ngoài biển, / bộ binh đi ven bờ, / cùng tiến về Liêm Châu.
+sub: 5 | 0.4-6.0 | Quan quân Tống: / Giữ cổng! / Viện binh chưa tới / thì một tấc tường / cũng không được bỏ!
+sub: 6 | 0.4-9.2 | Hai thành / trong mấy ngày. / Ai hỏi em đánh thế nào, / em chỉ nhớ: / chạy theo cai đội… / và không được la.
