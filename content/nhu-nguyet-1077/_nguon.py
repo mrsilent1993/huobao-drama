@@ -980,6 +980,25 @@ EPS["n2"]["dang"]["fb"] = EPS["n2"]["dang"]["mo_ta"]
 EPS["n2"]["mach"] = ["Tập nhỏ 12h ngày 2: đêm trước khi thủy quân ra khơi, cả bãi biển tập chèo, tập bơi.",
                     "**Mạch đùa (funny-reels + standup):** \"cả đội biết bơi, riêng em biết chìm\" (tương phản) → \"em chìm rất thả lỏng\" (lạc hướng) → kết gọi lại câu mở: \"cả đội biết bơi, riêng em… biết bám\" (callback)."]
 EPS["n7"]["dang"]["hook_alt"] = ["Lợn nhà em / chờ trận sau nhé"]
+# 03/12 tối: ngày 3 viết lại theo funny-reels + standup-script
+EPS["n3"]["clips"][0].update(line=(0.4, 9.2, "Tư, dán cái này / dọc đường. / Dân Tống đọc / là hiểu mình sang làm gì. / Mày không đọc được… / thì dán cho thẳng."),
+                             cam="the squad leader hands a roll of papers toward Anh Tư out of frame, points at the roadside board, then gives a dry look toward Anh Tư out of frame on the last words; Anh Tư is out of frame")
+SUA_HAI_3 = {
+    1: ("Dán thẳng. / Dán nghiêng. / Dán ngược. / Chữ thì em không biết, / nhưng kiểu nào / cũng đẹp.",
+        "Anh Tư brushes glue on the board, sticks the paper on, steps back, turns it sideways, then upside down, admiring each way with real satisfaction, then nods to the camera; only Anh Tư speaks",
+        "Anh Tư admiring the upside-down paper"),
+    3: ("Thì ra tờ này / giải thích cho dân / vì sao mình sang. / Lịch sự đến thế… / mà em dán ngược / ba tờ.",
+        "medium shot of Anh Tư listening to the column pass, his face falling as he realizes; he looks back down the road at the row of boards behind him, then at the camera, and starts jogging back with his glue pot; only Anh Tư speaks",
+        "Anh Tư jogging back down the road with the glue pot"),
+}
+for _i, (_t, _cam, _end) in SUA_HAI_3.items():
+    _c = EPS["n3"]["clips"][_i]
+    _c.update(line=(_c["line"][0], 8.4 if _i == 1 else _c["line"][1], _t), cam=_cam, end=_end)
+EPS["n3"]["mach"] = ["Tập nhỏ đăng 12h ngày 3, trước tập chính \"42 ngày vây Ung Châu\".",
+                     "**Mạch đùa (funny-reels + standup):** cai đội: \"không đọc được thì dán cho thẳng\" (gieo) → Anh Tư: \"dán thẳng, dán nghiêng, dán ngược… kiểu nào cũng đẹp\" (quy tắc 3) → kết: \"lịch sự đến thế… mà em dán ngược ba tờ\" (callback, tự trào)."]
+EPS["n3"]["dang"].update(mo_ta="Cai đội dặn: không đọc được chữ thì dán cho thẳng. Anh Tư dán thẳng, dán nghiêng, dán ngược… kiểu nào cũng đẹp 😅 Đó là Phạt Tống lộ bố văn: Lý Thường Kiệt sai yết dọc đường để nói rõ lý do đem quân sang.")
+EPS["n3"]["dang"]["fb"] = EPS["n3"]["dang"]["mo_ta"]
+
 for _k, _e in EPS.items():
     if _k.startswith("n"):
         for _c in _e["clips"]:

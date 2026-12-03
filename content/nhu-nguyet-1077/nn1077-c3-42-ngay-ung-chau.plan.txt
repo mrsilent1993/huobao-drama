@@ -21,4 +21,4 @@ sub: 4 | 0.4-8.0 | Gánh đất ba mươi bao. / Tối về / tay em tự giơ l
 sub: 5 | 0.4-6.4 | Lính báo tin: / Bẩm! / Quân cứu viện / bị chặn ở ải Côn Lôn, / không đến được / Ung Châu!
 sub: 6 | 0.8-6.8 | Ngày thứ 42, / ụ đất / đã cao bằng mặt thành. / Thành Ung Châu / thất thủ.
 sub: 7 | 0.4-8.4 | Lão thần: / Thành cao, hào sâu… / bốn mươi hai ngày / là mất. / Các ngài còn gọi họ / là nước nhỏ nữa không?
-sub: 8 | 0.4-9.2 | Bốn mươi hai ngày / gánh đất. / Lên tường mới biết: / em gánh / cả một quả đồi. / Về quê… em xin nghỉ gánh.
+sub: 8 | 0.4-7.6 | Bốn mươi hai ngày / gánh đất. / Giờ em đứng / ngang mặt thành… / cái cổ / cuối cùng cũng thẳng.
