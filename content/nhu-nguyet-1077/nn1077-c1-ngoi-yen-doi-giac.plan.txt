@@ -21,4 +21,4 @@ sub: 4 | 0.4-8.8 | Ông bà dạy: tránh. / Cha em dạy: nấp. / Thái úy d�
 sub: 5 | 0.8-8.0 | Cuối năm 1075, / quân Lý chia hai đường: / thủy quân vượt biển, / bộ binh / vượt núi biên giới.
 sub: 6 | 0.4-9.2 | Lương mười ngày. / Ngày đầu, em ăn vì đói. / Ngày hai, em ăn vì lo. / Ngày ba… / em lo vì hết ăn.
 sub: 7 | 0.4-9.2 | Say sóng ba ngày. / Đàn cá bơi theo thuyền em / không bỏ bữa nào. / Em đi đánh giặc… / mà thành ra / nuôi cá.
-sub: 8 | 0.4-8.0 | Thấy đất liền rồi! / Ba ngày nay, / em mới thấy đói… / vì đói thật, / chứ không phải vì lo.
+sub: 8 | 0.4-8.0 | Thấy đất liền rồi! / Em đói vì đói thật, / không phải vì lo. / Mai lên bờ… / nhớ mang dép.

@@ -905,7 +905,7 @@ SUA_HAI = {
     ("n1", 3): ("Về trại, / cả đội hỏi: muối đâu? / Em chìa cái áo / ướt mồ hôi ba ngày. / Cai đội ngửi… / bảo: mặn thật.",
                 "medium shot in the camp: Anh Tư holds out his sweat-soaked shirt with both hands toward the squad leader standing by the weapon rack; the squad leader leans in, sniffs once, pauses, and nods gravely; Anh Tư turns to the camera, deadpan; only Anh Tư speaks",
                 "the squad leader nodding gravely at the shirt"),
-    ("n1", 4): ("Cơm nhạt / em chịu được. / Nhưng bên kia thu thuyền / luyện thủy quân… / Họ không đóng chợ, / họ đang dọn mâm.",
+    ("n1", 4): ("Cơm nhạt / em chịu được. / Nhưng bên kia / thu thuyền luyện quân… / Họ đang dọn mâm, / muối để nêm mình.",
                 "medium shot of Anh Tư sitting on a log in the camp in the evening, chewing a mouthful of plain rice with a shrug, then stopping, looking down at his bowl, then north toward the mountains, and speaking to the camera, half joking, half serious; only Anh Tư speaks",
                 "Anh Tư looking north with his bowl of plain rice"),
     ("n2", 1): ("Mai lên thuyền / vượt biển. / Em chưa biết bơi. / Còn một đêm / để học… / hoặc để cầu khấn.",
@@ -970,7 +970,7 @@ for (_k, _i), (_t, _cam, _end) in SUA_HAI.items():
     _c.update(cam=_cam, end=_end)
 EPS["n1"].update(scenes=scenes_for(EPS["n1"]["clips"]), hook="POV: Đi ba ngày mua muối / mà chợ biên giới / đóng cửa",
                  mach=["Tập nhỏ mở loạt, đăng 12h ngày 1: nguyên nhân gần của cuộc chiến (Tống cấm chợ, thu thuyền muối), dẫn vào tập chính 19h \"Ngồi yên đợi giặc?\".",
-                       "**Mạch đùa:** \"ngày một phồng chân, ngày hai lạc đường, ngày ba tới nơi… chợ vừa đóng\" (quy tắc 3) → chìa áo mồ hôi, cai đội ngửi: \"mặn thật\" (lạc hướng) → \"họ không đóng chợ, họ đang dọn mâm\" (đảo kỳ vọng, dẫn sang tập 19h)."])
+                       "**Mạch đùa:** \"ngày một phồng chân, ngày hai lạc đường, ngày ba tới nơi… chợ vừa đóng\" (quy tắc 3) → chìa áo mồ hôi, cai đội ngửi: \"mặn thật\" (lạc hướng) → \"họ đang dọn mâm, muối để nêm mình\" (đảo kỳ vọng + callback về muối ở clip 1, dẫn sang tập 19h)."])
 EPS["n1"]["dang"].update(mo_ta="Năm 1074, Anh Tư đi ba ngày đường xuống chợ biên giới mua muối cho cả đội… thì chợ đóng cửa 🧂 Quan Tống ở biên giới cấm dân hai bên buôn bán, thu cả thuyền muối của các động đem về luyện thủy quân. Muối duy nhất Anh Tư mang về được là… trên cái áo.",
                          hook_alt=["Ngày ba tới nơi… / chợ vừa đóng", "Muối đâu? / Em chìa cái áo"])
 EPS["n1"]["dang"]["fb"] = EPS["n1"]["dang"]["mo_ta"]
