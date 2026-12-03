@@ -300,3 +300,8 @@ Tài liệu: `content/HOOK-VIRAL.md`.
 - Quân Lý: áo ngắn vải nâu/chàm, quần lửng hoặc quần sẫm, chân đất, búi tóc hoặc khăn vấn, gần như không giáp (chỉ cai/quan: áo giáp vảy da sẫm), khiên mây tròn, **không mũ sắt**. Cai đội mô tả cố định như vậy, không viết "dark tunic" chung chung.
 - Quân Tống: áo bông dài đến gối màu nâu đỏ/nâu/xám, thắt đai, nón rộng vành hoặc mũ vải; chỉ vài lính nặng mặc giáp vảy sắt sẫm, mũ có che gáy.
 - Không cờ, không giáp tấm, không chữ đọc được. Không viết lời dẫn kiểu "gõ vào mũ" cho lính Lý.
+
+## Clip nối liền (03/12/2026)
+- Lỗi đã gặp: mọi clip cùng cảnh dùng chung một ảnh khung đầu và prompt tả lại cảnh từ đầu, nên Muse quay lại cảnh đầu ở mỗi clip (rõ nhất ở tập vừa đi vừa nói).
+- Tập có cảnh liền mạch (vừa đi vừa nói): đặt `lien_tuc=True`. Clip cùng cảnh có Anh Tư nối liền clip trước: ảnh khung đầu là **khung cuối của clip trước** (`tools/khung_cuoi.py`), prompt mở bằng luật `CAM_NOI` (cấm dựng lại cảnh, cấm đưa Anh Tư về chỗ cũ) và ghi rõ clip trước kết thúc ở đâu; nối bằng cắt thẳng, không hòa hình. Phải tạo lần lượt từng clip.
+- Tập viết thành nhiều cú máy khác nhau (khác giờ, khác người nói) thì không bật, vẫn dùng ảnh cảnh chung.

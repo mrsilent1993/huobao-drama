@@ -6,8 +6,8 @@ end_giay: 1.6
 chuyen: fade 0.3
 
 clip: nn1077-n2-hoc-boi-1.mp4 | Bờ biển Đại Việt · cuối năm 1075
-clip: nn1077-n2-hoc-boi-2.mp4 | 
-clip: nn1077-n2-hoc-boi-3.mp4 | 
+clip: nn1077-n2-hoc-boi-2.mp4 |  | chuyen=cat
+clip: nn1077-n2-hoc-boi-3.mp4 |  | chuyen=cat
 clip: nn1077-n2-hoc-boi-4.mp4 |  | chuyen=fadeblack:0.4
 
 sub: 1 | 1.5-9.2 | Cai đội bảo: / mai đổ bộ, / nước ngập đến ngực. / Ai chưa biết bơi… / tối nay học. / Em đang đi học đây.

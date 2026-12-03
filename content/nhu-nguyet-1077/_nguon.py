@@ -46,6 +46,17 @@ CAM_DAU_TU = (_CAM + "- Never show Anh Tư standing still full-body facing the c
               "with reeds and a grey sky unless this scene is one.\n- No flags or banners, no on-screen text, no blood.")
 CAM_DAU = _CAM + "- No flags or banners, no on-screen text, no blood."
 KHONG_ANH_MAU = CAM_DAU_TU
+# 03/12 tối: anh báo Muse cứ quay lại cảnh đầu ở mỗi clip tập nhỏ → clip cùng cảnh có Anh Tư nối liền nhau: ảnh khung đầu
+# là khung cuối của clip trước, luật riêng cấm dựng lại cảnh từ đầu.
+CAM_NOI = ("HARD RULES, highest priority, never break any of them:\n"
+           "- This clip is the DIRECT CONTINUATION of the previous clip, one unbroken moment: the attached image is the LAST "
+           "FRAME of the previous clip. The video starts exactly on it: same place, same light, same camera position and "
+           "distance, same people in the same positions, same props in the same hands, same walking direction; then the "
+           "action simply carries on forward.\n"
+           "- Never go back to the beginning of the scene, never re-establish the scene, never reset Anh Tư to where he "
+           "started, never open with a new establishing shot.\n"
+           "- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.\n"
+           "- No flags or banners, no on-screen text, no blood.")
 REF_SCOPE = (" Reference photo rule: use the attached photo of Anh Tư ONLY for his face, hair, headband and clothes. Do NOT "
              "copy its background (no riverbank, no reeds, no grey sky), do NOT copy its pose (he is not standing still "
              "holding a spear), do NOT copy its framing or light: place him inside THIS scene, doing what this prompt describes.")
@@ -202,7 +213,7 @@ def dang(tieu_de, mo_ta, hoi, ghim, tra_loi, the, nguon="Đại Việt sử ký 
 COMMON = dict(loat="Như Nguyệt 1077", loat_tag="#nhunguyet1077", loat_fb="#NhuNguyet1077", tag="#lythuongkiet",
               tag_fb="#LyThuongKiet", base_t=BASE_LY, dir=HERE,
               the_duoi="như nguyệt 1077, sông như nguyệt", so_tieu_de=True, khong_mit=True, khong_anh_mau=KHONG_ANH_MAU,
-              cam_dau=CAM_DAU, ref_scope=REF_SCOPE)
+              cam_dau=CAM_DAU, ref_scope=REF_SCOPE, cam_noi=CAM_NOI)
 
 
 def ep(key, so, slug, title, era, hook, end, clips, mach, lich_su, d, nho=False):
@@ -1084,6 +1095,7 @@ for _i, (_t, _a, _cam, _end) in enumerate(N2):
 EPS["n2"]["clips"][-1]["chuyen"] = "fadeblack:0.4"
 EPS["n2"]["clips"][0]["label"] = "Bờ biển Đại Việt · cuối năm 1075"
 EPS["n2"]["scenes"] = scenes_for(EPS["n2"]["clips"])
+EPS["n2"]["lien_tuc"] = EPS["n3"]["lien_tuc"] = True  # vừa đi vừa nói: 4 clip nối liền một mạch
 EPS["n2"]["hook"] = "POV: Mai đổ bộ / mà chưa biết bơi"
 EPS["n2"]["mach"] = ["Tập nhỏ 12h ngày 2: chiều trước ngày thủy quân ra khơi, cả bãi biển tập chèo, tập bơi.",
                      "**Mạch (bản mới, cả 4 clip Anh Tư vừa đi dọc bãi vừa nói, như tập nhỏ 3):** cai đội đẩy ra biển: \"ai chưa biết bơi, tối nay học; em đang đi học đây\" → ông chài dạy bơi như cá, \"em bơi thử… ông bảo: thôi, bơi như trâu\" (lạc hướng) → \"bơi như trâu thì chậm nhưng chắc; trâu nhà em chưa chìm lần nào\" (tự an ủi) → kết: \"cả đội lướt như cá, em bơi như trâu; cai đội gật gù: được, mai mày đi cuối\" (callback). Gieo sẵn cho tập 2: \"cả đội lướt như cá, em như trâu tắm\"."]

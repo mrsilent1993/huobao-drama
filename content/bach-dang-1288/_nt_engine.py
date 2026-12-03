@@ -2,6 +2,7 @@
 Mỗi clip một người nói, lời tiếng Việt đặt đầu prompt, khóa bối cảnh theo cảnh, Anh Tư chỉ đùa với đồng đội hoặc tự trêu mình.
 """
 import os
+import re
 import subprocess
 import sys
 
@@ -34,18 +35,37 @@ GIA_TUONG = ("This shot is an IMAGINED alternate history, not real events: grade
              "light, slightly hazy, clearly different from the warm real scenes.")
 
 
-def video_prompt(ep, c):
+def noi_tiep(ep, i):
+    """03/12 (Như Nguyệt): clip i (đếm từ 0) nối liền clip trước khi cùng cảnh và cả hai đều có Anh Tư: ảnh khung đầu là
+    khung cuối của clip trước, prompt cấm quay lại đầu cảnh (Muse hay dựng lại từ ảnh khung đầu chung của cảnh)."""
+    if not ep.get("lien_tuc") or i == 0:
+        return None
+    c, p = ep["clips"][i], ep["clips"][i - 1]
+    if c["scene"] != p["scene"] or not (face_in(c, ep["scenes"]) and face_in(p, ep["scenes"])):
+        return None
+    return p
+
+
+def video_prompt(ep, c, prev=None):
     a, b, text = c["line"]
     sc = ep["scenes"][c["scene"]]
     face = FACE + "." if c["who"] == "tu" or "Anh Tư" in c["cam"] or "Anh Tư" in sc["lock"] else ""
     dau = (ep["khong_anh_mau"] if face else ep["cam_dau"]) + "\n\n" if ep.get("cam_dau") else ""
+    lock = sc["lock"]
+    if prev is not None:
+        dau = ep["cam_noi"] + "\n\n"
+        lock = ("Setting, ALREADY ESTABLISHED in the previous clip, just keep going inside it (do not re-establish it, "
+                "do not move anyone back to where the scene started): "
+                + re.sub(r"^SCENE \w+ \([^)]*\): ", "", lock)
+                + f" The previous clip ended on: {prev.get('end') or 'the same moment'}; this clip begins at exactly that "
+                "moment and moves the action forward.")
     return dau + " ".join(x for x in [
         tieng_viet(WHO[c["who"]], VOICE[c["who"]], loi_muse(text), a, b),
         "One continuous 10-second shot, no cut.", f"Camera: {c['cam']}.",
         (COMBAT if c.get("combat") else ""),
         (GIA_TUONG if c.get("nhan") else ""),
         (f"THE ONE SPECTACLE of this clip, cause and effect in order: {c['spec']}." if c.get("spec") else ""),
-        " ".join(ep.get("ent", {})[k] for k in c.get("ent", [])), sc["lock"], face, (ep.get("khong_anh_mau", "") if face and not ep.get("cam_dau") else ""), ep.get("base_t", BASE_T).format(era=ep["era"]),
+        " ".join(ep.get("ent", {})[k] for k in c.get("ent", [])), lock, face, (ep.get("khong_anh_mau", "") if face and not ep.get("cam_dau") else ""), ep.get("base_t", BASE_T).format(era=ep["era"]),
         AUDIO.format(amb=sc["amb"]), TECH if c.get("spec") else "",
         (f"Final frame: {c['end']}, stable and clean." if c.get("end") else ""), SO_RULE] if x)
 
@@ -142,7 +162,12 @@ def build(ep):
             "nhan: AI tái hiện · lời thoại hư cấu", "end_giay: 1.6", "chuyen: fade 0.3", ""]
     subs = []
     n = len(clips)
-    total = n * 10 - sum(float(c["chuyen"].split(":")[1]) if c.get("chuyen") else 0.3 for c in clips[1:])
+    prevs = [noi_tiep(ep, i) for i in range(n)]
+    for i, p in enumerate(prevs):              # clip nối liền: cắt thẳng, không hòa hình (hòa hình làm lộ chỗ nối)
+        if p is not None and not clips[i].get("chuyen"):
+            clips[i]["chuyen"] = "cat"
+    total = n * 10 - sum((float(c["chuyen"].split(":")[1]) if ":" in c["chuyen"] else 0.0) if c.get("chuyen") else 0.3
+                         for c in clips[1:])
     speakers = sorted({c["who"] for c in clips}, key=list(NAME).index)
     loai = ep.get("loai", "ngoại truyện")
     L = ep.get("loat", "Bạch Đằng 1288")
@@ -156,21 +181,31 @@ def build(ep):
           "", "## Xem nhanh: toàn bộ hội thoại", "", "| Clip | Cảnh | Người nói (duy nhất) | Câu |", "|---|---|---|---|"]
     md += [f"| {i}{' (giả tưởng)' if c.get('nhan') else ''} | {c['scene']} · {scenes[c['scene']]['name']} | {NAME[c['who']]} | {spoken(c['line'][2])} |"
            for i, c in enumerate(clips, 1)] + [""]
+    if any(x is not None for x in prevs):
+        md += ["## Làm liên tục (đọc trước khi tạo)", "",
+               "Các clip ghi **nối liền clip trước** phải tạo **lần lượt**: tạo xong clip trước, cắt **khung cuối** của nó làm "
+               "ảnh khung đầu cho clip sau (không dùng lại ảnh cảnh chung, vì Muse sẽ quay lại từ đầu cảnh). Cắt khung cuối:", "",
+               "```", f"python3 ../tools/khung_cuoi.py {base}-1.mp4 {base}-2.mp4 {base}-3.mp4", "```", "",
+               f"(ra `{base}-1-cuoi.png`, `{base}-2-cuoi.png`…; hoặc gửi clip cho em cắt hộ). Nếu Muse có chức năng "
+               "\"nối tiếp / extend từ khung cuối\" thì dùng chức năng đó cũng được, vẫn dán prompt của clip sau.", ""]
     md += ["## Ảnh khung đầu từng cảnh (tạo một lần, dùng chung cho các clip cùng cảnh, kèm `anh_tu_ref.png`)", ""]
     for k, sc in scenes.items():
-        idx = ", ".join(str(i) for i, c in enumerate(clips, 1) if c["scene"] == k)
+        idx = ", ".join(str(i) for i, c in enumerate(clips, 1) if c["scene"] == k and prevs[i - 1] is None)
         md += [f"**Cảnh {k} · {sc['name']}** (clip {idx}): lưu thành `{base}-canh-{k}.png`", "```",
                sc["img"].format(FACE=FACE) + (ep.get("ref_scope", "") if "{FACE}" in sc["img"] else ""), "```", ""]
     for i, c in enumerate(clips, 1):
         f = f"{base}-{i}.mp4"
         a, b, text = c["line"]
-        md += [f"## Clip {i} · cảnh {c['scene']} · {scenes[c['scene']]['name']}",
-               f"File Muse đặt tên: `{f}` · Ảnh khung đầu: `{base}-canh-{c['scene']}.png`"
+        p = prevs[i - 1]
+        anh = (f"**khung cuối của clip {i - 1}** `{base}-{i - 1}-cuoi.png` (KHÔNG dùng ảnh cảnh chung; tạo clip "
+               f"{i - 1} xong mới cắt khung cuối rồi tạo clip này)" if p is not None else f"`{base}-canh-{c['scene']}.png`")
+        md += [f"## Clip {i} · cảnh {c['scene']} · {scenes[c['scene']]['name']}" + (" · nối liền clip trước" if p is not None else ""),
+               f"File Muse đặt tên: `{f}` · Ảnh khung đầu: {anh}"
                + ("" if ep.get("khong_anh_mau") else (" + `anh_tu_ref.png`" if c["who"] == "tu" or "{FACE}" in scenes[c["scene"]]["img"] else ""))
                + (" (tạo video: **không** đính kèm ảnh mẫu Anh Tư)" if ep.get("khong_anh_mau") and face_in(c, scenes) else ""), "",
                f"**Chỉ {NAME[c['who']]} nói ({a:.1f}–{b:.1f}s):** \"{spoken(text)}\""
                + (f" · *Muse đọc:* \"{noi(text)}\"" if noi(text) != spoken(text) else ""), "",
-               "**Video (Muse)**", "```", video_prompt(ep, c), "```", ""]
+               "**Video (Muse)**", "```", video_prompt(ep, c, p), "```", ""]
         extra = (f" | chuyen={c['chuyen']}" if c.get("chuyen") else "") + (f" | nhan={c['nhan']}" if c.get("nhan") else "")
         plan.append(f"clip: {f} | {c.get('label', '')}{extra}")
         subs.append(f"sub: {i} | {a}-{b} | {text}")
