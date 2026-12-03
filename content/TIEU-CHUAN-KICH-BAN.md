@@ -270,3 +270,16 @@ Bảng kiểm đầy đủ theo nội quy TikTok, YouTube và luật Việt Nam:
 ### Câu trending (03/12/2026)
 - Kho câu: `content/cau-trending-anh-tu.md`. Chỉ Anh Tư nói, tối đa 1 câu trend mỗi clip, 2–3 câu mỗi tập (thay quy tắc cũ "tối đa 1 từ hiện đại mỗi tập").
 - Đổi sang giọng Bắc, xưng "em"; câu trend phải mọc từ cảnh và vẫn tự trêu mình. Dùng xong thì ghi vào mục "Đã dùng" để không lặp.
+
+### Hook theo skill viral-hooks (03/12/2026, áp cho Như Nguyệt 1077 làm lại)
+Tài liệu: `content/HOOK-VIRAL.md`.
+- Viết hook trước kịch bản. Ý tưởng nào không viết được hook gọn thì đổi góc.
+- Hook 3 lớp, cùng chỉ vào một ý, trong 2 giây đầu clip 1:
+  - Khung đầu: cảnh đang dở hành động hoặc mâu thuẫn, đọc được ngay. Không fade-in, không thẻ địa danh, không mặt đứng chờ.
+  - Lời: 5–10 chữ, là câu đầu của clip 1, không chào, không dẫn dắt.
+  - Chữ trên màn hình: 3–7 chữ, nén lời lại, không lặp nguyên văn. Có số thì đưa số lên.
+- Archetype hợp kênh: Investigator (phát hiện chuyện lạ ở chỗ quen), Magician (vật lạ gây cười), Contrarian nhẹ (mâu thuẫn sử có thật), Experimenter (công sức thấy được, có số). Tránh Teacher, Fortuneteller.
+- Hứa gì trả nấy: payoff phải có trong tập. Không bait.
+- Lỗi cấm: mở bằng triều Tống ngồi bàn, mở bằng dẫn chuyện "Năm 10xx…", build-up 2 câu rồi mới vào ý, câu trend hoặc chơi chữ ngay ở hook (để dành cho cú chốt).
+- Tập chính rút còn 6 clip, khoảng 58 giây; tập nhỏ giữ 4 clip, 39 giây.
+- Caption: dòng đầu là câu hook; ảnh bìa dùng chữ hook.
