@@ -7,18 +7,18 @@ chuyen: fade 0.3
 
 clip: nn1077-c1-ngoi-yen-doi-giac-1.mp4 | Biện Kinh · năm 1075 · dựng lại
 clip: nn1077-c1-ngoi-yen-doi-giac-2.mp4 | Thăng Long · năm 1075 | chuyen=cat
-clip: nn1077-c1-ngoi-yen-doi-giac-3.mp4 | 
+clip: nn1077-c1-ngoi-yen-doi-giac-3.mp4 | Điện triều Lý · năm 1075
 clip: nn1077-c1-ngoi-yen-doi-giac-4.mp4 | 
-clip: nn1077-c1-ngoi-yen-doi-giac-5.mp4 | 
-clip: nn1077-c1-ngoi-yen-doi-giac-6.mp4 | Cửa biển · cuối năm 1075
+clip: nn1077-c1-ngoi-yen-doi-giac-5.mp4 | Cửa biển · cuối năm 1075
+clip: nn1077-c1-ngoi-yen-doi-giac-6.mp4 | Trên biển · cuối năm 1075
 clip: nn1077-c1-ngoi-yen-doi-giac-7.mp4 | 
 clip: nn1077-c1-ngoi-yen-doi-giac-8.mp4 |  | chuyen=fadeblack:0.5
 
-sub: 1 | 0.4-8.4 | Quan trẻ chủ chiến: / Giao Chỉ biết tin / thì làm gì? / Đóng cửa, giấu gạo, / chạy lên núi. / Ta cứ thong thả mà đánh.
-sub: 2 | 0.4-9.2 | Đóng cửa, giấu gạo, / chạy lên núi… / Em chuẩn bị xong rồi: / gạo đã giấu, / núi đã chọn, / chân đã khởi động.
-sub: 3 | 0.8-9.2 | Nhưng Thái úy / Lý Thường Kiệt / không chờ giặc đến. / Ông tâu với triều đình / một câu / mà sử còn chép lại.
-sub: 4 | 1.2-7.6 | Thái úy Lý Thường Kiệt: / Ngồi yên đợi giặc / không bằng / đem quân ra trước / để chặn / mũi nhọn của giặc.
-sub: 5 | 0.4-8.0 | Thái úy bảo / đánh sang trước. / Thế là núi em chọn… / bỏ. / Chân em khởi động… / chạy ngược chiều.
-sub: 6 | 0.8-8.0 | Cuối năm 1075, / quân Lý chia hai đường: / thủy quân vượt biển, / bộ binh / vượt núi biên giới.
-sub: 7 | 0.4-8.0 | Cai đội dặn: / say sóng thì nhìn xa. / Em nhìn xa, / thấy bờ. / Nhìn gần, / thấy lại bữa sáng.
-sub: 8 | 0.4-9.2 | Bên kia tính cho mình / ba đường. / Mình đi đường thứ tư: / đường biển. / Bụng em thì / tự mở đường thứ năm.
+sub: 1 | 0.4-8.4 | Quan trẻ chủ chiến: / Giao Chỉ nước nhỏ. / Biết tin thì đóng cửa, / giấu gạo, chạy lên núi. / Ta cứ thong thả mà đánh.
+sub: 2 | 0.4-8.0 | Bên kia bảo / nước mình nhỏ. / Nhỏ thật. / Nhỏ đến mức / đi một mạch / là sang tận nhà họ.
+sub: 3 | 1.2-7.6 | Thái úy Lý Thường Kiệt: / Ngồi yên đợi giặc / không bằng / đem quân ra trước / để chặn / mũi nhọn của giặc.
+sub: 4 | 0.4-8.4 | Ông bà dạy: / thấy giặc thì tránh. / Thái úy dạy: / thấy giặc thì / sang trước cửa nhà nó / mà ngồi.
+sub: 5 | 0.8-8.0 | Cuối năm 1075, / quân Lý chia hai đường: / thủy quân vượt biển, / bộ binh / vượt núi biên giới.
+sub: 6 | 0.4-8.4 | Lệnh: mang lương / ăn mười ngày. / Em mang đủ. / Đến ngày thứ hai / thì hết… / vì em ăn lúc lo.
+sub: 7 | 0.4-8.0 | Em nôn nhiều / đến mức đàn cá / bơi theo thuyền / suốt ba ngày… / tưởng thuyền mình / đi phát cơm.
+sub: 8 | 0.4-8.0 | Đất liền ơi, / đợi em. / Mai đổ bộ, / ai đứng trên bờ / em cũng ôm. / Mai em kể tiếp.
