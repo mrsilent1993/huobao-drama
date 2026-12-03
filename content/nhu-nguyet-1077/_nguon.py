@@ -998,19 +998,22 @@ EPS["n7"]["dang"]["hook_alt"] = ["Lợn nhà em / chờ trận sau nhé"]
 EPS["n3"]["clips"][0].update(line=(0.4, 9.2, "Tư, dán cái này / dọc đường. / Dân Tống đọc / là hiểu mình sang làm gì. / Mày không đọc được… / thì dán cho thẳng."),
                              cam="the squad leader hands a roll of papers toward Anh Tư out of frame, points at the roadside board, then gives a dry look toward Anh Tư out of frame on the last words; Anh Tư is out of frame")
 SUA_HAI_3 = {
-    1: ("Dán thẳng. / Dán nghiêng. / Dán ngược. / Chữ thì em không biết, / nhưng kiểu nào / cũng đẹp.",
-        "Anh Tư brushes glue on the board, sticks the paper on, steps back, turns it sideways, then upside down, admiring each way with real satisfaction, then nods to the camera; only Anh Tư speaks",
-        "Anh Tư admiring the upside-down paper"),
-    3: ("Thì ra tờ này / giải thích cho dân / vì sao mình sang. / Lịch sự đến thế… / mà em dán ngược / ba tờ.",
-        "medium shot of Anh Tư listening to the column pass, his face falling as he realizes; he looks back down the road at the row of boards behind him, then at the camera, and starts jogging back with his glue pot; only Anh Tư speaks",
+    1: ("Em không biết chữ, / nhờ một bác bên đường / đọc hộ. / Bác đọc xong, gật gù… / rồi mời em / bát nước.", 8.8,
+        "Anh Tư, glue pot in hand, beckons a grey-bearded Song villager in a plain brown farmer's tunic and conical hat at the roadside; the old man squints at the paper, reads it moving his lips silently, nods slowly, then hands Anh Tư a bowl of water from his gourd; Anh Tư takes it, surprised, and speaks to the camera; only Anh Tư speaks",
+        "the old villager handing Anh Tư a bowl of water"),
+    2: ("Đó là / Phạt Tống lộ bố văn: / quân Lý sang / để hỏi tội / phép mới / làm khổ dân Tống.", None,
+        "slow push-in on the paper on the board, only blurred ink marks visible, the column marching past behind, a few Song villagers stopping to look at it",
+        "the paper on the board, villagers looking"),
+    3: ("Bác ấy dặn: / dán cho thẳng nhé. / Đi thêm ba làng, / em mới biết… / mười tờ đầu / em dán ngược.", None,
+        "medium shot of Anh Tư walking with the column, glancing at a board where another soldier's paper hangs straight, then looking back down the road at his own boards, realizing; he stops, looks at the camera and starts jogging back with his glue pot; only Anh Tư speaks",
         "Anh Tư jogging back down the road with the glue pot"),
 }
-for _i, (_t, _cam, _end) in SUA_HAI_3.items():
+for _i, (_t, _b, _cam, _end) in SUA_HAI_3.items():
     _c = EPS["n3"]["clips"][_i]
-    _c.update(line=(_c["line"][0], 8.4 if _i == 1 else _c["line"][1], _t), cam=_cam, end=_end)
+    _c.update(line=(_c["line"][0], _b or _c["line"][1], _t), cam=_cam, end=_end)
 EPS["n3"]["mach"] = ["Tập nhỏ đăng 12h ngày 3, trước tập chính \"42 ngày vây Ung Châu\".",
-                     "**Mạch đùa (funny-reels + standup):** cai đội: \"không đọc được thì dán cho thẳng\" (gieo) → Anh Tư: \"dán thẳng, dán nghiêng, dán ngược… kiểu nào cũng đẹp\" (quy tắc 3) → kết: \"lịch sự đến thế… mà em dán ngược ba tờ\" (callback, tự trào)."]
-EPS["n3"]["dang"].update(mo_ta="Cai đội dặn: không đọc được chữ thì dán cho thẳng. Anh Tư dán thẳng, dán nghiêng, dán ngược… kiểu nào cũng đẹp 😅 Đó là Phạt Tống lộ bố văn: Lý Thường Kiệt sai yết dọc đường để nói rõ lý do đem quân sang.")
+                     "**Mạch đùa (funny-reels + standup):** cai đội: \"không đọc được thì dán cho thẳng\" (gieo) → Anh Tư nhờ một bác dân Tống đọc hộ, bác gật gù rồi mời bát nước (lạc hướng: tưởng bị đuổi, hóa ra được mời) → bố cáo hỏi tội phép mới làm khổ dân Tống (trả lời vì sao bác gật gù) → kết: \"bác ấy dặn dán cho thẳng… mười tờ đầu em dán ngược\" (callback, tự trào)."]
+EPS["n3"]["dang"].update(mo_ta="Anh Tư được giao dán bố cáo mà không biết chữ, đành nhờ một bác dân Tống đọc hộ. Bác đọc xong… gật gù, rồi mời Anh Tư bát nước 😅 Đó là Phạt Tống lộ bố văn: quân Lý sang để hỏi tội phép mới làm khổ dân Tống. Còn Anh Tư: mười tờ đầu dán ngược.")
 EPS["n3"]["dang"]["fb"] = EPS["n3"]["dang"]["mo_ta"]
 
 for _k, _e in EPS.items():

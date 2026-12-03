@@ -14,11 +14,11 @@ clip: nn1077-c3-42-ngay-ung-chau-6.mp4 |  | chuyen=cat
 clip: nn1077-c3-42-ngay-ung-chau-7.mp4 | Biện Kinh · dựng lại | chuyen=cat
 clip: nn1077-c3-42-ngay-ung-chau-8.mp4 |  | chuyen=fadeblack:0.5
 
-sub: 1 | 0.4-8.8 | Thành Ung Châu / cao gấp năm lần em. / Em ngửa cổ nhìn / lâu quá… / giờ cổ em / chỉ ngửa được thôi.
+sub: 1 | 0.4-9.2 | Thành cao gấp năm lần em. / Cai đội bảo: / không trèo, mình đắp. / Đắp đến khi nào? / Đến khi… / em cao bằng nó.
 sub: 2 | 0.4-7.2 | Quan trẻ chủ chiến: / Ung Châu tường cao, / hào sâu, / có Tô Giám giữ. / Cứ để chúng vây / cho mỏi tay.
 sub: 3 | 0.8-8.0 | Quân Lý vây kín thành, / rồi chất từng bao đất / sát chân tường, / cao dần lên / từng ngày.
-sub: 4 | 0.4-8.0 | Gánh đất ba mươi bao. / Tối về / tay em tự giơ lên. / Ăn cơm, / em gánh luôn / cái bát.
+sub: 4 | 0.4-8.0 | Bên kia bảo: / vây cho mỏi tay. / Đúng thế. / Tối về / em cầm bát cơm… / mà tay vẫn gánh.
 sub: 5 | 0.4-6.4 | Lính báo tin: / Bẩm! / Quân cứu viện / bị chặn ở ải Côn Lôn, / không đến được / Ung Châu!
 sub: 6 | 0.8-6.8 | Ngày thứ 42, / ụ đất / đã cao bằng mặt thành. / Thành Ung Châu / thất thủ.
 sub: 7 | 0.4-8.4 | Lão thần: / Thành cao, hào sâu… / bốn mươi hai ngày / là mất. / Các ngài còn gọi họ / là nước nhỏ nữa không?
-sub: 8 | 0.4-7.6 | Bốn mươi hai ngày / gánh đất. / Giờ em đứng / ngang mặt thành… / cái cổ / cuối cùng cũng thẳng.
+sub: 8 | 0.4-9.2 | Bốn mươi hai ngày. / Em cao bằng thành rồi… / nhờ đứng trên / đống đất tự gánh. / Cai đội bảo: / mai gánh xuống.
