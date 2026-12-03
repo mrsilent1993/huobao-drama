@@ -1,6 +1,6 @@
 # Như Nguyệt 1077, tập nhỏ 4: Sông Như Nguyệt bây giờ ở đâu?
 
-**Loạt:** Như Nguyệt 1077, tập nhỏ 4/8 · **4 clip, khoảng 0 phút 39 giây**, một bản dùng chung TikTok, YouTube, Facebook · **tập nhỏ, đăng 12h · 4 clip**
+**Loạt:** Như Nguyệt 1077, tập nhỏ 4/10 · **4 clip, khoảng 0 phút 39 giây**, một bản dùng chung TikTok, YouTube, Facebook · **tập nhỏ, đăng 12h · 4 clip**
 
 **File Muse đặt tên:** `nn1077-n4-nhu-nguyet-bay-gio-1..4.mp4` · **Người nói:** Anh Tư, Dẫn chuyện. Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc trầm. Mít (đồng đội trẻ) không bao giờ nói.
 
@@ -87,12 +87,12 @@ Qua sông Cầu / nhớ vẫy tay chào lũy cũ
 
 **Tiêu đề:**
 ```
-Sông Như Nguyệt bây giờ ở đâu? | Như Nguyệt 1077 tập nhỏ
+Sông Như Nguyệt bây giờ ở đâu? | Như Nguyệt 1077 tập nhỏ 4/10
 ```
 
 **Mô tả và hashtag:**
 ```
-Sông Như Nguyệt là một khúc sông Cầu, nay thuộc đất Bắc Ninh 🗺️ Ngày ấy, đây là cửa ngõ cuối cùng trước Thăng Long. Đây là tập nhỏ của loạt Như Nguyệt 1077. Bạn đã từng đi qua sông Cầu chưa? 👇
+Sông Như Nguyệt là một khúc sông Cầu, nay thuộc đất Bắc Ninh 🗺️ Ngày ấy, đây là cửa ngõ cuối cùng trước Thăng Long. Đây là tập nhỏ 4/10 của loạt Như Nguyệt 1077. Bạn đã từng đi qua sông Cầu chưa? 👇
 #povlichsu #POV #lichsuvietnam #xuhuong #fyp #nhunguyet1077 #lythuongkiet #anhtu #lythuongkiet
 ```
 
@@ -110,7 +110,7 @@ Khi đăng: bật nhãn "Nội dung do AI tạo".
 
 **Tiêu đề:**
 ```
-Sông Như Nguyệt bây giờ ở đâu? | Như Nguyệt 1077 tập nhỏ #Shorts
+Sông Như Nguyệt bây giờ ở đâu? | Như Nguyệt 1077 tập nhỏ 4/10 #Shorts
 ```
 
 **Mô tả:**

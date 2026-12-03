@@ -52,6 +52,7 @@ def video_prompt(ep, c):
 def dang_bai(ep):
     d = ep["dang"]
     loai, tag = ep.get("loai", "ngoại truyện"), ep.get("tag", "#ngoaitruyen")
+    so = f" {ep['so']}{ep.get('tong', '')}" if ep.get("so_tieu_de") else ""  # Như Nguyệt: "tập 5/10"
     L, LT = ep.get("loat", "Bạch Đằng 1288"), ep.get("loat_tag", "#bachdang1288")
     tra_loi = "\n".join(f"{i}. {x}" for i, x in enumerate(d["tra_loi"], 1))
     alt = "\n".join(d["hook_alt"])
@@ -69,12 +70,12 @@ Hook dự phòng:
 
 **Tiêu đề:**
 ```
-{d['tieu_de']} | {L} {loai}
+{d['tieu_de']} | {L} {loai}{so}
 ```
 
 **Mô tả và hashtag:**
 ```
-{d['mo_ta']} Đây là {loai} của loạt {L}. {d['hoi']} 👇
+{d['mo_ta']} Đây là {loai}{so} của loạt {L}. {d['hoi']} 👇
 #povlichsu #POV #lichsuvietnam #xuhuong #fyp {LT} {tag} #anhtu {d['tag_tt']}
 ```
 
@@ -92,7 +93,7 @@ Khi đăng: bật nhãn "Nội dung do AI tạo".
 
 **Tiêu đề:**
 ```
-{d['tieu_de']} | {L} {loai} #Shorts
+{d['tieu_de']} | {L} {loai}{so} #Shorts
 ```
 
 **Mô tả:**

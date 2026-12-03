@@ -1,8 +1,0 @@
-Như Nguyệt 1077, tập 5: Đêm quân Tống vượt sông · 4 clip × 10 giây (Muse)
-
-1. Tạo ảnh khung đầu từng cảnh trước (anh-canh-*.txt), mỗi cảnh một lần, dùng chung cho các clip cùng cảnh.
-2. Mỗi clip: dán nội dung clip-NN.txt vào Muse, đính kèm ảnh khung đầu của cảnh đó + anh_tu_ref.png (clip có Anh Tư).
-3. Clip có cọc: đính kèm thêm ảnh cọc mẫu để cọc ra đúng độ to.
-4. Đặt tên file Muse đúng như kịch bản (nn1077-c5-dem-vuot-song-1.mp4 …), bỏ vào một thư mục Drive mới rồi gửi link để kiểm tra.
-
-Cảnh của từng clip: 1 TL · 2 NB · 3 NB · 4 NB

@@ -1,0 +1,22 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-c6-chi-lang-duong-den-song.plan.txt nn1077-c6-chi-lang-duong-den-song.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Voi chiến / chặn đường núi… / rồi biến vào rừng
+end: Follow để xem / Đêm quân Tống vượt sông →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-c6-chi-lang-duong-den-song-1.mp4 | Ải biên giới · đầu năm 1077
+clip: nn1077-c6-chi-lang-duong-den-song-2.mp4 | 
+clip: nn1077-c6-chi-lang-duong-den-song-3.mp4 | Chi Lăng · tháng 1 năm 1077 | chuyen=cat
+clip: nn1077-c6-chi-lang-duong-den-song-4.mp4 | Lũy Như Nguyệt
+clip: nn1077-c6-chi-lang-duong-den-song-5.mp4 | Như Nguyệt · tháng 1 năm 1077
+clip: nn1077-c6-chi-lang-duong-den-song-6.mp4 | Bờ bắc · trại Tống | chuyen=cat
+clip: nn1077-c6-chi-lang-duong-den-song-7.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-6.8 | Đầu năm 1077, / đại quân Tống / vượt ải Nam Quan, / tràn xuống / đất Lạng Sơn.
+sub: 2 | 0.4-7.6 | Quan quân Tống: / Đường núi hẹp, dốc dài. / Đi chậm mà chắc. / Mỗi bước tiến / phải giữ được / đường chở lương.
+sub: 3 | 0.8-9.2 | Ở ải Quyết Lý, / quân Thân Cảnh Phúc / dùng voi chặn đường, / rồi lui về Chi Lăng, / đánh chặn từng chặng.
+sub: 4 | 0.4-8.8 | Tin từ Chi Lăng: / quân Thân Cảnh Phúc / đánh chặn rồi lui / vào rừng. / Giặc đang kéo / về phía sông mình.
+sub: 5 | 0.8-7.2 | Mười ngày sau, / đại quân Tống / kéo đến bờ bắc… / rồi dừng lại / trước dòng sông.
+sub: 6 | 0.4-6.4 | Quan quân Tống: / Bờ bên kia / toàn lũy đất, cọc tre. / Còn thuyền của ta… / vẫn chưa tới.
+sub: 7 | 0.4-7.6 | Hai bên / nhìn nhau qua sông. / Ai sang trước / người ấy thiệt. / Thế là cả hai / cùng… chờ.

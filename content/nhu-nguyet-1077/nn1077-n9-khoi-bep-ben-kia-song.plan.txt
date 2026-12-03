@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-n9-khoi-bep-ben-kia-song.plan.txt nn1077-n9-khoi-bep-ben-kia-song.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Khói bếp bên kia / mỗi ngày / một thưa
+end: Tối nay 19h / Đêm vượt sông tập kích →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-n9-khoi-bep-ben-kia-song-1.mp4 | Như Nguyệt · đầu năm 1077
+clip: nn1077-n9-khoi-bep-ben-kia-song-2.mp4 | 
+clip: nn1077-n9-khoi-bep-ben-kia-song-3.mp4 | 
+clip: nn1077-n9-khoi-bep-ben-kia-song-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Sáng nào em cũng / đếm khói bếp / bên kia sông. / Hôm qua hai mươi đám. / Hôm nay… / còn mười hai.
+sub: 2 | 0.8-9.2 | Trại Tống / thiếu lương, / lại gặp khí hậu / nóng ẩm phương nam. / Dịch bệnh / lan trong trại.
+sub: 3 | 0.8-8.0 | Lính phương bắc / chưa quen / nắng ẩm, nước độc. / Lính ốm / nằm kín các lều.
+sub: 4 | 0.4-9.2 | Khói bếp ít đi / là bên kia đói. / Em cũng từng đói / ở Ung Châu… / nên em không vui / như em tưởng.

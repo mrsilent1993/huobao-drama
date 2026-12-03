@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-n5-hai-tuong-tong.plan.txt nn1077-n5-hai-tuong-tong.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Hai tướng cầm quân / mỗi người / một ý
+end: Tối nay 19h / Thủy chiến Đông Kênh →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-n5-hai-tuong-tong-1.mp4 | Trại Tống · đầu năm 1077 · dựng lại
+clip: nn1077-n5-hai-tuong-tong-2.mp4 | 
+clip: nn1077-n5-hai-tuong-tong-3.mp4 | 
+clip: nn1077-n5-hai-tuong-tong-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.8-9.2 | Trong trại Tống, / hai tướng cầm quân / không cùng một ý. / Chủ tướng Quách Quỳ / muốn đi chậm mà chắc.
+sub: 2 | 0.8-9.2 | Phó tướng Triệu Tiết / muốn đánh nhanh, / vượt núi / tiến thẳng về Thăng Long / trước khi cạn lương.
+sub: 3 | 0.4-9.2 | Một người muốn nhanh, / một người muốn chắc. / Lính như tôi / chỉ biết đứng giữa… / và chờ lệnh.
+sub: 4 | 0.4-9.2 | Nghe đồn bên kia / hai tướng không hợp nhau. / Bên này, / cai đội với em / cũng không hợp… / chuyện cắm tre.

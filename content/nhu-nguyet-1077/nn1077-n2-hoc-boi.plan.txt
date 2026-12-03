@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-n2-hoc-boi.plan.txt nn1077-n2-hoc-boi.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Mai đi đánh / bằng đường biển / mà chưa biết bơi
+end: Tối nay 19h / Khâm Châu, Liêm Châu →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-n2-hoc-boi-1.mp4 | Bờ biển · năm 1075
+clip: nn1077-n2-hoc-boi-2.mp4 | 
+clip: nn1077-n2-hoc-boi-3.mp4 | 
+clip: nn1077-n2-hoc-boi-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Mai lên thuyền / vượt biển đánh Tống… / mà em / chưa biết bơi. / Mít ơi, / dạy tao bơi nhanh!
+sub: 2 | 0.8-9.2 | Đánh bằng đường biển / cần lính quen sóng nước. / Cả bãi biển / tập chèo, / tập bơi / từ sáng đến tối.
+sub: 3 | 0.4-9.2 | Mít bảo: / nằm ngửa, thả lỏng / là tự nổi lên. / Tao nằm ngửa, / thả lỏng hết cỡ… / tao chìm.
+sub: 4 | 0.4-9.2 | Thôi, / tao không bơi nữa. / Tao ôm chặt mái chèo. / Mái chèo nổi / thì tao nổi. / Đơn giản!

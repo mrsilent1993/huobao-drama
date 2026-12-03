@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-n8-ai-ban-danh-se-chem.plan.txt nn1077-n8-ai-ban-danh-se-chem.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Ai bàn đánh / sẽ chém!
+end: Tối nay 19h / Nam quốc sơn hà →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-n8-ai-ban-danh-se-chem-1.mp4 | Trại Tống · đầu năm 1077 · dựng lại
+clip: nn1077-n8-ai-ban-danh-se-chem-2.mp4 | 
+clip: nn1077-n8-ai-ban-danh-se-chem-3.mp4 | 
+clip: nn1077-n8-ai-ban-danh-se-chem-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.8-9.2 | Sau trận vượt sông / không thành, / chủ tướng Quách Quỳ / ra lệnh cả quân / đóng trại, / không đánh nữa.
+sub: 2 | 0.8-9.2 | Sử chép, / ông còn hạ lệnh: / ai bàn đánh / sẽ chém. / Cả đại quân / chuyển sang chờ đợi.
+sub: 3 | 0.4-9.2 | Không được đánh, / không được rút. / Ngày nào cũng / ngồi nhìn sông… / nhìn đến thuộc / từng con sóng.
+sub: 4 | 0.4-9.2 | Bên kia / ai bàn đánh thì bị chém. / Bên này / ai bàn nghỉ / thì bị cai đội… / bắt cắm tre.

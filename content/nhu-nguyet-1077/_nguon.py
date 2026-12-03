@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Loạt "Như Nguyệt 1075–1077": 8 tập chính (19h, dưới 2 phút) + 8 tập nhỏ (12h, 4 clip, khoảng 39 giây).
+"""Loạt "Như Nguyệt 1075–1077", lịch 10 ngày (03/12): 10 tập chính (19h, 6–8 clip, 50–80 giây) + 10 tập nhỏ (12h, 4 clip, khoảng 39 giây).
 Dùng chung khung dựng `../bach-dang-1288/_nt_engine.py`.
-Tập chính c1–c8 làm lại 02/12 theo kiểu trailer: nội dung clip ở `_tap_chinh.py` (phần c1–c8 dưới đây chỉ còn
+Tập chính c1–c10 làm lại 02–03/12 theo kiểu trailer: nội dung clip ở `_tap_chinh.py` (phần c1–c10 dưới đây chỉ còn
 dùng cho nguồn sử, đăng bài, tên file).
-Chạy: python3 _nguon.py            → dựng 8 tập nhỏ n1–n8
+Chạy: python3 _nguon.py            → dựng 10 tập nhỏ n1–n10
       python3 _nguon.py c3 n5       → tập chính 3 (qua _tap_chinh.py) và tập nhỏ 5
 """
 import os
@@ -176,13 +176,13 @@ def dang(tieu_de, mo_ta, hoi, ghim, tra_loi, the, nguon="Đại Việt sử ký 
 
 COMMON = dict(loat="Như Nguyệt 1077", loat_tag="#nhunguyet1077", loat_fb="#NhuNguyet1077", tag="#lythuongkiet",
               tag_fb="#LyThuongKiet", base_t=BASE_LY, dir=HERE,
-              the_duoi="như nguyệt 1077, sông như nguyệt")
+              the_duoi="như nguyệt 1077, sông như nguyệt", so_tieu_de=True)
 
 
 def ep(key, so, slug, title, era, hook, end, clips, mach, lich_su, d, nho=False):
     e = dict(COMMON, so=so, base=f"nn1077-{key}-{slug}", title=title, era=era, hook=hook, end=end, clips=clips,
              scenes=scenes_for(clips), mach=mach, lich_su=lich_su, dang=d,
-             loai="tập nhỏ" if nho else "tập", tong="/8", gio="12h trưa" if nho else "19h tối",
+             loai="tập nhỏ" if nho else "tập", tong="/10", gio="12h trưa" if nho else "19h tối",
              dat_xem=("tập nhỏ, đăng 12h" if nho else "tập chính, đăng 19h") + f" · {len(clips)} clip")
     return e
 
@@ -385,7 +385,7 @@ EPS["c4"] = ep("c4", "4", "phong-tuyen-nhu-nguyet", "Phòng tuyến sông Như N
          "(Về Lý Kế Nguyên) \"Lý Kế Nguyên chỉ huy thủy quân chặn đường thủy quân Tống ngoài biển, nên quân Tống trên bộ thiếu thuyền vượt sông.\""],
         "sông như nguyệt, sông cầu, phòng tuyến, lý kế nguyên, quách quỳ, 1076", alt=["POV: Chặt tre / cho cả một phòng tuyến", "Bên kia như cái chợ / bên này như quầy hàng"]))
 
-EPS["c5"] = ep("c5", "5", "dem-vuot-song", "Đêm quân Tống vượt sông", "early 1077, the Song crossing of the Như Nguyệt",
+EPS["c7"] = ep("c7", "7", "dem-vuot-song", "Đêm quân Tống vượt sông", "early 1077, the Song crossing of the Như Nguyệt",
                "Đá to bằng cái nồi / bay qua sông / suốt ngày đêm", "Follow để xem / Nam quốc sơn hà →", [
     C("TB", "narr", 0.8, 9.2, "Quân Tống / dựng máy bắn đá / bờ bắc, / ném đá / sang lũy bên này / suốt ngày đêm.",
       "grand shot along the trebuchets, see the spectacle below", label="Như Nguyệt · đầu năm 1077",
@@ -437,7 +437,7 @@ EPS["c5"] = ep("c5", "5", "dem-vuot-song", "Đêm quân Tống vượt sông", "
         ["(Về diễn biến) \"Sử chép quân Tống có lúc vượt sông phá được phòng tuyến, quân Lý phải phản công mới đẩy lui được; các nguồn chép chi tiết khác nhau.\""],
         "vượt sông như nguyệt, máy bắn đá, cầu phao, 1077", alt=["Đá to bằng cái nồi / bay qua sông", "Lùi mà không vỡ / mới là lùi giỏi"]))
 
-EPS["c6"] = ep("c6", "6", "nam-quoc-son-ha", "Nam quốc sơn hà", "early 1077, a night on the Như Nguyệt front",
+EPS["c8"] = ep("c8", "8", "nam-quoc-son-ha", "Nam quốc sơn hà", "early 1077, a night on the Như Nguyệt front",
                "Bài thơ / vang lên giữa đêm / bên sông Như Nguyệt", "Follow để xem / Đêm vượt sông tập kích →", [
     C("NB", "tu", 0.4, 9.2, "Đêm nay / quân mình đang mỏi. / Người ta đồn / trong đền bên sông / có tiếng đọc thơ. / Em đi xem.",
       "night on the rampart: Anh Tư whispers to Mít, nodding toward a faint glow of a temple behind the rampart, then gets up; only Anh Tư speaks",
@@ -481,7 +481,7 @@ EPS["c6"] = ep("c6", "6", "nam-quoc-son-ha", "Nam quốc sơn hà", "early 1077,
         alt=["Nam quốc sơn hà / Nam đế cư", "Không biết chữ Hán / mà nổi da gà"],
         nguon="Việt điện u linh, Lĩnh Nam chích quái (truyền tụng); Đại Việt sử ký toàn thư"))
 
-EPS["c7"] = ep("c7", "7", "tap-kich-dem", "Đêm vượt sông tập kích", "early 1077, the Lý night raid across the Như Nguyệt",
+EPS["c9"] = ep("c9", "9", "tap-kich-dem", "Đêm vượt sông tập kích", "early 1077, the Lý night raid across the Như Nguyệt",
                "Gần sáu mươi tuổi / ông vẫn đích thân / vượt sông đánh đêm", "Follow để xem / tập cuối: Giảng hòa →", [
     C("TB", "narr", 0.8, 9.2, "Bờ bắc, / trại Tống / ngày một im lặng. / Thuyền không tới, / lương cạn dần, / bệnh dịch lan ra.",
       "slow sad crane over the Song camp, see the spectacle below", label="Bờ bắc Như Nguyệt · đầu năm 1077",
@@ -530,7 +530,7 @@ EPS["c7"] = ep("c7", "7", "tap-kich-dem", "Đêm vượt sông tập kích", "ea
         "tập kích đêm, triệu tiết, quách quỳ, trại tống, 1077", icon="🔥",
         alt=["POV: Đi đánh đêm / mà tim đập to quá", "Ngựa sổng / định bắt về cày ruộng"]))
 
-EPS["c8"] = ep("c8", "8", "giang-hoa", "Giảng hòa", "spring 1077 to 1079, the end of the war with the Song",
+EPS["c10"] = ep("c10", "10", "giang-hoa", "Giảng hòa", "spring 1077 to 1079, the end of the war with the Song",
                "Đang thắng thế / mà xin hòa?", "Hết loạt Như Nguyệt / Cảm ơn cả nhà!", [
     C("GH", "narr", 0.8, 9.2, "Mùa xuân 1077, / Lý Thường Kiệt / sai người / sang trại Tống / xin giảng hòa.",
       "misty river, slow tracking beside the envoys' boat, see the spectacle below", label="Như Nguyệt · mùa xuân năm 1077",
@@ -582,8 +582,120 @@ EPS["c8"] = ep("c8", "8", "giang-hoa", "Giảng hòa", "spring 1077 to 1079, the
         alt=["Đang thắng thế / mà xin hòa?", "Thắng ván cờ / thì bắt người thua khao"]))
 
 # ═════════════════════════ TẬP NHỎ (4 clip) ═════════════════════════
-EPS["n1"] = ep("n1", "1", "hoc-boi", "Học bơi trước khi ra biển", "1075, before the sea expedition",
-               "POV: Mai đi đánh / bằng đường biển / mà chưa biết bơi", "Tối nay 19h / Ngồi yên đợi giặc? →", [
+# ═════════════ Lịch 10 ngày (03/12): bối cảnh, người nói thêm cho tập nhỏ mới và hai tập chính mới ═════════════
+SONG_GEN = ("two Song generals in dark iron lamellar with neck-guard helmets, seen ONLY FROM BEHIND (their faces are never "
+            "visible)")
+E.WHO.update(pt="THE YOUNG SONG AIDE (an unnamed fictional officer)")
+E.NAME.update(pt="Lính hầu Tống")
+E.VOICE.update(pt=("a tired, quiet male voice of a young Song soldier in his 20s speaking Vietnamese with a slight "
+                   "foreign accent, every word clear, homesick"))
+SC.update({
+    "CB": S("Chợ biên giới bị đóng",
+            f"SCENE CB (keep IDENTICAL in every clip of this scene): a small border market in a green limestone valley in "
+            f"1074, a wooden palisade gate being closed by a few Song border guards in red-brown padded coats and soft "
+            f"cloth caps, empty bamboo stalls, a few sacks of salt stacked behind the gate on the Song side; Anh Tư stands "
+            f"outside the gate with an empty shoulder pole and two baskets beside {MIT}.",
+            "Cinematic shot of a small border market in a green limestone valley, a wooden palisade gate being closed by "
+            "guards in red-brown padded coats, empty bamboo stalls, sacks of salt behind the gate, {FACE}, outside the "
+            "gate with an empty shoulder pole and two baskets beside a thin young soldier",
+            "wooden gate creaking, murmuring villagers, wind, a low pulse"),
+    "BM": S("Bến sông biên giới, thuyền muối bị thu",
+            "SCENE BM: a river landing on the Song side of the border in 1074, a row of small wooden salt boats of the "
+            "border villages tied up and guarded by Song soldiers in red-brown padded coats; local villagers in indigo "
+            "cotton watch from the bank; further down the river, the same boats being refitted with oars while Song "
+            "soldiers practise rowing.",
+            "Cinematic shot of a river landing, a row of small wooden salt boats tied up and guarded by soldiers in "
+            "red-brown padded coats, villagers in indigo cotton watching from the bank, further down soldiers practising "
+            "rowing in the same boats",
+            "water lapping, oars, shouted counts, a low drum"),
+    "TQ": S("Lều tướng Tống trên đường hành quân",
+            f"SCENE TQ (keep IDENTICAL in every clip of this scene): night inside a Song command tent on a mountain march "
+            f"in early 1077: oil lamps, a low table with a map showing only blurred ink marks, {SONG_GEN}, standing on "
+            f"opposite sides of the table; a YOUNG SONG AIDE, an unnamed fictional soldier in his 20s in a red-brown padded "
+            f"coat, holds a lamp by the tent flap.",
+            "Cinematic night shot inside an army command tent, oil lamps, a low table with a map showing only blurred "
+            "marks, two generals in dark iron lamellar seen only from behind on opposite sides of the table, a young aide "
+            "in a red-brown padded coat holding a lamp by the tent flap",
+            "canvas flapping, lamp hiss, wind in the mountains, a low drum"),
+    "VO": S("Trại voi chiến trên đường lên ải",
+            f"SCENE VO (keep IDENTICAL in every clip of this scene): a Lý army stop in a green valley below the northern "
+            f"limestone mountains in early 1077, EXACTLY THREE war elephants with Lý mahouts in brown cotton sitting on "
+            f"their necks, piles of banana trunks and grass; Anh Tư holds a basket of cut banana trunk beside {MIT}; "
+            f"{CAI} watches with his arms crossed.",
+            "Cinematic shot of an army stop in a green valley below limestone mountains, exactly three war elephants with "
+            "mahouts in brown cotton on their necks, piles of banana trunks and grass, {FACE}, holding a basket of cut "
+            "banana trunk beside a thin young soldier, a gruff squad leader watching with crossed arms",
+            f"elephants rumbling and flapping ears, birds, mahouts' calls, {EPIC} low"),
+    "AQ": S("Ải biên giới phía bắc",
+            "SCENE AQ (keep IDENTICAL in every clip of this scene): dawn mist in a narrow pass between steep limestone "
+            "mountains on the northern border in early 1077, a long Song column marching south down the stone road: "
+            "infantry in red-brown and grey padded coats with long spears and large crossbows, a few horsemen, ox carts "
+            "of grain; at the roadside on horseback the SONG STAFF OFFICER, an unnamed fictional officer in his 50s with a "
+            "grey-streaked beard in a dark padded coat over dark iron lamellar.",
+            "Epic cinematic shot at dawn mist of a narrow pass between steep limestone mountains, a long column of "
+            "soldiers in red-brown and grey padded coats with long spears marching south down a stone road, ox carts of "
+            "grain, an officer in his 50s with a grey-streaked beard on horseback at the roadside",
+            f"thousands of feet, ox carts creaking, horses, wind, {EPIC} heavy"),
+    "CL": S("Thung lũng Chi Lăng",
+            "SCENE CL: a long green valley between steep limestone walls (Chi Lăng) in early 1077, morning mist; far away "
+            "on the valley floor a line of Lý war elephants with mahouts and foot soldiers with rattan shields blocking "
+            "the road; the Lý commander is seen ONLY from behind and far away.",
+            "Epic aerial of a long green valley between steep limestone walls in morning mist, far away on the valley "
+            "floor a line of war elephants with mahouts and foot soldiers with rattan shields blocking the road",
+            f"elephants trumpeting far away, wind, drums echoing off the cliffs, {EPIC} rising"),
+})
+
+# ───── Hai tập chính mới (nội dung clip ở _tap_chinh.py; ở đây giữ nguồn sử, đăng bài, tên file) ─────
+EPS["c5"] = ep("c5", "5", "thuy-chien-dong-kenh", "Thủy chiến Đông Kênh", "late 1076 to early 1077, the naval war off the coast",
+               "", "", [], [],
+               ["**Sử chép (A/B):** thủy quân Tống (tướng Dương Tùng Tiên) từ Quảng Đông, Lôi Châu theo đường biển định vào sông Bạch Đằng, chở quân và lương tiếp ứng đại quân bộ; tướng Lý Kế Nguyên đem thủy quân chặn đánh ở Đông Kênh (vùng cửa biển Quảng Ninh), thuyền Tống không vào được sông, phải lui. Số trận \"hơn mười\" theo một số sách hiện đại tổng hợp từ sử Tống, mức B.",
+                "**Sử chép (A):** kế hoạch của Tống là bộ binh qua đường núi, thủy quân theo đường biển, gặp nhau ở sông rồi tiến về Thăng Long; thủy quân bị chặn nên bộ binh đến Như Nguyệt mà không có thuyền qua sông.",
+                "**Hư cấu:** Anh Tư ôm cọc tre, lời cai đội, lời quan chủ chiến (dựng lại)."],
+               dang("Thủy chiến Đông Kênh", "",
+                    "Theo bạn, nếu thủy quân Tống vào được sông thì trận Như Nguyệt sẽ ra sao?", "",
+                    ["(Về Lý Kế Nguyên) \"Lý Kế Nguyên là tướng thủy quân nhà Lý, chặn thủy quân Tống ở vùng Đông Kênh, cửa biển Quảng Ninh.\"",
+                     "(Về số trận) \"Con số hơn mười trận là theo sách hiện đại tổng hợp từ sử Tống, nên chỉ coi là mức tham khảo.\""],
+                    "thủy chiến đông kênh, lý kế nguyên, thủy quân nhà lý", icon="🌊",
+                    alt=["Thuyền Tống định vào sông / ngoài biển có người chặn"]))
+EPS["c6"] = ep("c6", "6", "chi-lang-duong-den-song", "Chi Lăng, đường đến sông", "January 1077, the Song march from the border to the Như Nguyệt",
+               "", "", [], [],
+               ["**Sử chép (A/B):** khoảng ngày 8 tháng 1 năm 1077 (dương lịch) đại quân Tống do Quách Quỳ, Triệu Tiết chỉ huy vượt biên giới vào Lạng Sơn; tướng Thân Cảnh Phúc dùng voi chiến chặn ở ải Quyết Lý, rồi lui về Chi Lăng, sau đó rút vào rừng đánh du kích; khoảng ngày 18 tháng 1 quân Tống đến bờ bắc sông Như Nguyệt.",
+                "**Lưu ý:** tên \"ải Nam Quan\" dùng theo cách gọi quen thuộc ngày nay; ngày tháng các sách quy đổi có chênh vài ngày.",
+                "**Hư cấu:** lời quan quân Tống (không tên), lời cai đội và Anh Tư."],
+               dang("Chi Lăng, đường đến sông", "",
+                    "Bạn đã từng đi qua Chi Lăng, Lạng Sơn chưa?", "",
+                    ["(Về Thân Cảnh Phúc) \"Thân Cảnh Phúc là tù trưởng vùng Lạng Sơn, phò mã nhà Lý, chỉ huy đánh chặn quân Tống ở biên giới.\"",
+                     "(Về ngày tháng) \"Ngày quân Tống vượt biên và đến sông Như Nguyệt là quy đổi sang dương lịch, các sách chênh nhau vài ngày.\""],
+                    "chi lăng, thân cảnh phúc, voi chiến, ải quyết lý, 1077", icon="🐘",
+                    alt=["Voi chiến chặn đường núi / rồi biến vào rừng"]))
+
+# ═════════════════ TẬP NHỎ (12h trưa, 4 clip, khoảng 39 giây), lịch 10 ngày ═════════════════
+EPS["n1"] = ep("n1", "1", "cho-bien-gioi", "Chợ biên giới đóng cửa", "1074, the border markets closed by the Song",
+               "POV: Đi chợ mua muối / mà chợ biên giới / đóng cửa", "Tối nay 19h / Ngồi yên đợi giặc? →", [
+    C("CB", "tu", 0.4, 9.2, "Em xuống chợ biên giới / mua muối cho cả đội. / Đến nơi… / chợ đóng cửa. / Muối thì / bên kia giữ hết.",
+      "medium shot of Anh Tư arriving at the closing palisade gate with his empty baskets, looking at the salt sacks behind it, then turning to the camera with a resigned shrug; Mít beside him; only Anh Tư speaks",
+      label="Chợ biên giới · năm 1074", end="Anh Tư shrugging at the closed gate"),
+    C("BM", "narr", 0.8, 9.2, "Từ năm 1073, / quan Tống ở biên giới / cấm dân hai bên / buôn bán, / thu cả thuyền muối / của các động.",
+      "slow wide shot along the row of seized salt boats tied up at the landing, Song guards standing by, villagers watching quietly from the bank; nobody is hurt",
+      end="the row of seized salt boats"),
+    C("BM", "narr", 0.8, 9.2, "Thuyền thu được / đem về luyện thủy quân. / Ai cũng hiểu: / bên kia đang chuẩn bị / một trận lớn.",
+      "slow push down the river to the same small boats now fitted with new oars, Song soldiers practising rowing in lines to a drum",
+      end="Song soldiers rowing in lines"),
+    C("CB", "tu", 0.4, 9.2, "Cơm không muối / thì em vẫn ăn. / Nhưng chợ đóng, / thuyền bị thu… / thì em hiểu: / sắp có chuyện lớn rồi.",
+      "medium shot of Anh Tư walking away from the closed gate with his empty baskets, then stopping, turning back and speaking to the camera seriously; only Anh Tư speaks",
+      chuyen="fadeblack:0.4", end="Anh Tư looking back at the closed gate"),
+], ["Tập nhỏ mở loạt, đăng 12h ngày 1: nguyên nhân gần của cuộc chiến (Tống cấm chợ, thu thuyền muối), dẫn vào tập chính 19h \"Ngồi yên đợi giặc?\"."],
+   ["**Sử chép (B):** những năm 1073–1075, quan Tống ở biên giới (Thẩm Khởi, rồi Lưu Di) cấm dân hai bên buôn bán, thu thuyền của các động để luyện thủy quân, chuẩn bị đánh Đại Việt; sử Việt và *Tống sử* đều nhắc đây là một nguyên nhân dẫn đến cuộc chiến.",
+    "**Hư cấu:** Anh Tư đi mua muối, lời thoại."],
+   dang("Chợ biên giới đóng cửa", "Năm 1074, Anh Tư xuống chợ biên giới mua muối… thì chợ đóng cửa 🧂 Quan Tống ở biên giới cấm dân hai bên buôn bán, thu cả thuyền muối của các động đem về luyện thủy quân. Ai cũng hiểu: bên kia đang chuẩn bị một trận lớn.",
+        "Theo bạn, đóng chợ biên giới thì ai thiệt nhất?", "Tối nay 19h: tập 1 \"Ngồi yên đợi giặc?\" ⚔️",
+        ["(Về chuyện cấm chợ) \"Những năm 1073–1075, quan Tống ở biên giới cấm buôn bán và thu thuyền của các động để luyện thủy quân; sử hai bên đều nhắc.\""],
+        "cấm chợ biên giới, thẩm khởi, lưu di, nguyên nhân chiến tranh tống việt", icon="🧂",
+        alt=["Chợ đóng, thuyền bị thu / sắp có chuyện lớn"]),
+   nho=True)
+
+EPS["n2"] = ep("n2", "2", "hoc-boi", "Học bơi trước khi ra biển", "1075, before the sea expedition",
+               "POV: Mai đi đánh / bằng đường biển / mà chưa biết bơi", "Tối nay 19h / Khâm Châu, Liêm Châu →", [
     C("HB", "tu", 0.4, 9.2, "Mai lên thuyền / vượt biển đánh Tống… / mà em / chưa biết bơi. / Mít ơi, / dạy tao bơi nhanh!",
       "medium shot of Anh Tư standing waist-deep in the calm water at sunset, panicking a little, grabbing Mít's arm; only Anh Tư speaks",
       label="Bờ biển · năm 1075", end="Anh Tư grabbing Mít's arm"),
@@ -596,16 +708,16 @@ EPS["n1"] = ep("n1", "1", "hoc-boi", "Học bơi trước khi ra biển", "1075,
     C("HB", "tu", 0.4, 9.2, "Thôi, / tao không bơi nữa. / Tao ôm chặt mái chèo. / Mái chèo nổi / thì tao nổi. / Đơn giản!",
       "medium shot of Anh Tư dripping, hugging a long wooden oar tightly with both arms, nodding firmly to the camera; Mít laughs silently; only Anh Tư speaks",
       chuyen="fadeblack:0.4", end="Anh Tư hugging the oar"),
-], ["Tập nhỏ mở màn, đăng 12h ngày 1, dẫn vào tập chính 19h."],
+], ["Tập nhỏ đăng 12h ngày 2, trước tập chính \"Khâm Châu, Liêm Châu\" (thủy quân đổ bộ)."],
    ["**Dựng lại:** việc luyện thủy quân trước khi vượt biển là hình dung, sử không ghi chi tiết.", "**Hư cấu:** toàn bộ tình huống."],
    dang("Học bơi trước khi ra biển", "Mai lên thuyền vượt biển đánh Tống… mà Anh Tư chưa biết bơi 😅 Mít dạy: nằm ngửa thả lỏng là nổi. Anh Tư nằm ngửa… và chìm.",
-        "Bạn biết bơi từ năm mấy tuổi?", "Tối nay 19h: tập 1 \"Ngồi yên đợi giặc?\" ⚔️",
+        "Bạn biết bơi từ năm mấy tuổi?", "Tối nay 19h: tập 2 \"Khâm Châu, Liêm Châu\" 🌊",
         ["(Về chuyện thật hay không) \"Tập nhỏ này là tình huống tưởng tượng cho vui trước chuyến vượt biển năm 1075.\""],
         "học bơi, thủy quân nhà lý, 1075", icon="🏊", nguon="tình huống tưởng tượng", alt=["Nằm ngửa thả lỏng / là nổi… / tao chìm"]),
    nho=True)
 
-EPS["n2"] = ep("n2", "2", "dan-bo-cao", "Dán bố cáo dọc đường", "early 1076, on the march to Ung Châu",
-               "POV: Bạn được giao / dán bố cáo / mà không biết chữ", "Tối nay 19h / Khâm Châu, Liêm Châu →", [
+EPS["n3"] = ep("n3", "3", "dan-bo-cao", "Dán bố cáo dọc đường", "early 1076, on the march to Ung Châu",
+               "POV: Bạn được giao / dán bố cáo / mà không biết chữ", "Tối nay 19h / 42 ngày vây Ung Châu →", [
     C("DN", "cai", 0.4, 9.2, "Dán cái này / dọc đường đi. / Dân Tống / đọc được / thì họ biết / mình sang làm gì.",
       "the squad leader hands a roll of papers toward Anh Tư out of frame and points at the roadside board; Anh Tư is out of frame",
       label="Đường sang Ung Châu · năm 1076", end="the squad leader pointing at the board"),
@@ -618,34 +730,12 @@ EPS["n2"] = ep("n2", "2", "dan-bo-cao", "Dán bố cáo dọc đường", "early
     C("DN", "tu", 0.4, 9.2, "Đánh trận / mà còn viết / thư giải thích / cho dân bên kia. / Ông cha mình / lịch sự thật.",
       "medium shot of Anh Tư smoothing the paper flat with respect, then speaking to the camera with a mild smile; only Anh Tư speaks",
       chuyen="fadeblack:0.4", end="Anh Tư smoothing the paper"),
-], ["Tập nhỏ đăng 12h ngày 2, trước tập chính \"Khâm Châu, Liêm Châu\"."],
+], ["Tập nhỏ đăng 12h ngày 3, trước tập chính \"42 ngày vây Ung Châu\"."],
    ["**Sử chép (A/B):** Lý Thường Kiệt cho yết bài *Phạt Tống lộ bố văn* dọc đường, nêu lý do đem quân sang (sử Tống và sử Việt đều nhắc).", "**Hư cấu:** Anh Tư dán ngược, lời thoại."],
    dang("Dán bố cáo dọc đường", "Anh Tư được giao dán bố cáo dọc đường… mà không biết chữ 😅 Đó là Phạt Tống lộ bố văn: Lý Thường Kiệt sai yết dọc đường để nói rõ lý do đem quân sang.",
-        "Bạn có biết Phạt Tống lộ bố văn nói gì không?", "Tối nay 19h: tập 2 \"Khâm Châu, Liêm Châu\" 🌊",
+        "Bạn có biết Phạt Tống lộ bố văn nói gì không?", "Tối nay 19h: tập 3 \"42 ngày vây Ung Châu\" 🧱",
         ["(Về bố cáo) \"Phạt Tống lộ bố văn được yết dọc đường quân Lý đi qua, nói rõ lý do đem quân sang đất Tống.\""],
         "phạt tống lộ bố văn, bố cáo, 1076", icon="📜", alt=["Dán bố cáo / mà dán ngược"]),
-   nho=True)
-
-EPS["n3"] = ep("n3", "3", "thang-may", "Thang mây là gì?", "early 1076, the siege of Ung Châu",
-               "POV: Bạn sợ độ cao / mà được giao / trèo thang mây đầu tiên", "Tối nay 19h / 42 ngày vây Ung Châu →", [
-    C("UC", "tu", 0.4, 9.2, "Cái này / gọi là thang mây. / Cao gần bằng tường thành. / Em được giao / trèo lên đầu tiên.",
-      "medium shot of Anh Tư at the foot of a tall wheeled siege ladder, looking up at it, swallowing, then speaking to the camera; only Anh Tư speaks",
-      label="Ung Châu · năm 1076", end="Anh Tư looking up at the siege ladder"),
-    C("UC", "narr", 0.8, 9.2, "Thang mây / là thang lớn / đặt trên bánh xe, / đẩy sát tường thành / cho quân leo lên.",
-      "wide shot: a team of soldiers pushes a tall wheeled siege ladder slowly toward the wall under the cover of shields",
-      end="the siege ladder rolling toward the wall"),
-    C("UC", "tu", 0.4, 9.2, "Lên được nửa đường… / nhìn xuống / thấy Mít / nhỏ như con kiến. / Mít ơi, / giữ chặt chân thang!",
-      "high angle: Anh Tư halfway up the ladder clinging to a rung, looking down at tiny Mít holding the base; only Anh Tư speaks",
-      end="Anh Tư clinging halfway up the ladder"),
-    C("UC", "cai", 0.4, 9.2, "Tư! / Leo nhanh lên! / Phía sau còn cả đội! / Leo chậm / thì người ta / leo lên đầu mày đấy!",
-      "the squad leader at the foot of the ladder shouts up, while a line of soldiers waits impatiently on the rungs below Anh Tư; Anh Tư is out of frame",
-      chuyen="fadeblack:0.4", end="soldiers waiting on the rungs"),
-], ["Tập nhỏ đăng 12h ngày 3, trước tập chính \"42 ngày vây Ung Châu\"."],
-   ["**Dựng lại:** thang mây (thang lớn có bánh xe) là khí cụ công thành thời ấy; hình dáng cụ thể là hình dung.", "**Hư cấu:** Anh Tư, lời thoại."],
-   dang("Thang mây là gì?", "Thang mây là thang lớn đặt trên bánh xe, đẩy sát tường thành cho quân leo lên 🪜 Anh Tư sợ độ cao mà được giao trèo đầu tiên.",
-        "Bạn có sợ độ cao không?", "Tối nay 19h: tập 3 \"42 ngày vây Ung Châu\" 🧱",
-        ["(Về thang mây) \"Thang mây là thang công thành lớn, đặt trên bánh xe; hình dáng trong video là dựng lại.\""],
-        "thang mây, công thành, ung châu", icon="🪜", alt=["Leo chậm / thì người ta leo lên đầu mày"]),
    nho=True)
 
 EPS["n4"] = ep("n4", "4", "nhu-nguyet-bay-gio", "Sông Như Nguyệt bây giờ ở đâu?", "1076, the Như Nguyệt river",
@@ -671,30 +761,54 @@ EPS["n4"] = ep("n4", "4", "nhu-nguyet-bay-gio", "Sông Như Nguyệt bây giờ 
         "sông như nguyệt ở đâu, sông cầu, bắc ninh", icon="🗺️", alt=["Qua sông Cầu / nhớ vẫy tay chào lũy cũ"]),
    nho=True)
 
-EPS["n5"] = ep("n5", "5", "linh-gac-hai-bo", "Lính gác hai bờ", "early 1077, quiet days on the Như Nguyệt front",
-               "POV: Lính gác hai bờ / ngáp cùng một lúc", "Tối nay 19h / Đêm quân Tống vượt sông →", [
-    C("NB", "narr", 0.8, 9.2, "Có những ngày / hai bên không đánh. / Lính gác hai bờ / đứng nhìn nhau / cách một dòng sông.",
-      "wide shot across the river: a Lý sentry on the rampart and a Song sentry on the far bank, both standing still with spears, the river flowing between",
-      label="Như Nguyệt · đầu năm 1077", end="two sentries facing each other across the river"),
-    C("NB", "tu", 0.4, 9.2, "Ông lính bên kia / ngáp. / Tao cũng ngáp. / Ông ấy gãi đầu, / tao cũng gãi đầu. / Như soi gương.",
-      "Anh Tư on guard whispers to Mít while across the river the Song sentry yawns and scratches his head, and Anh Tư unconsciously does exactly the same at the same moment; only Anh Tư speaks",
-      end="Anh Tư and the far sentry scratching their heads at the same time"),
-    C("NB", "tu", 0.4, 9.2, "Hai bên / đánh nhau thì đánh… / nhưng buồn ngủ / thì giống hệt nhau. / Chắc ông ấy / cũng nhớ nhà.",
-      "medium shot of Anh Tư leaning on his spear, looking across at the far sentry with a quiet kind face; only Anh Tư speaks",
-      end="Anh Tư leaning on his spear"),
-    C("NB", "cai", 0.4, 9.2, "Tư! / Gác chứ không phải / soi gương! / Ngáp thì / ngáp vào trong lũy! / Mở to mắt ra!",
-      "the squad leader appears behind the sentry post and snaps the order toward Anh Tư out of frame; Anh Tư is out of frame",
-      chuyen="fadeblack:0.4", end="the squad leader glaring"),
-], ["Tập nhỏ đăng 12h ngày 5, trước tập chính \"Đêm quân Tống vượt sông\". Lính Tống dựng thông cảm, không bêu riếu; Anh Tư không nói chuyện với lính Tống."],
-   ["**Dựng lại:** những ngày giằng co hai bờ (sử chép hai bên cầm cự nhiều tuần).", "**Hư cấu:** toàn bộ tình huống."],
-   dang("Lính gác hai bờ", "Có những ngày hai bên không đánh, lính gác hai bờ Như Nguyệt chỉ đứng nhìn nhau 👀 Bên kia ngáp, bên này ngáp; bên kia gãi đầu, bên này gãi đầu… như soi gương.",
-        "Bạn nghĩ lính hai bên lúc ấy có nhớ nhà không?", "Tối nay 19h: tập 5 \"Đêm quân Tống vượt sông\" 🌙",
-        ["(Về chuyện thật hay không) \"Tình huống ngáp cùng lúc là tưởng tượng; việc hai bên giằng co nhiều tuần trên hai bờ là sử chép.\""],
-        "lính gác, hai bờ như nguyệt, giằng co", icon="👀", nguon="tình huống tưởng tượng dựa trên sử chép", alt=["Ngáp cùng lúc / như soi gương"]),
+EPS["n5"] = ep("n5", "5", "hai-tuong-tong", "Hai tướng Tống bất hòa", "early 1077, the Song command on the march",
+               "Hai tướng cầm quân / mỗi người / một ý", "Tối nay 19h / Thủy chiến Đông Kênh →", [
+    C("TQ", "narr", 0.8, 9.2, "Trong trại Tống, / hai tướng cầm quân / không cùng một ý. / Chủ tướng Quách Quỳ / muốn đi chậm mà chắc.",
+      "slow push-in from the tent flap toward the two generals seen only from behind on opposite sides of the map table; one taps the map slowly, the other folds his arms",
+      label="Trại Tống · đầu năm 1077 · dựng lại", end="the two generals from behind at the map table"),
+    C("TQ", "narr", 0.8, 9.2, "Phó tướng Triệu Tiết / muốn đánh nhanh, / vượt núi / tiến thẳng về Thăng Long / trước khi cạn lương.",
+      "slow sideways move: one general, seen only from behind, sweeps his hand across the map toward the south; the other, also from behind, shakes his head; the aide by the flap lowers his eyes",
+      end="the aide lowering his eyes by the tent flap"),
+    C("TQ", "pt", 0.4, 9.2, "Một người muốn nhanh, / một người muốn chắc. / Lính như tôi / chỉ biết đứng giữa… / và chờ lệnh.",
+      "medium shot of the young aide just outside the tent in the cold night, holding the lamp, speaking quietly to a fellow Song soldier; tired and human, never a joke; only the aide speaks",
+      end="the young aide with the lamp in the cold night"),
+    C("NB", "tu", 0.4, 9.2, "Nghe đồn bên kia / hai tướng không hợp nhau. / Bên này, / cai đội với em / cũng không hợp… / chuyện cắm tre.",
+      "medium shot of Anh Tư on the rampart planting a bamboo stake, glancing sideways at the squad leader, then speaking to the camera with a mild sheepish smile; only Anh Tư speaks",
+      chuyen="fadeblack:0.4", end="Anh Tư planting a bamboo stake"),
+], ["Tập nhỏ đăng 12h ngày 5, trước tập chính \"Thủy chiến Đông Kênh\". Hai tướng Tống là người thật nên chỉ quay từ phía sau; lính hầu là nhân vật hư cấu, dựng thông cảm."],
+   ["**Sử chép (B):** sử Tống chép chủ tướng Quách Quỳ và phó tướng Triệu Tiết bất đồng về cách tiến quân: Quách Quỳ thận trọng, chờ thủy quân và lương; Triệu Tiết muốn tiến nhanh.",
+    "**Hư cấu:** lính hầu Tống và lời của anh ta, lời Anh Tư."],
+   dang("Hai tướng Tống bất hòa", "Trong trại Tống, chủ tướng Quách Quỳ muốn đi chậm mà chắc, phó tướng Triệu Tiết muốn đánh nhanh về Thăng Long ⚖️ Hai tướng không cùng một ý… còn lính thì đứng giữa.",
+        "Nếu là bạn, bạn chọn đánh nhanh hay đi chắc?", "Tối nay 19h: tập 5 \"Thủy chiến Đông Kênh\" 🌊",
+        ["(Về hai tướng) \"Sử Tống chép Quách Quỳ và Triệu Tiết bất đồng về cách tiến quân; lời lính hầu trong video là hư cấu.\""],
+        "quách quỳ, triệu tiết, tướng tống, 1077", icon="⚖️", alt=["Một người muốn nhanh / một người muốn chắc"]),
    nho=True)
 
-EPS["n6"] = ep("n6", "6", "nhat-da", "Nhặt đá giặc ném", "early 1077, the Như Nguyệt front under bombardment",
-               "POV: Giặc ném đá sang / bạn nhặt về / xây chuồng lợn", "Tối nay 19h / Nam quốc sơn hà →", [
+EPS["n6"] = ep("n6", "6", "nuoi-voi-chien", "Nuôi voi chiến", "early 1077, on the road north to the border passes",
+               "POV: Được giao / cho voi chiến ăn", "Tối nay 19h / Chi Lăng, / đường đến sông →", [
+    C("VO", "tu", 0.4, 9.2, "Hôm nay em được giao / cho voi ăn. / Một con voi / ăn bằng / cả đội em / ăn ba ngày.",
+      "medium shot of Anh Tư holding up a heavy basket of cut banana trunk toward the nearest elephant, staggering a little, then speaking to the camera; only Anh Tư speaks",
+      label="Đường lên ải · đầu năm 1077 · dựng lại", end="Anh Tư holding the basket up to the elephant"),
+    C("VO", "narr", 0.8, 9.2, "Voi chiến / được đưa lên biên giới / cho quân Thân Cảnh Phúc / giữ các cửa ải / phía bắc.",
+      "slow wide shot: the three elephants with their mahouts walk out of the valley in a line toward the misty mountains in the north; seen from behind",
+      end="the three elephants walking toward the mountains"),
+    C("VO", "cai", 0.4, 9.2, "Voi không phải trâu! / Đứng xa ra, / đưa chuối / bằng sào! / Nó giẫm một cái / là mày thành bánh đa.",
+      "the squad leader pulls an imaginary person back by the collar and hands a long bamboo pole toward Anh Tư out of frame; Anh Tư is out of frame",
+      end="the squad leader holding out the bamboo pole"),
+    C("VO", "tu", 0.4, 9.2, "Con voi nhìn em / bằng con mắt / rất hiền. / Mong là / lúc gặp giặc / nó bớt hiền đi một chút.",
+      "close shot of Anh Tư offering banana trunk on the end of a long bamboo pole; the elephant takes it gently with its trunk; Anh Tư turns to the camera with a mild smile; only Anh Tư speaks",
+      chuyen="fadeblack:0.4", end="the elephant taking the banana trunk"),
+], ["Tập nhỏ đăng 12h ngày 6, trước tập chính \"Chi Lăng, đường đến sông\". Voi đi ngang trại trên đường lên ải (dựng lại)."],
+   ["**Sử chép (B):** sử Tống chép quân Lý dùng voi chiến chặn quân Tống ở ải Quyết Lý, Lạng Sơn; tướng chỉ huy là Thân Cảnh Phúc.",
+    "**Hư cấu:** Anh Tư cho voi ăn, đoàn voi đi qua trại, lời thoại."],
+   dang("Nuôi voi chiến", "Anh Tư được giao cho voi chiến ăn 🐘 Một con voi ăn bằng cả đội ba ngày. Đoàn voi này lên biên giới cho quân Thân Cảnh Phúc giữ các cửa ải phía bắc.",
+        "Bạn đã từng đứng gần một con voi chưa?", "Tối nay 19h: tập 6 \"Chi Lăng, đường đến sông\" 🐘",
+        ["(Về voi chiến) \"Sử Tống chép quân Lý dùng voi chặn ở ải Quyết Lý; cảnh cho voi ăn là tưởng tượng.\""],
+        "voi chiến, thân cảnh phúc, quân nhà lý", icon="🐘", alt=["Mong là gặp giặc / nó bớt hiền đi"]),
+   nho=True)
+
+EPS["n7"] = ep("n7", "7", "nhat-da", "Nhặt đá giặc ném", "early 1077, the Như Nguyệt front under bombardment",
+               "POV: Giặc ném đá sang / bạn nhặt về / xây chuồng lợn", "Tối nay 19h / Đêm quân Tống vượt sông →", [
     C("TB", "narr", 0.8, 9.2, "Máy bắn đá của quân Tống / ngày nào cũng ném sang / bờ nam / từng tảng đá to / bằng cái cối giã gạo.",
       "the trebuchets on the north bank swing and hurl stones across the river in a slow arc",
       label="Như Nguyệt · đầu năm 1077", end="a stone arcing across the river"),
@@ -707,39 +821,62 @@ EPS["n6"] = ep("n6", "6", "nhat-da", "Nhặt đá giặc ném", "early 1077, the
     C("NB", "tu", 0.4, 9.2, "Thế là / lũy nhà mình / cao thêm một gang. / Cảm ơn / quân Tống / đã gửi vật liệu.",
       "Anh Tư and Mít stack the stones into the gap of the rampart, then Anh Tư pats the new stones and bows slightly toward the far bank with a mild smile; only Anh Tư speaks",
       chuyen="fadeblack:0.4", end="Anh Tư patting the new stones"),
-], ["Tập nhỏ đăng 12h ngày 6, trước tập chính \"Nam quốc sơn hà\"."],
+], ["Tập nhỏ đăng 12h ngày 7, trước tập chính \"Đêm quân Tống vượt sông\"."],
    ["**Sử chép (A):** quân Tống dùng máy bắn đá ở Như Nguyệt.", "**Hư cấu:** nhặt đá đắp lũy, lời thoại."],
    dang("Nhặt đá giặc ném", "Máy bắn đá quân Tống ngày nào cũng ném sang những tảng đá to bằng cái cối 🪨 Anh Tư định nhặt về xây chuồng lợn, cai đội bắt đem đắp lũy: lấy đá giặc chặn chính nó.",
-        "Nếu được nhặt đá giặc ném sang, bạn sẽ đem về làm gì?", "Tối nay 19h: tập 6 \"Nam quốc sơn hà\" 📜",
+        "Nếu được nhặt đá giặc ném sang, bạn sẽ đem về làm gì?", "Tối nay 19h: tập 7 \"Đêm quân Tống vượt sông\" 🌙",
         ["(Về máy bắn đá) \"Sử chép quân Tống dùng máy bắn đá ở Như Nguyệt; việc nhặt đá đắp lũy là tưởng tượng cho vui.\""],
         "máy bắn đá, quân tống, như nguyệt", icon="🪨", alt=["Cảm ơn quân Tống / đã gửi vật liệu"]),
    nho=True)
 
-EPS["n7"] = ep("n7", "7", "bai-tho-ai-viet", "Bài thơ ai viết?", "a short source-check episode",
-               "Nam quốc sơn hà / có phải / Lý Thường Kiệt viết?", "Tối nay 19h / Đêm vượt sông tập kích →", [
-    C("NB", "tu", 0.4, 9.2, "Nhiều bác hỏi: / Nam quốc sơn hà / có phải Lý Thường Kiệt / viết không? / Em trả lời thật nhé.",
-      "medium shot of Anh Tư sitting on the rampart like a host answering viewers, holding up one finger; only Anh Tư speaks",
-      label="Anh Tư trả lời bình luận", end="Anh Tư holding up one finger"),
-    C("DT", "narr", 0.8, 9.2, "Các sách cũ / chép chuyện bài thơ / vang lên từ đền thờ / thần sông, / không ghi tên người viết.",
-      "slow push-in on the temple at night, incense smoke drifting out of the doors; nobody's lips move",
-      end="the temple doors with incense smoke"),
-    C("DT", "narr", 0.8, 9.2, "Có sách / gắn bài thơ / với thời Lê Hoàn / đánh Tống, / có sách gắn với / trận Như Nguyệt.",
-      "slow sideways move along the kneeling soldiers outside the temple, candlelight on their faces; nobody's lips move",
-      end="kneeling soldiers in candlelight"),
-    C("NB", "tu", 0.4, 9.2, "Nên em chỉ dám nói: / tương truyền / gắn với Lý Thường Kiệt. / Sử chưa chắc / thì em không nói chắc.",
-      "medium shot of Anh Tư back on the rampart, speaking to the camera seriously and honestly, then a small nod; only Anh Tư speaks",
-      chuyen="fadeblack:0.4", end="Anh Tư nodding"),
-], ["Tập nhỏ đăng 12h ngày 7: tập \"soát nguồn\" để giữ uy tín kênh (bài học vụ người xem bắt lỗi nguồn video Quang Trung)."],
-   ["**Sử chép:** các sách cũ (*Việt điện u linh*, *Lĩnh Nam chích quái*…) chép chuyện bài thơ thần, không ghi tác giả; có bản gắn với Lê Hoàn chống Tống năm 981, có bản gắn với Như Nguyệt. Giới sử học còn bàn về tác giả."],
-   dang("Bài thơ ai viết?", "Nam quốc sơn hà có phải Lý Thường Kiệt viết không? 🤔 Các sách cũ chép chuyện bài thơ vang lên từ đền thờ thần sông, không ghi tên người viết; có sách gắn với thời Lê Hoàn, có sách gắn với Như Nguyệt.",
-        "Bạn được học bài thơ này là của ai?", "Tối nay 19h: tập 7 \"Đêm vượt sông tập kích\" 🔥",
-        ["(Về tác giả) \"Sách cũ không ghi tên tác giả; gắn với Lý Thường Kiệt là theo truyền tụng và cách dạy phổ biến; có bản gắn với Lê Hoàn năm 981.\""],
-        "nam quốc sơn hà tác giả, bài thơ thần, lê hoàn, lý thường kiệt", icon="🤔",
-        nguon="Việt điện u linh, Lĩnh Nam chích quái", alt=["Sử chưa chắc / thì em không nói chắc"]),
+EPS["n8"] = ep("n8", "8", "ai-ban-danh-se-chem", "Ai bàn đánh sẽ chém!", "early 1077, the Song camp after the failed crossing",
+               "Ai bàn đánh / sẽ chém!", "Tối nay 19h / Nam quốc sơn hà →", [
+    C("TB", "narr", 0.8, 9.2, "Sau trận vượt sông / không thành, / chủ tướng Quách Quỳ / ra lệnh cả quân / đóng trại, / không đánh nữa.",
+      "slow wide shot over the Song camp at dawn: soldiers drive tent pegs deeper, stack spears, the trebuchets stand idle; heavy, quiet mood",
+      label="Trại Tống · đầu năm 1077 · dựng lại", end="the idle trebuchets in the quiet camp"),
+    C("TQ", "narr", 0.8, 9.2, "Sử chép, / ông còn hạ lệnh: / ai bàn đánh / sẽ chém. / Cả đại quân / chuyển sang chờ đợi.",
+      "slow push-in on the map table; one general, seen only from behind, slowly rolls up the map; the young aide by the flap stands very still",
+      end="the rolled-up map on the table"),
+    C("TB", "pt", 0.4, 9.2, "Không được đánh, / không được rút. / Ngày nào cũng / ngồi nhìn sông… / nhìn đến thuộc / từng con sóng.",
+      "medium shot of the young aide sitting on a crate at the river edge of the Song camp, staring at the water, speaking quietly to the camera; tired and human, never a joke; only the aide speaks",
+      end="the young aide staring at the river"),
+    C("NB", "tu", 0.4, 9.2, "Bên kia / ai bàn đánh thì bị chém. / Bên này / ai bàn nghỉ / thì bị cai đội… / bắt cắm tre.",
+      "medium shot of Anh Tư on the rampart starting to sit down for a rest, then the squad leader's hand drops a bundle of bamboo stakes into his arms; Anh Tư sighs to the camera; only Anh Tư speaks",
+      chuyen="fadeblack:0.4", end="Anh Tư holding the bundle of stakes"),
+], ["Tập nhỏ đăng 12h ngày 8, sau tập \"Đêm quân Tống vượt sông\", trước tập chính \"Nam quốc sơn hà\". Quách Quỳ là người thật nên chỉ quay từ phía sau; lính hầu Tống hư cấu."],
+   ["**Sử chép (A/B):** sau khi cánh quân vượt sông bị đánh lui, Quách Quỳ không cho đánh tiếp, ra lệnh \"ai bàn đánh sẽ chém\" (sử Tống chép), đóng quân chờ thủy quân và lương.",
+    "**Hư cấu:** lính hầu Tống, lời thoại."],
+   dang("Ai bàn đánh sẽ chém!", "Sau trận vượt sông không thành, chủ tướng Quách Quỳ ra lệnh cả quân đóng trại, không đánh nữa: \"ai bàn đánh sẽ chém!\" ⛺ Không được đánh, không được rút… cả đại quân ngồi nhìn sông.",
+        "Theo bạn, lệnh ấy là khôn ngoan hay sai lầm?", "Tối nay 19h: tập 8 \"Nam quốc sơn hà\" 📜",
+        ["(Về câu lệnh) \"Sử Tống chép Quách Quỳ cấm bàn chuyện đánh tiếp sau khi cánh quân vượt sông bị đánh lui.\""],
+        "quách quỳ, ai bàn đánh sẽ chém, như nguyệt 1077", icon="⛺", alt=["Không được đánh / không được rút"]),
    nho=True)
 
-EPS["n8"] = ep("n8", "8", "thai-uy-60-tuoi", "Thái úy gần sáu mươi tuổi", "1077 and after, about Lý Thường Kiệt",
-               "Gần sáu mươi tuổi / vẫn vượt sông / đánh đêm", "Tối nay 19h / tập cuối: Giảng hòa →", [
+EPS["n9"] = ep("n9", "9", "khoi-bep-ben-kia-song", "Khói bếp bên kia sông", "early 1077, hunger and sickness in the Song camp",
+               "Khói bếp bên kia / mỗi ngày / một thưa", "Tối nay 19h / Đêm vượt sông tập kích →", [
+    C("NB", "tu", 0.4, 9.2, "Sáng nào em cũng / đếm khói bếp / bên kia sông. / Hôm qua hai mươi đám. / Hôm nay… / còn mười hai.",
+      "medium shot of Anh Tư on the rampart at dawn counting on his fingers while looking across the river at thin columns of cooking smoke over the far camp, then speaking to the camera; only Anh Tư speaks",
+      label="Như Nguyệt · đầu năm 1077", end="Anh Tư counting on his fingers"),
+    C("TB", "narr", 0.8, 9.2, "Trại Tống / thiếu lương, / lại gặp khí hậu / nóng ẩm phương nam. / Dịch bệnh / lan trong trại.",
+      "slow push through the Song camp: half-empty grain sacks, soldiers sitting tired and coughing by small cooking fires, a medic carrying a pot of herbs; tired human beings, no bodies",
+      end="tired soldiers by a small cooking fire"),
+    C("TB", "narr", 0.8, 8.0, "Lính phương bắc / chưa quen / nắng ẩm, nước độc. / Lính ốm / nằm kín các lều.",
+      "slow sideways move along the open flaps of grey tents where sick soldiers lie wrapped in blankets, comrades bringing them water; respectful, no bodies",
+      end="a comrade bringing water to a sick soldier"),
+    C("NB", "tu", 0.4, 9.2, "Khói bếp ít đi / là bên kia đói. / Em cũng từng đói / ở Ung Châu… / nên em không vui / như em tưởng.",
+      "medium shot of Anh Tư lowering his hand, looking across the river quietly, then at the camera without smiling; Mít beside him; only Anh Tư speaks",
+      chuyen="fadeblack:0.4", end="Anh Tư looking across the river quietly"),
+], ["Tập nhỏ đăng 12h ngày 9, trước tập chính \"Đêm vượt sông tập kích\". Lính Tống dựng thông cảm, không bêu riếu, không nêu số người chết."],
+   ["**Sử chép (A):** quân Tống ở bờ bắc thiếu lương, không quen khí hậu, dịch bệnh lan trong trại (sử Tống chép).",
+    "**Hư cấu:** Anh Tư đếm khói bếp, lời thoại."],
+   dang("Khói bếp bên kia sông", "Sáng nào Anh Tư cũng đếm khói bếp bên trại Tống: hôm qua hai mươi đám, hôm nay còn mười hai 🔥 Trại Tống thiếu lương, không quen nắng ẩm phương nam, dịch bệnh lan trong trại. Anh Tư từng đói ở Ung Châu… nên không vui như mình tưởng.",
+        "Theo bạn, điều gì đáng sợ nhất với một đạo quân xa nhà?", "Tối nay 19h: tập 9 \"Đêm vượt sông tập kích\" 🔥",
+        ["(Về dịch bệnh) \"Sử Tống chép quân Tống ở Như Nguyệt thiếu lương và bị dịch bệnh; video không nêu con số.\""],
+        "khói bếp, trại tống, dịch bệnh, như nguyệt 1077", icon="🔥", alt=["Khói bếp ít đi / là bên kia đói"]),
+   nho=True)
+
+EPS["n10"] = ep("n10", "10", "thai-uy-60-tuoi", "Thái úy gần sáu mươi tuổi", "1077 and after, about Lý Thường Kiệt",
+                "Gần sáu mươi tuổi / vẫn vượt sông / đánh đêm", "Tối nay 19h / tập cuối: Giảng hòa →", [
     C("NB", "tu", 0.4, 9.2, "Các bác biết không, / hồi trận Như Nguyệt, / Thái úy Lý Thường Kiệt / đã gần sáu mươi tuổi rồi.",
       "medium shot of Anh Tư on the rampart, leaning toward the camera as if sharing a secret; only Anh Tư speaks",
       label="Anh Tư kể chuyện", end="Anh Tư leaning toward the camera"),
@@ -749,10 +886,10 @@ EPS["n8"] = ep("n8", "8", "thai-uy-60-tuoi", "Thái úy gần sáu mươi tuổi
     C("NB", "tu", 0.4, 9.2, "Gần sáu mươi tuổi / còn vượt sông đánh đêm. / Tao mới hai mươi mấy / leo cái thang / đã run.",
       "medium shot of Anh Tư whispering to Mít, then mimicking his own shaking hands on a ladder, embarrassed mild smile; only Anh Tư speaks",
       end="Anh Tư mimicking shaking hands"),
-    C("NB", "tu", 0.4, 9.2, "Hết loạt Như Nguyệt rồi. / Các bác muốn / Anh Tư đi tiếp / trận nào nữa, / bình luận nhé!",
-      "medium shot of Anh Tư on the rampart at sunset with Mít, looking at the camera, warm faint smile, raising his hand in a small goodbye; only Anh Tư speaks",
-      chuyen="fadeblack:0.5", end="Anh Tư raising his hand in goodbye"),
-], ["Tập nhỏ đăng 12h ngày 8, trước tập cuối \"Giảng hòa\"; kêu gọi bình luận chọn loạt tiếp theo."],
+    C("NB", "tu", 0.4, 9.2, "Tối nay / là tập cuối rồi. / Các bác muốn / Anh Tư đi tiếp / trận nào nữa, / bình luận nhé!",
+      "medium shot of Anh Tư on the rampart at sunset with Mít, looking at the camera, warm faint smile, pointing at the camera then raising his hand in a small wave; only Anh Tư speaks",
+      chuyen="fadeblack:0.5", end="Anh Tư raising his hand in a small wave"),
+], ["Tập nhỏ đăng 12h ngày 10, trước tập cuối \"Giảng hòa\"; kêu gọi bình luận chọn loạt tiếp theo."],
    ["**✱ Sử chép (A/B):** Lý Thường Kiệt mất năm 1105, thọ hơn tám mươi (năm sinh thường ghi 1019, có tài liệu khác); làm quan qua ba đời vua Lý Thái Tông, Lý Thánh Tông, Lý Nhân Tông."],
    dang("Thái úy gần sáu mươi tuổi", "Trận Như Nguyệt, Lý Thường Kiệt đã gần sáu mươi tuổi, vẫn đích thân vượt sông đánh đêm 💪 Ông sống đến năm 1105, thọ hơn tám mươi, làm tướng qua ba đời vua.",
         "Bạn muốn Anh Tư đi tiếp trận nào? Bình luận nhé!", "Tối nay 19h: tập cuối \"Giảng hòa\" 🤝",
@@ -760,10 +897,11 @@ EPS["n8"] = ep("n8", "8", "thai-uy-60-tuoi", "Thái úy gần sáu mươi tuổi
         "lý thường kiệt bao nhiêu tuổi, tiểu sử lý thường kiệt", icon="💪", alt=["Hai mươi mấy tuổi / leo thang đã run"]),
    nho=True)
 
+
 # Trailer: xem _trailer.py (làm lại 30/11 theo kiểu trailer điện ảnh).
 
 if __name__ == "__main__":
-    # Tập chính c1–c8 đã làm lại theo kiểu trailer (02/12): dựng bằng _tap_chinh.py; ở đây chỉ còn giữ nguồn sử,
+    # Tập chính c1–c10 làm lại theo kiểu trailer (02–03/12): dựng bằng _tap_chinh.py; ở đây chỉ còn giữ nguồn sử,
     # phần đăng bài, tên file của tập chính để _tap_chinh.py dùng lại.
     keys = sys.argv[1:] or [k for k in EPS if k.startswith("n")]
     for k in keys:
