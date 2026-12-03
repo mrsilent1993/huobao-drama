@@ -15,10 +15,10 @@ clip: nn1077-c1-ngoi-yen-doi-giac-7.mp4 |
 clip: nn1077-c1-ngoi-yen-doi-giac-8.mp4 |  | chuyen=fadeblack:0.5
 
 sub: 1 | 0.4-8.4 | Quan trẻ chủ chiến: / Giao Chỉ nước nhỏ. / Biết tin thì đóng cửa, / giấu gạo, chạy lên núi. / Ta cứ thong thả mà đánh.
-sub: 2 | 0.4-8.0 | Bên kia bảo / nước mình nhỏ. / Nhỏ thật. / Nhỏ đến mức / đi một mạch / là sang tận nhà họ.
+sub: 2 | 0.4-9.2 | Bên kia bảo / mình thấy giặc là chạy. / Đúng thế… chạy một mạch / sang nhà họ. / Nhanh đến mức / quên cả dép.
 sub: 3 | 1.2-7.6 | Thái úy Lý Thường Kiệt: / Ngồi yên đợi giặc / không bằng / đem quân ra trước / để chặn / mũi nhọn của giặc.
-sub: 4 | 0.4-8.4 | Ông bà dạy: / thấy giặc thì tránh. / Thái úy dạy: / thấy giặc thì / sang trước cửa nhà nó / mà ngồi.
+sub: 4 | 0.4-8.8 | Ông bà dạy: tránh. / Cha em dạy: nấp. / Thái úy dạy: / sang tận nhà nó / mà ngồi. / Em nghe Thái úy.
 sub: 5 | 0.8-8.0 | Cuối năm 1075, / quân Lý chia hai đường: / thủy quân vượt biển, / bộ binh / vượt núi biên giới.
-sub: 6 | 0.4-8.4 | Lệnh: mang lương / ăn mười ngày. / Em mang đủ. / Đến ngày thứ hai / thì hết… / vì em ăn lúc lo.
-sub: 7 | 0.4-8.0 | Em nôn nhiều / đến mức đàn cá / bơi theo thuyền / suốt ba ngày… / tưởng thuyền mình / đi phát cơm.
-sub: 8 | 0.4-8.0 | Đất liền ơi, / đợi em. / Mai đổ bộ, / ai đứng trên bờ / em cũng ôm. / Mai em kể tiếp.
+sub: 6 | 0.4-9.2 | Lương mười ngày. / Ngày đầu, em ăn vì đói. / Ngày hai, em ăn vì lo. / Ngày ba… / em lo vì hết ăn.
+sub: 7 | 0.4-9.2 | Say sóng ba ngày. / Đàn cá bơi theo thuyền em / không bỏ bữa nào. / Em đi đánh giặc… / mà thành ra / nuôi cá.
+sub: 8 | 0.4-8.0 | Thấy đất liền rồi! / Ba ngày nay, / em mới thấy đói… / vì đói thật, / chứ không phải vì lo.

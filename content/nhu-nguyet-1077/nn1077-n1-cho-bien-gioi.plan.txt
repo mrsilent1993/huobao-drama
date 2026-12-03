@@ -10,7 +10,7 @@ clip: nn1077-n1-cho-bien-gioi-2.mp4 |
 clip: nn1077-n1-cho-bien-gioi-3.mp4 | 
 clip: nn1077-n1-cho-bien-gioi-4.mp4 |  | chuyen=fadeblack:0.4
 
-sub: 1 | 0.4-9.2 | Em đi ba ngày / mua muối cho cả đội. / Đến nơi, chợ đóng. / Giờ về tay không, / cả đội / sẽ muối em.
+sub: 1 | 0.4-9.2 | Ba ngày đi mua muối. / Ngày một: phồng chân. / Ngày hai: lạc đường. / Ngày ba: tới nơi… / chợ vừa đóng.
 sub: 2 | 0.8-9.2 | Từ năm 1073, / quan Tống ở biên giới / cấm dân hai bên / buôn bán, / thu cả thuyền muối / của các động.
 sub: 3 | 0.4-9.2 | Về trại, / cả đội hỏi: muối đâu? / Em chìa cái áo / ướt mồ hôi ba ngày. / Cai đội ngửi… / bảo: mặn thật.
-sub: 4 | 0.4-9.2 | Mất chợ thì ăn nhạt. / Nhưng bên kia thu thuyền / để luyện thủy quân… / em hiểu: / món sắp tới / không nhạt đâu.
+sub: 4 | 0.4-9.2 | Cơm nhạt / em chịu được. / Nhưng bên kia thu thuyền / luyện thủy quân… / Họ không đóng chợ, / họ đang dọn mâm.
