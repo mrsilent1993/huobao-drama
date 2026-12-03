@@ -1009,30 +1009,40 @@ EPS["n2"]["mach"] = ["Tập nhỏ 12h ngày 2: đêm trước khi thủy quân r
                     "**Mạch đùa (funny-reels + standup):** \"cả đội biết bơi, riêng em biết chìm\" (tương phản) → \"em chìm rất thả lỏng\" (lạc hướng) → kết gọi lại câu mở: \"cả đội biết bơi, riêng em… biết bám\" (callback)."]
 EPS["n7"]["dang"]["hook_alt"] = ["Lợn nhà em / chờ trận sau nhé"]
 # 03/12 tối: ngày 3 viết lại theo funny-reels + standup-script
-# 03/12 tối (bản 2): anh dặn Anh Tư nhận lệnh xong thì vừa đi vừa kể (walk-and-talk), cả 3 clip sau đều là Anh Tư
-WALK = ("walk-and-talk: the camera tracks backward in front of Anh Tư at walking pace, 35mm, handheld but smooth, while he "
-        "walks along the mountain road beside the marching column and talks to the camera like telling a friend; ")
-EPS["n3"]["clips"][0].update(line=(0.4, 9.2, "Tư! Cầm lấy. / Dán dọc đường, / làng nào cũng một tờ. / Mày không đọc được… / thì dán cho thẳng."),
-                             cam="medium two-shot, 50mm: the squad leader slaps a roll of papers and a glue pot into Anh Tư's arms and points down the road; Anh Tư takes them, nods quickly with his mouth closed, gets a dry look from the squad leader on the last words, then turns and sets off down the road at a brisk walk; only the squad leader speaks, Anh Tư never moves his lips",
-                             end="Anh Tư setting off down the road with the roll of papers")
-SUA_HAI_3 = {
-    1: ("Em không biết chữ, / nhờ một bác bên đường / đọc hộ. / Bác đọc xong, gật gù… / rồi mời em / bát nước.", 8.8,
-        WALK + "he slaps a paper onto a roadside board without stopping; behind him we see a grey-bearded Song villager in a plain brown farmer's tunic and conical hat reading it and nodding; Anh Tư walks on holding a bowl of water the old man gave him, takes a sip, and keeps talking; only Anh Tư speaks",
-        "Anh Tư walking with the bowl of water, the old villager nodding behind"),
-    2: ("Bác bảo giấy ấy nói: / quân Lý sang / hỏi tội phép mới / làm khổ dân Tống. / Bác rót thêm / bát nữa.", 8.8,
-        WALK + "he walks past a village gate, sticks another paper on a wall as he passes, a few Song villagers gather to look at it behind him; he lifts the bowl, now full again, toward the camera with a pleased look on the last words; only Anh Tư speaks",
-        "Anh Tư walking on, lifting the refilled bowl, villagers reading behind"),
-    3: ("Bác ấy dặn: / dán cho thẳng nhé. / Đi thêm ba làng, / em mới biết… / mười tờ đầu / em dán ngược.", None,
-        WALK + "he passes a board where another soldier's paper hangs straight, slows down, looks back over his shoulder down the long road at his own boards, realizes, stops dead and looks at the camera; then he turns and starts jogging back the way he came with his glue pot; only Anh Tư speaks",
-        "Anh Tư jogging back down the road with the glue pot"),
-}
-for _i, (_t, _b, _cam, _end) in SUA_HAI_3.items():
-    _c = EPS["n3"]["clips"][_i]
-    _c.update(who="tu", line=(0.4, _b or _c["line"][1], _t), cam=_cam, end=_end)
+# 03/12 tối (bản 3, anh duyệt hướng): làm mới hoàn toàn; cả 4 clip là Anh Tư vừa đi vừa nói ngay sau khi được giao việc
+WALK = ("walk-and-talk: the camera tracks backward in front of Anh Tư at walking pace, 35mm, smooth handheld, while he "
+        "walks along the mountain road beside the marching column with a roll of papers under one arm and a glue pot in "
+        "the other hand, talking to the camera like telling a friend; ")
+N3 = [
+    ("Cai đội giao em / bó giấy với nồi hồ. / Làng nào cũng một tờ. / Hỏi giấy viết gì… / cai bảo: đi đi.", 1.5,
+     "medium shot, 50mm, the first 1.5 seconds: the squad leader shoves a roll of papers and a glue pot into Anh Tư's arms and "
+     "waves him off down the road without a word; Anh Tư turns toward the camera and sets off; then " + WALK +
+     "on the last words he imitates the squad leader's dismissive wave; only Anh Tư speaks, the squad leader never speaks",
+     "Anh Tư walking off with the papers, imitating the wave"),
+    ("Em không biết chữ. / Dán tờ đầu, / dân xúm lại đọc / rồi gật gù. / Em cũng gật gù… / cho đỡ quê.", 0.4,
+     WALK + "he slaps a paper onto a roadside board as he passes; behind him a few Song villagers in plain brown tunics and "
+     "conical hats gather, read it and nod slowly; Anh Tư walks backward a step, nods along with them very seriously, then "
+     "turns back to the camera with a sheepish look; only Anh Tư speaks",
+     "Anh Tư nodding along seriously, villagers nodding behind"),
+    ("Một cụ đọc to: / quân Lý sang / hỏi tội phép mới / làm khổ dân Tống. / Em nghe xong… / dán thẳng hẳn lên.", 0.4,
+     WALK + "he passes a village gate where a grey-bearded old villager stands by a freshly pasted paper, tracing the lines with his finger, "
+     "the others leaning in around him; Anh Tư walks on with his chest puffed out, then stops at the next board and presses a "
+     "paper on with great care, smoothing it with both hands; only Anh Tư speaks",
+     "Anh Tư smoothing a paper with great care, chest puffed out"),
+    ("Tờ nào cũng / thẳng tắp. / Đến làng thứ ba, / dân nghiêng đầu đọc… / em mới biết / mình dán ngược.", 0.4,
+     WALK + "he walks proudly past his own pasted paper where three villagers stand reading it with their heads tilted far to "
+     "one side; he slows, follows their tilted heads with his eyes, tilts his own head the same way, freezes, looks at the "
+     "camera; then turns and jogs back down the road with the glue pot; only Anh Tư speaks",
+     "Anh Tư jogging back down the road with the glue pot"),
+]
+for _i, (_t, _a, _cam, _end) in enumerate(N3):
+    EPS["n3"]["clips"][_i].update(who="tu", line=(_a, 9.2, _t), cam=_cam, end=_end, chuyen=None)
+EPS["n3"]["clips"][-1]["chuyen"] = "fadeblack:0.4"
 EPS["n3"]["clips"][2]["label"] = "Phạt Tống lộ bố văn"
 EPS["n3"]["mach"] = ["Tập nhỏ đăng 12h ngày 3, trước tập chính \"42 ngày vây Ung Châu\".",
-                     "**Mạch (bản 2, vừa đi vừa kể):** cai đội giao lệnh, Anh Tư nhận giấy rồi lên đường: \"không đọc được thì dán cho thẳng\" (gieo) → ba clip sau Anh Tư vừa đi dọc đoàn quân vừa kể với máy: nhờ một bác dân Tống đọc hộ, bác gật gù rồi mời bát nước (lạc hướng) → \"bác bảo giấy ấy nói: quân Lý sang hỏi tội phép mới làm khổ dân Tống; bác rót thêm bát nữa\" (trả lời vì sao bác gật gù) → kết: \"bác ấy dặn dán cho thẳng… mười tờ đầu em dán ngược\" (callback, tự trào)."]
-EPS["n3"]["dang"].update(mo_ta="Anh Tư được giao dán bố cáo mà không biết chữ, đành nhờ một bác dân Tống đọc hộ. Bác đọc xong… gật gù, rồi mời Anh Tư bát nước 😅 Đó là Phạt Tống lộ bố văn: quân Lý sang để hỏi tội phép mới làm khổ dân Tống. Còn Anh Tư: mười tờ đầu dán ngược.")
+                     "**Mạch (bản 3, cả 4 clip Anh Tư vừa đi vừa nói):** vừa bị cai đội dúi giấy, phẩy tay đuổi đi: \"hỏi giấy viết gì… cai bảo: đi đi\" (gieo) → dân đọc rồi gật gù, \"em cũng gật gù cho đỡ quê\" (tự trào) → một cụ đọc to: quân Lý sang hỏi tội phép mới làm khổ dân Tống, \"em nghe xong dán thẳng hẳn lên\" (gieo: thẳng) → kết: \"tờ nào cũng thẳng tắp… dân nghiêng đầu đọc, em mới biết mình dán ngược\" (callback gật gù + thẳng, gag bằng hình)."]
+EPS["n3"]["dang"].update(mo_ta="Anh Tư bị dúi cho bó giấy với nồi hồ, hỏi giấy viết gì thì cai bảo: đi đi 😅 Dân đọc xong gật gù, Anh Tư cũng gật gù cho đỡ quê. Một cụ đọc to: quân Lý sang hỏi tội phép mới làm khổ dân Tống, đó là Phạt Tống lộ bố văn. Anh Tư dán tờ nào cũng thẳng tắp… đến làng thứ ba mới biết mình dán ngược.",
+                         hook_alt=["Dân nghiêng đầu đọc… / em mới biết / mình dán ngược"])
 EPS["n3"]["dang"]["fb"] = EPS["n3"]["dang"]["mo_ta"]
 
 for _k, _e in EPS.items():

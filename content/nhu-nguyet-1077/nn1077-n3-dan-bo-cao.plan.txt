@@ -10,7 +10,7 @@ clip: nn1077-n3-dan-bo-cao-2.mp4 |
 clip: nn1077-n3-dan-bo-cao-3.mp4 | Phạt Tống lộ bố văn
 clip: nn1077-n3-dan-bo-cao-4.mp4 |  | chuyen=fadeblack:0.4
 
-sub: 1 | 0.4-9.2 | Tư! Cầm lấy. / Dán dọc đường, / làng nào cũng một tờ. / Mày không đọc được… / thì dán cho thẳng.
-sub: 2 | 0.4-8.8 | Em không biết chữ, / nhờ một bác bên đường / đọc hộ. / Bác đọc xong, gật gù… / rồi mời em / bát nước.
-sub: 3 | 0.4-8.8 | Bác bảo giấy ấy nói: / quân Lý sang / hỏi tội phép mới / làm khổ dân Tống. / Bác rót thêm / bát nữa.
-sub: 4 | 0.4-9.2 | Bác ấy dặn: / dán cho thẳng nhé. / Đi thêm ba làng, / em mới biết… / mười tờ đầu / em dán ngược.
+sub: 1 | 1.5-9.2 | Cai đội giao em / bó giấy với nồi hồ. / Làng nào cũng một tờ. / Hỏi giấy viết gì… / cai bảo: đi đi.
+sub: 2 | 0.4-9.2 | Em không biết chữ. / Dán tờ đầu, / dân xúm lại đọc / rồi gật gù. / Em cũng gật gù… / cho đỡ quê.
+sub: 3 | 0.4-9.2 | Một cụ đọc to: / quân Lý sang / hỏi tội phép mới / làm khổ dân Tống. / Em nghe xong… / dán thẳng hẳn lên.
+sub: 4 | 0.4-9.2 | Tờ nào cũng / thẳng tắp. / Đến làng thứ ba, / dân nghiêng đầu đọc… / em mới biết / mình dán ngược.
