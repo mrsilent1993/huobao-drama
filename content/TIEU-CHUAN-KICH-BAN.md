@@ -283,3 +283,4 @@ Tài liệu: `content/HOOK-VIRAL.md`.
 - Lỗi cấm: mở bằng triều Tống ngồi bàn, mở bằng dẫn chuyện "Năm 10xx…", build-up 2 câu rồi mới vào ý, câu trend hoặc chơi chữ ngay ở hook (để dành cho cú chốt).
 - Tập chính rút còn 6 clip, khoảng 58 giây; tập nhỏ giữ 4 clip, 39 giây.
 - Caption: dòng đầu là câu hook; ảnh bìa dùng chữ hook.
+- **Thuần Việt (03/12, anh dặn):** bỏ hết câu đùa liên quan tiếng Anh: không từ mượn hay chêm tiếng Anh (capybara, deadline, ship, slay, flex, wow, check, fen, bro, VIP, OK…), không đọc bồi tiếng Anh (gét gô, mai đẹt ti ni, fishu, vuýp), không "vs" trên chữ màn hình. Chỉ dùng câu trend thuần Việt.

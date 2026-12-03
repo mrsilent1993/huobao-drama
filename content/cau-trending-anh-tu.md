@@ -1,6 +1,8 @@
 # Câu trending cho Anh Tư — kho câu hài (cập nhật 03/12/2026)
 
 Quy tắc: chỉ Anh Tư nói, tối đa 1 câu mỗi clip, hài mọc từ cảnh. Mỗi câu thoại ~20–24 chữ.
+**Thuần Việt (03/12, anh dặn):** KHÔNG dùng câu nào gốc tiếng Anh, chêm chữ Anh hoặc đọc bồi tiếng Anh (gét gô, fishu, vuýp, kiwi kiwi, slay, delulu, aura, flex, red/green/beige flag, to6, bing chilling, mai đẹt ti ni, over hợp, fen, check var, server, wow, +1 máy, Siri, pickleball, capybara, gwenchana, Gopi…). Chỉ chọn câu thuần Việt.
+
 Cách lồng cho Anh Tư (giọng Bắc): đổi "tui/tôi" thành "em", bỏ "má/bà già/bro" khi nói với người xem; câu trend nằm ở cuối hoặc ngay trước cú chốt; mỗi tập dùng 2–3 câu, không rải đủ mọi clip để giữ chất cổ.
 
 Nguồn: Phong Vũ (từ vựng 2026), azlmh (60+ từ lóng Gen Z), Tuổi Trẻ Cười (trend tuần 9–14/11/2026), eonsr (trend "tôi tức quá").
@@ -158,5 +160,5 @@ Dùng được nếu đúng cảnh:
 
 Đã dùng trong Như Nguyệt 1077 (03/12): "bất ngờ chưa" (c1 clip 2), "kính thưa hội đồng xét xử" (c1 clip 6),
 "về kể lại không ai tin" (c1 clip 7), "hên lắm mới xui được như vậy" (n1 clip 1),
-"mười điểm không có nhưng" (n1 clip 3), "hệ tư tưởng capybara" (n1 clip 4).
+"mười điểm không có nhưng" (n1 clip 3), "thiếu cái áo cà sa là thành Phật" (n1 clip 4; thay "hệ tư tưởng capybara" vì anh bỏ câu gốc tiếng Anh).
 Chưa dùng (bản nháp cũ ghi nhầm): "nghèo cho sạch, rách cho slay", "kiếp nạn thứ 82".

@@ -13,4 +13,4 @@ clip: nn1077-n1-cho-bien-gioi-4.mp4 |  | chuyen=fadeblack:0.4
 sub: 1 | 0.4-9.2 | Ba ngày đi bộ, / đến nơi chợ vừa đóng. / Muối nằm ngay sau cổng. / Hên lắm / mới xui được như vậy.
 sub: 2 | 0.8-9.2 | Từ năm 1073, / quan Tống ở biên giới / cấm buôn bán, / thu thuyền của các động / đem về luyện thủy quân.
 sub: 3 | 0.4-9.2 | Cả đội hỏi: muối đâu? / Em chìa cái áo / ướt mồ hôi ba ngày. / Cai đội ngửi xong, / chấm: mười điểm / không có nhưng.
-sub: 4 | 0.4-9.2 | Mất chợ thì ăn nhạt, kệ. / Hệ tư tưởng capybara. / Nhưng bên kia thu thuyền / luyện thủy quân… / thì hết kệ được.
+sub: 4 | 0.4-9.2 | Ăn nhạt em cũng nhịn. / Thiếu cái áo cà sa / là thành Phật. / Nhưng bên kia luyện quân… / thì hết nhịn được.

@@ -6,7 +6,7 @@ Soạn 03/12/2026. Chưa làm prompt. Anh duyệt hook xong em mới viết lờ
 - Clip 1 mỗi tập là clip hook: khung đầu đang dở hành động, câu đầu 5–10 chữ, chữ trên màn hình 3–7 chữ. Bỏ thẻ địa danh và năm ở giây đầu (chuyển xuống clip 2).
 - Không tập nào còn mở bằng triều Tống ngồi bàn hay dẫn chuyện "Năm 10xx…". Triều Tống lùi vào giữa tập.
 - Tập chính rút còn 6 clip, khoảng 58 giây (số liệu trang: video 30–40 giây giữ chân 42–70%, video dài 1,5–2 phút chỉ khoảng 20%). Tập nhỏ giữ 4 clip, 39 giây.
-- Câu trending chỉ dùng ở cú chốt, không đặt ở hook.
+- Câu trending chỉ dùng ở cú chốt, không đặt ở hook. Chỉ dùng câu thuần Việt, không câu nào gốc tiếng Anh hoặc chêm chữ Anh (03/12).
 - Mỗi hook ghi rõ trả ở đâu trong tập, để hứa gì trả nấy.
 - Mỗi tập có 1 hook chính và 1 hook dự phòng thuộc archetype khác.
 
@@ -75,7 +75,7 @@ Ký hiệu: **Khung** = khung hình đầu · **Lời** = câu nói đầu tiên
 **c4 · 19h · Phòng tuyến sông Như Nguyệt**
 - Khung: hai bàn tay phồng rộp của Anh Tư ôm bó cọc tre; sau lưng là lũy tre dài hút tầm mắt.
 - Lời: "Họ đem đại quân. Mình đem tre."
-- Chữ: "Đại quân vs lũy tre"
+- Chữ: "Đại quân đấu lũy tre"
 - Archetype: Contrarian. Trả: lũy dọc bờ nam, cọc ngầm, bến đò có quân giữ; cú chốt "con cá muốn qua sông cũng phải xin phép".
 - Dự phòng (Experimenter): "Em vót cọc ba ngày, tay phồng như bánh bao." · Chữ: "3 ngày vót cọc"
 
@@ -160,7 +160,7 @@ Ký hiệu: **Khung** = khung hình đầu · **Lời** = câu nói đầu tiên
 - Lời: "Gần sáu mươi tuổi, vẫn vượt sông đánh đêm."
 - Chữ: "Gần 60 tuổi. Đánh đêm."
 - Archetype: Contrarian. Trả: Lý Thường Kiệt sống đến 1105, làm tướng qua ba đời vua; Anh Tư hai mươi mấy leo thang đã run.
-- Dự phòng (Experimenter): "Em hai mươi tuổi, leo cái thang đã run." · Chữ: "20 tuổi vs gần 60"
+- Dự phòng (Experimenter): "Em hai mươi tuổi, leo cái thang đã run." · Chữ: "Hai mươi run, sáu mươi đánh"
 
 **c10 · 19h · Giảng hòa (khép loạt)**
 - Khung: thuyền sứ Lý chở hòm lễ cập trại Tống lúc sáng sớm.

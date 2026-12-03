@@ -905,8 +905,8 @@ SUA_HAI = {
     ("n1", 3): ("Cả đội hỏi: muối đâu? / Em chìa cái áo / ướt mồ hôi ba ngày. / Cai đội ngửi xong, / chấm: mười điểm / không có nhưng.",
                 "medium shot in the camp: Anh Tư holds out his sweat-soaked shirt with both hands toward the squad leader standing by the weapon rack; the squad leader leans in, sniffs once, pauses, nods gravely and holds up both hands with all ten fingers spread; Anh Tư turns to the camera, deadpan; only Anh Tư speaks",
                 "the squad leader holding up ten fingers"),
-    ("n1", 4): ("Mất chợ thì ăn nhạt, kệ. / Hệ tư tưởng capybara. / Nhưng bên kia thu thuyền / luyện thủy quân… / thì hết kệ được.",
-                "medium shot of Anh Tư sitting on a log in the camp in the evening, chewing plain rice and leaning back with a lazy, carefree shrug, then stopping mid-chew, sitting up straight, looking north toward the mountains, and speaking to the camera, half joking, half serious; only Anh Tư speaks",
+    ("n1", 4): ("Ăn nhạt em cũng nhịn. / Thiếu cái áo cà sa / là thành Phật. / Nhưng bên kia luyện quân… / thì hết nhịn được.",
+                "medium shot of Anh Tư sitting on a log in the camp in the evening, chewing plain rice with a serene face, pressing his palms together like a monk for a moment, then stopping mid-chew, sitting up straight, looking north toward the mountains, and speaking to the camera, half joking, half serious; only Anh Tư speaks",
                 "Anh Tư looking north with his bowl of plain rice"),
     ("n2", 1): ("Mai lên thuyền / vượt biển. / Em chưa biết bơi. / Còn một đêm / để học… / hoặc để cầu khấn.",
                 "medium shot of Anh Tư standing alone waist-deep in the calm water at sunset, arms stiff, eyeing the small waves nervously, then pressing his palms together toward the sky; only Anh Tư speaks",
@@ -970,7 +970,7 @@ for (_k, _i), (_t, _cam, _end) in SUA_HAI.items():
     _c.update(cam=_cam, end=_end)
 EPS["n1"].update(scenes=scenes_for(EPS["n1"]["clips"]), hook="POV: Đi ba ngày mua muối / mà chợ biên giới / đóng cửa",
                  mach=["Tập nhỏ mở loạt, đăng 12h ngày 1: nguyên nhân gần của cuộc chiến (Tống cấm chợ, thu thuyền muối), dẫn vào tập chính 19h \"Ngồi yên đợi giặc?\".",
-                       "**Mạch đùa:** đi mua muối, chợ vừa đóng: \"hên lắm mới xui được như vậy\" → chìa áo mồ hôi, cai đội ngửi rồi chấm \"mười điểm không có nhưng\" → ăn nhạt thì kệ, \"hệ tư tưởng capybara\", nhưng bên kia luyện thủy quân thì hết kệ được."])
+                       "**Mạch đùa:** đi mua muối, chợ vừa đóng: \"hên lắm mới xui được như vậy\" → chìa áo mồ hôi, cai đội ngửi rồi chấm \"mười điểm không có nhưng\" → ăn nhạt thì kệ, \"thiếu cái áo cà sa là thành Phật\", nhưng bên kia luyện quân thì hết nhịn được."])
 EPS["n1"]["dang"].update(mo_ta="Năm 1074, Anh Tư đi ba ngày đường xuống chợ biên giới mua muối cho cả đội… thì chợ đóng cửa 🧂 Quan Tống ở biên giới cấm dân hai bên buôn bán, thu cả thuyền muối của các động đem về luyện thủy quân. Muối duy nhất Anh Tư mang về được là… trên cái áo.",
                          hook_alt=["Hên lắm / mới xui được như vậy", "Muối đâu? / Em chìa cái áo"])
 EPS["n1"]["dang"]["fb"] = EPS["n1"]["dang"]["mo_ta"]
@@ -989,15 +989,15 @@ EPS["n1"]["clips"] = [
     C("TR", "tu", 0.4, 9.2, "Cả đội hỏi: muối đâu? / Em chìa cái áo / ướt mồ hôi ba ngày. / Cai đội ngửi xong, / chấm: mười điểm / không có nhưng.",
       "medium shot in the camp: Anh Tư holds out his sweat-soaked shirt with both hands toward the squad leader standing by the weapon rack; the squad leader leans in, sniffs once, pauses, nods gravely and holds up both hands with all ten fingers spread; Anh Tư turns to the camera, deadpan; only Anh Tư speaks",
       label="Doanh trại · Thăng Long", end="the squad leader holding up ten fingers"),
-    C("TR", "tu", 0.4, 9.2, "Mất chợ thì ăn nhạt, kệ. / Hệ tư tưởng capybara. / Nhưng bên kia thu thuyền / luyện thủy quân… / thì hết kệ được.",
-      "medium shot of Anh Tư sitting on a log in the camp in the evening, chewing plain rice and leaning back with a lazy, carefree shrug, then stopping mid-chew, sitting up straight, looking north toward the mountains, and speaking to the camera, half joking, half serious; only Anh Tư speaks",
+    C("TR", "tu", 0.4, 9.2, "Ăn nhạt em cũng nhịn. / Thiếu cái áo cà sa / là thành Phật. / Nhưng bên kia luyện quân… / thì hết nhịn được.",
+      "medium shot of Anh Tư sitting on a log in the camp in the evening, chewing plain rice with a serene face, pressing his palms together like a monk for a moment, then stopping mid-chew, sitting up straight, looking north toward the mountains, and speaking to the camera, half joking, half serious; only Anh Tư speaks",
       chuyen="fadeblack:0.4", end="Anh Tư looking north with his bowl of plain rice"),
 ]
 EPS["n1"].update(scenes=scenes_for(EPS["n1"]["clips"]), hook="3 ngày đi bộ / → chợ đóng", end="Tối nay 19h / Đánh trước khi bị đánh →",
                  mach=["**Hook (clip 1):** khung đầu cổng chợ đóng sập trước mặt Anh Tư. Lời: \"Ba ngày đi bộ, đến nơi chợ vừa đóng.\" Chữ: \"3 ngày → chợ đóng\". Archetype Experimenter.",
                        "**Trả hook (clip 2):** Tống cấm buôn bán, thu thuyền của các động đem về luyện thủy quân.",
-                       "**Mạch đùa:** \"hên lắm mới xui được như vậy\" → cai đội ngửi áo mồ hôi, chấm \"mười điểm không có nhưng\" → \"hệ tư tưởng capybara\", nhưng bên kia luyện thủy quân thì hết kệ được (dẫn sang tập 19h)."])
-EPS["n1"]["dang"].update(mo_ta="Ba ngày đi bộ xuống chợ biên giới mua muối… đến nơi chợ vừa đóng 🧂 Năm 1074, quan Tống ở biên giới cấm dân hai bên buôn bán, thu cả thuyền của các động đem về luyện thủy quân. Anh Tư ăn nhạt thì kệ… nhưng bên kia luyện thủy quân thì hết kệ được.",
+                       "**Mạch đùa:** \"hên lắm mới xui được như vậy\" → cai đội ngửi áo mồ hôi, chấm \"mười điểm không có nhưng\" → \"thiếu cái áo cà sa là thành Phật\", nhưng bên kia luyện quân thì hết nhịn được (dẫn sang tập 19h)."])
+EPS["n1"]["dang"].update(mo_ta="Ba ngày đi bộ xuống chợ biên giới mua muối… đến nơi chợ vừa đóng 🧂 Năm 1074, quan Tống ở biên giới cấm dân hai bên buôn bán, thu cả thuyền của các động đem về luyện thủy quân. Anh Tư ăn nhạt cũng nhịn, thiếu cái áo cà sa là thành Phật… nhưng bên kia luyện quân thì hết nhịn được.",
                          ghim="Tối nay 19h: tập 1 \"Đánh trước khi bị đánh\" ⚔️", hook_alt=["Chợ đóng / không phải vì hết muối", "Hên lắm / mới xui được như vậy"])
 EPS["n1"]["dang"]["fb"] = EPS["n1"]["dang"]["mo_ta"]
 
