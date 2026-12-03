@@ -129,12 +129,7 @@ SC.update({
                "between the tents, {FACE}, standing among the tents with a spear",
                "hooves, fire crackling, shouts far away, a low pulse"),
 })
-SC["RK"] = NG.S("Cửa biển rạng sáng, Anh Tư ở mũi thuyền",
-               SC["BT"]["lock"].replace("SCENE BT", "SCENE RK") + " In the foreground, on the bow of the nearest boat, Anh Tư "
-               "stands hugging his rattan shield, face already pale.",
-               SC["BT"]["img"] + ", in the foreground on the bow of the nearest boat {FACE}, hugging a rattan shield, face pale",
-               SC["BT"]["amb"])
-DEM = {"KC", "KT", "UT", "DT", "TN", "VS", "BT", "TA", "RK"}  # cảnh mặc định ánh đêm, rạng sáng (khối STYLE); còn lại khối STYLE_DAY
+DEM = {"KC", "KT", "UT", "DT", "TN", "VS", "BT", "TA"}  # cảnh mặc định ánh đêm, rạng sáng (khối STYLE); còn lại khối STYLE_DAY
 TONG = {"TT", "TX", "TD", "TL", "TN", "TB", "AQ", "TQ", "TA"}
 
 
@@ -691,7 +686,7 @@ EPS["c10"] = dict(
 # ═════════════ LỊCH 10 NGÀY (03/12): 10 tập chính 6–8 clip (50–80 giây), đăng 19h ═════════════
 # Mỗi tập lấy clip từ bản đầy đủ ở trên (nguồn, số thứ tự, các trường sửa lại) hoặc clip viết mới bằng K(...).
 # Bản đầy đủ giữ nguyên trong EPS[...]["clips_day_du"] để dùng lại khi cần.
-TEN = {"c1": "Đánh trước / khi bị đánh", "c2": "Khâm Châu, Liêm Châu", "c3": "42 ngày vây Ung Châu",
+TEN = {"c1": "Ngồi yên đợi giặc?", "c2": "Khâm Châu, Liêm Châu", "c3": "42 ngày vây Ung Châu",
        "c4": "Phòng tuyến Như Nguyệt", "c5": "Thủy chiến Đông Kênh", "c6": "Chi Lăng, / đường đến sông",
        "c7": "Đêm quân Tống vượt sông", "c8": "Nam quốc sơn hà", "c9": "Đêm vượt sông tập kích", "c10": "tập cuối: Giảng hòa"}
 
@@ -705,33 +700,34 @@ def _ghim(k):
 
 
 NOI_DUNG = {
-    # 03/12 tối: làm lại theo skill viral-hooks (HOOK-MOI.md): clip 1 là clip hook, 6 clip, không thẻ địa danh ở giây đầu.
-    "c1": dict(hook="Đánh trước / khi bị đánh",
-               chon=[K("RK", "tu", "Giặc đang chuẩn bị / đánh mình. / Mình sang trước. / Em hăng nhất đội… / cho đến lúc / thuyền rời bến.",
-                       ["Wide to medium, 35mm, handheld on the bow, the shot already in motion from the first frame: the boat pushes off the sand, Anh Tư at the bow raises his rattan shield and shouts proudly toward the sea.",
-                        "Cut to. Medium close, 50mm: the boat lurches over the first wave; Anh Tư's proud face drains to pale, he clutches the shield to his chest and looks at the camera; only Anh Tư speaks."],
-                       "surf, hundreds of oars, a war drum, one big wave slapping the hull", "Anh Tư at the bow, pale, hugging his shield",
-                       "Function: Hook in the first two seconds: the Lý army strikes first; comic turn on Anh Tư. Emotion: pride, then seasick dread."),
-                     ("c1", 4, dict(text="Giao Chỉ nước nhỏ. / Biết tin thì đóng cửa, / giấu gạo, chạy lên núi. / Ta cứ thong thả mà đánh.",
-                                    label="Biện Kinh · năm 1075 · dựng lại", fn="Function: The Song court calls Đại Việt small and predictable. Emotion: mockery.")),
-                     K("TR", "tu", "Bên kia bảo / thấy giặc là mình chạy. / Chạy thật… / nhưng chạy sang / tận nhà họ. / Bất ngờ chưa?",
-                       "Medium, 50mm: in the camp Anh Tư hears the news and nods in agreement, jogs two steps on the spot as if running away, then stops, turns and points north across the whole horizon, raising his eyebrows at the camera with a straight face; only Anh Tư speaks.",
+    "c1": dict(chon=[("c1", 4, dict(text="Giao Chỉ nước nhỏ. / Biết tin thì đóng cửa, / giấu gạo, chạy lên núi. / Ta cứ thong thả mà đánh.",
+                                    label="Biện Kinh · năm 1075 · dựng lại", fn="Function: Hook, the Song court calls Đại Việt small and predictable. Emotion: mockery.")),
+                     K("TR", "tu", "Bên kia bảo / nước mình nhỏ. / Nhỏ thật. / Nhỏ đến mức / đi một mạch / là sang tận nhà họ.",
+                       "Medium, 50mm: in the camp Anh Tư hears the news, holds his thumb and finger a tiny distance apart and nods in agreement, then turns and points north across the whole horizon with a straight face and speaks to the camera; only Anh Tư speaks.",
                        "camp voices, a whetstone, a soft plucked string", "Anh Tư pointing north",
                        "Function: Comic answer to the mockery. Emotion: deadpan confidence.", label="Thăng Long · năm 1075"),
                      ("c1", 6, dict(label="Điện triều Lý · năm 1075")),
-                     K("SB", "tu", "Kính thưa / hội đồng xét xử: / lương mười ngày, / em ăn hết / trong hai ngày. / Lý do: em ăn lúc lo.",
-                       "Medium, 50mm, on the rocking boat: Anh Tư stands up straight like a man on trial, head bowed, and holds up his empty cloth rice pouch toward the camera as evidence, shaking it upside down, guilty; only Anh Tư speaks.",
+                     K("TR", "tu", "Ông bà dạy: / thấy giặc thì tránh. / Thái úy dạy: / thấy giặc thì / sang trước cửa nhà nó / mà ngồi.",
+                       "Medium, 50mm: Anh Tư sits down on the log and folds his arms, then stands, picks up his spear, turns the log to face north and sits down again with the same folded arms, deadpan to the camera; only Anh Tư speaks.",
+                       "camp noise, a drum roll starting far away", "Anh Tư sitting with folded arms facing north",
+                       "Function: The strategy in a soldier's words. Emotion: deadpan humor."),
+                     ("c1", 9, {}),
+                     K("SB", "tu", "Lệnh: mang lương / ăn mười ngày. / Em mang đủ. / Đến ngày thứ hai / thì hết… / vì em ăn lúc lo.",
+                       "Medium, 50mm, on the rocking boat: Anh Tư opens his cloth rice pouch, finds it empty, shakes it upside down, then looks at the camera, guilty; only Anh Tư speaks.",
                        "waves, creaking oars, wind", "Anh Tư holding the empty rice pouch",
                        "Function: Self-mockery at sea. Emotion: guilt, humor.", label="Trên biển · cuối năm 1075"),
-                     K("SB", "tu", "Em say sóng, / đàn cá bơi theo thuyền / ba ngày liền. / Về kể lại / không ai tin. / Mai đổ bộ rồi, cá ơi.",
-                       "Medium, 50mm, handheld on the rocking boat at dawn: Anh Tư, pale, leans on the side of the boat; in the clear water below a small school of fish swims alongside; far ahead the faint coastline appears; he waves goodbye to the fish, then looks at the camera, weak but relieved; nothing disgusting is shown; only Anh Tư speaks.",
-                       "waves, gulls, the bamboo flute motif", "Anh Tư waving to the fish, the coastline ahead",
-                       "Function: Seasick gag, ending that points to the landing. Emotion: misery, relief.")],
-               mo_ta="Giặc đang chuẩn bị đánh mình… thì mình sang trước ⚔️ Năm 1075, triều Tống bảo Giao Chỉ nước nhỏ, biết tin thì chạy lên núi. Thái úy Lý Thường Kiệt: \"ngồi yên đợi giặc không bằng đem quân ra trước để chặn mũi nhọn của giặc\". Còn Anh Tư: hăng nhất đội… cho đến lúc thuyền rời bến.",
-               mach=["**Hook (clip 1):** khung đầu hạm đội đang rời bến, Anh Tư ở mũi thuyền. Lời: \"Giặc đang chuẩn bị đánh mình. Mình sang trước.\" Chữ: \"Đánh trước khi bị đánh\". Archetype Contrarian.",
-                     "Quan trẻ triều Tống: \"Giao Chỉ nước nhỏ… chạy lên núi\" → Anh Tư: \"chạy thật… nhưng chạy sang tận nhà họ, bất ngờ chưa?\".",
-                     "**Trả hook (clip 4):** Lý Thường Kiệt (chỉ từ phía sau): \"ngồi yên đợi giặc không bằng đem quân ra trước\".",
-                     "Trên biển: \"kính thưa hội đồng xét xử\", lương mười ngày ăn hết trong hai ngày → say sóng, đàn cá bơi theo, \"mai đổ bộ rồi, cá ơi\" (dẫn sang Khâm Châu)."]),
+                     K("SB", "tu", "Em nôn nhiều / đến mức đàn cá / bơi theo thuyền / suốt ba ngày… / tưởng thuyền mình / đi phát cơm.",
+                       "Medium, 50mm, handheld on the rocking boat: Anh Tư, pale, leans on the side of the boat; in the clear water below a small school of fish swims alongside the boat; he looks down at them, then at the camera, weakly; nothing disgusting is shown; only Anh Tư speaks.",
+                       "waves, a weak groan, gulls", "the small school of fish swimming beside the boat",
+                       "Function: Seasick gag. Emotion: misery, humor."),
+                     K("SB", "tu", "Đất liền ơi, / đợi em. / Mai đổ bộ, / ai đứng trên bờ / em cũng ôm. / Mai em kể tiếp.",
+                       "Medium, 50mm, dawn on the boat: Anh Tư, pale but hopeful, sees the faint coastline on the horizon, stretches both arms wide toward it and speaks to the camera; only Anh Tư speaks.",
+                       "dawn wind, waves, the bamboo flute motif", "Anh Tư with open arms toward the coast",
+                       "Function: Ending and hook. Emotion: hope, humor.")],
+               mo_ta="Năm 1075, triều Tống bảo: Giao Chỉ nước nhỏ, biết tin thì đóng cửa, giấu gạo, chạy lên núi. Nhỏ thật… nhỏ đến mức đi một mạch là sang tận nhà họ ⚔️ Thái úy Lý Thường Kiệt: \"ngồi yên đợi giặc không bằng đem quân ra trước để chặn mũi nhọn của giặc\". Còn Anh Tư: mang lương ăn mười ngày, hết sau hai ngày, rồi say sóng đến mức cá bơi theo thuyền.",
+               mach=["Quan trẻ triều Tống: \"Giao Chỉ nước nhỏ, biết tin thì đóng cửa, giấu gạo, chạy lên núi\" → Anh Tư: \"nhỏ đến mức đi một mạch là sang tận nhà họ\".",
+                     "Lý Thường Kiệt (chỉ từ phía sau): \"ngồi yên đợi giặc không bằng đem quân ra trước\" → Anh Tư: \"ông bà dạy thấy giặc thì tránh; Thái úy dạy sang trước cửa nhà nó mà ngồi\".",
+                     "Thủy quân ra khơi (quay chậm) → lương mười ngày hết sau hai ngày \"vì em ăn lúc lo\" → say sóng, cá bơi theo thuyền \"tưởng đi phát cơm\" → kết: \"đất liền ơi đợi em, ai đứng trên bờ em cũng ôm\"."]),
     "c2": dict(chon=[("c2", 1, {}), ("c2", 2, {}), ("c2", 3, {}),
                      ("c2", 8, dict(text="Bẩm, Khâm Châu đã mất. / Họ còn dán bố cáo, / nói sang đây là để / cứu dân ta / khỏi phép mới.", label=B)),
                      ("c2", 9, {}), ("c2", 10, {}), ("c2", 11, {})],

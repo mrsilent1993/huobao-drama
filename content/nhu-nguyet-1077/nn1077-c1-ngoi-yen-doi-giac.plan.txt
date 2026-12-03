@@ -1,20 +1,24 @@
 # Dựng: python3 ../tools/tiktok.py nn1077-c1-ngoi-yen-doi-giac.plan.txt nn1077-c1-ngoi-yen-doi-giac.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: Đánh trước / khi bị đánh
+hook: Năm 1075 / bên kia tính ba đường / cho mình…
 end: Follow để xem / Khâm Châu, Liêm Châu →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3
 
-clip: nn1077-c1-ngoi-yen-doi-giac-1.mp4 | 
-clip: nn1077-c1-ngoi-yen-doi-giac-2.mp4 | Biện Kinh · năm 1075 · dựng lại | chuyen=cat
-clip: nn1077-c1-ngoi-yen-doi-giac-3.mp4 | Thăng Long · năm 1075 | chuyen=cat
-clip: nn1077-c1-ngoi-yen-doi-giac-4.mp4 | Điện triều Lý · năm 1075
-clip: nn1077-c1-ngoi-yen-doi-giac-5.mp4 | Trên biển · cuối năm 1075
-clip: nn1077-c1-ngoi-yen-doi-giac-6.mp4 |  | chuyen=fadeblack:0.5
+clip: nn1077-c1-ngoi-yen-doi-giac-1.mp4 | Biện Kinh · năm 1075 · dựng lại
+clip: nn1077-c1-ngoi-yen-doi-giac-2.mp4 | Thăng Long · năm 1075 | chuyen=cat
+clip: nn1077-c1-ngoi-yen-doi-giac-3.mp4 | Điện triều Lý · năm 1075
+clip: nn1077-c1-ngoi-yen-doi-giac-4.mp4 | 
+clip: nn1077-c1-ngoi-yen-doi-giac-5.mp4 | Cửa biển · cuối năm 1075
+clip: nn1077-c1-ngoi-yen-doi-giac-6.mp4 | Trên biển · cuối năm 1075
+clip: nn1077-c1-ngoi-yen-doi-giac-7.mp4 | 
+clip: nn1077-c1-ngoi-yen-doi-giac-8.mp4 |  | chuyen=fadeblack:0.5
 
-sub: 1 | 0.4-8.0 | Giặc đang chuẩn bị / đánh mình. / Mình sang trước. / Em hăng nhất đội… / cho đến lúc / thuyền rời bến.
-sub: 2 | 0.4-8.4 | Quan trẻ chủ chiến: / Giao Chỉ nước nhỏ. / Biết tin thì đóng cửa, / giấu gạo, chạy lên núi. / Ta cứ thong thả mà đánh.
-sub: 3 | 0.4-8.0 | Bên kia bảo / thấy giặc là mình chạy. / Chạy thật… / nhưng chạy sang / tận nhà họ. / Bất ngờ chưa?
-sub: 4 | 1.2-7.6 | Thái úy Lý Thường Kiệt: / Ngồi yên đợi giặc / không bằng / đem quân ra trước / để chặn / mũi nhọn của giặc.
-sub: 5 | 0.4-8.8 | Kính thưa / hội đồng xét xử: / lương mười ngày, / em ăn hết / trong hai ngày. / Lý do: em ăn lúc lo.
-sub: 6 | 0.4-9.2 | Em say sóng, / đàn cá bơi theo thuyền / ba ngày liền. / Về kể lại / không ai tin. / Mai đổ bộ rồi, cá ơi.
+sub: 1 | 0.4-8.4 | Quan trẻ chủ chiến: / Giao Chỉ nước nhỏ. / Biết tin thì đóng cửa, / giấu gạo, chạy lên núi. / Ta cứ thong thả mà đánh.
+sub: 2 | 0.4-8.0 | Bên kia bảo / nước mình nhỏ. / Nhỏ thật. / Nhỏ đến mức / đi một mạch / là sang tận nhà họ.
+sub: 3 | 1.2-7.6 | Thái úy Lý Thường Kiệt: / Ngồi yên đợi giặc / không bằng / đem quân ra trước / để chặn / mũi nhọn của giặc.
+sub: 4 | 0.4-8.4 | Ông bà dạy: / thấy giặc thì tránh. / Thái úy dạy: / thấy giặc thì / sang trước cửa nhà nó / mà ngồi.
+sub: 5 | 0.8-8.0 | Cuối năm 1075, / quân Lý chia hai đường: / thủy quân vượt biển, / bộ binh / vượt núi biên giới.
+sub: 6 | 0.4-8.4 | Lệnh: mang lương / ăn mười ngày. / Em mang đủ. / Đến ngày thứ hai / thì hết… / vì em ăn lúc lo.
+sub: 7 | 0.4-8.0 | Em nôn nhiều / đến mức đàn cá / bơi theo thuyền / suốt ba ngày… / tưởng thuyền mình / đi phát cơm.
+sub: 8 | 0.4-8.0 | Đất liền ơi, / đợi em. / Mai đổ bộ, / ai đứng trên bờ / em cũng ôm. / Mai em kể tiếp.

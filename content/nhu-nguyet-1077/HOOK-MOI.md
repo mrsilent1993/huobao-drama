@@ -1,5 +1,7 @@
 # Như Nguyệt 1077, làm lại theo skill viral-hooks: danh sách tập và hook (chờ anh duyệt)
 
+**ĐÃ GÁC LẠI (03/12 tối):** anh bảo làm lại như bình thường; loạt quay về bản phương án B. File giữ để tham khảo.
+
 Soạn 03/12/2026. Chưa làm prompt. Anh duyệt hook xong em mới viết lời từng clip, rồi mới làm prompt.
 
 **Thay đổi chung cho cả loạt:**

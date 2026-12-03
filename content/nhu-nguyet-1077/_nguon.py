@@ -188,7 +188,7 @@ def ep(key, so, slug, title, era, hook, end, clips, mach, lich_su, d, nho=False)
 EPS = {}
 
 # ═════════════════════════ TẬP CHÍNH ═════════════════════════
-EPS["c1"] = ep("c1", "1", "ngoi-yen-doi-giac", "Đánh trước khi bị đánh", "1075, the eve of the war with the Song",
+EPS["c1"] = ep("c1", "1", "ngoi-yen-doi-giac", "Ngồi yên đợi giặc?", "1075, the eve of the war with the Song",
                "POV: Giặc sắp sang / mà tướng mình bảo / sang đánh trước", "Follow để xem / Khâm Châu, Liêm Châu →", [
     C("TR", "cai", 0.4, 9.2, "Có tin từ biên giới: / nhà Tống tích lương, / luyện quân, / đóng thuyền. / Sắp sang đánh mình rồi.",
       "the squad leader by the weapon rack gives the news to the soldiers in a low, grim voice; Anh Tư is out of frame",
@@ -228,11 +228,11 @@ EPS["c1"] = ep("c1", "1", "ngoi-yen-doi-giac", "Đánh trước khi bị đánh"
    ["**✱ Sử chép (B, đối chiếu nguyên văn trước khi quay):** Lý Thường Kiệt chủ trương \"ngồi yên đợi giặc không bằng đem quân ra trước để chặn mũi nhọn của giặc\" (*Việt sử lược*, *Toàn thư*).",
     "**Sử chép (A):** cuối năm 1075 quân Lý chia đường thủy, đường bộ đánh sang đất Tống (Khâm Châu, Liêm Châu, Ung Châu); sử Tống cũng chép. Số quân các nguồn ghi khác nhau, video không nêu số.",
     "**Hư cấu:** Anh Tư, cai đội, lời thoại ngoài câu của Lý Thường Kiệt."],
-   dang("Đánh trước khi bị đánh", "Năm 1075, có tin nhà Tống tích lương, luyện quân chuẩn bị đánh Đại Việt. Thái úy Lý Thường Kiệt không chờ: \"ngồi yên đợi giặc không bằng đem quân ra trước để chặn mũi nhọn của giặc\" ⚔️ Anh Tư thì… say sóng ngay chuyến đầu.",
+   dang("Ngồi yên đợi giặc?", "Năm 1075, có tin nhà Tống tích lương, luyện quân chuẩn bị đánh Đại Việt. Thái úy Lý Thường Kiệt không chờ: \"ngồi yên đợi giặc không bằng đem quân ra trước để chặn mũi nhọn của giặc\" ⚔️ Anh Tư thì… say sóng ngay chuyến đầu.",
         "Theo bạn, đánh trước để giữ nhà là đúng hay liều?", "Tập 2 ngày mai 19h: Khâm Châu, Liêm Châu. 12h trưa mai có tập nhỏ: dán bố cáo dọc đường 📜",
         ["(Về câu nói) \"Câu 'ngồi yên đợi giặc không bằng đem quân ra trước để chặn mũi nhọn của giặc' được sử chép là chủ trương của Lý Thường Kiệt năm 1075.\"",
          "(Về số quân) \"Các nguồn ghi số quân khác nhau nên video không nêu con số.\""],
-        "ngồi yên đợi giặc, tiên phát chế nhân, 1075", alt=["10 ngày lương / 2 ngày hết", "Hăng nhất đội… / đến lúc thuyền rời bến"]))
+        "ngồi yên đợi giặc, tiên phát chế nhân, 1075", alt=["Ngồi yên đợi giặc / không bằng / đánh trước", "POV: Lần đầu đi biển / đánh nhau với cái bụng"]))
 
 EPS["c2"] = ep("c2", "2", "kham-chau-liem-chau", "Khâm Châu, Liêm Châu", "late 1075 to early 1076, on the Song coast",
                "Đến trước giờ giặc dậy / là thắng một nửa", "Follow để xem / 42 ngày vây Ung Châu →", [
@@ -899,14 +899,14 @@ EPS["n10"] = ep("n10", "10", "thai-uy-60-tuoi", "Thái úy gần sáu mươi tu�
 # ═════════════ 03/12: Anh Tư hài hơn, bỏ Mít (anh duyệt) ═════════════
 # (tập, clip): (lời mới, cảnh quay mới, khung cuối). Mỗi câu Anh Tư có một cú chốt ở cuối; không còn đồng đội đi kèm.
 SUA_HAI = {
-    ("n1", 1): ("Đi bộ ba ngày / mua muối cho cả đội. / Đến nơi, / chợ vừa đóng. / Hên lắm / mới xui được như vậy.",
-                "medium shot of Anh Tư arriving sweaty and dusty at the closing palisade gate with his empty baskets, staring at the salt sacks behind it, then slowly turning to the camera with a tired, resigned smile; only Anh Tư speaks",
+    ("n1", 1): ("Em đi ba ngày / mua muối cho cả đội. / Đến nơi, chợ đóng. / Giờ về tay không, / cả đội / sẽ muối em.",
+                "medium shot of Anh Tư arriving sweaty and dusty at the closing palisade gate with his empty baskets, staring at the salt sacks behind it, then slowly turning to the camera as he realizes what waits for him back at camp; only Anh Tư speaks",
                 "Anh Tư turning to the camera with empty baskets"),
-    ("n1", 3): ("Cả đội hỏi: muối đâu? / Em chìa cái áo / ướt mồ hôi ba ngày. / Cai đội ngửi xong, / chấm: mười điểm / không có nhưng.",
-                "medium shot in the camp: Anh Tư holds out his sweat-soaked shirt with both hands toward the squad leader standing by the weapon rack; the squad leader leans in, sniffs once, pauses, nods gravely and holds up both hands with all ten fingers spread; Anh Tư turns to the camera, deadpan; only Anh Tư speaks",
-                "the squad leader holding up ten fingers"),
-    ("n1", 4): ("Ăn nhạt em cũng nhịn. / Thiếu cái áo cà sa / là thành Phật. / Nhưng bên kia luyện quân… / thì hết nhịn được.",
-                "medium shot of Anh Tư sitting on a log in the camp in the evening, chewing plain rice with a serene face, pressing his palms together like a monk for a moment, then stopping mid-chew, sitting up straight, looking north toward the mountains, and speaking to the camera, half joking, half serious; only Anh Tư speaks",
+    ("n1", 3): ("Về trại, / cả đội hỏi: muối đâu? / Em chìa cái áo / ướt mồ hôi ba ngày. / Cai đội ngửi… / bảo: mặn thật.",
+                "medium shot in the camp: Anh Tư holds out his sweat-soaked shirt with both hands toward the squad leader standing by the weapon rack; the squad leader leans in, sniffs once, pauses, and nods gravely; Anh Tư turns to the camera, deadpan; only Anh Tư speaks",
+                "the squad leader nodding gravely at the shirt"),
+    ("n1", 4): ("Mất chợ thì ăn nhạt. / Nhưng bên kia thu thuyền / để luyện thủy quân… / em hiểu: / món sắp tới / không nhạt đâu.",
+                "medium shot of Anh Tư sitting on a log in the camp in the evening, chewing a mouthful of plain rice with a sour face, then stopping, looking north toward the mountains, and speaking to the camera, half joking, half serious; only Anh Tư speaks",
                 "Anh Tư looking north with his bowl of plain rice"),
     ("n2", 1): ("Mai lên thuyền / vượt biển. / Em chưa biết bơi. / Còn một đêm / để học… / hoặc để cầu khấn.",
                 "medium shot of Anh Tư standing alone waist-deep in the calm water at sunset, arms stiff, eyeing the small waves nervously, then pressing his palms together toward the sky; only Anh Tư speaks",
@@ -970,37 +970,14 @@ for (_k, _i), (_t, _cam, _end) in SUA_HAI.items():
     _c.update(cam=_cam, end=_end)
 EPS["n1"].update(scenes=scenes_for(EPS["n1"]["clips"]), hook="POV: Đi ba ngày mua muối / mà chợ biên giới / đóng cửa",
                  mach=["Tập nhỏ mở loạt, đăng 12h ngày 1: nguyên nhân gần của cuộc chiến (Tống cấm chợ, thu thuyền muối), dẫn vào tập chính 19h \"Ngồi yên đợi giặc?\".",
-                       "**Mạch đùa:** đi mua muối, chợ vừa đóng: \"hên lắm mới xui được như vậy\" → chìa áo mồ hôi, cai đội ngửi rồi chấm \"mười điểm không có nhưng\" → ăn nhạt thì kệ, \"thiếu cái áo cà sa là thành Phật\", nhưng bên kia luyện quân thì hết nhịn được."])
+                       "**Mạch đùa:** đi mua muối → \"cả đội sẽ muối em\" → chìa áo mồ hôi, cai đội ngửi: \"mặn thật\" → \"món sắp tới không nhạt đâu\"."])
 EPS["n1"]["dang"].update(mo_ta="Năm 1074, Anh Tư đi ba ngày đường xuống chợ biên giới mua muối cho cả đội… thì chợ đóng cửa 🧂 Quan Tống ở biên giới cấm dân hai bên buôn bán, thu cả thuyền muối của các động đem về luyện thủy quân. Muối duy nhất Anh Tư mang về được là… trên cái áo.",
-                         hook_alt=["Hên lắm / mới xui được như vậy", "Muối đâu? / Em chìa cái áo"])
+                         hook_alt=["Về tay không / cả đội sẽ muối em", "Muối đâu? / Em chìa cái áo"])
 EPS["n1"]["dang"]["fb"] = EPS["n1"]["dang"]["mo_ta"]
 EPS["n2"]["dang"].update(mo_ta="Mai lên thuyền vượt biển đánh Tống… mà Anh Tư chưa biết bơi 😅 Người ta bảo nằm ngửa thả lỏng là nổi. Anh Tư nằm ngửa, thả lỏng hết cỡ… và chìm rất thả lỏng.",
                          hook_alt=["Nằm ngửa thả lỏng / là nổi… / em chìm"])
 EPS["n2"]["dang"]["fb"] = EPS["n2"]["dang"]["mo_ta"]
 EPS["n7"]["dang"]["hook_alt"] = ["Lợn nhà em / chờ trận sau nhé"]
-# ═════════════ 03/12 tối: n1 làm lại theo skill viral-hooks (HOOK-MOI.md) ═════════════
-EPS["n1"]["clips"] = [
-    C("CB", "tu", 0.4, 9.2, "Ba ngày đi bộ, / đến nơi chợ vừa đóng. / Muối nằm ngay sau cổng. / Hên lắm / mới xui được như vậy.",
-      "the shot is already in motion from the first frame: Anh Tư, panting and dusty, runs the last steps to the palisade gate with his empty baskets just as it slams shut in his face; he stares through the gaps at the salt sacks behind it, then slowly turns to the camera with a tired, resigned smile; only Anh Tư speaks",
-      end="Anh Tư turning to the camera with empty baskets"),
-    C("BM", "narr", 0.8, 9.2, "Từ năm 1073, / quan Tống ở biên giới / cấm buôn bán, / thu thuyền của các động / đem về luyện thủy quân.",
-      "slow wide shot along the row of seized boats tied up at the landing, then a push down the river to the same boats fitted with new oars, Song soldiers practising rowing in lines to a drum; nobody is hurt",
-      label="Chợ biên giới · năm 1074", end="Song soldiers rowing in lines"),
-    C("TR", "tu", 0.4, 9.2, "Cả đội hỏi: muối đâu? / Em chìa cái áo / ướt mồ hôi ba ngày. / Cai đội ngửi xong, / chấm: mười điểm / không có nhưng.",
-      "medium shot in the camp: Anh Tư holds out his sweat-soaked shirt with both hands toward the squad leader standing by the weapon rack; the squad leader leans in, sniffs once, pauses, nods gravely and holds up both hands with all ten fingers spread; Anh Tư turns to the camera, deadpan; only Anh Tư speaks",
-      label="Doanh trại · Thăng Long", end="the squad leader holding up ten fingers"),
-    C("TR", "tu", 0.4, 9.2, "Ăn nhạt em cũng nhịn. / Thiếu cái áo cà sa / là thành Phật. / Nhưng bên kia luyện quân… / thì hết nhịn được.",
-      "medium shot of Anh Tư sitting on a log in the camp in the evening, chewing plain rice with a serene face, pressing his palms together like a monk for a moment, then stopping mid-chew, sitting up straight, looking north toward the mountains, and speaking to the camera, half joking, half serious; only Anh Tư speaks",
-      chuyen="fadeblack:0.4", end="Anh Tư looking north with his bowl of plain rice"),
-]
-EPS["n1"].update(scenes=scenes_for(EPS["n1"]["clips"]), hook="3 ngày đi bộ / → chợ đóng", end="Tối nay 19h / Đánh trước khi bị đánh →",
-                 mach=["**Hook (clip 1):** khung đầu cổng chợ đóng sập trước mặt Anh Tư. Lời: \"Ba ngày đi bộ, đến nơi chợ vừa đóng.\" Chữ: \"3 ngày → chợ đóng\". Archetype Experimenter.",
-                       "**Trả hook (clip 2):** Tống cấm buôn bán, thu thuyền của các động đem về luyện thủy quân.",
-                       "**Mạch đùa:** \"hên lắm mới xui được như vậy\" → cai đội ngửi áo mồ hôi, chấm \"mười điểm không có nhưng\" → \"thiếu cái áo cà sa là thành Phật\", nhưng bên kia luyện quân thì hết nhịn được (dẫn sang tập 19h)."])
-EPS["n1"]["dang"].update(mo_ta="Ba ngày đi bộ xuống chợ biên giới mua muối… đến nơi chợ vừa đóng 🧂 Năm 1074, quan Tống ở biên giới cấm dân hai bên buôn bán, thu cả thuyền của các động đem về luyện thủy quân. Anh Tư ăn nhạt cũng nhịn, thiếu cái áo cà sa là thành Phật… nhưng bên kia luyện quân thì hết nhịn được.",
-                         ghim="Tối nay 19h: tập 1 \"Đánh trước khi bị đánh\" ⚔️", hook_alt=["Chợ đóng / không phải vì hết muối", "Hên lắm / mới xui được như vậy"])
-EPS["n1"]["dang"]["fb"] = EPS["n1"]["dang"]["mo_ta"]
-
 for _k, _e in EPS.items():
     if _k.startswith("n"):
         for _c in _e["clips"]:

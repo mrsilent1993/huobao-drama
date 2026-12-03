@@ -10,7 +10,6 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
 - **Tập nhỏ** (`n1`–`n10`): 4 clip, khoảng 39 giây, đăng **12h**, mỗi tập một chi tiết nhỏ của đúng ngày ấy. Sửa trong `_nguon.py`, chạy `python3 _nguon.py`. Tướng Tống là người thật (Quách Quỳ, Triệu Tiết) chỉ quay từ phía sau; lính hầu Tống là nhân vật hư cấu, dựng thông cảm.
 - **Trailer ngắn** (`_trailer_ngan.py`, khoảng 40 giây): đăng ngày 0, ghim lên đầu trang. Trailer đầy đủ (`_trailer.py`, 1 phút 57 giây) giữ làm bản dự phòng hoặc đăng YouTube dài.
 - **03/12: bỏ nhân vật Mít, viết lại mọi câu Anh Tư cho hài hơn** (mỗi câu một cú chốt, Anh Tư đi một mình, nói thẳng với người xem). Bảng sửa: `SUA_HAI` trong `_tap_chinh.py` và `_nguon.py`.
-- **03/12 tối: làm lại cả loạt theo skill viral-hooks** (`HOOK-MOI.md`, quy tắc ở `TIEU-CHUAN-KICH-BAN.md`): clip 1 là clip hook (khung đầu đang dở hành động, câu đầu 5–10 chữ, chữ màn hình 3–7 chữ), tập chính 6 clip khoảng 58 giây. Đã làm: ngày 1 (n1, c1). Các ngày sau làm lần lượt khi anh duyệt.
 - Bỏ 3 tập nhỏ cũ: "Thang mây là gì?", "Lính gác hai bờ", "Bài thơ ai viết?" (nội dung soát nguồn bài thơ vẫn nằm trong mô tả tập "Nam quốc sơn hà").
 
 ## Lịch đăng: ngày 0 trailer, rồi 10 ngày
@@ -18,7 +17,7 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
 | Ngày | 12h trưa · tập nhỏ (4 clip, 0:39) | 19h tối · tập chính |
 |---|---|---|
 | 0 | (không đăng) | **Trailer ngắn "Như Nguyệt 1077"** (0:40) |
-| 1 | n1 · Chợ biên giới đóng cửa (1074) | c1 · Đánh trước khi bị đánh (6 clip, 0:59) |
+| 1 | n1 · Chợ biên giới đóng cửa (1074) | c1 · Ngồi yên đợi giặc? (7 clip, 1:08) |
 | 2 | n2 · Học bơi trước khi ra biển | c2 · Khâm Châu, Liêm Châu (7 clip, 1:09) |
 | 3 | n3 · Dán bố cáo dọc đường | c3 · 42 ngày vây Ung Châu (8 clip, 1:19) |
 | 4 | n4 · Sông Như Nguyệt bây giờ ở đâu? | c4 · Phòng tuyến sông Như Nguyệt (7 clip, 1:08) |
@@ -31,7 +30,7 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
 
 | Tập chính | Mạch |
 |---|---|
-| c1 · Đánh trước khi bị đánh | Hook: hạm đội đang rời bến, Anh Tư "mình sang trước… hăng nhất đội cho đến lúc thuyền rời bến" → quan trẻ Tống "chạy lên núi" → "chạy sang tận nhà họ" → Lý Thường Kiệt "ngồi yên đợi giặc…" → lương 10 ngày hết trong 2 ngày → say sóng, "mai đổ bộ rồi, cá ơi" |
+| c1 · Ngồi yên đợi giặc? | Quan trẻ Tống cười "chạy lên núi" → Anh Tư nói đúng câu ấy → Lý Thường Kiệt "ngồi yên đợi giặc…" → hạm đội ra khơi → say sóng → "đường thứ tư: đường biển" |
 | c2 · Khâm Châu, Liêm Châu | Đổ bộ lúc chưa sáng → Anh Tư ngâm nước → thành bị chiếm → triều Tống đọc bố cáo, "đối thủ này không tầm thường" → Liêm Châu thất thủ → "chuẩn bị đánh lâu" |
 | c3 · 42 ngày vây Ung Châu | Dưới chân tường → "cứ để chúng vây cho mỏi tay" → chất bao đất → viện binh bị chặn ở ải Côn Lôn → ngày thứ 42 → lão thần "còn gọi họ là nước nhỏ?" → "về giữ nhà" |
 | c4 · Phòng tuyến sông Như Nguyệt | Triều Tống đem đại quân → chọn sông làm phòng tuyến → tay phồng như bánh bao → 30 km lũy, cọc ngầm, bến đò có quân giữ → "con cá muốn qua sông cũng phải xin phép" |

@@ -158,7 +158,5 @@ Dùng được nếu đúng cảnh:
 "Năm nay biển trả lương bằng gạo, không cần chuyển khoản", "em là tăm xỉa răng à?",
 "hẹn hò với nước ai tin".
 
-Đã dùng trong Như Nguyệt 1077 (03/12): "bất ngờ chưa" (c1 clip 2), "kính thưa hội đồng xét xử" (c1 clip 6),
-"về kể lại không ai tin" (c1 clip 7), "hên lắm mới xui được như vậy" (n1 clip 1),
-"mười điểm không có nhưng" (n1 clip 3), "thiếu cái áo cà sa là thành Phật" (n1 clip 4; thay "hệ tư tưởng capybara" vì anh bỏ câu gốc tiếng Anh).
+Như Nguyệt 1077: 03/12 tối anh bảo làm lại như bình thường, bản dựng hiện tại không dùng câu trend nào.
 Chưa dùng (bản nháp cũ ghi nhầm): "nghèo cho sạch, rách cho slay", "kiếp nạn thứ 82".
