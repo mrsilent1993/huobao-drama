@@ -2,7 +2,6 @@
 
 Quy tắc: chỉ Anh Tư nói, tối đa 1 câu mỗi clip, hài mọc từ cảnh. Mỗi câu thoại ~20–24 chữ.
 Cách lồng cho Anh Tư (giọng Bắc): đổi "tui/tôi" thành "em", bỏ "má/bà già/bro" khi nói với người xem; câu trend nằm ở cuối hoặc ngay trước cú chốt; mỗi tập dùng 2–3 câu, không rải đủ mọi clip để giữ chất cổ.
-Ghi chú 03/12 tối: hai câu "nghèo cho sạch, rách cho slay" và "kiếp nạn thứ tám mươi hai" chưa có trong bản nn1077-n1 hiện tại; chỉ chuyển vào mục "Đã dùng" khi bản dựng có câu đó.
 
 Nguồn: Phong Vũ (từ vựng 2026), azlmh (60+ từ lóng Gen Z), Tuổi Trẻ Cười (trend tuần 9–14/11/2026), eonsr (trend "tôi tức quá").
 
@@ -17,7 +16,7 @@ Hợp nhất:
 - "Đã làm gì đâu? Đã chạm vào đâu?" — phủ nhận khi bị đổ tội.
 - "Thu thập dữ liệu xã hội" (= hóng hớt, nghe ngóng).
 - "Khả năng tiếp thu có độ trễ nhẹ" — hiểu chậm một nhịp, đúng chất ngơ ngơ.
-- "Kiếp nạn thứ 82" — khó khăn liên tiếp (81 kiếp nạn + 1). ĐÃ DÙNG ở nn1077-n1 clip 4.
+- "Kiếp nạn thứ 82" — khó khăn liên tiếp (81 kiếp nạn + 1). 
 - "Tuyệt đối điện ảnh" — khen cảnh đẹp như trong phim.
 
 Dùng được nếu đúng cảnh:
@@ -155,5 +154,9 @@ Dùng được nếu đúng cảnh:
 "NPC dẫn đoàn đi lạc", "thằng phá game… tắt mic", "plot twist",
 "ủa alo, đá biết thở à?", "deadline dí tới nơi rồi!", "ship này em nhận luôn nhé?",
 "Năm nay biển trả lương bằng gạo, không cần chuyển khoản", "em là tăm xỉa răng à?",
-"hẹn hò với nước ai tin", "nghèo cho sạch, rách cho slay" (nn1077-n1 clip 1, 03/12),
-"kiếp nạn thứ tám mươi hai" (nn1077-n1 clip 4, 03/12).
+"hẹn hò với nước ai tin".
+
+Đã dùng trong Như Nguyệt 1077 (03/12): "bất ngờ chưa" (c1 clip 2), "kính thưa hội đồng xét xử" (c1 clip 6),
+"về kể lại không ai tin" (c1 clip 7), "hên lắm mới xui được như vậy" (n1 clip 1),
+"mười điểm không có nhưng" (n1 clip 3), "hệ tư tưởng capybara" (n1 clip 4).
+Chưa dùng (bản nháp cũ ghi nhầm): "nghèo cho sạch, rách cho slay", "kiếp nạn thứ 82".
