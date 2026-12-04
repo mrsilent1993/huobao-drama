@@ -1,16 +1,16 @@
 # Dựng: python3 ../tools/tiktok.py nn1077-n3-dan-bo-cao.plan.txt nn1077-n3-dan-bo-cao.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: POV: Bạn được giao / dán bố cáo / mà không biết chữ
+hook: POV: Vào làng Tống / dán bố cáo / mà không biết chữ
 end: Tối nay 19h / 42 ngày vây Ung Châu →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3
 
-clip: nn1077-n3-dan-bo-cao-1.mp4 | Đường sang Ung Châu · năm 1076
+clip: nn1077-n3-dan-bo-cao-1.mp4 | Làng Tống, đường sang Ung Châu · năm 1076
 clip: nn1077-n3-dan-bo-cao-2.mp4 |  | chuyen=cat
 clip: nn1077-n3-dan-bo-cao-3.mp4 | Phạt Tống lộ bố văn | chuyen=cat
 clip: nn1077-n3-dan-bo-cao-4.mp4 |  | chuyen=fadeblack:0.4
 
-sub: 1 | 1.5-9.2 | Cai đội giao em / bó giấy với nồi hồ. / Làng nào cũng một tờ. / Hỏi giấy viết gì… / cai bảo: đi đi.
+sub: 1 | 1.5-9.2 | Sang đất Tống, / cai giao em / bó giấy, nồi hồ: / làng nào cũng dán. / Hỏi viết gì… / cai bảo: đi đi.
 sub: 2 | 0.4-9.2 | Em không biết chữ. / Dán tờ đầu, / dân xúm lại đọc / rồi gật gù. / Em cũng gật gù… / cho đỡ quê.
 sub: 3 | 0.4-9.2 | Một cụ đọc to: / quân Lý sang / hỏi tội phép mới / làm khổ dân Tống. / Em nghe xong… / dán thẳng hẳn lên.
 sub: 4 | 0.4-9.2 | Tờ nào cũng / thẳng tắp. / Đến làng thứ ba, / dân nghiêng đầu đọc… / em mới biết / mình dán ngược.

@@ -1055,6 +1055,69 @@ EPS["n3"]["mach"] = ["Tập nhỏ đăng 12h ngày 3, trước tập chính \"42
 EPS["n3"]["dang"].update(mo_ta="Anh Tư bị dúi cho bó giấy với nồi hồ, hỏi giấy viết gì thì cai bảo: đi đi 😅 Dân đọc xong gật gù, Anh Tư cũng gật gù cho đỡ quê. Một cụ đọc to: quân Lý sang hỏi tội phép mới làm khổ dân Tống, đó là Phạt Tống lộ bố văn. Anh Tư dán tờ nào cũng thẳng tắp… đến làng thứ ba mới biết mình dán ngược.",
                          hook_alt=["Dân nghiêng đầu đọc… / em mới biết / mình dán ngược"])
 EPS["n3"]["dang"]["fb"] = EPS["n3"]["dang"]["mo_ta"]
+# 04/12: anh bảo cảnh phải đi vào LÀNG MẠC CỦA DÂN NHÀ TỐNG mới hợp lý (bố văn yết cho dân Tống đọc) → cảnh mới LT.
+DAN_TONG = ("Song villagers of the far south (Quảng Nam Tây lộ, 1076): plain undyed hemp or ramie clothes, men in "
+            "cross-collared knee-length tunics with a cloth sash and their hair in a topknot wrapped in a black cloth "
+            "kerchief, women in plain jackets and long skirts with hair in a simple bun, straw sandals or barefoot; "
+            "calm and curious, not afraid")
+SC["LT"] = S("Làng Tống bên đường sang Ung Châu",
+             f"SCENE LT (keep IDENTICAL in every clip of this scene): a Song farming village in the far south, early 1076: "
+             f"a packed-earth lane between low mud-brick houses with grey tile or thatch roofs, bamboo fences, a wooden "
+             f"village gate with a plank notice board, an old banyan tree and a stone well in a small square, banana "
+             f"trees, terraced rice fields and green limestone peaks behind; misty morning light; {DAN_TONG}; a column "
+             f"of Lý foot soldiers passes calmly along the lane without entering the houses; Anh Tư walks the lane with a "
+             f"roll of papers and a glue pot; {CAI} at the village gate at the start. Nothing is burned or broken.",
+             "Cinematic misty-morning shot of a Song farming village in the far south of China in 1076: a packed-earth lane "
+             "between low mud-brick houses with grey tile and thatch roofs, a wooden village gate with a plank notice board, "
+             "an old banyan tree and a stone well, banana trees, limestone peaks behind; a few villagers in plain undyed "
+             "hemp tunics with black cloth kerchiefs over their topknots watching curiously; {FACE}, with a roll of papers "
+             "under one arm and a glue pot in the other hand, walking down the lane while a column of Lý foot soldiers "
+             "passes calmly behind",
+             "village morning: roosters, a dog barking far away, murmuring villagers, the soft tramp of a marching column")
+WALK3 = ("walk-and-talk: the camera tracks backward in front of Anh Tư at walking pace, 35mm, smooth handheld, misty "
+         "morning light, while he walks down the packed-earth lane of the Song village with a roll of papers under one "
+         "arm and a glue pot in the other hand, talking to the camera like telling a friend; the Lý column passes calmly "
+         "in the background; ")
+N3B = [
+    ("Sang đất Tống, / cai giao em / bó giấy, nồi hồ: / làng nào cũng dán. / Hỏi viết gì… / cai bảo: đi đi.", 1.5,
+     "medium shot, 50mm, the first 1.5 seconds: at the wooden gate of the Song village the squad leader shoves a roll of "
+     "papers and a glue pot into Anh Tư's arms and waves him toward the village without a word; Anh Tư turns toward the "
+     "camera and walks in through the gate; then " + WALK3 + "villagers peek out from doorways; on the last words he "
+     "imitates the squad leader's dismissive wave; only Anh Tư speaks, the squad leader never speaks",
+     "Anh Tư walking into the village lane, imitating the wave"),
+    ("Em không biết chữ. / Dán tờ đầu, / dân xúm lại đọc / rồi gật gù. / Em cũng gật gù… / cho đỡ quê.", 0.4,
+     WALK3 + "he slaps a paper onto the plank notice board by a house as he passes; behind him a few Song villagers gather, "
+     "read it and nod slowly; Anh Tư walks backward a step, nods along with them very seriously, then turns back to the "
+     "camera with a sheepish look; only Anh Tư speaks",
+     "Anh Tư nodding along seriously, villagers nodding behind"),
+    ("Một cụ đọc to: / quân Lý sang / hỏi tội phép mới / làm khổ dân Tống. / Em nghe xong… / dán thẳng hẳn lên.", 0.4,
+     WALK3 + "he reaches the little square with the banyan tree and the stone well, where a grey-bearded old Song villager "
+     "stands by a freshly pasted paper on the tree, tracing the lines with his finger and reading aloud without sound, the "
+     "others leaning in; Anh Tư walks on with his chest puffed out, then stops at the next house wall and presses a paper on "
+     "with great care, smoothing it with both hands; only Anh Tư speaks",
+     "Anh Tư smoothing a paper with great care, chest puffed out"),
+    ("Tờ nào cũng / thẳng tắp. / Đến làng thứ ba, / dân nghiêng đầu đọc… / em mới biết / mình dán ngược.", 0.4,
+     WALK3 + "he walks proudly past his own pasted paper on a house wall where three villagers stand reading it with their "
+     "heads tilted far to one side; he slows, follows their tilted heads with his eyes, tilts his own head the same way, "
+     "freezes, looks at the camera; then turns and jogs back up the lane with the glue pot as the villagers smile; only "
+     "Anh Tư speaks",
+     "Anh Tư jogging back up the village lane with the glue pot"),
+]
+for _i, (_t, _a, _cam, _end) in enumerate(N3B):
+    EPS["n3"]["clips"][_i].update(scene="LT", who="tu", line=(_a, 9.2, _t), cam=_cam, end=_end)
+EPS["n3"]["clips"][0]["label"] = "Làng Tống, đường sang Ung Châu · năm 1076"
+EPS["n3"]["scenes"] = scenes_for(EPS["n3"]["clips"])
+EPS["n3"]["title"] = "Dán bố cáo làng Tống"
+EPS["n3"]["hook"] = "POV: Vào làng Tống / dán bố cáo / mà không biết chữ"
+EPS["n3"]["mach"][1] = EPS["n3"]["mach"][1].replace("(bản 3, cả 4 clip Anh Tư vừa đi vừa nói)",
+                                                    "(bản 4: Anh Tư vừa đi vừa nói qua các làng của dân Tống, nơi bố văn được yết cho dân đọc)")
+EPS["n3"]["lich_su"] = ["**Sử chép (A/B):** đầu năm 1076 quân Lý vào đất Quảng Nam Tây lộ; Lý Thường Kiệt cho yết bài "
+                        "*Phạt Tống lộ bố văn* ở các nơi quân đi qua, nói quân sang để hỏi tội kẻ đặt phép mới (tân pháp) "
+                        "làm khổ dân, không nhằm hại dân Tống (sử Tống và sử Việt đều nhắc).",
+                        "**Hư cấu:** làng cụ thể, cụ đọc to, Anh Tư dán ngược, lời thoại."]
+EPS["n3"]["dang"].update(tieu_de="Dán bố cáo làng Tống",
+                         mo_ta="Sang đất Tống, Anh Tư bị dúi cho bó giấy với nồi hồ: làng nào cũng dán. Hỏi giấy viết gì thì cai bảo: đi đi 😅 Dân làng đọc xong gật gù, Anh Tư cũng gật gù cho đỡ quê. Một cụ đọc to: quân Lý sang hỏi tội phép mới làm khổ dân Tống, đó là Phạt Tống lộ bố văn. Anh Tư dán tờ nào cũng thẳng tắp… đến làng thứ ba mới biết mình dán ngược.")
+EPS["n3"]["dang"]["fb"] = EPS["n3"]["dang"]["mo_ta"]
 
 # 03/12 tối: anh bảo làm lại tập nhỏ 2, cùng kiểu tập nhỏ 3 đã duyệt: cai đội giao việc xong, Anh Tư vừa đi dọc bãi vừa nói.
 # Gieo "bơi như trâu" để tập 2 (clip "cả đội lướt như cá, em như trâu tắm") gọi lại.
