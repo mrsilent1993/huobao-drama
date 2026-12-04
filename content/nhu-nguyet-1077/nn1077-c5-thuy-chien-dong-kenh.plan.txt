@@ -7,14 +7,18 @@ chuyen: fade 0.3
 
 clip: nn1077-c5-thuy-chien-dong-kenh-1.mp4 | Biển phía bắc · cuối năm 1076
 clip: nn1077-c5-thuy-chien-dong-kenh-2.mp4 | Biện Kinh · cuối năm 1076 · dựng lại | chuyen=cat
-clip: nn1077-c5-thuy-chien-dong-kenh-3.mp4 | Đông Kênh · đầu năm 1077 | chuyen=cat
-clip: nn1077-c5-thuy-chien-dong-kenh-4.mp4 | Lũy Như Nguyệt
+clip: nn1077-c5-thuy-chien-dong-kenh-3.mp4 | 
+clip: nn1077-c5-thuy-chien-dong-kenh-4.mp4 | Đông Kênh · đầu năm 1077 | chuyen=cat
 clip: nn1077-c5-thuy-chien-dong-kenh-5.mp4 | 
-clip: nn1077-c5-thuy-chien-dong-kenh-6.mp4 |  | chuyen=fadeblack:0.5
+clip: nn1077-c5-thuy-chien-dong-kenh-6.mp4 | 
+clip: nn1077-c5-thuy-chien-dong-kenh-7.mp4 | Lũy Như Nguyệt
+clip: nn1077-c5-thuy-chien-dong-kenh-8.mp4 |  | chuyen=fadeblack:0.5
 
 sub: 1 | 0.8-8.8 | Cùng lúc ấy, / thủy quân Tống / từ Lôi Châu / vượt biển xuống nam, / định chở quân / vào sông nước ta.
 sub: 2 | 0.4-8.0 | Quan chủ chiến: / Thủy quân đi biển, / bộ binh đi núi. / Gặp nhau bên sông / là Thăng Long / chỉ còn một bước!
-sub: 3 | 0.8-8.8 | Nhưng ngoài biển, / Lý Kế Nguyên / đem thủy quân chặn đánh / hơn mười trận. / Thuyền Tống / không vào được sông.
-sub: 4 | 0.4-9.2 | Nghe tin thuyền giặc / bị chặn ngoài biển, / em mừng quá / ôm cái cọc tre. / Cọc cũng mừng… / chọc em một phát.
-sub: 5 | 0.4-7.2 | Thuyền không tới / thì giặc đi bộ tới. / Đừng mừng sớm! / Cắm thêm tre, / cắm dày vào!
-sub: 6 | 0.4-9.2 | Ngoài biển / Lý Kế Nguyên giữ cửa. / Trên bờ / em giữ cái cọc này… / vì nó vẫn còn / nợ em một phát.
+sub: 3 | 0.4-7.2 | Quan chủ hòa: / Biển phương Nam / sóng to, đá ngầm. / Thuyền to chưa chắc đã / vào lọt / cửa sông nhỏ.
+sub: 4 | 0.8-7.6 | Nhưng ngoài biển, / Lý Kế Nguyên / đem thủy quân / chặn ở Đông Kênh, / đánh chặn nhiều trận.
+sub: 5 | 0.8-7.6 | Thuyền Tống / to như nhà, / thuyền Lý / nhỏ mà nhanh. / Đánh rồi lui, / lui rồi lại đánh.
+sub: 6 | 0.8-8.0 | Thủy quân Tống / không vào được sông. / Kế gặp nhau bên sông / của triều Tống / gãy một nửa.
+sub: 7 | 0.4-9.2 | Đời là bể khổ… / mà em không biết bơi. / May mà / ông chài dạy rồi: / bơi như trâu. / Chậm, mà vẫn khổ.
+sub: 8 | 0.4-7.2 | Thuyền không tới / thì giặc đi bộ tới. / Đừng mừng sớm! / Cắm thêm tre, / cắm dày vào!

@@ -12,5 +12,5 @@ clip: nn1077-n5-hai-tuong-tong-4.mp4 |  | chuyen=fadeblack:0.4
 
 sub: 1 | 0.8-9.2 | Trong trại Tống, / hai tướng cầm quân / không cùng một ý. / Chủ tướng Quách Quỳ / muốn đi chậm mà chắc.
 sub: 2 | 0.8-9.2 | Phó tướng Triệu Tiết / muốn đánh nhanh, / vượt núi / tiến thẳng về Thăng Long / trước khi cạn lương.
-sub: 3 | 0.4-9.2 | Một người muốn nhanh, / một người muốn chắc. / Lính như tôi / chỉ biết đứng giữa… / và chờ lệnh.
+sub: 3 | 0.4-9.2 | Chủ tướng bảo: / chờ thuyền. / Phó tướng bảo: / chờ thì cạn lương. / Tôi chạy giữa hai lều… / cả đêm.
 sub: 4 | 0.4-9.2 | Nghe đồn bên kia / hai tướng cãi nhau. / Bên này / em với cai đội / không bao giờ cãi. / Cai đội nói, em… cắm.

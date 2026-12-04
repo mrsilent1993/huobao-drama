@@ -1225,6 +1225,18 @@ EPS["n4"]["dang"].update(mo_ta="Anh Tư được giao đi dọc lũy đếm xem 
                          hook_alt=["Em không lười. / Em đang để dành sức"])
 EPS["n4"]["dang"]["fb"] = EPS["n4"]["dang"]["mo_ta"]
 
+# 04/12: tập 5 → tập nhỏ 5 nối với tập chính "Thủy chiến Đông Kênh": lính hầu chạy giữa hai lều, một bên "chờ thuyền",
+# một bên "chờ thì cạn lương" (đúng sử: Quách Quỳ chờ thủy quân, Triệu Tiết muốn tiến nhanh). Dựng thông cảm, không chế giễu.
+EPS["n5"]["clips"][2].update(
+    line=(0.4, 9.2, "Chủ tướng bảo: / chờ thuyền. / Phó tướng bảo: / chờ thì cạn lương. / Tôi chạy giữa hai lều… / cả đêm."),
+    cam="walk-and-talk in the cold night camp: the camera tracks backward in front of the young Song aide, 35mm, smooth "
+        "handheld, as he walks quickly with a paper lantern between two lit command tents, the generals' silhouettes on "
+        "the canvas (seen only as shadows); he glances back at one tent, then ahead at the other, and speaks quietly to the "
+        "camera, tired and human, with dignity, never mocked; only the aide speaks",
+    end="the aide with his lantern between the two lit tents")
+EPS["n5"]["mach"] = ["Tập nhỏ 12h ngày 5, trước tập chính \"Thủy chiến Đông Kênh\". Hai tướng Tống là người thật nên chỉ quay từ phía sau; lính hầu là nhân vật hư cấu, dựng thông cảm.",
+                     "**Mạch:** Quách Quỳ muốn đi chậm mà chắc → Triệu Tiết muốn đánh nhanh trước khi cạn lương → lính hầu cầm đèn chạy giữa hai lều: \"chủ tướng bảo chờ thuyền, phó tướng bảo chờ thì cạn lương\" (nối sang tập 5: thuyền ấy bị chặn ngoài biển) → Anh Tư: \"cai đội nói, em… cắm\"."]
+
 if __name__ == "__main__":
     # Tập chính c1–c10 làm lại theo kiểu trailer (02–03/12): dựng bằng _tap_chinh.py; ở đây chỉ còn giữ nguồn sử,
     # phần đăng bài, tên file của tập chính để _tap_chinh.py dùng lại.
