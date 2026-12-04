@@ -5,14 +5,15 @@ nhan: AI tái hiện
 end_giay: 2
 chuyen: cat
 
-clip: nn1077-tln-trailer-nhanh-1.mp4 | Biện Kinh · 1075 | tiktok=0-4.6
-clip: nn1077-tln-trailer-nhanh-2.mp4 | Khâm Châu · 1075 | tiktok=0-4.6
-clip: nn1077-tln-trailer-nhanh-2.mp4 |  | tiktok=5.2-9.8
-clip: nn1077-tln-trailer-nhanh-3.mp4 | Ung Châu · 1076 | tiktok=0-4.6
-clip: nn1077-tln-trailer-nhanh-3.mp4 |  | tiktok=5.2-9.8
-clip: nn1077-tln-trailer-nhanh-1.mp4 |  | tiktok=5.2-9.8
-clip: nn1077-tln-trailer-nhanh-4.mp4 | Sông Như Nguyệt · 1077 | tiktok=0-4.6
-clip: nn1077-tln-trailer-nhanh-4.mp4 |  | chuyen=fadeblack:0.5 | tiktok=5.2-9.8
+clip: nn1077-tln-trailer-nhanh-1.mp4 | Biện Kinh · 1075 | tiktok=0-4.4
+clip: nn1077-tln-trailer-nhanh-2.mp4 | Khâm Châu · 1075 | tiktok=0-4.4
+clip: nn1077-tln-trailer-nhanh-2.mp4 |  | tiktok=5.4-9.8
+clip: nn1077-tln-trailer-nhanh-3.mp4 | Ung Châu · 1076 | tiktok=0-4.4
+clip: nn1077-tln-trailer-nhanh-3.mp4 |  | tiktok=5.4-9.8
+clip: nn1077-tln-trailer-nhanh-1.mp4 |  | tiktok=5.4-9.8
+clip: nn1077-tln-trailer-nhanh-4.mp4 | Sông Như Nguyệt · 1077 | tiktok=0-4.4
+clip: nn1077-tln-trailer-nhanh-4.mp4 |  | tiktok=5.2-7.4
+clip: nn1077-tln-trailer-nhanh-5.mp4 |  | chuyen=fadeblack:0.5 | tiktok=0-6.6
 
 sub: 1 | 0.5-3.3 | Họ bảo ta / chỉ có ba đường.
 sub: 2 | 0.5-2.5 | Ta chọn / đường thứ tư.
@@ -21,4 +22,4 @@ sub: 4 | 0.5-3.7 | Thành họ cao… / ta đắp đất cao hơn.
 sub: 5 | 5.6-7.2 | Ung Châu / thất thủ.
 sub: 6 | 5.6-8.4 | Họ kéo đại quân / sang đánh trả.
 sub: 7 | 0.5-3.7 | Giặc muốn qua sông… / phải qua chúng ta.
-sub: 8 | 5.6-8.4 | Nam quốc sơn hà, / Nam đế cư!
+sub: 9 | 1.6-4.6 | Nam quốc sơn hà, / Nam đế cư.
