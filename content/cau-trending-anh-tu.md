@@ -1,5 +1,7 @@
 # Câu trending cho Anh Tư — kho câu hài (cập nhật 03/12/2026)
 
+> **04/12:** kho câu hài đang dùng cho Như Nguyệt là `kho-cau-hai-anh-tu.md` (câu đã chế, không tiếng lóng). Các câu trending dưới đây vẫn gác.
+
 Quy tắc: chỉ Anh Tư nói, tối đa 1 câu mỗi clip, hài mọc từ cảnh. Mỗi câu thoại ~20–24 chữ.
 **Thuần Việt (03/12, anh dặn):** KHÔNG dùng câu nào gốc tiếng Anh, chêm chữ Anh hoặc đọc bồi tiếng Anh (gét gô, fishu, vuýp, kiwi kiwi, slay, delulu, aura, flex, red/green/beige flag, to6, bing chilling, mai đẹt ti ni, over hợp, fen, check var, server, wow, +1 máy, Siri, pickleball, capybara, gwenchana, Gopi…). Chỉ chọn câu thuần Việt.
 

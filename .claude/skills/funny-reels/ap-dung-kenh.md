@@ -8,3 +8,5 @@ Luật kênh ĐÈ lên skill (xem `content/TIEU-CHUAN-KICH-BAN.md`):
 - Không dùng "Confident Narrator Power Fantasy" kiểu hoạt hình 3D; kênh là phim người thật.
 - Thuần Việt, không chêm tiếng Anh. Anh Tư giọng Bắc, xưng "em", tự trêu mình; không cờ, không máu, không đếm người chết; người thật (vua, tướng) chỉ từ phía sau hoặc xa và mờ.
 - Phần hashtag, cỡ khung, vùng an toàn chữ: tham khảo, nhưng phần đăng bài của bộ dựng hiện có vẫn là chuẩn.
+
+- Kho câu hài đợt 4 (04/12): `content/kho-cau-hai-anh-tu.md`. Khi viết lời Anh Tư, lấy câu và khung ở đó trước, rồi mới viết mới.
