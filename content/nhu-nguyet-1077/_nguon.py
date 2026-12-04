@@ -1173,6 +1173,58 @@ for _k, _e in EPS.items():
 
 # Trailer: xem _trailer.py (làm lại 30/11 theo kiểu trailer điện ảnh).
 
+# 04/12: anh bảo làm 2 tập ngày 4 → tập nhỏ 4 làm mới theo kiểu đã duyệt (n2, n3): cai đội giao việc xong, Anh Tư vừa đi
+# dọc lũy đang đắp vừa kể sông Như Nguyệt bây giờ ở đâu; kết bằng câu hài #2 trong kho-cau-hai-anh-tu.md.
+SC["LN"] = S("Đi dọc lũy Như Nguyệt đang đắp",
+             f"SCENE LN (keep IDENTICAL in every clip of this scene): the top of the half-built earth rampart along the south "
+             f"bank of the Như Nguyệt river in 1076, a packed-earth path about 2 m wide; on the river side rows of sharpened "
+             f"bamboo stakes, some rows still with gaps; the wide brown river on one side, the green rice plain on the other; "
+             f"soldiers and villagers in brown and indigo cotton carry baskets of earth and hammer stakes along the whole "
+             f"line; bright late-morning light; the north bank is still EMPTY; {CAI} at the start.",
+             "Cinematic late-morning shot along the top of a long half-built earth rampart beside a wide brown river in "
+             "Vietnam, rows of sharpened bamboo stakes with some gaps, soldiers and villagers carrying baskets of earth and "
+             "hammering stakes, green rice plain on the other side, {FACE}, holding a notched bamboo tally stick, walking "
+             "along the rampart",
+             "mallets on wood all along the line, a work chant, wind over the river, birds")
+WALK4 = ("walk-and-talk: the camera tracks backward in front of Anh Tư at walking pace, 35mm, smooth handheld, bright "
+         "late-morning light, while he walks along the top of the half-built rampart with a notched bamboo tally stick in "
+         "his hand, past workers and rows of bamboo stakes, the river on one side, talking to the camera like telling a "
+         "friend; ")
+N4 = [
+    ("Cai đội bảo em / đi dọc lũy / đếm xem / thiếu bao nhiêu cọc. / Đếm đến đâu… / thiếu đến đấy.", 1.5,
+     "medium shot, 50mm, the first 1.5 seconds: the squad leader slaps a notched bamboo tally stick into Anh Tư's hand and "
+     "points down the long rampart without a word; Anh Tư turns toward the camera and sets off; then " + WALK4 +
+     "he glances at each gap in the stake rows and cuts a notch with a small knife, more and more notches; on the last words "
+     "he holds up the tally stick, now covered in notches; only Anh Tư speaks, the squad leader never speaks",
+     "Anh Tư holding up the tally stick covered in notches"),
+    ("Sông này / là sông Như Nguyệt, / sau này / gọi là sông Cầu, / chảy qua đất / Bắc Ninh bây giờ.", 0.4,
+     WALK4 + "he points with the tally stick at the wide brown river beside him, where small boats of villagers ferry "
+     "baskets of earth along the bank, then sweeps it along the bend of the river toward the far hills; only Anh Tư speaks",
+     "Anh Tư pointing the tally stick along the river bend"),
+    ("Từ đây về Thăng Long / chỉ một ngày đường. / Em đi thì một ngày, / giặc đi… / thì không có / ngày đó.", 0.4,
+     WALK4 + "he points behind him over the green rice plain toward the south, then turns the tally stick toward the empty "
+     "north bank across the river and taps the nearest bamboo stake with it, with a firm half-smile; only Anh Tư speaks",
+     "Anh Tư tapping a bamboo stake, the empty north bank behind"),
+    ("Em không lười. / Em đang để dành sức. / Mai cai đội / bắt cắm tre… / em còn sức / mà than.", 0.4,
+     WALK4 + "he slows down, sits on a bundle of cut bamboo by the path and stretches lazily, speaking to the camera with a "
+     "dry, honest face; on the last words the squad leader appears far down the rampart, Anh Tư jumps up and walks on "
+     "briskly, pretending to count; only Anh Tư speaks",
+     "Anh Tư walking on briskly, pretending to count"),
+]
+for _i, (_t, _a, _cam, _end) in enumerate(N4):
+    EPS["n4"]["clips"][_i].update(scene="LN", who="tu", line=(_a, 9.2, _t), cam=_cam, end=_end, chuyen=None)
+EPS["n4"]["clips"][-1]["chuyen"] = "fadeblack:0.4"
+EPS["n4"]["clips"][0]["label"] = "Sông Như Nguyệt · năm 1076"
+EPS["n4"]["clips"][1]["label"] = "Nay là sông Cầu, Bắc Ninh"
+EPS["n4"]["scenes"] = scenes_for(EPS["n4"]["clips"])
+EPS["n4"]["lien_tuc"] = True
+EPS["n4"]["hook"] = "POV: Đi dọc lũy / Như Nguyệt / đếm cọc tre"
+EPS["n4"]["mach"] = ["Tập nhỏ 12h ngày 4, trước tập chính \"Phòng tuyến sông Như Nguyệt\".",
+                     "**Mạch (cả 4 clip Anh Tư vừa đi dọc lũy vừa nói):** cai đội dúi que đếm: \"đếm đến đâu thiếu đến đấy\" (gieo, gag bằng hình: que đầy vết khắc) → sông này nay là sông Cầu, Bắc Ninh → \"em đi thì một ngày, giặc đi thì không có ngày đó\" (chốt ý phòng tuyến) → kết (kho câu hài #2): \"em không lười, em để dành sức… mai còn sức mà than\", thấy cai đội liền đứng dậy giả vờ đếm."]
+EPS["n4"]["dang"].update(mo_ta="Anh Tư được giao đi dọc lũy đếm xem thiếu bao nhiêu cọc tre… đếm đến đâu thiếu đến đấy 😅 Sông Như Nguyệt ngày ấy, sau này gọi là sông Cầu, chảy qua đất Bắc Ninh bây giờ. Từ đây về Thăng Long chỉ một ngày đường: em đi thì một ngày, giặc đi thì không có ngày đó.",
+                         hook_alt=["Em không lười. / Em đang để dành sức"])
+EPS["n4"]["dang"]["fb"] = EPS["n4"]["dang"]["mo_ta"]
+
 if __name__ == "__main__":
     # Tập chính c1–c10 làm lại theo kiểu trailer (02–03/12): dựng bằng _tap_chinh.py; ở đây chỉ còn giữ nguồn sử,
     # phần đăng bài, tên file của tập chính để _tap_chinh.py dùng lại.

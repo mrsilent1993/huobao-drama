@@ -11,12 +11,14 @@ clip: nn1077-c4-phong-tuyen-nhu-nguyet-3.mp4 | Sông Như Nguyệt · năm 1076 
 clip: nn1077-c4-phong-tuyen-nhu-nguyet-4.mp4 | 
 clip: nn1077-c4-phong-tuyen-nhu-nguyet-5.mp4 | 
 clip: nn1077-c4-phong-tuyen-nhu-nguyet-6.mp4 | 
-clip: nn1077-c4-phong-tuyen-nhu-nguyet-7.mp4 |  | chuyen=fadeblack:0.5
+clip: nn1077-c4-phong-tuyen-nhu-nguyet-7.mp4 | 
+clip: nn1077-c4-phong-tuyen-nhu-nguyet-8.mp4 |  | chuyen=fadeblack:0.5
 
 sub: 1 | 0.4-7.2 | Quan chủ chiến: / Lần này / không đánh nhỏ nữa. / Đem đại quân, / có ngựa, có thuyền, / đánh thẳng Thăng Long!
 sub: 2 | 0.4-6.8 | Quan chủ hòa: / Đại quân thì cần lương. / Lương thì phải chở. / Đường xuống phương Nam… / xa lắm đấy.
 sub: 3 | 0.8-7.2 | Còn Lý Thường Kiệt / chọn sông Như Nguyệt / làm phòng tuyến, / chặn đường / xuống Thăng Long.
 sub: 4 | 0.4-7.2 | Tư! / Cắm dày vào! / Thưa một gang / là giặc lách qua được. / Tre đâu, / chặt thêm tre!
-sub: 5 | 0.4-8.4 | Em chặt tre / từ sáng đến trưa. / Tay phồng như bánh bao. / Cai đội nhìn / bảo: tốt, / chiều chặt tiếp.
+sub: 5 | 0.4-9.2 | Em không sinh ra / để cắm tre. / Em sinh ra / để ăn với ngủ. / Nhưng tre thì không / tự mọc thành hàng.
 sub: 6 | 0.8-8.8 | Phòng tuyến dài / chừng ba mươi cây số. / Dưới nước cắm cọc ngầm, / bến đò nào / cũng có quân giữ.
-sub: 7 | 0.4-7.6 | Tre trên bờ, / cọc dưới nước. / Giờ con cá / muốn qua sông / cũng phải xin phép… / cai đội.
+sub: 7 | 0.8-7.2 | Lũy đã xong. / Giờ chỉ còn chờ: / thuyền giặc / tới trước… / hay đại quân / tới trước?
+sub: 8 | 0.4-8.0 | Cắm tre chăm chỉ / chưa chắc giặc sợ. / Nhưng chắc chắn… / tay em sợ. / Tay em / xin nghỉ phép.
