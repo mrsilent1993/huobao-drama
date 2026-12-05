@@ -8,7 +8,7 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
   - Dàn nhân vật triều Tống cố định, không tên, hư cấu: quan chủ chiến, quan trẻ chủ chiến (áo đỏ sẫm, bên trái), quan chủ hòa (áo lục, bên phải), lão thần (áo xám, cuối bàn); ngai vua trống sau rèm. Phụ đề người triều Tống có tên vai ở dòng đầu.
   - Mỗi tập có đủ: một câu mở gây tò mò, một câu đùa của Anh Tư, một nhịp đảo chiều, câu cuối dẫn sang tập sau.
 - **Tập nhỏ** (`n1`–`n10`): 4 clip, khoảng 39 giây, đăng **12h**, mỗi tập một chi tiết nhỏ của đúng ngày ấy. Sửa trong `_nguon.py`, chạy `python3 _nguon.py`. Tướng Tống là người thật (Quách Quỳ, Triệu Tiết) chỉ quay từ phía sau; lính hầu Tống là nhân vật hư cấu, dựng thông cảm.
-- **Trailer nhịp nhanh** (`_trailer_nhanh.py`, 04/12): 4 clip Muse, mỗi clip hai nửa 5 giây, cắt đôi thành 8 đoạn xếp xen kẽ, khoảng 37 giây, một giọng Lý Thường Kiệt ngoài hình.
+- **Trailer nhịp nhanh** (`_trailer_nhanh.py`, 04/12): 5 clip Muse; clip 1–4 mỗi clip hai nửa 5 giây cắt đôi xếp xen kẽ, clip 5 riêng cho câu "Nam quốc sơn hà, Nam đế cư" (hướng dẫn thanh điệu từng âm tiết), khoảng 40 giây, một giọng Lý Thường Kiệt ngoài hình.
 - **Trailer "Thiên mệnh"** (`_trailer_thien_menh.py`, 6 clip, khoảng 33 giây, 03/12): theo khung trailer "Mandate of Heaven" anh gửi: ngả xám lạnh, hai màu nổi đỏ thẫm (Tống) và chàm (Lý), không lời thoại, giọng nữ ngân không lời; câu trích và tựa chèn hậu kỳ.
 - **Trailer 30 giây, dồn dập** (`_trailer_30.py`, 7 clip, mỗi clip chỉ lấy 4-6 giây đầu, cắt thẳng; dựng bằng `tiktok.py --chi tiktok`): **bản chính**, đăng ngày 0, ghim đầu trang.
 - **Trailer 60 giây** (`_trailer_60.py`, 6 clip, 03/12): bản dự phòng (YouTube); mạch "ba đường / đường thứ tư", vua xa mờ trên ngai, có nhịp cười Anh Tư. Trailer ngắn 40 giây (`_trailer_ngan.py`) và trailer đầy đủ 1 phút 57 giây (`_trailer.py`) là bản cũ (ngai vua còn trống), chỉ giữ để tham khảo.
@@ -23,9 +23,9 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
 | 0 | (không đăng) | **Trailer ngắn "Như Nguyệt 1077"** (0:40) |
 | 1 | n1 · Chợ biên giới đóng cửa (1074) | c1 · Ngồi yên đợi giặc? (7 clip, 1:08) |
 | 2 | n2 · Học bơi trước khi ra biển | c2 · Khâm Châu, Liêm Châu (7 clip, 1:09) |
-| 3 | n3 · Dán bố cáo dọc đường | c3 · 42 ngày vây Ung Châu (8 clip, 1:19) |
-| 4 | n4 · Sông Như Nguyệt bây giờ ở đâu? | c4 · Phòng tuyến sông Như Nguyệt (7 clip, 1:08) |
-| 5 | n5 · Hai tướng Tống bất hòa | c5 · Thủy chiến Đông Kênh (6 clip, 0:59) |
+| 3 | n3 · Dán bố cáo làng Tống | c3 · 42 ngày vây Ung Châu (8 clip, 1:19) |
+| 4 | n4 · Canh cả hai đầu | c4 · Ba mặt giáp công (8 clip, 1:18) |
+| 5 | n5 · Hai tướng Tống bất hòa | c5 · Thủy chiến Đông Kênh (8 clip, 1:18) |
 | 6 | n6 · Nuôi voi chiến | c6 · Chi Lăng, đường đến sông (7 clip, 1:09) |
 | 7 | n7 · Nhặt đá giặc ném | c7 · Đêm quân Tống vượt sông (8 clip, 1:19) |
 | 8 | n8 · Ai bàn đánh sẽ chém! | c8 · Nam quốc sơn hà (6 clip, 0:59) |
@@ -37,8 +37,8 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
 | c1 · Ngồi yên đợi giặc? | Quan trẻ Tống cười "chạy lên núi" → Anh Tư nói đúng câu ấy → Lý Thường Kiệt "ngồi yên đợi giặc…" → hạm đội ra khơi → say sóng → "đường thứ tư: đường biển" |
 | c2 · Khâm Châu, Liêm Châu | Đổ bộ lúc chưa sáng → Anh Tư ngâm nước → thành bị chiếm → triều Tống đọc bố cáo, "đối thủ này không tầm thường" → Liêm Châu thất thủ → "chuẩn bị đánh lâu" |
 | c3 · 42 ngày vây Ung Châu | Dưới chân tường → "cứ để chúng vây cho mỏi tay" → chất bao đất → viện binh bị chặn ở ải Côn Lôn → ngày thứ 42 → lão thần "còn gọi họ là nước nhỏ?" → "về giữ nhà" |
-| c4 · Phòng tuyến sông Như Nguyệt | Triều Tống đem đại quân → chọn sông làm phòng tuyến → tay phồng như bánh bao → 30 km lũy, cọc ngầm, bến đò có quân giữ → "con cá muốn qua sông cũng phải xin phép" |
-| c5 · Thủy chiến Đông Kênh | Thủy quân Tống từ Lôi Châu → "thủy quân đi biển, bộ binh đi núi" → Lý Kế Nguyên chặn đánh hơn mười trận → Anh Tư ôm cọc tre → "cắm thêm tre!" |
+| c4 · Ba mặt giáp công | Quan chủ chiến vẽ ba mũi tên: bắc đại quân Tống, nam Chiêm Thành, Chân Lạp → quan chủ hòa "nhận lời thì dễ, đem quân đi thật mới khó" → tin về điện triều Lý → ba châu phía nam đã có dân vào ở → Anh Tư "lần đầu thấy mình quan trọng" → dồn sức về sông Như Nguyệt → phía nam không thấy quân đến → "em lại thấy mình không quan trọng, đi cắm tre" |
+| c5 · Thủy chiến Đông Kênh | Thủy quân Tống từ Lôi Châu → "thủy quân đi biển, bộ binh đi núi" → quan chủ hòa "thuyền to chưa chắc vào lọt cửa sông" → Lý Kế Nguyên chặn ở Đông Kênh, đánh rồi lui → kế gặp nhau bên sông gãy một nửa → Anh Tư "đời là bể khổ… bơi như trâu" → "cắm thêm tre!" |
 | c6 · Chi Lăng, đường đến sông | Đại quân Tống vượt ải → "đi chậm mà chắc" → voi chiến Thân Cảnh Phúc ở Quyết Lý, Chi Lăng → tin về lũy → Tống đến bờ bắc, "thuyền chưa tới" → "cả hai cùng… chờ" |
 | c7 · Đêm quân Tống vượt sông | Máy bắn đá → "thuyền không tới thì kết bè" → cầu phao, bè vượt sông đêm → "giữ hàng rào!" → đánh hai bên sườn → "muốn qua lần nữa thì… mời" |
 | c8 · Nam quốc sơn hà | Tương truyền tiếng thơ trong đền → bốn câu thơ (2 clip) → "nổi da gà" → lính Tống già nhớ nhà → lão thần "họ đứng ở bờ sông… và không lùi" |
@@ -61,8 +61,10 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
 | Giảng hòa mùa xuân 1077; Tống trả Quảng Nguyên khoảng năm 1079 | A ✱ | Một số sách nước ngoài coi kết cục chưa ngã ngũ; video chỉ nói quân Tống không qua được sông, phải rút |
 | Tống cấm chợ biên giới, thu thuyền của các động để luyện thủy quân (1073–1075; Thẩm Khởi, Lưu Di) | B | Sử Việt và *Tống sử* đều nhắc là một nguyên nhân của cuộc chiến |
 | Viện binh Tống bị chặn ở ải Côn Lôn | A/B | Không nêu tên tướng, không nêu thương vong |
+| Năm 1076 nhà Tống kêu gọi Chiêm Thành, Chân Lạp cùng đánh Đại Việt (c4, n4) | B | Không thấy sử chép hai nước tiến đánh phối hợp; video nói "không thấy quân hai nước kéo đến" |
+| Năm 1069 Chiêm Thành nhường ba châu; năm 1075 Lý Thường Kiệt cho chiêu mộ dân vào ở (c4, n4) | A | |
 | Phòng tuyến dài chừng 30 km, cọc ngầm, quân giữ các bến đò | B | Số bến các sách ghi khác nhau, video không nêu |
-| Thủy quân Tống (Dương Tùng Tiên) bị Lý Kế Nguyên chặn ở Đông Kênh, "hơn mười trận" | A/B | Số trận theo sách hiện đại tổng hợp từ sử Tống |
+| Thủy quân Tống (Dương Tùng Tiên) bị Lý Kế Nguyên chặn ở Đông Kênh | A/B | Video nói "đánh chặn nhiều trận", không nêu số trận; cách đánh "đánh rồi lui" là phần dựng hình |
 | Tống vượt biên khoảng 8/1/1077; Thân Cảnh Phúc dùng voi ở ải Quyết Lý, lui về Chi Lăng; Tống đến Như Nguyệt khoảng 18/1/1077 | A/B | Ngày quy đổi dương lịch, các sách chênh vài ngày; "ải Nam Quan" là tên gọi quen thuộc ngày nay |
 | Quách Quỳ thận trọng, Triệu Tiết muốn tiến nhanh; Quách Quỳ ra lệnh "ai bàn đánh sẽ chém" | B | Sử Tống chép; hai tướng chỉ quay từ phía sau |
 | Trại Tống thiếu lương, dịch bệnh | A | Không nêu số người chết |

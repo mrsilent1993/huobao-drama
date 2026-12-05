@@ -1,0 +1,24 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-c4-ba-mat-giap-cong.plan.txt nn1077-c4-ba-mat-giap-cong.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Họ không đánh một mình… / họ rủ thêm hai nước
+end: Follow để xem / Thủy chiến Đông Kênh →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-c4-ba-mat-giap-cong-1.mp4 | Biện Kinh · năm 1076 · dựng lại
+clip: nn1077-c4-ba-mat-giap-cong-2.mp4 | 
+clip: nn1077-c4-ba-mat-giap-cong-3.mp4 | Thăng Long · năm 1076 | chuyen=cat
+clip: nn1077-c4-ba-mat-giap-cong-4.mp4 | Biên giới phía nam · năm 1076
+clip: nn1077-c4-ba-mat-giap-cong-5.mp4 | Doanh trại Thăng Long
+clip: nn1077-c4-ba-mat-giap-cong-6.mp4 | Sông Như Nguyệt · năm 1076
+clip: nn1077-c4-ba-mat-giap-cong-7.mp4 | 
+clip: nn1077-c4-ba-mat-giap-cong-8.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.4-7.6 | Quan chủ chiến: / Bắc ta đánh xuống, / nam có Chiêm Thành, / Chân Lạp đánh lên. / Giao Chỉ… / kẹp giữa hai đầu!
+sub: 2 | 0.4-7.2 | Quan chủ hòa: / Hai nước ấy / nhận lời thì dễ. / Còn vượt núi / đem quân đi thật… / mới là khó.
+sub: 3 | 0.8-9.2 | Tin về Thăng Long: / phía bắc, đại quân Tống. / Phía nam, / Chiêm Thành có thể / đánh úp bất cứ lúc nào.
+sub: 4 | 0.8-8.0 | Ba châu phía nam, / Lý Thường Kiệt / đã đưa dân vào ở, / dựng làng, / giữ chặt từ trước.
+sub: 5 | 0.4-7.6 | Phía bắc có giặc, / phía nam cũng có giặc. / Em đứng giữa… / lần đầu thấy mình / quan trọng.
+sub: 6 | 0.8-9.2 | Nhưng Lý Thường Kiệt / chọn dồn sức / về một khúc sông: / Như Nguyệt. / Mũi chính của giặc / là từ phương bắc.
+sub: 7 | 0.8-8.0 | Rốt cuộc, / phía nam / không thấy quân / hai nước kéo đến. / Mặt trận chỉ còn / một con sông.
+sub: 8 | 0.4-7.6 | Phía nam / không ai đến nữa. / Em lại thấy mình / không quan trọng. / Thôi, / em đi cắm tre.

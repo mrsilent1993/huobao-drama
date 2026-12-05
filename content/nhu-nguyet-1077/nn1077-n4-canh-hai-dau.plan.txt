@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-n4-canh-hai-dau.plan.txt nn1077-n4-canh-hai-dau.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: POV: Được giao / canh cả hai đầu / mà chỉ có một cái cổ
+end: Tối nay 19h / Ba mặt giáp công →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-n4-canh-hai-dau-1.mp4 | Doanh trại Thăng Long · cuối năm 1076
+clip: nn1077-n4-canh-hai-dau-2.mp4 |  | chuyen=cat
+clip: nn1077-n4-canh-hai-dau-3.mp4 |  | chuyen=cat
+clip: nn1077-n4-canh-hai-dau-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 1.5-9.2 | Cai đội bảo em: / canh phía bắc. / Lát sau lại bảo: / canh cả phía nam. / Cổ em / chỉ có một cái.
+sub: 2 | 0.4-9.2 | Nghe nói nhà Tống / rủ Chiêm Thành, Chân Lạp / cùng đánh mình. / Giặc rủ nhau / như rủ đi ăn cỗ.
+sub: 3 | 0.4-9.2 | Nhưng phía nam / có người giữ rồi. / Ba châu ấy / dân mình đã vào ở, / làng mạc / đông vui.
+sub: 4 | 0.4-9.2 | Cuối cùng / phía nam yên ắng. / Cổ em được nghỉ. / Giờ chỉ còn / một hướng để nhìn… / và tre để cắm.

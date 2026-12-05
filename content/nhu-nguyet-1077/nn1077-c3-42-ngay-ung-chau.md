@@ -4,7 +4,7 @@
 
 **File Muse đặt tên:** `nn1077-c3-42-ngay-ung-chau-1..8.mp4` · **Người nói:** Anh Tư, Quan trẻ chủ chiến, Dẫn chuyện, Lão thần. Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc trầm; người triều Tống nói tiếng Việt hơi lơ lớ. Anh Tư đi một mình, nói thẳng với người xem. Nhân vật triều Tống đều không tên, hư cấu.
 
-**Phong cách:** cảnh triều Tống (phe chủ chiến áo đỏ sẫm bên trái, phe chủ hòa áo lục bên phải, lão thần áo xám cuối bàn, ngai trống sau rèm) xen với phía nhà Lý, chỗ nối hai phía cắt thẳng. Ban ngày: nắng vàng bụi, ống tele; ban đêm: ánh đuốc. Cảnh lớn của dẫn chuyện quay chậm khoảng 4 lần, clip có lời thoại giữ tốc độ thường.
+**Phong cách:** cảnh triều Tống (phe chủ chiến áo đỏ sẫm bên trái, phe chủ hòa áo lục bên phải, lão thần áo xám cuối bàn; vua ngồi trên ngai sau rèm, xa và mờ) xen với phía nhà Lý, chỗ nối hai phía cắt thẳng. Ban ngày: nắng vàng bụi, ống tele; ban đêm: ánh đuốc. Cảnh lớn của dẫn chuyện quay chậm khoảng 4 lần, clip có lời thoại giữ tốc độ thường.
 
 ## Mạch tập
 
@@ -215,7 +215,7 @@ Ung Châu thành cao, hào sâu, có Tô Giám giữ; triều Tống bảo "cứ
 
 **Bình luận ghim:**
 ```
-12h trưa mai: tập nhỏ "Sông Như Nguyệt bây giờ ở đâu?" · 19h tối mai: tập 4 "Phòng tuyến sông Như Nguyệt" 👇
+12h trưa mai: tập nhỏ "Canh cả hai đầu" · 19h tối mai: tập 4 "Ba mặt giáp công" 👇
 ```
 
 **Mẫu trả lời 60 phút đầu:**
@@ -267,7 +267,7 @@ Nếu là bạn, bạn chọn leo thang mây hay leo ụ đất? 👇
 ```
 # Dựng: python3 ../tools/tiktok.py nn1077-c3-42-ngay-ung-chau.plan.txt nn1077-c3-42-ngay-ung-chau.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
 hook: Họ bảo: / cứ để chúng vây / cho mỏi tay…
-end: Follow để xem / Phòng tuyến Như Nguyệt →
+end: Follow để xem / Ba mặt giáp công →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3

@@ -1,6 +1,6 @@
 # Dựng: python3 ../tools/tiktok.py nn1077-c3-42-ngay-ung-chau.plan.txt nn1077-c3-42-ngay-ung-chau.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
 hook: Họ bảo: / cứ để chúng vây / cho mỏi tay…
-end: Follow để xem / Phòng tuyến Như Nguyệt →
+end: Follow để xem / Ba mặt giáp công →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3

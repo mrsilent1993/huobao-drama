@@ -321,7 +321,7 @@ EPS["c2"] = ep("c2", "2", "kham-chau-liem-chau", "Khâm Châu, Liêm Châu", "la
         "khâm châu, liêm châu, tông đản, 1075", alt=["POV: Đổ bộ / lúc giặc còn ngủ", "Hai thành / trong ba ngày"]))
 
 EPS["c3"] = ep("c3", "3", "42-ngay-ung-chau", "42 ngày vây Ung Châu", "early 1076, the siege of Ung Châu",
-               "POV: Bạn gánh đất / 42 ngày liền / để leo một bức tường", "Follow để xem / Phòng tuyến Như Nguyệt →", [
+               "POV: Bạn gánh đất / 42 ngày liền / để leo một bức tường", "Follow để xem / Ba mặt giáp công →", [
     C("UC", "tu", 0.4, 9.2, "Đây là / thành Ung Châu. / Tường cao gấp năm lần em. / Em đứng / ngửa cổ nhìn / mỏi cả gáy.",
       "medium shot of Anh Tư at the foot of the wall, tilting his head far back to look up at the crenellations, rubbing his neck, then speaking to the camera; only Anh Tư speaks",
       label="Ung Châu · đầu năm 1076", end="Anh Tư rubbing his neck under the wall"),
@@ -1236,6 +1236,90 @@ EPS["n5"]["clips"][2].update(
     end="the aide with his lantern between the two lit tents")
 EPS["n5"]["mach"] = ["Tập nhỏ 12h ngày 5, trước tập chính \"Thủy chiến Đông Kênh\". Hai tướng Tống là người thật nên chỉ quay từ phía sau; lính hầu là nhân vật hư cấu, dựng thông cảm.",
                      "**Mạch:** Quách Quỳ muốn đi chậm mà chắc → Triệu Tiết muốn đánh nhanh trước khi cạn lương → lính hầu cầm đèn chạy giữa hai lều: \"chủ tướng bảo chờ thuyền, phó tướng bảo chờ thì cạn lương\" (nối sang tập 5: thuyền ấy bị chặn ngoài biển) → Anh Tư: \"cai đội nói, em… cắm\"."]
+
+# 05/12: anh thấy chủ đề tập 4 (đắp lũy) chưa hay → chọn hướng 1 "Ba mặt giáp công": năm 1076 nhà Tống kêu gọi Chiêm
+# Thành, Chân Lạp cùng đánh Đại Việt từ phía nam. Tập 4 và tập nhỏ 4 đổi chủ đề (tên file đổi theo).
+SC["NP"] = S("Biên giới phía nam, ba châu mới",
+             "SCENE NP (keep IDENTICAL in every clip of this scene): the southern frontier of Đại Việt in 1076, the three "
+             "prefectures taken from Champa in 1069: a steep green mountain range running down into the sea, a narrow "
+             "pass with a small Lý wooden watch post and a thatched guard hut on top; below, along the coast and the "
+             "river valleys, new villages of thatched houses, young rice fields, fishing boats pulled up on the sand; "
+             "Lý soldiers on the pass looking south.",
+             "Epic aerial of a steep green mountain range running down into the sea on the southern frontier of Đại Việt "
+             "in 1076, a narrow pass with a small wooden watch post and thatched guard hut, Lý soldiers looking south, "
+             "below new villages of thatched houses, young rice fields and fishing boats on the sand",
+             "wind over the pass, surf far below, a buffalo, a distant work song")
+SC["VT"] = S("Hàng rào gỗ doanh trại Thăng Long",
+             f"SCENE VT (keep IDENTICAL in every clip of this scene): the inner walkway along the tall wooden palisade of a "
+             f"Lý army camp outside Thăng Long in late 1076, wooden watch platforms at the corners, thatched barracks and "
+             f"weapon racks on one side, soldiers sharpening spears and carrying bundles of arrows; cool overcast "
+             f"afternoon light; {CAI} at the start.",
+             "Cinematic overcast-afternoon shot along the inner walkway of a tall wooden palisade of an army camp in "
+             "Vietnam in 1076, wooden watch platforms at the corners, thatched barracks and weapon racks, soldiers "
+             "sharpening spears, {FACE}, walking along the palisade",
+             "spears on whetstones, footsteps on packed earth, wind in the palisade, a distant drum")
+EPS["c4"].update(base="nn1077-c4-ba-mat-giap-cong", title="Ba mặt giáp công", era="1076, the Song plan to attack Đại Việt from north and south")
+EPS["c4"]["lich_su"] = [
+    "**Sử chép (A/B):** năm 1076 nhà Tống chuẩn bị đại quân do Quách Quỳ, Triệu Tiết chỉ huy, đồng thời kêu gọi Chiêm Thành "
+    "và Chân Lạp cùng đánh Đại Việt từ phía nam. Không thấy sử chép quân hai nước tiến đánh phối hợp với quân Tống.",
+    "**Sử chép (A):** năm 1069 Chiêm Thành nhường ba châu Địa Lý, Ma Linh, Bố Chính cho Đại Việt; năm 1075 Lý Thường Kiệt "
+    "cho vẽ bản đồ ba châu, đổi tên, chiêu mộ dân vào ở.",
+    "**Sử chép (A):** Lý Thường Kiệt chọn sông Như Nguyệt làm phòng tuyến chính chặn quân Tống.",
+    "**Hư cấu:** lời quan lại triều Tống (nhân vật không tên), lời Anh Tư. Video không nêu số quân."]
+EPS["c4"]["dang"].update(tieu_de="Ba mặt giáp công", icon="🗺️",
+    hoi="Nếu bị đánh cả hai đầu, bạn sẽ giữ đầu nào trước?",
+    ghim="Tập 5 tối mai 19h: Thủy chiến Đông Kênh 🌊 12h trưa mai: tập nhỏ \"Hai tướng Tống bất hòa\"",
+    tra_loi=["(Về Chiêm Thành, Chân Lạp) \"Sử Tống chép năm 1076 nhà Tống kêu gọi hai nước cùng đánh Đại Việt; không thấy sử chép hai nước tiến đánh phối hợp.\"",
+             "(Về ba châu) \"Năm 1069 Chiêm Thành nhường ba châu Địa Lý, Ma Linh, Bố Chính; năm 1075 Lý Thường Kiệt cho chiêu mộ dân vào ở.\""],
+    the="ba mặt giáp công, chiêm thành, chân lạp, quách quỳ, 1076, lý thường kiệt, nhà lý, kháng chiến chống tống",
+    hook_alt=["Họ không đánh một mình… / họ rủ thêm hai nước", "Phía bắc có giặc / phía nam cũng có giặc"])
+
+EPS["n4"].update(base="nn1077-n4-canh-hai-dau", title="Canh cả hai đầu", era="late 1076, a Lý camp outside Thăng Long")
+EPS["n4"]["end"] = "Tối nay 19h / Ba mặt giáp công →"
+N4B = [
+    ("Cai đội bảo em: / canh phía bắc. / Lát sau lại bảo: / canh cả phía nam. / Cổ em / chỉ có một cái.", 1.5,
+     "medium shot, 50mm, the first 1.5 seconds: the squad leader points Anh Tư north along the palisade, then, as Anh "
+     "Tư turns, points south as well, without a word; Anh Tư sets off along the palisade; then WALK and he keeps turning "
+     "his head left and right, north and south, faster and faster, then rubs his stiff neck on the last words; only Anh "
+     "Tư speaks, the squad leader never speaks",
+     "Anh Tư rubbing his stiff neck"),
+    ("Nghe nói nhà Tống / rủ Chiêm Thành, Chân Lạp / cùng đánh mình. / Giặc rủ nhau / như rủ đi ăn cỗ.", 0.4,
+     "WALK and he passes two soldiers who have scratched a rough map in the dirt with a stick, one arrow from the top, "
+     "two from the bottom; he steps carefully around it, glances down at it, then back at the camera with raised "
+     "eyebrows; only Anh Tư speaks",
+     "Anh Tư stepping around the dirt map, eyebrows raised"),
+    ("Nhưng phía nam / có người giữ rồi. / Ba châu ấy / dân mình đã vào ở, / làng mạc / đông vui.", 0.4,
+     "WALK and he passes a messenger in a dusty jacket handing a rolled report to an officer at the gate; Anh Tư nods "
+     "toward them knowingly, as if he had read the report himself, and speaks with quiet pride; only Anh Tư speaks",
+     "Anh Tư nodding toward the messenger at the gate"),
+    ("Cuối cùng / phía nam yên ắng. / Cổ em được nghỉ. / Giờ chỉ còn / một hướng để nhìn… / và tre để cắm.", 0.4,
+     "WALK and he climbs onto the corner watch platform, faces north only, stretches his neck with relief and a small "
+     "smile; then the squad leader below drops a big bundle of bamboo stakes at the foot of the ladder; Anh Tư looks down "
+     "at it, then at the camera; only Anh Tư speaks",
+     "Anh Tư on the watch platform looking down at the bamboo bundle"),
+]
+WALK5 = ("walk-and-talk: the camera tracks backward in front of Anh Tư at walking pace, 35mm, smooth handheld, cool "
+         "overcast light, while he walks along the inner walkway of the camp palisade with a spear on his shoulder, past "
+         "soldiers sharpening spears, talking to the camera like telling a friend; ")
+for _i, (_t, _a, _cam, _end) in enumerate(N4B):
+    EPS["n4"]["clips"][_i].update(scene="VT", who="tu", line=(_a, 9.2, _t), cam=_cam.replace("WALK and ", WALK5), end=_end,
+                                  chuyen=None, label="")
+EPS["n4"]["clips"][-1]["chuyen"] = "fadeblack:0.4"
+EPS["n4"]["clips"][0]["label"] = "Doanh trại Thăng Long · cuối năm 1076"
+EPS["n4"]["scenes"] = scenes_for(EPS["n4"]["clips"])
+EPS["n4"]["lien_tuc"] = True
+EPS["n4"]["hook"] = "POV: Được giao / canh cả hai đầu / mà chỉ có một cái cổ"
+EPS["n4"]["mach"] = ["Tập nhỏ 12h ngày 4, trước tập chính \"Ba mặt giáp công\".",
+                     "**Mạch (cả 4 clip Anh Tư vừa đi dọc hàng rào trại vừa nói):** cai đội chỉ phía bắc rồi chỉ luôn phía nam: \"cổ em chỉ có một cái\" (gieo, gag bằng hình: quay đầu hai bên) → Tống rủ Chiêm Thành, Chân Lạp \"như rủ đi ăn cỗ\" → phía nam có người giữ, ba châu dân đã vào ở → kết (callback cái cổ): \"cổ em được nghỉ, giờ chỉ còn một hướng để nhìn… và tre để cắm\" (móc sang Như Nguyệt)."]
+EPS["n4"]["lich_su"] = ["**Sử chép (A/B):** năm 1076 nhà Tống kêu gọi Chiêm Thành, Chân Lạp cùng đánh Đại Việt; không thấy sử chép hai nước tiến đánh phối hợp. Năm 1075 Lý Thường Kiệt cho chiêu mộ dân vào ở ba châu phía nam.",
+                        "**Hư cấu:** Anh Tư, cai đội, bản đồ vẽ dưới đất, lời thoại."]
+EPS["n4"]["dang"].update(tieu_de="Canh cả hai đầu", icon="👀",
+    mo_ta="Cai đội bảo Anh Tư canh phía bắc, lát sau bảo canh cả phía nam… cổ em chỉ có một cái 😅 Năm 1076, nhà Tống rủ cả Chiêm Thành, Chân Lạp cùng đánh Đại Việt. Nhưng phía nam đã có người giữ, ba châu dân mình đã vào ở.",
+    hoi="Bạn đã từng bị giao hai việc cùng lúc chưa?", ghim="Tối nay 19h: tập 4 \"Ba mặt giáp công\" 🗺️",
+    tra_loi=["(Về Chiêm Thành, Chân Lạp) \"Sử Tống chép nhà Tống kêu gọi hai nước cùng đánh; không thấy sử chép hai nước tiến đánh phối hợp.\""],
+    the="chiêm thành, chân lạp, 1076, canh gác, lý thường kiệt, nhà lý, kháng chiến chống tống",
+    hook_alt=["Cổ em / chỉ có một cái"])
+EPS["n4"]["dang"]["fb"] = EPS["n4"]["dang"]["mo_ta"]
 
 if __name__ == "__main__":
     # Tập chính c1–c10 làm lại theo kiểu trailer (02–03/12): dựng bằng _tap_chinh.py; ở đây chỉ còn giữ nguồn sử,
