@@ -14,3 +14,7 @@ sub: 1 | 0.4-9.2 | Sáng sáng em / đếm khói bên kia. / Hôm qua hai mươi
 sub: 2 | 0.8-9.2 | Trại Tống / thiếu lương, / lại gặp khí hậu / nóng ẩm phương nam. / Dịch bệnh / lan trong trại.
 sub: 3 | 0.8-8.0 | Lính phương bắc / chưa quen / nắng ẩm, nước độc. / Lính ốm / nằm kín các lều.
 sub: 4 | 0.4-9.2 | Khói bếp ít đi / là bên kia đói. / Em cũng từng đói / ở Ung Châu… / nên em không vui / như em tưởng.
+
+chu: 1 | 0.6-4.2 | Quân Lý · lũy bờ nam | ly
+chu: 1 | 4.6-8.4 | Khói bếp: trại Tống | tong
+chu: 2 | 0.8-4.4 | Trại quân Tống · bờ bắc | tong

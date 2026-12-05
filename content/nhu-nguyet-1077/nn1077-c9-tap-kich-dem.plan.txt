@@ -20,3 +20,12 @@ sub: 4 | 0.8-8.8 | Quân Lý / vượt sông trong đêm, / đánh thẳng vào 
 sub: 5 | 0.8-9.2 | Trại giặc rối loạn. / Lửa cháy kho cỏ, / ngựa sổng chuồng, / quân Tống chạy ra / mà không biết / giặc ở đâu.
 sub: 6 | 0.4-9.2 | Ngựa sổng qua mặt em. / Em túm một con, / định dắt về cày. / Cai đội lườm. / Em buông… / buông cả giấc mơ.
 sub: 7 | 0.4-8.0 | Quan chủ chiến: / Đánh thì không qua được. / Rút về… / thì mất mặt triều đình. / Các ngài bảo ta / phải làm sao?
+
+chu: 1 | 0.6-4.2 | Triều Tống | tong
+chu: 2 | 0.6-4.2 | Quân Lý · lũy bờ nam | ly
+chu: 3 | 0.6-4.2 | Thuyền quân Lý vượt sông | ly
+chu: 4 | 0.6-4.6 | Quân Lý đổ bộ bờ bắc | ly
+chu: 4 | 7.2-9.8 | Trại quân Tống | tong
+chu: 5 | 0.6-4.2 | Trại Tống bị tập kích | tong
+chu: 6 | 0.6-4.2 | Anh Tư trong trại Tống | tong
+chu: 7 | 0.6-4.2 | Triều Tống | tong

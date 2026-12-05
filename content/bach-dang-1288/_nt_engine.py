@@ -160,7 +160,7 @@ def build(ep):
     plan = [f"# Dựng: python3 ../tools/tiktok.py {base}.plan.txt {base}.mp4  (một bản dùng chung TikTok, YouTube, Facebook)",
             f"hook: {ep['hook']}", f"end: {ep.get('end', 'Follow để xem thêm / ngoại truyện Bạch Đằng →')}",
             "nhan: AI tái hiện · lời thoại hư cấu", "end_giay: 1.6", "chuyen: fade 0.3", ""]
-    subs = []
+    subs, chus = [], []
     n = len(clips)
     prevs = [noi_tiep(ep, i) for i in range(n)]
     for i, p in enumerate(prevs):              # clip nối liền: cắt thẳng, không hòa hình (hòa hình làm lộ chỗ nối)
@@ -206,10 +206,14 @@ def build(ep):
                f"**Chỉ {NAME[c['who']]} nói ({a:.1f}–{b:.1f}s):** \"{spoken(text)}\""
                + (f" · *Muse đọc:* \"{noi(text)}\"" if noi(text) != spoken(text) else ""), "",
                "**Video (Muse)**", "```", video_prompt(ep, c, p), "```", ""]
+        if c.get("phe"):                       # chữ chú thích phe (Tống/Lý), hậu kỳ chèn
+            md[-1:-1] = ["**Chữ chú thích phe (hậu kỳ chèn, Muse không tạo chữ):** " + " · ".join(
+                f"\"{pt}\" ({'ô đỏ, Tống' if ps == 'tong' else 'ô chàm, Lý'}) {pa:g}–{pb:g}s" for pa, pb, pt, ps in c["phe"]), ""]
         extra = (f" | chuyen={c['chuyen']}" if c.get("chuyen") else "") + (f" | nhan={c['nhan']}" if c.get("nhan") else "")
         plan.append(f"clip: {f} | {c.get('label', '')}{extra}")
         subs.append(f"sub: {i} | {a}-{b} | {text}")
-    plan += [""] + subs
+        chus += [f"chu: {i} | {pa}-{pb} | {pt} | {ps}" for pa, pb, pt, ps in c.get("phe", [])]
+    plan += [""] + subs + ([""] + chus if chus else [])
     md += [dang_bai(ep), "", "## Chữ trên video (mình chèn ở hậu kỳ)", "", "```", "\n".join(plan).strip(), "```", ""]
     for name, lines in ((md_name, md), (base + ".plan.txt", plan)):
         with open(os.path.join(out_dir, name), "w", encoding="utf-8") as fh:

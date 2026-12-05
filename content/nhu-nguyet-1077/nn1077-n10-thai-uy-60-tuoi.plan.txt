@@ -14,3 +14,5 @@ sub: 1 | 0.4-9.2 | Các bác biết không, / hồi trận Như Nguyệt, / Thá
 sub: 2 | 0.8-9.2 | Ông sống / đến năm 1105, / thọ hơn tám mươi tuổi, / làm tướng / qua ba đời vua.
 sub: 3 | 0.4-9.2 | Gần sáu mươi tuổi / còn vượt sông đánh đêm. / Em hai mươi mấy / leo cái thang / mà chân run / như cầy sấy.
 sub: 4 | 0.4-9.2 | Tối nay / là tập cuối rồi. / Các bác muốn / Anh Tư đi tiếp / trận nào nữa, / bình luận nhé!
+
+chu: 1 | 0.6-4.2 | Quân Lý · lũy bờ nam | ly

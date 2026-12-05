@@ -1422,6 +1422,16 @@ EPS["n7"]["dang"].update(mo_ta="Giặc ném đá sang bờ nam, cai đội dúi 
                          hook_alt=["Đá giặc ném / không đáng sợ"])
 EPS["n7"]["dang"]["fb"] = EPS["n7"]["dang"]["mo_ta"]
 
+# 05/12: chữ chú thích phe trên màn hình từ tập 8 (xem PHE trong _tap_chinh.py)
+for _k, _m in {"n8": {1: [(0.8, 4.4, "Trại quân Tống · bờ bắc", "tong")],
+                      2: [(0.8, 4.4, "Lều tướng Tống", "tong")],
+                      4: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly")]},
+               "n9": {1: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly"), (4.6, 8.4, "Khói bếp: trại Tống", "tong")],
+                      2: [(0.8, 4.4, "Trại quân Tống · bờ bắc", "tong")]},
+               "n10": {1: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly")]}}.items():
+    for _i, _v in _m.items():
+        EPS[_k]["clips"][_i - 1]["phe"] = _v
+
 if __name__ == "__main__":
     # Tập chính c1–c10 làm lại theo kiểu trailer (02–03/12): dựng bằng _tap_chinh.py; ở đây chỉ còn giữ nguồn sử,
     # phần đăng bài, tên file của tập chính để _tap_chinh.py dùng lại.

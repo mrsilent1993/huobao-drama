@@ -36,6 +36,8 @@ plan.txt (dòng trống và dòng bắt đầu bằng # được bỏ qua; " / "
     clip: dl-1.mp4 | Hoa Lư · sáng sớm          # file | mốc thời gian hiện 3s đầu clip
     sub: 1 | 0.5-4.8 | Đang yên đang lành, vua lại bắt cả kinh thành dọn nhà!
     # sub: <số clip> | <giây bắt đầu>-<giây kết thúc trong clip đó> | lời thoại
+    chu: 3 | 0.6-4.0 | Trại quân Tống · bờ bắc | tong   # chú thích phe: ô đỏ sẫm (tong) hoặc ô xanh chàm (ly),
+    # nằm dưới mốc thời gian, trên phụ đề; nhiều dòng chu cùng clip thì xếp chồng; clip 1 tự lùi sau hook (2,6s)
 
 Mọi chữ nằm trong vùng an toàn của TikTok: tránh ~200px trên (thanh tab), ~480px dưới
 (caption, nhạc) và ~160px bên phải (nút tim, bình luận, chia sẻ).
@@ -52,6 +54,8 @@ FONT = os.environ.get("TT_FONT", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bo
 RIGHT_UI = 160            # chừa bên phải cho cột nút của TikTok
 SAFE_TOP = 230            # dưới thanh "Đang follow / Dành cho bạn"
 SUB_Y = int(H * 0.64)     # phụ đề nằm trên vùng caption ở đáy
+CHU_Y = SAFE_TOP + 250    # chú thích phe: dưới mốc thời gian và nhãn AI, trên phụ đề
+PHE_MAU = {"tong": "0x7a1a1a@0.88", "ly": "0x1b3a6b@0.88"}   # Tống đỏ sẫm, Lý xanh chàm
 
 
 def die(msg):
@@ -120,7 +124,7 @@ def parse(plan_path):
     base = os.path.dirname(os.path.abspath(plan_path))
     plan = {"hook": "", "end": "", "end_secs": 3.0, "max_secs": None, "trans": ("fade", 0.4),
             "tag": "AI tái hiện · lời thoại hư cấu",
-            "clips": [], "subs": [], "badges": {}}
+            "clips": [], "subs": [], "badges": {}, "chus": []}
     with open(plan_path, encoding="utf-8") as fh:
         for n, raw in enumerate(fh, 1):
             line = raw.strip()
@@ -170,6 +174,15 @@ def parse(plan_path):
                     plan["subs"].append((int(idx), a, b, text))
                 except ValueError:
                     die(f"dòng {n} sai định dạng sub: {line}")
+            elif key == "chu":                  # chú thích phe: chu: <clip> | a-b | chữ | tong/ly
+                try:
+                    idx, span, text, side = [p.strip() for p in val.split("|", 3)]
+                    a, b = (float(x) for x in span.split("-"))
+                except ValueError:
+                    die(f"dòng {n} sai định dạng chu: {line}")
+                if side not in PHE_MAU:
+                    die(f"dòng {n}: phe phải là {' hoặc '.join(PHE_MAU)}")
+                plan["chus"].append((int(idx), a, b, text, side))
             else:
                 die(f"dòng {n} không hiểu: {line}")
     if not plan["clips"]:
@@ -202,12 +215,12 @@ def render(plan, out, version):
     tmp = tempfile.mkdtemp()
     counter = iter(range(10**6))
 
-    def drawtext(text, size, y, enable, box=False):
+    def drawtext(text, size, y, enable, box=False, boxcolor="black@0.55"):
         lines, size = layout(text, size)
         path = os.path.join(tmp, f"t{next(counter)}.txt")
         with open(path, "w", encoding="utf-8") as fh:
             fh.write("\n".join(lines))
-        style = (":box=1:boxcolor=black@0.55:boxborderw=18" if box
+        style = (f":box=1:boxcolor={boxcolor}:boxborderw=18" if box
                  else ":borderw=5:bordercolor=black@0.9")
         # căn giữa trong phần khung không bị cột nút bên phải che
         return (f"drawtext=fontfile={FONT}:textfile={path}:fontsize={size}:fontcolor=white"
@@ -273,6 +286,19 @@ def render(plan, out, version):
             s0, s1 = max(sa, a) - a, min(sb, b) - a
             if s1 - s0 >= 0.8:          # phụ đề còn lại quá ngắn thì bỏ
                 v.append(drawtext(text, 54, SUB_Y, f"between(t,{s0:.2f},{s1:.2f})"))
+        shown = []
+        for cidx, ca, cb, text, side in plan["chus"]:
+            if cidx != idx:
+                continue
+            if i == 0 and plan["hook"]:
+                ca = max(ca, 2.6)       # không đè hook giây đầu
+            s0, s1 = max(ca, a) - a, min(cb, b) - a
+            if s1 - s0 < 0.8:
+                continue
+            slot = sum(1 for x0, x1 in shown if x0 < s1 and s0 < x1)
+            shown.append((s0, s1))
+            v.append(drawtext(text, 44, CHU_Y + slot * 96, f"between(t,{s0:.2f},{s1:.2f})", box=True,
+                              boxcolor=PHE_MAU[side]))
         if i == n - 1 and end_text:
             e0 = max(0.0, d - plan["end_secs"])
             v.append(f"drawbox=x=0:y=ih*0.36:w=iw:h=ih*0.22:color=black@0.6:t=fill:enable='gte(t,{e0})'")

@@ -22,3 +22,9 @@ sub: 5 | 0.8-8.0 | Quân Tống nhổ trại, / rút lên phía bắc. / Thăng 
 sub: 6 | 0.4-8.0 | Nhìn họ đi / mà thấy… / cũng mệt như mình. / Về nhà đi các bác, / ở nhà có người chờ.
 sub: 7 | 0.8-9.2 | Đất bị chiếm, / nhà Lý kiên trì / đòi lại bằng đi sứ. / Năm 1084, / biên giới hai nước / được định rõ.
 sub: 8 | 0.4-9.2 | Sông Như Nguyệt / giờ hiền khô. / Ai qua sông Cầu thì nhớ: / gần nghìn năm trước, / có anh lính / cắm tre phồng tay.
+
+chu: 1 | 0.6-4.6 | Sứ giả nhà Lý | ly
+chu: 1 | 7.2-9.8 | Trại quân Tống · bờ bắc | tong
+chu: 4 | 0.6-4.2 | Triều Tống | tong
+chu: 5 | 0.6-4.6 | Quân Tống rút về phía bắc | tong
+chu: 7 | 0.6-4.6 | Sứ giả nhà Lý đi đòi đất | ly

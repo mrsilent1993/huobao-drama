@@ -18,3 +18,7 @@ sub: 3 | 0.8-6.4 | Như hà nghịch lỗ / lai xâm phạm? / Nhữ đẳng hà
 sub: 4 | 0.4-9.2 | Chữ Hán em không biết. / Nghe đến đâu / nổi da gà đến đó. / Các bác xem tay em: / nguyên một chuồng gà.
 sub: 5 | 0.4-6.4 | Lính Tống: / Bên kia sông / đêm nào cũng có tiếng. / Còn ta… / đêm nào cũng nhớ nhà.
 sub: 6 | 0.4-8.0 | Lão thần: / Họ không giữ thành, / không xin hàng, / không chạy lên núi. / Họ đứng ở bờ sông… / và không lùi.
+
+chu: 1 | 0.6-4.2 | Đền thờ phía quân Lý | ly
+chu: 5 | 0.6-4.2 | Trại quân Tống · bờ bắc | tong
+chu: 6 | 0.6-4.2 | Triều Tống | tong

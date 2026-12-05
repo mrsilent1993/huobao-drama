@@ -319,3 +319,11 @@ Anh thấy Muse làm cảnh chiến trận dở (hình biến dạng ở chỗ c
 - **Diễn biến chiến thuật kể trên sa bàn** (bàn tay đẩy quân gỗ dưới đèn dầu).
 - Không dùng câu "ống tele nén đội hình đông người" của khối phong cách ban ngày cho các clip này.
 Tập 3, 5 và trailer nhanh còn viết kiểu cũ; sửa theo luật này nếu anh duyệt bản tập 6.
+
+## Chữ chú thích phe Tống / Lý (05/12/2026, áp dụng từ Như Nguyệt tập 8)
+- Clip nào có quân, trại, triều đình hay thuyền của một phe thì chèn ô chữ ngắn để người xem biết đó là bên nào:
+  **ô đỏ sẫm = Tống**, **ô xanh chàm = Lý (Đại Việt)**. Không chèn lại khi clip sau vẫn ở cùng cảnh, cùng phe.
+- Chữ ≤25 ký tự, nêu phe và chỗ: "Trại quân Tống · bờ bắc", "Quân Lý · lũy bờ nam", "Triều Tống", "Sứ giả nhà Lý".
+- Hiện khoảng 3,5–4 giây, khớp đúng đoạn hình có phe đó (clip nhiều cảnh: mỗi đoạn một ô). Clip 1 tự lùi sau hook (2,6 giây).
+- Chữ do hậu kỳ chèn (`chu:` trong `.plan.txt`, `tools/tiktok.py` vẽ), **không** đưa vào prompt Muse.
+- Khai báo: tập chính trong `PHE` ở `_tap_chinh.py`; tập nhỏ thêm khóa `phe` cho clip trong `_nguon.py`.

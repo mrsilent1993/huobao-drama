@@ -1166,6 +1166,26 @@ for _k, _e in EPS.items():
         assert _c["sc"] in SC and _c["who"] in SP, (_k, _c["sc"], _c["who"])
 
 
+# 05/12: chữ chú thích phe trên màn hình (từ tập 8): người xem biết bên nào là quân Tống, bên nào là quân Lý.
+# {tập: {clip: [(giây đầu, giây cuối, chữ ≤25 ký tự, "tong"/"ly")]}}; tiktok.py vẽ ô đỏ sẫm (Tống) hoặc xanh chàm (Lý).
+PHE = {
+    "c8": {1: [(0.6, 4.2, "Đền thờ phía quân Lý", "ly")],
+           5: [(0.6, 4.2, "Trại quân Tống · bờ bắc", "tong")],
+           6: [(0.6, 4.2, "Triều Tống", "tong")]},
+    "c9": {1: [(0.6, 4.2, "Triều Tống", "tong")],
+           2: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly")],
+           3: [(0.6, 4.2, "Thuyền quân Lý vượt sông", "ly")],
+           4: [(0.6, 4.6, "Quân Lý đổ bộ bờ bắc", "ly"), (7.2, 9.8, "Trại quân Tống", "tong")],
+           5: [(0.6, 4.2, "Trại Tống bị tập kích", "tong")],
+           6: [(0.6, 4.2, "Anh Tư trong trại Tống", "tong")],
+           7: [(0.6, 4.2, "Triều Tống", "tong")]},
+    "c10": {1: [(0.6, 4.6, "Sứ giả nhà Lý", "ly"), (7.2, 9.8, "Trại quân Tống · bờ bắc", "tong")],
+            4: [(0.6, 4.2, "Triều Tống", "tong")],
+            5: [(0.6, 4.6, "Quân Tống rút về phía bắc", "tong")],
+            7: [(0.6, 4.6, "Sứ giả nhà Lý đi đòi đất", "ly")]},
+}
+
+
 def build(key):
     old = NG.EPS[key]
     e = EPS[key]
@@ -1189,7 +1209,7 @@ def build(key):
              if cat_ngan else f"# Dựng: python3 ../tools/tiktok.py {base}.plan.txt {base}.mp4  (một bản dùng chung TikTok, YouTube, Facebook)"),
             f"hook: {e['hook']}", f"end: {e['end']}", "nhan: AI tái hiện · lời thoại hư cấu", "end_giay: 1.6",
             f"chuyen: {e.get('chuyen_chung', 'fade 0.3')}", ""]
-    subs = []
+    subs, chus = [], []
     speakers = list(dict.fromkeys(SP[c["who"]][3] for c in clips))
     scenes = list(dict.fromkeys(c["sc"] for c in clips))
     md = [f"# Như Nguyệt 1077, {ten_tap}: {old['title']}", "",
@@ -1217,6 +1237,7 @@ def build(key):
         f = f"{base}-{i}.mp4"
         a, b = c["line"]
         prompt = video_prompt(ep, c)
+        phe_i = PHE.get(key, {}).get(i, [])
         md += [f"## Clip {i} · cảnh {c['sc']} · {SC[c['sc']]['name']}",
                f"File Muse đặt tên: `{f}` · Ảnh khung đầu: `{base}-canh-{c['sc']}.png`"
                + (" (tạo video: **không** đính kèm ảnh mẫu Anh Tư)" if FACE in prompt else ""), "",
@@ -1224,10 +1245,14 @@ def build(key):
                f"{'quay chậm' if c['slow'] else 'tốc độ thường'} · {'đêm, ánh đuốc' if c['dem'] else 'ngày, nắng vàng'}"
                + (f" · **trailer chỉ dùng đoạn {c['giu'][0]:g}–{c['giu'][1]:g}s**" if c.get("giu") else ""), "",
                "**Video (Muse)**", "```", prompt, "```", ""]
+        if phe_i:
+            md[-1:-1] = ["**Chữ chú thích phe (hậu kỳ chèn, Muse không tạo chữ):** " + " · ".join(
+                f"\"{pt}\" ({'ô đỏ, Tống' if ps == 'tong' else 'ô chàm, Lý'}) {pa:g}–{pb:g}s" for pa, pb, pt, ps in phe_i), ""]
         plan.append(f"clip: {f} | {c['label']}" + (f" | chuyen={c['chuyen']}" if c["chuyen"] else "")
                     + (f" | tiktok={c['giu'][0]:g}-{c['giu'][1]:g}" if c.get("giu") else ""))
         subs.append(f"sub: {i} | {a}-{b} | {subtitle(c)}")
-    plan += [""] + subs
+        chus += [f"chu: {i} | {pa}-{pb} | {pt} | {ps}" for pa, pb, pt, ps in PHE.get(key, {}).get(i, [])]
+    plan += [""] + subs + ([""] + chus if chus else [])
     md += [dang_bai(ep), "", "## Chữ trên video (mình chèn ở hậu kỳ)", "", "```", "\n".join(plan).strip(), "```", ""]
     for name, lines in ((base + ".md", md), (base + ".plan.txt", plan)):
         with open(os.path.join(HERE, name), "w", encoding="utf-8") as fh:
