@@ -5,12 +5,12 @@ nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3
 
-clip: nn1077-n7-nhat-da-1.mp4 | Như Nguyệt · đầu năm 1077
-clip: nn1077-n7-nhat-da-2.mp4 | 
-clip: nn1077-n7-nhat-da-3.mp4 | 
+clip: nn1077-n7-nhat-da-1.mp4 | Lũy Như Nguyệt · tháng 1 năm 1077
+clip: nn1077-n7-nhat-da-2.mp4 |  | chuyen=cat
+clip: nn1077-n7-nhat-da-3.mp4 |  | chuyen=cat
 clip: nn1077-n7-nhat-da-4.mp4 |  | chuyen=fadeblack:0.4
 
-sub: 1 | 0.8-9.2 | Máy bắn đá của quân Tống / ngày nào cũng ném sang / bờ nam / từng tảng đá to / bằng cái cối giã gạo.
-sub: 2 | 0.4-9.2 | Đá giặc ném sang / em nhặt về / xây chuồng lợn. / Đá này / vừa to vừa đều. / Lợn nhà em ở sướng.
-sub: 3 | 0.4-9.2 | Chuồng lợn để sau! / Nhặt đá / về đắp lũy! / Giặc gửi đá sang, / mình lấy đá ấy / chặn chính nó.
-sub: 4 | 0.4-9.2 | Thế là / lũy cao thêm một gang, / chuồng lợn / vẫn chưa có. / Lợn nhà em / chờ trận sau nhé.
+sub: 1 | 1.5-9.2 | Cai đội dúi em / cái sọt. / Đá giặc ném sang / phải nhặt bằng hết, / không để / vướng chân lính.
+sub: 2 | 0.4-9.2 | Đá này / to bằng cái cối. / Em nhặt mãi… / định mang về nhà / xây cái chuồng lợn.
+sub: 3 | 0.4-9.2 | Đá giặc ném / không đáng sợ. / Đáng sợ là / cai đội bắt em / nhặt hết… / trước bữa cơm.
+sub: 4 | 0.4-9.2 | Đời em / như một vở chèo. / Tiếc là em / không đóng vai chính… / em đóng vai / người gánh đạo cụ.

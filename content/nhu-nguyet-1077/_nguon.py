@@ -1373,6 +1373,55 @@ EPS["n6"]["dang"].update(mo_ta="Anh Tư được giao dắt voi chiến lên ả
                          hook_alt=["Thánh nhân / đãi kẻ khù khờ… / voi cũng thế"])
 EPS["n6"]["dang"]["fb"] = EPS["n6"]["dang"]["mo_ta"]
 
+# 05/12: tập 7 → tập nhỏ 7 làm mới theo kiểu đã duyệt: cai đội dúi sọt, Anh Tư vừa đi nhặt đá sau lũy vừa kể;
+# câu hài #1 (đá không đáng sợ, đáng sợ là nhặt trước bữa cơm) và #4 (vở chèo, vai người gánh đạo cụ).
+SC["ND"] = S("Bãi sau lũy, nhặt đá giặc ném",
+             f"SCENE ND (keep IDENTICAL in every clip of this scene): the open trampled ground just behind the earth rampart "
+             f"of the Như Nguyệt in early 1077, bright hazy daylight; big round grey stones the size of a rice mortar lie "
+             f"scattered in the mud and in shallow craters; the back of the rampart with its bamboo fences on one side; a "
+             f"few Lý soldiers carry baskets of earth in the distance; Anh Tư walks with a big bamboo basket on his back; "
+             f"{CAI} at the start.",
+             "Cinematic hazy-daylight shot of trampled muddy ground behind a long earth rampart with bamboo fences, big "
+             "round grey stones the size of a rice mortar scattered in the mud and in shallow craters, a few soldiers "
+             "carrying baskets of earth far away, {FACE}, walking with a big bamboo basket on his back",
+             "far thuds across the river, mud squelching, wind, a crow")
+WALK7 = ("walk-and-talk: the camera tracks backward in front of Anh Tư at walking pace, 35mm, smooth handheld, hazy "
+         "daylight, while he walks across the muddy ground behind the rampart with the big bamboo basket on his back, "
+         "picking up stones as he goes and talking to the camera like telling a friend; ")
+N7 = [
+    ("Cai đội dúi em / cái sọt. / Đá giặc ném sang / phải nhặt bằng hết, / không để / vướng chân lính.", 1.5,
+     "medium shot, 50mm, the first 1.5 seconds: the squad leader shoves the big empty bamboo basket onto Anh Tư's back "
+     "and points at the stones scattered across the ground without a word; Anh Tư sets off; then " + WALK7 + "he heaves "
+     "the first heavy stone into the basket and staggers under the weight; only Anh Tư speaks, the squad leader never "
+     "speaks",
+     "Anh Tư staggering under the first stone"),
+    ("Đá này / to bằng cái cối. / Em nhặt mãi… / định mang về nhà / xây cái chuồng lợn.", 0.4,
+     WALK7 + "he weighs a round stone in both hands like a buyer at a market, turns it over admiringly, then mimes "
+     "stacking stones into a little pen with his hands and smiles dreamily; only Anh Tư speaks",
+     "Anh Tư admiring a round stone dreamily"),
+    ("Đá giặc ném / không đáng sợ. / Đáng sợ là / cai đội bắt em / nhặt hết… / trước bữa cơm.", 0.4,
+     WALK7 + "far behind him a new stone lands in the empty mud with a dull thud and a splash of mud, far from anyone; "
+     "Anh Tư barely glances back, then looks worriedly at the sun and at the many stones still on the ground, and "
+     "speeds up; only Anh Tư speaks",
+     "Anh Tư hurrying, many stones still on the ground"),
+    ("Đời em / như một vở chèo. / Tiếc là em / không đóng vai chính… / em đóng vai / người gánh đạo cụ.", 0.4,
+     WALK7 + "he reaches a gap in the rampart where the squad leader stands pointing at it; Anh Tư sighs, tips the "
+     "whole basket of stones into the gap to fill the rampart, looks at his dream pen gone, then at the camera; only "
+     "Anh Tư speaks",
+     "Anh Tư with the empty basket beside the filled gap"),
+]
+for _i, (_t, _a, _cam, _end) in enumerate(N7):
+    EPS["n7"]["clips"][_i].update(scene="ND", who="tu", line=(_a, 9.2, _t), cam=_cam, end=_end, chuyen=None)
+EPS["n7"]["clips"][-1]["chuyen"] = "fadeblack:0.4"
+EPS["n7"]["clips"][0]["label"] = "Lũy Như Nguyệt · tháng 1 năm 1077"
+EPS["n7"]["scenes"] = scenes_for(EPS["n7"]["clips"])
+EPS["n7"]["lien_tuc"] = True
+EPS["n7"]["mach"] = ["Tập nhỏ 12h ngày 7, trước tập chính \"Đêm quân Tống vượt sông\".",
+                     "**Mạch (cả 4 clip Anh Tư vừa đi nhặt đá sau lũy vừa nói):** cai đội dúi sọt, \"nhặt bằng hết\" → \"đá to bằng cái cối, định mang về xây chuồng lợn\" (gieo) → kho câu hài #1: \"đá không đáng sợ, đáng sợ là nhặt hết trước bữa cơm\" (đá rơi xa phía sau, không trúng ai) → kho câu hài #4: \"đời em như vở chèo… em đóng vai người gánh đạo cụ\", đổ cả sọt đá lấp chỗ lũy hở (callback chuồng lợn)."]
+EPS["n7"]["dang"].update(mo_ta="Giặc ném đá sang bờ nam, cai đội dúi cho Anh Tư cái sọt: nhặt bằng hết 😅 Đá to bằng cái cối, Anh Tư định mang về xây chuồng lợn. Đá giặc ném không đáng sợ, đáng sợ là phải nhặt hết trước bữa cơm… rồi đổ cả sọt lấp chỗ lũy hở.",
+                         hook_alt=["Đá giặc ném / không đáng sợ"])
+EPS["n7"]["dang"]["fb"] = EPS["n7"]["dang"]["mo_ta"]
+
 if __name__ == "__main__":
     # Tập chính c1–c10 làm lại theo kiểu trailer (02–03/12): dựng bằng _tap_chinh.py; ở đây chỉ còn giữ nguồn sử,
     # phần đăng bài, tên file của tập chính để _tap_chinh.py dùng lại.

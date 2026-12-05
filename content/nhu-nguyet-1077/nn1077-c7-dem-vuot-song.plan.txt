@@ -5,14 +5,14 @@ nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3
 
-clip: nn1077-c7-dem-vuot-song-1.mp4 | Bờ bắc Như Nguyệt · đầu năm 1077
-clip: nn1077-c7-dem-vuot-song-2.mp4 |  | chuyen=cat
+clip: nn1077-c7-dem-vuot-song-1.mp4 | Như Nguyệt · tháng 1 năm 1077
+clip: nn1077-c7-dem-vuot-song-2.mp4 | 
 clip: nn1077-c7-dem-vuot-song-3.mp4 |  | chuyen=cat
 clip: nn1077-c7-dem-vuot-song-4.mp4 |  | chuyen=cat
 clip: nn1077-c7-dem-vuot-song-5.mp4 | 
 clip: nn1077-c7-dem-vuot-song-6.mp4 | 
 clip: nn1077-c7-dem-vuot-song-7.mp4 | 
-clip: nn1077-c7-dem-vuot-song-8.mp4 |  | chuyen=fadeblack:0.5
+clip: nn1077-c7-dem-vuot-song-8.mp4 | Sáng hôm sau | chuyen=fadeblack:0.5
 
 sub: 1 | 0.8-6.8 | Quân Tống / dựng máy bắn đá / bờ bắc, / ném đá sang lũy / suốt ngày đêm.
 sub: 2 | 0.4-9.2 | Đá to bằng cái nồi / bay qua sông. / Em nấp sau lũy / đếm được đủ / một bộ nồi niêu. / Chỉ thiếu cơm.
