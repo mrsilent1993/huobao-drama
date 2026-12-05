@@ -75,6 +75,28 @@ NB_LOCK = NG.SC["NB"]["lock"].replace("across the 100 m river the Song camp", "t
 NB_IMG = NG.SC["NB"]["img"].replace("an army camp across the river", "a wide river in front")
 SC = dict(NG.SC)
 SC.update({
+    "RV": NG.S("Rào tre bị phá trong đêm",
+               "SCENE RV (keep IDENTICAL in every clip of this scene): night on the south rampart of the Như Nguyệt river, "
+               "early 1077; a stretch of sharpened bamboo fence flattened and broken in the trampled mud, a dropped torch "
+               "burning on the ground, thick smoke drifting; far beyond the gap, small and soft in the smoke, a line of "
+               "Song soldiers in red-brown padded coats with spears; on the left far back, a tight line of round Lý rattan "
+               "shields; nobody lying on the ground.",
+               "Cinematic night shot on an earth rampart, a stretch of sharpened bamboo fence flattened and broken in the "
+               "mud, a dropped torch burning on the ground, thick drifting smoke, far beyond the gap small soft silhouettes "
+               "of soldiers in red-brown padded coats with spears, far on the left a tight line of round rattan shields, "
+               "nobody on the ground",
+               "fire crackling, shouts and drums far out of frame, bamboo creaking, wind"),
+    "HC": NG.S("Đồi chỉ huy, hai cánh đuốc quân Lý",
+               "SCENE HC (keep IDENTICAL in every clip of this scene): night on a low hill above the Như Nguyệt river, early "
+               "1077; in the foreground General Lý Thường Kiệt, seen ONLY from behind and far, broad-shouldered, near sixty, "
+               "dark robe over dark leather lamellar, topknot, no helmet, cloak in the wind; below, the dark plain by the "
+               "river: two long lines of pale torches on the left and the right, a cluster of warm orange fires in the "
+               "middle near the black water, bamboo rafts at the bank; only far lights, no faces.",
+               "Epic cinematic night shot from behind a broad-shouldered general on a low hill, dark robe over leather "
+               "lamellar, topknot, cloak in the wind, his face not visible, looking down on a dark plain by a black river "
+               "where two long lines of pale torches on the left and right close around a cluster of warm orange fires near "
+               "the water, bamboo rafts at the bank",
+               "wind on the hill, distant drums from both sides, a deep horn"),
     "VB": NG.S("Bè Tống vượt sông ban đêm",
                "SCENE VB (keep IDENTICAL in every clip of this scene): night on the wide black Như Nguyệt river in thin mist, "
                "early 1077; a few low bamboo rafts and a narrow floating bridge of tied boats creep from the north bank toward "
@@ -1028,25 +1050,25 @@ NOI_DUNG = {
                        "Medium close, 50mm, night, torchlight, one continuous shot: the squad leader turns from the dark river toward his men and shouts the order; behind him two soldiers lock their rattan shields and lower their spears through the bamboo fence; the fight itself is not seen, only shouts and the whistle of bolts out of frame.",
                        "shouts out of frame, bolts whistling, the squad leader's voice, a drum beating fast", "the two locked shields in torchlight",
                        "Function: The defense, seen from inside one squad. Emotion: urgency.", dem=True), an_toan=True),
-                     dict(K("SN", "narr", "Quân Tống / phá được mấy lớp rào, / tràn qua lũy. / Quân Lý / phải lùi lại một đoạn.",
-                       "Close, 50mm, one continuous slow push-in, lamplight: on the sand table a hand in a dark sleeve pushes a cluster of red tokens across the water channel and through two rows of tiny bamboo sticks, knocking them flat; the dark tokens behind the ridge are moved back a hand's width; the lamp flame trembles.",
-                       "the narrator's voice, tiny sticks falling, wood clicking, far drums outside",
-                       "the red tokens past the flattened sticks",
-                       "Function: The line breaks, told on the sand table. Emotion: shock.", dem=True), an_toan=True),
-                     dict(K("SN", "narr", "Lý Thường Kiệt / tung quân đánh / vào hai bên sườn. / Quân Tống bị dồn / ra sát bờ sông, / phải rút về bờ bắc.",
-                       "Close, 50mm, one continuous slow pull-back, lamplight: the hand slides two lines of dark tokens in from both sides of the red cluster, closing like a pincer; the red tokens are pushed back toward the water channel and over it to the far side; the hand lifts and rests flat on the table.",
-                       "the narrator's voice, wood sliding on clay, a single deep drum",
-                       "the red tokens back on the far side of the channel",
-                       "Function: The counterattack from both flanks, told on the sand table. Emotion: relief. General Lý Thường Kiệt does not appear.", dem=True), an_toan=True),
+                     dict(K("RV", "narr", "Quân Tống / phá được mấy lớp rào, / tràn qua lũy. / Quân Lý / phải lùi lại một đoạn.",
+                       "Wide, 35mm, night, one continuous slow push-in along the south rampart: in the foreground a stretch of sharpened bamboo fence lies flattened and broken in the mud, a dropped torch still burning on the ground, smoke drifting across; far beyond the gap, small and soft in the smoke, a line of Song soldiers in red-brown padded coats with spears walks through the broken fence; further back on the left, the round rattan shields of the Lý soldiers step back slowly in a tight line; the two groups never touch; the fight is only heard.",
+                       "the narrator's voice, shouts and drums out of frame, bamboo creaking, fire crackling",
+                       "the broken fence and the gap in the smoke",
+                       "Function: The line breaks, shown as the gap after the break. Emotion: shock. Song soldiers shown with respect.", dem=True), an_toan=True),
+                     dict(K("HC", "narr", "Lý Thường Kiệt / tung quân đánh / vào hai bên sườn. / Quân Tống bị dồn / ra sát bờ sông, / phải rút về bờ bắc.",
+                       "Wide, 24mm, night, one continuous slow crane rising: in the foreground, seen ONLY from behind and far, General Lý Thường Kiệt stands still on a low hill, his cloak moving in the wind, one arm raised; below him the dark plain by the river: two long lines of pale torches flow in from the left and from the right like two rivers of light and close slowly around a cluster of warm orange fires in the middle; the orange cluster shrinks back toward the black water and onto the rafts, drifting away to the north bank; everything below is only far moving lights, no faces, no clash.",
+                       "the narrator's voice, distant drums rolling from both sides, a wind on the hill, a deep horn",
+                       "the orange lights drifting away across the black river, the general still on the hill from behind",
+                       "Function: The counterattack from both flanks, seen as moving lights from far. Emotion: relief and pride. General Lý Thường Kiệt is seen ONLY from behind and far away, never his face.", dem=True), an_toan=True),
                      dict(K("BM", "tu", "Giặc nhổ mười cây tre. / Sáng nay em cắm hai mươi. / Muốn qua lần nữa / thì… mời. / Em cắm bốn mươi.",
                        "Medium, 50mm, cold gold dawn, one continuous shot: among the broken bamboo fences Anh Tư hammers a new stake into the rampart with a wooden mallet, looks across the river at the empty rafts drifting away, picks up an armful of new stakes and speaks to the camera with a tired, stubborn grin; only Anh Tư speaks.",
                        "dawn birds, a mallet on bamboo, water lapping, the bamboo flute motif",
                        "Anh Tư with an armful of new stakes, the empty rafts behind",
                        "Function: Ending and tag. Emotion: tired stubbornness.", label="Sáng hôm sau", dem=True,
                        chuyen="fadeblack:0.5"), an_toan=True)],
-               mach=["**Viết theo luật cảnh trận an toàn (05/12):** mỗi clip một cú máy, trận đánh chỉ nghe tiếng, diễn biến kể trên sa bàn, cảnh lớn là trước trận và sau trận.",
+               mach=["**Viết theo luật cảnh trận an toàn (05/12):** mỗi clip một cú máy, trận đánh chỉ nghe tiếng; diễn biến kể bằng cảnh rào vỡ và cảnh hai cánh đuốc nhìn từ xa (anh bỏ cảnh mô hình 05/12), cảnh lớn là trước trận và sau trận.",
                      "Đêm: từ sau rào tre nhìn sang bờ bắc, cần máy bắn đá vung lên, một hòn đá rơi tõm xuống sông → Anh Tư đếm \"đủ một bộ nồi niêu, chỉ thiếu cơm\" → quan quân Tống: \"thuyền không tới thì ta kết bè\" → bè Tống trôi qua sát mặt nước trong sương (lính Tống căng thẳng, dựng tôn trọng).",
-                     "Cai đội: \"giặc lên bờ rồi, giữ hàng rào!\" (trận ngoài khung hình) → sa bàn: quân đỏ vượt kênh nước, đổ hai hàng que tre; quân đen lùi → hai cánh quân đen khép lại, đẩy quân đỏ về bờ bắc → bình minh: rào gãy, bè trống trôi đi, Anh Tư \"giặc nhổ mười, em cắm hai mươi… em cắm bốn mươi\"."],
+                     "Cai đội: \"giặc lên bờ rồi, giữ hàng rào!\" (trận ngoài khung hình) → rào tre bị phá, bóng quân Tống đi qua chỗ vỡ trong khói, khiên quân Lý lùi lại phía xa (không va chạm) → từ đồi cao, Lý Thường Kiệt (chỉ thấy từ sau, xa) nhìn hai cánh đuốc quân Lý khép lại, ép cụm lửa quân Tống về bờ sông, lên bè rút về bờ bắc → bình minh: rào gãy, bè trống trôi đi, Anh Tư \"giặc nhổ mười, em cắm hai mươi… em cắm bốn mươi\"."],
                mo_ta="Thuyền không tới, quân Tống bắc cầu phao, kết bè vượt sông Như Nguyệt ban đêm, phá được mấy lớp rào… Lý Thường Kiệt tung quân đánh vào hai bên sườn, dồn giặc về bờ bắc 🌙 Sáng ra Anh Tư cắm lại gấp đôi tre."),
     # 05/12: tập 8 viết lại: 8 clip, giữ trang nghiêm (kho câu hài để tập nhỏ); mở và kết bằng Anh Tư trên lũy.
     "c8": dict(hook="Bài thơ / vang lên giữa đêm / bên sông Như Nguyệt",
@@ -1184,7 +1206,7 @@ for _k, _nd in NOI_DUNG.items():
 # 05/12: tập 7 làm lại cho rõ hai phe (prompt + chữ chú thích)
 for _c in EPS["c7"]["clips"]:
     _c["ro_phe"] = True
-EPS["c7"]["mach"] = EPS["c7"]["mach"] + ["**Làm lại 05/12 cho rõ hai phe:** mọi clip thêm luật màu áo và phía bờ (Tống áo bông nâu đỏ, nón, bờ bắc hoặc trên bè, ánh lửa cam; Lý áo chàm nâu, búi tó, khiên mây, lũy bờ nam, ánh đuốc nhạt); sa bàn khối đỏ là Tống, khối sẫm là Lý; chữ chú thích phe trên màn hình (ô đỏ Tống, ô chàm Lý)."]
+EPS["c7"]["mach"] = EPS["c7"]["mach"] + ["**Làm lại 05/12 cho rõ hai phe:** mọi clip thêm luật màu áo và phía bờ (Tống áo bông nâu đỏ, nón, bờ bắc hoặc trên bè, ánh lửa cam; Lý áo chàm nâu, búi tó, khiên mây, lũy bờ nam, ánh đuốc nhạt); đuốc quân Lý ánh nhạt, lửa quân Tống màu cam; chữ chú thích phe trên màn hình (ô đỏ Tống, ô chàm Lý)."]
 
 # Kiểm tra chặt: mọi cảnh phải có trong thư viện
 for _k, _e in EPS.items():
@@ -1199,8 +1221,8 @@ PHE = {
            3: [(0.6, 4.2, "Lều chỉ huy quân Tống", "tong")],
            4: [(0.6, 4.6, "Bè quân Tống vượt sông", "tong")],
            5: [(0.6, 4.2, "Quân Lý giữ hàng rào", "ly")],
-           6: [(0.6, 5.0, "Khối đỏ: quân Tống", "tong"), (0.6, 5.0, "Khối sẫm: quân Lý", "ly")],
-           7: [(0.6, 4.6, "Quân Lý đánh hai bên sườn", "ly")],
+           6: [(0.6, 4.6, "Quân Tống phá rào", "tong"), (5.0, 9.0, "Quân Lý lùi lại", "ly")],
+           7: [(1.0, 5.4, "Hai cánh đuốc: quân Lý", "ly"), (1.0, 5.4, "Lửa ở giữa: quân Tống", "tong")],
            8: [(0.6, 4.2, "Lũy quân Lý · bờ nam", "ly")]},
     "c8": {1: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly")],
            2: [(0.6, 4.2, "Đền thờ phía quân Lý", "ly")],

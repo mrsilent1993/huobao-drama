@@ -28,7 +28,8 @@ chu: 1 | 5.0-9.0 | Bờ nam: lũy quân Lý | ly
 chu: 3 | 0.6-4.2 | Lều chỉ huy quân Tống | tong
 chu: 4 | 0.6-4.6 | Bè quân Tống vượt sông | tong
 chu: 5 | 0.6-4.2 | Quân Lý giữ hàng rào | ly
-chu: 6 | 0.6-5.0 | Khối đỏ: quân Tống | tong
-chu: 6 | 0.6-5.0 | Khối sẫm: quân Lý | ly
-chu: 7 | 0.6-4.6 | Quân Lý đánh hai bên sườn | ly
+chu: 6 | 0.6-4.6 | Quân Tống phá rào | tong
+chu: 6 | 5.0-9.0 | Quân Lý lùi lại | ly
+chu: 7 | 1.0-5.4 | Hai cánh đuốc: quân Lý | ly
+chu: 7 | 1.0-5.4 | Lửa ở giữa: quân Tống | tong
 chu: 8 | 0.6-4.2 | Lũy quân Lý · bờ nam | ly

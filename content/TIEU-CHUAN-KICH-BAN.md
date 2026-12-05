@@ -316,7 +316,7 @@ Anh thấy Muse làm cảnh chiến trận dở (hình biến dạng ở chỗ c
 - **Trận đánh ở ngoài khung hình, kể bằng tiếng** (trống, tiếng hô, tiếng tên); hình là người nghe, người chờ.
 - **Gần thì ít người** (tối đa 3 người rõ mặt), **đông thì xa và mờ** (sương, khói, ngược sáng, bóng đen).
 - **Quay trước và sau va chạm**, không quay lúc hai bên chạm nhau.
-- **Diễn biến chiến thuật kể trên sa bàn** (bàn tay đẩy quân gỗ dưới đèn dầu).
+- ~~Diễn biến chiến thuật kể trên sa bàn~~ **Bỏ sa bàn (anh duyệt 05/12: không hợp lý).** Diễn biến kể bằng cảnh thật nhìn từ xa: chỗ rào vỡ sau khi giặc qua (bóng người xa trong khói), hai cánh đuốc khép lại nhìn từ đồi cao (chỉ là ánh lửa di chuyển), tướng thật chỉ thấy từ sau lưng, ở xa.
 - Không dùng câu "ống tele nén đội hình đông người" của khối phong cách ban ngày cho các clip này.
 Tập 3, 5 và trailer nhanh còn viết kiểu cũ; sửa theo luật này nếu anh duyệt bản tập 6.
 
