@@ -1,16 +1,16 @@
 # Dựng: python3 ../tools/tiktok.py nn1077-n6-nuoi-voi-chien.plan.txt nn1077-n6-nuoi-voi-chien.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: POV: Được giao / cho voi chiến ăn
+hook: POV: Được giao / dắt voi chiến lên ải
 end: Tối nay 19h / Chi Lăng, / đường đến sông →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3
 
 clip: nn1077-n6-nuoi-voi-chien-1.mp4 | Đường lên ải · đầu năm 1077 · dựng lại
-clip: nn1077-n6-nuoi-voi-chien-2.mp4 | 
-clip: nn1077-n6-nuoi-voi-chien-3.mp4 | 
+clip: nn1077-n6-nuoi-voi-chien-2.mp4 |  | chuyen=cat
+clip: nn1077-n6-nuoi-voi-chien-3.mp4 | Ải Quyết Lý | chuyen=cat
 clip: nn1077-n6-nuoi-voi-chien-4.mp4 |  | chuyen=fadeblack:0.4
 
-sub: 1 | 0.4-9.2 | Voi ăn một bữa / bằng cả đội em / ăn ba ngày. / Thế mà nhìn nó / vẫn có vẻ / chưa no.
-sub: 2 | 0.8-9.2 | Voi chiến / được đưa lên biên giới / cho quân Thân Cảnh Phúc / giữ các cửa ải / phía bắc.
-sub: 3 | 0.4-9.2 | Voi không phải trâu! / Đứng xa ra, / đưa chuối / bằng sào! / Nó giẫm một cái / là mày thành bánh đa.
-sub: 4 | 0.4-9.2 | Con voi nhìn em / hiền khô. / Mong là gặp giặc / nó bớt hiền… / chứ hiền thế này / em sợ nó xin hàng.
+sub: 1 | 1.5-9.2 | Cai đội giao em / dắt voi lên ải. / Thật ra… / voi dắt em. / Nó đi đâu, / em theo đấy.
+sub: 2 | 0.4-9.2 | Voi ăn một bữa / bằng cả đội em / ăn ba ngày. / Em gánh hai sọt chuối… / đến trưa / còn hai cái sọt.
+sub: 3 | 0.4-9.2 | Đoàn voi này / lên ải Quyết Lý / cho quân Thân Cảnh Phúc. / Giặc mà gặp voi… / chắc phải / nghĩ lại đường về.
+sub: 4 | 0.4-9.2 | Voi chiến / không thèm nhìn ai, / chỉ ăn chuối của em. / Thánh nhân / đãi kẻ khù khờ… / voi cũng thế.

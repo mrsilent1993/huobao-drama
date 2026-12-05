@@ -7,16 +7,18 @@ chuyen: fade 0.3
 
 clip: nn1077-c6-chi-lang-duong-den-song-1.mp4 | Ải biên giới · đầu năm 1077
 clip: nn1077-c6-chi-lang-duong-den-song-2.mp4 | 
-clip: nn1077-c6-chi-lang-duong-den-song-3.mp4 | Chi Lăng · tháng 1 năm 1077 | chuyen=cat
-clip: nn1077-c6-chi-lang-duong-den-song-4.mp4 | Lũy Như Nguyệt
-clip: nn1077-c6-chi-lang-duong-den-song-5.mp4 | Như Nguyệt · tháng 1 năm 1077
-clip: nn1077-c6-chi-lang-duong-den-song-6.mp4 | Bờ bắc · trại Tống | chuyen=cat
-clip: nn1077-c6-chi-lang-duong-den-song-7.mp4 |  | chuyen=fadeblack:0.5
+clip: nn1077-c6-chi-lang-duong-den-song-3.mp4 | Ải Quyết Lý · tháng 1 năm 1077 | chuyen=cat
+clip: nn1077-c6-chi-lang-duong-den-song-4.mp4 | 
+clip: nn1077-c6-chi-lang-duong-den-song-5.mp4 | Chi Lăng · tháng 1 năm 1077
+clip: nn1077-c6-chi-lang-duong-den-song-6.mp4 | Lũy Như Nguyệt
+clip: nn1077-c6-chi-lang-duong-den-song-7.mp4 | 
+clip: nn1077-c6-chi-lang-duong-den-song-8.mp4 | Như Nguyệt · tháng 1 năm 1077 | chuyen=fadeblack:0.5
 
 sub: 1 | 0.8-6.8 | Đầu năm 1077, / đại quân Tống / vượt ải Nam Quan, / tràn xuống / đất Lạng Sơn.
 sub: 2 | 0.4-7.6 | Quan quân Tống: / Đường núi hẹp, dốc dài. / Đi chậm mà chắc. / Mỗi bước tiến / phải giữ được / đường chở lương.
-sub: 3 | 0.8-9.2 | Ở ải Quyết Lý, / quân Thân Cảnh Phúc / dùng voi chặn đường, / rồi lui về Chi Lăng, / đánh chặn từng chặng.
-sub: 4 | 0.4-8.8 | Tin từ Chi Lăng: / quân Thân Cảnh Phúc / đánh chặn rồi lui / vào rừng. / Giặc đang kéo / về phía sông mình.
-sub: 5 | 0.8-7.2 | Mười ngày sau, / đại quân Tống / kéo đến bờ bắc… / rồi dừng lại / trước dòng sông.
-sub: 6 | 0.4-6.4 | Quan quân Tống: / Bờ bên kia / toàn lũy đất, cọc tre. / Còn thuyền của ta… / vẫn chưa tới.
-sub: 7 | 0.4-9.2 | Hai bên / nhìn nhau qua sông. / Ai sang trước thì thiệt. / Thế là cùng chờ. / Chờ lâu đến mức / em mọc râu.
+sub: 3 | 0.8-8.8 | Ở ải Quyết Lý, / phò mã Thân Cảnh Phúc / đem voi chiến / ra chặn đường. / Đất rung / dưới chân voi.
+sub: 4 | 0.4-6.0 | Quan quân Tống: / Voi không sợ tên. / Đao dài lên trước! / Giữ hàng… / không ai được lùi!
+sub: 5 | 0.8-8.4 | Rồi quân Lý lui / về Chi Lăng: / nỏ trên vách đá, / voi dưới thung lũng, / đánh chặn từng chặng.
+sub: 6 | 0.4-7.6 | Em tự đấm mình một cái / mà em ngất. / Thế là em mạnh quá… / hay em yếu quá?
+sub: 7 | 0.4-8.0 | Mày mạnh hay yếu / tao không biết. / Biết mỗi một điều: / mày vừa đánh trúng / thằng ngốc nhất đội.
+sub: 8 | 0.8-8.0 | Giữa tháng 1 năm 1077, / đại quân Tống / tràn đến bờ bắc… / rồi dừng lại / trước dòng sông.

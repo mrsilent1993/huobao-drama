@@ -1321,6 +1321,58 @@ EPS["n4"]["dang"].update(tieu_de="Canh cả hai đầu", icon="👀",
     hook_alt=["Cổ em / chỉ có một cái"])
 EPS["n4"]["dang"]["fb"] = EPS["n4"]["dang"]["mo_ta"]
 
+# 05/12: tập 6 → tập nhỏ 6 làm mới theo kiểu đã duyệt: cai đội giao dắt voi lên ải, Anh Tư vừa đi cạnh voi vừa kể;
+# kết bằng câu hài #17 (thánh nhân đãi kẻ khù khờ).
+SC["VD"] = S("Đường núi lên ải, dắt voi chiến",
+             f"SCENE VD (keep IDENTICAL in every clip of this scene): a winding dirt road through a green valley climbing "
+             f"toward the misty limestone mountains of the northern border in early 1077; EXACTLY ONE big war elephant "
+             f"with a Lý mahout in brown cotton sitting on its neck walks slowly along the road; Anh Tư walks beside it "
+             f"carrying two baskets of cut banana trunk on a bamboo shoulder pole; further back a small column of Lý "
+             f"foot soldiers and two more elephants; {CAI} at the start.",
+             "Cinematic shot of a winding dirt road through a green valley climbing toward misty limestone mountains, one "
+             "big war elephant with a mahout in brown cotton on its neck walking slowly, {FACE}, walking beside it with two "
+             "baskets of cut banana trunk on a bamboo shoulder pole, a small column of foot soldiers and two more elephants "
+             "further back",
+             "heavy slow elephant steps, the shoulder pole creaking, birds, wind in the grass")
+WALK6 = ("walk-and-talk: the camera tracks backward in front of Anh Tư at walking pace, 35mm, smooth handheld, soft morning "
+         "light, while he walks along the valley road beside the big war elephant with two baskets of banana trunk on his "
+         "shoulder pole, talking to the camera like telling a friend; ")
+N6 = [
+    ("Cai đội giao em / dắt voi lên ải. / Thật ra… / voi dắt em. / Nó đi đâu, / em theo đấy.", 1.5,
+     "medium shot, 50mm, the first 1.5 seconds: the squad leader slaps the shoulder pole with the two banana baskets onto "
+     "Anh Tư's shoulder and points up the road toward the mountains without a word; Anh Tư sets off beside the elephant; "
+     "then " + WALK6 + "the elephant suddenly turns toward a bush by the road and Anh Tư is pulled along after it, then "
+     "it turns back to the road and he follows again; only Anh Tư speaks, the squad leader never speaks",
+     "Anh Tư following the elephant back onto the road"),
+    ("Voi ăn một bữa / bằng cả đội em / ăn ba ngày. / Em gánh hai sọt chuối… / đến trưa / còn hai cái sọt.", 0.4,
+     WALK6 + "as he talks the elephant's trunk keeps reaching back over his shoulder and pulling banana trunk out of the "
+     "baskets one piece after another; on the last words he tilts the baskets toward the camera: both are empty; only Anh "
+     "Tư speaks",
+     "Anh Tư showing the two empty baskets"),
+    ("Đoàn voi này / lên ải Quyết Lý / cho quân Thân Cảnh Phúc. / Giặc mà gặp voi… / chắc phải / nghĩ lại đường về.", 0.4,
+     WALK6 + "the road climbs and opens on a view of the misty limestone passes ahead; Anh Tư points up toward the passes, "
+     "then looks up at the huge elephant beside him with respect and nods; only Anh Tư speaks",
+     "Anh Tư looking up at the elephant with respect, the passes ahead"),
+    ("Voi chiến / không thèm nhìn ai, / chỉ ăn chuối của em. / Thánh nhân / đãi kẻ khù khờ… / voi cũng thế.", 0.4,
+     WALK6 + "a soldier walking past holds out a banana trunk to the elephant, which ignores him completely; then the "
+     "elephant gently takes the last piece from Anh Tư's hand and pats his head once with its trunk; the mahout shrugs; "
+     "Anh Tư looks at the camera with a small proud smile; only Anh Tư speaks",
+     "the elephant patting Anh Tư's head, his small proud smile"),
+]
+for _i, (_t, _a, _cam, _end) in enumerate(N6):
+    EPS["n6"]["clips"][_i].update(scene="VD", who="tu", line=(_a, 9.2, _t), cam=_cam, end=_end, chuyen=None)
+EPS["n6"]["clips"][-1]["chuyen"] = "fadeblack:0.4"
+EPS["n6"]["clips"][0]["label"] = "Đường lên ải · đầu năm 1077 · dựng lại"
+EPS["n6"]["clips"][2]["label"] = "Ải Quyết Lý"
+EPS["n6"]["scenes"] = scenes_for(EPS["n6"]["clips"])
+EPS["n6"]["lien_tuc"] = True
+EPS["n6"]["hook"] = "POV: Được giao / dắt voi chiến lên ải"
+EPS["n6"]["mach"] = ["Tập nhỏ 12h ngày 6, trước tập chính \"Chi Lăng, đường đến sông\". Đoàn voi lên ải là dựng lại.",
+                     "**Mạch (cả 4 clip Anh Tư vừa đi cạnh voi vừa nói):** \"cai giao em dắt voi… thật ra voi dắt em\" (đảo ngược, gag bằng hình) → \"gánh hai sọt chuối, đến trưa còn hai cái sọt\" (vòi voi lấy dần) → đoàn voi lên ải Quyết Lý cho quân Thân Cảnh Phúc → kết (kho câu hài #17): \"voi không thèm nhìn ai, chỉ ăn chuối của em… thánh nhân đãi kẻ khù khờ, voi cũng thế\"."]
+EPS["n6"]["dang"].update(mo_ta="Anh Tư được giao dắt voi chiến lên ải… thật ra là voi dắt Anh Tư 😅 Gánh hai sọt chuối, đến trưa còn hai cái sọt. Đoàn voi này lên ải Quyết Lý cho quân Thân Cảnh Phúc chặn giặc. Voi không thèm nhìn ai, chỉ ăn chuối của Anh Tư: thánh nhân đãi kẻ khù khờ.",
+                         hook_alt=["Thánh nhân / đãi kẻ khù khờ… / voi cũng thế"])
+EPS["n6"]["dang"]["fb"] = EPS["n6"]["dang"]["mo_ta"]
+
 if __name__ == "__main__":
     # Tập chính c1–c10 làm lại theo kiểu trailer (02–03/12): dựng bằng _tap_chinh.py; ở đây chỉ còn giữ nguồn sử,
     # phần đăng bài, tên file của tập chính để _tap_chinh.py dùng lại.
