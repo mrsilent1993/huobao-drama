@@ -28,7 +28,7 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
 | 5 | n5 · Hai tướng Tống bất hòa | c5 · Thủy chiến Đông Kênh (8 clip, 1:18) |
 | 6 | n6 · Nuôi voi chiến | c6 · Chi Lăng, đường đến sông (8 clip, 1:18) |
 | 7 | n7 · Nhặt đá giặc ném | c7 · Đêm quân Tống vượt sông (8 clip, 1:18) |
-| 8 | n8 · Ai bàn đánh sẽ chém! | c8 · Nam quốc sơn hà (6 clip, 0:59) |
+| 8 | n8 · Ai bàn đánh sẽ chém! | c8 · Nam quốc sơn hà (8 clip, 1:18) |
 | 9 | n9 · Khói bếp bên kia sông | c9 · Đêm vượt sông tập kích (7 clip, 1:09) |
 | 10 | n10 · Thái úy gần sáu mươi tuổi | c10 · Giảng hòa (8 clip, 1:18, khép loạt) |
 
@@ -42,7 +42,8 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
 | c6 · Chi Lăng, đường đến sông | (bản 2, luật cảnh trận an toàn) Đại quân Tống như vệt đen qua đèo trong sương → "đi chậm mà chắc" → máy sau lưng voi đứng yên ở ải Quyết Lý, đất rung, voi rống → quan quân Tống đặt tay lên vai lính trẻ "giữ hàng" → Chi Lăng kể trên sa bàn → Anh Tư tự đấm mình ngất, cai đội "thằng ngốc nhất đội" → bên kia sông đại quân Tống dừng lại |
 | c7 · Đêm quân Tống vượt sông | (luật cảnh trận an toàn) Bóng máy bắn đá bên kia sông, đá rơi tõm xuống nước → Anh Tư "đá to bằng cái nồi… chỉ thiếu cơm" → quan quân Tống "thuyền không tới thì kết bè" → đêm, bè lướt qua sát mặt nước → cai đội "giặc lên bờ rồi!" (giao chiến ngoài khung) → sa bàn: phá mấy lớp rào, Lý Thường Kiệt đánh hai bên sườn → sáng hôm sau Anh Tư cắm lại cọc: "giặc nhổ mười cây, em cắm bốn mươi" |
 | n7 · Nhặt đá giặc ném | (đi và nói liên tục) Cai đội dúi sọt → "đá to bằng cái cối, định về xây chuồng lợn" → hài #1 "đáng sợ là nhặt hết trước bữa cơm" → hài #4 "vở chèo, vai người gánh đạo cụ", đổ cả sọt lấp chỗ lũy hở |
-| c8 · Nam quốc sơn hà | Tương truyền tiếng thơ trong đền → bốn câu thơ (2 clip) → "nổi da gà" → lính Tống già nhớ nhà → lão thần "họ đứng ở bờ sông… và không lùi" |
+| c8 · Nam quốc sơn hà | (viết lại 05/12, trang nghiêm) Anh Tư trên lũy đêm: "trong đền bên sông có tiếng đọc thơ" → theo truyền tụng, tiếng thơ trong đền Trương Hống, Trương Hát → bốn câu thơ (2 clip) → "nổi da gà… nguyên một chuồng gà" → lính Tống già nhớ nhà → lão thần "họ đứng ở bờ sông… và không lùi" → rạng sáng Anh Tư cắm cọc giảng nghĩa: "đất Nam thì người Nam ở, ai xâm phạm sẽ thua". Có chữ chú thích phe |
+| n8 · Ai bàn đánh sẽ chém! | (đi và nói liên tục) Anh Tư gánh tre dọc lũy: bên kia im như tờ → nghe đồn Quách Quỳ ra lệnh "ai bàn đánh sẽ chém" → hài #8 "mỗi sáng hai lựa chọn… cai đội chọn hộ" → "em vừa bàn nghỉ… được thưởng thêm hai bó tre". Có chữ chú thích phe |
 | c9 · Đêm vượt sông tập kích | Lương cạn, có dịch → Thái úy dẫn quân vượt sông → đánh trại Triệu Tiết → ngựa sổng → "rút về thì mất mặt, phải làm sao?" |
 | c10 · Giảng hòa | "Đang thắng mà xin hòa?" → "mở cho nó một con đường" → lão thần "người biết thắng như thế mới đáng sợ" → quân Tống rút → đi sứ đòi đất, 1084 định biên giới → cọc tre cũ |
 

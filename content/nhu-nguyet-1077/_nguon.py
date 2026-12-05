@@ -1422,10 +1422,58 @@ EPS["n7"]["dang"].update(mo_ta="Giặc ném đá sang bờ nam, cai đội dúi 
                          hook_alt=["Đá giặc ném / không đáng sợ"])
 EPS["n7"]["dang"]["fb"] = EPS["n7"]["dang"]["mo_ta"]
 
+# 05/12: tập nhỏ 8 làm mới theo kiểu đi và nói liên tục: Anh Tư gánh tre dọc lũy, nhìn sang trại Tống im ắng;
+# kho câu hài #8 (mỗi sáng hai lựa chọn) rồi callback "bàn nghỉ được thưởng hai bó tre".
+SC["LN"] = S("Dọc lũy bờ nam buổi sáng, trại Tống im ắng",
+             f"SCENE LN (keep IDENTICAL in every clip of this scene): the top of the long earth rampart on the south bank of "
+             f"the Như Nguyệt river in early 1077, pale morning light and thin mist; rows of sharpened bamboo fences on the "
+             f"river side; across the 100 m wide river the Song camp on the north bank lies QUIET and far away: grey tents, "
+             f"idle wooden trebuchets, thin columns of cooking smoke, nobody moving toward the river; a few Lý soldiers mend "
+             f"fences in the distance; Anh Tư walks along the rampart with a bundle of bamboo stakes on his shoulder; {CAI} "
+             f"at the start.",
+             "Cinematic pale-morning shot along the top of a long earth rampart on a river bank with rows of sharpened "
+             "bamboo fences, across a wide misty river a quiet far army camp of grey tents with idle wooden trebuchets and "
+             "thin cooking smoke, a few soldiers mending fences far away, {FACE}, walking along the rampart with a bundle "
+             "of bamboo stakes on his shoulder",
+             "morning birds, the river, wind in the bamboo, a mallet far away")
+WALK8 = ("walk-and-talk: the camera tracks backward in front of Anh Tư at walking pace, 35mm, smooth handheld, pale "
+         "morning light, while he walks along the top of the rampart with bamboo stakes on his shoulder, the quiet Song "
+         "camp far across the river behind him, talking to the camera like telling a friend; ")
+N8 = [
+    ("Mấy hôm nay / bên kia sông / im như tờ. / Không ném đá, / không kết bè, / chỉ ngồi nhìn sang.", 1.5,
+     "medium shot, 50mm, the first 1.5 seconds: the squad leader drops a bundle of bamboo stakes onto Anh Tư's shoulder "
+     "and points along the rampart without a word; Anh Tư sets off; then " + WALK8 + "he nods across the river at the "
+     "quiet far camp; only Anh Tư speaks, the squad leader never speaks",
+     "Anh Tư walking, nodding at the quiet far camp"),
+    ("Nghe đồn / tướng Tống Quách Quỳ / ra lệnh: / ai bàn đánh sẽ chém. / Cả trại / im thin thít.", 0.4,
+     WALK8 + "he leans in and lowers his voice as if telling a secret, draws a finger across the air like a blade, then "
+     "glances across the river at the silent camp and presses his lips shut; only Anh Tư speaks",
+     "Anh Tư with his lips pressed shut, glancing across the river"),
+    ("Mỗi sáng / em có hai lựa chọn: / ngủ tiếp, / hoặc nằm nghĩ / ngủ tiếp bao lâu. / Rồi cai đội chọn hộ.", 0.4,
+     WALK8 + "he counts the two choices on two fingers with a dreamy smile, yawns, then hears a cough behind him, "
+     "straightens up at once and walks faster; only Anh Tư speaks",
+     "Anh Tư walking faster, straightened up"),
+    ("Bên kia / ai bàn đánh thì bị chém. / Bên này / em vừa bàn nghỉ… / được thưởng / thêm hai bó tre.", 0.4,
+     WALK8 + "he stops and starts to sit down for a rest; the squad leader steps into frame and drops two more bundles "
+     "of bamboo stakes into his arms; Anh Tư staggers, then speaks to the camera, deadpan; only Anh Tư speaks",
+     "Anh Tư holding three bundles of stakes, deadpan"),
+]
+for _i, (_t, _a, _cam, _end) in enumerate(N8):
+    EPS["n8"]["clips"][_i].update(scene="LN", who="tu", line=(_a, 9.2, _t), cam=_cam, end=_end, chuyen=None)
+EPS["n8"]["clips"][-1]["chuyen"] = "fadeblack:0.4"
+EPS["n8"]["clips"][0]["label"] = "Lũy Như Nguyệt · đầu năm 1077"
+EPS["n8"]["scenes"] = scenes_for(EPS["n8"]["clips"])
+EPS["n8"]["lien_tuc"] = True
+EPS["n8"]["mach"] = ["Tập nhỏ 12h ngày 8, trước tập chính \"Nam quốc sơn hà\".",
+                     "**Mạch (cả 4 clip Anh Tư gánh tre dọc lũy vừa đi vừa nói):** bên kia sông im như tờ, không ném đá, không kết bè → nghe đồn Quách Quỳ ra lệnh \"ai bàn đánh sẽ chém\", cả trại im thin thít (Việt sử lược, Tống sử: sau trận vượt sông không thành, Quách Quỳ cấm bàn đánh) → kho câu hài #8: \"mỗi sáng em có hai lựa chọn… rồi cai đội chọn hộ\" → callback: \"bên kia ai bàn đánh thì bị chém, bên này em vừa bàn nghỉ… được thưởng thêm hai bó tre\".",
+                     "Chữ chú thích phe: lũy bờ nam (ô chàm, Lý), trại bên kia sông (ô đỏ, Tống)."]
+EPS["n8"]["dang"].update(mo_ta="Sau trận vượt sông không thành, bên kia sông im như tờ: nghe đồn tướng Tống Quách Quỳ ra lệnh ai bàn đánh sẽ chém 😶 Bên này Anh Tư vừa bàn nghỉ… được thưởng thêm hai bó tre.",
+                         hook_alt=["Bên kia bàn đánh bị chém / bên này bàn nghỉ / được thưởng tre"])
+EPS["n8"]["dang"]["fb"] = EPS["n8"]["dang"]["mo_ta"]
+
 # 05/12: chữ chú thích phe trên màn hình từ tập 8 (xem PHE trong _tap_chinh.py)
-for _k, _m in {"n8": {1: [(0.8, 4.4, "Trại quân Tống · bờ bắc", "tong")],
-                      2: [(0.8, 4.4, "Lều tướng Tống", "tong")],
-                      4: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly")]},
+for _k, _m in {"n8": {1: [(1.6, 5.2, "Quân Lý · lũy bờ nam", "ly"), (5.6, 9.0, "Bên kia sông: trại Tống", "tong")],
+                      2: [(0.6, 4.2, "Trại quân Tống · bờ bắc", "tong")]},
                "n9": {1: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly"), (4.6, 8.4, "Khói bếp: trại Tống", "tong")],
                       2: [(0.8, 4.4, "Trại quân Tống · bờ bắc", "tong")]},
                "n10": {1: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly")]}}.items():
