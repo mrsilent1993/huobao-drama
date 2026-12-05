@@ -22,3 +22,13 @@ sub: 5 | 0.4-7.2 | Giặc lên bờ rồi! / Giữ hàng rào! / Khiên lên tr�
 sub: 6 | 0.8-7.6 | Quân Tống / phá được mấy lớp rào, / tràn qua lũy. / Quân Lý / phải lùi lại một đoạn.
 sub: 7 | 0.8-9.2 | Lý Thường Kiệt / tung quân đánh / vào hai bên sườn. / Quân Tống bị dồn / ra sát bờ sông, / phải rút về bờ bắc.
 sub: 8 | 0.4-8.8 | Giặc nhổ mười cây tre. / Sáng nay em cắm hai mươi. / Muốn qua lần nữa / thì… mời. / Em cắm bốn mươi.
+
+chu: 1 | 0.6-4.4 | Bờ bắc: máy bắn đá Tống | tong
+chu: 1 | 5.0-9.0 | Bờ nam: lũy quân Lý | ly
+chu: 3 | 0.6-4.2 | Lều chỉ huy quân Tống | tong
+chu: 4 | 0.6-4.6 | Bè quân Tống vượt sông | tong
+chu: 5 | 0.6-4.2 | Quân Lý giữ hàng rào | ly
+chu: 6 | 0.6-5.0 | Khối đỏ: quân Tống | tong
+chu: 6 | 0.6-5.0 | Khối sẫm: quân Lý | ly
+chu: 7 | 0.6-4.6 | Quân Lý đánh hai bên sườn | ly
+chu: 8 | 0.6-4.2 | Lũy quân Lý · bờ nam | ly

@@ -234,6 +234,12 @@ AN_TOAN = ("Battle-safe staging, strictly: ONE continuous camera move, no cuts; 
            "only HEARD (drums, shouts, bolts whistling), never shown; at most 3 people clearly visible, all other people "
            "only far away, small, soft, in mist, smoke or silhouette; the two sides never touch or clash; nothing morphs, "
            "nobody merges with another body, weapons stay rigid and simple; slow, calm, heavy movement.")
+# 05/12: anh muốn người xem phân biệt được hai phe → clip gắn ro_phe=True thêm luật màu áo, phía bờ, màu ánh sáng.
+RO_PHE = ("Side clarity, strictly: the two armies must never look alike. SONG soldiers ALWAYS wear knee-length padded "
+          "dull red-brown coats with a sash and wide-brimmed hats or soft cloth caps, and are ALWAYS on the NORTH bank, on "
+          "the rafts, or in their own camp, lit by warm orange fires. LÝ soldiers ALWAYS wear short indigo and brown cotton "
+          "jackets, topknots or cloth headbands, bare feet, round rattan shields, and are ALWAYS on the SOUTH earth rampart "
+          "behind the bamboo fences, lit by a few cold pale torches. Never mix the two colours in one group.")
 CROWD_NOTE = ("Historical basis for the court scenes: the Song court really was split between a war party and a peace "
               "party, with the Liao in the north and the Western Xia in the west; the ministers here are unnamed and "
               "fictional and are shown with respect, never as a joke.")
@@ -282,6 +288,7 @@ def video_prompt(ep, c):
         f"Setting: {sc['lock']} Period: Đại Việt and Northern Song, {ep['era']}.",
         an_toan_style(STYLE_NIGHT if c["dem"] else STYLE_DAY) if c.get("an_toan") else (STYLE_NIGHT if c["dem"] else STYLE_DAY), TR.GEO if c["geo"] else "", COMBAT if c["combat"] else "",
         AN_TOAN if c.get("an_toan") else "",
+        RO_PHE if c.get("ro_phe") else "",
         f"Timeline: {timeline}",
         f"Audio, in order: {c['audio']}; under it {sc['amb']}; no song, the music always stays under the voice.",
         f"Final frame: {c['final']}, stable and clean.",
@@ -1174,6 +1181,11 @@ for _k, _nd in NOI_DUNG.items():
                    lich_su_them=_nd.get("lich_su_them", []),
                    end="Hết loạt Như Nguyệt / Cảm ơn cả nhà!" if _so == 10 else f"Follow để xem / {TEN['c%d' % (_so + 1)]} →")
 
+# 05/12: tập 7 làm lại cho rõ hai phe (prompt + chữ chú thích)
+for _c in EPS["c7"]["clips"]:
+    _c["ro_phe"] = True
+EPS["c7"]["mach"] = EPS["c7"]["mach"] + ["**Làm lại 05/12 cho rõ hai phe:** mọi clip thêm luật màu áo và phía bờ (Tống áo bông nâu đỏ, nón, bờ bắc hoặc trên bè, ánh lửa cam; Lý áo chàm nâu, búi tó, khiên mây, lũy bờ nam, ánh đuốc nhạt); sa bàn khối đỏ là Tống, khối sẫm là Lý; chữ chú thích phe trên màn hình (ô đỏ Tống, ô chàm Lý)."]
+
 # Kiểm tra chặt: mọi cảnh phải có trong thư viện
 for _k, _e in EPS.items():
     for _c in _e["clips"]:
@@ -1183,6 +1195,13 @@ for _k, _e in EPS.items():
 # 05/12: chữ chú thích phe trên màn hình (từ tập 8): người xem biết bên nào là quân Tống, bên nào là quân Lý.
 # {tập: {clip: [(giây đầu, giây cuối, chữ ≤25 ký tự, "tong"/"ly")]}}; tiktok.py vẽ ô đỏ sẫm (Tống) hoặc xanh chàm (Lý).
 PHE = {
+    "c7": {1: [(0.6, 4.4, "Bờ bắc: máy bắn đá Tống", "tong"), (5.0, 9.0, "Bờ nam: lũy quân Lý", "ly")],
+           3: [(0.6, 4.2, "Lều chỉ huy quân Tống", "tong")],
+           4: [(0.6, 4.6, "Bè quân Tống vượt sông", "tong")],
+           5: [(0.6, 4.2, "Quân Lý giữ hàng rào", "ly")],
+           6: [(0.6, 5.0, "Khối đỏ: quân Tống", "tong"), (0.6, 5.0, "Khối sẫm: quân Lý", "ly")],
+           7: [(0.6, 4.6, "Quân Lý đánh hai bên sườn", "ly")],
+           8: [(0.6, 4.2, "Lũy quân Lý · bờ nam", "ly")]},
     "c8": {1: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly")],
            2: [(0.6, 4.2, "Đền thờ phía quân Lý", "ly")],
            6: [(0.6, 4.2, "Trại quân Tống · bờ bắc", "tong")],
