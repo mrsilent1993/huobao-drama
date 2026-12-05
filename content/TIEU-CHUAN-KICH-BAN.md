@@ -309,3 +309,13 @@ Tài liệu: `content/HOOK-VIRAL.md`.
 ## Kho câu hài Anh Tư (04/12/2026)
 - Viết lời Anh Tư cho tập mới: lấy trước từ `content/kho-cau-hai-anh-tu.md` (câu đã chế theo luật kênh, đã đo chữ), mỗi tập lớn 1–2 câu, tập nhỏ tối đa 1 câu, không lặp giữa các tập; đánh dấu câu đã dùng trong kho.
 - Câu gốc anh gửi lưu ở `content/comment-hai-huoc-loc-cho-anh-tu.md`; chỉ lấy khung đùa, phải đổi cho hợp thời Lý, giọng Bắc, thuần Việt.
+
+## Cảnh chiến trận an toàn cho Muse (05/12/2026)
+Anh thấy Muse làm cảnh chiến trận dở (hình biến dạng ở chỗ cắt giữa clip, đám đông gần dính tay chân, hai bên va chạm). Từ tập 6, mọi clip có cảnh trận viết theo luật sau (trong code: `an_toan=True`, khối `AN_TOAN` ở `_tap_chinh.py`):
+- **Mỗi clip một cú máy liền**, không cắt giữa clip; muốn đổi góc thì sang clip sau.
+- **Trận đánh ở ngoài khung hình, kể bằng tiếng** (trống, tiếng hô, tiếng tên); hình là người nghe, người chờ.
+- **Gần thì ít người** (tối đa 3 người rõ mặt), **đông thì xa và mờ** (sương, khói, ngược sáng, bóng đen).
+- **Quay trước và sau va chạm**, không quay lúc hai bên chạm nhau.
+- **Diễn biến chiến thuật kể trên sa bàn** (bàn tay đẩy quân gỗ dưới đèn dầu).
+- Không dùng câu "ống tele nén đội hình đông người" của khối phong cách ban ngày cho các clip này.
+Tập 3, 5 và trailer nhanh còn viết kiểu cũ; sửa theo luật này nếu anh duyệt bản tập 6.

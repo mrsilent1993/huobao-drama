@@ -75,6 +75,36 @@ NB_LOCK = NG.SC["NB"]["lock"].replace("across the 100 m river the Song camp", "t
 NB_IMG = NG.SC["NB"]["img"].replace("an army camp across the river", "a wide river in front")
 SC = dict(NG.SC)
 SC.update({
+    "QL": NG.S("Ải Quyết Lý, phía quân Lý",
+               "SCENE QL (keep IDENTICAL in every clip of this scene): a muddy dirt road through a narrow valley at the Quyết "
+               "Lý pass on the northern border, early 1077, thick white morning mist, steep limestone slopes fading into "
+               "the mist on both sides; in the foreground, seen from behind, ONE big Lý war elephant with a mahout in a "
+               "brown cotton jacket sitting on its neck stands still on the road; two more elephants faintly visible "
+               "beside it in the mist; far ahead in the mist only dark blurred silhouettes of spearmen.",
+               "Cinematic low shot from behind one big war elephant standing still on a muddy road in a narrow misty "
+               "valley between limestone slopes, a mahout in a brown cotton jacket on its neck, two more elephants faint "
+               "in the mist beside it, far ahead only dark blurred silhouettes of spearmen in the mist",
+               "deep slow breathing of the elephants, dripping mist, a distant drum"),
+    "QT": NG.S("Ải Quyết Lý, phía quân Tống",
+               "SCENE QT (keep IDENTICAL in every clip of this scene): the Song front line on a muddy road at the Quyết Lý "
+               "pass, early 1077, thick white morning mist; three Song soldiers in knee-length padded red-brown coats and "
+               "wide-brimmed hats kneel in the front row with long-bladed polearms; the Song staff officer, an unnamed "
+               "fictional officer in his 50s with a grey-streaked beard in a dark padded coat over dark iron lamellar, "
+               "stands behind them; far ahead in the mist only the huge dark blurred shapes of elephants.",
+               "Cinematic shot of three kneeling soldiers in knee-length padded red-brown coats and wide-brimmed hats with "
+               "long-bladed polearms on a muddy road in thick morning mist, an officer in his 50s with a grey-streaked beard "
+               "in a dark padded coat over dark iron lamellar standing behind them, far ahead in the mist the huge dark "
+               "blurred shapes of elephants",
+               "heavy breathing, dripping mist, distant trumpeting, a low drum"),
+    "SB": NG.S("Sa bàn trong hang chỉ huy quân Lý",
+               "SCENE SB (keep IDENTICAL in every clip of this scene): inside a rock cave used as a Lý command post at Chi "
+               "Lăng, early 1077, warm light from two oil lamps; a large low sand table modelling the valley: clay "
+               "limestone ridges on both sides, a groove for the valley road, small carved wooden figures; only the hands "
+               "and dark sleeve of an unnamed Lý officer are visible.",
+               "Cinematic close shot of a large sand table in a rock cave lit by oil lamps, clay limestone ridges and a "
+               "groove for a valley road, small carved wooden figures of crossbowmen, elephants and red-painted tokens, a "
+               "man's hand in a dark sleeve placing a figure",
+               "lamp hiss, water dripping in the cave, a muffled drum outside"),
     "TT": court("TT", "Triều Tống, nắng vàng (dựng lại)", "warm golden daylight in the sun shafts"),
     "TX": court("TX", "Triều Tống, mùa đông xám (dựng lại)", "cold grey winter light"),
     "TD": court("TD", "Triều Tống, chiều mưa tối (dựng lại)", "dim grey light of a rainy evening, rain on the roof tiles"),
@@ -169,6 +199,11 @@ def K(sc, who, text, shots, audio, final, fn, dem=None, slow=None, label="", chu
 
 COMBAT = ("Combat realism: documentary style, men push and shove with shields, spears thrust between shields, nobody "
           "fences; at most 4 to 6 people in any close shot; no weapon touches a body.")
+# 05/12: Muse làm cảnh chiến trận dở (cắt giữa clip, đám đông gần, hai bên va chạm) → clip gắn an_toan=True dùng luật này.
+AN_TOAN = ("Battle-safe staging, strictly: ONE continuous camera move, no cuts; the fighting itself stays OFF-SCREEN and is "
+           "only HEARD (drums, shouts, bolts whistling), never shown; at most 3 people clearly visible, all other people "
+           "only far away, small, soft, in mist, smoke or silhouette; the two sides never touch or clash; nothing morphs, "
+           "nobody merges with another body, weapons stay rigid and simple; slow, calm, heavy movement.")
 CROWD_NOTE = ("Historical basis for the court scenes: the Song court really was split between a war party and a peace "
               "party, with the Liao in the north and the Western Xia in the west; the ministers here are unnamed and "
               "fictional and are shown with respect, never as a joke.")
@@ -193,6 +228,12 @@ def guard(c, timeline):
     return (GUARD_LY if ly else "") + (GUARD_SONG if song else "") + GUARD_COURT
 
 
+def an_toan_style(st):
+    """Clip an toàn: bỏ câu ống tele nén đội hình đông người (Muse vẽ đám đông gần rất dở)."""
+    return re.sub(r"long telephoto lenses \([^)]*\) that compress massed formations into a wall of men; ", "", st).replace(
+        "the background a soft blur of ranks", "the background soft and misty")
+
+
 def video_prompt(ep, c):
     a, b = c["line"]
     who, voice = SP[c["who"]][:2]
@@ -209,7 +250,8 @@ def video_prompt(ep, c):
         "live-action, vertical 9:16, in the style of an epic historical film trailer.",
         f"Story: {c['fn']}" + (f" {CROWD_NOTE}" if c["sc"] in ("TT", "TX", "TD") else ""),
         f"Setting: {sc['lock']} Period: Đại Việt and Northern Song, {ep['era']}.",
-        STYLE_NIGHT if c["dem"] else STYLE_DAY, TR.GEO if c["geo"] else "", COMBAT if c["combat"] else "",
+        an_toan_style(STYLE_NIGHT if c["dem"] else STYLE_DAY) if c.get("an_toan") else (STYLE_NIGHT if c["dem"] else STYLE_DAY), TR.GEO if c["geo"] else "", COMBAT if c["combat"] else "",
+        AN_TOAN if c.get("an_toan") else "",
         f"Timeline: {timeline}",
         f"Audio, in order: {c['audio']}; under it {sc['amb']}; no song, the music always stays under the voice.",
         f"Final frame: {c['final']}, stable and clean.",
@@ -877,60 +919,52 @@ NOI_DUNG = {
                      "Anh Tư trên lũy (kho câu hài #9, gọi lại tập nhỏ 2): \"đời là bể khổ mà em không biết bơi… bơi như trâu, chậm mà vẫn khổ\" → cai đội: \"thuyền không tới thì giặc đi bộ tới, cắm thêm tre\" (móc sang tập 6, đường bộ)."],
                lich_su_them=["**Sử chép (A/B):** Lý Kế Nguyên đem thủy quân chặn đánh thủy quân Tống ở vùng Đông Kênh; thủy quân Tống không vào được sông để hợp với bộ binh. Cách đánh \"đánh rồi lui\" là phần dựng hình cho dễ hình dung."],
                mo_ta="Kế của Tống: thủy quân đi biển, bộ binh đi núi, gặp nhau bên sông rồi về Thăng Long. Nhưng ngoài biển, tướng Lý Kế Nguyên đem thủy quân chặn ở Đông Kênh: thuyền Tống to như nhà, thuyền Lý nhỏ mà nhanh 🌊 Thủy quân Tống không vào được sông. Còn Anh Tư trên lũy: đời là bể khổ… mà em chỉ biết bơi như trâu."),
-    # 05/12: anh bảo làm tập 6 → bản hoành tráng (voi chiến Quyết Lý, Chi Lăng) + cặp câu hài #11a/#11b (Anh Tư hỏi, cai đội đáp)
+    # 05/12 (bản 2): Muse làm cảnh trận dở → viết lại theo luật AN_TOAN: một cú máy mỗi clip, trận đánh ngoài khung hình,
+    # gần thì ít người, đông thì xa và mờ, không va chạm; chiến thuật Chi Lăng kể trên sa bàn.
     "c6": dict(hook="Voi chiến / chặn đường núi… / rồi biến vào rừng", era="January 1077, from the northern border to the Như Nguyệt",
-               chon=[K("AQ", "narr", "Đầu năm 1077, / đại quân Tống / vượt ải Nam Quan, / tràn xuống / đất Lạng Sơn.",
-                       [(0, 4, "Aerial, 24mm, dawn mist, very slow descent: an endless Song column winds down through the narrow pass between steep limestone mountains like a river of people, ox carts of grain behind the infantry."),
-                        (4, 7, "Cut to. Low shot at road level, 35mm, slow motion: rows of boots and ox-cart wheels splash through a puddle on the wet stone road toward the camera."),
-                        (7, 10, "Cut to. Telephoto, 400mm, compressed: thousands of spear points and wide-brimmed hats passing through the mist, as far as the eye can see.")],
-                       "the narrator's voice, thousands of feet, creaking ox carts, heavy drums",
-                       "the spear points passing through the mist",
+               chon=[dict(K("AQ", "narr", "Đầu năm 1077, / đại quân Tống / vượt ải Nam Quan, / tràn xuống / đất Lạng Sơn.",
+                       "Aerial, 24mm, very slow push forward, dawn, one continuous shot: seen from very high and far, the Song army is only a thin dark line winding down through the narrow pass between steep limestone mountains, half hidden in thick mist; no faces or details, the line simply creeps forward like a slow river while the camera drifts.",
+                       "the narrator's voice, a low wind, thousands of far footsteps like rain, one heavy drum every few seconds",
+                       "the dark line disappearing into the mist",
                        "Function: Hook, the great army crosses the border. Emotion: dread.",
-                       label="Ải biên giới · đầu năm 1077"),
-                     K("AQ", "qt", "Đường núi hẹp, dốc dài. / Đi chậm mà chắc. / Mỗi bước tiến / phải giữ được / đường chở lương.",
-                       ["Medium, 50mm, mist: the Song staff officer on horseback at the roadside watches the ox carts pass, then turns to an aide and speaks flatly, pointing back up the pass.",
-                        "Cut to. Wide, 35mm: an ox cart stuck in the mud on the steep road, a dozen porters heaving it free."],
-                       "hooves, ox carts creaking, a flat voice, porters straining", "the porters heaving the ox cart",
-                       "Function: The Song caution and the weight of supply. Emotion: weariness."),
-                     K("CL", "narr", "Ở ải Quyết Lý, / phò mã Thân Cảnh Phúc / đem voi chiến / ra chặn đường. / Đất rung / dưới chân voi.",
-                       [(0, 3.5, "Close, 100mm macro, slow motion: a huge elephant foot slams into the muddy road, pebbles and water jumping off the ground."),
-                        (3.5, 7, "Cut to. Wide, 24mm, low angle, slow motion: a line of war elephants with Lý mahouts on their necks advances out of the morning mist across the valley floor, Lý foot soldiers with rattan shields between them; far behind, the Lý commander, seen only from behind and far away, on an elephant."),
-                        (7, 10, "Cut to. Telephoto, 300mm: the Song vanguard halts, the front rank kneels and raises long-bladed polearms and big crossbows; nobody is hit on screen.")],
-                       "the narrator's voice, deep thudding steps, elephants trumpeting, drums echoing off the cliffs",
-                       "the Song front rank kneeling with polearms raised",
-                       "Function: The first blow, the elephants. Emotion: awe. Thân Cảnh Phúc is seen only far away from behind.",
-                       label="Ải Quyết Lý · tháng 1 năm 1077", combat=True),
-                     K("CL", "qt", "Voi không sợ tên. / Đao dài lên trước! / Giữ hàng… / không ai được lùi!",
-                       ["Medium, 50mm, handheld, from inside the Song front rank: the staff officer walks behind the kneeling soldiers, pushes a wavering spear back into line and shouts the order, the elephants looming out of the mist ahead.",
-                        "Cut to. Close, 85mm: a young Song soldier grips his long-bladed polearm tighter, breathing hard, steady, holding his place."],
-                       "heavy breathing, trumpeting close, a shouted order", "the young Song soldier holding his place",
-                       "Function: The Song side holds with courage, shown with respect. Emotion: fear held in check.", dem=False),
-                     K("CL", "narr", "Rồi quân Lý lui / về Chi Lăng: / nỏ trên vách đá, / voi dưới thung lũng, / đánh chặn từng chặng.",
-                       [(0, 4, "Aerial, 24mm, very slow: the long green valley of Chi Lăng between towering limestone walls; on the cliff ledges rows of Lý crossbowmen kneel behind rocks, tiny against the stone."),
-                        (4, 7.5, "Cut to. Wide, 35mm, slow motion: crossbow bolts rain down from the cliffs into the empty road ahead of the Song column, which halts and raises its shields; the elephants turn in the valley below."),
-                        (7.5, 10, "Cut to. Wide, 24mm, dusk: the elephants and the Lý soldiers withdraw quietly into the forest on the valley side and vanish among the trees.")],
-                       "the narrator's voice, bolts whistling, shields raised with a crash, then wind in the forest",
-                       "the forest edge where they vanished at dusk",
-                       "Function: The delay at every step. Emotion: grit.", label="Chi Lăng · tháng 1 năm 1077", combat=True),
+                       label="Ải biên giới · đầu năm 1077"), an_toan=True),
+                     dict(K("AQ", "qt", "Đường núi hẹp, dốc dài. / Đi chậm mà chắc. / Mỗi bước tiến / phải giữ được / đường chở lương.",
+                       "Medium, 50mm, mist, one continuous shot, slow push-in: the Song staff officer sits on his horse at the roadside, the column passing behind him only as soft out-of-focus shapes in the mist; he looks back up the pass, then turns to an aide standing by his stirrup and speaks flatly.",
+                       "hooves shifting, far ox carts creaking, a flat voice", "the officer looking back up the pass",
+                       "Function: The Song caution and the weight of supply. Emotion: weariness."), an_toan=True),
+                     dict(K("QL", "narr", "Ở ải Quyết Lý, / phò mã Thân Cảnh Phúc / đem voi chiến / ra chặn đường. / Đất rung / dưới chân voi.",
+                       "Low angle, 24mm, one continuous shot from behind the big war elephant standing still on the muddy road: thick mist ahead; the ground trembles slightly, small pebbles jump in a puddle; the elephant slowly flaps its ears and shifts its weight; the mahout on its neck tightens the rope and looks ahead; the camera rises very slowly over the mahout's shoulder and reveals, far ahead in the mist, a dark blurred row of standing spearmen; the elephant lifts its trunk and trumpets once.",
+                       "the narrator's voice, deep breathing, pebbles rattling in the puddle, a rising drum roll, one trumpeting call",
+                       "the elephant with its trunk raised, the blurred row of spearmen far ahead",
+                       "Function: The first blow, the elephants, before the clash. Emotion: awe. The Lý commander Thân Cảnh Phúc is not shown.",
+                       label="Ải Quyết Lý · tháng 1 năm 1077"), an_toan=True),
+                     dict(K("QT", "qt", "Voi không sợ tên. / Đao dài lên trước! / Giữ hàng… / không ai được lùi!",
+                       "Medium, 50mm, handheld but steady, one continuous shot: the Song staff officer walks slowly behind the three kneeling soldiers and shouts the order; he stops behind the youngest and puts a hand on his shoulder; the young soldier tightens his grip on his long-bladed polearm and keeps his eyes on the huge dark shapes in the mist ahead, breathing hard but steady.",
+                       "heavy breathing, distant trumpeting, a shouted order, the drum growing", "the young Song soldier holding his place, the shapes in the mist",
+                       "Function: The Song side holds with courage, shown with respect. Emotion: fear held in check.", dem=False), an_toan=True),
+                     dict(K("SB", "narr", "Rồi quân Lý lui / về Chi Lăng: / nỏ trên vách đá, / voi dưới thung lũng, / đánh chặn từng chặng.",
+                       "Close, 50mm, one continuous slow push-in, lamplight: on the sand table a hand in a dark sleeve places small wooden crossbowmen one by one on the clay cliffs on both sides of the valley groove, then slides two small carved wooden elephants into the groove; at the far end of the groove a row of red-painted tokens waits; the hand stops and the lamp flame flickers.",
+                       "the narrator's voice, wood clicking softly on clay, lamp hiss, a muffled drum outside",
+                       "the wooden elephants in the valley groove facing the red tokens",
+                       "Function: The tactic at Chi Lăng, told on the sand table. Emotion: calm cunning.",
+                       label="Chi Lăng · tháng 1 năm 1077", dem=True), an_toan=True),
                      K("NB", "tu", "Em tự đấm mình một cái / mà em ngất. / Thế là em mạnh quá… / hay em yếu quá?",
-                       "Medium, 50mm, golden afternoon on the Như Nguyệt rampart: while the others drill with spears behind him, Anh Tư practises a fierce punch, it slips and he knocks himself on the forehead; he sits down dazed, stars in his eyes, then looks at the camera, genuinely puzzled; only Anh Tư speaks.",
+                       "Medium, 50mm, golden afternoon on the Như Nguyệt rampart, one continuous shot: while two soldiers drill with spears behind him, Anh Tư practises a fierce punch, it slips and he knocks himself on the forehead; he sits down dazed, then looks at the camera, genuinely puzzled; only Anh Tư speaks.",
                        "spears thudding in drill, a dull bonk, a bird chirping", "Anh Tư sitting dazed and puzzled",
                        "Function: Comic relief while the enemy approaches (setup). Emotion: innocent confusion.", label="Lũy Như Nguyệt"),
                      K("NB", "cai", "Mày mạnh hay yếu / tao không biết. / Biết mỗi một điều: / mày vừa đánh trúng / thằng ngốc nhất đội.",
-                       ["Medium, 50mm: the squad leader stands over Anh Tư out of frame, arms folded, looks down and answers flatly; the drilling soldiers behind him stifle their laughter.",
-                        "Cut to. Wide, 35mm: the squad leader hauls Anh Tư up by the collar and pushes a spear into his hands; Anh Tư joins the drill line, rubbing his forehead."],
-                       "stifled laughter, spears thudding, a flat voice", "Anh Tư in the drill line rubbing his forehead",
+                       "Medium, 50mm, one continuous shot: the squad leader stands over Anh Tư, who still sits dazed at his feet, arms folded, and answers flatly while the two drilling soldiers behind stifle their laughter; on the last words he hauls Anh Tư up by the collar and pushes a spear into his hands; only the squad leader speaks.",
+                       "stifled laughter, spears thudding, a flat voice", "Anh Tư standing with the spear, rubbing his forehead",
                        "Function: Punchline (reversal). Emotion: dry humor."),
-                     K("NS", "narr", "Giữa tháng 1 năm 1077, / đại quân Tống / tràn đến bờ bắc… / rồi dừng lại / trước dòng sông.",
-                       [(0, 5, "Telephoto, 400mm, compressed, golden dust: column after column of Song soldiers in red-brown padded coats pours across the plain toward the river, wide-brimmed hats bobbing, horses and carts behind."),
-                        (5, 10, "Cut to. Wide, 24mm, from behind the bamboo stakes on the south rampart: across the river the front rank halts at the water's edge and spreads along the bank as far as the eye can see; silence.")],
-                       "marching like thunder, then it stops; wind over the water; one deep drum",
-                       "the Song army halted along the far bank",
+                     dict(K("NS", "narr", "Giữa tháng 1 năm 1077, / đại quân Tống / tràn đến bờ bắc… / rồi dừng lại / trước dòng sông.",
+                       "Wide, 35mm, one continuous slow push-in from behind a row of sharpened bamboo stakes on the south rampart, golden late light and dust: across the wide river, far away on the north bank, the Song army is a long dark mass of small figures that has halted at the water's edge under a haze of dust; nothing moves over there; two Lý soldiers in the foreground, seen from behind, watch in silence.",
+                       "far marching like thunder that suddenly stops, wind over the water, one deep drum",
+                       "the dark mass halted on the far bank, the two Lý soldiers watching",
                        "Function: Ending and hook, the great army meets the river. Emotion: the huge advance frozen.",
-                       label="Như Nguyệt · tháng 1 năm 1077", geo=True, chuyen="fadeblack:0.5")],
-               mach=["**Bản hoành tráng (05/12):** đại quân Tống vượt ải Nam Quan như dòng sông người (quay chậm) → quan quân Tống: \"đi chậm mà chắc, giữ đường chở lương\", xe lương sa lầy.",
-                     "Ải Quyết Lý: chân voi giáng xuống đất, hàng voi ra khỏi sương (Thân Cảnh Phúc chỉ thấy rất xa, từ phía sau) → quan quân Tống giữ hàng (dựng tôn trọng, lính trẻ đứng vững) → Chi Lăng: nỏ trên vách đá, voi dưới thung lũng, chập tối rút vào rừng.",
-                     "Lũy Như Nguyệt, cặp câu hài #11a/#11b: Anh Tư tự đấm mình ngất, \"mạnh quá hay yếu quá?\" → cai đội: \"mày vừa đánh trúng thằng ngốc nhất đội\" → kết: giữa tháng 1 năm 1077 đại quân Tống tràn đến bờ bắc… rồi dừng lại trước dòng sông (móc sang tập 7)."],
+                       label="Như Nguyệt · tháng 1 năm 1077", geo=True, chuyen="fadeblack:0.5"), an_toan=True)],
+               mach=["**Bản 2 (05/12, viết lại vì Muse làm cảnh trận dở):** mỗi clip một cú máy, trận đánh ngoài khung hình (chỉ nghe), gần thì ít người, đông thì xa và mờ, hai bên không chạm nhau.",
+                     "Đại quân Tống như một vệt đen bò qua đèo trong sương → quan quân Tống trên ngựa: \"đi chậm mà chắc\" → ải Quyết Lý: máy sau lưng một con voi đứng yên, đất rung, voi rống (chưa va chạm) → phía Tống: quan quân đặt tay lên vai lính trẻ, \"giữ hàng\" (dựng tôn trọng) → Chi Lăng kể trên sa bàn: nỏ gỗ lên vách đất sét, voi gỗ vào thung lũng.",
+                     "Cặp câu hài #11a/#11b ở lũy Như Nguyệt → kết: từ sau hàng cọc tre, bên kia sông đại quân Tống đứng thành một khối đen rồi dừng lại."],
                mo_ta="Đầu năm 1077, đại quân Tống vượt ải tràn xuống Lạng Sơn. Ở ải Quyết Lý, phò mã Thân Cảnh Phúc đem voi chiến ra chặn đường 🐘 rồi lui về Chi Lăng: nỏ trên vách đá, voi dưới thung lũng, đánh chặn từng chặng. Giữa tháng 1, quân Tống đến bờ bắc sông Như Nguyệt… và dừng lại. Còn Anh Tư: tập đấm, tự đấm mình ngất."),
     "c7": dict(hook="Thuyền không tới… / thì họ kết bè / vượt sông ban đêm",
                chon=[("c7", 1, {}), ("c7", 2, {}), ("c7", 3, {}),
