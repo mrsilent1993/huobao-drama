@@ -5,13 +5,13 @@ nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3
 
-clip: nn1077-n10-thai-uy-60-tuoi-1.mp4 | Anh Tư kể chuyện
-clip: nn1077-n10-thai-uy-60-tuoi-2.mp4 | 
-clip: nn1077-n10-thai-uy-60-tuoi-3.mp4 | 
-clip: nn1077-n10-thai-uy-60-tuoi-4.mp4 |  | chuyen=fadeblack:0.5
+clip: nn1077-n10-thai-uy-60-tuoi-1.mp4 | Lũy Như Nguyệt · đầu năm 1077
+clip: nn1077-n10-thai-uy-60-tuoi-2.mp4 |  | chuyen=cat
+clip: nn1077-n10-thai-uy-60-tuoi-3.mp4 |  | chuyen=cat
+clip: nn1077-n10-thai-uy-60-tuoi-4.mp4 |  | chuyen=fadeblack:0.4
 
-sub: 1 | 0.4-9.2 | Các bác biết không, / hồi trận Như Nguyệt, / Thái úy Lý Thường Kiệt / đã gần sáu mươi tuổi rồi.
-sub: 2 | 0.8-9.2 | Ông sống / đến năm 1105, / thọ hơn tám mươi tuổi, / làm tướng / qua ba đời vua.
+sub: 1 | 0.4-9.2 | Các bác biết không, / hồi trận Như Nguyệt, / Thái úy Lý Thường Kiệt / đã gần sáu mươi tuổi.
+sub: 2 | 0.4-9.2 | Hơn tám mươi tuổi, / ông vẫn còn / cầm quân / đánh Chiêm Thành. / Làm tướng / qua ba đời vua.
 sub: 3 | 0.4-9.2 | Gần sáu mươi tuổi / còn vượt sông đánh đêm. / Em hai mươi mấy / leo cái thang / mà chân run / như cầy sấy.
 sub: 4 | 0.4-9.2 | Tối nay / là tập cuối rồi. / Các bác muốn / Anh Tư đi tiếp / trận nào nữa, / bình luận nhé!
 

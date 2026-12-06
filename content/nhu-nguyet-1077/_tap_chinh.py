@@ -75,6 +75,38 @@ NB_LOCK = NG.SC["NB"]["lock"].replace("across the 100 m river the Song camp", "t
 NB_IMG = NG.SC["NB"]["img"].replace("an army camp across the river", "a wide river in front")
 SC = dict(NG.SC)
 SC.update({
+    "GX": NG.S("Sông Như Nguyệt giữa hai đạo quân, thuyền sứ giả",
+               "SCENE GX (keep IDENTICAL in every clip of this scene): misty spring dawn high above the wide Như Nguyệt river, "
+               "1077; the long Lý earth rampart with bamboo fences along the south bank and the huge Song camp of grey tents "
+               "on the north bank, both silent; in the middle of the river one small Lý boat with two envoys in dark robes "
+               "crossing alone; a small landing on the north bank.",
+               "Epic cinematic aerial shot at misty spring dawn of a wide river between a long earth rampart with bamboo "
+               "fences on one bank and a huge camp of grey tents on the other, both silent, one tiny boat with two figures "
+               "in dark robes crossing alone in the middle",
+               "calm water, far birds, a low solemn choir"),
+    "RT": NG.S("Quân Tống rút lên phía bắc",
+               "SCENE RT (keep IDENTICAL in every clip of this scene): golden dusty light over the plain north of the Như "
+               "Nguyệt river, spring 1077; endless columns of Song soldiers in padded coats with carts walking away north "
+               "into the dust, far and small; the empty north bank with trampled earth and a lone trebuchet frame; across "
+               "the river the Lý rampart with soldiers standing quietly.",
+               "Epic cinematic aerial in golden dusty light of endless columns of soldiers in padded coats with carts walking "
+               "away north across a wide plain, far and small, an empty river bank with trampled earth and a lone wooden "
+               "trebuchet frame, a long earth rampart across the river",
+               "carts creaking far away, wind, a long horn"),
+    "GD": NG.S("Trại quân Lý ngày giảng hòa",
+               "SCENE GD (keep IDENTICAL in every clip of this scene): bright spring morning in the Lý camp behind the Như "
+               "Nguyệt rampart, 1077; thatched huts, rolled sleeping mats, soldiers folding their things slowly; the squad "
+               "leader standing with arms crossed; Anh Tư with a cloth bundle.",
+               "Cinematic bright morning shot of an army camp of thatched huts behind an earth rampart, soldiers slowly "
+               "folding sleeping mats, a gruff squad leader with arms crossed, {FACE}, tying a cloth bundle at lightning speed",
+               "birds, soldiers chatting, cloth rustling"),
+    "HK": NG.S("Sông Cầu hôm nay, hoàng hôn",
+               "SCENE HK (keep IDENTICAL in every clip of this scene): golden sunset on the calm Cầu river (the old Như Nguyệt), "
+               "a low grassy bank where the old rampart once stood, rice fields on both banks, a small fishing boat drifting; "
+               "Anh Tư, in his old soldier clothes, sits alone on the grassy bank.",
+               "Cinematic golden sunset over a calm river, a low grassy bank, rice fields on both banks, a small fishing boat "
+               "drifting, {FACE}, sitting alone on the grassy bank in his old soldier clothes",
+               "evening birds, calm water, wind in the rice"),
     "VX": NG.S("Vượt sông ban đêm, nhìn từ trên cao",
                "SCENE VX (keep IDENTICAL in every clip of this scene): night high above the wide misty Như Nguyệt river under "
                "the moon, early 1077; hundreds of small dark Lý boats glide side by side toward the north bank, oars wrapped "
@@ -1224,17 +1256,53 @@ NOI_DUNG = {
                      "Kho câu hài #12: \"cai đội hỏi con gì đi về đêm, em bảo con ma, cai bảo sai, quân ta: đêm nay tập kích\" → quan đọc tấu ở Biện Kinh: lương cạn, thuyền chưa tới, có dịch → trên thuyền: \"cả thuyền im phăng phắc, trừ tim em\", máy rút lộ hàng chục thuyền trong sương.",
                      "Từ trên cao: hàng trăm thuyền lặng lẽ vượt sông dưới trăng, vị tướng đứng mũi thuyền (chỉ thấy từ sau, xa) → trại Tống rối loạn: kho cỏ cháy xa, ngựa sổng, lính Tống chạy ra ngơ ngác (không đánh nhau trong khung) → Anh Tư túm ngựa định dắt về cày, \"buông cả giấc mơ\" → quan chủ chiến: \"phải làm sao?\" → kho câu hài #16, rạng sáng Anh Tư lỡ thuyền: \"quay đầu là bờ… em quay đầu thấy cả sông. Thôi, bơi như trâu vậy\" (callback tập nhỏ 2)."],
                mo_ta="Bờ bắc, trại Tống thiếu lương, thuyền không tới, bệnh dịch lan. Một đêm, quân Lý lặng lẽ vượt sông đánh úp trại giặc 🔥 Anh Tư thì tim đập như trống trận, suýt dắt ngựa sổng về cày… rồi rạng sáng lỡ thuyền, đành bơi như trâu về."),
-    "c10": dict(chon=[("c10", 1, {}), ("c10", 2, {}), ("c10", 3, {}), ("c10", 4, {}), ("c10", 7, {}), ("c10", 8, {}),
+    # 06/12: tập 10 (cuối loạt) làm lại: cảnh lớn, rõ hai phe; kho câu hài #14 (gói đồ nhanh nhất đội).
+    "c10": dict(hook="Đang thắng… / mà xin hòa?",
+                chon=[K("GX", "narr", "Mùa xuân 1077, / đang thắng thế, / Lý Thường Kiệt / lại sai người / sang trại Tống / bàn giảng hòa.",
+                        [(0, 4, "Aerial, 24mm, misty spring dawn, very slow push: the wide Như Nguyệt river between two vast armies, the long Lý rampart on the south bank and the huge Song camp on the north bank, both silent; in the middle of the river one tiny boat crosses alone."),
+                         (4, 7, "Cut to. Low at water level, 35mm, slow motion: the small Lý boat cuts through the mist, two envoys in dark robes standing calmly at the bow, the oarsman rowing slowly."),
+                         (7, 10, "Cut to. Telephoto, 300mm: on the north bank a few Song officers in dark padded coats walk down to the landing and wait with their hands folded, dignified.")],
+                        "the narrator's voice, oars in calm water, a far bird, a low solemn choir",
+                        "the Song officers waiting at the landing as the boat comes out of the mist",
+                        "Function: The surprising peace offer, seen as one small boat between two armies. Emotion: awe and suspense.",
+                        dem=False, label="Như Nguyệt · mùa xuân 1077"),
+                      K("GH", "cai", "Đang thắng sao lại hòa? / Giặc cùng đường / thì nó liều. / Mở cho nó / một đường về.",
+                        "Medium, 50mm, misty morning, one continuous shot: on the rampart Anh Tư stares at the envoys' boat and opens his mouth to ask; the squad leader flicks his ear lightly and speaks firmly, pointing at the river; Anh Tư rubs his ear and looks back at the boat, thinking; only the squad leader speaks.",
+                        "water lapping, the squad leader's gruff voice, a far bird",
+                        "Anh Tư rubbing his ear, looking at the boat",
+                        "Function: The reason for peace in plain words. Emotion: understanding."),
+                      ("c10", 4, {}),
+                      dict(K("RT", "narr", "Quân Tống nhổ trại, / rút lên phía bắc. / Thăng Long vẫn yên. / Quân Tống / không qua được sông.",
+                        [(0, 7, "Aerial, 24mm, golden dusty light, one very slow pull-back: endless columns of Song soldiers in padded coats with carts walk away north across the wide plain into the dust, far and small; the empty north bank below with trampled earth and a lone trebuchet frame left standing."),
+                         (7, 10, "Cut to. Wide, 35mm, slow push along the south rampart: the Lý soldiers stand quietly along the bamboo fences watching them go, spears lowered, no one cheering.")],
+                        "the narrator's voice, carts creaking far away, wind, a long horn, the choir rising",
+                        "the Lý soldiers standing quietly, spears lowered",
+                        "Function: The Song army withdraws; the line held. Emotion: relief and dignity. No mocking of the enemy."), an_toan=True),
+                      K("GH", "tu", "Nhìn họ đi / mà thấy… / cũng mệt như mình. / Về nhà đi các bác, / ở nhà có người chờ.",
+                        "Medium close, 85mm, one continuous slow pull-back and rise: Anh Tư alone on the rampart watches the far bank empty out, speaks softly, then raises a hand in a small, quiet wave; as the camera rises, along the whole rampart behind him thousands of soldiers sit down on the earth, take off their headbands and rest in the morning light; only Anh Tư speaks.",
+                        "wind, the river, a far horn fading, the bamboo flute motif",
+                        "the whole rampart resting, Anh Tư's small wave",
+                        "Function: Human farewell to the enemy. Emotion: tenderness."),
+                      K("GD", "tu", "Ba năm đi lính, / lúc em hăng hái nhất… / là hôm nay: / nghe tin giảng hòa, / em gói đồ / nhanh nhất đội.",
+                        "Medium, 50mm, bright morning, one continuous shot: in the Lý camp Anh Tư stuffs his clothes, bowl and sandals into a cloth bundle at lightning speed, ties it, throws it over his shoulder and stands ready while the other soldiers behind him have only just started folding their mats; the squad leader stares at him; Anh Tư speaks to the camera with a beaming grin; only Anh Tư speaks.",
+                        "birds, laughter far away, cloth rustling fast, a quick bamboo flute run",
+                        "Anh Tư ready with his bundle on his shoulder, beaming",
+                        "Function: Comic relief, peace felt by one soldier. Emotion: joy."),
                       K("SU", "narr", "Đất bị chiếm, / nhà Lý kiên trì / đòi lại bằng đi sứ. / Năm 1084, / biên giới hai nước / được định rõ.",
-                        [(0, 7, "Aerial, 24mm, golden light, very slow: a small embassy of Lý envoys in dark robes rides up a mountain road through green limestone hills, mist in the valleys."),
+                        [(0, 7, "Aerial, 24mm, golden light, very slow: a small embassy of Lý envoys in dark robes rides up a winding mountain road through endless green limestone peaks, mist filling the valleys below, the road climbing toward the border pass."),
                          (7, 10, "Cut to. Medium, 50mm: in a plain wooden hall two groups of officials, seen from the side and behind, lay a painted map showing only blurred ink marks on a low table between them.")],
                         "the narrator's voice, hooves on stone, wind, the bamboo flute motif",
                         "the map on the low table between the two delegations",
                         "Function: The long road to the border. Emotion: patience.", label="Đường đi sứ · 1079–1084"),
-                      ("c10", 11, {})],
-                mach=["Anh Tư: \"đang thắng thế mà xin hòa?\" → cai đội: \"mở cho nó một con đường\" → lão thần triều Tống: \"người biết thắng như thế mới đáng sợ\".",
-                      "Quân Tống nhổ trại rút lên bắc, Thăng Long yên → Anh Tư: \"về nhà đi các bác, ở nhà có người chờ\".",
-                      "Đất bị chiếm, nhà Lý đòi lại bằng đi sứ; năm 1084 biên giới được định rõ → Anh Tư khoe đôi tay chai: \"gần nghìn năm trước, có anh lính cắm tre phồng tay\", khép loạt."],
+                      K("HK", "tu", "Sông Như Nguyệt / giờ hiền khô. / Ai qua sông Cầu thì nhớ: / gần nghìn năm trước, / có anh lính / cắm tre phồng tay.",
+                        "Medium, 50mm, golden sunset, one continuous shot: Anh Tư sits alone on the rampart and holds up his old blistered palms to the camera with a warm, proud smile; as he finishes, the camera rises slowly over his shoulder to reveal the calm golden river, a fishing boat drifting, rice fields on both banks, the old rampart grown over with grass; only Anh Tư speaks.",
+                        "evening birds, the calm river, the full theme on bamboo flute and strings",
+                        "the calm golden river and the grassy old rampart, Anh Tư small on it",
+                        "Function: Ending of the series. Emotion: warm pride.", dem=False, label="Sông Cầu · hôm nay")],
+                mach=["**Làm lại 06/12 (tập cuối):** cảnh lớn, rõ hai phe, luật cảnh trận an toàn; kho câu hài #14.",
+                      "Từ trên cao: sông Như Nguyệt giữa hai đạo quân im lặng, một con thuyền nhỏ chở sứ giả nhà Lý vượt sông; bên kia quan Tống xuống bến đón (dựng đàng hoàng) → cai đội cốc tai Anh Tư: \"đang thắng sao lại hòa? Giặc cùng đường thì nó liều, mở cho nó một đường về\" → lão thần triều Tống: \"người biết thắng như thế mới đáng sợ\".",
+                      "Quân Tống nhổ trại rút lên bắc thành những dòng người nhỏ trong bụi vàng, máy bắn đá bỏ lại; quân Lý đứng lặng nhìn, không reo hò → Anh Tư vẫy tay \"về nhà đi các bác, ở nhà có người chờ\", cả phòng tuyến ngồi xuống nghỉ → kho câu hài #14: \"ba năm đi lính, lúc hăng hái nhất là hôm nay… gói đồ nhanh nhất đội\".",
+                      "Đoàn sứ nhà Lý qua núi, năm 1084 biên giới được định rõ → hoàng hôn trên sông Cầu hôm nay, Anh Tư khoe đôi tay chai: \"gần nghìn năm trước, có anh lính cắm tre phồng tay\", máy bay lên lộ dòng sông yên bình, lũy cũ cỏ mọc."],
                 lich_su_them=["**Sử chép (A/B):** năm 1084, sứ nhà Lý (Lê Văn Thịnh) bàn định biên giới với nhà Tống, Tống trả thêm một số động, huyện vùng biên (video không nêu tên người)."],
                 mo_ta="Mùa xuân 1077, đang thắng thế, Lý Thường Kiệt lại chủ động sai người sang xin giảng hòa 🤝 Mở cho giặc một đường về, quân Tống rút, Thăng Long yên. Đất bị chiếm thì nhà Lý kiên trì đòi lại bằng đi sứ: khoảng năm 1079 (theo sử Việt) Tống trả Quảng Nguyên, năm 1084 biên giới hai nước được định rõ. Tập cuối loạt Như Nguyệt 1077."),
 }
@@ -1341,6 +1409,9 @@ for _c in EPS["c7"]["clips"]:
     _c["ro_phe"] = True
 EPS["c7"]["mach"] = EPS["c7"]["mach"] + ["**Làm lại 05/12 cho rõ hai phe:** mọi clip thêm luật màu áo và phía bờ (Tống áo bông nâu đỏ, nón, bờ bắc hoặc trên bè, ánh lửa cam; Lý áo chàm nâu, búi tó, khiên mây, lũy bờ nam, ánh đuốc nhạt); đuốc quân Lý ánh nhạt, lửa quân Tống màu cam; chữ chú thích phe trên màn hình (ô đỏ Tống, ô chàm Lý)."]
 
+for _c in EPS["c10"]["clips"]:
+    if _c["sc"] not in ("TT", "TX", "TD", "HK"):
+        _c["ro_phe"] = True
 for _c in EPS["c9"]["clips"]:
     if _c["sc"] not in ("TT", "TX", "TD"):
         _c["ro_phe"] = True
@@ -1375,10 +1446,12 @@ PHE = {
            6: [(0.6, 4.2, "Anh Tư trong trại Tống", "tong")],
            7: [(0.6, 4.2, "Triều Tống", "tong")],
            8: [(0.6, 4.2, "Anh Tư lỡ thuyền · bờ bắc", "ly")]},
-    "c10": {1: [(0.6, 4.6, "Sứ giả nhà Lý", "ly"), (7.2, 9.8, "Trại quân Tống · bờ bắc", "tong")],
-            4: [(0.6, 4.2, "Triều Tống", "tong")],
-            5: [(0.6, 4.6, "Quân Tống rút về phía bắc", "tong")],
-            7: [(0.6, 4.6, "Sứ giả nhà Lý đi đòi đất", "ly")]},
+    "c10": {1: [(2.6, 6.6, "Thuyền sứ giả nhà Lý", "ly"), (7.2, 9.8, "Bờ bắc: quân Tống", "tong")],
+            2: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly")],
+            3: [(0.6, 4.2, "Triều Tống", "tong")],
+            4: [(0.6, 5.0, "Quân Tống rút về phía bắc", "tong"), (7.2, 9.8, "Quân Lý đứng nhìn", "ly")],
+            6: [(0.6, 4.2, "Trại quân Lý", "ly")],
+            7: [(0.6, 4.6, "Sứ thần nhà Lý", "ly")]},
 }
 
 

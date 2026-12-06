@@ -1518,6 +1518,49 @@ EPS["n9"]["dang"].update(mo_ta="Sáng nào Anh Tư cũng đếm khói bếp bên
                          hook_alt=["Đói thì ai / cũng như ai"])
 EPS["n9"]["dang"]["fb"] = EPS["n9"]["dang"]["mo_ta"]
 
+# 06/12: tập nhỏ 10 làm mới theo kiểu đi và nói liên tục: Anh Tư đi dọc lũy lúc hoàng hôn kể về Thái úy, leo chòi canh run chân.
+SC["LH"] = S("Lũy bờ nam lúc hoàng hôn, chòi canh tre",
+             "SCENE LH (keep IDENTICAL in every clip of this scene): warm golden sunset on top of the long earth rampart on "
+             "the south bank of the Như Nguyệt river in early 1077; rows of sharpened bamboo fences; a tall bamboo watchtower "
+             "with a ladder a little further along the rampart; across the wide river the Song camp far and soft in the "
+             "haze; a few Lý soldiers resting far away; Anh Tư walks along the rampart with his spear on his shoulder.",
+             "Cinematic golden sunset along the top of a long earth rampart on a river bank with rows of sharpened bamboo "
+             "fences, a tall bamboo watchtower with a ladder further along, a far army camp soft in the haze across the wide "
+             "river, {FACE}, walking along the rampart with a spear on his shoulder",
+             "evening birds, the river, wind in the bamboo, a far drum")
+WALK10 = ("walk-and-talk: the camera tracks backward in front of Anh Tư at walking pace, 35mm, smooth handheld, warm golden "
+          "sunset light, while he walks along the top of the rampart with his spear on his shoulder, the far camp soft in "
+          "the haze across the river behind him, talking to the camera like telling a friend; ")
+N10 = [
+    ("Các bác biết không, / hồi trận Như Nguyệt, / Thái úy Lý Thường Kiệt / đã gần sáu mươi tuổi.", 0.4,
+     WALK10 + "he leans toward the camera as if sharing a secret and holds up five fingers and then nearly a sixth, "
+     "eyes wide with admiration; only Anh Tư speaks",
+     "Anh Tư holding up his fingers, eyes wide"),
+    ("Hơn tám mươi tuổi, / ông vẫn còn / cầm quân / đánh Chiêm Thành. / Làm tướng / qua ba đời vua.", 0.4,
+     WALK10 + "he counts the three reigns on three fingers, shakes his head in wonder and straightens his own back "
+     "proudly as he walks; only Anh Tư speaks",
+     "Anh Tư walking with his back straight, three fingers raised"),
+    ("Gần sáu mươi tuổi / còn vượt sông đánh đêm. / Em hai mươi mấy / leo cái thang / mà chân run / như cầy sấy.", 0.4,
+     WALK10 + "he reaches the bamboo watchtower, puts his foot on the ladder, climbs two rungs, then his knees start "
+     "to shake; he clings to the ladder and gives the camera an embarrassed grin; only Anh Tư speaks",
+     "Anh Tư clinging to the ladder with shaking knees"),
+    ("Tối nay / là tập cuối rồi. / Các bác muốn / Anh Tư đi tiếp / trận nào nữa, / bình luận nhé!", 0.4,
+     "medium shot, 50mm, warm golden sunset, one continuous shot: Anh Tư climbs carefully back down the ladder, stands "
+     "on the rampart with the sunset behind him, looks at the camera with a warm faint smile, points at the camera, "
+     "then raises his hand in a small wave; only Anh Tư speaks",
+     "Anh Tư waving at the camera with the sunset behind"),
+]
+for _i, (_t, _a, _cam, _end) in enumerate(N10):
+    EPS["n10"]["clips"][_i].update(scene="LH", who="tu", line=(_a, 9.2, _t), cam=_cam, end=_end, chuyen=None)
+EPS["n10"]["clips"][-1]["chuyen"] = "fadeblack:0.4"
+EPS["n10"]["clips"][0]["label"] = "Lũy Như Nguyệt · đầu năm 1077"
+EPS["n10"]["scenes"] = scenes_for(EPS["n10"]["clips"])
+EPS["n10"]["lien_tuc"] = True
+EPS["n10"]["lich_su"] = EPS["n10"]["lich_su"] + ["**✱ Sử chép (A/B, đối chiếu trước khi đăng):** năm 1104, khi đã ngoài tám mươi, Lý Thường Kiệt còn cầm quân đánh Chiêm Thành, vua Chiêm phải trả lại đất ba châu (*Toàn thư*)."]
+EPS["n10"]["mach"] = ["Tập nhỏ 12h ngày 10, trước tập cuối \"Giảng hòa\".",
+                      "**Mạch (cả 4 clip Anh Tư đi dọc lũy lúc hoàng hôn vừa nói, nối liền):** \"hồi trận Như Nguyệt, Thái úy đã gần sáu mươi tuổi\" → \"hơn tám mươi tuổi ông vẫn cầm quân đánh Chiêm Thành, làm tướng qua ba đời vua\" → leo chòi canh: \"gần sáu mươi còn vượt sông đánh đêm, em hai mươi mấy leo cái thang mà chân run như cầy sấy\" → \"tối nay là tập cuối, các bác muốn Anh Tư đi tiếp trận nào, bình luận nhé\".",
+                      "Chữ chú thích phe: lũy bờ nam (ô chàm, Lý)."]
+
 # 05/12: chữ chú thích phe trên màn hình từ tập 8 (xem PHE trong _tap_chinh.py)
 for _k, _m in {"n8": {1: [(1.6, 5.2, "Quân Lý · lũy bờ nam", "ly"), (5.6, 9.0, "Bên kia sông: trại Tống", "tong")],
                       2: [(0.6, 4.2, "Trại quân Tống · bờ bắc", "tong")]},
