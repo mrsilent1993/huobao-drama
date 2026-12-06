@@ -1471,11 +1471,58 @@ EPS["n8"]["dang"].update(mo_ta="Sau trận vượt sông không thành, bên kia
                          hook_alt=["Bên kia bàn đánh bị chém / bên này bàn nghỉ / được thưởng tre"])
 EPS["n8"]["dang"]["fb"] = EPS["n8"]["dang"]["mo_ta"]
 
+# 06/12: tập nhỏ 9 làm mới theo kiểu đi và nói liên tục: Anh Tư ăn nắm cơm dọc lũy lúc rạng sáng, đếm khói bếp bên kia;
+# kho câu hài #13 (lớn lên nhờ những lần hết cơm); kết nhân hậu, không giễu quân Tống đói.
+SC["LS"] = S("Lũy bờ nam rạng sáng, nhìn khói bếp bên kia",
+             "SCENE LS (keep IDENTICAL in every clip of this scene): grey-gold dawn on top of the long earth rampart on the "
+             "south bank of the Như Nguyệt river in early 1077; rows of sharpened bamboo fences on the river side; across "
+             "the 100 m wide misty river the Song camp on the north bank, far and soft: grey tents and only a few thin "
+             "columns of cooking smoke rising into the pale sky; a few Lý soldiers far along the rampart; Anh Tư walks "
+             "along the rampart holding a rice ball wrapped in a banana leaf.",
+             "Cinematic grey-gold dawn shot along the top of a long earth rampart on a river bank with rows of sharpened "
+             "bamboo fences, across a wide misty river a far army camp of grey tents with only a few thin columns of "
+             "cooking smoke, a few soldiers far along the rampart, {FACE}, walking along the rampart holding a rice ball "
+             "wrapped in a banana leaf",
+             "dawn birds, the river, wind in the bamboo, a far cough across the water")
+WALK9 = ("walk-and-talk: the camera tracks backward in front of Anh Tư at walking pace, 35mm, smooth handheld, grey-gold "
+         "dawn light, while he walks along the top of the rampart with a rice ball in a banana leaf in his hand, the few "
+         "thin smoke columns of the far camp behind him across the river, talking to the camera like telling a friend; ")
+N9 = [
+    ("Sáng sáng em / đếm khói bên kia. / Hôm qua hai mươi. / Nay còn mười hai. / Em đếm giỏi lên… / mà chẳng vui gì.", 0.4,
+     WALK9 + "he points across the river with the rice ball, counting the thin smoke columns on his fingers, then lowers "
+     "his hand, not smiling; only Anh Tư speaks",
+     "Anh Tư lowering his counting hand"),
+    ("Nghe nói bên ấy / thiếu lương, / lại gặp nắng ẩm, / nước độc. / Lính phương bắc / ốm la liệt.", 0.4,
+     WALK9 + "he lowers his voice, wipes sweat from his forehead and squints at the damp heat rising off the river, "
+     "then glances across at the quiet camp with a serious face; only Anh Tư speaks",
+     "Anh Tư glancing across at the quiet camp, serious"),
+    ("Người ta / lớn lên nhờ trận mạc. / Em lớn lên / nhờ những lần hết cơm. / Ung Châu / là lần thứ ba.", 0.4,
+     WALK9 + "he holds up three fingers with a crooked proud grin, bites a big piece of his rice ball and chews happily; "
+     "only Anh Tư speaks",
+     "Anh Tư chewing his rice ball with a crooked grin"),
+    ("Đói thì ai / cũng như ai. / Em ăn nắm cơm này / mà nhìn sang bên ấy… / tự nhiên / nuốt không trôi.", 0.4,
+     WALK9 + "he stops, looks across the river at the thin smoke for a long moment, then slowly wraps the rest of his "
+     "rice ball back in the banana leaf and looks at the camera without smiling; only Anh Tư speaks",
+     "Anh Tư wrapping the rest of his rice ball, quiet"),
+]
+for _i, (_t, _a, _cam, _end) in enumerate(N9):
+    EPS["n9"]["clips"][_i].update(scene="LS", who="tu", line=(_a, 9.2, _t), cam=_cam, end=_end, chuyen=None)
+EPS["n9"]["clips"][-1]["chuyen"] = "fadeblack:0.4"
+EPS["n9"]["clips"][0]["label"] = "Lũy Như Nguyệt · đầu năm 1077"
+EPS["n9"]["scenes"] = scenes_for(EPS["n9"]["clips"])
+EPS["n9"]["lien_tuc"] = True
+EPS["n9"]["mach"] = ["Tập nhỏ 12h ngày 9, trước tập chính \"Đêm vượt sông tập kích\".",
+                     "**Mạch (cả 4 clip Anh Tư vừa ăn nắm cơm dọc lũy lúc rạng sáng vừa nói):** đếm khói bếp bên kia, \"hôm qua hai mươi, nay còn mười hai… em đếm giỏi lên mà chẳng vui gì\" → \"nghe nói bên ấy thiếu lương, gặp nắng ẩm, nước độc, lính ốm la liệt\" (sử Tống chép) → kho câu hài #13: \"người ta lớn lên nhờ trận mạc, em lớn lên nhờ những lần hết cơm; Ung Châu là lần thứ ba\" → kết nhân hậu: \"đói thì ai cũng như ai… tự nhiên nuốt không trôi\", gói lại nắm cơm.",
+                     "Chữ chú thích phe: lũy bờ nam (ô chàm, Lý), khói bếp và trại bên kia sông (ô đỏ, Tống). Không giễu quân Tống đói, ốm."]
+EPS["n9"]["dang"].update(mo_ta="Sáng nào Anh Tư cũng đếm khói bếp bên trại Tống: hôm qua hai mươi, nay còn mười hai 🔥 Bên ấy thiếu lương, không quen nắng ẩm phương nam, lính ốm la liệt. Anh Tư lớn lên nhờ những lần hết cơm… nên nhìn sang bên ấy, tự nhiên nuốt không trôi.",
+                         hook_alt=["Đói thì ai / cũng như ai"])
+EPS["n9"]["dang"]["fb"] = EPS["n9"]["dang"]["mo_ta"]
+
 # 05/12: chữ chú thích phe trên màn hình từ tập 8 (xem PHE trong _tap_chinh.py)
 for _k, _m in {"n8": {1: [(1.6, 5.2, "Quân Lý · lũy bờ nam", "ly"), (5.6, 9.0, "Bên kia sông: trại Tống", "tong")],
                       2: [(0.6, 4.2, "Trại quân Tống · bờ bắc", "tong")]},
                "n9": {1: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly"), (4.6, 8.4, "Khói bếp: trại Tống", "tong")],
-                      2: [(0.8, 4.4, "Trại quân Tống · bờ bắc", "tong")]},
+                      2: [(0.6, 4.2, "Bên kia sông: trại Tống", "tong")]},
                "n10": {1: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly")]}}.items():
     for _i, _v in _m.items():
         EPS[_k]["clips"][_i - 1]["phe"] = _v

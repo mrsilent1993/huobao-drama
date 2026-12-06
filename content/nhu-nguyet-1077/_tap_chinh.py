@@ -75,6 +75,32 @@ NB_LOCK = NG.SC["NB"]["lock"].replace("across the 100 m river the Song camp", "t
 NB_IMG = NG.SC["NB"]["img"].replace("an army camp across the river", "a wide river in front")
 SC = dict(NG.SC)
 SC.update({
+    "VX": NG.S("Vượt sông ban đêm, nhìn từ trên cao",
+               "SCENE VX (keep IDENTICAL in every clip of this scene): night high above the wide misty Như Nguyệt river under "
+               "the moon, early 1077; hundreds of small dark Lý boats glide side by side toward the north bank, oars wrapped "
+               "in cloth; at the bow of the leading boat a broad-shouldered general stands still, seen only from behind and "
+               "far away; ahead on the north bank the sleeping Song camp lies dark with a few dying fires.",
+               "Epic cinematic aerial night shot under the moon of hundreds of small dark boats gliding side by side across a "
+               "wide misty river, a broad-shouldered figure standing at the bow of the leading boat seen from behind and far, "
+               "a dark sleeping army camp with a few dying fires on the far bank",
+               "oars dipping softly, water, a frog going silent"),
+    "TC": NG.S("Trại Tống đêm bị tập kích, nhìn từ trên cao",
+               "SCENE TC (keep IDENTICAL in every clip of this scene): night over the Song camp on the north bank during the "
+               "Lý raid, early 1077; rows of grey tents, far away a tall burning hay store with sparks rising; loose horses "
+               "galloping between the tents; small soft figures of Song soldiers in red-brown padded coats running out half "
+               "dressed; no fighting visible, nobody lying on the ground.",
+               "Epic cinematic night shot from above over a large camp of grey tents, a tall burning hay store far away with "
+               "sparks rising into the sky, loose horses galloping between the tents, small soft figures in red-brown padded "
+               "coats running out half dressed, nobody on the ground",
+               "fire roaring far away, hooves, shouts in confusion, drums from the dark"),
+    "VV": NG.S("Bờ bắc lúc rạng sáng, Anh Tư lỡ thuyền",
+               "SCENE VV (keep IDENTICAL in every clip of this scene): grey-gold dawn on the muddy north shore of the wide "
+               "misty Như Nguyệt river, early 1077; the last Lý boats already rowing away toward the south bank; thin smoke "
+               "over the far Song camp behind; Anh Tư stands alone on the shore with his spear and rattan shield.",
+               "Cinematic grey-gold dawn shot on a muddy river shore, a wide misty river with the last small boats rowing away "
+               "toward the far bank, thin smoke rising behind, {FACE}, standing alone on the shore with a spear and a rattan "
+               "shield",
+               "dawn birds, water lapping, oars fading away"),
     "HN": NG.S("Hai bờ Như Nguyệt ban đêm, nhìn từ trên cao",
                "SCENE HN (keep IDENTICAL in every clip of this scene): night high above the Như Nguyệt river in early 1077 "
                "under a pale moon; the wide black river winds through the plain; on the north bank a vast sea of orange "
@@ -1162,10 +1188,42 @@ NOI_DUNG = {
                      "Mở: từ trên cao, bờ bắc biển lửa trại Tống, bờ nam một dải đuốc mảnh dọc lũy → Anh Tư trên lũy, lính mỏi rã, \"trong đền bên sông có tiếng đọc thơ\", máy rút lên lộ cả phòng tuyến → theo truyền tụng (mức C): đền cổ dưới cây đa, hàng trăm lính quỳ trong khói hương.",
                      "Hai câu đầu bài thơ: lính dọc phòng tuyến lần lượt đứng dậy, đuốc giơ lên thành làn sóng ánh sáng, trống trận giơ dùi → hai câu sau: trống nổi, bên kia sông lính Tống quay đầu lắng nghe (dựng tôn trọng), cả bờ nam thành dòng sông đuốc → Anh Tư \"nổi da gà… nguyên một chuồng gà\".",
                      "Lão thần triều Tống trong chiều mưa: \"họ đứng ở bờ sông… và không lùi\", máy rút ra mái cung điện mênh mông → rạng sáng, Anh Tư cắm cọc giảng nghĩa bài thơ, máy cẩu bay lên lộ cả phòng tuyến hàng nghìn người cắm tre trong nắng vàng."]),
-    "c9": dict(chon=[("c9", 1, {}), ("c9", 4, {}), ("c9", 5, {}), ("c9", 6, {}), ("c9", 7, {}), ("c9", 8, {}), ("c9", 10, {})],
-               mach=["Quan đọc tấu: lương cạn, thuyền chưa tới, có dịch → cai đội: \"đêm nay Thái úy đích thân dẫn quân vượt sông\" → Anh Tư: \"cả thuyền im phăng phắc, trừ tim em\".",
-                     "Quân Lý vượt sông đánh trại Triệu Tiết (quay chậm), trại giặc rối loạn → Anh Tư túm ngựa sổng định dắt về cày, cai đội lườm: \"em buông… buông cả giấc mơ\".",
-                     "Quan chủ chiến ngồi sụp: \"đánh không qua được, rút về thì mất mặt, phải làm sao?\"."]),
+    # 06/12: tập 9 làm lại: luật cảnh trận an toàn, cảnh lớn, rõ hai phe; kho câu hài #12 (con gì đi về đêm) và #16 (quay đầu là bờ).
+    "c9": dict(hook="Con gì đi về đêm? / Không phải con ma… / quân ta",
+               chon=[K("NB", "tu", "Cai đội hỏi: / con gì đi về đêm? / Em bảo: con ma. / Cai đội bảo: / sai, quân ta. / Đêm nay… tập kích.",
+                       "Medium, 50mm, night, one continuous shot: on the dark rampart, behind Anh Tư out of focus the squad leader crouches and whispers orders to a few soldiers who tie cloth around their oars; Anh Tư leans toward the camera and whispers the story with wide eyes, then swallows hard on the last words; only Anh Tư speaks, the squad leader never speaks.",
+                       "crickets, the river, whispered orders far behind, cloth tearing, a low pulse",
+                       "Anh Tư swallowing hard, the soldiers tying cloth on the oars behind",
+                       "Function: Hook: the night raid announced through a joke. Emotion: nervous humor.", dem=True,
+                       label="Lũy Như Nguyệt · đêm"),
+                     ("c9", 1, dict(label=B)),
+                     K("VS", "tu", "Lệnh: / tuyệt đối im lặng. / Cả thuyền im phăng phắc… / trừ tim em. / Tim em đập / như đánh trống trận.",
+                       "Close, 85mm, night, one continuous slow pull-back: in the small boat Anh Tư presses both hands on his chest as if to muffle it and whispers to the camera; as the camera pulls back and rises it reveals dozens of dark boats behind his, gliding silently through the mist on the wide black river, cloth-wrapped oars dipping; only Anh Tư speaks.",
+                       "muffled oars, water, a heartbeat drum very low, held breath",
+                       "dozens of dark boats gliding in the mist behind Anh Tư's boat",
+                       "Function: The crossing, felt from inside one boat. Emotion: fear and awe.", dem=True),
+                     dict(K("VX", "narr", "Đêm ấy, / quân Lý / lặng lẽ vượt sông, / đánh úp vào trại Tống / khi quân Tống / còn chưa kịp dậy.",
+                       "Aerial, 24mm, night, one continuous very slow push forward under the moon: hundreds of dark boats glide side by side across the wide misty river toward the north bank, tiny and silent; at the bow of the leading boat a broad-shouldered general stands still, seen only from behind and far away; ahead, the sleeping Song camp lies dark with a few dying fires; nothing else moves.",
+                       "the narrator's voice, oars dipping softly, a frog going silent, a low choir holding one note",
+                       "the boats reaching the dark north bank below the sleeping camp",
+                       "Function: The epic crossing, before the raid. Emotion: awe and suspense. The general is seen ONLY from behind and far away."), an_toan=True),
+                     dict(K("TC", "narr", "Trại giặc rối loạn. / Lửa cháy kho cỏ, / ngựa sổng chuồng, / quân Tống chạy ra / mà không biết / giặc ở đâu.",
+                       "Wide, 24mm, night, one continuous slow crane rising over the Song camp: far away a hay store burns tall, sparks and embers rising into the sky; loose horses gallop across the frame between the grey tents; small soft figures of Song soldiers in red-brown padded coats run out of the tents half dressed and look around in confusion; no fighting is visible, nobody falls, no fire touches anyone.",
+                       "the narrator's voice, fire roaring far away, hooves, shouts in confusion, war drums from the dark",
+                       "the burning hay store far away and the confused camp below",
+                       "Function: The raid, shown as confusion and fire far away. Emotion: chaos. Song soldiers shown as confused, never mocked.", dem=True), an_toan=True),
+                     ("c9", 8, dict(an_toan=True)),
+                     ("c9", 10, {}),
+                     dict(K("VV", "tu", "Người ta bảo / quay đầu là bờ. / Em quay đầu… / thấy cả sông. / Thôi, / bơi như trâu vậy.",
+                       "Medium wide, 35mm, grey-gold dawn, one continuous shot: Anh Tư stands alone on the muddy north shore, the last Lý boats already rowing away across the misty river toward the south bank; he looks back at the thin smoke over the far camp, turns to the wide river, speaks to the camera with a long sigh, then rolls up his trousers and wades in; only Anh Tư speaks.",
+                       "dawn birds, water lapping, oars fading away, the bamboo flute motif",
+                       "Anh Tư wading into the wide river, the boats far ahead",
+                       "Function: Ending: left behind at dawn, callback to swimming like a buffalo. Emotion: tired comedy.",
+                       dem=False, label="Rạng sáng"), an_toan=True)],
+               mach=["**Làm lại 06/12:** luật cảnh trận an toàn (mỗi clip một cú máy, trận đánh chỉ thấy là lửa và ngựa ở xa, không ai ngã), cảnh lớn từ trên cao, rõ hai phe (chữ chú thích + màu áo), không sa bàn.",
+                     "Kho câu hài #12: \"cai đội hỏi con gì đi về đêm, em bảo con ma, cai bảo sai, quân ta: đêm nay tập kích\" → quan đọc tấu ở Biện Kinh: lương cạn, thuyền chưa tới, có dịch → trên thuyền: \"cả thuyền im phăng phắc, trừ tim em\", máy rút lộ hàng chục thuyền trong sương.",
+                     "Từ trên cao: hàng trăm thuyền lặng lẽ vượt sông dưới trăng, vị tướng đứng mũi thuyền (chỉ thấy từ sau, xa) → trại Tống rối loạn: kho cỏ cháy xa, ngựa sổng, lính Tống chạy ra ngơ ngác (không đánh nhau trong khung) → Anh Tư túm ngựa định dắt về cày, \"buông cả giấc mơ\" → quan chủ chiến: \"phải làm sao?\" → kho câu hài #16, rạng sáng Anh Tư lỡ thuyền: \"quay đầu là bờ… em quay đầu thấy cả sông. Thôi, bơi như trâu vậy\" (callback tập nhỏ 2)."],
+               mo_ta="Bờ bắc, trại Tống thiếu lương, thuyền không tới, bệnh dịch lan. Một đêm, quân Lý lặng lẽ vượt sông đánh úp trại giặc 🔥 Anh Tư thì tim đập như trống trận, suýt dắt ngựa sổng về cày… rồi rạng sáng lỡ thuyền, đành bơi như trâu về."),
     "c10": dict(chon=[("c10", 1, {}), ("c10", 2, {}), ("c10", 3, {}), ("c10", 4, {}), ("c10", 7, {}), ("c10", 8, {}),
                       K("SU", "narr", "Đất bị chiếm, / nhà Lý kiên trì / đòi lại bằng đi sứ. / Năm 1084, / biên giới hai nước / được định rõ.",
                         [(0, 7, "Aerial, 24mm, golden light, very slow: a small embassy of Lý envoys in dark robes rides up a mountain road through green limestone hills, mist in the valleys."),
@@ -1283,6 +1341,10 @@ for _c in EPS["c7"]["clips"]:
     _c["ro_phe"] = True
 EPS["c7"]["mach"] = EPS["c7"]["mach"] + ["**Làm lại 05/12 cho rõ hai phe:** mọi clip thêm luật màu áo và phía bờ (Tống áo bông nâu đỏ, nón, bờ bắc hoặc trên bè, ánh lửa cam; Lý áo chàm nâu, búi tó, khiên mây, lũy bờ nam, ánh đuốc nhạt); đuốc quân Lý ánh nhạt, lửa quân Tống màu cam; chữ chú thích phe trên màn hình (ô đỏ Tống, ô chàm Lý)."]
 
+for _c in EPS["c9"]["clips"]:
+    if _c["sc"] not in ("TT", "TX", "TD"):
+        _c["ro_phe"] = True
+
 # Kiểm tra chặt: mọi cảnh phải có trong thư viện
 for _k, _e in EPS.items():
     for _c in _e["clips"]:
@@ -1305,13 +1367,14 @@ PHE = {
            4: [(3.8, 6.8, "Phòng tuyến Lý đứng dậy", "ly")],
            5: [(0.6, 3.3, "Trống trận quân Lý", "ly"), (3.8, 6.8, "Bờ bắc: quân Tống", "tong")],
            7: [(0.6, 4.2, "Triều Tống", "tong")]},
-    "c9": {1: [(0.6, 4.2, "Triều Tống", "tong")],
-           2: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly")],
-           3: [(0.6, 4.2, "Thuyền quân Lý vượt sông", "ly")],
-           4: [(0.6, 4.6, "Quân Lý đổ bộ bờ bắc", "ly"), (7.2, 9.8, "Trại quân Tống", "tong")],
-           5: [(0.6, 4.2, "Trại Tống bị tập kích", "tong")],
+    "c9": {1: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly")],
+           2: [(0.6, 4.2, "Triều Tống", "tong")],
+           3: [(0.6, 4.2, "Thuyền quân Lý", "ly")],
+           4: [(0.6, 4.6, "Quân Lý vượt sông", "ly"), (5.0, 9.0, "Bờ bắc: trại Tống", "tong")],
+           5: [(0.6, 4.6, "Trại quân Tống bị đánh úp", "tong")],
            6: [(0.6, 4.2, "Anh Tư trong trại Tống", "tong")],
-           7: [(0.6, 4.2, "Triều Tống", "tong")]},
+           7: [(0.6, 4.2, "Triều Tống", "tong")],
+           8: [(0.6, 4.2, "Anh Tư lỡ thuyền · bờ bắc", "ly")]},
     "c10": {1: [(0.6, 4.6, "Sứ giả nhà Lý", "ly"), (7.2, 9.8, "Trại quân Tống · bờ bắc", "tong")],
             4: [(0.6, 4.2, "Triều Tống", "tong")],
             5: [(0.6, 4.6, "Quân Tống rút về phía bắc", "tong")],

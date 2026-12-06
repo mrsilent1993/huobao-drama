@@ -1,31 +1,34 @@
 # Dựng: python3 ../tools/tiktok.py nn1077-c9-tap-kich-dem.plan.txt nn1077-c9-tap-kich-dem.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: Đánh không qua được / rút thì mất mặt… / họ phải làm sao?
+hook: Con gì đi về đêm? / Không phải con ma… / quân ta
 end: Follow để xem / tập cuối: Giảng hòa →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3
 
-clip: nn1077-c9-tap-kich-dem-1.mp4 | Biện Kinh · đầu năm 1077 · dựng lại
-clip: nn1077-c9-tap-kich-dem-2.mp4 |  | chuyen=cat
-clip: nn1077-c9-tap-kich-dem-3.mp4 | 
+clip: nn1077-c9-tap-kich-dem-1.mp4 | Lũy Như Nguyệt · đêm
+clip: nn1077-c9-tap-kich-dem-2.mp4 | Biện Kinh · dựng lại | chuyen=cat
+clip: nn1077-c9-tap-kich-dem-3.mp4 |  | chuyen=cat
 clip: nn1077-c9-tap-kich-dem-4.mp4 | 
-clip: nn1077-c9-tap-kich-dem-5.mp4 |  | chuyen=cat
-clip: nn1077-c9-tap-kich-dem-6.mp4 | 
-clip: nn1077-c9-tap-kich-dem-7.mp4 | Biện Kinh · dựng lại | chuyen=fadeblack:0.5
+clip: nn1077-c9-tap-kich-dem-5.mp4 | 
+clip: nn1077-c9-tap-kich-dem-6.mp4 |  | chuyen=cat
+clip: nn1077-c9-tap-kich-dem-7.mp4 | Biện Kinh · dựng lại
+clip: nn1077-c9-tap-kich-dem-8.mp4 | Rạng sáng | chuyen=fadeblack:0.5
 
-sub: 1 | 0.4-7.6 | Quan đọc tấu: / Bẩm, lương ở bờ bắc / chỉ còn ít ngày. / Thuyền vẫn chưa tới. / Trong trại / đã có dịch.
-sub: 2 | 0.4-7.6 | Đêm nay / Thái úy đích thân / dẫn quân vượt sông / đánh vào trại giặc. / Đội mình đi theo.
+sub: 1 | 0.4-9.2 | Cai đội hỏi: / con gì đi về đêm? / Em bảo: con ma. / Cai đội bảo: / sai, quân ta. / Đêm nay… tập kích.
+sub: 2 | 0.4-7.6 | Quan đọc tấu: / Bẩm, lương ở bờ bắc / chỉ còn ít ngày. / Thuyền vẫn chưa tới. / Trong trại / đã có dịch.
 sub: 3 | 0.4-8.4 | Lệnh: / tuyệt đối im lặng. / Cả thuyền im phăng phắc… / trừ tim em. / Tim em đập / như đánh trống trận.
-sub: 4 | 0.8-8.8 | Quân Lý / vượt sông trong đêm, / đánh thẳng vào trại / của Triệu Tiết / khi quân Tống / còn chưa kịp dậy.
+sub: 4 | 0.8-8.8 | Đêm ấy, / quân Lý / lặng lẽ vượt sông, / đánh úp vào trại Tống / khi quân Tống / còn chưa kịp dậy.
 sub: 5 | 0.8-9.2 | Trại giặc rối loạn. / Lửa cháy kho cỏ, / ngựa sổng chuồng, / quân Tống chạy ra / mà không biết / giặc ở đâu.
 sub: 6 | 0.4-9.2 | Ngựa sổng qua mặt em. / Em túm một con, / định dắt về cày. / Cai đội lườm. / Em buông… / buông cả giấc mơ.
 sub: 7 | 0.4-8.0 | Quan chủ chiến: / Đánh thì không qua được. / Rút về… / thì mất mặt triều đình. / Các ngài bảo ta / phải làm sao?
+sub: 8 | 0.4-7.6 | Người ta bảo / quay đầu là bờ. / Em quay đầu… / thấy cả sông. / Thôi, / bơi như trâu vậy.
 
-chu: 1 | 0.6-4.2 | Triều Tống | tong
-chu: 2 | 0.6-4.2 | Quân Lý · lũy bờ nam | ly
-chu: 3 | 0.6-4.2 | Thuyền quân Lý vượt sông | ly
-chu: 4 | 0.6-4.6 | Quân Lý đổ bộ bờ bắc | ly
-chu: 4 | 7.2-9.8 | Trại quân Tống | tong
-chu: 5 | 0.6-4.2 | Trại Tống bị tập kích | tong
+chu: 1 | 0.6-4.2 | Quân Lý · lũy bờ nam | ly
+chu: 2 | 0.6-4.2 | Triều Tống | tong
+chu: 3 | 0.6-4.2 | Thuyền quân Lý | ly
+chu: 4 | 0.6-4.6 | Quân Lý vượt sông | ly
+chu: 4 | 5.0-9.0 | Bờ bắc: trại Tống | tong
+chu: 5 | 0.6-4.6 | Trại quân Tống bị đánh úp | tong
 chu: 6 | 0.6-4.2 | Anh Tư trong trại Tống | tong
 chu: 7 | 0.6-4.2 | Triều Tống | tong
+chu: 8 | 0.6-4.2 | Anh Tư lỡ thuyền · bờ bắc | ly

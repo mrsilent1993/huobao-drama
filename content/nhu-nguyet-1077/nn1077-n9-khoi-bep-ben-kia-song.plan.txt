@@ -5,16 +5,16 @@ nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3
 
-clip: nn1077-n9-khoi-bep-ben-kia-song-1.mp4 | Như Nguyệt · đầu năm 1077
-clip: nn1077-n9-khoi-bep-ben-kia-song-2.mp4 | 
-clip: nn1077-n9-khoi-bep-ben-kia-song-3.mp4 | 
+clip: nn1077-n9-khoi-bep-ben-kia-song-1.mp4 | Lũy Như Nguyệt · đầu năm 1077
+clip: nn1077-n9-khoi-bep-ben-kia-song-2.mp4 |  | chuyen=cat
+clip: nn1077-n9-khoi-bep-ben-kia-song-3.mp4 |  | chuyen=cat
 clip: nn1077-n9-khoi-bep-ben-kia-song-4.mp4 |  | chuyen=fadeblack:0.4
 
 sub: 1 | 0.4-9.2 | Sáng sáng em / đếm khói bên kia. / Hôm qua hai mươi. / Nay còn mười hai. / Em đếm giỏi lên… / mà chẳng vui gì.
-sub: 2 | 0.8-9.2 | Trại Tống / thiếu lương, / lại gặp khí hậu / nóng ẩm phương nam. / Dịch bệnh / lan trong trại.
-sub: 3 | 0.8-8.0 | Lính phương bắc / chưa quen / nắng ẩm, nước độc. / Lính ốm / nằm kín các lều.
-sub: 4 | 0.4-9.2 | Khói bếp ít đi / là bên kia đói. / Em cũng từng đói / ở Ung Châu… / nên em không vui / như em tưởng.
+sub: 2 | 0.4-9.2 | Nghe nói bên ấy / thiếu lương, / lại gặp nắng ẩm, / nước độc. / Lính phương bắc / ốm la liệt.
+sub: 3 | 0.4-9.2 | Người ta / lớn lên nhờ trận mạc. / Em lớn lên / nhờ những lần hết cơm. / Ung Châu / là lần thứ ba.
+sub: 4 | 0.4-9.2 | Đói thì ai / cũng như ai. / Em ăn nắm cơm này / mà nhìn sang bên ấy… / tự nhiên / nuốt không trôi.
 
 chu: 1 | 0.6-4.2 | Quân Lý · lũy bờ nam | ly
 chu: 1 | 4.6-8.4 | Khói bếp: trại Tống | tong
-chu: 2 | 0.8-4.4 | Trại quân Tống · bờ bắc | tong
+chu: 2 | 0.6-4.2 | Bên kia sông: trại Tống | tong

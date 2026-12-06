@@ -29,7 +29,7 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
 | 6 | n6 · Nuôi voi chiến | c6 · Chi Lăng, đường đến sông (8 clip, 1:18) |
 | 7 | n7 · Nhặt đá giặc ném | c7 · Đêm quân Tống vượt sông (8 clip, 1:18) |
 | 8 | n8 · Ai bàn đánh sẽ chém! | c8 · Nam quốc sơn hà (8 clip, 1:18) |
-| 9 | n9 · Khói bếp bên kia sông | c9 · Đêm vượt sông tập kích (7 clip, 1:09) |
+| 9 | n9 · Khói bếp bên kia sông | c9 · Đêm vượt sông tập kích (8 clip, 1:19) |
 | 10 | n10 · Thái úy gần sáu mươi tuổi | c10 · Giảng hòa (8 clip, 1:18, khép loạt) |
 
 | Tập chính | Mạch |
@@ -44,7 +44,8 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
 | n7 · Nhặt đá giặc ném | (đi và nói liên tục) Cai đội dúi sọt → "đá to bằng cái cối, định về xây chuồng lợn" → hài #1 "đáng sợ là nhặt hết trước bữa cơm" → hài #4 "vở chèo, vai người gánh đạo cụ", đổ cả sọt lấp chỗ lũy hở |
 | c8 · Nam quốc sơn hà | (làm lại 06/12, hoành tráng) Từ trên cao: biển lửa trại Tống bờ bắc, dải đuốc mảnh dọc lũy bờ nam → Anh Tư trên lũy "trong đền bên sông có tiếng đọc thơ", máy rút lộ cả phòng tuyến → đền cổ dưới cây đa, hàng trăm lính quỳ (theo truyền tụng) → bốn câu thơ: cả phòng tuyến đứng dậy, sóng đuốc, trống trận; bên kia lính Tống quay đầu lắng nghe → "nổi da gà… nguyên một chuồng gà" → lão thần Tống trong mưa "họ không lùi" → rạng sáng, Anh Tư cắm cọc giảng nghĩa, máy cẩu lộ hàng nghìn người cắm tre. Có chữ chú thích phe |
 | n8 · Ai bàn đánh sẽ chém! | (đi và nói liên tục) Anh Tư gánh tre dọc lũy: bên kia im như tờ → nghe đồn Quách Quỳ ra lệnh "ai bàn đánh sẽ chém" → hài #8 "mỗi sáng hai lựa chọn… cai đội chọn hộ" → "em vừa bàn nghỉ… được thưởng thêm hai bó tre". Có chữ chú thích phe |
-| c9 · Đêm vượt sông tập kích | Lương cạn, có dịch → Thái úy dẫn quân vượt sông → đánh trại Triệu Tiết → ngựa sổng → "rút về thì mất mặt, phải làm sao?" |
+| c9 · Đêm vượt sông tập kích | (làm lại 06/12, cảnh trận an toàn, rõ hai phe) Hài #12 "con gì đi về đêm… quân ta: đêm nay tập kích" → quan đọc tấu: lương cạn, có dịch → trên thuyền "im phăng phắc trừ tim em", máy rút lộ hàng chục thuyền → từ trên cao hàng trăm thuyền vượt sông dưới trăng, tướng đứng mũi thuyền (chỉ thấy sau lưng) → trại Tống rối loạn: kho cỏ cháy xa, ngựa sổng, không ai ngã → Anh Tư suýt dắt ngựa về cày → quan chủ chiến "phải làm sao?" → hài #16 rạng sáng lỡ thuyền "quay đầu thấy cả sông… bơi như trâu". Có chữ chú thích phe |
+| n9 · Khói bếp bên kia sông | (đi và nói liên tục) Anh Tư ăn nắm cơm dọc lũy rạng sáng: đếm khói bếp "hai mươi còn mười hai… chẳng vui gì" → bên ấy thiếu lương, nắng ẩm, lính ốm → hài #13 "lớn lên nhờ những lần hết cơm, Ung Châu là lần thứ ba" → "đói thì ai cũng như ai… nuốt không trôi". Có chữ chú thích phe |
 | c10 · Giảng hòa | "Đang thắng mà xin hòa?" → "mở cho nó một con đường" → lão thần "người biết thắng như thế mới đáng sợ" → quân Tống rút → đi sứ đòi đất, 1084 định biên giới → cọc tre cũ |
 
 ## Nguồn và mức độ
