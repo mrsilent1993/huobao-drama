@@ -75,6 +75,42 @@ NB_LOCK = NG.SC["NB"]["lock"].replace("across the 100 m river the Song camp", "t
 NB_IMG = NG.SC["NB"]["img"].replace("an army camp across the river", "a wide river in front")
 SC = dict(NG.SC)
 SC.update({
+    "HN": NG.S("Hai bờ Như Nguyệt ban đêm, nhìn từ trên cao",
+               "SCENE HN (keep IDENTICAL in every clip of this scene): night high above the Như Nguyệt river in early 1077 "
+               "under a pale moon; the wide black river winds through the plain; on the north bank a vast sea of orange "
+               "campfires of the Song camp spreads to the horizon; on the south bank one long thin line of pale torches "
+               "follows the earth rampart as far as the eye can see; thin mist on the water; no people visible up close.",
+               "Epic cinematic aerial night shot under a pale moon of a wide black river winding through a plain, on the "
+               "north bank a vast sea of orange campfires spreading to the horizon, on the south bank one long thin line of "
+               "pale torches following an earth rampart into the distance, thin mist on the water",
+               "wind high above, the river, a single deep drum far away"),
+    "DL": NG.S("Đền cổ bên sông, hàng trăm lính quỳ nghe thơ",
+               "SCENE DL (keep IDENTICAL in every clip of this scene): night at an ancient temple with curved grey-tiled "
+               "roofs on a rise by the Như Nguyệt river behind the rampart, a giant banyan tree over it, every door glowing "
+               "with warm candlelight, incense smoke rising into the moonlight, an altar inside with no statue visible; on "
+               "the slope below, hundreds of Lý soldiers kneel in long rows, small and soft in the haze; beyond, the "
+               "rampart lined with torches along the river.",
+               "Epic cinematic night shot of an ancient temple with curved grey-tiled roofs on a rise by a river under a "
+               "giant banyan tree, every door glowing with candlelight, incense smoke rising into the moonlight, hundreds "
+               "of soldiers kneeling in long rows on the slope below, small and soft in the haze, a rampart lined with "
+               "torches beyond",
+               "crickets, a temple bell, banyan leaves rustling, the river"),
+    "DA": NG.S("Đền cổ bên sông, Anh Tư quỳ hàng đầu",
+               "SCENE DA (keep IDENTICAL in every clip of this scene): night outside an ancient temple with curved grey-tiled "
+               "roofs by the river, glowing doors and incense smoke; Anh Tư kneels at the front of long rows of Lý soldiers; "
+               "behind him, out of focus, soldiers standing with raised torches.",
+               "Cinematic night shot outside an ancient temple with glowing doors and incense smoke, long rows of soldiers "
+               "behind, some standing with raised torches, out of focus, {FACE}, kneeling at the front of the rows",
+               "crickets, a temple bell, torches crackling"),
+    "BR": NG.S("Bình minh trên phòng tuyến Như Nguyệt",
+               "SCENE BR (keep IDENTICAL in every clip of this scene): golden sunrise on the long earth rampart of the Như "
+               "Nguyệt river, early 1077; thousands of Lý soldiers planting new sharpened bamboo stakes in rows along the "
+               "river as far as the eye can see; mist rising off the water; far across the river the Song camp soft in the "
+               "haze; Anh Tư in the foreground with a new bamboo stake.",
+               "Epic cinematic golden sunrise over a long earth rampart along a misty river, thousands of soldiers planting "
+               "rows of sharpened bamboo stakes into the distance, a far army camp soft in the haze across the water, "
+               "{FACE}, in the foreground planting a new bamboo stake with both hands",
+               "dawn birds, hundreds of mallets on bamboo, the river"),
     "RV": NG.S("Rào tre bị phá trong đêm",
                "SCENE RV (keep IDENTICAL in every clip of this scene): night on the south rampart of the Như Nguyệt river, "
                "early 1077; a stretch of sharpened bamboo fence flattened and broken in the trampled mud, a dropped torch "
@@ -1070,23 +1106,62 @@ NOI_DUNG = {
                      "Đêm: từ sau rào tre nhìn sang bờ bắc, cần máy bắn đá vung lên, một hòn đá rơi tõm xuống sông → Anh Tư đếm \"đủ một bộ nồi niêu, chỉ thiếu cơm\" → quan quân Tống: \"thuyền không tới thì ta kết bè\" → bè Tống trôi qua sát mặt nước trong sương (lính Tống căng thẳng, dựng tôn trọng).",
                      "Cai đội: \"giặc lên bờ rồi, giữ hàng rào!\" (trận ngoài khung hình) → rào tre bị phá, bóng quân Tống đi qua chỗ vỡ trong khói, khiên quân Lý lùi lại phía xa (không va chạm) → từ đồi cao, Lý Thường Kiệt (chỉ thấy từ sau, xa) nhìn hai cánh đuốc quân Lý khép lại, ép cụm lửa quân Tống về bờ sông, lên bè rút về bờ bắc → bình minh: rào gãy, bè trống trôi đi, Anh Tư \"giặc nhổ mười, em cắm hai mươi… em cắm bốn mươi\"."],
                mo_ta="Thuyền không tới, quân Tống bắc cầu phao, kết bè vượt sông Như Nguyệt ban đêm, phá được mấy lớp rào… Lý Thường Kiệt tung quân đánh vào hai bên sườn, dồn giặc về bờ bắc 🌙 Sáng ra Anh Tư cắm lại gấp đôi tre."),
-    # 05/12: tập 8 viết lại: 8 clip, giữ trang nghiêm (kho câu hài để tập nhỏ); mở và kết bằng Anh Tư trên lũy.
-    "c8": dict(hook="Bài thơ / vang lên giữa đêm / bên sông Như Nguyệt",
-               chon=[K("NB", "tu", "Mấy đêm liền / giặc ném đá, / lính mình mỏi rã. / Người ta đồn / trong đền bên sông / có tiếng đọc thơ.",
-                       "Medium, 50mm, night, one continuous shot: on the dark rampart Anh Tư sits hunched against the earth wall among tired soldiers dozing on their spears, then turns his head toward a faint candlelight glowing from a small temple behind the rampart and whispers to the camera; only Anh Tư speaks.",
-                       "crickets, the river, a faint temple bell far away", "Anh Tư looking toward the candlelight",
-                       "Function: Quiet opening, weariness and curiosity. Emotion: tired hope.", dem=True,
-                       label="Lũy Như Nguyệt · đêm"),
-                     ("c8", 2, dict(label="Theo truyền tụng")), ("c8", 3, {}), ("c8", 4, {}), ("c8", 6, {}), ("c8", 7, {}), ("c8", 8, {}),
-                     K("NB", "tu", "Thầy đồ giảng: / đất Nam thì người Nam ở, / ai xâm phạm / sẽ thua. / Em nhớ mỗi thế / là đủ đứng lũy.",
-                       "Medium, 50mm, grey-blue light just before dawn, one continuous shot: Anh Tư stands up on the rampart, plants a new bamboo stake firmly with both hands, straightens his back and looks across the misty river, then speaks to the camera quietly with a small proud smile; only Anh Tư speaks.",
-                       "dawn birds, the river, a mallet on bamboo, the bamboo flute motif",
-                       "Anh Tư standing straight beside the new stake, the misty river behind",
-                       "Function: Ending: the meaning of the poem in plain words. Emotion: quiet pride.", dem=True,
-                       label="Rạng sáng")],
-               mach=["**Viết lại 05/12, giữ trang nghiêm:** Anh Tư trên lũy ban đêm, lính mỏi rã: \"người ta đồn trong đền bên sông có tiếng đọc thơ\" → theo truyền tụng (mức C), tiếng đọc thơ từ đền Trương Hống, Trương Hát → nguyên văn bốn câu Nam quốc sơn hà (hai clip) → Anh Tư: \"nổi da gà… nguyên một chuồng gà\" (cười nhẹ, không phá không khí).",
-                     "Bên kia sông: lính Tống già bên đống lửa \"đêm nào ta cũng nhớ nhà\" (nhân đạo) → lão thần triều Tống: \"họ đứng ở bờ sông… và không lùi\" → rạng sáng, Anh Tư cắm cọc, giảng nghĩa bằng lời thường: \"đất Nam thì người Nam ở, ai xâm phạm sẽ thua; em nhớ mỗi thế là đủ đứng lũy\".",
-                     "Chữ chú thích phe trên màn hình: lũy và đền phía quân Lý (ô chàm), trại và triều Tống (ô đỏ)."]),
+    # 06/12: tập 8 làm lại lần 2 theo ý anh "khung cảnh phải hoành tráng": bài thơ làm cả phòng tuyến đứng dậy.
+    "c8": dict(hook="Một bài thơ / làm cả phòng tuyến / đứng dậy",
+               chon=[K("HN", "narr", "Đầu năm 1077, / hai bên giằng co / trên sông Như Nguyệt. / Bờ bắc, lửa trại Tống / kín cả cánh đồng.",
+                       [(0, 4, "Aerial, 24mm, night, very slow push forward high above the river under a pale moon: the wide black Như Nguyệt river winds through the plain; on the north bank a vast sea of orange campfires spreads to the horizon; on the south bank one long thin line of pale torches follows the earth rampart as far as the eye can see."),
+                        (4, 7, "Cut to. Wide, 35mm, low over the water, slow motion: thin mist drifting on the black river, the two banks of lights trembling in its reflection."),
+                        (7, 10, "Cut to. Aerial, slow rise: the thin line of pale torches along the south rampart, tiny and endless, holding against the sea of orange fires.")],
+                       "the narrator's voice, wind high above, the river, a single deep drum, a low male choir rising",
+                       "the thin line of pale torches holding against the sea of orange fires",
+                       "Function: Epic establishing shot of the standoff. Emotion: awe and tension. Both armies seen only as far lights.",
+                       dem=True, label="Như Nguyệt · đầu năm 1077"),
+                     K("NB", "tu", "Mấy đêm liền / giặc ném đá, / lính mình mỏi rã. / Người ta đồn / trong đền bên sông / có tiếng đọc thơ.",
+                       "Medium, 50mm, night, one continuous slow pull-back and rise: on the dark rampart Anh Tư sits hunched against the earth wall among tired soldiers dozing on their spears and whispers to the camera, then turns his head toward a faint candlelight glowing from a temple behind the rampart; as he finishes, the camera keeps rising to reveal the rampart stretching away into the night, lined with torches as far as the eye can see; only Anh Tư speaks.",
+                       "crickets, the river, a faint temple bell far away, low strings",
+                       "the endless rampart of torches, Anh Tư small among the tired soldiers",
+                       "Function: The human face of the line, weariness and curiosity. Emotion: tired hope.", dem=True),
+                     K("DL", "narr", "Tương truyền, / giữa lúc giằng co, / trong đền thờ / Trương Hống, Trương Hát / bên sông, / vang lên tiếng đọc thơ.",
+                       [(0, 4, "Aerial, 24mm, night, slow descent through drifting incense smoke: an ancient temple with curved tiled roofs on a rise by the river under a giant banyan tree, every door glowing with candlelight; below it on the slope hundreds of soldiers kneel in long rows, small and soft in the haze."),
+                        (4, 7.5, "Cut to. Wide, 35mm, slow push-in at ground level between the kneeling rows toward the glowing doors, incense smoke curling in the moonlight."),
+                        (7.5, 10, "Cut to. Close, 100mm macro: a candle flame on the altar bends in a sudden breath of wind.")],
+                       "the narrator's voice, a temple bell, the banyan leaves rustling, a sudden breath of wind",
+                       "the candle flame bending", "Function: The legend begins, told as legend. Emotion: sacred awe.",
+                       dem=True, label="Theo truyền tụng"),
+                     K("DL", "than", "Nam quốc sơn hà / Nam đế cư. / Tiệt nhiên định phận / tại thiên thư.",
+                       [(0, 3.5, "Slow push-in, 35mm, night: through the open temple doors the glowing altar, incense smoke rising in one straight column; nobody on screen moves their lips."),
+                        (3.5, 7, "Cut to. Aerial, slow motion, rising from the temple roof out over the river: along the rampart, soldier after soldier stands up and lifts his torch, a long wave of light running away into the distance."),
+                        (7, 10, "Cut to. Low angle, 24mm, slow motion: a row of huge war drums on the rampart, drummers raising their sticks high, silhouetted against the torches, waiting.")],
+                       "the solemn chanting voice, a low male choir under it, the wave of torches whooshing, silence before the drums",
+                       "the drummers with sticks raised against the torches",
+                       "Function: The poem, part one; the whole line rises. Emotion: sacred awe turning into resolve.", dem=True),
+                     K("DL", "than", "Như hà nghịch lỗ / lai xâm phạm? / Nhữ đẳng hành khan / thủ bại hư.",
+                       [(0, 3.5, "Low angle, 24mm, slow motion, night: the drummers bring their sticks down together on the huge war drums, dust leaping off the skins, torches blazing behind them; nobody on screen moves their lips."),
+                        (3.5, 7, "Cut to. Telephoto, 300mm, across the black river: on the north bank Song soldiers in red-brown padded coats by their campfires slowly turn their heads toward the south bank and listen in silence, tired, human, dignified."),
+                        (7, 10, "Cut to. Aerial, very slow pull-back: the whole south rampart a river of standing torches under the moon, the temple glowing at its heart.")],
+                       "the chanting voice rising, thundering war drums, the choir swelling, then a long echo over the water",
+                       "the river of torches with the glowing temple at its heart",
+                       "Function: The poem, part two; even the other bank listens. Emotion: resolve and pride. Song soldiers shown with respect.", dem=True),
+                     K("DA", "tu", "Chữ Hán em không biết. / Nghe đến đâu / nổi da gà đến đó. / Các bác xem tay em: / nguyên một chuồng gà.",
+                       "Medium close, 85mm, night, one continuous slow push-in: Anh Tư, kneeling at the front of the rows outside the temple, holds out his forearm to the camera and rubs it, wide-eyed; behind him, out of focus, long rows of soldiers standing with raised torches and the glowing temple doors; only Anh Tư speaks.",
+                       "drums fading, a temple bell, crickets returning", "Anh Tư showing his forearm, the torches behind",
+                       "Function: Gentle human relief after the poem. Emotion: awe with a small smile.", dem=True),
+                     K("TD", "lao", "Họ không giữ thành, / không xin hàng, / không chạy lên núi. / Họ đứng ở bờ sông… / và không lùi.",
+                       [(0, 8, "Medium close, 85mm, static, dim rainy evening: in the half-empty great hall the old minister speaks very quietly, slowly turning his cold teacup; rain streams down the tall doors behind him; the emperor far away on the throne, a small blurred figure."),
+                        (8, 10, "Cut to. Aerial, slow pull-back out through the doors: the vast Song palace in Biện Kinh, endless grey-tiled roofs and golden ridges shining in the rain.")],
+                       "rain on the roof tiles, the old man's quiet voice, a distant palace bell",
+                       "the vast palace roofs in the rain",
+                       "Function: The enemy court understands. Emotion: cold respect.", dem=False, label=B),
+                     K("BR", "tu", "Thầy đồ giảng: / đất Nam thì người Nam ở, / ai xâm phạm sẽ thua. / Em nhớ mỗi thế / là đủ đứng lũy.",
+                       "Medium, 50mm, golden sunrise, one continuous shot: Anh Tư plants a new bamboo stake firmly with both hands, straightens his back and speaks to the camera with a small proud smile; as he finishes, the camera rises fast in one smooth crane move to reveal the whole rampart in golden light, thousands of soldiers planting new stakes along the river, mist rising off the water, the Song camp far and soft on the other bank; only Anh Tư speaks.",
+                       "dawn birds, hundreds of mallets on bamboo, the bamboo flute motif rising into the full orchestra",
+                       "the whole rampart in golden sunrise, Anh Tư small beside his new stake",
+                       "Function: Ending: the meaning of the poem in plain words, and the whole line standing. Emotion: quiet pride.",
+                       dem=False, label="Rạng sáng")],
+               mach=["**Làm lại 06/12 theo ý anh \"khung cảnh phải hoành tráng\":** ý chính là bài thơ làm cả phòng tuyến đứng dậy; cảnh lớn quay từ trên cao, máy cẩu, quay chậm; không có cảnh đánh nhau, đám đông chỉ ở xa.",
+                     "Mở: từ trên cao, bờ bắc biển lửa trại Tống, bờ nam một dải đuốc mảnh dọc lũy → Anh Tư trên lũy, lính mỏi rã, \"trong đền bên sông có tiếng đọc thơ\", máy rút lên lộ cả phòng tuyến → theo truyền tụng (mức C): đền cổ dưới cây đa, hàng trăm lính quỳ trong khói hương.",
+                     "Hai câu đầu bài thơ: lính dọc phòng tuyến lần lượt đứng dậy, đuốc giơ lên thành làn sóng ánh sáng, trống trận giơ dùi → hai câu sau: trống nổi, bên kia sông lính Tống quay đầu lắng nghe (dựng tôn trọng), cả bờ nam thành dòng sông đuốc → Anh Tư \"nổi da gà… nguyên một chuồng gà\".",
+                     "Lão thần triều Tống trong chiều mưa: \"họ đứng ở bờ sông… và không lùi\", máy rút ra mái cung điện mênh mông → rạng sáng, Anh Tư cắm cọc giảng nghĩa bài thơ, máy cẩu bay lên lộ cả phòng tuyến hàng nghìn người cắm tre trong nắng vàng."]),
     "c9": dict(chon=[("c9", 1, {}), ("c9", 4, {}), ("c9", 5, {}), ("c9", 6, {}), ("c9", 7, {}), ("c9", 8, {}), ("c9", 10, {})],
                mach=["Quan đọc tấu: lương cạn, thuyền chưa tới, có dịch → cai đội: \"đêm nay Thái úy đích thân dẫn quân vượt sông\" → Anh Tư: \"cả thuyền im phăng phắc, trừ tim em\".",
                      "Quân Lý vượt sông đánh trại Triệu Tiết (quay chậm), trại giặc rối loạn → Anh Tư túm ngựa sổng định dắt về cày, cai đội lườm: \"em buông… buông cả giấc mơ\".",
@@ -1224,9 +1299,11 @@ PHE = {
            6: [(0.6, 4.6, "Quân Tống phá rào", "tong"), (5.0, 9.0, "Quân Lý lùi lại", "ly")],
            7: [(1.0, 5.4, "Hai cánh đuốc: quân Lý", "ly"), (1.0, 5.4, "Lửa ở giữa: quân Tống", "tong")],
            8: [(0.6, 4.2, "Lũy quân Lý · bờ nam", "ly")]},
-    "c8": {1: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly")],
-           2: [(0.6, 4.2, "Đền thờ phía quân Lý", "ly")],
-           6: [(0.6, 4.2, "Trại quân Tống · bờ bắc", "tong")],
+    "c8": {1: [(2.6, 6.2, "Bờ bắc: lửa trại Tống", "tong"), (6.6, 9.6, "Bờ nam: đuốc quân Lý", "ly")],
+           2: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly")],
+           3: [(0.6, 4.2, "Đền thờ phía quân Lý", "ly")],
+           4: [(3.8, 6.8, "Phòng tuyến Lý đứng dậy", "ly")],
+           5: [(0.6, 3.3, "Trống trận quân Lý", "ly"), (3.8, 6.8, "Bờ bắc: quân Tống", "tong")],
            7: [(0.6, 4.2, "Triều Tống", "tong")]},
     "c9": {1: [(0.6, 4.2, "Triều Tống", "tong")],
            2: [(0.6, 4.2, "Quân Lý · lũy bờ nam", "ly")],

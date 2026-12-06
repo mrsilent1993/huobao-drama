@@ -1,29 +1,33 @@
 # Dựng: python3 ../tools/tiktok.py nn1077-c8-nam-quoc-son-ha.plan.txt nn1077-c8-nam-quoc-son-ha.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: Bài thơ / vang lên giữa đêm / bên sông Như Nguyệt
+hook: Một bài thơ / làm cả phòng tuyến / đứng dậy
 end: Follow để xem / Đêm vượt sông tập kích →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3
 
-clip: nn1077-c8-nam-quoc-son-ha-1.mp4 | Lũy Như Nguyệt · đêm
-clip: nn1077-c8-nam-quoc-son-ha-2.mp4 | Theo truyền tụng
-clip: nn1077-c8-nam-quoc-son-ha-3.mp4 | 
+clip: nn1077-c8-nam-quoc-son-ha-1.mp4 | Như Nguyệt · đầu năm 1077
+clip: nn1077-c8-nam-quoc-son-ha-2.mp4 | 
+clip: nn1077-c8-nam-quoc-son-ha-3.mp4 | Theo truyền tụng
 clip: nn1077-c8-nam-quoc-son-ha-4.mp4 | 
 clip: nn1077-c8-nam-quoc-son-ha-5.mp4 | 
-clip: nn1077-c8-nam-quoc-son-ha-6.mp4 | Bờ bắc · trại Tống | chuyen=cat
-clip: nn1077-c8-nam-quoc-son-ha-7.mp4 | Biện Kinh · dựng lại
+clip: nn1077-c8-nam-quoc-son-ha-6.mp4 | 
+clip: nn1077-c8-nam-quoc-son-ha-7.mp4 | Biện Kinh · dựng lại | chuyen=cat
 clip: nn1077-c8-nam-quoc-son-ha-8.mp4 | Rạng sáng | chuyen=fadeblack:0.5
 
-sub: 1 | 0.4-8.8 | Mấy đêm liền / giặc ném đá, / lính mình mỏi rã. / Người ta đồn / trong đền bên sông / có tiếng đọc thơ.
-sub: 2 | 0.8-8.8 | Tương truyền, / giữa lúc giằng co, / trong đền thờ / Trương Hống, Trương Hát / bên sông, / vang lên tiếng đọc thơ.
-sub: 3 | 0.8-6.4 | Nam quốc sơn hà / Nam đế cư. / Tiệt nhiên định phận / tại thiên thư.
-sub: 4 | 0.8-6.4 | Như hà nghịch lỗ / lai xâm phạm? / Nhữ đẳng hành khan / thủ bại hư.
-sub: 5 | 0.4-9.2 | Chữ Hán em không biết. / Nghe đến đâu / nổi da gà đến đó. / Các bác xem tay em: / nguyên một chuồng gà.
-sub: 6 | 0.4-6.4 | Lính Tống: / Bên kia sông / đêm nào cũng có tiếng. / Còn ta… / đêm nào cũng nhớ nhà.
+sub: 1 | 0.8-8.8 | Đầu năm 1077, / hai bên giằng co / trên sông Như Nguyệt. / Bờ bắc, lửa trại Tống / kín cả cánh đồng.
+sub: 2 | 0.4-8.8 | Mấy đêm liền / giặc ném đá, / lính mình mỏi rã. / Người ta đồn / trong đền bên sông / có tiếng đọc thơ.
+sub: 3 | 0.8-8.8 | Tương truyền, / giữa lúc giằng co, / trong đền thờ / Trương Hống, Trương Hát / bên sông, / vang lên tiếng đọc thơ.
+sub: 4 | 0.8-6.4 | Nam quốc sơn hà / Nam đế cư. / Tiệt nhiên định phận / tại thiên thư.
+sub: 5 | 0.8-6.4 | Như hà nghịch lỗ / lai xâm phạm? / Nhữ đẳng hành khan / thủ bại hư.
+sub: 6 | 0.4-9.2 | Chữ Hán em không biết. / Nghe đến đâu / nổi da gà đến đó. / Các bác xem tay em: / nguyên một chuồng gà.
 sub: 7 | 0.4-8.0 | Lão thần: / Họ không giữ thành, / không xin hàng, / không chạy lên núi. / Họ đứng ở bờ sông… / và không lùi.
-sub: 8 | 0.4-9.2 | Thầy đồ giảng: / đất Nam thì người Nam ở, / ai xâm phạm / sẽ thua. / Em nhớ mỗi thế / là đủ đứng lũy.
+sub: 8 | 0.4-9.2 | Thầy đồ giảng: / đất Nam thì người Nam ở, / ai xâm phạm sẽ thua. / Em nhớ mỗi thế / là đủ đứng lũy.
 
-chu: 1 | 0.6-4.2 | Quân Lý · lũy bờ nam | ly
-chu: 2 | 0.6-4.2 | Đền thờ phía quân Lý | ly
-chu: 6 | 0.6-4.2 | Trại quân Tống · bờ bắc | tong
+chu: 1 | 2.6-6.2 | Bờ bắc: lửa trại Tống | tong
+chu: 1 | 6.6-9.6 | Bờ nam: đuốc quân Lý | ly
+chu: 2 | 0.6-4.2 | Quân Lý · lũy bờ nam | ly
+chu: 3 | 0.6-4.2 | Đền thờ phía quân Lý | ly
+chu: 4 | 3.8-6.8 | Phòng tuyến Lý đứng dậy | ly
+chu: 5 | 0.6-3.3 | Trống trận quân Lý | ly
+chu: 5 | 3.8-6.8 | Bờ bắc: quân Tống | tong
 chu: 7 | 0.6-4.2 | Triều Tống | tong
