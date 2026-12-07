@@ -5,7 +5,9 @@ description: Camera grammar for AI video prompts (Muse4AI and similar text/image
 
 # Melies cinematic techniques: camera grammar for AI video
 
-Source: melies.co/cinematic-techniques (424 techniques, 13 groups). About 19 pages were read directly, the rest came from a GitHub mirror. This is general film language and has **not yet been tested specifically on Muse**. Treat the test table in the handbook as the authority once the user fills it in.
+Source: melies.co/cinematic-techniques (424 techniques, 13 groups). The full library, one entry per technique with its definition and sample prompt, is in `references/melies-424.md`. That file states that only 4 techniques were checked directly on melies.co and the other 420 come from a GitHub mirror. This is general film language and has **not yet been tested specifically on Muse**. Treat the test table in the handbook as the authority once the user fills it in.
+
+Channel triage of all 424 (use / conditional / don't use, with the condition or reason): `content-en/MELIES-424-CHO-POV.md`, generated and coverage-checked by `content-en/tools/melies_triage.py`. For a new channel, copy that script and re-triage instead of starting from scratch.
 
 ## The five laws
 
@@ -29,7 +31,8 @@ Source: melies.co/cinematic-techniques (424 techniques, 13 groups). About 19 pag
 ## How to apply
 
 - Write the clip's camera line in plain English with the trigger keywords (`aerial`, `crane up`, `push-in`, `lateral truck`, `rack focus`, `time-lapse`, `golden`, `dust`…). Then append the matching sentences from `references/rules.md`, or call the generator:
-  - English POV channel: `content-en/tools/camera.py` → `rules(desc, night=..., far_crowd=...)`. The episode builder `content-en/tools/build.py` does this automatically and enforces the standard (`bad 0`).
+  - English POV channel (16:9 by default): `content-en/tools/camera.py` → `rules(desc, night=..., far_crowd=...)`. The episode builder `content-en/tools/build.py` does this automatically and enforces the standard (`bad 0`). `voice.py` makes the narration with Gemini TTS and captions timed to it, and `animatic.py` renders a 16:9 preview.
+  - Recipe per clip: one shot size + one movement + one angle + one light, plus at most one lens or composition phrase. Name each technique by its Melies name in the camera line (e.g. "Tracking shot alongside…, low angle; hard sun; dust; rows of men as a repeating pattern").
   - Đại Việt channel (branch `claude/focused-hypatia-lm855k`): `content/tools/may_quay.py` → `luat(...)`.
 - Episode arc for the 6-clip POV format, and per-scene recipes: `content-en/NGU-PHAP-MAY-QUAY-EN.md`. The Vietnamese-channel version is `content/NGU-PHAP-MAY-QUAY-MUSE.md` on the branch above.
 - Transitions belong in post-production, not in the Muse prompt: hard cut by default, 0.3 s dissolve for time skips, J-cut narration 0.3 s early, fade to black at the end.

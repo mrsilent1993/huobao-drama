@@ -1,8 +1,8 @@
 # Ngữ pháp máy quay cho kênh POV tiếng Anh
 
-Cập nhật 07/12/2026. Chuyển từ `content/NGU-PHAP-MAY-QUAY-MUSE.md` (nhánh `claude/focused-hypatia-lm855k`). Sổ tay gốc học từ 424 kỹ thuật của melies.co/cinematic-techniques. Code đi kèm: `tools/camera.py`, bộ dựng tập `tools/build.py` tự chèn luật.
+Cập nhật 07/12/2026, bản 16:9. Học từ **toàn bộ 424 kỹ thuật** trong file anh gửi (bản lưu: `.claude/skills/melies-cinematic/references/melies-424.md`). Bảng xếp loại từng kỹ thuật cho kênh này ở `MELIES-424-CHO-POV.md`: dùng 127, có điều kiện 95, không dùng 202. Code đi kèm: `tools/camera.py`; bộ dựng tập `tools/build.py` tự chèn luật.
 
-> Độ tin cậy của nguồn: khoảng 19 trang đọc trực tiếp trên melies, phần còn lại lấy từ một bản sao trên GitHub. Cả bộ là ngôn ngữ phim nói chung, **chưa thử riêng với Muse**.
+> Độ tin cậy của nguồn: file gốc ghi rằng chỉ 4 kỹ thuật được kiểm trực tiếp trên melies.co, 420 kỹ thuật còn lại lấy từ bản sao trên GitHub. Cả bộ là ngôn ngữ phim nói chung, **chưa thử riêng với Muse**.
 
 ## Khác kênh Anh Tư ở đâu
 
@@ -11,7 +11,19 @@ Cập nhật 07/12/2026. Chuyển từ `content/NGU-PHAP-MAY-QUAY-MUSE.md` (nhá
 | Ai ở trong hình | Anh Tư nói thẳng vào máy | Không có nhân vật chính. Người xem là "you" |
 | Lời | Hội thoại, mỗi clip một người nói | Một giọng đọc, không ai mấp máy môi |
 | Hài | Zoom giật, cảnh ăn làm câu chốt | Bỏ. Cái hay nằm ở **sự thật gây bất ngờ** |
-| Luật mới | | Trượt ngang, nhìn thẳng từ trên xuống, góc thứ nhất (chỉ thấy tay), lộ tầm vóc |
+| Khung hình | 9:16 | **16:9** |
+| Luật mới | | Thêm 30 luật từ bản 424 (bay lùi hoặc bay tiến, cẩu vòng, jib, pedestal, tracking, slider, quarter arc, hyperlapse, góc cao, cutaway, ống kính, bố cục, ánh sáng bên hông, ánh sáng thực, khói bụi mù xa, tuyết, biển…) |
+
+## Công thức một clip (Melies)
+
+`[Cỡ cảnh] + [Chuyển động] + [Góc máy] + [Ánh sáng]`, thêm tối đa **một** cụm ống kính hoặc bố cục. Ví dụ clip 5 tập 1: *Tracking Shot · Low Angle · Hard Light · Dust · Repetition and Pattern*.
+
+## Bố cục 16:9
+
+- Khung ngang rộng, nên **cảnh rộng là thế mạnh**. Đặt công trình ở 1/3 trái hoặc 1/3 phải, chừa khoảng trống (negative space) cho chữ mở đầu và chữ kết.
+- Phụ đề 2 dòng ở đáy, mỗi dòng ≤42 ký tự. Chữ to "POV…" ở giữa trong 2,6 giây đầu.
+- Trượt ngang, tracking và slider đẹp hơn ở khung ngang. Cẩu lên vẫn hay, nhưng phải có vật mốc tiền cảnh.
+- Tránh đặt người đúng tâm trừ cảnh nghi lễ (Central Framing).
 
 ## 1. Năm bài học lớn (giữ nguyên)
 
@@ -55,7 +67,11 @@ Nguyên văn các câu nằm trong `tools/camera.py`. Từ khóa để gọi:
 
 | Nhóm | Luật | Từ khóa trong mô tả máy |
 |---|---|---|
-| Chuyển động | Cẩu lên / cẩu xuống | `crane up`, `camera rises` / `crane down` |
+| Chuyển động | Cẩu lên / cẩu xuống / cẩu vòng | `crane up` / `crane down` / `crane over` |
+| | Jib, pedestal | `jib up`, `jib down`, `pedestal` |
+| | Bay tiến / bay lùi | `aerial push in` / `aerial pullback` |
+| | Tracking, slider, quarter arc, pan, tilt | `tracking`, `slider`, `quarter arc`, `slow pan`, `tilt up` |
+| | Hyperlapse, máy khóa, zoom quang chậm | `hyperlapse`, `locked-off`, `slow zoom` |
 | | Bay cao | `aerial`, `drone`, `bird's-eye` |
 | | Lùi máy / tiến vào | `pull-back` / `push-in`, `dolly in` |
 | | Trượt ngang *(mới)* | `truck`, `lateral`, `slides sideways` |
@@ -63,13 +79,18 @@ Nguyên văn các câu nằm trong `tools/camera.py`. Từ khóa để gọi:
 | | Góc thứ nhất *(mới)* | `first-person`, `your hands` |
 | | Nhìn thẳng xuống *(mới)* | `top-down` |
 | | Lộ tầm vóc *(mới)* | `scale reveal` |
-| | Chuyển nét, góc thấp, định vị | `rack focus`, `low angle`, `establishing` |
+| | Chuyển nét, góc thấp, góc cao, định vị | `rack focus`, `low angle`, `high angle`, `establishing` |
+| | Toàn cảnh rất xa, cutaway, quay chậm | `extreme long shot`, `cutaway`, `slow motion` |
 | | Time-lapse, đặc tả | `time-lapse`, `insert`, `extreme close-up of` |
 | Ánh sáng (một loại) | Golden hour, blue hour | `golden`, `sunset`, `dawn`; `night=True` |
 | | Nắng gắt sa mạc *(mới)* | `harsh sun`, `midday` |
-| | Đèn dầu, ánh lửa tối, bóng đen, nắng xuyên lá, tia sáng | `oil lamp`, `firelight`, `silhouette`, `dappled`, `shaft` |
+| | Ngược sáng, bên hông, nguồn sáng thấy trong khung | `backlit`, `side light`, `practical` |
+| | Cửa sổ, đèn dầu, ánh lửa tối, bóng đen, nắng xuyên lá, tia sáng | `window light`, `oil lamp`, `firelight`, `silhouette`, `dappled`, `volumetric` |
+| Ống kính, bố cục (tối đa một) | 24, 35, 85mm, tele 200mm, macro, nét sâu, nét mỏng | `24mm`, `35mm`, `85mm`, `telephoto`, `macro`, `deep focus`, `shallow focus` |
+| | Đường dẫn, ba lớp, tiền cảnh, khung trong khung, khoảng trống, lặp, phối cảnh một điểm, 1/3 | `leading lines`, `three planes`, `foreground anchor`, `through the doorway`, `negative space`, `pattern`, `one-point`, `on a third` |
+| Màu (một mỗi tập) | Tự nhiên, hổ phách, phim | `"grade": "natural" / "amber" / "filmic"` trong `ep.py` |
 | Không khí | Đám đông xa | `far_crowd=True` |
-| | Bụi *(mới)*, khói, sương, hơi nước, tàn lửa, mưa | `dust`, `smoke`, `mist`, `steam`, `ember`, `rain` |
+| | Bụi, bão cát, bụi lơ lửng, mù xa, sương mù, sương, khói, hơi nước, tàn lửa, mưa, tuyết | `dust`, `sandstorm`, `dust motes`, `haze`, `fog`, `mist`, `smoke`, `steam`, `ember`, `rain`, `snow` |
 | | Mặt nước *(mới)* | `boat`, `river` |
 
 ## 5. Không dùng
@@ -85,7 +106,10 @@ Nguyên văn các câu nằm trong `tools/camera.py`. Từ khóa để gọi:
 |---|---|
 | Cắt thẳng | Mặc định giữa các clip |
 | Mờ chồng 0,3 giây | Qua giờ trong ngày (sáng sang trưa, trưa sang chiều) |
-| Lời đi trước hình 0,3 giây | Câu đọc mở clip sau vào sớm hơn hình, giữ nhịp liền |
+| Lời đi trước hình 0,3 giây (J-cut) | Câu đọc mở clip sau vào sớm hơn hình, giữ nhịp liền |
+| Match cut, graphic match | Nối hai thời đại bằng hình giống nhau (khối đá thành khối đá), dùng cho trailer |
+| Smash cut | Từ yên lặng sang ồn ào, một lần mỗi tập |
+| Montage | Bản trailer 15 giây |
 | Mờ về đen | Sau chữ "Which era next?" |
 
 ## 7. Thử trước khi chốt

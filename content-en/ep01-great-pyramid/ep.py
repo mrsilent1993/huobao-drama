@@ -1,6 +1,8 @@
 EP = {
     "no": 1,
     "slug": "ep01-great-pyramid",
+    "aspect": "16:9",
+    "grade": "filmic",
     "title_vi": "Một ngày xây Đại Kim tự tháp (khoảng 2560 TCN)",
     "title_en": "POV: You're building the Great Pyramid",
     "hook": "POV: You're building the Great Pyramid · Egypt, c. 2560 BC",
@@ -35,49 +37,59 @@ EP = {
     },
     "clips": [
         {"scene": "V", "grade": "A",
-         "vo": "It's around 2560 BC. You wake before dawn in a workers' village beside the Giza plateau. "
+         "vo": "It's around 2560 BC. You wake before dawn in a workers' village at Giza. "
                "Everyone here is building one thing.",
          "action": "Bread-oven smoke drifts over the village; tiny lines of workers walk out toward the pyramid.",
-         "camera": "Aerial, high and slow, flying from above the village toward the half-built pyramid; dawn light.",
+         "camera": "Aerial push in from high above the desert toward the workers' village and the half-built pyramid, "
+                   "pyramid on the right third; dawn light; atmospheric haze over the valley; leading lines of the "
+                   "paths toward the ramp.",
          "far_crowd": True,
-         "shot_vi": "Làng thợ lúc rạng sáng, kim tự tháp xây dở phía sau", "camera_vi": "Bay cao, chậm, về phía kim tự tháp"},
+         "shot_vi": "Toàn cảnh xa: làng thợ lúc rạng sáng, kim tự tháp xây dở ở 1/3 bên phải",
+         "camera_vi": "Aerial Push In · cao · Golden Hour (rạng sáng) · Atmospheric Haze · Leading Lines"},
         {"scene": "B", "grade": "A",
          "vo": "You're not a slave. You're a worker on rotation, paid in rations: bread, beer, "
                "and on good days, beef.",
          "action": "A baker lifts a clay mould and turns out a loaf; a man carries a basket of loaves past the ovens.",
-         "camera": "Lateral truck, sliding sideways past the steaming bread ovens at waist height; sunrise light "
-                   "through smoke, shafts of light.",
-         "shot_vi": "Lò bánh mì, giỏ bánh, vò bia", "camera_vi": "Trượt ngang qua dãy lò, có hơi nước"},
+         "camera": "Medium shot, lateral dolly sliding sideways past the steaming bread ovens at eye level; "
+                   "volumetric shafts of light from the doorway through the steam; three planes: a baker in the "
+                   "foreground, the ovens in the middle, men carrying loaves behind.",
+         "shot_vi": "Trung cảnh: lò bánh mì, giỏ bánh, vò bia",
+         "camera_vi": "Trucking (Dolly ngang) · ngang mắt · Volumetric Light · Steam · Layered Depth"},
         {"scene": "S", "grade": "A",
          "vo": "Your crew even has a name, painted in red on the stones it moves: "
                "\"Friends of Khufu.\" The pharaoh never sees it.",
          "action": "A hand finishes the last red ochre stroke on the block and lifts the brush away.",
-         "camera": "Insert, extreme close-up of the red marks, then rack focus to the crew behind lifting their ropes; "
-                   "golden morning light.",
-         "shot_vi": "Đặc tả vết sơn đỏ trên khối đá", "camera_vi": "Đặc tả, rồi chuyển nét ra đội thợ"},
+         "camera": "Extreme close-up of the red ochre marks with a macro lens, then rack focus to the crew behind "
+                   "lifting their ropes; backlit by the low morning sun.",
+         "shot_vi": "Đặc tả: vết sơn đỏ trên khối đá, đội thợ mờ phía sau",
+         "camera_vi": "Extreme Close-Up · Rack Focus · Backlight · Macro"},
         {"scene": "R", "grade": "A",
-         "vo": "The fine stone comes by boat. An inspector named Merer writes down every trip. "
-               "His logbook will be found 4,500 years later.",
+         "vo": "Fine stone arrives by boat. An inspector named Merer logs every trip. "
+               "His logbook turns up 4,500 years later.",
          "action": "The cargo boat glides in to the quay; rowers lift their oars; workers reach for the mooring rope.",
-         "camera": "Crane up from the oars at water level, rising to reveal the quay and the pyramid on the horizon; "
-                   "morning haze on the river.",
-         "shot_vi": "Thuyền chở đá cập bến, kim tự tháp xa trong sương", "camera_vi": "Cẩu máy từ mái chèo lên"},
+         "camera": "Crane up from the oars at water level, foreground anchor the wet oar blade, rising to reveal the "
+                   "quay and the pyramid on the horizon; golden morning light; haze over the river.",
+         "shot_vi": "Từ cận mái chèo lên toàn cảnh bến, kim tự tháp xa trong sương",
+         "camera_vi": "Crane Up · từ mặt nước lên cao · Golden Hour · Atmospheric Haze · Foreground Interest"},
         {"scene": "H", "grade": "B",
          "vo": "Each block weighs over two tons. Dozens of you haul it on a sledge, "
                "while someone wets the sand so it slides.",
          "action": "The team leans into the ropes together and the sledge moves forward; water darkens the sand in "
                    "front of it.",
-         "camera": "Low angle, slow push-in toward the sledge as the team pulls; harsh desert sun, dust from the "
-                   "sledge.",
-         "far_crowd": True,
-         "shot_vi": "Đội thợ kéo xe trượt chở khối đá, có người tưới nước", "camera_vi": "Góc thấp, tiến chậm"},
+         "camera": "Tracking shot alongside the hauling team at a slow walk, low angle; hard sun; dust kicked up by "
+                   "the sledge; rows of men on the ropes as a repeating pattern.",
+         "shot_vi": "Toàn cảnh: đội thợ kéo xe trượt chở khối đá, có người tưới nước",
+         "camera_vi": "Tracking Shot · Low Angle · Hard Light (nắng gắt) · Dust · Repetition and Pattern"},
         {"scene": "T", "grade": "A",
          "vo": "By sunset it's a little taller. Finished, it will be the tallest thing humans build "
                "for about 3,800 years.",
          "action": "The sun sinks; shadows of the pyramid stretch across the desert; the last workers walk down "
                    "the ramp.",
-         "camera": "Time-lapse, locked wide from the desert, sunset light sweeping across the pyramid.",
-         "shot_vi": "Hoàng hôn trên kim tự tháp, chữ \"Which era next?\"", "camera_vi": "Time-lapse, máy đứng yên"},
+         "camera": "Locked-off extreme long shot from the desert, time-lapse as the sunset light sweeps across the "
+                   "pyramid into blue hour; pyramid on the left third, negative space of sky on the right for the "
+                   "end title.",
+         "shot_vi": "Toàn cảnh xa: hoàng hôn sang blue hour, chữ \"Which era next?\" ở khoảng trời bên phải",
+         "camera_vi": "Static Locked-Off · Timelapse Landscape · Golden Hour → Blue Hour · Negative Space"},
     ],
     "sources": [
         "**A** · Đại Kim tự tháp xây dưới thời pharaoh Khufu, khoảng 2580–2560 TCN. Năm \"around 2560 BC\" là ước "

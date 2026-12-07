@@ -1,87 +1,68 @@
 1
-00:00:00,300 --> 00:00:02,009
+00:00:00,300 --> 00:00:02,180
 It's around 2560 BC.
 
 2
-00:00:02,009 --> 00:00:05,000
-You wake before
-dawn in a workers'
+00:00:02,180 --> 00:00:06,880
+You wake before dawn in a
+workers' village at Giza.
 
 3
-00:00:05,000 --> 00:00:07,136
-village beside the Giza plateau.
+00:00:06,880 --> 00:00:09,700
+Everyone here is building one thing.
 
 4
-00:00:07,136 --> 00:00:09,700
-Everyone here is
-building one thing.
-
-5
 00:00:10,300 --> 00:00:12,279
 You're not a slave.
 
-6
+5
 00:00:12,279 --> 00:00:16,237
 You're a worker on
 rotation, paid in rations:
 
-7
+6
 00:00:16,237 --> 00:00:19,700
-bread, beer, and
-on good days, beef.
+bread, beer, and on good days, beef.
 
-8
+7
 00:00:20,300 --> 00:00:24,573
 Your crew even has a
 name, painted in red on
 
-9
+8
 00:00:24,573 --> 00:00:27,564
-the stones it moves:
-"Friends of Khufu."
+the stones it moves: "Friends of Khufu."
 
-10
+9
 00:00:27,564 --> 00:00:29,700
 The pharaoh never sees it.
 
+10
+00:00:30,300 --> 00:00:32,774
+Fine stone arrives by boat.
+
 11
-00:00:30,300 --> 00:00:32,864
-The fine stone comes by boat.
+00:00:32,774 --> 00:00:36,237
+An inspector named Merer logs every trip.
 
 12
-00:00:32,864 --> 00:00:36,282
-An inspector named Merer
-writes down every trip.
+00:00:36,237 --> 00:00:39,700
+His logbook turns up 4,500 years later.
 
 13
-00:00:36,282 --> 00:00:39,700
-His logbook will be
-found 4,500 years later.
-
-14
 00:00:40,300 --> 00:00:42,864
 Each block weighs over two tons.
 
+14
+00:00:42,864 --> 00:00:49,700
+Dozens of you haul it on a sledge, while
+someone wets the sand so it slides.
+
 15
-00:00:42,864 --> 00:00:46,282
-Dozens of you haul
-it on a sledge,
-
-16
-00:00:46,282 --> 00:00:49,700
-while someone wets
-the sand so it slides.
-
-17
 00:00:50,300 --> 00:00:53,268
 By sunset it's a little taller.
 
-18
-00:00:53,268 --> 00:00:56,732
-Finished, it will
-be the tallest thing
-
-19
-00:00:56,732 --> 00:00:59,700
-humans build for
-about 3,800 years.
+16
+00:00:53,268 --> 00:00:59,700
+Finished, it will be the tallest thing
+humans build for about 3,800 years.

@@ -9,15 +9,17 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from camera import rules  # noqa: E402
+from camera import GRADE, rules  # noqa: E402
 
 CLIP_SEC = 10
-WORDS_MIN, WORDS_MAX = 18, 25          # per 10 s clip, voice-over
-WPS_MAX = 2.6                          # words per second
-CAP_LINE = 32                          # caption chars per line (9:16)
+WORDS_MIN, WORDS_MAX = 16, 22          # per 10 s clip; measured narrator TTS runs ~2.1 words/s, numbers slower
+WPS_MAX = 2.4                          # words per second (written check; voice.py checks real audio)
+CAP_LINE = 42                          # caption chars per line: 42 for 16:9, 32 for 9:16 (set per episode)
 CAP_LINES = 2                          # lines per caption card
 SAFETY = ("No blood, no injury, no death, no corpses, no whipping or violence; no children's faces; no flags or "
-          "banners, no readable writing or letters anywhere; no modern objects; realistic, cinematic, vertical 9:16.")
+          "banners, no readable writing or letters anywhere; no modern objects; realistic, cinematic.")
+ASPECT = {"16:9": "horizontal 16:9 widescreen frame, compose for the full width",
+          "9:16": "vertical 9:16 frame, compose for the phone screen"}
 
 
 def words(s):
@@ -110,6 +112,9 @@ def build(path):
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     ep = mod.EP
+    global CAP_LINE
+    aspect = ep.get("aspect", "16:9")
+    CAP_LINE = 42 if aspect == "16:9" else 32
     bad = check(ep)
     print(f"bad {len(bad)}")
     for b in bad:
@@ -119,7 +124,7 @@ def build(path):
 
     out = os.path.dirname(os.path.abspath(path))
     slug, clips = ep["slug"], ep["clips"]
-    style = ep["style"] + " " + SAFETY
+    style = " ".join([ep["style"], GRADE[ep.get("grade", "natural")], SAFETY, ASPECT[aspect] + "."])
 
     # prompts
     p = [f"# {ep['title_en']} — Muse prompts\n"]
@@ -158,7 +163,7 @@ def build(path):
          f"**Chữ mở đầu (0–2 giây):** {ep['hook']}  \n**Chữ cuối:** {ep['end_card']}\n",
          f"**Files:** `{slug}-1..{len(clips)}.mp4` · `{slug}-prompts.txt` · `{slug}.srt` · `{slug}-post.txt`\n",
          "## Kịch bản\n",
-         "| # | Lời đọc | Số từ | Hình | Máy | Sử liệu |", "|---|---|---|---|---|---|"]
+         "| # | Lời đọc | Số từ | Hình | Máy (kỹ thuật Melies) | Sử liệu |", "|---|---|---|---|---|---|"]
     for i, c in enumerate(clips, 1):
         m.append(f"| {i} | {c['vo']} | {words(c['vo'])} | {c['scene']} · {c['shot_vi']} | {c['camera_vi']} | "
                  f"{c['grade']} |")

@@ -9,14 +9,14 @@
 
 ## Kịch bản
 
-| # | Lời đọc | Số từ | Hình | Máy | Sử liệu |
+| # | Lời đọc | Số từ | Hình | Máy (kỹ thuật Melies) | Sử liệu |
 |---|---|---|---|---|---|
-| 1 | It's around 2560 BC. You wake before dawn in a workers' village beside the Giza plateau. Everyone here is building one thing. | 22 | V · Làng thợ lúc rạng sáng, kim tự tháp xây dở phía sau | Bay cao, chậm, về phía kim tự tháp | A |
-| 2 | You're not a slave. You're a worker on rotation, paid in rations: bread, beer, and on good days, beef. | 19 | B · Lò bánh mì, giỏ bánh, vò bia | Trượt ngang qua dãy lò, có hơi nước | A |
-| 3 | Your crew even has a name, painted in red on the stones it moves: "Friends of Khufu." The pharaoh never sees it. | 22 | S · Đặc tả vết sơn đỏ trên khối đá | Đặc tả, rồi chuyển nét ra đội thợ | A |
-| 4 | The fine stone comes by boat. An inspector named Merer writes down every trip. His logbook will be found 4,500 years later. | 22 | R · Thuyền chở đá cập bến, kim tự tháp xa trong sương | Cẩu máy từ mái chèo lên | A |
-| 5 | Each block weighs over two tons. Dozens of you haul it on a sledge, while someone wets the sand so it slides. | 22 | H · Đội thợ kéo xe trượt chở khối đá, có người tưới nước | Góc thấp, tiến chậm | B |
-| 6 | By sunset it's a little taller. Finished, it will be the tallest thing humans build for about 3,800 years. | 19 | T · Hoàng hôn trên kim tự tháp, chữ "Which era next?" | Time-lapse, máy đứng yên | A |
+| 1 | It's around 2560 BC. You wake before dawn in a workers' village at Giza. Everyone here is building one thing. | 20 | V · Toàn cảnh xa: làng thợ lúc rạng sáng, kim tự tháp xây dở ở 1/3 bên phải | Aerial Push In · cao · Golden Hour (rạng sáng) · Atmospheric Haze · Leading Lines | A |
+| 2 | You're not a slave. You're a worker on rotation, paid in rations: bread, beer, and on good days, beef. | 19 | B · Trung cảnh: lò bánh mì, giỏ bánh, vò bia | Trucking (Dolly ngang) · ngang mắt · Volumetric Light · Steam · Layered Depth | A |
+| 3 | Your crew even has a name, painted in red on the stones it moves: "Friends of Khufu." The pharaoh never sees it. | 22 | S · Đặc tả: vết sơn đỏ trên khối đá, đội thợ mờ phía sau | Extreme Close-Up · Rack Focus · Backlight · Macro | A |
+| 4 | Fine stone arrives by boat. An inspector named Merer logs every trip. His logbook turns up 4,500 years later. | 19 | R · Từ cận mái chèo lên toàn cảnh bến, kim tự tháp xa trong sương | Crane Up · từ mặt nước lên cao · Golden Hour · Atmospheric Haze · Foreground Interest | A |
+| 5 | Each block weighs over two tons. Dozens of you haul it on a sledge, while someone wets the sand so it slides. | 22 | H · Toàn cảnh: đội thợ kéo xe trượt chở khối đá, có người tưới nước | Tracking Shot · Low Angle · Hard Light (nắng gắt) · Dust · Repetition and Pattern | B |
+| 6 | By sunset it's a little taller. Finished, it will be the tallest thing humans build for about 3,800 years. | 19 | T · Toàn cảnh xa: hoàng hôn sang blue hour, chữ "Which era next?" ở khoảng trời bên phải | Static Locked-Off · Timelapse Landscape · Golden Hour → Blue Hour · Negative Space | A |
 
 ## Nguồn và độ chắc
 
