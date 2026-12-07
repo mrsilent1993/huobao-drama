@@ -61,7 +61,7 @@ def main(ep_path, voice="Charon"):
     lead, room = 0.3, build.CLIP_SEC - 0.5
     durs, srt, n = [], [], 1
     for i, c in enumerate(clips, 1):
-        p = os.path.join(out, f"{slug}-vo-{i}.wav")
+        p = os.path.join(out, f"{ep.get('vo_from', slug)}-vo-{i}.wav")   # variants share the spoken lines
         # trim TTS leading/trailing silence so timing is the spoken line only
         key = p + ".txt"                      # cache: skip lines already spoken with the same text and voice
         if not (os.path.exists(p) and os.path.exists(key) and open(key).read() == voice + "|" + c["vo"]):
@@ -99,7 +99,7 @@ def main(ep_path, voice="Charon"):
     # full track: each line placed 0.3 s into its 10 s slot
     inputs, filt = [], []
     for i in range(len(clips)):
-        inputs += ["-i", os.path.join(out, f"{slug}-vo-{i + 1}.wav")]
+        inputs += ["-i", os.path.join(out, f"{ep.get('vo_from', slug)}-vo-{i + 1}.wav")]
         ms = int((i * build.CLIP_SEC + lead) * 1000)
         filt.append(f"[{i}:a]adelay={ms}|{ms}[a{i}]")
     mix = "".join(f"[a{i}]" for i in range(len(clips)))

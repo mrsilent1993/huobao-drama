@@ -19,7 +19,7 @@ Short video tiếng Anh. Mỗi tập thả người xem vào một ngày ở m�
 
 ## Cách làm một tập
 
-1. Chép `ep01-great-pyramid/ep.py` sang thư mục tập mới rồi sửa nội dung.
+1. Chép `ep01-great-pyramid/ep.py` sang thư mục tập mới rồi sửa nội dung. Muốn thêm bản khung khác thì làm như `ep_9x16.py`: kế thừa `ep.py`, chỉ đổi `aspect`, bố cục và máy, đặt `vo_from` để dùng chung giọng đọc.
 2. Dựng: `python3 content-en/tools/build.py content-en/<tập>/ep.py`. Phải ra `bad 0`. Bộ dựng tạo ra 4 file:
    - `<slug>.md`: bảng kịch bản cho anh duyệt
    - `<slug>-prompts.txt`: ảnh khung đầu và prompt video cho Muse
@@ -35,7 +35,7 @@ Short video tiếng Anh. Mỗi tập thả người xem vào một ngày ở m�
 
 | # | Thời đại | Trạng thái |
 |---|---|---|
-| 1 | Xây Đại Kim tự tháp, khoảng 2560 TCN | Bản 16:9: có kịch bản, prompt, giọng đọc, phim nháp; chờ anh duyệt và tạo clip Muse |
+| 1 | Xây Đại Kim tự tháp, khoảng 2560 TCN | Có hai bản: 16:9 (`ep.py`) và 9:16 (`ep_9x16.py`, dùng chung giọng đọc). Mỗi bản có kịch bản, prompt, phim nháp. Chờ anh duyệt và tạo clip Muse |
 | 2 | La Mã, Colosseum khai trương năm 80 | Gợi ý |
 | 3 | Đế quốc Mông Cổ, trạm ngựa Yam | Gợi ý |
 | 4 | Viking | Gợi ý |

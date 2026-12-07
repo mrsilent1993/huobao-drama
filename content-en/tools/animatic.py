@@ -13,7 +13,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 import build  # noqa: E402
 
-W, H, FPS = 1920, 1080, 25
+FPS = 25
+# per aspect: frame size, wrap style and ASS styles (9:16 keeps captions above the phone app's bottom UI)
+LAYOUT = {
+    "16:9": (1920, 1080, 2, """Style: Caption,Inter,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,4,1,2,120,120,70,1
+Style: Info,DejaVu Sans,30,&H00D8E6F0,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,3,2,0,7,48,48,40,1
+Style: Hook,Inter Display,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,5,2,5,120,120,0,1
+Style: End,Inter Display,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,5,2,6,140,180,0,1
+Style: Note,DejaVu Sans,24,&H0080C0FF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,9,40,40,30,1"""),
+    "9:16": (1080, 1920, 0, """Style: Caption,Inter,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,4,1,2,70,70,430,1
+Style: Info,DejaVu Sans,27,&H00D8E6F0,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,3,2,0,7,36,36,110,1
+Style: Hook,Inter Display,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,5,2,5,70,70,0,1
+Style: End,Inter Display,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,5,2,8,70,70,420,1
+Style: Note,DejaVu Sans,22,&H0080C0FF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,9,30,30,50,1"""),
+}
 
 
 def ass_time(s):
@@ -32,6 +45,8 @@ def main(ep_path):
     spec.loader.exec_module(mod)
     ep = mod.EP
     root = os.path.dirname(os.path.abspath(ep_path))
+    aspect = ep.get("aspect", "16:9")
+    W, H, wrap, styles = LAYOUT[aspect]
     slug, clips, N = ep["slug"], ep["clips"], len(ep["clips"])
     total = N * build.CLIP_SEC
     vo_srt = os.path.join(root, "vo", f"{slug}-vo.srt")
@@ -58,15 +73,11 @@ def main(ep_path):
 ScriptType: v4.00+
 PlayResX: {W}
 PlayResY: {H}
-WrapStyle: 2
+WrapStyle: {wrap}
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Caption,Inter,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,4,1,2,120,120,70,1
-Style: Info,DejaVu Sans,30,&H00D8E6F0,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,3,2,0,7,48,48,40,1
-Style: Hook,Inter Display,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,5,2,5,120,120,0,1
-Style: End,Inter Display,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,5,2,6,140,180,0,1
-Style: Note,DejaVu Sans,24,&H0080C0FF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,9,40,40,30,1
+{styles}
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -92,7 +103,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     n_in = len(inputs) // 6
     chain = ";".join(parts) + ";" + "".join(f"[v{i}]" for i in range(N)) + \
         f"concat=n={N}:v=1:a=0,format=yuv420p,ass='{ass}'[vout]"
-    out = os.path.join(root, f"{slug}-animatic-16x9.mp4")
+    out = os.path.join(root, f"{slug}-animatic-{aspect.replace(':', 'x')}.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-i", vo_wav, "-filter_complex", chain,
                     "-map", "[vout]", "-map", f"{n_in}:a", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
                     "-c:a", "aac", "-b:a", "160k", "-t", str(total), "-movflags", "+faststart", out], check=True)
