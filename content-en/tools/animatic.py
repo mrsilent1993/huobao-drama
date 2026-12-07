@@ -67,9 +67,9 @@ def main(ep_path):
                        + f"\n{c['shot_vi']}\n{c['camera_vi']}")))
     ev.append(("Hook", 0.0, 2.6, esc(ep["hook"].replace(" · ", "\n"))))
     ev.append(("End", total - 3.5, total, esc(ep["end_card"].replace("👇", "").strip())))
-    if ep.get("format") == "pov":
-        ev.append(("Note", 0.0, total, esc("\N\Ngiọng nháp TTS · giọng thật do Muse tạo")))
-    ev.append(("Note", 0.0, total, esc("PHIM NHÁP · animatic · chưa phải clip Muse")))
+
+    ev.append(("Note", 0.0, total, esc("PHIM NHÁP · chưa phải clip Muse" +
+                                       (" · giọng TTS nháp" if ep.get("format") == "pov" else ""))))
 
     ass = os.path.join(root, f"{slug}-animatic.ass")
     with open(ass, "w") as f:
