@@ -348,3 +348,20 @@ Viết tên kỹ thuật thôi thì Muse hay làm sai. Mỗi kỹ thuật phải
 
 - Cảnh một máy quay liền chỉ hay khi các lớp có việc; hành lang đi không mà không có gì xảy ra thì thà cắt ngắn.
 - Trang nguồn dạy ngôn ngữ phim chung, chưa thử riêng với Muse: thử 2–3 clip, clip nào Muse làm tệ hơn thì ghi lại ở đây để bỏ luật đó.
+
+## Chọn cấu trúc trước khi viết (07/12/2026)
+
+Học từ infographic "12 kiểu cấu trúc kịch bản" (@midori_tatsuta): trước khi dựng, thắng thua đã quyết ở cấu trúc. Mỗi tập chọn **một** cấu trúc, ghi tên nó vào phần "Mạch" của tập.
+
+| Cấu trúc | Dùng ở kênh thế nào | Luật |
+|---|---|---|
+| **Theo chân 1 ngày** | Format gốc của kênh, tập nhỏ đi và nói | Mốc thời gian rõ (sáng, trưa, tối) qua ánh sáng và nhãn `label` |
+| **Khởi–thừa–chuyển–hợp** | Khung hài 4 clip: gieo, đẩy, lật, chốt (6 ngoại truyện nt1–nt6) | Cú lật nằm ở **clip 3**, clip 4 chỉ chốt và thêm một nhịp đệm |
+| **PREP** | Hook nói kết luận trước | Clip cuối nhắc lại kết luận bằng câu khác, đừng lặp nguyên hook |
+| **Trước–Sau** | Callback tập cũ; đuôi sản phẩm "đồ năm 1077 → đồ bây giờ" | Đoạn giữa kể ngắn; hai đầu đặt cạnh nhau cho dễ so |
+| **Xếp hạng** | Tập tổng hợp, ví dụ "5 lần Anh Tư suýt toang ở Như Nguyệt" | Đi từ hạng thấp lên, hạng 1 để clip cuối, hook hứa trước hạng 1 |
+| **Phủ định điều hiển nhiên** | What If, các tập lật lại hiểu lầm phổ biến | **Bắt buộc có bằng chứng**: chỉ bác bằng sử liệu mức A/B, mức C phải ghi "theo truyền tụng" |
+| **Kiểm chứng** | "Đoán xem lính thời Lý ăn gì?" | Cho người xem đoán ở clip 1, lật kết quả ở clip cuối |
+| **"Ai cũng từng thế"** | Chỉ dùng ở hậu kỳ, ghép nhanh nhiều cảnh | Không hợp clip Muse 10 giây một người nói; không dùng cho tập thường |
+
+Các kiểu Hỏi–Đáp, Giải quyết vấn đề, List, Hướng dẫn từng bước ít hợp kênh kể chuyện, chỉ dùng khi có lý do rõ.
