@@ -62,9 +62,13 @@ def main(ep_path):
     for i, c in enumerate(clips):
         t0 = i * build.CLIP_SEC
         ev.append(("Info", t0, t0 + build.CLIP_SEC,
-                   esc(f"CLIP {i + 1}/{N} · CẢNH {c['scene']} · SỬ LIỆU {c['grade']}\n{c['shot_vi']}\n{c['camera_vi']}")))
+                   esc(f"CLIP {i + 1}/{N} · CẢNH {c['scene']} · SỬ LIỆU {c['grade']}"
+                       + (f" · NÓI: {c['speaker']}" if c.get('speaker') else "")
+                       + f"\n{c['shot_vi']}\n{c['camera_vi']}")))
     ev.append(("Hook", 0.0, 2.6, esc(ep["hook"].replace(" · ", "\n"))))
     ev.append(("End", total - 3.5, total, esc(ep["end_card"].replace("👇", "").strip())))
+    if ep.get("format") == "pov":
+        ev.append(("Note", 0.0, total, esc("\N\Ngiọng nháp TTS · giọng thật do Muse tạo")))
     ev.append(("Note", 0.0, total, esc("PHIM NHÁP · animatic · chưa phải clip Muse")))
 
     ass = os.path.join(root, f"{slug}-animatic.ass")

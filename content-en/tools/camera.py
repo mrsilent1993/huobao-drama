@@ -201,7 +201,13 @@ _MOVE = [
 ]
 RACK = ("Rack focus, done right: locked camera, no zoom; focus pulls over about two seconds from one named plane to the "
         "other, one plane going soft as the other comes sharp; nothing morphs.")
+OTS = ("Over-the-shoulder, done right: the near shoulder and head soft in the foreground, the far face sharp and "
+       "speaking, the 180-degree line held.")
+MCU = ("Medium close-up, done right: chest up, the speaker's face and one hand readable, background soft but "
+       "recognisable as the place; the speaker looks into the lens when talking to the viewer.")
 _FRAME = [
+    ((r"over-the-shoulder", r"over the shoulder"), OTS),
+    ((r"medium close-up",), MCU),
     ((r"low angle", r"from below"), LOW),
     ((r"high angle",), HIGH),
     ((r"point of view", r"\bpov\b"), POV),

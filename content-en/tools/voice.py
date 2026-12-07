@@ -58,20 +58,23 @@ def main(ep_path, voice="Charon"):
     out = os.path.join(os.path.dirname(os.path.abspath(ep_path)), "vo")
     os.makedirs(out, exist_ok=True)
     slug, clips = ep["slug"], ep["clips"]
-    lead, room = 0.3, build.CLIP_SEC - 0.5
+    pov = ep.get("format") == "pov"
+    lead, room = (0.4, 8.8) if pov else (0.3, build.CLIP_SEC - 0.5)   # pov: Muse speaking window 0.4-9.2 s
     durs, srt, n = [], [], 1
+    import characters
     for i, c in enumerate(clips, 1):
+        v = characters.TTS.get(c.get("speaker"), characters.TTS_DEFAULT) if pov else voice
         p = os.path.join(out, f"{ep.get('vo_from', slug)}-vo-{i}.wav")   # variants share the spoken lines
         # trim TTS leading/trailing silence so timing is the spoken line only
         key = p + ".txt"                      # cache: skip lines already spoken with the same text and voice
-        if not (os.path.exists(p) and os.path.exists(key) and open(key).read() == voice + "|" + c["vo"]):
+        if not (os.path.exists(p) and os.path.exists(key) and open(key).read() == v + "|" + c["vo"]):
             raw = p + ".raw.wav"
-            tts(c["vo"], voice, raw)
+            tts(c["vo"], v, raw)
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af",
                             "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                             "silenceremove=start_periods=1:start_threshold=-45dB,areverse", p], check=True)
             os.remove(raw)
-            open(key, "w").write(voice + "|" + c["vo"])
+            open(key, "w").write(v + "|" + c["vo"])
         with wave.open(p) as w:
             d = w.getnframes() / w.getframerate()
         if room < d <= room * 1.12:          # slightly long: speed up (pitch kept) instead of re-writing the line
