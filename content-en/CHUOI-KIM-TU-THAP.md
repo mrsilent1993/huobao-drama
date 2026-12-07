@@ -26,7 +26,7 @@ Giza, khoảng 2560 TCN, thời vua Khufu.
 | 2 | **Thợ làm bánh** (`ep02-dave-bakery`, đã viết) | "Day two. Yesterday I hauled stone. Today I'm a baker. I can't even make toast." | Bánh nướng trong khuôn gốm hình nón; cát trong bột làm mòn răng · A | Làng thợ buổi sáng, khói lò bánh, hàng người nhận khẩu phần |
 | 3 | **Thợ nấu bia** (`ep03-dave-brewery`, đã viết) | "Day three. I'm making beer. It looks like soup. Am I doing this wrong?" | Bia lúa mạch đặc như cháo, độ cồn nhẹ, là khẩu phần hằng ngày · B | Dãy vò bia lớn trong nhà ủ, ánh sáng xuyên khói |
 | 4 | **Thợ mỏ đá** (`ep04-dave-quarry`, đã viết) | "Day four. They gave me a copper chisel and pointed at a mountain." | Đá lõi khai thác ngay tại Giza, ở mỏ phía nam kim tự tháp; đục đồng · A | Mỏ đá khổng lồ, hàng trăm người đục rãnh |
-| 5 | **Thổi lửa, mài đục ở xưởng đồng** (`ep05-dave-copper`, đã viết) | "Day five. Every chisel goes dull by lunch. Guess whose job that is." | Đục đồng mòn rất nhanh, phải mài và đúc lại liên tục · B | Lò đồng đỏ rực, tia lửa trong xưởng tối |
+| 5 | **Thổi lửa, mài đục ở xưởng đồng** (`ep05-dave-copper`, đã viết) | "Day five. My job is to blow on fire. Like a birthday candle. For eight hours." | Đục đồng mòn rất nhanh, phải mài và đúc lại liên tục · B | Vòng sáu người thổi ống sậy quanh lò đỏ rực |
 | 6 | **Thuyền chở đá Tura** (`ep06-dave-boat`, đã viết) | "Day six. I'm on a boat full of rocks. On purpose." | Nhật ký Merer (giấy cói Wadi al-Jarf): đội 40 người chở đá vôi Tura về Giza bằng thuyền · A | Thuyền chở đá trên kênh, kim tự tháp phía xa lúc bình minh |
 | 7 | Dắt bò về làng thợ | "Day seven. Back home I deliver burgers. Today I'm delivering the cow." | Thợ được ăn nhiều thịt bò, gia súc chở về từ các điền trang · A/B | Đàn bò đi qua làng thợ, bụi vàng |
 | 8 | Trộn vữa thạch cao | "Day eight. I'm mixing mortar. It's like cake batter, but it hates you." | Kim tự tháp dùng vữa thạch cao · A | Thợ trát vữa trên lớp đá cao, nhìn xuống công trường |
@@ -34,6 +34,22 @@ Giza, khoảng 2560 TCN, thời vua Khufu.
 | 10 | Phụ đo đạc | "Day ten. They're aligning the pyramid to north. With no GPS. I'm scared." | Các cạnh lệch hướng bắc thật chỉ vài phần mười độ · A; cách đo còn tranh cãi · B | Đêm sao, thợ đo dùng dây dọi, kim tự tháp in bóng |
 | 11 | Đánh bóng đá ốp | "Day eleven. I'm polishing a pyramid. Like a car. A really big car." | Lớp đá ốp vôi trắng Tura, mài nhẵn, sau bị gỡ đi xây Cairo · A/B | Mặt đá trắng lóa phản chiếu nắng |
 | 12 | Ngày cuối, tổng kết | "Day twelve. My last day. I came here to deliver a burrito." | Công trình cao nhất do người xây trong khoảng 3.800 năm · A | Kim tự tháp phủ đá trắng lúc hoàng hôn, Dave nhỏ xíu |
+
+## Cấu trúc kịch bản từng tập (theo 12 kiểu của @midori_tatsuta)
+
+Khung chung của cả chuỗi đã là **Theo chân 1 ngày** (kiểu 9), **Hỏi–Đáp** (kiểu 3) và **nói kết luận trước** ở hook (kiểu PREP). Từ ngày 7, mỗi tập chồng thêm một kiểu khác để người xem không thấy lặp.
+
+| Ngày | Kiểu thêm vào | Cách áp |
+|---|---|---|
+| Tập phụ, giữa ngày 6 và 7 | **Xếp hạng** (kiểu 5) | Dave xếp 6 việc đã làm từ "đỡ nhất" đến "tệ nhất", giữ hạng 1 tới clip cuối. Dùng lại cảnh cũ, rẻ để làm, hợp để người mới xem vào giữa chuỗi |
+| 7 · dắt bò | **Kiểm chứng** (kiểu 10) | Clip 1 Dave đoán thợ chỉ ăn bánh mì với bia. Clip 5 lật lại: họ được ăn thịt bò, nhiều hơn Dave tưởng (A/B) |
+| 8 · trộn vữa | **"Ai cũng từng thế"** (kiểu 11) | "Tuần đầu đi làm chỗ mới", bản kim tự tháp: mỗi clip một khoảnh khắc ai cũng gặp (quên tên sếp, làm hỏng mẻ đầu, giả vờ hiểu) |
+| 9 · phụ thư lại | **Phủ định điều hiển nhiên** (kiểu 12) | Hook: "Everyone thinks slaves built this. The paperwork says otherwise." Bằng chứng: sổ khẩu phần, tên nhóm thợ, nghĩa trang thợ cạnh kim tự tháp (A) |
+| 10 · đo hướng bắc | **Kiểm chứng** (kiểu 10) | Dave đoán kim tự tháp lệch hướng bắc bao nhiêu, lật ở clip cuối: chưa tới một phần mười độ (A) |
+| 11 · đánh bóng đá ốp | **Trước–Sau** (kiểu 8) | Lúc đó: kim tự tháp phủ đá trắng lóa. Bây giờ: lõi đá trơ, lớp ốp đã bị gỡ đi xây Cairo. Cảnh "bây giờ" không người, không biển hiệu, cần luật bối cảnh riêng |
+| 12 · ngày cuối | **Khởi–thừa–chuyển–hợp** (kiểu 7) | Clip 1–3 Dave chia tay mọi người; clip 4 bẻ lái: GPS kêu "Shortcut found"; clip 5–6 Dave biến mất giữa câu, nối sang chuỗi sau |
+
+Lưu ý: 12 kiểu lấy từ bản tóm tắt infographic của @midori_tatsuta (bài này dùng để mời đăng ký khóa học). Đây là kinh nghiệm làm nội dung, chưa phải số liệu kiểm chứng (hạng C).
 
 **Nối sang chuỗi sau:** cuối ngày 12, GPS kêu "Shortcut found", và Dave bị kéo sang thời đại khác.
 
