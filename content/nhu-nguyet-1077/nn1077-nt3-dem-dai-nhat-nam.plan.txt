@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-nt3-dem-dai-nhat-nam.plan.txt nn1077-nt3-dem-dai-nhat-nam.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Đêm dài nhất năm / và miếng thịt khô
+end: Tập sau: / Bơi như rái cá →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-nt3-dem-dai-nhat-nam-1.mp4 | Lũy Như Nguyệt · đêm Đông chí 1076
+clip: nn1077-nt3-dem-dai-nhat-nam-2.mp4 |  | chuyen=cat
+clip: nn1077-nt3-dem-dai-nhat-nam-3.mp4 |  | chuyen=cat
+clip: nn1077-nt3-dem-dai-nhat-nam-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Đêm nay / là đêm dài nhất năm. / Gác một đêm / bằng gác hai đêm. / Em mang theo / một miếng thịt khô.
+sub: 2 | 0.4-9.2 | Nướng lên / thơm cả bờ sông. / Em sợ hổ ngửi thấy… / à không, / em sợ cai đội / ngửi thấy.
+sub: 3 | 0.4-9.2 | Vừa cắn miếng đầu, / có tiếng ho sau lưng. / Hổ thì không biết ho. / Cai đội… / thì ho rất to.
+sub: 4 | 0.4-9.2 | Hạnh phúc đơn giản lắm: / miếng thịt nướng, / không ai giành. / Đêm dài nhất năm… / em được đúng một nửa.

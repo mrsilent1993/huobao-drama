@@ -20,7 +20,8 @@ for k in ["hook", "end"]:
 print("bad", bad)
 # tập nhỏ
 import _nguon as NG
-for k, e in NG.EPS.items():
+import _ngoai_truyen as NT
+for k, e in list(NG.EPS.items()) + list(NT.EPS.items()):
     if not k.startswith("n"): continue
     for i, c in enumerate(e["clips"], 1):
         a, b, t = c["line"]; lines = t.split(" / "); w = len(re.findall(r"\w+", t)); r = w / (b - a)
@@ -30,4 +31,4 @@ for k, e in NG.EPS.items():
     for f in ("hook", "end"):
         for l in e[f].split(" / "):
             if len(l) > 25: print("DAI", k, f, l)
-print("bad (gồm tập nhỏ)", bad, "| tập nhỏ:", [k for k in NG.EPS if k.startswith("n")])
+print("bad (gồm tập nhỏ)", bad, "| tập nhỏ:", [k for k in list(NG.EPS) + list(NT.EPS) if k.startswith("n")])

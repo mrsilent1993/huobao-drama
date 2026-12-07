@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-nt4-boi-nhu-rai-ca.plan.txt nn1077-nt4-boi-nhu-rai-ca.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Giờ em bơi / như rái cá rồi!
+end: Tập sau: / Được cái chân gà →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-nt4-boi-nhu-rai-ca-1.mp4 | Làng chài · mùa xuân 1077
+clip: nn1077-nt4-boi-nhu-rai-ca-2.mp4 |  | chuyen=cat
+clip: nn1077-nt4-boi-nhu-rai-ca-3.mp4 |  | chuyen=cat
+clip: nn1077-nt4-boi-nhu-rai-ca-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Về qua làng chài, / gặp lại ông chài / dạy em bơi hồi trước. / Ông đang nướng cá, / thơm lừng / cả bến.
+sub: 2 | 0.4-9.2 | Ông hỏi: / bơi được chưa? / Em bảo: được rồi, / giờ em bơi / như rái cá. / Không còn như trâu nữa.
+sub: 3 | 0.4-9.2 | Để chứng minh, / em nhảy từ mũi thuyền. / Rái cá thì lặn êm. / Em thì… tõm một cái, / ướt cả bếp cá.
+sub: 4 | 0.4-9.2 | Bạn tốt / là người kéo em dậy… / sau khi cười đủ lâu. / Ông chài cười xong, / kéo em lên, / bắt nướng lại.

@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-nt6-ke-chuyen-ben-bep-lua.plan.txt nn1077-nt6-ke-chuyen-ben-bep-lua.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Hôm qua chặt một bó tre… / hôm nay cắm hết bờ sông
+end: Follow để xem / Anh Tư đi trận tiếp →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-nt6-ke-chuyen-ben-bep-lua-1.mp4 | Bên bếp lửa · mùa đông 1077
+clip: nn1077-nt6-ke-chuyen-ben-bep-lua-2.mp4 |  | chuyen=cat
+clip: nn1077-nt6-ke-chuyen-ben-bep-lua-3.mp4 |  | chuyen=cat
+clip: nn1077-nt6-ke-chuyen-ben-bep-lua-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Tối rét, cả xóm / ngồi quanh bếp / nghe em kể / chuyện giữ sông. / Em là người kể / hay nhất xóm.
+sub: 2 | 0.4-9.2 | Hôm đầu, em chặt / một bó tre. / Hôm sau, mười bó. / Hôm nay… / em một mình / cắm hết bờ sông.
+sub: 3 | 0.4-9.2 | Ông lão hỏi: / thế Thái úy làm gì? / Em nghĩ mãi, bảo: / Thái úy… đưa tre cho em.
+sub: 4 | 0.4-9.2 | Ông lão cười: / chuyện thật / đã đủ hay rồi, / khỏi cần bịa. / Từ hôm ấy / em kể đúng sách.

@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-nt5-duoc-cai-chan-ga.plan.txt nn1077-nt5-duoc-cai-chan-ga.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Giữ sông cả mùa / được… một cái chân gà
+end: Tập sau: / Kể chuyện bên bếp lửa →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-nt5-duoc-cai-chan-ga-1.mp4 | Sân đình · mùa xuân 1077
+clip: nn1077-nt5-duoc-cai-chan-ga-2.mp4 |  | chuyen=cat
+clip: nn1077-nt5-duoc-cai-chan-ga-3.mp4 |  | chuyen=cat
+clip: nn1077-nt5-duoc-cai-chan-ga-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Giặc rút, / làng làm cỗ mừng, / chia phần theo công lao. / Em giữ sông cả mùa… / chắc phải được / cái đùi gà.
+sub: 2 | 0.4-9.2 | Cụ già nhất làng / được cái đầu. / Bác thợ cả / được cái đùi to nhất. / Bà hàng xóm / được cánh.
+sub: 3 | 0.4-9.2 | Đến lượt em, / cả làng im lặng. / Cụ gắp / đặt vào bát em… / một cái chân gà. / Cụ bảo: chân chạy giỏi.
+sub: 4 | 0.4-9.2 | Đúng thì em nhận. / Sai thì em cãi. / Cãi không lại cả làng… / thì em gặm / chân gà. / Mà… ngon thật.

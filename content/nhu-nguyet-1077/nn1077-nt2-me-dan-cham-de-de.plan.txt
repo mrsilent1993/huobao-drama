@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-nt2-me-dan-cham-de-de.plan.txt nn1077-nt2-me-dan-cham-de-de.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Mẹ dặn chấm dè dè… / em dè đến tối
+end: Tập sau: / Đêm dài nhất năm →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-nt2-me-dan-cham-de-de-1.mp4 | Lũy Như Nguyệt · mùa đông 1076
+clip: nn1077-nt2-me-dan-cham-de-de-2.mp4 |  | chuyen=cat
+clip: nn1077-nt2-me-dan-cham-de-de-3.mp4 |  | chuyen=cat
+clip: nn1077-nt2-me-dan-cham-de-de-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Hôm đi lính, / mẹ em gói cho / một ống muối vừng rang. / Mẹ dặn: chấm dè dè, / đủ ăn / cả mùa trận.
+sub: 2 | 0.4-9.2 | Ngày đầu, / em chấm dè dè thật. / Dè dè… / đến tối thì hết ống. / Muối vừng mẹ rang / thơm quá thể.
+sub: 3 | 0.4-9.2 | Hôm sau, em cầm cơm / đi xin khắp đội. / Đứa thì cho / một nhúm muối. / Đứa thì cho… / một cái lườm.
+sub: 4 | 0.4-9.2 | Hôm qua / muối của cai đội / tự nhiên vơi một nửa. / Ai lấy? / Em không biết. / Mà cơm em… mặn mặn.

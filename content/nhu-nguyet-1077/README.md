@@ -49,6 +49,19 @@ Kháng chiến chống Tống thời Lý qua mắt Anh Tư: đánh sang đất T
 | c10 · Giảng hòa | (làm lại 06/12, tập cuối, hoành tráng, rõ hai phe) Từ trên cao: một con thuyền sứ giả nhà Lý vượt sông giữa hai đạo quân im lặng, quan Tống xuống bến đón → cai đội: "đang thắng sao lại hòa? Giặc cùng đường thì nó liều, mở cho nó một đường về" → lão thần Tống "người biết thắng như thế mới đáng sợ" → quân Tống rút thành dòng người nhỏ trong bụi vàng, quân Lý đứng lặng nhìn → Anh Tư vẫy tay "về nhà đi các bác", cả phòng tuyến ngồi nghỉ → hài #14 "gói đồ nhanh nhất đội" → đoàn sứ qua núi, 1084 định biên giới → sông Cầu hôm nay, "có anh lính cắm tre phồng tay". Có chữ chú thích phe |
 | n10 · Thái úy gần sáu mươi tuổi | (đi và nói liên tục, hoàng hôn trên lũy) "Thái úy đã gần sáu mươi" → "hơn tám mươi vẫn cầm quân đánh Chiêm Thành, làm tướng qua ba đời vua" → leo chòi canh "chân run như cầy sấy" → "tập cuối rồi, bình luận nhé". Có chữ chú thích phe |
 
+## Ngoại truyện có gắn link (6 tập hài, sau khi hết loạt, đăng 19h)
+
+Lời và luật ở `NGOAI-TRUYEN-CO-LINK.md`; bộ sinh `_ngoai_truyen.py` (`python3 _ngoai_truyen.py [nt1 …]`); gói riêng `../xuat/nhu-nguyet-1077-ngoai-truyen-6-tap.zip`. Mỗi tập 4 clip đi và nói liền mạch, khoảng 40 giây, sau clip 4 ghép 5 giây đuôi sản phẩm anh tự quay.
+
+| Ngày | Tập | Sản phẩm gắn link |
+|---|---|---|
+| 17/12 | nt1 · Đi lính để xây chuồng lợn | Heo đất Bát Tràng |
+| 19/12 | nt2 · Mẹ dặn chấm dè dè | Muối tiêu lá chanh Tây Ninh |
+| 21/12 | nt3 · Đêm dài nhất năm (Đông chí) | Khô gà |
+| 23/12 | nt4 · Bơi như rái cá | Sốt Làng Chài Xưa |
+| 25/12 | nt5 · Giữ sông cả mùa, được cái chân gà | Chân gà Bà Tuyết |
+| 28/12 | nt6 · Kể chuyện bên bếp lửa | Sách Truyện kể Anh Hùng Lịch Sử Việt Nam |
+
 ## Nguồn và mức độ
 
 | Việc | Mức | Ghi chú |
