@@ -17,7 +17,9 @@ Khối mô tả ngoại hình và giọng nói nằm ở `tools/characters.py`. 
 ## Luật kênh
 
 - **Một clip 10 giây, một người nói** trong khoảng 0,4–9,2 giây, 10–19 từ tiếng Anh.
-- Người nói được phép: Dave (nói thẳng vào máy hoặc với người trong cảnh), người thời đó (hư cấu, không tên, mô tả trong `cast` của tập), người dẫn chuyện (giọng ngoài khung, chỉ dùng cho cảnh hoành tráng kèm số liệu).
+- Người nói được phép: Dave (nói thẳng vào máy hoặc với người trong cảnh), người thời đó (hư cấu, không tên, mô tả trong `cast` của tập), người dẫn chuyện (chỉ ở tập intro, tối đa một clip; tập về thời xưa không dùng).
+- **Hook ở giây 0:** clip 1 là Dave đang ở giữa sự việc, nói câu hài ngay, không kể lại.
+- **Dave hỏi, người xưa đáp:** Dave hỏi câu ngu ngơ kiểu người hiện đại (thang máy? lương? nghỉ trưa?), người thời đó trả lời bằng kiến thức có nguồn. Kiến thức đi qua miệng người xưa, không qua bài giảng.
 - **Hài nhắm vào Dave.** Câu hài lấy từ `KHO-CAU-HAI-DAVE.md`, mỗi tập ít nhất một câu, không lặp giữa các tập.
 - Người xưa đối xử với Dave bình thường, tò mò, thậm chí tử tế. Họ không bao giờ là trò cười.
 - **Nhân vật lịch sử thật** (pharaoh, vua, tướng) không nói, chỉ xuất hiện quay lưng hoặc ở xa.

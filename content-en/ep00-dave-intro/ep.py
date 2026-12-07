@@ -6,7 +6,7 @@ EP = {
     "grade": "filmic",
     "title_vi": "Tập intro: Dave là ai, và vì sao bị xuyên không",
     "title_en": "How a delivery guy got lost in history",
-    "hook": "How Dave got lost… in history",
+    "hook": "He took ONE shortcut… to 2560 BC",
     "end_card": "Follow Dave through time 👇",
     "setting_rule": ("- Present-day American city at night for clips 1–5: ordinary streets, NO readable signs, NO logos, "
                      "NO brand names, NO license plates; Dave's phone screen only glows and shows no text or map; "
@@ -57,6 +57,15 @@ EP = {
                        "workers in linen kilts, under a pink sky.")},
     },
     "clips": [
+        {"scene": "E", "speaker": "Dave", "grade": "C", "joke": 30,
+         "vo": "Ten minutes ago I was delivering a burrito in Ohio. Now I'm in ancient Egypt. Let me explain.",
+         "action": ("From the very first frame Dave is already standing on the sand holding the paper bag, stunned; "
+                    "he points back over his shoulder at the half-built pyramid without looking, then raises one "
+                    "finger to the lens: let me explain."),
+         "camera": ("Wide shot, slow dolly out from Dave as he talks to the camera, revealing the desert and the "
+                    "half-built pyramid far behind; golden sunrise light; atmospheric haze."),
+         "shot_vi": "HOOK giây 0: Dave đã đứng giữa sa mạc Giza, cầm túi đồ ăn, 'để tôi kể'",
+         "camera_vi": "Wide Shot · Dolly Out · Golden Hour · Atmospheric Haze"},
         {"scene": "N", "speaker": "Dave", "grade": "C", "joke": 21,
          "vo": "Hi. I'm Dave. I deliver food. My rating is 4.1 stars, mostly because I get lost.",
          "action": ("Dave gives a small awkward wave to the camera, pats the red backpack, then shrugs, a little "
@@ -65,7 +74,7 @@ EP = {
                     "streetlight; mist at street level; shallow focus with the clock tower soft behind."),
          "shot_vi": "Dave đứng bên xe đạp dưới đèn đường sau mưa, tháp đồng hồ phía sau",
          "camera_vi": "Medium Close-Up · Push In · Practical Light (đèn đường) · Mist · Shallow Focus"},
-        {"scene": "K", "speaker": "Clockmaker", "grade": "C",
+        {"scene": "K", "speaker": "Clockmaker", "grade": "C", "plot": True,
          "vo": "You're late, Dave. Everyone is. Take the shortcut behind the clock tower. And whatever happens, keep walking.",
          "action": ("The Clockmaker hands Dave the paper bag, holds it a second longer than normal, looks at him over "
                     "her glasses with a knowing smile; behind her every clock seems to tick at once."),
@@ -92,27 +101,20 @@ EP = {
          "on_screen": ["Dave"],
          "shot_vi": "Cận trung Dave cười gượng, tự trấn an",
          "camera_vi": "Medium Close-Up · Locked-Off · Practical Light · Fog"},
-        {"scene": "D", "speaker": "Narrator", "grade": "C",
-         "vo": "At the last stroke of the clock, the alley ended. And the desert began.",
-         "action": ("The tower bell strikes; Dave walks slowly toward the glowing fog, sand starting to blow past his "
-                    "sneakers; his silhouette is swallowed by the golden light."),
-         "camera": ("Follow shot from behind Dave, low angle, as he walks into the glowing fog; backlit silhouette; "
-                    "volumetric shafts of golden light through the fog; dust and sand blowing toward the camera."),
-         "shot_vi": "Dave bước vào làn sương phát sáng, cát bay ngược vào ngõ",
-         "camera_vi": "Follow Shot · Low Angle · Silhouette/Backlight · Volumetric Light · Dust and Sand"},
-        {"scene": "E", "speaker": "Dave", "grade": "C", "joke": 24,
-         "vo": "So that's my job now. Every order, a different century. Same hoodie. Next stop: Egypt.",
-         "action": ("Dave stands on the sand holding the paper bag, looks over his shoulder at the half-built pyramid, "
-                    "back to the lens, tugs his red hoodie, resigned but curious."),
-         "camera": ("Wide shot, slow dolly out from Dave as he talks to the camera, revealing the desert and the "
-                    "half-built pyramid far behind; golden sunrise light; atmospheric haze."),
-         "shot_vi": "Bình minh trên sa mạc Giza, Dave cầm túi đồ ăn, kim tự tháp xây dở phía xa",
-         "camera_vi": "Wide Shot · Dolly Out · Golden Hour · Atmospheric Haze"},
+        {"scene": "D", "speaker": "Dave", "grade": "C", "joke": 31,
+         "vo": "Okay, the alley is getting sandier. That's normal. Ohio is very sandy. Right?",
+         "action": ("The tower bell strikes; Dave walks slowly toward the camera holding the paper bag, glowing golden "
+                    "fog filling the alley behind him and sand blowing past his sneakers; he looks down at the sand, "
+                    "then up into the lens, forcing calm."),
+         "camera": ("Medium shot, slow dolly back in front of Dave as he walks and talks to the camera, low angle; "
+                    "backlit by the glowing fog; volumetric shafts of golden light; sand blowing toward the lens."),
+         "shot_vi": "Dave đi về phía ống kính, sương vàng và cát tràn vào ngõ sau lưng, tự trấn an",
+         "camera_vi": "Medium Shot · Dolly Back · Low Angle · Backlight · Volumetric Light · Dust and Sand"},
     ],
     "sources": [
         "**C (hư cấu toàn tập)** · Dave, bà thợ đồng hồ, GPS, chuyện xuyên không. Tập này không đưa kiến thức lịch "
         "sử, chỉ giới thiệu nhân vật và luật chơi của kênh.",
-        "Cảnh cuối nối thẳng vào tập 1 (`ep01-dave-giza`): kim tự tháp đang xây dở, khoảng 2560 TCN.",
+        "Mở bằng cảnh Dave đã ở sa mạc (cold open), rồi kể lại. Câu cuối \"Ohio is very sandy\" vòng về cảnh mở, người xem dễ xem lại. Nối thẳng vào tập 1 (`ep01-dave-giza`), khoảng 2560 TCN.",
         "Bà thợ đồng hồ là mối bí ẩn để dành: các tập sau có thể hé lộ dần bà là ai, vì sao chọn Dave.",
     ],
     "anachronisms": [

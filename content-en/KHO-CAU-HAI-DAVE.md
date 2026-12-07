@@ -5,17 +5,18 @@ Luật giống kho câu hài Anh Tư:
 - Mỗi câu chỉ dùng **một lần** trên cả kênh. Bộ dựng `build_pov.py` báo lỗi nếu số câu đã dùng ở tập khác.
 - Có thể sửa chữ cho khớp cảnh, nhưng giữ ý chính.
 - Câu nào đã dùng thì ghi tên tập sau nó.
+- **Luật hook (từ tập 1 viết lại):** clip 1 do Dave nói, đang ở giữa sự việc, câu đầu là tình huống ngớ ngẩn chứ không kể lại. Mỗi clip phải có câu hài hoặc một sự thật hạng A/B. Tập về thời xưa không dùng người dẫn chuyện: Dave hỏi ngu ngơ, người xưa đáp bằng kiến thức có nguồn.
 
 ## Câu đến nơi
 
-1. "Nobody here ordered a burrito." · *đã dùng: ep01-dave-giza*
+1. "Nobody here ordered a burrito."
 6. "No signal. Of course. I'm about four thousand years too early for Wi-Fi."
 7. "I told the customer ten minutes. That was four thousand years ago."
 14. "Every era, same question: who's the weird guy in the hoodie? It's me. I'm the guy."
 
 ## Dave yếu và lúng túng
 
-2. "Strong arms? No. Strong back? No. Fine. You carry the beer." (người khác nói với Dave) · *đã dùng: ep01-dave-giza*
+2. "Strong arms? No. Strong back? No. Fine. You carry the beer." (người khác nói với Dave)
 9. "I can't assemble a bookshelf. These guys are stacking mountains."
 10. "Back home I take the elevator to the second floor."
 11. "I asked for a break. He laughed for a full minute."
@@ -25,15 +26,15 @@ Luật giống kho câu hài Anh Tư:
 
 ## So với đời shipper
 
-3. "Paid in bread and beer? Honestly, better benefits than my actual job." · *đã dùng: ep01-dave-giza*
-4. "My crew back home is called 'Dave, answer your phone.'" · *đã dùng: ep01-dave-giza*
+3. "Paid in bread and beer? Honestly, better benefits than my actual job."
+4. "My crew back home is called 'Dave, answer your phone.'"
 8. "My step counter would be so proud. If it still worked."
 12. "My customer rating is going to be terrible."
 16. "Somewhere, a burrito is getting cold. Four thousand years from now."
 
 ## Chấm sao cuối tập (mỗi tập một biến thể, không lặp số sao và câu kèm)
 
-5. "Five stars." · *đã dùng: ep01-dave-giza*
+5. "Five stars."
 13. "Warm beer, crunchy bread, no phone. Four and a half stars."
 19. "History class made this look easy. History class lied. Three stars, for honesty."
 
@@ -42,4 +43,15 @@ Luật giống kho câu hài Anh Tư:
 21. "My rating is 4.1 stars, mostly because I get lost." · *đã dùng: ep00-dave-intro*
 22. "Shortcut found. You'll save eleven minutes. And roughly four thousand five hundred years." (GPS nói) · *đã dùng: ep00-dave-intro*
 23. "Did the GPS just say 'years'? No. I'm sure it's fine. It's always fine." · *đã dùng: ep00-dave-intro*
-24. "Every order, a different century. Same hoodie." · *đã dùng: ep00-dave-intro*
+24. "Every order, a different century. Same hoodie."
+
+## Tập 1 viết lại: Dave hỏi ngu ngơ, người xưa đáp
+
+25. "I'm a food delivery guy, and I'm building a pyramid. Where's the elevator?" · *đã dùng: ep01-dave-giza*
+26. "Elevator? We have ropes, sledges, and wet sand. And now we have you." (đốc công nói) · *đã dùng: ep01-dave-giza*
+27. "Lunch is bread and beer. Every day. Is this a punishment, or the best job ever?" · *đã dùng: ep01-dave-giza*
+28. "I joined the crew. My title: Weakest Friend of Khufu. It's going on my résumé." · *đã dùng: ep01-dave-giza*
+29. "And I pulled one rope. Five stars." · *đã dùng: ep01-dave-giza*
+30. "Ten minutes ago I was delivering a burrito in Ohio. Now I'm in ancient Egypt." · *đã dùng: ep00-dave-intro*
+
+31. "Okay, the alley is getting sandier. That's normal. Ohio is very sandy. Right?" · *đã dùng: ep00-dave-intro*

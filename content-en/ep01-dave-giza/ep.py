@@ -6,7 +6,7 @@ EP = {
     "grade": "filmic",
     "title_vi": "Dave xuyên không về công trường Đại Kim tự tháp (khoảng 2560 TCN)",
     "title_en": "POV: Delivery guy wakes up building the Great Pyramid",
-    "hook": "Delivery guy took a shortcut… · Giza, c. 2560 BC",
+    "hook": "POV: Delivery guy wakes up building the Great Pyramid",
     "end_card": "Where should Dave wake up next? 👇",
     "style": ("Period look for everyone except Dave (Egypt, Fourth Dynasty, reign of Khufu, c. 2560 BC): workers are "
               "Egyptian men with short cropped black hair or shaved heads, bare chests, plain off-white linen kilts, "
@@ -24,31 +24,39 @@ EP = {
             "voice": ("Voice: Foreman = a deep, gravelly male voice around 45, firm and amused, slow, a light "
                       "unplaceable accent; never shouting, never cruel."),
         },
+        "Worker": {
+            "vi": "Thợ kéo đá khoảng 25 tuổi, hư cấu, không tên. Thân thiện, tự hào về đội mình, coi Dave như em út.",
+            "look": ("a friendly Egyptian worker around 25, short cropped black hair, lean and muscular, bare chest, "
+                     "plain off-white linen kilt, barefoot, a warm easy smile, proud of his crew."),
+            "voice": ("Voice: Worker = a warm, bright male voice around 25, relaxed and proud, a light unplaceable "
+                      "accent; friendly, never mocking."),
+        },
     },
     "scenes": {
-        "A": {"on_screen": ["Dave"],
-              "text": ("Cinematic medium shot at sunrise on a sandy rise at the edge of the Giza plateau: Dave stands "
-                       "in the foreground in the lower half of the frame, confused, his red delivery backpack on, "
-                       "looking into the lens; behind him the vast construction site, a workers' village of mudbrick "
-                       "houses with bread-oven smoke, long lines of tiny workers, and the half-built Great Pyramid "
-                       "rising in the upper third against a pink sky.")},
-        "F": {"on_screen": ["Dave", "Foreman"],
-              "text": ("Cinematic shot under a reed-mat awning beside a mudbrick bakery in the morning: rows of "
-                       "conical clay bread moulds in glowing coals, steam and smoke, men in linen kilts carrying "
-                       "baskets of loaves; the Foreman stands facing Dave and hands him a huge clay beer jar; Dave in "
-                       "his red hoodie holds it awkwardly with both arms; dappled light through the reeds.")},
-        "H": {"on_screen": ["Dave"],
-              "text": ("Epic cinematic high wide shot in hard sunlight of a long mudbrick ramp on the side of the "
-                       "unfinished Great Pyramid: a team of about thirty men in linen kilts hauling one huge limestone "
-                       "block on a wooden sledge with thick ropes, one man in front pouring water from a clay jar onto "
-                       "the sand; at the very end of the rope, small but readable by his red hoodie and red backpack, "
-                       "Dave pulls with all his weight; dust in the sunlight; more teams far away up the ramp.")},
         "C": {"on_screen": ["Dave"],
-              "text": ("Cinematic medium close-up in hard sunlight on the construction ramp: Dave grips a thick "
-                       "palm-fibre rope with both hands, sweating, red backpack still on, looking into the lens; "
-                       "behind him a row of Egyptian workers in linen kilts pulling the same rope in rhythm, one "
-                       "limestone block on a block face shows a short line of red ochre marks (abstract strokes, not "
-                       "letters); dust drifting.")},
+              "text": ("Cinematic medium close-up in hard sunlight on a mudbrick ramp of the unfinished Great Pyramid: "
+                       "Dave mid-haul, gripping a thick palm-fibre rope with both hands, leaning back with all his "
+                       "weight, sweating, red backpack still on, looking into the lens; behind him a row of Egyptian "
+                       "workers in linen kilts pulling the same rope in rhythm; a huge limestone block on a wooden "
+                       "sledge behind them; dust drifting.")},
+        "R": {"on_screen": ["Dave", "Foreman"],
+              "text": ("Epic cinematic high wide shot in hard sunlight of a long mudbrick ramp on the side of the "
+                       "unfinished Great Pyramid: about thirty men in linen kilts hauling one huge limestone block on "
+                       "a wooden sledge, one man pouring water from a clay jar onto the sand in front of it; the "
+                       "Foreman stands beside the rope line in the foreground with his measuring staff, looking at "
+                       "Dave, who is the last man on the rope, readable by his red hoodie and red backpack; more "
+                       "teams far away up the ramp; dust in the sunlight.")},
+        "F": {"on_screen": ["Dave", "Worker"],
+              "text": ("Cinematic shot under a reed-mat awning beside a mudbrick bakery at midday: rows of conical "
+                       "clay bread moulds in glowing coals, steam and smoke, a line of workers in linen kilts "
+                       "collecting rations; the Worker stands next to Dave and has just handed him a cone-shaped loaf "
+                       "and a big clay beer jar; Dave in his red hoodie holds both awkwardly; dappled light through "
+                       "the reeds.")},
+        "M": {"on_screen": ["Dave"],
+              "text": ("Cinematic medium shot in warm afternoon light on the ramp: Dave stands beside a cut limestone "
+                       "block, one hand on it, looking into the lens; on the block face a short line of red ochre "
+                       "crew marks (abstract strokes, not letters); behind him the crew of workers in linen kilts "
+                       "resting on the rope, a few grinning at him; the pyramid's stepped core rising above.")},
         "T": {"on_screen": ["Dave"],
               "text": ("Cinematic wide shot at sunset: Dave sits on a cut limestone block in the lower third, "
                        "exhausted, the empty beer jar beside him, looking into the lens; behind and above him the "
@@ -56,51 +64,53 @@ EP = {
                        "empty sky above for the end title.")},
     },
     "clips": [
-        {"scene": "A", "speaker": "Dave", "grade": "C", "joke": 1,
-         "vo": "I was delivering a burrito, took a shortcut, and now I'm in ancient Egypt. Nobody here ordered a burrito.",
-         "action": ("Dave talks straight to the camera, tugs the strap of his red backpack, glances "
-                    "back over his shoulder at the pyramid, then back to the lens, lost."),
-         "camera": ("Medium shot, slow dolly out from Dave as he talks to the camera, revealing the vast construction "
-                    "site and the half-built pyramid behind him; golden sunrise light; dust in the air; 35mm."),
-         "shot_vi": "Dave đứng trên đồi cát, công trường và kim tự tháp phía sau",
-         "camera_vi": "Medium Shot · Dolly Out (lộ công trường) · Golden Hour · Dust · 35mm"},
-        {"scene": "F", "speaker": "Foreman", "grade": "A", "joke": 2,
-         "vo": "New one! Strong arms? No. Strong back? No. Fine. You carry the beer.",
-         "action": ("The Foreman looks Dave up and down, pokes his skinny arm with one finger, sighs, and pushes the "
-                    "huge beer jar into his arms; Dave staggers a little under the weight."),
-         "camera": ("Over-the-shoulder from behind Dave toward the Foreman, eye level, locked-off; dappled light "
-                    "through the reed awning; steam from the bread ovens behind."),
-         "on_screen": ["Dave", "Foreman"],
-         "shot_vi": "Qua vai Dave: đốc công nhìn Dave từ đầu đến chân, giao vò bia",
-         "camera_vi": "Over-the-Shoulder · Locked-Off · Eye Level · Dappled Light · Steam"},
-        {"scene": "F", "speaker": "Dave", "grade": "A", "joke": 3,
-         "vo": "Wait, they pay us? In bread and beer? Honestly, better benefits than my actual job.",
-         "action": ("Dave turns to the camera hugging the beer jar, eyes wide, then nods slowly, impressed, as a "
-                    "worker passes behind him with a basket of warm loaves."),
-         "camera": ("Medium close-up of Dave holding the heavy beer jar, slow push in as he talks to the camera; "
-                    "dappled light through the reed awning; 85mm."),
-         "on_screen": ["Dave"],
-         "shot_vi": "Cận trung Dave ôm vò bia, ngạc nhiên vì được trả công",
-         "camera_vi": "Medium Close-Up · Push In · Dappled Light · 85mm"},
-        {"scene": "H", "speaker": "Narrator", "grade": "B",
-         "vo": "Each block weighs over two tons. Teams haul them on sledges, wetting the sand so they slide.",
-         "action": ("The whole team leans into the ropes together and the sledge slides forward; water darkens the "
-                    "sand in front of it; at the end of the rope Dave is dragged forward a step, still pulling."),
-         "camera": ("Crane up from the ropes to a high wide view of the hauling team on the ramp, Dave the last man "
-                    "on the rope; hard sun; dust kicked up by the sledge."),
-         "shot_vi": "Cẩu lên toàn cảnh đội kéo khối đá, Dave cuối dây, nhỏ xíu",
-         "camera_vi": "Crane Up · High Angle (kết) · Hard Light · Dust"},
-        {"scene": "C", "speaker": "Dave", "grade": "A", "joke": 4,
-         "vo": "Our crew is called 'Friends of Khufu.' Back home my crew is called 'Dave, answer your phone.'",
-         "action": ("Dave pulls on the rope in rhythm with the men behind him, tilts his head toward the red marks on "
-                    "the block as he says the crew name, then grimaces at the camera."),
+        {"scene": "C", "speaker": "Dave", "grade": "C", "joke": 25,
+         "vo": "I'm a food delivery guy, and I'm building a pyramid. Where's the elevator?",
+         "action": ("From the very first frame Dave is already straining on the rope, mid-pull, feet sliding in the "
+                    "sand; he turns his head to the camera and says the line through gritted teeth, then looks up the "
+                    "ramp, desperate."),
          "camera": ("Medium close-up of Dave pulling the rope and talking to the camera, tracking shot alongside at "
                     "walking pace, shoulder level; hard sun; dust; the crew pulling behind him in a repeating "
                     "pattern."),
-         "shot_vi": "Cận trung Dave kéo dây, đội thợ kéo nhịp nhàng phía sau",
+         "shot_vi": "HOOK giây 0: Dave đang kéo dây, quay sang ống kính hỏi thang máy",
          "camera_vi": "Medium Close-Up · Tracking Shot · Shoulder Level · Hard Light · Repetition and Pattern"},
-        {"scene": "T", "speaker": "Dave", "grade": "A", "joke": 5,
-         "vo": "No cranes. No trucks. And for 3,800 years, nothing humans build will be taller. Five stars.",
+        {"scene": "R", "speaker": "Foreman", "grade": "B", "joke": 26,
+         "vo": "Elevator? We have ropes, sledges, and wet sand. And now we have you. Pull!",
+         "action": ("The Foreman turns toward Dave at the end of the rope, deadpan, points his staff up the ramp; the "
+                    "whole team leans into the ropes and the sledge slides forward on the darkened wet sand; Dave is "
+                    "dragged a step."),
+         "camera": ("Crane up from the Foreman beside the ropes to a high wide view of the hauling team on the ramp, "
+                    "Dave the last man on the rope; hard sun; dust kicked up by the sledge."),
+         "shot_vi": "Đốc công đáp tỉnh bơ, cẩu lên toàn cảnh đội kéo, Dave cuối dây nhỏ xíu",
+         "camera_vi": "Crane Up · High Angle (kết) · Hard Light · Dust"},
+        {"scene": "F", "speaker": "Dave", "grade": "A", "joke": 27,
+         "vo": "Lunch is bread and beer. Every day. Is this a punishment, or the best job ever?",
+         "action": ("Dave stares at the loaf in one hand and the beer jar in the other, then turns to the camera, "
+                    "genuinely torn, as the Worker beside him tears into his own bread."),
+         "on_screen": ["Dave", "Worker"],
+         "camera": ("Medium shot of Dave holding the bread and beer, slow push in as he talks to the camera; dappled "
+                    "light through the reed awning; steam from the ovens behind; 50mm."),
+         "shot_vi": "Dave cầm bánh mì và vò bia, phân vân: hình phạt hay việc tốt nhất đời",
+         "camera_vi": "Medium Shot · Push In · Dappled Light · Steam · 50mm"},
+        {"scene": "F", "speaker": "Worker", "grade": "A",
+         "vo": "It's our wages, friend. We're not slaves. Our crew even has a name: Friends of Khufu.",
+         "action": ("The Worker claps Dave on the shoulder, proud, and lifts his loaf like a toast while he talks; "
+                    "Dave nods slowly, impressed."),
+         "on_screen": ["Dave", "Worker"],
+         "camera": ("Over-the-shoulder from behind Dave toward the Worker, eye level, locked-off; dappled light "
+                    "through the reed awning; steam from the bread ovens behind."),
+         "shot_vi": "Qua vai Dave: anh thợ giải thích được trả công, đội có tên",
+         "camera_vi": "Over-the-Shoulder · Locked-Off · Eye Level · Dappled Light · Steam"},
+        {"scene": "M", "speaker": "Dave", "grade": "C", "joke": 28,
+         "vo": "I joined the crew. My title: Weakest Friend of Khufu. It's going on my résumé.",
+         "action": ("Dave pats the red crew marks on the block, proudly, then glances back as two workers behind him "
+                    "grin and flex; he turns back to the camera, deflated but still proud."),
+         "camera": ("Medium shot of Dave beside the marked block, slow dolly in as he talks to the camera, low angle; "
+                    "warm afternoon side light; the crew behind slightly out of focus."),
+         "shot_vi": "Dave khoe dấu đội trên đá, được phong 'bạn yếu nhất của Khufu'",
+         "camera_vi": "Medium Shot · Dolly In · Low Angle · Side Light · Shallow Focus"},
+        {"scene": "T", "speaker": "Dave", "grade": "A", "joke": 29,
+         "vo": "Humans won't build anything taller for 3,800 years. And I pulled one rope. Five stars.",
          "action": ("Dave, exhausted on the block, looks back up at the glowing pyramid, then turns to the camera and "
                     "holds up five fingers, deadly serious."),
          "camera": ("Wide shot of Dave sitting on the stone block talking to the camera, locked-off, the pyramid "
@@ -109,15 +119,15 @@ EP = {
          "camera_vi": "Wide Shot · Static Locked-Off · Golden Hour · Negative Space (trên)"},
     ],
     "sources": [
-        "**C (hư cấu)** · Dave, đốc công, mọi lời thoại. Chuyện xuyên không là trò đùa của kênh.",
+        "**C (hư cấu)** · Dave, đốc công, anh thợ, mọi lời thoại. Chuyện xuyên không là trò đùa của kênh.",
         "**A** · Đại Kim tự tháp xây dưới thời Khufu, khoảng 2580–2560 TCN. Năm ghi \"c. 2560 BC\".",
         "**A** · Làng thợ Heit el-Ghurab có lò bánh mì, nơi ủ bia, nhiều xương gia súc (khai quật của Mark Lehner, "
         "Zahi Hawass). Thợ được trả bằng khẩu phần bánh mì và bia.",
         "**A−** · Thợ không phải nô lệ. Giới khảo cổ hiện nay cho là một lõi thợ thường trực cộng dân đi làm theo "
-        "đợt. Câu \"they pay us\" là cách nói đơn giản hóa: trả bằng khẩu phần, không có tiền.",
+        "đợt. Câu \"It's our wages\" là cách nói đơn giản hóa: trả bằng khẩu phần, không có tiền.",
         "**A** · Các đội thợ có tên vẽ bằng sơn đỏ trên đá, ví dụ \"Friends of Khufu\" (dấu vẽ trong các khoang "
         "phía trên phòng vua).",
-        "**A / B** · Khối đá trung bình khoảng 2,5 tấn (A). Tưới nước trước xe trượt: thấy trong tranh mộ "
+        "**A / B** · Khối đá trung bình khoảng 2,5 tấn (A). Câu đốc công nói dây, xe trượt, cát ướt. Tưới nước trước xe trượt: thấy trong tranh mộ "
         "Djehutihotep, muộn hơn khoảng 700 năm, ở Giza chưa có bằng chứng trực tiếp (B).",
         "**A** · Công trình cao nhất do người xây trong khoảng 3.800 năm, tới tháp nhà thờ Lincoln (khoảng năm 1311).",
     ],
@@ -126,9 +136,10 @@ EP = {
         "Lạc đà, ngựa, bánh xe, sắt, khăn xếp: thời này chưa có.",
         "Kim tự tháp phải đang xây dở (lõi bậc thang, có dốc), không được nhẵn và có đỉnh.",
         "Đốc công không được giơ gậy đánh ai. Không có roi vọt.",
+        "Anh thợ và đội thợ trêu Dave thân thiện, không chế giễu ác ý.",
         "Hoodie và ba lô của Dave không được có logo hay chữ.",
     ],
-    "post": """Delivery guy takes a shortcut. Wakes up in 2560 BC. Gets handed the beer. 🏜️
+    "post": """Delivery guy takes a shortcut. Wakes up in 2560 BC. Asks where the elevator is. 🏜️
 
 Fun fact: the pyramid builders weren't slaves — they were paid in bread and beer, and their crews had names.
 

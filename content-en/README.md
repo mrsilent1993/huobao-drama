@@ -9,11 +9,11 @@ Short video tiếng Anh. **Dave**, một anh shipper người Mỹ, đi tắt kh
 | Độ dài | 6 clip × 10 giây = 60 giây | |
 | Tỷ lệ khung | **9:16** (đổi được bằng `"aspect"` trong `ep.py`) | ✔ (có trong prompt) |
 | Lời | Mỗi clip **một người nói** trong khoảng 0,4–9,2 giây, 10–19 từ tiếng Anh. Muse tạo giọng và khớp môi theo khối giọng cố định | ✔ |
-| Người nói | Dave; người thời đó (hư cấu, không tên, khai trong `cast`); người dẫn chuyện ngoài khung, chỉ cho cảnh hoành tráng kèm số liệu | ✔ |
-| Hài | Nhắm vào Dave, lấy từ kho câu hài, mỗi tập ít nhất một câu, không lặp giữa các tập | ✔ |
+| Người nói | Dave nói ít nhất 3 clip; người thời đó (hư cấu, không tên, khai trong `cast`) đáp câu hỏi ngu ngơ của Dave bằng kiến thức có nguồn. **Tập về thời xưa không có người dẫn chuyện**; tập intro tối đa một clip | ✔ |
+| Hài | Nhắm vào Dave, lấy từ kho câu hài, không lặp giữa các tập. **Mỗi clip phải có câu hài hoặc một sự thật hạng A/B**; tối đa một clip chỉ để dẫn truyện (`plot`) | ✔ |
 | Nhân vật thật | Không nói; chỉ quay lưng hoặc ở xa | |
 | Phụ đề | Mỗi dòng ≤32 ký tự (16:9 là 42), mỗi thẻ ≤2 dòng | ✔ |
-| 2 giây đầu | Chữ to: tình huống của Dave và năm | |
+| **Hook giây 0** | Clip 1 là Dave nói câu hài, **đang ở giữa sự việc** (đang kéo đá, đang đứng giữa sa mạc), không kể lại. Chữ to 2 giây đầu dạng "POV: …" | ✔ (clip 1) |
 | Cuối | Dave chấm sao, rồi chữ "Where should Dave wake up next? 👇" | |
 | Sử liệu | Mỗi clip xếp A/B/C; lời thoại hư cấu ghi C | ✔ |
 | An toàn | Không máu, không thương tích, không roi vọt, không cảnh chết, không mặt trẻ em, không cờ, không chữ trên hình; không đồ hiện đại ngoài bộ đồ của Dave | ✔ (chèn vào mọi prompt) |
@@ -45,8 +45,8 @@ Short video tiếng Anh. **Dave**, một anh shipper người Mỹ, đi tắt kh
 
 | # | Thời đại | Trạng thái |
 |---|---|---|
-| 0 | Intro: Dave là ai, vì sao xuyên không (`ep00-dave-intro`) | Bản nháp 9:16, chờ anh duyệt |
-| 1 | Dave ở công trường Đại Kim tự tháp, khoảng 2560 TCN (`ep01-dave-giza`) | Bản nháp 9:16, chờ anh duyệt |
+| 0 | Intro: Dave là ai, vì sao xuyên không (`ep00-dave-intro`) | Viết lại: mở bằng cảnh sa mạc rồi kể lại, chờ anh duyệt |
+| 1 | Dave ở công trường Đại Kim tự tháp, khoảng 2560 TCN (`ep01-dave-giza`) | Viết lại: hook thang máy, Dave hỏi, người xưa đáp; chờ anh duyệt |
 | 2–5 | Chuỗi Kim tự tháp: làng thợ, đường đá trên sông Nile, mỏ đá, kim tự tháp lúc mới xong | Đề xuất, chờ anh chốt |
 | sau | La Mã, Mông Cổ, Viking, Edo, Venice, Con đường tơ lụa, Aztec, London thời Victoria, Đại Việt thời Lý | Gợi ý |
 

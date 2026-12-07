@@ -1,89 +1,77 @@
 1
-00:00:00,400 --> 00:00:04,105
-I was delivering a
-burrito, took a shortcut,
+00:00:00,400 --> 00:00:07,169
+I'm a food delivery guy,
+and I'm building a pyramid.
 
 2
-00:00:04,105 --> 00:00:06,884
-and now I'm in ancient Egypt.
+00:00:07,169 --> 00:00:09,200
+Where's the elevator?
 
 3
-00:00:06,884 --> 00:00:09,200
-Nobody here ordered a burrito.
+00:00:10,400 --> 00:00:11,029
+Elevator?
 
 4
-00:00:10,400 --> 00:00:11,754
-New one!
+00:00:11,029 --> 00:00:15,429
+We have ropes,
+sledges, and wet sand.
 
 5
-00:00:11,754 --> 00:00:13,108
-Strong arms?
+00:00:15,429 --> 00:00:18,571
+And now we have you.
 
 6
-00:00:13,108 --> 00:00:13,785
-No.
+00:00:18,571 --> 00:00:19,200
+Pull!
 
 7
-00:00:13,785 --> 00:00:15,138
-Strong back?
+00:00:20,400 --> 00:00:23,150
+Lunch is bread and beer.
 
 8
-00:00:15,138 --> 00:00:15,815
-No.
+00:00:23,150 --> 00:00:24,250
+Every day.
 
 9
-00:00:15,815 --> 00:00:16,492
-Fine.
+00:00:24,250 --> 00:00:29,200
+Is this a punishment,
+or the best job ever?
 
 10
-00:00:16,492 --> 00:00:19,200
-You carry the beer.
+00:00:30,400 --> 00:00:32,600
+It's our wages, friend.
 
 11
-00:00:20,400 --> 00:00:22,747
-Wait, they pay us?
+00:00:32,600 --> 00:00:34,250
+We're not slaves.
 
 12
-00:00:22,747 --> 00:00:25,093
-In bread and beer?
+00:00:34,250 --> 00:00:39,200
+Our crew even has a
+name: Friends of Khufu.
 
 13
-00:00:25,093 --> 00:00:29,200
-Honestly, better benefits
-than my actual job.
+00:00:40,400 --> 00:00:42,471
+I joined the crew.
 
 14
-00:00:30,400 --> 00:00:33,506
-Each block weighs over two tons.
+00:00:42,471 --> 00:00:45,576
+My title: Weakest
+Friend of Khufu.
 
 15
-00:00:33,506 --> 00:00:39,200
-Teams haul them on sledges,
-wetting the sand so they slide.
+00:00:45,576 --> 00:00:49,200
+It's going on my résumé.
 
 16
-00:00:40,400 --> 00:00:45,059
-Our crew is called 'Friends
-of Khufu.' Back home
+00:00:50,400 --> 00:00:55,093
+Humans won't build anything
+taller for 3,800 years.
 
 17
-00:00:45,059 --> 00:00:49,200
-my crew is called 'Dave,
-answer your phone.'
+00:00:55,093 --> 00:00:58,027
+And I pulled one rope.
 
 18
-00:00:50,400 --> 00:00:51,500
-No cranes.
-
-19
-00:00:51,500 --> 00:00:52,600
-No trucks.
-
-20
-00:00:52,600 --> 00:00:58,100
-And for 3,800 years, nothing
-humans build will be taller.
-
-21
-00:00:58,100 --> 00:00:59,200
+00:00:58,027 --> 00:00:59,200
 Five stars.

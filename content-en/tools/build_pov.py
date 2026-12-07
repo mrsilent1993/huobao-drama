@@ -80,6 +80,24 @@ def check(ep, path):
                 bad.append(f"clip {i}: caption line too long")
     if not any(c.get("joke") for c in ep["clips"]):
         bad.append("no joke from the bank in this episode")
+    # Hook and gag density: short videos live or die on Dave's lines and the first seconds.
+    clips = ep["clips"]
+    if clips[0]["speaker"] != "Dave" or not clips[0].get("joke"):
+        bad.append("clip 1 must be Dave saying a joke from the bank (hook in the first seconds)")
+    if sum(c["speaker"] == "Dave" for c in clips) < 3:
+        bad.append("Dave must speak in at least 3 clips")
+    narr = sum(c["speaker"] == "Narrator" for c in clips)
+    if narr > (1 if ep.get("no") == 0 else 0):
+        bad.append(f"{narr} Narrator clips (period episodes: none, intro: max 1)")
+    plot = 0
+    for i, c in enumerate(clips, 1):
+        if not c.get("joke") and c["grade"] not in ("A", "B"):
+            if c.get("plot"):
+                plot += 1
+            else:
+                bad.append(f"clip {i}: needs a joke or an A/B fact (or mark plot=True, max 1)")
+    if plot > 1:
+        bad.append(f"{plot} plot-only clips (max 1)")
     return bad
 
 
