@@ -112,7 +112,8 @@ EP = {
         {"scene": "T", "speaker": "Dave", "grade": "A", "joke": 29,
          "vo": "Humans won't build anything taller for 3,800 years. And I pulled one rope. Five stars.",
          "action": ("Dave, exhausted on the block, looks back up at the glowing pyramid, then turns to the camera and "
-                    "holds up five fingers, deadly serious."),
+                    "holds up five fingers, deadly serious; then he unzips his red backpack a little, glances in at "
+                    "a crumpled brown paper takeout bag still inside, and zips it shut again."),
          "camera": ("Wide shot of Dave sitting on the stone block talking to the camera, locked-off, the pyramid "
                     "behind him in the upper frame, negative space of sky above for the end title; sunset light."),
          "shot_vi": "Hoàng hôn, Dave ngồi trên khối đá giơ năm ngón tay, kim tự tháp phía sau",

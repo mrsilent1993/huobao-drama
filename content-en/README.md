@@ -12,6 +12,7 @@ Short video tiếng Anh. **Dave**, một anh shipper người Mỹ, đi tắt kh
 | Người nói | Dave nói ít nhất 3 clip; người thời đó (hư cấu, không tên, khai trong `cast`) đáp câu hỏi ngu ngơ của Dave bằng kiến thức có nguồn. **Tập về thời xưa không có người dẫn chuyện**; tập intro tối đa một clip | ✔ |
 | Hài | Nhắm vào Dave, lấy từ kho câu hài, không lặp giữa các tập. **Mỗi clip phải có câu hài hoặc một sự thật hạng A/B**; tối đa một clip chỉ để dẫn truyện (`plot`) | ✔ |
 | Nhân vật thật | Không nói; chỉ quay lưng hoặc ở xa | |
+| Nhịp dựng | `finish.py` cắt mỗi clip thành 3–4 shot bằng zoom số (1,2–3,2 giây/shot); kết bằng mặt Dave giữ 1,5 giây dưới chữ cuối | ✔ (tự động) |
 | Phụ đề | Mỗi dòng ≤32 ký tự (16:9 là 42), mỗi thẻ ≤2 dòng | ✔ |
 | **Hook giây 0** | Clip 1 là Dave nói câu hài, **đang ở giữa sự việc** (đang kéo đá, đang đứng giữa sa mạc), không kể lại. Chữ to 2 giây đầu dạng "POV: …" | ✔ (clip 1) |
 | Cuối | Dave chấm sao, rồi chữ "Where should Dave wake up next? 👇" | |

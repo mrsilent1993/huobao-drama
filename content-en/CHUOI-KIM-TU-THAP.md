@@ -47,9 +47,17 @@ Khung chung của cả chuỗi đã là **Theo chân 1 ngày** (kiểu 9), **H�
 | 9 · phụ thư lại | **Phủ định điều hiển nhiên** (kiểu 12) | Hook: "Everyone thinks slaves built this. The paperwork says otherwise." Bằng chứng: sổ khẩu phần, tên nhóm thợ, nghĩa trang thợ cạnh kim tự tháp (A) |
 | 10 · đo hướng bắc | **Kiểm chứng** (kiểu 10) | Dave đoán kim tự tháp lệch hướng bắc bao nhiêu, lật ở clip cuối: chưa tới một phần mười độ (A) |
 | 11 · đánh bóng đá ốp | **Trước–Sau** (kiểu 8) | Lúc đó: kim tự tháp phủ đá trắng lóa. Bây giờ: lõi đá trơ, lớp ốp đã bị gỡ đi xây Cairo. Cảnh "bây giờ" không người, không biển hiệu, cần luật bối cảnh riêng |
-| 12 · ngày cuối | **Khởi–thừa–chuyển–hợp** (kiểu 7) | Clip 1–3 Dave chia tay mọi người; clip 4 bẻ lái: GPS kêu "Shortcut found"; clip 5–6 Dave biến mất giữa câu, nối sang chuỗi sau |
+| 12 · ngày cuối | **Khởi–thừa–chuyển–hợp** (kiểu 7) | Clip 1–3 Dave chia tay mọi người, tặng Nefer cái burrito; clip 4 bẻ lái: GPS kêu "Shortcut found"; clip 5–6 Dave biến mất giữa câu, nối sang chuỗi sau |
 
 Lưu ý: 12 kiểu lấy từ bản tóm tắt infographic của @midori_tatsuta (bài này dùng để mời đăng ký khóa học). Đây là kinh nghiệm làm nội dung, chưa phải số liệu kiểm chứng (hạng C).
+
+## Luật dựng rút từ phương pháp Zohar Vanunu (thử nghiệm, hạng C)
+
+- **Shot ngắn:** `finish.py` tự cắt mỗi clip 10 giây thành 3–4 shot bằng zoom số, mỗi shot khoảng 1,2–3,2 giây, cắt ở chỗ ngắt câu. Âm thanh chạy liền. Muốn giữ nguyên một shot thì thêm `--no-punch`.
+- **Kết bằng khuôn mặt:** hình cuối của Dave được giữ thêm 1,5 giây, cận hơn, không lời; chữ cuối hiện sau khi Dave nói xong.
+- **Người xem biết điều nhân vật không biết:** mỗi tập cài ít nhất một câu kiểu này. Ví dụ: Dave biết kim tự tháp còn đứng 4.500 năm; Nefer không biết nhật ký Merer sẽ được tìm thấy năm 2013.
+- **Gài từ đầu, trả ở cuối: túi burrito.** Ở intro Dave cầm túi đồ ăn; cuối tập 1 Dave hé ba lô, thấy túi giấy vẫn còn đó. Thỉnh thoảng một tập cho Dave liếc hoặc vỗ ba lô, không nói gì. Ngày 12 trả: Dave tặng cái burrito nguội 4.500 năm cho Nefer, đúng lúc GPS kêu "Shortcut found".
+- Các con số của Zohar (100M+ view) là ông tự báo, chưa kiểm chứng. Quy tắc nào giữ hay bỏ sẽ quyết theo số liệu giữ chân người xem của chính kênh.
 
 **Nối sang chuỗi sau:** cuối ngày 12, GPS kêu "Shortcut found", và Dave bị kéo sang thời đại khác.
 
