@@ -1378,6 +1378,94 @@ SUA_HAI = {
                       final="Anh Tư showing his old palms on the rampart"),
 }
 
+# 07/12: tập 3 làm lại "thật hoành tráng" theo ngữ pháp máy quay mới (NGU-PHAP-MAY-QUAY-MUSE.md): mỗi clip một công thức,
+# hoành tráng bằng tầm vóc (cẩu máy có mốc tiền cảnh, nhìn thẳng từ trên cao, time-lapse), đám đông chỉ ở xa trong khói,
+# rõ hai phe; lời thoại cũ giữ nguyên (đã qua kiểm tra), chỉ thay hình.
+NOI_DUNG["c3"] = dict(
+    hook="Không trèo được tường… / thì đắp một quả đồi",
+    chon=[K("UC", "tu", "Thành cao gấp năm lần em. / Cai đội bảo: / không trèo, mình đắp. / Đắp đến khi nào? / Đến khi… / em cao bằng nó.",
+            "One continuous crane down, golden dawn: it starts as a high establishing wide over the siege, the tall grey walls of "
+            "Ung Châu ringed on all sides by the Lý siege camp, thin columns of cooking smoke rising, two or three pale layers of "
+            "mist in the valleys; the camera descends steadily along the outside of the wall, the bricks sliding past as "
+            "foreground parallax, and settles at human scale at the foot of the wall, camera slightly below eye height, on "
+            "Anh Tư with his shoulder pole; he looks all the way up, then measures himself against the wall with a flat hand "
+            "over his head and speaks to the camera, deadpan; his voice begins as the camera comes down; only Anh Tư speaks.",
+            "dawn wind along the wall, distant drums, a low choir swelling then dropping away for the voice",
+            "Anh Tư with his hand flat over his head, the huge wall towering behind",
+            "Function: Hook: the scale of the wall against one small soldier (plants the callback). Emotion: awe played lightly.",
+            dem=False, label="Ung Châu · đầu năm 1076"),
+          K("TT", "tre", "Ung Châu tường cao, / hào sâu, / có Tô Giám giữ. / Cứ để chúng vây / cho mỏi tay.",
+            "Static, symmetrical frame within a frame, 50mm, seen through the open carved doorway of the hall: warm golden "
+            "shafts of sun fall through the high windows, dust motes hanging in them; the young official leans back at ease "
+            "with his teacup and speaks with a light smile while the red-robed men nod; in the near foreground, soft at first, "
+            "the old minister's hand rests by his own cup; on the last words a rack focus over two seconds from the young "
+            "official to the old minister's hand in the foreground, setting his cup down a little too hard.",
+            "tea poured, an easy laugh, a cup set down hard", "the old minister's hand on his cup, sharp in the foreground",
+            "Function: Song confidence, with one doubter. Emotion: complacency.", label=B),
+          dict(K("UC", "narr", "Ngày đêm, / hàng vạn bao đất / chất sát chân tường. / Trên thành, / tên đá trút xuống, / ụ đất vẫn cao lên.",
+                 "Bird's-eye view straight down from a great height, camera locked, time-lapse: long human chains of tiny Lý "
+                 "soldiers in indigo pass earth sacks hand to hand toward the foot of the wall like ant trails, and the earth "
+                 "ramp grows like a hill against the grey bricks; cloud shadows sweep across, the light cycles from golden day "
+                 "to blue-hour night with pale torches and back to dawn; along the top edge of the frame the wall, with tiny "
+                 "Song archers in red-brown, and only faint streaks falling onto a roof of round rattan shields; nobody is hit.",
+                 "a work chant, thousands of footsteps, creaking poles, a deep drum pulse, arrows hissing far away",
+                 "the ramp nearly at the crenellations seen from straight above",
+                 "Function: The method, patience as a weapon, shown as scale. Emotion: grim endurance.", dem=False),
+               an_toan=True, ro_phe=True),
+          K("UC", "tu", "Bên kia bảo: / vây cho mỏi tay. / Đúng thế. / Tối về / em cầm bát cơm… / mà tay vẫn gánh.",
+            "Medium, 50mm, low-key firelight from one small cooking fire beside him, most of the frame in deep shadow, steam "
+            "rising from his bowl of rice: Anh Tư sits on an earth sack, but his arms rise on their own to shoulder height as "
+            "if carrying a pole, lifting the bowl with them; he stares at the bowl, then at the camera; a very slow push-in to "
+            "his deadpan face; only Anh Tư speaks.",
+            "crackling fire, evening insects, a soft plucked string", "Anh Tư holding the rice bowl up like a shoulder pole",
+            "Function: Comic relief (callback to the enemy's line). Emotion: exhausted humor.", dem=True),
+          dict(K("CN", "narr", "Viện binh Tống / từ Quế Châu kéo xuống. / Ở ải Côn Lôn, / quân Lý đã chờ sẵn. / Ung Châu / chỉ còn một mình.",
+                 [(0, 5, "Aerial, very high, slow and level, dawn: the Côn Lôn pass between steep green limestone ridges, two or "
+                         "three pale layers of mist; the long Song relief column in red-brown coats winds up the road like a thin "
+                         "thread, the men only specks."),
+                  (5, 10, "Cut to. Low angle, 35mm, camera slightly below eye height: on the ridge line Lý soldiers in indigo "
+                          "jackets rise out of the brush as dark silhouettes against the bright dawn sky, round rattan shields "
+                          "raised, limbs clearly separated; far below, soft in the mist, the Song column halts; nobody is hurt.")],
+                 "wind in the pass, a single war drum echoing off the cliffs, horses neighing far away, a low choir",
+                 "the shield silhouettes on the ridge, the halted column far below in the mist",
+                 "Function: The relief army is blocked; the city is alone. Emotion: awe, inevitability.",
+                 label="Ải Côn Lôn", geo=True),
+               ro_phe=True),
+          dict(K("UA", "narr", "Ngày thứ 42, / ụ đất cao bằng mặt thành. / Trống trận nổi lên, / quân Lý tràn lên tường. / Ung Châu / thất thủ.",
+                 "One continuous slow crane up, about 6 seconds, dawn: it starts low behind the rows of huge war drums, the "
+                 "drummers' backs and the drum skins in silhouette against the low sun as the foreground anchor, dust jumping off "
+                 "the skins at every beat; the camera rises over them and eases backward to reveal, far away in smoke and golden "
+                 "dust, the dense wall of Lý rattan shields flowing up the long earth ramp toward the crenellations like a tide, "
+                 "bamboo ladders rising on both sides; on the parapet the Song defenders, small and soft in the haze, step back "
+                 "behind their spears; the sun breaks over the top of the wall; no contact, nobody falls.",
+                 "huge war drums, a rising roar far away, wind, a low male choir",
+                 "the shield wall reaching the top of the wall, the sun breaking behind it",
+                 "Function: Climax, the final assault, as scale not violence. Emotion: overwhelming power, no celebration of death.",
+                 slow=True),
+               an_toan=True, ro_phe=True),
+          K("TD", "lao", "Thành cao, hào sâu… / bốn mươi hai ngày / là mất. / Các ngài còn gọi họ / là nước nhỏ nữa không?",
+            "Static, symmetrical wide tableau of the great hall in dim rainy evening light, low-key, the tall doors open behind, "
+            "rain streaming down outside, backlit into silver streaks by the grey sky; the old minister sits at the centre and "
+            "speaks very quietly without raising his eyes from his cup; both factions stand silent around him; a very slow "
+            "push-in toward him; nobody answers.",
+            "rain on the roof tiles, a very quiet voice, silence", "the old minister alone at the centre of the silent hall",
+            "Function: Aftermath on the Song side. Emotion: sober respect.", label=B),
+          dict(K("UT", "tu", "Bốn mươi hai ngày. / Em cao bằng thành rồi… / nhờ đứng trên / đống đất tự gánh. / Cai đội bảo: / mai gánh xuống.",
+                 "Medium, 50mm, golden dawn, one continuous shot: Anh Tư stands on top of the finished earth ramp beside a stone "
+                 "merlon (the foreground anchor), measures himself against the parapet with a flat hand over his head and smiles; "
+                 "on the last words the squad leader below points down at the ramp, Anh Tư's smile freezes and he looks at the "
+                 "camera; then a slow crane up and backward reveals the whole long ramp, the vast Lý camp, cooking smoke and "
+                 "morning mist around the walls, Anh Tư tiny on top; only Anh Tư speaks.",
+                 "wind on the wall, distant voices, the bamboo flute motif rising", "the vast siege seen from above, Anh Tư tiny on the wall",
+                 "Function: Ending and callback to clip 1, with a tag. Emotion: tired pride, humor.", dem=False),
+               ro_phe=True)],
+    mach=["**Làm lại 07/12, bản hoành tráng theo ngữ pháp máy quay mới:** mỗi clip một công thức; hoành tráng bằng tầm vóc, không bằng đám đông gần; rõ hai phe; lời thoại giữ nguyên.",
+          "Mở bằng **cẩu máy hạ xuống** từ toàn cảnh vây thành lúc bình minh xuống chân tường, nơi Anh Tư bé tí: \"đắp đến khi nào? đến khi em cao bằng nó\" → triều Tống nhìn qua khung cửa, **chuyển nét** sang bàn tay lão thần đặt chén mạnh.",
+          "**Nhìn thẳng từ trên cao, time-lapse:** hàng vạn bao đất chuyền như đàn kiến, ngày sang đêm sang sáng, ụ đất mọc thành đồi → Anh Tư bên bếp lửa (**ánh lửa tối, hơi nước, tiến chậm vào mặt**): \"tay vẫn gánh\" → ải Côn Lôn: **bay cao** trên đèo sương, quân Lý hiện **bóng đen trên nền trời**, viện binh Tống dừng.",
+          "Ngày 42: **cẩu lên từ sau hàng trống** (bóng đen, bụi nhảy trên mặt trống) lộ tường khiên tràn lên ụ đất như thủy triều, không ai ngã → triều Tống trong mưa (**bố cục cân đối, mưa bắt sáng**): \"còn gọi họ là nước nhỏ?\" → kết: Anh Tư \"cao bằng thành rồi… mai gánh xuống\", **cẩu lên** lộ cả trận vây, Anh Tư tí hon trên tường."],
+    lich_su_them=["**Sử chép (A/B):** viện binh Tống từ Quế Châu bị quân Lý chặn ở ải Côn Lôn, không đến được Ung Châu (video không nêu tên, không nêu số người chết)."])
+MAY_QUAY.add("c3")
+
 _CU = EPS
 EPS = {}
 for _k, _nd in NOI_DUNG.items():
@@ -1428,6 +1516,13 @@ for _k, _e in EPS.items():
 # 05/12: chữ chú thích phe trên màn hình (từ tập 8): người xem biết bên nào là quân Tống, bên nào là quân Lý.
 # {tập: {clip: [(giây đầu, giây cuối, chữ ≤25 ký tự, "tong"/"ly")]}}; tiktok.py vẽ ô đỏ sẫm (Tống) hoặc xanh chàm (Lý).
 PHE = {
+    # 07/12: tập 3 làm lại có chữ phe
+    "c3": {1: [(2.6, 6.0, "Thành Ung Châu · nhà Tống", "tong"), (2.6, 6.0, "Trại quân Lý vây quanh", "ly")],
+           2: [(0.6, 4.0, "Triều Tống", "tong")],
+           3: [(0.8, 4.6, "Quân Lý chuyền bao đất", "ly"), (5.0, 8.8, "Trên thành: quân Tống", "tong")],
+           5: [(0.8, 4.6, "Viện binh Tống", "tong"), (5.2, 9.0, "Quân Lý chờ trên núi", "ly")],
+           6: [(2.0, 5.6, "Quân Lý lên ụ đất", "ly"), (6.0, 9.4, "Quân Tống giữ thành", "tong")],
+           7: [(0.6, 4.0, "Triều Tống", "tong")]},
     "c7": {1: [(0.6, 4.4, "Bờ bắc: máy bắn đá Tống", "tong"), (5.0, 9.0, "Bờ nam: lũy quân Lý", "ly")],
            3: [(0.6, 4.2, "Lều chỉ huy quân Tống", "tong")],
            4: [(0.6, 4.6, "Bè quân Tống vượt sông", "tong")],

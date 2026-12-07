@@ -1,5 +1,5 @@
 # Dựng: python3 ../tools/tiktok.py nn1077-c3-42-ngay-ung-chau.plan.txt nn1077-c3-42-ngay-ung-chau.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: Họ bảo: / cứ để chúng vây / cho mỏi tay…
+hook: Không trèo được tường… / thì đắp một quả đồi
 end: Follow để xem / Ba mặt giáp công →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
@@ -22,3 +22,14 @@ sub: 5 | 0.8-9.2 | Viện binh Tống / từ Quế Châu kéo xuống. / Ở ả
 sub: 6 | 0.8-9.2 | Ngày thứ 42, / ụ đất cao bằng mặt thành. / Trống trận nổi lên, / quân Lý tràn lên tường. / Ung Châu / thất thủ.
 sub: 7 | 0.4-8.4 | Lão thần: / Thành cao, hào sâu… / bốn mươi hai ngày / là mất. / Các ngài còn gọi họ / là nước nhỏ nữa không?
 sub: 8 | 0.4-9.2 | Bốn mươi hai ngày. / Em cao bằng thành rồi… / nhờ đứng trên / đống đất tự gánh. / Cai đội bảo: / mai gánh xuống.
+
+chu: 1 | 2.6-6.0 | Thành Ung Châu · nhà Tống | tong
+chu: 1 | 2.6-6.0 | Trại quân Lý vây quanh | ly
+chu: 2 | 0.6-4.0 | Triều Tống | tong
+chu: 3 | 0.8-4.6 | Quân Lý chuyền bao đất | ly
+chu: 3 | 5.0-8.8 | Trên thành: quân Tống | tong
+chu: 5 | 0.8-4.6 | Viện binh Tống | tong
+chu: 5 | 5.2-9.0 | Quân Lý chờ trên núi | ly
+chu: 6 | 2.0-5.6 | Quân Lý lên ụ đất | ly
+chu: 6 | 6.0-9.4 | Quân Tống giữ thành | tong
+chu: 7 | 0.6-4.0 | Triều Tống | tong

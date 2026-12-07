@@ -17,13 +17,18 @@ CRANE = ("Crane move, done right: a real physical rise with a slight backward bo
 PULL = ("Pull-back, done right: the camera physically travels backward with foreground parallax, revealing things that "
         "were outside the frame; not a zoom-out, no cut.")
 AERIAL = ("Aerial, done right: the camera stays high and flies slowly and level, horizon stable, the land reads like a "
-          "map, people are only small specks, scale first; no snap zoom, never dive down into the scene.")
+          "map, people are only small specks, scale first; no snap zoom, never dive down into the scene. This overrides any handheld note.")
 STEADI = ("Walk-and-talk, done right: Steadicam floating backward in front of him, the operator walking at a real human "
           "gait: smooth, no footfall shake, no handheld tremor, no weightless drift. Keep depth alive: the foreground, "
           "the midground and the background each have their own small action happening at the same time, never "
           "extras who only stand there.")
-RACK = ("Rack focus, done right: locked camera, no zoom; focus pulls over about two seconds from the named foreground "
-        "object onto the face, one plane going soft as the other comes sharp; nothing morphs.")
+RACK = ("Rack focus, done right: locked camera, no zoom; focus pulls over about two seconds from one named plane to the "
+        "other, one plane going soft as the other comes sharp; nothing morphs.")
+CRANE_DOWN = ("Crane down, done right: start high and wide, then one continuous, steady descent (never a dive or a "
+              "swoop) with the wall or ground sliding past as foreground parallax, settling into a human-scale frame on "
+              "the person; the world collapses from map to face; no cut, no zoom. This overrides any handheld note.")
+TIMELAPSE = ("Time-lapse, done right: the camera and the geography stay fixed, only light, cloud shadows and the "
+             "flowing lines of tiny people move; no camera shake, no morphing buildings. This overrides any handheld note.")
 LOW = ("Low angle, done right: camera only slightly below eye height, tilted up, sky in frame, the figure monumental; "
        "never a worm's-eye view of boots or nostrils.")
 
@@ -86,7 +91,8 @@ def luat(mo_ta, dem=False, chien=False, toi_da=4):
     # chuyển động / cỡ cảnh: lấy cái đầu tiên khớp làm chuyển động chính
     for ok, r in [
         (_co(t, r"walk-and-talk", r"steadicam"), STEADI),
-        (_co(t, r"crane", r"camera rises", r"pull-?back and ris", r"rises (slowly|fast|very)", r"pulls back and rises"), CRANE),
+        (_co(t, r"crane down", r"cranes down"), CRANE_DOWN),
+        (_co(t, r"crane up", r"crane rising", r"crane move", r"slow crane", r"camera rises", r"pull-?back and ris", r"rises (slowly|fast|very)", r"pulls back and rises"), CRANE),
         (_co(t, r"aerial", r"drone", r"bird'?s-eye"), AERIAL),
         (_co(t, r"pull-?back", r"pulls back"), PULL),
         (_co(t, r"dolly in", r"push-?in", r"pushes in", r"slowly closer"), PUSH),
@@ -99,6 +105,8 @@ def luat(mo_ta, dem=False, chien=False, toi_da=4):
     ]:
         if ok and len(may) < 2 and not (r is PULL and CRANE in may):
             may.append(r)
+    if _co(t, r"time-lapse", r"timelapse"):
+        may.append(TIMELAPSE)
     if _co(t, r"\binsert\b", r"macro", r"extreme close-up of"):
         may.append(INSERT)
     if _co(t, r"\b(eats|bites|chews|takes a bite)\b"):
