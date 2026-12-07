@@ -9,6 +9,7 @@ import sys
 from _tap3 import FACE, V_TU, SO_RULE, noi, spoken
 from _tap8 import AUDIO, EPIC, V_NARR, V_CAI, TECH, COMBAT
 from series import loi_muse, tieng_viet
+import may_quay as MQ  # 07/12: ngữ pháp máy quay cho Muse (bật bằng ep['may_quay'])
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -61,7 +62,9 @@ def video_prompt(ep, c, prev=None):
                 "moment and moves the action forward.")
     return dau + " ".join(x for x in [
         tieng_viet(WHO[c["who"]], VOICE[c["who"]], loi_muse(text), a, b),
-        "One continuous 10-second shot, no cut.", f"Camera: {c['cam']}.",
+        "One continuous 10-second shot, no cut.",
+        f"Camera: {MQ.steadi(c['cam']) if ep.get('may_quay') else c['cam']}.",
+        (MQ.luat(c["cam"], dem="night" in c["cam"].lower(), chien=bool(c.get("combat"))) if ep.get("may_quay") else ""),
         (COMBAT if c.get("combat") else ""),
         (GIA_TUONG if c.get("nhan") else ""),
         (f"THE ONE SPECTACLE of this clip, cause and effect in order: {c['spec']}." if c.get("spec") else ""),

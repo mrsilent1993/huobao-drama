@@ -327,3 +327,24 @@ Tập 3, 5 và trailer nhanh còn viết kiểu cũ; sửa theo luật này nế
 - Hiện khoảng 3,5–4 giây, khớp đúng đoạn hình có phe đó (clip nhiều cảnh: mỗi đoạn một ô). Clip 1 tự lùi sau hook (2,6 giây).
 - Chữ do hậu kỳ chèn (`chu:` trong `.plan.txt`, `tools/tiktok.py` vẽ), **không** đưa vào prompt Muse.
 - Khai báo: tập chính trong `PHE` ở `_tap_chinh.py`; tập nhỏ thêm khóa `phe` cho clip trong `_nguon.py`.
+
+## Ngữ pháp máy quay cho Muse (07/12/2026, rút từ melies.co/cinematic-techniques, áp dụng từ Như Nguyệt tập 7)
+Viết tên kỹ thuật thôi thì Muse hay làm sai. Mỗi kỹ thuật phải kèm **cách làm đúng** và **lỗi cấm**. `tools/may_quay.py` tự nhận diện theo từ khóa trong mô tả máy và chèn câu luật, không phải sửa từng clip. Bật: tập chính trong `MAY_QUAY` ở `_tap_chinh.py`; tập nhỏ/ngoại truyện đặt `ep["may_quay"] = True`.
+
+| Kỹ thuật | Viết thế nào cho đúng | Cấm |
+|---|---|---|
+| **Cẩu máy lộ toàn cảnh** (crane, camera rises) | Nâng thật + lùi nhẹ, liên tục ~6 giây, **giữ một vật tiền cảnh làm mốc** (cọc tre, mép lũy, vai) để thấy thị sai; nhân vật giữ nguyên, chỉ nhỏ dần | Ngẩng máy, zoom ra, cắt sang toàn cảnh |
+| **Lùi máy** (pull-back) | Máy đi lùi thật, có thị sai tiền cảnh, lộ dần thứ ngoài khung | Zoom ra, cắt |
+| **Bay cao** (aerial) | Bay cao, chậm, chân trời đứng yên, đất đọc như bản đồ, người là chấm nhỏ. Dùng thay sa bàn để phân phe | Zoom giật, lao xuống cảnh |
+| **Đi và nói** (walk-and-talk) | Steadicam trôi lùi trước mặt, người quay bước thật: êm, không rung bước, không trôi lơ lửng. **Tiền cảnh, giữa, hậu cảnh mỗi lớp một việc nhỏ đang xảy ra** | "smooth handheld" (Muse ra rung giả), người đứng làm cảnh |
+| **Chuyển nét** (rack focus) | Máy đứng, không zoom, nét chuyển ~2 giây từ vật tiền cảnh sang mặt | Biến hình, cả hai lớp cùng nét |
+| **Góc thấp** (tướng quay lưng trên đồi) | Máy hơi thấp hơn tầm mắt, ngửa lên, có trời | Góc sát đất chỉ thấy chân |
+| **Đêm có đuốc** (cảnh trận đêm) | **Blue hour**: trời xanh cô-ban còn sáng ở chân trời, đuốc ấm đã cháy, hình nào cũng đọc được | Trời đen kịt, mặt trời |
+| **Bình minh, hoàng hôn** | Golden hour: nắng thấp, chiếu ngang, bóng dài, lóe ngang | Nắng đỉnh đầu, chỉnh cam giữa trưa |
+| **Tia sáng** | Mỗi tia có nguồn thật (cửa, khe, đuốc, mặt trời) và có khói; người cắt ngang tia | Vệt sáng lơ lửng |
+| **Sương** | Nhẹ, 2–3 lớp nhạt dần, nhân vật luôn rõ | Tường trắng che mất người |
+| **Khói** | Có nguồn thấy được, chiếu ngang/ngược, mặt sạch | Khói không nguồn làm đục mặt |
+| **Đám đông xa (cảnh trận)** | Giấu bằng khói, sương, khoảng cách: người hiện muộn thành bóng mờ, đuốc nở thành quầng | Đám đông sắc nét ở xa |
+
+- Cảnh một máy quay liền chỉ hay khi các lớp có việc; hành lang đi không mà không có gì xảy ra thì thà cắt ngắn.
+- Trang nguồn dạy ngôn ngữ phim chung, chưa thử riêng với Muse: thử 2–3 clip, clip nào Muse làm tệ hơn thì ghi lại ở đây để bỏ luật đó.

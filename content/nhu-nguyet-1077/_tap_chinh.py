@@ -25,6 +25,8 @@ from _nt_engine import dang_bai  # noqa: E402
 from _tap3 import FACE, V_TU, SO_RULE  # noqa: E402
 from _tap8 import V_CAI  # noqa: E402
 from series import loi_muse, tieng_viet  # noqa: E402
+import may_quay as MQ  # noqa: E402  07/12: ngữ pháp máy quay cho Muse
+MAY_QUAY = {"c7", "c8", "c9", "c10"}  # bật từ tập 7; c1–c6 đã giao, giữ nguyên
 
 # ───────────────────────── Người nói ─────────────────────────
 # khóa: (tên trong prompt, giọng, tiền tố phụ đề, tên trong bảng, bên Tống?)
@@ -405,6 +407,7 @@ def video_prompt(ep, c):
         an_toan_style(STYLE_NIGHT if c["dem"] else STYLE_DAY) if c.get("an_toan") else (STYLE_NIGHT if c["dem"] else STYLE_DAY), TR.GEO if c["geo"] else "", COMBAT if c["combat"] else "",
         AN_TOAN if c.get("an_toan") else "",
         RO_PHE if c.get("ro_phe") else "",
+        MQ.luat(timeline, dem=bool(c["dem"]), chien=bool(c.get("an_toan") or c["combat"])) if ep.get("key") in MAY_QUAY else "",
         f"Timeline: {timeline}",
         f"Audio, in order: {c['audio']}; under it {sc['amb']}; no song, the music always stays under the voice.",
         f"Final frame: {c['final']}, stable and clean.",
@@ -1472,7 +1475,7 @@ def build(key):
     cat_ngan = any(c.get("giu") for c in clips)
     total = sum((c["giu"][1] - c["giu"][0]) if c.get("giu") else 10 for c in clips) - sum(joins(c) for c in clips[1:])
     d = dict(old["dang"], mo_ta=e["mo_ta"], fb=e["mo_ta"], **({"ghim": e["ghim"]} if e.get("ghim") else {}))
-    ep = dict(old, hook=e["hook"], end=e["end"], era=e["era"], dang=d, dat_xem=old.get("dat_xem_db") or f"tập chính, đăng 19h · {n} clip")
+    ep = dict(old, hook=e["hook"], end=e["end"], era=e["era"], dang=d, dat_xem=old.get("dat_xem_db") or f"tập chính, đăng 19h · {n} clip", key=key)
     ten_tap = f"{old['loai']} {old['so']}".strip()
     plan = [(f"# Dựng: python3 ../tools/tiktok.py --chi tiktok {base}.plan.txt {base}.mp4  (ra {base}-tiktok.mp4, bản ngắn dùng chung TikTok, YouTube, Facebook)"
              if cat_ngan else f"# Dựng: python3 ../tools/tiktok.py {base}.plan.txt {base}.mp4  (một bản dùng chung TikTok, YouTube, Facebook)"),

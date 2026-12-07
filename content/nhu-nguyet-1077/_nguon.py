@@ -1556,6 +1556,9 @@ EPS["n10"]["clips"][-1]["chuyen"] = "fadeblack:0.4"
 EPS["n10"]["clips"][0]["label"] = "Lũy Như Nguyệt · đầu năm 1077"
 EPS["n10"]["scenes"] = scenes_for(EPS["n10"]["clips"])
 EPS["n10"]["lien_tuc"] = True
+# 07/12: ngữ pháp máy quay cho Muse (tools/may_quay.py) bật từ tập nhỏ 7
+for _k in ("n7", "n8", "n9", "n10"):
+    EPS[_k]["may_quay"] = True
 EPS["n10"]["lich_su"] = EPS["n10"]["lich_su"] + ["**✱ Sử chép (A/B, đối chiếu trước khi đăng):** năm 1104, khi đã ngoài tám mươi, Lý Thường Kiệt còn cầm quân đánh Chiêm Thành, vua Chiêm phải trả lại đất ba châu (*Toàn thư*)."]
 EPS["n10"]["mach"] = ["Tập nhỏ 12h ngày 10, trước tập cuối \"Giảng hòa\".",
                       "**Mạch (cả 4 clip Anh Tư đi dọc lũy lúc hoàng hôn vừa nói, nối liền):** \"hồi trận Như Nguyệt, Thái úy đã gần sáu mươi tuổi\" → \"hơn tám mươi tuổi ông vẫn cầm quân đánh Chiêm Thành, làm tướng qua ba đời vua\" → leo chòi canh: \"gần sáu mươi còn vượt sông đánh đêm, em hai mươi mấy leo cái thang mà chân run như cầy sấy\" → \"tối nay là tập cuối, các bác muốn Anh Tư đi tiếp trận nào, bình luận nhé\".",
