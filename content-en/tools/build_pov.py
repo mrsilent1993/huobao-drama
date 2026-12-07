@@ -120,10 +120,11 @@ def main(path):
     out = os.path.dirname(os.path.abspath(path))
     slug, clips = ep["slug"], ep["clips"]
     tail = " ".join([ep["style"], GRADE[ep.get("grade", "natural")], build.ASPECT[aspect] + "."])
+    setting = ep.get("setting_rule", "- Everyone except Dave wears period-correct clothing; no modern objects anywhere "
+                                     "except Dave's own hoodie, joggers, sneakers and red backpack.")
     hard = ("HARD RULES, highest priority, never break any of them:\n"
             "- One continuous 10-second shot, no cut, no fade, no still frame.\n"
-            "- Everyone except Dave wears period-correct clothing; no modern objects anywhere except Dave's own hoodie, "
-            "joggers, sneakers and red backpack.\n"
+            f"{setting}\n"
             "- No flags or banners, no on-screen text or letters, no blood, no injury, no violence, no children's "
             "faces.\n")
 

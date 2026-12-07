@@ -1,0 +1,89 @@
+1
+00:00:00,400 --> 00:00:00,950
+Hi.
+
+2
+00:00:00,950 --> 00:00:02,050
+I'm Dave.
+
+3
+00:00:02,050 --> 00:00:03,700
+I deliver food.
+
+4
+00:00:03,700 --> 00:00:09,200
+My rating is 4.1 stars,
+mostly because I get lost.
+
+5
+00:00:10,400 --> 00:00:11,953
+You're late, Dave.
+
+6
+00:00:11,953 --> 00:00:12,988
+Everyone is.
+
+7
+00:00:12,988 --> 00:00:16,612
+Take the shortcut
+behind the clock tower.
+
+8
+00:00:16,612 --> 00:00:19,200
+And whatever happens,
+keep walking.
+
+9
+00:00:20,400 --> 00:00:21,754
+Shortcut found.
+
+10
+00:00:21,754 --> 00:00:24,462
+You'll save eleven minutes.
+
+11
+00:00:24,462 --> 00:00:29,200
+And roughly four thousand
+five hundred years.
+
+12
+00:00:30,400 --> 00:00:34,171
+Did the GPS just say 'years'?
+
+13
+00:00:34,171 --> 00:00:34,800
+No.
+
+14
+00:00:34,800 --> 00:00:37,314
+I'm sure it's fine.
+
+15
+00:00:37,314 --> 00:00:39,200
+It's always fine.
+
+16
+00:00:40,400 --> 00:00:46,686
+At the last stroke of the
+clock, the alley ended.
+
+17
+00:00:46,686 --> 00:00:49,200
+And the desert began.
+
+18
+00:00:50,400 --> 00:00:53,333
+So that's my job now.
+
+19
+00:00:53,333 --> 00:00:56,267
+Every order, a
+different century.
+
+20
+00:00:56,267 --> 00:00:57,440
+Same hoodie.
+
+21
+00:00:57,440 --> 00:00:59,200
+Next stop: Egypt.

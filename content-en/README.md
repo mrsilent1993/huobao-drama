@@ -45,6 +45,7 @@ Short video tiếng Anh. **Dave**, một anh shipper người Mỹ, đi tắt kh
 
 | # | Thời đại | Trạng thái |
 |---|---|---|
+| 0 | Intro: Dave là ai, vì sao xuyên không (`ep00-dave-intro`) | Bản nháp 9:16, chờ anh duyệt |
 | 1 | Dave ở công trường Đại Kim tự tháp, khoảng 2560 TCN (`ep01-dave-giza`) | Bản nháp 9:16, chờ anh duyệt |
 | 2–5 | Chuỗi Kim tự tháp: làng thợ, đường đá trên sông Nile, mỏ đá, kim tự tháp lúc mới xong | Đề xuất, chờ anh chốt |
 | sau | La Mã, Mông Cổ, Viking, Edo, Venice, Con đường tơ lụa, Aztec, London thời Victoria, Đại Việt thời Lý | Gợi ý |

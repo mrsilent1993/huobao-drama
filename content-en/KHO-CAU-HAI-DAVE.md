@@ -36,3 +36,10 @@ Luật giống kho câu hài Anh Tư:
 5. "Five stars." · *đã dùng: ep01-dave-giza*
 13. "Warm beer, crunchy bread, no phone. Four and a half stars."
 19. "History class made this look easy. History class lied. Three stars, for honesty."
+
+## Tập intro: Dave là ai, vì sao xuyên không
+
+21. "My rating is 4.1 stars, mostly because I get lost." · *đã dùng: ep00-dave-intro*
+22. "Shortcut found. You'll save eleven minutes. And roughly four thousand five hundred years." (GPS nói) · *đã dùng: ep00-dave-intro*
+23. "Did the GPS just say 'years'? No. I'm sure it's fine. It's always fine." · *đã dùng: ep00-dave-intro*
+24. "Every order, a different century. Same hoodie." · *đã dùng: ep00-dave-intro*
