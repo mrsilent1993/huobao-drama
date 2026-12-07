@@ -46,8 +46,9 @@ Short video tiếng Anh. **Dave**, một anh shipper người Mỹ, đi tắt kh
 | # | Thời đại | Trạng thái |
 |---|---|---|
 | 0 | Intro: Dave là ai, vì sao xuyên không (`ep00-dave-intro`) | Viết lại: mở bằng cảnh sa mạc rồi kể lại, chờ anh duyệt |
-| 1 | Dave ở công trường Đại Kim tự tháp, khoảng 2560 TCN (`ep01-dave-giza`) | Viết lại: hook thang máy, Dave hỏi, người xưa đáp; chờ anh duyệt |
-| 2–5 | Chuỗi Kim tự tháp: làng thợ, đường đá trên sông Nile, mỏ đá, kim tự tháp lúc mới xong | Đề xuất, chờ anh chốt |
+| 1 | Ngày 1: kéo đá trên dốc (`ep01-dave-giza`) | Viết lại: hook thang máy, Dave hỏi, người xưa đáp; chờ anh duyệt |
+| 2 | Ngày 2: thợ làm bánh (`ep02-dave-bakery`) | Bản nháp 9:16, chờ anh duyệt |
+| 3–12 | Chuỗi 12 ngày, mỗi ngày một việc: nấu bia, mỏ đá, mài đục đồng, thuyền chở đá Tura, dắt bò, trộn vữa, phụ thư lại, đo hướng bắc, đánh bóng đá ốp, ngày cuối. Xem `CHUOI-KIM-TU-THAP.md` | Kế hoạch, chờ anh chốt |
 | sau | La Mã, Mông Cổ, Viking, Edo, Venice, Con đường tơ lụa, Aztec, London thời Victoria, Đại Việt thời Lý | Gợi ý |
 
 Bản cũ kiểu dẫn chuyện không nhân vật (`ep01-great-pyramid/`, có bản 16:9 và 9:16) em để lại tham khảo, kênh không dùng nữa. Công cụ của kiểu cũ là `build.py`.

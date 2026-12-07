@@ -6,8 +6,8 @@ EP = {
     "grade": "filmic",
     "title_vi": "Dave xuyên không về công trường Đại Kim tự tháp (khoảng 2560 TCN)",
     "title_en": "POV: Delivery guy wakes up building the Great Pyramid",
-    "hook": "POV: Delivery guy wakes up building the Great Pyramid",
-    "end_card": "Where should Dave wake up next? 👇",
+    "hook": "Day 1: Delivery guy wakes up building the Great Pyramid",
+    "end_card": "Day 2: Dave becomes a baker. Follow Dave 👇",
     "style": ("Period look for everyone except Dave (Egypt, Fourth Dynasty, reign of Khufu, c. 2560 BC): workers are "
               "Egyptian men with short cropped black hair or shaved heads, bare chests, plain off-white linen kilts, "
               "barefoot; overseers wear longer pleated linen kilts; copper chisels, wooden mallets, wooden sledges, "
@@ -24,11 +24,11 @@ EP = {
             "voice": ("Voice: Foreman = a deep, gravelly male voice around 45, firm and amused, slow, a light "
                       "unplaceable accent; never shouting, never cruel."),
         },
-        "Worker": {
-            "vi": "Thợ kéo đá khoảng 25 tuổi, hư cấu, không tên. Thân thiện, tự hào về đội mình, coi Dave như em út.",
+        "Nefer": {
+            "vi": "Nefer, thợ kéo đá khoảng 25 tuổi, hư cấu, bạn thân của Dave trong cả chuỗi. Thân thiện, tự hào về đội mình, coi Dave như em út.",
             "look": ("a friendly Egyptian worker around 25, short cropped black hair, lean and muscular, bare chest, "
                      "plain off-white linen kilt, barefoot, a warm easy smile, proud of his crew."),
-            "voice": ("Voice: Worker = a warm, bright male voice around 25, relaxed and proud, a light unplaceable "
+            "voice": ("Voice: Nefer = a warm, bright male voice around 25, relaxed and proud, a light unplaceable "
                       "accent; friendly, never mocking."),
         },
     },
@@ -46,10 +46,10 @@ EP = {
                        "Foreman stands beside the rope line in the foreground with his measuring staff, looking at "
                        "Dave, who is the last man on the rope, readable by his red hoodie and red backpack; more "
                        "teams far away up the ramp; dust in the sunlight.")},
-        "F": {"on_screen": ["Dave", "Worker"],
+        "F": {"on_screen": ["Dave", "Nefer"],
               "text": ("Cinematic shot under a reed-mat awning beside a mudbrick bakery at midday: rows of conical "
                        "clay bread moulds in glowing coals, steam and smoke, a line of workers in linen kilts "
-                       "collecting rations; the Worker stands next to Dave and has just handed him a cone-shaped loaf "
+                       "collecting rations; Nefer stands next to Dave and has just handed him a cone-shaped loaf "
                        "and a big clay beer jar; Dave in his red hoodie holds both awkwardly; dappled light through "
                        "the reeds.")},
         "M": {"on_screen": ["Dave"],
@@ -86,18 +86,18 @@ EP = {
         {"scene": "F", "speaker": "Dave", "grade": "A", "joke": 27,
          "vo": "Lunch is bread and beer. Every day. Is this a punishment, or the best job ever?",
          "action": ("Dave stares at the loaf in one hand and the beer jar in the other, then turns to the camera, "
-                    "genuinely torn, as the Worker beside him tears into his own bread."),
-         "on_screen": ["Dave", "Worker"],
+                    "genuinely torn, as Nefer beside him tears into his own bread."),
+         "on_screen": ["Dave", "Nefer"],
          "camera": ("Medium shot of Dave holding the bread and beer, slow push in as he talks to the camera; dappled "
                     "light through the reed awning; steam from the ovens behind; 50mm."),
          "shot_vi": "Dave cầm bánh mì và vò bia, phân vân: hình phạt hay việc tốt nhất đời",
          "camera_vi": "Medium Shot · Push In · Dappled Light · Steam · 50mm"},
-        {"scene": "F", "speaker": "Worker", "grade": "A",
+        {"scene": "F", "speaker": "Nefer", "grade": "A",
          "vo": "It's our wages, friend. We're not slaves. Our crew even has a name: Friends of Khufu.",
-         "action": ("The Worker claps Dave on the shoulder, proud, and lifts his loaf like a toast while he talks; "
+         "action": ("Nefer claps Dave on the shoulder, proud, and lifts his loaf like a toast while he talks; "
                     "Dave nods slowly, impressed."),
-         "on_screen": ["Dave", "Worker"],
-         "camera": ("Over-the-shoulder from behind Dave toward the Worker, eye level, locked-off; dappled light "
+         "on_screen": ["Dave", "Nefer"],
+         "camera": ("Over-the-shoulder from behind Dave toward Nefer, eye level, locked-off; dappled light "
                     "through the reed awning; steam from the bread ovens behind."),
          "shot_vi": "Qua vai Dave: anh thợ giải thích được trả công, đội có tên",
          "camera_vi": "Over-the-Shoulder · Locked-Off · Eye Level · Dappled Light · Steam"},
@@ -143,7 +143,7 @@ EP = {
 
 Fun fact: the pyramid builders weren't slaves — they were paid in bread and beer, and their crews had names.
 
-Where should Dave wake up next? 👇
+Day 2: Dave becomes a baker. Follow Dave 👇
 AI-generated historical comedy. Sources in replies.
 #history #ancientegypt #POV""",
 }

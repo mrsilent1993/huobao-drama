@@ -55,3 +55,10 @@ Luật giống kho câu hài Anh Tư:
 30. "Ten minutes ago I was delivering a burrito in Ohio. Now I'm in ancient Egypt." · *đã dùng: ep00-dave-intro*
 
 31. "Okay, the alley is getting sandier. That's normal. Ohio is very sandy. Right?" · *đã dùng: ep00-dave-intro*
+
+## Chuỗi Kim tự tháp: mỗi ngày một việc (xem `CHUOI-KIM-TU-THAP.md`)
+
+32. "Day two. Yesterday I hauled stone. Today I'm a baker. I can't even make toast." · *đã dùng: ep02-dave-bakery*
+33. "There's sand in the flour. Is that part of the recipe, or an accident?" · *đã dùng: ep02-dave-bakery*
+34. "Finally, a delivery! Four hundred loaves, no tips, and everybody says thank you." · *đã dùng: ep02-dave-bakery*
+35. "Five stars. Minus one for the sand." · *đã dùng: ep02-dave-bakery*

@@ -35,5 +35,5 @@ DAVE_REF_PROMPT = (
 # Real historical people never speak and are only seen from behind or far away.
 
 # TTS voices for the animatic only (Gemini prebuilt voices); Muse makes the real voices from the blocks above.
-TTS = {"Dave": "Puck", "Narrator": "Charon", "Clockmaker": "Gacrux", "GPS": "Kore"}
+TTS = {"Dave": "Puck", "Narrator": "Charon", "Clockmaker": "Gacrux", "GPS": "Kore", "Nefer": "Orus", "Foreman": "Algenib"}
 TTS_DEFAULT = "Orus"           # period characters
