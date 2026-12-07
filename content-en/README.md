@@ -30,7 +30,14 @@ Short video tiếng Anh. **Dave**, một anh shipper người Mỹ, đi tắt kh
    - `<slug>.srt`: phụ đề
    - `<slug>-post.txt`: bài đăng X
 4. Phim nháp (không bắt buộc): `voice.py` rồi `animatic.py`, cùng tham số. Ra bản nháp có giọng TTS riêng cho từng người, để duyệt nhịp và chữ. Giọng thật là do Muse tạo.
-5. Tạo 6 clip trong Muse. Clip nào có Dave thì đính kèm `dave_ref.png`. Ghép, đốt phụ đề, chèn chữ mở đầu và chữ kết, rồi đăng.
+5. Tạo 6 clip trong Muse, đặt tên `<slug>-1.mp4` … `<slug>-6.mp4`. Clip nào có Dave thì đính kèm `dave_ref.png`.
+6. **Lồng phụ đề (em làm cho anh, mọi tập):** anh gửi 6 clip vào chat, hoặc bỏ vào `content-en/<tập>/clips/`. Em chạy `python3 content-en/tools/finish.py content-en/<tập>/ep.py`. Lệnh này:
+   - nối 6 clip bằng cắt thẳng, giữ nguyên giọng Muse
+   - đốt phụ đề, mỗi câu canh theo lúc nhân vật thật sự nói trong clip (dò từ âm thanh của clip; dò không được thì dùng khoảng 0,4–9,2 giây)
+   - chèn chữ mở đầu và chữ kết
+   - ra `<slug>-final.mp4` để đăng, kèm `<slug>-final.srt` nếu anh muốn tải phụ đề riêng lên X
+
+   Xong em đẩy lên nhánh và gửi file cho anh.
 
 > Ảnh khung đầu: mô hình ảnh Gemini trên key hiện tại đang ở gói miễn phí, hạn mức 0, nên em chưa tạo được. Anh tạo trong Muse.
 
