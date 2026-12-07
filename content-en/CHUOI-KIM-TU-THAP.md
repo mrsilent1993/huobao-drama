@@ -24,7 +24,7 @@ Giza, khoảng 2560 TCN, thời vua Khufu.
 |---|---|---|---|---|
 | 1 | Kéo đá trên dốc (`ep01-dave-giza`, xong) | "I'm a food delivery guy, and I'm building a pyramid. Where's the elevator?" | Trả công bằng bánh mì và bia, đội có tên "Friends of Khufu" · A | Cẩu lên toàn cảnh đội kéo đá |
 | 2 | **Thợ làm bánh** (`ep02-dave-bakery`, đã viết) | "Day two. Yesterday I hauled stone. Today I'm a baker. I can't even make toast." | Bánh nướng trong khuôn gốm hình nón; cát trong bột làm mòn răng · A | Làng thợ buổi sáng, khói lò bánh, hàng người nhận khẩu phần |
-| 3 | Thợ nấu bia | "Day three. I'm making beer. It looks like soup. Am I doing this wrong?" | Bia lúa mạch đặc như cháo, độ cồn nhẹ, là khẩu phần hằng ngày · B | Dãy vò bia lớn trong nhà ủ, ánh sáng xuyên khói |
+| 3 | **Thợ nấu bia** (`ep03-dave-brewery`, đã viết) | "Day three. I'm making beer. It looks like soup. Am I doing this wrong?" | Bia lúa mạch đặc như cháo, độ cồn nhẹ, là khẩu phần hằng ngày · B | Dãy vò bia lớn trong nhà ủ, ánh sáng xuyên khói |
 | 4 | Thợ mỏ đá | "Day four. They gave me a copper chisel and pointed at a mountain." | Đá lõi khai thác ngay tại Giza, ở mỏ phía nam kim tự tháp; đục đồng · A | Mỏ đá khổng lồ, hàng trăm người đục rãnh |
 | 5 | Thợ mài dụng cụ đồng | "Day five. Every chisel goes dull by lunch. Guess whose job that is." | Đục đồng mòn rất nhanh, phải mài và đúc lại liên tục · B | Lò đồng đỏ rực, tia lửa trong xưởng tối |
 | 6 | Lái thuyền chở đá Tura | "Day six. I'm on a boat full of rocks. On purpose." | Nhật ký Merer (giấy cói Wadi al-Jarf): đội 40 người chở đá vôi Tura về Giza bằng thuyền · A | Thuyền chở đá trên kênh, kim tự tháp phía xa lúc bình minh |

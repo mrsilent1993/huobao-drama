@@ -35,7 +35,7 @@ Luật giống kho câu hài Anh Tư:
 ## Chấm sao cuối tập (mỗi tập một biến thể, không lặp số sao và câu kèm)
 
 5. "Five stars."
-13. "Warm beer, crunchy bread, no phone. Four and a half stars."
+13. "Warm beer, crunchy bread, no phone. Four and a half stars." · *đã dùng: ep03-dave-brewery*
 19. "History class made this look easy. History class lied. Three stars, for honesty."
 
 ## Tập intro: Dave là ai, vì sao xuyên không
@@ -62,3 +62,7 @@ Luật giống kho câu hài Anh Tư:
 33. "There's sand in the flour. Is that part of the recipe, or an accident?" · *đã dùng: ep02-dave-bakery*
 34. "Finally, a delivery! Four hundred loaves, no tips, and everybody says thank you." · *đã dùng: ep02-dave-bakery*
 35. "Five stars. Minus one for the sand." · *đã dùng: ep02-dave-bakery*
+36. "Day three. I'm making beer. It looks like soup. Am I doing this wrong?" · *đã dùng: ep03-dave-brewery*
+37. "Back home beer is a drink. Here it's lunch. And breakfast. And dinner." · *đã dùng: ep03-dave-brewery*
+38. "Weak, like you. Good. My men need strong arms, not a party." (đốc công nói) · *đã dùng: ep03-dave-brewery*
+39. "Delivery guy instinct: I counted the jars. Then I lost count. Then I had a jar." · *đã dùng: ep03-dave-brewery*
