@@ -49,7 +49,10 @@ Short video tiếng Anh. **Dave**, một anh shipper người Mỹ, đi tắt kh
 | 1 | Ngày 1: kéo đá trên dốc (`ep01-dave-giza`) | Viết lại: hook thang máy, Dave hỏi, người xưa đáp; chờ anh duyệt |
 | 2 | Ngày 2: thợ làm bánh (`ep02-dave-bakery`) | Bản nháp 9:16, chờ anh duyệt |
 | 3 | Ngày 3: thợ nấu bia (`ep03-dave-brewery`) | Bản nháp 9:16, chờ anh duyệt |
-| 4–12 | Chuỗi 12 ngày, mỗi ngày một việc: mỏ đá, mài đục đồng, thuyền chở đá Tura, dắt bò, trộn vữa, phụ thư lại, đo hướng bắc, đánh bóng đá ốp, ngày cuối. Xem `CHUOI-KIM-TU-THAP.md` | Kế hoạch, chờ anh chốt |
+| 4 | Ngày 4: thợ mỏ đá (`ep04-dave-quarry`) | Bản nháp 9:16, chờ anh duyệt |
+| 5 | Ngày 5: thổi lửa xưởng đồng (`ep05-dave-copper`) | Bản nháp 9:16, chờ anh duyệt |
+| 6 | Ngày 6: thuyền chở đá Tura (`ep06-dave-boat`) | Bản nháp 9:16, chờ anh duyệt |
+| 7–12 | Chuỗi 12 ngày, mỗi ngày một việc: mỏ đá, mài đục đồng, thuyền chở đá Tura, dắt bò, trộn vữa, phụ thư lại, đo hướng bắc, đánh bóng đá ốp, ngày cuối. Xem `CHUOI-KIM-TU-THAP.md` | Kế hoạch, chờ anh chốt |
 | sau | La Mã, Mông Cổ, Viking, Edo, Venice, Con đường tơ lụa, Aztec, London thời Victoria, Đại Việt thời Lý | Gợi ý |
 
 Bản cũ kiểu dẫn chuyện không nhân vật (`ep01-great-pyramid/`, có bản 16:9 và 9:16) em để lại tham khảo, kênh không dùng nữa. Công cụ của kiểu cũ là `build.py`.

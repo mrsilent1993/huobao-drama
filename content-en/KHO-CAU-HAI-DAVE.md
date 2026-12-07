@@ -36,7 +36,7 @@ Luật giống kho câu hài Anh Tư:
 
 5. "Five stars."
 13. "Warm beer, crunchy bread, no phone. Four and a half stars." · *đã dùng: ep03-dave-brewery*
-19. "History class made this look easy. History class lied. Three stars, for honesty."
+19. "History class made this look easy. History class lied. Three stars, for honesty." · *đã dùng: ep04-dave-quarry*
 
 ## Tập intro: Dave là ai, vì sao xuyên không
 
@@ -66,3 +66,14 @@ Luật giống kho câu hài Anh Tư:
 37. "Back home beer is a drink. Here it's lunch. And breakfast. And dinner." · *đã dùng: ep03-dave-brewery*
 38. "Weak, like you. Good. My men need strong arms, not a party." (đốc công nói) · *đã dùng: ep03-dave-brewery*
 39. "Delivery guy instinct: I counted the jars. Then I lost count. Then I had a jar." · *đã dùng: ep03-dave-brewery*
+40. "Day four. They gave me a copper chisel and pointed at a mountain." · *đã dùng: ep04-dave-quarry*
+41. "Three hours. I made a scratch. My chisel is shorter than when I started." · *đã dùng: ep04-dave-quarry*
+42. "So the pyramid is basically this hole, upside down. My contribution: one scratch." · *đã dùng: ep04-dave-quarry*
+43. "My job is to blow on fire. Like a birthday candle. For eight hours." · *đã dùng: ep05-dave-copper*
+44. "Back home, we have a machine for this. It's called a hair dryer." · *đã dùng: ep05-dave-copper*
+45. "Lose one chisel and I deliver myself to Sinai." · *đã dùng: ep05-dave-copper*
+46. "I can't feel my cheeks. But every chisel is sharp. Four stars." · *đã dùng: ep05-dave-copper*
+47. "I'm on a boat full of rocks. On purpose." · *đã dùng: ep06-dave-boat*
+48. "That guy writes down everything we do. He's basically my delivery app." · *đã dùng: ep06-dave-boat*
+49. "Free delivery, right to the door." · *đã dùng: ep06-dave-boat*
+50. "Great view, heavy cargo, and my boss logged my nap. Four stars." · *đã dùng: ep06-dave-boat*
