@@ -1,0 +1,20 @@
+===== CLIP 1 (conwy-castle-1.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic aerial timelapse of the construction of Conwy Castle on a rocky ridge beside the Conwy estuary in North Wales, 1283 to 1287, the same fixed high-angle camera for the whole clip.
+
+0-3s: A bare rocky ridge above the estuary, a few small timber houses, wooden ships on the water; workers in medieval tunics and hoods arrive with ox carts and baskets, foundations are cut into the rock.
+3-10s: The timelapse speeds up: dark grey curtain walls rise course by course along the ridge, eight massive round towers grow, wooden treadwheel cranes lift stone blocks, scaffolding of poles spirals around the towers, clouds and sunlight flicker fast.
+
+Camera: Static locked-off high angle wide shot, aerial view from across the estuary; bright daylight changing to cloud and back.
+Style: photorealistic historical reconstruction, seamless timelapse growth, dark grey local stone, changing daylight and weather flickering past, slight film grain.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+
+===== CLIP 2 (conwy-castle-2.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic aerial timelapse of the construction of Conwy Castle on a rocky ridge beside the Conwy estuary in North Wales, 1283 to 1287, the same fixed high-angle camera for the whole clip. Continue seamlessly from the attached start frame.
+
+0-5s: The eight round towers reach full height with crenellated battlements; four of them grow small slender turrets on top; scaffolding comes down; a long town wall with many towers snakes down the hill around a new town of timber houses.
+5-10s: The finished castle and walled town stand complete above the estuary at golden sunset, ships moored below, smoke from chimneys, tiny riders crossing toward the gate.
+
+Camera: Static locked-off high angle wide shot from the same position; golden hour light at the end.
+Style: photorealistic historical reconstruction, seamless timelapse growth, dark grey local stone, changing daylight and weather flickering past, slight film grain.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
