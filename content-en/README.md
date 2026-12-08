@@ -1,5 +1,7 @@
 # Dự án X: kênh POV xuyên không tiếng Anh trên X
 
+> **TẠM DỪNG (08/12/2026):** chuỗi Dave dừng, giữ nguyên file để dùng lại khi cần. Series đang làm: **Tiny Engineer** (`tiny-engineer/README.md`).
+
 Short video tiếng Anh. **Dave**, một anh shipper người Mỹ, đi tắt khi giao đơn rồi tỉnh dậy ở các thời đại nổi tiếng. Mỗi clip một người nói thẳng vào máy, hài nhắm vào chính Dave, kiến thức lịch sử có nguồn. Cách làm giống kênh Anh Tư. Nhân vật xem ở `NHAN-VAT-DAVE.md`, kho câu hài ở `KHO-CAU-HAI-DAVE.md`.
 
 ## Chuẩn một tập

@@ -58,9 +58,9 @@ Khối mô tả tiếng Anh nằm trong `tools/build_explainer.py` (LOOK, STYLE)
 |---|---|---|---|
 | 1 | ATM | "POV: I live inside an ATM. My job? Checking every bill before you touch it." | Kịch bản + giọng nháp, chờ clip |
 | 2 | Tủ lạnh | "POV: I'm inside your fridge. Bad news. It doesn't make cold. It steals heat." | Kịch bản + giọng nháp, chờ clip |
-| 3 | Máy giặt | "POV: inside your washing machine. Your clothes drown on purpose." | Ý tưởng |
-| 4 | Lò vi sóng | "…Water molecules flip billions of times a second." (sóng ~2,45 GHz; cách nói đơn giản hóa, B) | Ý tưởng |
-| 5 | Máy rửa bát | "POV: inside your dishwasher. There is no brush in here." | Ý tưởng |
+| 3 | Máy giặt | "POV: I'm inside your washing machine. Your clothes drown on purpose. So do I." | Kịch bản + giọng nháp, chờ clip |
+| 4 | Lò vi sóng | "POV: I'm inside your microwave. It shakes water molecules billions of times a second." | Kịch bản + giọng nháp, chờ clip |
+| 5 | Máy rửa bát | "POV: I'm inside your dishwasher. Bad news. There's no brush in here. Never was." | Kịch bản + giọng nháp, chờ clip |
 | 6 | Máy nướng bánh | Phải ghi rõ độ: dây nhiệt nóng khoảng 600°C (hơn 1.000°F). "600 degrees" sẽ bị hiểu là °F | Ý tưởng |
 | 7 | Điều hòa | "POV: inside your air conditioner. It's a fridge for your room." | Ý tưởng |
 | 8 | Thang máy | Đối trọng nặng bằng cabin cộng khoảng 40–50% tải | Ý tưởng |
