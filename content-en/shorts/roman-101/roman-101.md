@@ -4,6 +4,15 @@
 **Chữ kết (3,5 giây cuối):** 20 Roman miles.\NThen build the camp.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
+## Lời (80% tiếng Anh giọng lính trầm, 20% khẩu lệnh Latin)
+
+| Clip | Giây | Ai nói | Lời | Phụ đề |
+|---|---|---|---|---|
+| 1 | 0.5–3.5 | Lính (giọng trong đầu) | Spring, 101. Trajan is marching us north. | Spring, 101. Trajan is marching us north. |
+| 1 | 5.5–8 | Lính (giọng trong đầu) | Twenty miles. Every single day. | Twenty miles. Every single day. |
+| 2 | 0.5–1.5 | Centurion hô xa (Latin) | Consistite! | [Halt!] |
+| 2 | 6–9.5 | Lính (giọng trong đầu) | Then we dig a fort before we sleep. | Then we dig a fort before we sleep. |
+
 ## Clip 1 (0–10 giây)
 
 ```
@@ -17,6 +26,11 @@ Camera: Handheld first-person at eye height with a gentle marching sway; golden 
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-3.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Spring, 101. Trajan is marching us north."
+- 5.5-8s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Twenty miles. Every single day."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 ```
 
 ## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
@@ -34,6 +48,11 @@ Camera: From first-person eye level, then a smooth crane up to a high angle wide
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-1.5s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w): "Consistite!"
+- 6-9.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Then we dig a fort before we sleep."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ```
 
@@ -59,3 +78,5 @@ AI-generated · #history #romanempire
 - **B** · Hành lý mỗi lính khoảng 20–40 kg tùy ước tính; bài đăng chỉ ghi "heavy pack".
 - **B** · Hạn phục vụ: 20 năm cộng 5 năm dự bị, tổng 25 năm.
 - **B** · Hình trên khiên: cánh và tia sét là mẫu hay gặp (cột Trajan), không phải mẫu duy nhất.
+- **B** · Khẩu lệnh Latin: nghĩa từ đúng (*consistite* = dừng lại (số nhiều)), nhưng câu hô chính xác trong quân đội không được ghi lại; là dựng lại hợp lý.
+- **C** · Lời lính bằng tiếng Anh là giọng trong đầu nhân vật hư cấu (người La Mã nói tiếng Latin).

@@ -4,6 +4,15 @@
 **Chữ kết (3,5 giây cuối):** Wheat. Bacon. Sour wine.\NAgain tomorrow.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
+## Lời (80% tiếng Anh giọng lính trầm, 20% khẩu lệnh Latin)
+
+| Clip | Giây | Ai nói | Lời | Phụ đề |
+|---|---|---|---|---|
+| 1 | 0.5–2.5 | Lính (giọng trong đầu) | No cooks in the legion. | No cooks in the legion. |
+| 1 | 6–8.5 | Lính (giọng trong đầu) | Eight men. One tent. One mill. | Eight men. One tent. One mill. |
+| 2 | 0.5–1.5 | Centurion hô xa (Latin) | Ad cenam! | [Dinner!] |
+| 2 | 6–9.5 | Lính (giọng trong đầu) | Same food tomorrow. And the day after. | Same food tomorrow. And the day after. |
+
 ## Clip 1 (0–10 giây)
 
 ```
@@ -17,6 +26,11 @@ Camera: Handheld first-person at seated eye height, then rising as the POV stand
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-2.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "No cooks in the legion."
+- 6-8.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Eight men. One tent. One mill."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 ```
 
 ## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
@@ -34,6 +48,11 @@ Camera: Close first-person at the fire, then crane up, done right: the camera ri
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-1.5s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w): "Ad cenam!"
+- 6-9.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Same food tomorrow. And the day after."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ```
 
@@ -58,3 +77,5 @@ AI-generated · #history #romanempire
 - **B** · Khẩu phần lúa mì khoảng 0,8–1 kg/ngày là ước tính.
 - **B** · Số bữa mỗi ngày không chắc; em không ghi số bữa.
 - **C** · Nhân vật người lính là hư cấu.
+- **B** · Khẩu lệnh Latin: nghĩa từ đúng (*ad cenam* = đi ăn tối), nhưng câu hô chính xác trong quân đội không được ghi lại; là dựng lại hợp lý.
+- **C** · Lời lính bằng tiếng Anh là giọng trong đầu nhân vật hư cấu (người La Mã nói tiếng Latin).

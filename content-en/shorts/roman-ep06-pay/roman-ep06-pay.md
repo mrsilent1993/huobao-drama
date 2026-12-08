@@ -4,6 +4,15 @@
 **Chữ kết (3,5 giây cuối):** Food, boots, tent fund...\NWelcome to the legion.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
+## Lời (80% tiếng Anh giọng lính trầm, 20% khẩu lệnh Latin)
+
+| Clip | Giây | Ai nói | Lời | Phụ đề |
+|---|---|---|---|---|
+| 1 | 0.5–2 | Lính (giọng trong đầu) | Payday. Finally. | Payday. Finally. |
+| 1 | 3.5–4.5 | Centurion hô xa (Latin) | Proximus! | [Next!] |
+| 1 | 7–9.5 | Lính (giọng trong đầu) | Food. Boots. Tent fund. | Food. Boots. Tent fund. |
+| 2 | 6–9 | Lính (giọng trong đầu) | Still better than farming. | Still better than farming. |
+
 ## Clip 1 (0–10 giây)
 
 ```
@@ -17,6 +26,12 @@ Camera: Handheld first-person at eye level, slow push-in toward the table; warm 
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-2s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Payday. Finally."
+- 3.5-4.5s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w): "Proximus!"
+- 7-9.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Food. Boots. Tent fund."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 ```
 
 ## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
@@ -34,6 +49,10 @@ Camera: Close first-person on the hand, then crane up, done right: the camera ri
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 6-9s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Still better than farming."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ```
 
@@ -58,3 +77,5 @@ AI-generated · #history #romanempire
 - **B** · Lương khoảng 300 denarii/năm sau khi Domitian tăng lương; con số và số kỳ trả còn tranh cãi.
 - **B** · "Lính La Mã được trả lương bằng muối" là chuyện không có bằng chứng; từ "salary" gắn với muối chỉ là giả thuyết.
 - **C** · Nhân vật người lính là hư cấu.
+- **B** · Khẩu lệnh Latin: nghĩa từ đúng (*proximus* = người tiếp theo), nhưng câu hô chính xác trong quân đội không được ghi lại; là dựng lại hợp lý.
+- **C** · Lời lính bằng tiếng Anh là giọng trong đầu nhân vật hư cấu (người La Mã nói tiếng Latin).

@@ -4,10 +4,15 @@
 
 | Mục | Chốt |
 |---|---|
-| Format | Video 20 giây không lời (2 clip × 10 giây, `tools/short20.py`) |
+| Format | Video 20 giây (2 clip × 10 giây, `tools/short20.py`), giọng theo công thức bên dưới |
 | Người kể | Một lính lê dương hư cấu, kể đời mình ở ngôi thứ nhất qua chữ mở, chữ kết và bài đăng. Không lộ mặt (góc nhìn thứ nhất) |
 | Tài khoản | Riêng, không chung với Dave |
 | Giờ đăng | 21h giờ Việt Nam, luôn ghi nhãn AI |
+
+**Công thức giọng (chốt 08/12/2026): 80% tiếng Anh + 20% khẩu lệnh Latin**
+- Lính nói tiếng Anh: giọng trầm, mệt, như đang nghĩ trong đầu; 2–4 câu mỗi tập, mỗi câu tối đa 8 từ. Không giảng lịch sử.
+- Đúng 1 khẩu lệnh Latin mỗi tập: centurion hô từ xa, 1–3 từ, phụ đề tiếng Anh trong ngoặc vuông, ví dụ `Testudo!` → `[Form the tortoise!]`.
+- Không ai mấp máy môi trên hình (giọng trong đầu, người hô ở ngoài khung hình). Khối giọng cố định nằm trong `tools/short20.py` (`VOICE_EN`, `VOICE_LA`), bộ kiểm tra tự bắt lỗi số câu, số từ, thời lượng.
 
 **Luật:** không máu, không cảnh chết, không mặt trẻ em, không cờ, không chữ trong video. Nhân vật thật (Trajan…) chỉ ở xa hoặc quay lưng. Tránh chủ đề Thập tự chinh.
 

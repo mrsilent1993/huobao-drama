@@ -4,6 +4,15 @@
 **Chữ kết (3,5 giây cuối):** Danube gorge, 100 AD.\NThe plaque survives.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
+## Lời (80% tiếng Anh giọng lính trầm, 20% khẩu lệnh Latin)
+
+| Clip | Giây | Ai nói | Lời | Phụ đề |
+|---|---|---|---|---|
+| 1 | 0.5–3.5 | Lính (giọng trong đầu) | Today's road? On a cliff. | Today's road? On a cliff. |
+| 1 | 7–8 | Centurion hô xa (Latin) | Tenete! | [Hold it!] |
+| 2 | 0.5–2.5 | Lính (giọng trong đầu) | Don't look down. | Don't look down. |
+| 2 | 6.5–9 | Lính (giọng trong đầu) | Trajan's road. Our hands. | Trajan's road. Our hands. |
+
 ## Clip 1 (0–10 giây)
 
 ```
@@ -17,6 +26,11 @@ Camera: Handheld first-person close on the hands, then looking along the cliff; 
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-3.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Today's road? On a cliff."
+- 7-8s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w): "Tenete!"
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 ```
 
 ## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
@@ -34,6 +48,11 @@ Camera: First-person walking at eye level, then crane up, done right: the camera
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-2.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Don't look down."
+- 6.5-9s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Trajan's road. Our hands."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ```
 
@@ -58,3 +77,5 @@ AI-generated · #history #romanempire
 - **A** · Lính lê dương làm đường, cầu, công trình là việc thường xuyên.
 - **B** · Chi tiết dụng cụ và cách gác dầm trong clip là tái hiện.
 - **C** · Nhân vật người lính là hư cấu.
+- **B** · Khẩu lệnh Latin: nghĩa từ đúng (*tenete* = giữ chặt (số nhiều)), nhưng câu hô chính xác trong quân đội không được ghi lại; là dựng lại hợp lý.
+- **C** · Lời lính bằng tiếng Anh là giọng trong đầu nhân vật hư cấu (người La Mã nói tiếng Latin).

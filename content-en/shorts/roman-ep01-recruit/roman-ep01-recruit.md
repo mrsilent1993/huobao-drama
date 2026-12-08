@@ -4,6 +4,15 @@
 **Chữ kết (3,5 giây cuối):** Train twice as heavy.\NFight light.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
+## Lời (80% tiếng Anh giọng lính trầm, 20% khẩu lệnh Latin)
+
+| Clip | Giây | Ai nói | Lời | Phụ đề |
+|---|---|---|---|---|
+| 1 | 0.5–3.5 | Lính (giọng trong đầu) | Day one. My sword is wood. | Day one. My sword is wood. |
+| 1 | 5–6 | Centurion hô xa (Latin) | Iterum! | [Again!] |
+| 2 | 1–4 | Lính (giọng trong đầu) | Twice the weight of the real one. | Twice the weight of the real one. |
+| 2 | 6–9.5 | Lính (giọng trong đầu) | Now the real one feels like nothing. | Now the real one feels like nothing. |
+
 ## Clip 1 (0–10 giây)
 
 ```
@@ -17,6 +26,11 @@ Camera: Handheld first-person at eye height for the strikes, then a lateral doll
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO metal armour on the recruits, NO horses in the drill, NO flags, NO stirrups.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-3.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Day one. My sword is wood."
+- 5-6s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w): "Iterum!"
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 ```
 
 ## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
@@ -34,6 +48,11 @@ Camera: Close first-person at chest height on the hands and sword, then crane up
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO metal armour on the recruits, NO horses in the drill, NO flags, NO stirrups.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 1-4s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Twice the weight of the real one."
+- 6-9.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Now the real one feels like nothing."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ```
 
@@ -61,3 +80,5 @@ AI-generated · #history #romanempire
 - **B** · Tường thành: nhiều doanh trại lê dương trên sông Rhine đã xây lại bằng đá vào khoảng năm 100; em chọn tường đất-gỗ để an toàn chung chung, ai soi kỹ có thể cãi.
 - **B** · Tân binh thường 18–23 tuổi (ước tính từ bia mộ).
 - **C** · Nhân vật người lính kể chuyện là hư cấu. Cảnh giao kiếm thật ngay cuối ngày đầu là kịch tính hóa; thực tế tân binh tập nhiều tháng.
+- **B** · Khẩu lệnh Latin: nghĩa từ đúng (*Iterum* = lại lần nữa), nhưng câu hô chính xác trong quân đội không được ghi lại; là dựng lại hợp lý.
+- **C** · Lời lính bằng tiếng Anh là giọng trong đầu nhân vật hư cấu (người La Mã nói tiếng Latin).
