@@ -1,0 +1,24 @@
+===== CLIP 1 (roman-ep01-recruit-1.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman recruit (a fictional character) on the training field outside a legionary fortress on the Rhine frontier, around 100 AD.
+
+0-3s: Looking down: the right hand grips a thick, clumsy wooden practice sword, the left forearm holds a heavy round-cornered wicker shield; the arms tremble with effort; a tall wooden post planted in the ground stands right ahead, its surface chipped by thousands of blows.
+3-7s: The POV strikes the post again and again with the wooden sword, wood chips flying; to the left and right, a long row of other recruits in plain off-white tunics hack at their own posts in the same rhythm.
+7-10s: Lateral move to the right along the row of posts: a centurion in a red cloak with a sideways crested helmet walks behind the recruits holding a short vine stick; in the background the fortress turf-and-timber rampart with wooden gate towers; dust kicked up by the recruits' feet.
+
+Camera: Handheld first-person at eye height for the strikes, then a lateral dolly (trucking): the camera slides sideways at a constant slow speed, parallel to the row of posts, layered parallax with foreground passing faster than background, level horizon; no pan, no cut. Hard morning sun from the side; dust from the recruits' feet.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO metal armour on the recruits, NO horses in the drill, NO flags, NO stirrups.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+===== CLIP 2 (roman-ep01-recruit-2.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman recruit (a fictional character) on the training field outside a legionary fortress on the Rhine frontier, around 100 AD. Continue seamlessly from the attached start frame.
+
+0-3s: Later the same day: the POV hands drop the wooden sword and wicker shield onto the trampled grass at the foot of the post.
+3-7s: The centurion, seen from behind, hands over a real short iron sword in a scabbard; the POV hands draw it slowly: a short straight double-edged blade with a pointed tip, plain wooden grip and round pommel; the hand lifts it easily, light as a feather after the wooden one; the blade catches the low sun.
+7-10s: Crane up from behind the POV shoulder: the whole training field at golden hour, rows of wooden posts with long shadows, small recruits in tunics standing in line, the fortress rampart and the wide Rhine river behind, smoke rising from the fortress cooking fires.
+
+Camera: Close first-person at chest height on the hands and sword, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping the POV shoulder as foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO metal armour on the recruits, NO horses in the drill, NO flags, NO stirrups.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).

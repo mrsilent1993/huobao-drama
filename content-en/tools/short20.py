@@ -48,8 +48,42 @@ def prompt(s, k):
     return "\n".join(lines)
 
 
+BANNED = ("text", "letters", "writing", "inscription", "blood", "corpse", "dead ", "flag", "child")
+
+
+def check(s):
+    """Return a list of problems; build prints `bad N` and must print `bad 0`."""
+    bad = []
+    if len(s.get("clips", [])) != 2:
+        bad.append("need exactly 2 clips")
+    for k, c in enumerate(s.get("clips", []), 1):
+        end = max(int(t.split("-")[1].rstrip("s")) for t, _ in c["beats"])
+        if end != 10:
+            bad.append(f"clip {k}: beats end at {end}s, want 10s")
+        body = " ".join(d for _, d in c["beats"]).lower()
+        for w in BANNED:
+            if w in body:
+                bad.append(f"clip {k}: banned word in beats: {w.strip()!r}")
+    for key, limit in (("hook", 30), ("end_text", 30)):
+        for line in s[key].split("\\N"):
+            if len(line) > limit:
+                bad.append(f"{key}: line over {limit} chars: {line!r}")
+    if "AI-generated" not in s["post"]:
+        bad.append("post: missing AI-generated label")
+    if len(s["post"]) > 280:
+        bad.append(f"post: {len(s['post'])} chars > 280")
+    for x in s["sources"]:
+        if not x.startswith(("**A**", "**B**", "**C**")):
+            bad.append(f"source not graded A/B/C: {x[:40]!r}")
+    return bad
+
+
 def build(path):
     s = load(path)
+    bad = check(s)
+    print(f"bad {len(bad)}")
+    for b in bad:
+        print("  -", b)
     out = os.path.dirname(os.path.abspath(path))
     slug = s["slug"]
     ps = [prompt(s, k) for k in range(2)]
