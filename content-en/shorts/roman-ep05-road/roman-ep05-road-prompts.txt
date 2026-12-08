@@ -1,0 +1,24 @@
+===== CLIP 1 (roman-ep05-road-1.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, in the Iron Gates gorge of the Danube in 100 AD, where Trajan's legions cut a road into the cliff.
+
+0-3s: Looking down: the POV hands hammer an iron chisel into grey limestone; stone chips fly; far below, the green Danube rushes through the narrow gorge.
+3-7s: Along the cliff, soldiers in tunics with leather belts cut a narrow ledge into the rock face; square holes are cut into the wall below the ledge.
+7-10s: Two soldiers slide a long heavy wooden beam into one of the square holes so it sticks out over the river like a bracket; a centurion with a sideways crested helmet watches from the ledge.
+
+Camera: Handheld first-person close on the hands, then looking along the cliff; hard sun from the side; dust from the chisels.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+===== CLIP 2 (roman-ep05-road-2.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, in the Iron Gates gorge of the Danube in 100 AD, where Trajan's legions cut a road into the cliff. Continue seamlessly from the attached start frame.
+
+0-4s: The POV walks along a finished wooden walkway laid on the beams, planks under the feet, the cliff on the left, the drop to the river on the right.
+4-7s: A long line of soldiers with packs marches along the cliff road ahead, small against the giant rock walls.
+7-10s: The camera rises from behind the POV shoulder over the gorge: the thin road clinging to the cliff for miles through the gorge, tiny marching soldiers, high limestone walls at golden hour.
+
+Camera: First-person walking at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).

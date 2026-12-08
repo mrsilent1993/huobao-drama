@@ -1,0 +1,24 @@
+===== CLIP 1 (roman-ep06-pay-1.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, payday at the headquarters building of a legionary fortress.
+
+0-3s: The POV stands in a long queue of soldiers in tunics in a stone colonnaded courtyard; the POV hands rub together nervously.
+3-7s: At the front, a standard-bearer wearing a bear-skin over his helmet sits at a wooden table with wax tablets and stacks of worn silver coins with no readable markings.
+7-10s: He counts coins into the POV's open palm: a decent pile, then slides most of them back across the table, one by one, while pointing at a wax tablet.
+
+Camera: Handheld first-person at eye level, slow push-in toward the table; warm daylight from the open courtyard; dust in the air from the crowd's feet.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+===== CLIP 2 (roman-ep06-pay-2.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, payday at the headquarters building of a legionary fortress. Continue seamlessly from the attached start frame.
+
+0-4s: Close: only a few silver coins left in the POV palm; the fingers close around them.
+4-7s: Behind the table, a strongbox of savings beside the legion's golden eagle standard in a small shrine, guarded by two soldiers.
+7-10s: The POV walks out into the street of the fortress at golden hour, a tent-mate claps the POV on the shoulder and laughs; the camera rises over the rooftops of the barracks.
+
+Camera: Close first-person on the hand, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).

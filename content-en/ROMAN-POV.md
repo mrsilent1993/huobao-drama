@@ -11,19 +11,40 @@
 
 **Luật:** không máu, không cảnh chết, không mặt trẻ em, không cờ, không chữ trong video. Nhân vật thật (Trajan…) chỉ ở xa hoặc quay lưng. Tránh chủ đề Thập tự chinh.
 
-## Danh sách tập (theo đời người lính)
+## Danh sách 42 tập phần 1 (đăng 3 tập/ngày, 14 ngày)
 
-| Tập | Thư mục | Nội dung | Trạng thái |
+Lịch đăng giờ VN: **21h** (tập mạnh nhất) · **1h** (kỹ thuật/đời thường) · **5h** (thử hook mới). Hẹn giờ bằng lịch đăng của X. Từ tuần 3 mới cân nhắc thêm khung 7h.
+
+### Mạch 1: Đời lính lê dương (10)
+| # | Thư mục | Nội dung | Trạng thái |
 |---|---|---|---|
-| 1 | `shorts/roman-ep01-recruit/` | Ngày đầu tân binh: kiếm gỗ, khiên mây nặng gấp đôi | Có prompt |
-| 2 | (dự kiến) | Tập bơi qua sông và hành quân 20 dặm trong 5 giờ | |
+| 1 | `shorts/roman-ep01-recruit/` | Tân binh: kiếm gỗ, khiên mây nặng gấp đôi | Có prompt |
+| 2 | `shorts/roman-ep02-swim/` | Tân binh phải biết bơi qua sông | Có prompt |
 | 3 | `shorts/roman-101/` | Hành quân vào Dacia năm 101, dựng trại tối | Có prompt |
-| 4 | (dự kiến) | Ăn uống: bánh mì, cháo lúa mì, posca | |
-| 5 | (dự kiến) | Xây đường La Mã | |
-| 6 | (dự kiến) | Ngày lĩnh lương (lương muối là hạng C, cần nói rõ) | |
-| 7 | (dự kiến) | Giải ngũ sau 25 năm, nhận đất | |
+| 4 | `shorts/roman-ep04-food/` | Bữa ăn: tự xay bột, bánh, thịt lợn muối, rượu chua | Có prompt |
+| 5 | `shorts/roman-ep05-road/` | Làm đường trên vách hẻm Danube (năm 100) | Có prompt |
+| 6 | `shorts/roman-ep06-pay/` | Ngày lĩnh lương, bị trừ gần hết (không phải lương muối) | Có prompt |
+| 7 | `shorts/roman-ep07-testudo/` | Bên trong đội hình rùa (buổi tập) | Có prompt |
+| 8 | | Gác đêm, mật khẩu đổi mỗi tối | |
+| 9 | | Nhà tắm trong doanh trại | |
+| 10 | | Giải ngũ sau 25 năm, nhận đất hoặc tiền | |
 
-Chuỗi phụ sau đó: Colosseum, Pompeii trước ngày núi lửa.
+### Mạch 2: Chiến dịch Dacia (6)
+11 Vượt sông Danube trên cầu phao · 12 Cầu Trajan ở Drobeta, cầu dài nhất thời đó · 13 Lên núi Orăștie tới Sarmizegetusa (nhìn từ xa) · 14 Dựng máy bắn đá, tập bắn vào bia gỗ · 15 Mùa đông ở đồn biên giới · 16 Lễ khải hoàn ở Rome (Trajan chỉ thấy từ xa)
+
+### Mạch 3: Kỹ thuật La Mã (8)
+17 Bê tông La Mã xây cảng dưới nước · 18 Cống dẫn nước vượt thung lũng · 19 Cần cẩu chạy bằng bánh xe người đạp · 20 Xây vòm đá bằng khung gỗ · 21 Xây Colosseum (timelapse) · 22 Đèn hải đăng Ostia/cảng Trajan · 23 Đo đạc làm đường bằng groma · 24 Hệ thống sưởi dưới sàn
+
+### Mạch 4: Đời thường ở Rome (8)
+25 Ở nhà tập thể insula tầng 5 · 26 Nhà vệ sinh công cộng ngồi chung · 27 Quán ăn đường phố (thermopolium) · 28 Chợ Trajan · 29 Nhà tắm công cộng · 30 Xe chở hàng chỉ được vào thành ban đêm · 31 Đội cứu hỏa vigiles · 32 Xem đua xe ở Circus Maximus
+
+### Mạch 5: Pompeii trước ngày núi lửa (5)
+33 Sáng ở tiệm bánh · 34 Quán rượu và chữ vẽ tường (không quay chữ) · 35 Nhà giàu có vườn và tranh tường · 36 Động đất nhỏ, không ai để ý · 37 Buổi trưa cuối cùng, ngọn núi bốc khói ở xa (dừng trước thảm họa)
+
+### Mạch 6: Đấu trường (5)
+38 Hầm dưới Colosseum, thang nâng thú · 39 Trường đấu sĩ: tập với kiếm gỗ (gọi lại tập 1) · 40 Bác sĩ của đấu sĩ, ăn đậu và lúa mạch · 41 Tấm bạt che nắng velarium do lính thủy kéo · 42 Buổi sáng trước khi đấu trường mở cửa (không cảnh chết)
+
+**Thứ tự đăng tuần 1 (gợi ý):** ngày 1: tập 1, 5, 2 · ngày 2: tập 3, 4, 7 · ngày 3: tập 6 + 2 tập mới. Sau 3 ngày so hook thắng/thua rồi chỉnh.
 
 ## Quy trình mỗi tập
 

@@ -1,0 +1,60 @@
+# La Mã tập 5: Làm đường trên vách núi sông Danube (20 giây)
+
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Our job today:\Nbuild a road on a cliff  
+**Chữ kết (3,5 giây cuối):** Danube gorge, 100 AD.\NThe plaque survives.  
+**Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
+
+## Clip 1 (0–10 giây)
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, in the Iron Gates gorge of the Danube in 100 AD, where Trajan's legions cut a road into the cliff.
+
+0-3s: Looking down: the POV hands hammer an iron chisel into grey limestone; stone chips fly; far below, the green Danube rushes through the narrow gorge.
+3-7s: Along the cliff, soldiers in tunics with leather belts cut a narrow ledge into the rock face; square holes are cut into the wall below the ledge.
+7-10s: Two soldiers slide a long heavy wooden beam into one of the square holes so it sticks out over the river like a bracket; a centurion with a sideways crested helmet watches from the ledge.
+
+Camera: Handheld first-person close on the hands, then looking along the cliff; hard sun from the side; dust from the chisels.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+```
+
+## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
+
+Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep05-road/clips/roman-ep05-road-1.mp4` để lấy ảnh khung cuối, rồi tải ảnh đó vào ô ảnh đầu (image-to-video).
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, in the Iron Gates gorge of the Danube in 100 AD, where Trajan's legions cut a road into the cliff. Continue seamlessly from the attached start frame.
+
+0-4s: The POV walks along a finished wooden walkway laid on the beams, planks under the feet, the cliff on the left, the drop to the river on the right.
+4-7s: A long line of soldiers with packs marches along the cliff road ahead, small against the giant rock walls.
+7-10s: The camera rises from behind the POV shoulder over the gorge: the thin road clinging to the cliff for miles through the gorge, tiny marching soldiers, high limestone walls at golden hour.
+
+Camera: First-person walking at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
+```
+
+## Bài đăng X
+
+```
+Roman legionary, 100 AD. Trajan wants a road along the Danube.
+
+Problem: the river runs between cliffs.
+
+So we cut a ledge into the rock and hang a wooden road over the water.
+
+Would you walk on it?
+
+AI-generated · #history #romanempire
+```
+
+## Nguồn
+
+- **A** · Đường của Trajan ở hẻm Iron Gates (Djerdap) xây xong năm 100; tấm bia Tabula Traiana ghi việc này vẫn còn (năm 1972 được dời lên cao khi làm đập).
+- **A** · Đường gồm gờ đá đục vào vách và sàn gỗ gác trên dầm cắm vào lỗ vuông; dấu lỗ dầm còn thấy được.
+- **A** · Lính lê dương làm đường, cầu, công trình là việc thường xuyên.
+- **B** · Chi tiết dụng cụ và cách gác dầm trong clip là tái hiện.
+- **C** · Nhân vật người lính là hư cấu.

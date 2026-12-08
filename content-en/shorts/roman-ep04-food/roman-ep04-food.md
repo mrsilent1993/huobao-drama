@@ -1,0 +1,60 @@
+# La Mã tập 4: Bữa ăn của lính, tự xay bột (20 giây)
+
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Dinner in Rome's army:\Nfirst, grind your own flour  
+**Chữ kết (3,5 giây cuối):** Wheat. Bacon. Sour wine.\NAgain tomorrow.  
+**Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
+
+## Clip 1 (0–10 giây)
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, inside a marching camp at dawn and dusk.
+
+0-3s: Looking down: the POV hands turn the wooden handle of a heavy round stone hand-mill set on a cloth; whole wheat grains go in the hole on top, coarse flour spills out around the edge.
+3-7s: Inside a brown leather tent shared by eight soldiers: tunics, packs and helmets hang on the tent poles; two tent-mates sit on the ground, one pours wheat, one yawns.
+7-10s: The POV lifts a small bowl of flour and steps out of the tent: straight rows of leather tents, smoke rising from many small cooking fires in the morning mist.
+
+Camera: Handheld first-person at seated eye height, then rising as the POV stands; soft dawn light through the tent opening; smoke from the cooking fires.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+```
+
+## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
+
+Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep04-food/clips/roman-ep04-food-1.mp4` để lấy ảnh khung cuối, rồi tải ảnh đó vào ô ảnh đầu (image-to-video).
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, inside a marching camp at dawn and dusk. Continue seamlessly from the attached start frame.
+
+0-4s: At the fire: the POV hands press dough into flat round loaves and lay them on hot stones beside the embers; a bronze pot of wheat porridge bubbles with steam.
+4-7s: The tent-mates sit around the fire: a slab of bacon sizzles on a skewer, a soldier pours sour wine mixed with water from a jug into wooden cups.
+7-10s: Crane up from the POV shoulder over the camp at dusk: hundreds of small fires in straight rows, steam and smoke rising, the earth rampart around the camp.
+
+Camera: Close first-person at the fire, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
+```
+
+## Bài đăng X
+
+```
+Dinner in the Roman army, about 100 AD.
+
+No cooks. My tent of 8 gets wheat, and we grind it ourselves on a stone hand-mill.
+
+Bread, porridge, some bacon, sour wine with water.
+
+Would you eat this every day?
+
+AI-generated · #history #romanempire
+```
+
+## Nguồn
+
+- **A** · Mỗi lều 8 người (contubernium) nấu ăn chung; lính nhận lúa mì nguyên hạt và tự xay bằng cối đá tay (cối quay tìm thấy ở nhiều doanh trại).
+- **A** · Thư từ Vindolanda (khoảng năm 100) có ghi thịt lợn muối (lardum), bia, rượu chua; posca là rượu chua pha nước.
+- **B** · Khẩu phần lúa mì khoảng 0,8–1 kg/ngày là ước tính.
+- **B** · Số bữa mỗi ngày không chắc; em không ghi số bữa.
+- **C** · Nhân vật người lính là hư cấu.
