@@ -1,0 +1,18 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-xay-phong-tuyen-30s.plan.txt nn1077-xay-phong-tuyen-30s.mp4
+hook: Phòng tuyến Như Nguyệt / dựng lên thế nào?
+end: Follow để xem / quân Tống vượt sông →
+nhan: AI tái hiện · lời dẫn dựa theo sử
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: nn1077-xpt-1.mp4 | Sông Như Nguyệt · cuối 1076
+clip: nn1077-xpt-2.mp4 | | chuyen=cat
+clip: nn1077-xpt-3.mp4 | | chuyen=cat
+
+sub: 1 | 0.8-9.2 | Cuối năm 1076, / biết quân Tống sắp sang, / Lý Thường Kiệt chọn / bờ nam sông Như Nguyệt / làm phòng tuyến.
+sub: 2 | 0.8-9.2 | Quân dân / đắp đất thành lũy / dọc bờ sông, / trên lũy cắm rào tre / nhiều lớp, / dưới bến đóng cọc.
+sub: 3 | 0.8-9.2 | Một dòng sông, / một bức tường tre. / Đầu năm 1077, / quân Tống kéo đến… / và phải dừng / ở bờ bên kia.
+
+chu: 2 | 0.6-4.0 | Lũy đất · rào tre · cọc | ly
+chu: 3 | 1.0-4.6 | Quân Lý · lũy bờ nam | ly
+chu: 3 | 5.4-9.0 | Bờ bắc: quân Tống | tong
