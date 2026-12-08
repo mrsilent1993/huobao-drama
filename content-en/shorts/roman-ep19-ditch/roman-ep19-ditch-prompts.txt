@@ -1,0 +1,34 @@
+===== CLIP 1 (roman-ep19-ditch-1.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) digging the defensive ditch around a new fort, around 100 AD.
+
+0-3s: Mid-action: the POV swings a short iron pick-axe into hard earth deep inside a ditch; clods fly.
+3-7s: The ditch walls slope steeply up on both sides in a V shape; soldiers pass wicker baskets of earth up the slope to men piling a rampart of turf blocks.
+7-10s: The POV looks down at the very bottom of the V: a narrow square slot cut into the floor of the ditch, just wide enough for a foot.
+
+Camera: Handheld first-person low inside the ditch, then looking down; hard sun from the side; dust from the digging.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-2.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Today I dig. Tomorrow too."
+- 4-5s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w): "Altius!"
+- 7-9.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "See that slot at the bottom?"
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+
+===== CLIP 2 (roman-ep19-ditch-2.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) digging the defensive ditch around a new fort, around 100 AD. Continue seamlessly from the attached start frame.
+
+0-4s: A centurion with a sideways crested helmet walks along the top edge, measuring the depth with a long wooden rod, nodding.
+4-7s: The POV climbs out with dirty hands; soldiers stack cut turf blocks into a neat rampart wall.
+7-10s: Crane up from behind the POV shoulder: the new square fort with its sharp V-shaped ditches around it, at golden hour.
+
+Camera: First-person looking up from the ditch, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 6-8.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Ankle-breaker. Don't jump in."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).

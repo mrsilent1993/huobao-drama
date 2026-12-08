@@ -42,10 +42,19 @@ Lịch đăng giờ VN: **21h** (tập mạnh nhất) · **1h** (kỹ thuật/đ
 | 13 | `shorts/roman-ep13-mountains/` | Lên núi tới Sarmizegetusa, năm 106 (chỉ thấy thành từ xa) | Có prompt |
 | 14 | `shorts/roman-ep14-scorpion/` | Tập bắn nỏ xoắn scorpio | Có prompt |
 
-Còn lại: 15 Mùa đông ở đồn biên giới · 16 Lễ khải hoàn ở Rome (Trajan chỉ thấy từ xa)
+| 15 | `shorts/roman-ep15-winter/` | Mùa đông ở Britannia, nhận gói tất (thư Vindolanda) | Có prompt |
+| 16 | `shorts/roman-ep16-triumph/` | Diễu hành khải hoàn ở Rome năm 107 (Trajan chỉ thấy từ xa) | Có prompt |
 
 ### Mạch 3: Kỹ thuật La Mã (8)
-17 Bê tông La Mã xây cảng dưới nước · 18 Cống dẫn nước vượt thung lũng · 19 Cần cẩu chạy bằng bánh xe người đạp · 20 Xây vòm đá bằng khung gỗ · 21 Xây Colosseum (timelapse) · 22 Đèn hải đăng Ostia/cảng Trajan · 23 Đo đạc làm đường bằng groma · 24 Hệ thống sưởi dưới sàn
+| # | Thư mục | Nội dung | Trạng thái |
+|---|---|---|---|
+| 17 | `shorts/roman-ep17-harbour/` | Xây cảng Centumcellae giữa biển bằng bê tông tro núi lửa | Có prompt |
+| 18 | `shorts/roman-ep18-aqueduct/` | Đo dốc bằng chorobates, groma; làm cống dẫn nước | Có prompt |
+| 19 | `shorts/roman-ep19-ditch/` | Hào chữ V và rãnh bẻ cổ chân | Có prompt |
+| 20 | `shorts/roman-ep20-arch/` | Dựng vòm đá, giây phút tháo khung gỗ | Có prompt |
+| 21 | `shorts/roman-ep21-colosseum/` | Lính đi phép, lần đầu bước vào Colosseum | Có prompt |
+
+Còn lại: 22 Đèn hải đăng và cảng Trajan ở Portus · 23 Cần cẩu chạy bằng bánh xe người đạp · 24 Hệ thống sưởi dưới sàn
 
 ### Mạch 4: Đời thường ở Rome (8)
 25 Ở nhà tập thể insula tầng 5 · 26 Nhà vệ sinh công cộng ngồi chung · 27 Quán ăn đường phố (thermopolium) · 28 Chợ Trajan · 29 Nhà tắm công cộng · 30 Xe chở hàng chỉ được vào thành ban đêm · 31 Đội cứu hỏa vigiles · 32 Xem đua xe ở Circus Maximus
@@ -56,7 +65,7 @@ Còn lại: 15 Mùa đông ở đồn biên giới · 16 Lễ khải hoàn ở R
 ### Mạch 6: Đấu trường (5)
 38 Hầm dưới Colosseum, thang nâng thú · 39 Trường đấu sĩ: tập với kiếm gỗ (gọi lại tập 1) · 40 Bác sĩ của đấu sĩ, ăn đậu và lúa mạch · 41 Tấm bạt che nắng velarium do lính thủy kéo · 42 Buổi sáng trước khi đấu trường mở cửa (không cảnh chết)
 
-**Thứ tự đăng (gợi ý, 21h · 1h · 5h):** ngày 1: tập 1, 5, 2 · ngày 2: tập 3, 4, 7 · ngày 3: tập 6, 9, 8 · ngày 4: tập 11, 12, 14 · ngày 5: tập 13, 10 + tập 15. Sau 3 ngày so hook thắng/thua rồi chỉnh.
+**Thứ tự đăng (gợi ý, 21h · 1h · 5h):** ngày 1: tập 1, 5, 2 · ngày 2: tập 3, 4, 7 · ngày 3: tập 6, 9, 8 · ngày 4: tập 11, 12, 14 · ngày 5: tập 13, 15, 10 · ngày 6: tập 16, 17, 19 · ngày 7: tập 21, 18, 20. Sau 3 ngày so hook thắng/thua rồi chỉnh.
 
 ## Quy tắc đăng bài trên X (chốt 08/12/2026, theo tài liệu chiến lược của anh)
 

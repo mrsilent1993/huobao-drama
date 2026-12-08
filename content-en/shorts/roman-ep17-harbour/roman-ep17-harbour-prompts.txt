@@ -1,0 +1,34 @@
+===== CLIP 1 (roman-ep17-harbour-1.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) on building duty at Trajan's new harbour at Centumcellae on the coast of Italy, around 106 AD.
+
+0-3s: Mid-action: the POV hands shovel grey volcanic ash into a big wooden trough, a crewmate pours lime and water, the mix turns into a thick grey paste.
+3-7s: Workers carry baskets of the wet mix and tip them into a huge wooden box frame standing in the sea, waves slapping outside it.
+7-10s: Big rough stones are dropped into the wet mix inside the frame with a heavy splash.
+
+Camera: Handheld first-person close on the trough, then a look along the frame; hard coastal sun; salt spray from the waves and dust from the ash.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-3.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Volcanic ash, lime, water. That's it."
+- 7-8s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w): "Iacite!"
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+
+===== CLIP 2 (roman-ep17-harbour-2.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) on building duty at Trajan's new harbour at Centumcellae on the coast of Italy, around 106 AD. Continue seamlessly from the attached start frame.
+
+0-4s: Weeks later: the wooden frame is gone; a solid grey concrete block stands in the sea, waves breaking on it; the POV hand knocks on it.
+4-7s: Out at sea, a wooden cargo ship tips huge stone blocks over its side with a great splash, building an island breakwater.
+7-10s: Crane up from behind the POV shoulder: the curved harbour walls, the island breakwater, ships inside the calm water, at golden hour.
+
+Camera: First-person at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-3.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "It sets underwater. Even in the sea."
+- 6-9s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Some harbours like this still stand."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).

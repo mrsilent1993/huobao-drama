@@ -1,0 +1,34 @@
+===== CLIP 1 (roman-ep20-arch-1.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) building the stone gateway of a legionary fortress, around 100 AD.
+
+0-3s: Mid-action: the POV hands slide a wedge-shaped cut stone onto a curved wooden frame, next to other stones climbing up the curve.
+3-7s: Masons set stones up both sides of the curved frame; scaffolding around a big stone gateway half built.
+7-10s: A wooden crane lowers the last wedge stone into the gap at the very top of the arch; it slides in with a thud and dust.
+
+Camera: Handheld first-person close on the hands, then looking up at the arch; hard sun from the side; stone dust in the air.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-3s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Wooden frame first. Then the stones."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+
+===== CLIP 2 (roman-ep20-arch-2.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) building the stone gateway of a legionary fortress, around 100 AD. Continue seamlessly from the attached start frame.
+
+0-4s: Below the arch, soldiers knock out the wooden wedges under the frame with mallets; the frame drops a few inches; dust falls.
+4-7s: Everyone steps back and stares up; the bare stone arch stands on its own; one soldier lets out a breath and laughs.
+7-10s: Crane up from behind the POV shoulder: the finished double-arched stone gateway of the fortress, walls stretching away, at golden hour.
+
+Camera: First-person looking up, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 1-2s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w): "Cavete!"
+- 4-6s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "This is the scary part."
+- 6.5-9s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "It holds. It always holds."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
