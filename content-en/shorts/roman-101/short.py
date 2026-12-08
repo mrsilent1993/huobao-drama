@@ -35,7 +35,7 @@ SHORT = {
     "post": ("POV: You are a Roman legionary, 101 AD. Emperor Trajan is marching you into Dacia.\n\n"
              "20 Roman miles a day with a heavy pack. Then you dig a fortified camp before you sleep.\n\n"
              "Would you survive 25 years of this?\n\n"
-             "AI-generated · #history #romanempire"),
+             "AI-generated"),
     "sources": [
         "**A** · Năm 101: Trajan mở cuộc chiến Dacia thứ nhất (101–102), quân vượt sông Danube.",
         "**A** · Giáp lá ghép (lorica segmentata), giáo pilum, dép đinh caligae, cờ đại bàng (aquila): đúng thời kỳ.",

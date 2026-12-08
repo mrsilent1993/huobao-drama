@@ -65,7 +65,7 @@ POV: You are a Roman legionary, 101 AD. Emperor Trajan is marching you into Daci
 
 Would you survive 25 years of this?
 
-AI-generated · #history #romanempire
+AI-generated
 ```
 
 ## Nguồn

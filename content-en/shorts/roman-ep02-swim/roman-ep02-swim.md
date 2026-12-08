@@ -67,7 +67,7 @@ Rivers don't always have bridges, so every legionary learns.
 
 Could you cross it?
 
-AI-generated · #history #romanempire
+AI-generated
 ```
 
 ## Nguồn

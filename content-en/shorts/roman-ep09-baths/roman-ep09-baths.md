@@ -67,7 +67,7 @@ Oil, a bronze scraper, a hot pool, and a board game in the corner.
 
 Would you sign up for this?
 
-AI-generated · #history #romanempire
+AI-generated
 ```
 
 ## Nguồn

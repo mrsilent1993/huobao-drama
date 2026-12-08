@@ -45,7 +45,7 @@ SHORT = {
              "My first sword is wood. My shield is wicker. Both are twice the weight of the real ones.\n\n"
              "I hit a post until my arms shake. In battle, the real sword feels light.\n\n"
              "Could you last the first week?\n\n"
-             "AI-generated · #history #romanempire"),
+             "AI-generated"),
     "sources": [
         "**A** · Tân binh tập với cọc gỗ cao khoảng 6 bộ La Mã cắm xuống đất, dùng khiên mây đan và kiếm gỗ nặng gấp "
         "đôi đồ thật, để khi ra trận thấy vũ khí thật nhẹ (Vegetius, *Epitoma rei militaris* I.11).",

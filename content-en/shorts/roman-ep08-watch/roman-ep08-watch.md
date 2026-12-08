@@ -65,7 +65,7 @@ The night is split into four watches. A patrol comes round to check you're awake
 
 Could you stay awake?
 
-AI-generated · #history #romanempire
+AI-generated
 ```
 
 ## Nguồn

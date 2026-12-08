@@ -67,7 +67,7 @@ The ruins are still up there, in Romania.
 
 Would you make the climb?
 
-AI-generated · #history #romanempire
+AI-generated
 ```
 
 ## Nguồn

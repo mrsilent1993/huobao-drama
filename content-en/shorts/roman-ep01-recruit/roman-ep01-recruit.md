@@ -67,7 +67,7 @@ I hit a post until my arms shake. In battle, the real sword feels light.
 
 Could you last the first week?
 
-AI-generated · #history #romanempire
+AI-generated
 ```
 
 ## Nguồn

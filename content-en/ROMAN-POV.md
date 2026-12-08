@@ -58,6 +58,18 @@ Còn lại: 15 Mùa đông ở đồn biên giới · 16 Lễ khải hoàn ở R
 
 **Thứ tự đăng (gợi ý, 21h · 1h · 5h):** ngày 1: tập 1, 5, 2 · ngày 2: tập 3, 4, 7 · ngày 3: tập 6, 9, 8 · ngày 4: tập 11, 12, 14 · ngày 5: tập 13, 10 + tập 15. Sau 3 ngày so hook thắng/thua rồi chỉnh.
 
+## Quy tắc đăng bài trên X (chốt 08/12/2026, theo tài liệu chiến lược của anh)
+
+| Việc | Quy tắc | Độ chắc |
+|---|---|---|
+| Hashtag | **0 hashtag.** Từ khóa viết tự nhiên trong bài ("Roman legionary", "Trajan", "Dacia"). Bộ kiểm tra chặn từ 2 hashtag | B: X đã bỏ ưu tiên hashtag, nhưng số liệu chính xác không công bố |
+| Câu cuối bài | Luôn là câu hỏi, ngay trước nhãn "AI-generated". Bộ kiểm tra bắt lỗi | A (cách làm), hiệu quả cụ thể là B |
+| 60 phút đầu | Anh **trả lời mọi bình luận**, trả lời bằng câu hỏi lại để kéo dài hội thoại | B: bộ xếp hạng X công khai năm 2023 cho điểm "tác giả trả lời bình luận" rất cao; mô hình 2026 có thể khác |
+| Hook 0–3 giây | Frame đầu đã có hành động (tay đang làm gì đó), chữ mở hiện ngay | A (nguyên tắc chung) |
+| Không làm | Không dùng app tăng tương tác giả, không tự trả lời bài của mình bằng tài khoản phụ | Có thể bị phạt |
+
+Các con số trọng số ("reply 5–20 điểm", "copy link ~20 điểm", tên mô hình "Phoenix") trong tài liệu tổng hợp: em xếp **hạng C** cho đến khi kiểm được với mã nguồn X công khai.
+
 ## Quy trình mỗi tập
 
 1. Viết `shorts/<slug>/short.py`, chạy `python3 content-en/tools/short20.py build ...`, phải ra `bad 0`.

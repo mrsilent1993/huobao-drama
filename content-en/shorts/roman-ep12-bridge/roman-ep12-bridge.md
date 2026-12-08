@@ -67,7 +67,7 @@ You can still see some of the piers today.
 
 Would you climb that scaffold?
 
-AI-generated · #history #romanempire
+AI-generated
 ```
 
 ## Nguồn

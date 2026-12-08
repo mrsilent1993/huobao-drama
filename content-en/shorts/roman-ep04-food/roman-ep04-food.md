@@ -67,7 +67,7 @@ Bread, porridge, some bacon, sour wine with water.
 
 Would you eat this every day?
 
-AI-generated · #history #romanempire
+AI-generated
 ```
 
 ## Nguồn

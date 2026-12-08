@@ -113,6 +113,10 @@ def check(s):
                 bad.append(f"voice: clip {k} lines overlap at {a2}s")
     if "AI-generated" not in s["post"]:
         bad.append("post: missing AI-generated label")
+    if s["post"].count("#") > 1:
+        bad.append("post: more than 1 hashtag (2026 X: hashtags give no reach, 0 is best)")
+    if not s["post"].rstrip().split("\n\n")[-2].rstrip().endswith("?"):
+        bad.append("post: the line before the label must be a question (reply bait)")
     if len(s["post"]) > 280:
         bad.append(f"post: {len(s['post'])} chars > 280")
     for x in s["sources"]:

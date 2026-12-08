@@ -67,7 +67,7 @@ It's carved on Trajan's Column in Rome.
 
 Would you walk it with a full pack?
 
-AI-generated · #history #romanempire
+AI-generated
 ```
 
 ## Nguồn

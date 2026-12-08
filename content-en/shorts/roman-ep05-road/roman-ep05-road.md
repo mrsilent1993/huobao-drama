@@ -67,7 +67,7 @@ So we cut a ledge into the rock and hang a wooden road over the water.
 
 Would you walk on it?
 
-AI-generated · #history #romanempire
+AI-generated
 ```
 
 ## Nguồn

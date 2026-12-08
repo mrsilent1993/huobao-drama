@@ -67,7 +67,7 @@ Trajan's Column even shows one on a mule cart.
 
 Would you trust your aim?
 
-AI-generated · #history #romanempire
+AI-generated
 ```
 
 ## Nguồn

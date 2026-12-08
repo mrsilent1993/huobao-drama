@@ -65,7 +65,7 @@ Front rank shields forward, sides out, everyone else overhead. Dark, hot, and yo
 
 Could you keep in step?
 
-AI-generated · #history #romanempire
+AI-generated
 ```
 
 ## Nguồn
