@@ -1,0 +1,34 @@
+===== CLIP 1 (roman-ep09-baths-1.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), the bath house inside a legionary fortress in Britain, around 100 AD.
+
+0-3s: The POV hands pour olive oil from a small bronze flask onto the forearm, then scrape it off with a curved bronze scraper; steam drifts past.
+3-7s: A large vaulted hall: soldiers in towels sit on stone benches around a big hot pool, steam rising from the water; light falls through high windows.
+7-10s: In a corner two soldiers play a board game with small glass counters on a stone bench, laughing; one rolls bone dice.
+
+Camera: Handheld first-person at seated eye height, then a slow look around the hall; soft daylight shafts from the high windows through the steam rising from the hot pool.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.3-3.3s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "No soap. Just oil and a scraper."
+- 4.3-7s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Best building in the whole fortress."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+
+===== CLIP 2 (roman-ep09-baths-2.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), the bath house inside a legionary fortress in Britain, around 100 AD. Continue seamlessly from the attached start frame.
+
+0-4s: The POV steps down stone stairs into the hot pool; the water rises to the chest; ripples, steam.
+4-7s: The POV leans back against the edge and looks up at the vaulted ceiling, steam curling in the window light; tent-mates in the water nearby.
+7-10s: Crane up from behind the POV shoulder and out through a high window: the long bath building with smoke rising from its furnace chimney, the fortress and green hills at golden hour.
+
+Camera: First-person at water level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 1-2s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w): "Exite!"
+- 6-9s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Hot water. At the edge of everything."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).

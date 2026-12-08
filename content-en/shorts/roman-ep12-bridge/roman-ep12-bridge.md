@@ -1,0 +1,80 @@
+# La Mã tập 12: Xây cầu Trajan qua sông Danube (20 giây)
+
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Our new job:\Nbridge the Danube  
+**Chữ kết (3,5 giây cuối):** Over 1 km long.\NPiers still in the river.  
+**Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
+
+## Lời (80% tiếng Anh giọng lính trầm, 20% khẩu lệnh Latin)
+
+| Clip | Giây | Ai nói | Lời | Phụ đề |
+|---|---|---|---|---|
+| 1 | 1–2 | Centurion hô xa (Latin) | Trahite! | [Pull!] |
+| 1 | 3.5–6.5 | Lính (giọng trong đầu) | Twenty stone piers. In the Danube. | Twenty stone piers. In the Danube. |
+| 2 | 0.5–3 | Lính (giọng trong đầu) | Two years of work. Done. | Two years of work. Done. |
+| 2 | 6–9 | Lính (giọng trong đầu) | Longest bridge any of us had seen. | Longest bridge any of us had seen. |
+
+## Clip 1 (0–10 giây)
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), about 104 AD at Drobeta, building Trajan's great bridge across the Danube.
+
+0-3s: The POV hands pull a thick rope over a wooden pulley; the rope runs to a big wooden treadwheel crane lifting a squared stone block.
+3-7s: The POV stands on wooden scaffolding on top of a massive square stone pier rising out of the brown river; a row of identical piers marches across the water to the far bank.
+7-10s: On the next piers, carpenters raise curved timber arches between the piers; small figures on the scaffolds, smoke from a forge on the bank.
+
+Camera: Handheld first-person at eye level, then looking along the row of piers; hard sun from the side; dust from stone cutting and smoke from the forge on the bank.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 1-2s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w): "Trahite!"
+- 3.5-6.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Twenty stone piers. In the Danube."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+```
+
+## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
+
+Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep12-bridge/clips/roman-ep12-bridge-1.mp4` để lấy ảnh khung cuối, rồi tải ảnh đó vào ô ảnh đầu (image-to-video).
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), about 104 AD at Drobeta, building Trajan's great bridge across the Danube. Continue seamlessly from the attached start frame.
+
+0-4s: Months later: the POV walks onto the finished bridge, a wide wooden deck on high timber arches resting on stone piers.
+4-7s: A column of soldiers and ox carts crosses ahead; the river far below between the planks of the railing.
+7-10s: Crane up from behind the POV shoulder: the whole bridge, about twenty stone piers and timber arches spanning the wide Danube, at golden hour.
+
+Camera: First-person walking at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-3s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Two years of work. Done."
+- 6-9s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Longest bridge any of us had seen."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
+```
+
+## Bài đăng X
+
+```
+Roman legionary, about 104 AD. Trajan wants a permanent bridge over the Danube.
+
+Stone piers in the river, timber arches on top. Over a kilometre long.
+
+You can still see some of the piers today.
+
+Would you climb that scaffold?
+
+AI-generated · #history #romanempire
+```
+
+## Nguồn
+
+- **A** · Cầu Trajan ở Drobeta do Apollodorus xứ Damascus thiết kế, xây khoảng 103–105; trụ đá, vòm gỗ (Cassius Dio 68.13).
+- **A** · Tàn tích trụ cầu còn thấy ở bờ sông (Drobeta-Turnu Severin, Romania và Serbia).
+- **B** · Dài khoảng 1.100 m, 20 trụ; thời gian xây khoảng 2 năm là ước tính.
+- **B** · Cần cẩu bánh xe người đạp là tái hiện cách xây thời đó.
+- **B** · Khẩu lệnh Latin: nghĩa từ đúng (*trahite* = kéo đi (số nhiều)), nhưng câu hô chính xác trong quân đội không được ghi lại; là dựng lại hợp lý.
+- **C** · Nhân vật người lính và lời tiếng Anh (giọng trong đầu) là hư cấu; người La Mã nói tiếng Latin.

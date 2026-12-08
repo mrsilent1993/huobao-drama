@@ -30,12 +30,19 @@ Lịch đăng giờ VN: **21h** (tập mạnh nhất) · **1h** (kỹ thuật/đ
 | 5 | `shorts/roman-ep05-road/` | Làm đường trên vách hẻm Danube (năm 100) | Có prompt |
 | 6 | `shorts/roman-ep06-pay/` | Ngày lĩnh lương, bị trừ gần hết (không phải lương muối) | Có prompt |
 | 7 | `shorts/roman-ep07-testudo/` | Bên trong đội hình rùa (buổi tập) | Có prompt |
-| 8 | | Gác đêm, mật khẩu đổi mỗi tối | |
-| 9 | | Nhà tắm trong doanh trại | |
-| 10 | | Giải ngũ sau 25 năm, nhận đất hoặc tiền | |
+| 8 | `shorts/roman-ep08-watch/` | Gác đêm, mật khẩu đổi mỗi tối | Có prompt |
+| 9 | `shorts/roman-ep09-baths/` | Nhà tắm nóng trong doanh trại | Có prompt |
+| 10 | `shorts/roman-ep10-discharge/` | Giải ngũ sau 25 năm, nhận đất hoặc tiền (gọi lại tập 1) | Có prompt |
 
 ### Mạch 2: Chiến dịch Dacia (6)
-11 Vượt sông Danube trên cầu phao · 12 Cầu Trajan ở Drobeta, cầu dài nhất thời đó · 13 Lên núi Orăștie tới Sarmizegetusa (nhìn từ xa) · 14 Dựng máy bắn đá, tập bắn vào bia gỗ · 15 Mùa đông ở đồn biên giới · 16 Lễ khải hoàn ở Rome (Trajan chỉ thấy từ xa)
+| # | Thư mục | Nội dung | Trạng thái |
+|---|---|---|---|
+| 11 | `shorts/roman-ep11-pontoon/` | Vượt sông Danube trên cầu thuyền, năm 101 | Có prompt |
+| 12 | `shorts/roman-ep12-bridge/` | Xây cầu Trajan ở Drobeta | Có prompt |
+| 13 | `shorts/roman-ep13-mountains/` | Lên núi tới Sarmizegetusa, năm 106 (chỉ thấy thành từ xa) | Có prompt |
+| 14 | `shorts/roman-ep14-scorpion/` | Tập bắn nỏ xoắn scorpio | Có prompt |
+
+Còn lại: 15 Mùa đông ở đồn biên giới · 16 Lễ khải hoàn ở Rome (Trajan chỉ thấy từ xa)
 
 ### Mạch 3: Kỹ thuật La Mã (8)
 17 Bê tông La Mã xây cảng dưới nước · 18 Cống dẫn nước vượt thung lũng · 19 Cần cẩu chạy bằng bánh xe người đạp · 20 Xây vòm đá bằng khung gỗ · 21 Xây Colosseum (timelapse) · 22 Đèn hải đăng Ostia/cảng Trajan · 23 Đo đạc làm đường bằng groma · 24 Hệ thống sưởi dưới sàn
@@ -49,7 +56,7 @@ Lịch đăng giờ VN: **21h** (tập mạnh nhất) · **1h** (kỹ thuật/đ
 ### Mạch 6: Đấu trường (5)
 38 Hầm dưới Colosseum, thang nâng thú · 39 Trường đấu sĩ: tập với kiếm gỗ (gọi lại tập 1) · 40 Bác sĩ của đấu sĩ, ăn đậu và lúa mạch · 41 Tấm bạt che nắng velarium do lính thủy kéo · 42 Buổi sáng trước khi đấu trường mở cửa (không cảnh chết)
 
-**Thứ tự đăng tuần 1 (gợi ý):** ngày 1: tập 1, 5, 2 · ngày 2: tập 3, 4, 7 · ngày 3: tập 6 + 2 tập mới. Sau 3 ngày so hook thắng/thua rồi chỉnh.
+**Thứ tự đăng (gợi ý, 21h · 1h · 5h):** ngày 1: tập 1, 5, 2 · ngày 2: tập 3, 4, 7 · ngày 3: tập 6, 9, 8 · ngày 4: tập 11, 12, 14 · ngày 5: tập 13, 10 + tập 15. Sau 3 ngày so hook thắng/thua rồi chỉnh.
 
 ## Quy trình mỗi tập
 

@@ -1,0 +1,79 @@
+# La Mã tập 11: Vượt sông Danube trên cầu thuyền, năm 101 (20 giây)
+
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Spring 101: we cross\Nthe Danube on boats  
+**Chữ kết (3,5 giây cuối):** Carved on Trajan's Column:\Nboats, planks, an army.  
+**Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
+
+## Lời (80% tiếng Anh giọng lính trầm, 20% khẩu lệnh Latin)
+
+| Clip | Giây | Ai nói | Lời | Phụ đề |
+|---|---|---|---|---|
+| 1 | 0.5–2.5 | Lính (giọng trong đầu) | The Danube. No bridge yet. | The Danube. No bridge yet. |
+| 1 | 3.5–6.5 | Lính (giọng trong đầu) | So we make one. From boats. | So we make one. From boats. |
+| 2 | 1–2 | Centurion hô xa (Latin) | Lente! | [Slowly!] |
+| 2 | 6–8.5 | Lính (giọng trong đầu) | Eyes on the man ahead. | Eyes on the man ahead. |
+
+## Clip 1 (0–10 giây)
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), spring 101 AD, crossing the Danube into Dacia on a bridge of boats at the start of Trajan's first Dacian war.
+
+0-3s: Looking down: hobnailed sandals step from the muddy bank onto wooden planks laid across a line of boats lashed side by side; the planks rock slightly.
+3-7s: Ahead, a long column of legionaries with shields on their backs and packs on poles marches across the bridge of boats; the wide brown river on both sides.
+7-10s: The POV glances right: a second bridge of boats crossing the river further downstream, another long column on it, tiny in the distance.
+
+Camera: Handheld first-person at eye height with a marching sway; morning light with mist on the river at dawn; spray from the current against the boats.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-2.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "The Danube. No bridge yet."
+- 3.5-6.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "So we make one. From boats."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+```
+
+## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
+
+Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep11-pontoon/clips/roman-ep11-pontoon-1.mp4` để lấy ảnh khung cuối, rồi tải ảnh đó vào ô ảnh đầu (image-to-video).
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), spring 101 AD, crossing the Danube into Dacia on a bridge of boats at the start of Trajan's first Dacian war. Continue seamlessly from the attached start frame.
+
+0-4s: Midway: the boards creak, water slaps the boat hulls just below, ropes strain; the soldier ahead keeps walking steadily.
+4-7s: The far bank comes closer: green wooded hills of Dacia; the first soldiers step onto the land and form up.
+7-10s: Crane up from behind the POV shoulder: two thin bridges of boats across the wide Danube, columns of tiny soldiers on both, hills ahead at golden hour.
+
+Camera: First-person walking at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 1-2s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w): "Lente!"
+- 6-8.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Eyes on the man ahead."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
+```
+
+## Bài đăng X
+
+```
+Spring 101 AD. Trajan's army crosses the Danube into Dacia.
+
+No bridge. So we tie boats together, lay planks on top, and march across.
+
+It's carved on Trajan's Column in Rome.
+
+Would you walk it with a full pack?
+
+AI-generated · #history #romanempire
+```
+
+## Nguồn
+
+- **A** · Cột Trajan ở Rome khắc cảnh quân La Mã vượt sông Danube trên cầu thuyền đầu cuộc chiến Dacia thứ nhất (101).
+- **B** · Cột Trajan khắc hai cột quân qua hai cầu; vị trí qua sông (gần Lederata?) còn tranh cãi.
+- **B** · Độ rộng sông và số thuyền trong clip là minh họa.
+- **B** · Khẩu lệnh Latin: nghĩa từ đúng (*lente* = chậm thôi), nhưng câu hô chính xác trong quân đội không được ghi lại; là dựng lại hợp lý.
+- **C** · Nhân vật người lính và lời tiếng Anh (giọng trong đầu) là hư cấu; người La Mã nói tiếng Latin.
