@@ -1,5 +1,9 @@
 # Tiny Engineer tập 2: bên trong tủ lạnh
 
+![Nhân vật: đính kèm ảnh này vào mọi clip Muse](../tiny-engineer-ref.png){width=100%}
+
+**Muse không đọc được ảnh nằm trong file chữ.** Ở mỗi clip: tải ảnh `tiny-engineer-ref.png` lên ô ảnh tham chiếu (reference / image) của Muse, rồi dán prompt. Gói `te02-fridge-muse.zip` có sẵn ảnh và 5 prompt tách riêng.
+
 **Hook:** POV: inside your fridge. It doesn't make cold.  
 **Độ dài:** 143 từ, khoảng 45 giây ở 190 từ/phút; 5 clip Muse câm × 10 giây.
 
@@ -48,7 +52,7 @@ Our tiny engineer froze his boots to find out where the cold comes from. Spoiler
 AI-generated · #engineering #howitworks
 ```
 
-## Prompt clip Muse (đính kèm tiny-engineer-ref.webp)
+## Prompt clip Muse (đính kèm tiny-engineer-ref.png)
 
 ### Clip 1
 
@@ -64,7 +68,7 @@ ACTION (one continuous 10-second take, these moments in order): (1) The Tiny Eng
 CAMERA: Low angle wide shot, slow dolly forward past giant food packages to the frosty coils, following the engineer; cold blue light. Low angle, done right: camera only slightly below eye height, tilted up, verticals converging, sky in frame, the structure or figure monumental; never a worm's-eye view of feet or nostrils.
 CHARACTER: THE TINY ENGINEER (match the attached reference sheet exactly): a tiny boy-like engineer, round face with rosy cheeks and small round ears, big brown eyes behind huge round metal-rimmed goggles with blue lenses and a dark leather strap, messy spiky black hair; a bright yellow hooded raincoat with buttons, a red knitted scarf, green rubber boots; a boxy dark-blue mechanical backpack with round pressure gauges, silver pipes and valves and two thin antennas with small orange propeller tips; often holds a grey remote control with colourful buttons. Same face, outfit and colours in every clip. He is about the size of a thumb: every machine part around him is gigantic.
 STYLE: Hand-drawn colored-pencil and ink storybook illustration style, soft paper texture, warm hand-drawn lines, gently animated; the machine interior drawn in the same style, huge, detailed and believable, lit from inside the machine. vertical 9:16 frame, compose for the phone screen.
-Reference image: attach tiny-engineer-ref.webp. Copy the character design from it exactly (face, goggles, yellow raincoat, red scarf, green boots, blue backpack). Ignore the sheet's white background, its title and its text labels.
+Reference image: attach tiny-engineer-ref.png. Copy the character design from it exactly (face, goggles, yellow raincoat, red scarf, green boots, blue backpack). Ignore the sheet's white background, its title and its text labels.
 ```
 
 ### Clip 2
@@ -81,7 +85,7 @@ ACTION (one continuous 10-second take, these moments in order): (1) The orange h
 CAMERA: Medium shot, tracking shot alongside the engineer as he walks, then slides along the pipe; frost sparkling in the foreground. Tracking shot, done right: the camera moves alongside the moving subject on a parallel path at the same pace, holding distance and height while foreground, midground and background peel past.
 CHARACTER: THE TINY ENGINEER (match the attached reference sheet exactly): a tiny boy-like engineer, round face with rosy cheeks and small round ears, big brown eyes behind huge round metal-rimmed goggles with blue lenses and a dark leather strap, messy spiky black hair; a bright yellow hooded raincoat with buttons, a red knitted scarf, green rubber boots; a boxy dark-blue mechanical backpack with round pressure gauges, silver pipes and valves and two thin antennas with small orange propeller tips; often holds a grey remote control with colourful buttons. Same face, outfit and colours in every clip. He is about the size of a thumb: every machine part around him is gigantic.
 STYLE: Hand-drawn colored-pencil and ink storybook illustration style, soft paper texture, warm hand-drawn lines, gently animated; the machine interior drawn in the same style, huge, detailed and believable, lit from inside the machine. vertical 9:16 frame, compose for the phone screen.
-Reference image: attach tiny-engineer-ref.webp. Copy the character design from it exactly (face, goggles, yellow raincoat, red scarf, green boots, blue backpack). Ignore the sheet's white background, its title and its text labels.
+Reference image: attach tiny-engineer-ref.png. Copy the character design from it exactly (face, goggles, yellow raincoat, red scarf, green boots, blue backpack). Ignore the sheet's white background, its title and its text labels.
 ```
 
 ### Clip 3
@@ -98,7 +102,7 @@ ACTION (one continuous 10-second take, these moments in order): (1) Pistons insi
 CAMERA: Crane up from the compressor to the hot coils on the back of the fridge, then a slow push in on the engineer; warm orange light. Crane up, done right: the camera rises on a crane and eases slightly backward, one continuous slow ascent of about 6 seconds; keep one foreground anchor in frame at the start (a stone edge, a rope, a shoulder) so the parallax proves the height; the subject stays the same and simply becomes one figure inside a vast environment; never fake it with a tilt-up, a zoom-out or a cut to a wide shot.
 CHARACTER: THE TINY ENGINEER (match the attached reference sheet exactly): a tiny boy-like engineer, round face with rosy cheeks and small round ears, big brown eyes behind huge round metal-rimmed goggles with blue lenses and a dark leather strap, messy spiky black hair; a bright yellow hooded raincoat with buttons, a red knitted scarf, green rubber boots; a boxy dark-blue mechanical backpack with round pressure gauges, silver pipes and valves and two thin antennas with small orange propeller tips; often holds a grey remote control with colourful buttons. Same face, outfit and colours in every clip. He is about the size of a thumb: every machine part around him is gigantic.
 STYLE: Hand-drawn colored-pencil and ink storybook illustration style, soft paper texture, warm hand-drawn lines, gently animated; the machine interior drawn in the same style, huge, detailed and believable, lit from inside the machine. vertical 9:16 frame, compose for the phone screen.
-Reference image: attach tiny-engineer-ref.webp. Copy the character design from it exactly (face, goggles, yellow raincoat, red scarf, green boots, blue backpack). Ignore the sheet's white background, its title and its text labels.
+Reference image: attach tiny-engineer-ref.png. Copy the character design from it exactly (face, goggles, yellow raincoat, red scarf, green boots, blue backpack). Ignore the sheet's white background, its title and its text labels.
 ```
 
 ### Clip 4
@@ -115,7 +119,7 @@ ACTION (one continuous 10-second take, these moments in order): (1) Warm shimmer
 CAMERA: Medium close-up, locked-off at the engineer's eye level; warm light on one side, cold blue on the other. Locked-off, done right: heavy tripod, zero camera movement, composition and the action inside the frame do all the work; a living picture, not a frozen still. Medium close-up, done right: chest up, the speaker's face and one hand readable, background soft but recognisable as the place; the speaker looks into the lens when talking to the viewer.
 CHARACTER: THE TINY ENGINEER (match the attached reference sheet exactly): a tiny boy-like engineer, round face with rosy cheeks and small round ears, big brown eyes behind huge round metal-rimmed goggles with blue lenses and a dark leather strap, messy spiky black hair; a bright yellow hooded raincoat with buttons, a red knitted scarf, green rubber boots; a boxy dark-blue mechanical backpack with round pressure gauges, silver pipes and valves and two thin antennas with small orange propeller tips; often holds a grey remote control with colourful buttons. Same face, outfit and colours in every clip. He is about the size of a thumb: every machine part around him is gigantic.
 STYLE: Hand-drawn colored-pencil and ink storybook illustration style, soft paper texture, warm hand-drawn lines, gently animated; the machine interior drawn in the same style, huge, detailed and believable, lit from inside the machine. vertical 9:16 frame, compose for the phone screen.
-Reference image: attach tiny-engineer-ref.webp. Copy the character design from it exactly (face, goggles, yellow raincoat, red scarf, green boots, blue backpack). Ignore the sheet's white background, its title and its text labels.
+Reference image: attach tiny-engineer-ref.png. Copy the character design from it exactly (face, goggles, yellow raincoat, red scarf, green boots, blue backpack). Ignore the sheet's white background, its title and its text labels.
 ```
 
 ### Clip 5
@@ -132,5 +136,5 @@ ACTION (one continuous 10-second take, these moments in order): (1) The giant fr
 CAMERA: Slow push in from a medium shot to a close-up of the engineer's face; the fridge door light opening behind him. Push in, done right: the camera physically moves closer, slow and steady over about 6 seconds, true parallax; not a zoom, no cut.
 CHARACTER: THE TINY ENGINEER (match the attached reference sheet exactly): a tiny boy-like engineer, round face with rosy cheeks and small round ears, big brown eyes behind huge round metal-rimmed goggles with blue lenses and a dark leather strap, messy spiky black hair; a bright yellow hooded raincoat with buttons, a red knitted scarf, green rubber boots; a boxy dark-blue mechanical backpack with round pressure gauges, silver pipes and valves and two thin antennas with small orange propeller tips; often holds a grey remote control with colourful buttons. Same face, outfit and colours in every clip. He is about the size of a thumb: every machine part around him is gigantic.
 STYLE: Hand-drawn colored-pencil and ink storybook illustration style, soft paper texture, warm hand-drawn lines, gently animated; the machine interior drawn in the same style, huge, detailed and believable, lit from inside the machine. vertical 9:16 frame, compose for the phone screen.
-Reference image: attach tiny-engineer-ref.webp. Copy the character design from it exactly (face, goggles, yellow raincoat, red scarf, green boots, blue backpack). Ignore the sheet's white background, its title and its text labels.
+Reference image: attach tiny-engineer-ref.png. Copy the character design from it exactly (face, goggles, yellow raincoat, red scarf, green boots, blue backpack). Ignore the sheet's white background, its title and its text labels.
 ```

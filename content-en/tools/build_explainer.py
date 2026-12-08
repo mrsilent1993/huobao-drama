@@ -13,6 +13,7 @@ import importlib.util
 import os
 import re
 import sys
+import zipfile
 
 sys.path.insert(0, os.path.dirname(__file__))
 import build  # noqa: E402
@@ -34,7 +35,7 @@ LOOK = ("THE TINY ENGINEER (match the attached reference sheet exactly): a tiny 
 STYLE = ("Hand-drawn colored-pencil and ink storybook illustration style, soft paper texture, warm hand-drawn "
          "lines, gently animated; the machine interior drawn in the same style, huge, detailed and believable, "
          "lit from inside the machine.")
-REF_RULE = ("Reference image: attach tiny-engineer-ref.webp. Copy the character design from it exactly (face, "
+REF_RULE = ("Reference image: attach tiny-engineer-ref.png. Copy the character design from it exactly (face, "
             "goggles, yellow raincoat, red scarf, green boots, blue backpack). Ignore the sheet's white background, "
             "its title and its text labels.")
 HARD = ("HARD RULES:\n"
@@ -132,7 +133,12 @@ def main(path):
                         f"{b['grade']} |")
             t += d
     prompts = [prompt(ep, c) for c in ep["clips"]]
+    ref = os.path.join(os.path.dirname(out), "tiny-engineer-ref.png")
     md = [f"# {ep['title_vi']}", "",
+          "![Nhân vật: đính kèm ảnh này vào mọi clip Muse](../tiny-engineer-ref.png){width=100%}", "",
+          "**Muse không đọc được ảnh nằm trong file chữ.** Ở mỗi clip: tải ảnh `tiny-engineer-ref.png` lên ô "
+          "ảnh tham chiếu (reference / image) của Muse, rồi dán prompt. Gói `" + slug + "-muse.zip` có sẵn ảnh "
+          "và 5 prompt tách riêng.", "",
           f"**Hook:** {ep['clips'][0]['beats'][0]['vo']}  ",
           f"**Độ dài:** {total} từ, khoảng {secs:.0f} giây ở {WPM} từ/phút; {len(ep['clips'])} clip Muse câm × 10 giây.",
           "", "## Bảng nhịp", "",
@@ -140,7 +146,7 @@ def main(path):
           "", "## Toàn văn lời đọc", "", narration(ep), "",
           "## Nguồn", "", *[f"- {s}" for s in ep["sources"]], "",
           "## Bài đăng X", "", "```", ep["post"], "```", "",
-          "## Prompt clip Muse (đính kèm tiny-engineer-ref.webp)", ""]
+          "## Prompt clip Muse (đính kèm tiny-engineer-ref.png)", ""]
     for k, p in enumerate(prompts, 1):
         md += [f"### Clip {k}", "", "```", p, "```", ""]
     open(os.path.join(out, f"{slug}.md"), "w").write("\n".join(md))
@@ -148,6 +154,13 @@ def main(path):
         "\n\n".join(f"===== CLIP {k} ({slug}-{k}.mp4) =====\n{p}" for k, p in enumerate(prompts, 1)) + "\n")
     open(os.path.join(out, f"{slug}-narration.txt"), "w").write(narration(ep) + "\n")
     open(os.path.join(out, f"{slug}-post.txt"), "w").write(ep["post"] + "\n")
+    # Muse pack: the reference image next to one prompt file per clip, so each upload is image + text
+    with zipfile.ZipFile(os.path.join(out, f"{slug}-muse.zip"), "w", zipfile.ZIP_DEFLATED) as z:
+        z.write(ref, "tiny-engineer-ref.png")
+        z.writestr("HUONG-DAN.txt", "Moi clip: tai anh tiny-engineer-ref.png len o anh tham chieu cua Muse, "
+                   "dan noi dung clip-N.txt vao o prompt, dat ten file video " + slug + "-N.mp4.\n")
+        for k, p in enumerate(prompts, 1):
+            z.writestr(f"clip-{k}.txt", p + "\n")
     print(f"ok -> {out}")
 
 

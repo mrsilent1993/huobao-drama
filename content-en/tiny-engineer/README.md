@@ -4,7 +4,7 @@ Một kỹ sư tí hon chui vào trong đồ vật thường ngày và báo cáo
 
 ## Nhân vật
 
-Ảnh mẫu: `tiny-engineer-ref.webp`. Đính kèm ảnh này vào **mọi** clip Muse.
+Ảnh mẫu: `tiny-engineer-ref.png`. Đính kèm ảnh này vào **mọi** clip Muse.
 
 | Mục | Cố định |
 |---|---|
