@@ -62,5 +62,5 @@ EP = {
     ],
     "post": ("POV: inside your fridge. It doesn't make cold. 🧊\n\n"
              "Our tiny engineer froze his boots to find out where the cold comes from. Spoiler: nowhere.\n\n"
-             "AI-generated · #engineering #howitworks"),
+             "Which appliance should he break into next? 👇\n\nAI-generated"),
 }

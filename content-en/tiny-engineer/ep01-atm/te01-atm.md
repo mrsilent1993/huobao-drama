@@ -31,7 +31,9 @@ POV: inside an ATM. It checks every bill before you touch it. 🏧
 
 Our tiny engineer lives in there now. He sleeps in the reject bin.
 
-AI-generated · #engineering #howitworks
+What did the ATM reject from you? 👇
+
+AI-generated
 ```
 
 ## Prompt clip Muse (đính kèm tiny-engineer-ref.png)

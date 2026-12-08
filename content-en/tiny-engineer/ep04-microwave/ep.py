@@ -66,5 +66,5 @@ EP = {
     "post": ("POV: inside your microwave. It shakes water billions of times a second. 🍲\n\n"
              "Fun fact: it was invented after an engineer's candy bar melted in his pocket.\n"
              "Our tiny engineer has one request: no forks.\n\n"
-             "AI-generated · #engineering #howitworks"),
+             "Be honest. Have you ever microwaved a fork? 👇\n\nAI-generated"),
 }

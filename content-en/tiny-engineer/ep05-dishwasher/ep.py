@@ -62,5 +62,5 @@ EP = {
     ],
     "post": ("POV: inside your dishwasher. There is no brush in here. Never was. 🍽️\n\n"
              "Our tiny engineer got boiled, chased by enzymes, and has a message: stop pre-rinsing.\n\n"
-             "AI-generated · #engineering #howitworks"),
+             "Do you pre-rinse your dishes? 👇\n\nAI-generated"),
 }

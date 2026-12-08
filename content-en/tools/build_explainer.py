@@ -88,6 +88,13 @@ def check(ep):
         bad.append("clip 1 must start with 'POV:'")
     if "face" not in clips[-1]["action"].lower():
         bad.append("last clip must end on the engineer's face")
+    post = ep["post"]
+    if post.count("#") > 1:
+        bad.append("post: at most 1 hashtag (X no longer boosts them)")
+    if "AI-generated" not in post:
+        bad.append("post: missing 'AI-generated' label")
+    if "?" not in post:
+        bad.append("post: needs a question for replies")
     return bad
 
 

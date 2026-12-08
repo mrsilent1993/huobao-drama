@@ -64,5 +64,5 @@ EP = {
     ],
     "post": ("POV: inside your washing machine. Your clothes drown on purpose. 🌀\n\n"
              "Our tiny engineer survived the spin cycle and found your missing sock. He's keeping it.\n\n"
-             "AI-generated · #engineering #howitworks"),
+             "How many socks has your machine eaten? 👇\n\nAI-generated"),
 }

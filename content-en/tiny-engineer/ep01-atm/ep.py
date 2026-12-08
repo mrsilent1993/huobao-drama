@@ -63,5 +63,5 @@ EP = {
     ],
     "post": ("POV: inside an ATM. It checks every bill before you touch it. 🏧\n\n"
              "Our tiny engineer lives in there now. He sleeps in the reject bin.\n\n"
-             "AI-generated · #engineering #howitworks"),
+             "What did the ATM reject from you? 👇\n\nAI-generated"),
 }

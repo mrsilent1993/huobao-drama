@@ -33,7 +33,9 @@ POV: inside your fridge. It doesn't make cold. 🧊
 
 Our tiny engineer froze his boots to find out where the cold comes from. Spoiler: nowhere.
 
-AI-generated · #engineering #howitworks
+Which appliance should he break into next? 👇
+
+AI-generated
 ```
 
 ## Prompt clip Muse (đính kèm tiny-engineer-ref.png)

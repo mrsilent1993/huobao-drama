@@ -34,7 +34,9 @@ POV: inside your microwave. It shakes water billions of times a second. 🍲
 Fun fact: it was invented after an engineer's candy bar melted in his pocket.
 Our tiny engineer has one request: no forks.
 
-AI-generated · #engineering #howitworks
+Be honest. Have you ever microwaved a fork? 👇
+
+AI-generated
 ```
 
 ## Prompt clip Muse (đính kèm tiny-engineer-ref.png)

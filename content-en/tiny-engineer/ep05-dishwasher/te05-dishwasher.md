@@ -33,7 +33,9 @@ POV: inside your dishwasher. There is no brush in here. Never was. 🍽️
 
 Our tiny engineer got boiled, chased by enzymes, and has a message: stop pre-rinsing.
 
-AI-generated · #engineering #howitworks
+Do you pre-rinse your dishes? 👇
+
+AI-generated
 ```
 
 ## Prompt clip Muse (đính kèm tiny-engineer-ref.png)
