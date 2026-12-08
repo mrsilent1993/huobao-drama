@@ -3,104 +3,65 @@ EP = {
     "no": 1,
     "slug": "te01-atm",
     "title_vi": "Tiny Engineer tập 1: bên trong máy ATM",
-    "object_en": "a cash machine (ATM): towering cash cassettes like apartment blocks, rubber pick wheels and "
-                 "suction cups, belts and rollers, glowing sensor beams, a dark reject bin, a shutter of daylight",
+    "object_en": "a cash machine (ATM): towering cash cassettes like apartment blocks, giant rubber pick wheels, "
+                 "belts and rollers, glowing sensor gates, a dark reject bin, a shutter of daylight",
     "clips": [
-        {"action": "He finishes by tapping a giant cassette with his remote, as if inspecting it.",
-         "camera": "Low angle wide shot, slow dolly forward between the giant cassettes, following the engineer; "
-                   "cool blue light from inside the machine.",
-         "beats": [
-             {"vo": "POV: inside an ATM. It checks every bill before you touch it.", "grade": "A",
-              "tag": "POV: INSIDE AN ATM",
-              "visual": "The Tiny Engineer stands between towering cash cassettes, looking up, then at the camera.",
-              "visual_vi": "Kỹ sư tí hon đứng giữa các hộp tiền cao như nhà tầng, nhìn lên rồi nhìn máy"},
-             {"vo": "I live behind the cash cassettes now.", "grade": "C", "tag": None,
-              "visual": "He walks past a row of cassettes like a street of buildings, a tiny sleeping bag in a corner.",
-              "visual_vi": "Đi qua dãy hộp tiền như phố nhà cao tầng, có cái túi ngủ tí hon ở góc"},
-             {"vo": "Each cassette holds thousands of bills. Sorted by value.", "grade": "A",
-              "tag": "THOUSANDS OF BILLS",
-              "visual": "Through a gap, endless stacked layers of blank banknotes, each one as big as a mattress.",
-              "visual_vi": "Qua khe hở thấy lớp tiền xếp vô tận, mỗi tờ to như cái nệm"},
-         ]},
-        {"action": "A banknote as big as a sail whooshes over his head along the belt.",
-         "camera": "Medium shot, tracking shot alongside the engineer at his eye level as the bills start moving; "
-                   "rollers spinning in the foreground.",
-         "beats": [
-             {"vo": "You ask for cash. The picker grabs bills one by one.", "grade": "A", "tag": "ONE BY ONE",
-              "visual": "A giant rubber pick wheel peels the top bill off a stack.",
-              "visual_vi": "Bánh xe cao su khổng lồ bóc từng tờ tiền trên cùng"},
-             {"vo": "Suction cups or rubber wheels. Depends on the machine.", "grade": "B", "tag": None,
-              "visual": "The engineer ducks as a suction cup the size of a car swings past him.",
-              "visual_vi": "Kỹ sư cúi né giác hút to bằng ô tô quét qua"},
-             {"vo": "Then every bill races past the sensors.", "grade": "A", "tag": "SENSORS",
-              "visual": "Bills shoot along the belt through glowing sensor gates like a bullet train.",
-              "visual_vi": "Tiền lao qua các cổng cảm biến phát sáng như tàu cao tốc"},
-             {"vo": "Thickness checked. Length checked. Two stuck together? Rejected.", "grade": "A",
-              "tag": "REJECTED",
-              "visual": "A red scanning beam sweeps a bill; two bills stuck together get flipped off the belt.",
-              "visual_vi": "Tia quét đỏ quét tờ tiền; hai tờ dính nhau bị hất văng khỏi băng chuyền"},
-         ]},
-        {"action": "Daylight pours in as the shutter opens and the stack slides out.",
-         "camera": "Crane down from the belt to the engineer at the edge of the reject bin, then a slow tilt up to "
-                   "the shutter; daylight backlight.",
-         "beats": [
-             {"vo": "Torn bill? Rejected. Crooked bill? Rejected.", "grade": "A", "tag": "REJECTED",
-              "visual": "A torn bill and a crooked bill tumble down into a dark pit.",
-              "visual_vi": "Tờ rách, tờ lệch rơi xuống hố tối"},
-             {"vo": "Bad bills drop into the reject bin. My basement.", "grade": "A", "tag": "MY BASEMENT",
-              "visual": "The engineer peers down into the reject bin full of bills and sighs.",
-              "visual_vi": "Kỹ sư nhìn xuống thùng tiền lỗi, thở dài"},
-             {"vo": "Good bills stack up. The shutter opens. Take them.", "grade": "A", "tag": None,
-              "visual": "A neat stack of good bills slides toward a bright slot of daylight.",
-              "visual_vi": "Xấp tiền tốt trượt về khe ánh sáng ban ngày"},
-         ]},
-        {"action": "He shrugs at the camera, then freezes as a giant camera lens turns toward him.",
-         "camera": "Medium close-up, locked-off at the engineer's eye level near the shutter; daylight from the "
-                   "slot, cool machine light behind.",
-         "beats": [
-             {"vo": "Too slow? After about thirty seconds, many machines pull them back.", "grade": "B",
-              "tag": "~30 SECONDS",
-              "visual": "The stack of bills slides back inside past the engineer, the slot dims.",
-              "visual_vi": "Xấp tiền bị hút ngược vào qua mặt kỹ sư, khe sáng tối lại"},
-             {"vo": "Yes. It literally takes your money back.", "grade": "C", "tag": None,
-              "visual": "The engineer shrugs at the camera.", "visual_vi": "Kỹ sư nhún vai nhìn máy"},
-             {"vo": "Usually, the bank returns it to your account.", "grade": "B", "tag": None,
-              "visual": "He gives a reassuring thumbs-up.", "visual_vi": "Giơ ngón cái trấn an"},
-             {"vo": "A camera watches everything. Even me.", "grade": "A", "tag": None,
-              "visual": "A huge camera lens swivels toward him; he freezes.",
-              "visual_vi": "Ống kính camera khổng lồ xoay về phía cậu, cậu đứng hình"},
-         ]},
-        {"action": "Final moment: close-up on his face as he pulls a rejected bill over himself like a blanket, "
-                   "deadpan, staring into the camera.",
-         "camera": "Slow push in from medium shot to a close-up of the engineer's face; warm light from a tiny "
-                   "work lamp.",
-         "beats": [
-             {"vo": "The first ATM opened in London. 1967.", "grade": "A", "tag": "LONDON, 1967",
-              "visual": "He points his remote at an old brass plaque on the machine wall (blank, no text).",
-              "visual_vi": "Chỉ remote vào tấm biển đồng cũ (không chữ) trong máy"},
-             {"vo": "Nearly sixty years. Still checking every bill.", "grade": "A", "tag": None,
-              "visual": "Bills keep flowing past the sensors behind him.",
-              "visual_vi": "Tiền vẫn chạy qua cảm biến phía sau"},
-             {"vo": "Robbery issues? Still working on it.", "grade": "C", "tag": None,
-              "visual": "He crosses his arms, proud and a little unsure.",
-              "visual_vi": "Khoanh tay, tự hào mà hơi chột dạ"},
-             {"vo": "I get paid in rejected bills. Send help.", "grade": "C", "tag": "SEND HELP",
-              "visual": "He wraps himself in a rejected bill like a blanket.",
-              "visual_vi": "Cận mặt: quấn tờ tiền lỗi làm chăn, nhìn thẳng máy"},
-         ]},
+        {"vo": "POV: I live inside an ATM. My job? Checking every bill before you touch it.",
+         "grade": "A", "tag": "POV: INSIDE AN ATM",
+         "gag": "Nhà của kỹ sư là cây ATM, nói như khoe căn hộ",
+         "action": ("From the very first frame he is already standing on top of a giant stack of blank banknotes "
+                    "between towering cash cassettes, hands on hips like a proud homeowner; he gestures around "
+                    "his 'home', then points the remote straight at the camera on 'you'."),
+         "camera": "Low angle medium shot, slow dolly in on the engineer; cool blue light from inside the machine.",
+         "visual_vi": "Kỹ sư đứng chống nạnh trên xấp tiền khổng lồ như chủ nhà khoe căn hộ"},
+        {"vo": "You press withdraw. This giant wheel grabs one bill. Just one. It's pickier than my mom.",
+         "grade": "A", "tag": "ONE. BY. ONE.",
+         "gag": "Bánh xe nhặt tiền kén chọn hơn mẹ",
+         "action": ("A huge rubber pick wheel behind him spins and peels the top bill off the stack, one at a "
+                    "time; he points at it, then holds up one finger to the camera, deadpan, rolling his eyes on "
+                    "'my mom'."),
+         "camera": "Medium shot, locked-off at his eye level, the giant wheel spinning behind him; cool light.",
+         "visual_vi": "Bánh xe cao su khổng lồ bóc từng tờ tiền, kỹ sư giơ một ngón tay, đảo mắt"},
+        {"vo": "Then sensors measure its thickness. Two bills stuck together? Rejected. Nice try, buddy.",
+         "grade": "A", "tag": "REJECTED",
+         "gag": "Cảm biến như bảo vệ hộp đêm, hai tờ dính nhau bị đuổi",
+         "action": ("Bills race past him along a belt through glowing sensor gates like a bullet train; a "
+                    "double bill gets flipped off the belt; he points at it like a nightclub bouncer and jerks his "
+                    "thumb: out."),
+         "camera": "Medium shot, tracking shot alongside the belt at his eye level; glowing sensor light; motion.",
+         "visual_vi": "Tiền lao qua cổng cảm biến, tờ dính đôi bị hất văng, kỹ sư làm bảo vệ hộp đêm"},
+        {"vo": "Torn bills, crooked bills, they all fall into the reject bin. That's my bedroom.",
+         "grade": "A", "tag": "MY BEDROOM",
+         "gag": "Thùng tiền lỗi là phòng ngủ của cậu",
+         "action": ("A torn bill and a crooked bill tumble down into a dark bin beside him; he climbs down into "
+                    "the bin, fluffs a crumpled bill like a pillow and looks up at the camera, totally serious."),
+         "camera": "Crane down from the belt into the reject bin, ending on a high angle medium shot of him.",
+         "visual_vi": "Tờ rách, tờ lệch rơi vào thùng; kỹ sư trèo vào, vỗ tờ tiền làm gối"},
+        {"vo": "Don't take your cash in about thirty seconds? Many machines suck it back in. Like spaghetti.",
+         "grade": "B", "tag": "~30 SECONDS",
+         "gag": "Máy hút tiền ngược vào như húp mì spaghetti",
+         "action": ("Near the bright slot of daylight, a stack of bills slides out, waits, then slurps back inside "
+                    "past him; he mimes slurping spaghetti, then stares at the camera."),
+         "camera": "Medium close-up, locked-off at his eye level near the slot; daylight backlight from the slot.",
+         "visual_vi": "Xấp tiền thò ra rồi bị hút ngược vào, kỹ sư làm động tác húp mì"},
+        {"vo": "First ATM ever? London, 1967. Nearly sixty years of counting. My salary? Rejected bills.",
+         "grade": "A", "tag": "LONDON, 1967",
+         "gag": "Lương trả bằng tiền lỗi, kết bằng mặt cầu cứu",
+         "action": ("He sits back in the reject bin wrapped in a rejected bill like a blanket; at the end, close-up "
+                    "on his face: big wet eyes behind the goggles, staring into the camera, lip trembling."),
+         "camera": ("Slow push in from a medium shot to a close-up of the engineer's face; warm light from a tiny "
+                    "work lamp."),
+         "visual_vi": "Cận mặt: quấn tờ tiền lỗi làm chăn, mắt rưng rưng nhìn thẳng máy"},
     ],
     "sources": [
         "**A** · ATM đầu tiên: Barclays, Enfield (London), 27/6/1967. \"Nearly sixty years\" tính tới năm 2026.",
-        "**A** · Hộp tiền (cassette) chứa vài nghìn tờ, mỗi hộp một mệnh giá.",
-        "**A** · Bộ nhả tiền có cảm biến đo độ dày, chiều dài; tờ dính đôi, rách, lệch bị đưa vào thùng loại "
-        "(reject bin). Khi nhả tiền, máy không kiểm tiền giả (tiền do ngân hàng nạp).",
-        "**B** · Cơ cấu nhặt tiền: giác hút hoặc bánh ma sát, tùy hãng.",
-        "**B** · Thu hồi tiền khi khách không lấy: thường khoảng 20–45 giây, tùy ngân hàng; một số ngân hàng đã "
-        "tắt tính năng này. Tiền thu hồi thường được hoàn vào tài khoản sau khi đối soát.",
-        "**A** · ATM có camera giám sát.",
-        "**C** · Câu đùa: kỹ sư sống sau hộp tiền, lương bằng tiền lỗi, \"Robbery issues? Still working on it.\"",
+        "**A** · Bộ nhả tiền nhặt từng tờ (bánh ma sát hoặc giác hút), cảm biến đo độ dày; tờ dính đôi, rách, lệch bị "
+        "đưa vào thùng loại (reject bin). Khi nhả tiền, máy không kiểm tiền giả.",
+        "**B** · Thu hồi tiền khi khách không lấy: thường khoảng 20–45 giây, tùy ngân hàng; một số ngân hàng đã tắt "
+        "tính năng này. Vì vậy câu thoại nói \"many machines\".",
+        "**C** · Các câu đùa: ATM là nhà, thùng tiền lỗi là phòng ngủ, lương bằng tiền lỗi, \"pickier than my mom\".",
     ],
     "post": ("POV: inside an ATM. It checks every bill before you touch it. 🏧\n\n"
-             "Our tiny engineer lives behind the cash cassettes now. He gets paid in rejected bills.\n\n"
+             "Our tiny engineer lives in there now. He sleeps in the reject bin.\n\n"
              "AI-generated · #engineering #howitworks"),
 }
