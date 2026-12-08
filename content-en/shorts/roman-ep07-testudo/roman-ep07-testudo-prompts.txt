@@ -1,0 +1,34 @@
+===== CLIP 1 (roman-ep07-testudo-1.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, a drill on the training field outside a legionary fortress, no enemy, no fighting.
+
+0-3s: Darkness and thin slits of sunlight: the POV hands hold a large curved red rectangular shield overhead; shields of the men around overlap like roof tiles.
+3-7s: Inside the formation: helmets and shoulders of soldiers packed close, breathing hard, everyone stepping in time; light flickers through the gaps.
+7-10s: A muffled shout from outside; every shield shifts and locks tighter, the gaps close, and the space goes almost dark.
+
+Camera: Handheld first-person in a cramped space, stepping in time; hard sun leaking through gaps between shields; dust kicked up by the feet.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-3s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Hot. Dark. Shoulder to shoulder."
+- 7-8s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w): "Testudo!"
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+
+===== CLIP 2 (roman-ep07-testudo-2.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, a drill on the training field outside a legionary fortress, no enemy, no fighting. Continue seamlessly from the attached start frame.
+
+0-4s: The order to break: the overhead shields lift, daylight floods in, the POV blinks and looks out across the field.
+4-7s: Ahead, another unit of about thirty soldiers forms its own tortoise and walks as one block toward a wooden practice wall, red shields on the front, sides and overhead like a shell; a centurion with a sideways crested helmet walks beside it.
+7-10s: Crane up over the field: the shell of shields gleaming at golden hour, other units drilling in the distance, the fortress rampart behind.
+
+Camera: First-person at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 1-4s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Hold the line. No one turns back."
+- 6.5-9s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Thirty men. One shell."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).

@@ -23,7 +23,16 @@ W, H, FPS = 1080, 1920, 30
 HARD = ("HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; "
         "no blood or injury; distant people are small and simple with no visible faces.")
 POV_HANDS = "First-person view: exactly two hands with five fingers each, no extra arms or legs."
-STYLES = """Style: Hook,Inter Display,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,6,2,8,70,70,300,1
+# Voice formula: ~80% English inner voice of the POV soldier, ~20% one Latin command shouted off-screen.
+VOICE_EN = ("voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, "
+            "quiet and tired, English with a neutral accent, short pauses between sentences")
+VOICE_LA = ("a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically "
+            "(c always hard like k, v like w)")
+VOICE_RULES = ("AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; "
+               "nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.")
+EN_MAX_WORDS, LA_MAX_WORDS, WPS = 8, 3, 2.6  # words per second for a slow deep voice
+STYLES = """Style: Sub,Inter,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,760,1
+Style: Hook,Inter Display,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,6,2,8,70,70,300,1
 Style: End,Inter Display,80,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,6,2,2,70,70,420,1
 Style: Label,Inter,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,9,40,40,40,1"""
 
@@ -43,6 +52,14 @@ def prompt(s, k):
     lines += ["", f"Camera: {c['camera']}", f"Style: {s['style']}", HARD]
     if s.get("pov"):
         lines.append(POV_HANDS)
+    said = [ln for ln in s.get("lines", []) if ln["clip"] == k + 1]
+    if said:
+        lines += ["", "AUDIO (spoken lines, sound only):"]
+        for ln in said:
+            a, b = ln["t"]
+            who = VOICE_EN if ln["lang"] == "en" else VOICE_LA
+            lines.append(f'- {a}-{b}s, {who}: "{ln["text"]}"')
+        lines.append(VOICE_RULES)
     if k == 1:
         lines.append("START FRAME: use the last frame of clip 1 as the first frame (image-to-video).")
     return "\n".join(lines)
@@ -68,6 +85,32 @@ def check(s):
         for line in s[key].split("\\N"):
             if len(line) > limit:
                 bad.append(f"{key}: line over {limit} chars: {line!r}")
+    ls = s.get("lines", [])
+    en = [x for x in ls if x["lang"] == "en"]
+    la = [x for x in ls if x["lang"] == "la"]
+    if not 2 <= len(en) <= 4:
+        bad.append(f"voice: {len(en)} English lines, want 2-4")
+    if len(la) != 1:
+        bad.append(f"voice: {len(la)} Latin commands, want exactly 1 (the 20%)")
+    for x in ls:
+        n = len(x["text"].split())
+        a, b = x["t"]
+        if x["lang"] == "en" and n > EN_MAX_WORDS:
+            bad.append(f"voice: English line over {EN_MAX_WORDS} words: {x['text']!r}")
+        if x["lang"] == "la":
+            if n > LA_MAX_WORDS:
+                bad.append(f"voice: Latin over {LA_MAX_WORDS} words: {x['text']!r}")
+            if not x.get("sub", "").startswith("["):
+                bad.append(f"voice: Latin needs a [bracketed] English subtitle: {x['text']!r}")
+        if not 0 <= a < b <= 10:
+            bad.append(f"voice: time {a}-{b} outside the 10 s clip: {x['text']!r}")
+        elif b - a < n / WPS:
+            bad.append(f"voice: {x['text']!r} needs {n / WPS:.1f}s, has {b - a:.1f}s")
+    for k in (1, 2):
+        ts = sorted(x["t"] for x in ls if x["clip"] == k)
+        for (a1, b1), (a2, b2) in zip(ts, ts[1:]):
+            if a2 < b1:
+                bad.append(f"voice: clip {k} lines overlap at {a2}s")
     if "AI-generated" not in s["post"]:
         bad.append("post: missing AI-generated label")
     if len(s["post"]) > 280:
@@ -91,6 +134,10 @@ def build(path):
           f"**Chữ mở (0–2,6 giây, hậu kỳ chèn):** {s['hook']}  ",
           f"**Chữ kết (3,5 giây cuối):** {s['end_text']}  ",
           "**Nhãn:** \"AI-generated\" nhỏ ở góc suốt video (hậu kỳ chèn).", "",
+          "## Lời (80% tiếng Anh giọng lính trầm, 20% khẩu lệnh Latin)", "",
+          "| Clip | Giây | Ai nói | Lời | Phụ đề |", "|---|---|---|---|---|",
+          *[f"| {x['clip']} | {x['t'][0]}–{x['t'][1]} | {'Lính (giọng trong đầu)' if x['lang'] == 'en' else 'Centurion hô xa (Latin)'}"
+            f" | {x['text']} | {x.get('sub', x['text'])} |" for x in s.get("lines", [])], "",
           "## Clip 1 (0–10 giây)", "", "```", ps[0], "```", "",
           "## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu", "",
           f"Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/{slug}/clips/{slug}-1.mp4` "
@@ -121,7 +168,10 @@ def finish_short(path):
             sys.exit(f"missing {f}")
     total = sum(finish.duration(f) for f in files)
     ass = os.path.join(root, f"{slug}-final.ass")
-    ev = [("Hook", 0.0, 2.6, s["hook"]), ("End", total - 3.5, total, s["end_text"]),
+    off = [0.0, finish.duration(files[0])]
+    ev = [("Sub", off[x["clip"] - 1] + x["t"][0], off[x["clip"] - 1] + x["t"][1], x.get("sub", x["text"]))
+          for x in s.get("lines", [])]
+    ev += [("Hook", 0.0, 2.6, s["hook"]), ("End", total - 3.5, total, s["end_text"]),
           ("Label", 0.0, total, "AI-generated")]
     with open(ass, "w") as fh:
         fh.write(f"[Script Info]\nScriptType: v4.00+\nPlayResX: {W}\nPlayResY: {H}\nWrapStyle: 0\n\n"

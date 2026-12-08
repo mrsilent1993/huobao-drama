@@ -1,0 +1,34 @@
+===== CLIP 1 (roman-ep10-discharge-1.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), now an old veteran on his last day in a legionary fortress, around 100 AD.
+
+0-3s: Looking down: weathered, wrinkled old hands hold a battered curved red rectangular shield and a short sword in its scabbard.
+3-7s: The old hands hand the shield and sword to a young soldier in a clean tunic; behind him, in the training field, a row of new recruits hits wooden posts with wooden swords.
+7-10s: The POV walks toward the open fortress gate with a small bundle over the shoulder; two guards at the gate step aside and nod.
+
+Camera: Handheld first-person at eye level, slow and steady; soft early morning light; dust from the recruits' feet in the training field.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-3.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Twenty-five years. Started with a wooden sword."
+- 8-9s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w): "Vale!"
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+
+===== CLIP 2 (roman-ep10-discharge-2.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), now an old veteran on his last day in a legionary fortress, around 100 AD. Continue seamlessly from the attached start frame.
+
+0-4s: Outside the gate: a dirt road leading away through green fields; the POV walks on, the fortress behind.
+4-7s: A small plot of farmland with a simple stone farmhouse, a few vines and an olive tree; the old hands push open a wooden gate.
+7-10s: Crane up from behind the POV shoulder: the small farm, the road, and far away the fortress walls on the horizon at golden hour.
+
+Camera: First-person walking at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-3s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Now I get land. Or cash."
+- 6.5-9.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "First thing I'll do? Sleep in."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).

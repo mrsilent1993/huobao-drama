@@ -1,0 +1,80 @@
+# La Mã tập 10: Giải ngũ sau 25 năm (20 giây)
+
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Last day in the legion.\N25 years done.  
+**Chữ kết (3,5 giây cuối):** Honourable discharge.\NSee you, recruits.  
+**Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
+
+## Lời (80% tiếng Anh giọng lính trầm, 20% khẩu lệnh Latin)
+
+| Clip | Giây | Ai nói | Lời | Phụ đề |
+|---|---|---|---|---|
+| 1 | 0.5–3.5 | Lính (giọng trong đầu) | Twenty-five years. Started with a wooden sword. | Twenty-five years. Started with a wooden sword. |
+| 1 | 8–9 | Centurion hô xa (Latin) | Vale! | [Farewell!] |
+| 2 | 0.5–3 | Lính (giọng trong đầu) | Now I get land. Or cash. | Now I get land. Or cash. |
+| 2 | 6.5–9.5 | Lính (giọng trong đầu) | First thing I'll do? Sleep in. | First thing I'll do? Sleep in. |
+
+## Clip 1 (0–10 giây)
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), now an old veteran on his last day in a legionary fortress, around 100 AD.
+
+0-3s: Looking down: weathered, wrinkled old hands hold a battered curved red rectangular shield and a short sword in its scabbard.
+3-7s: The old hands hand the shield and sword to a young soldier in a clean tunic; behind him, in the training field, a row of new recruits hits wooden posts with wooden swords.
+7-10s: The POV walks toward the open fortress gate with a small bundle over the shoulder; two guards at the gate step aside and nod.
+
+Camera: Handheld first-person at eye level, slow and steady; soft early morning light; dust from the recruits' feet in the training field.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-3.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Twenty-five years. Started with a wooden sword."
+- 8-9s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w): "Vale!"
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+```
+
+## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
+
+Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep10-discharge/clips/roman-ep10-discharge-1.mp4` để lấy ảnh khung cuối, rồi tải ảnh đó vào ô ảnh đầu (image-to-video).
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), now an old veteran on his last day in a legionary fortress, around 100 AD. Continue seamlessly from the attached start frame.
+
+0-4s: Outside the gate: a dirt road leading away through green fields; the POV walks on, the fortress behind.
+4-7s: A small plot of farmland with a simple stone farmhouse, a few vines and an olive tree; the old hands push open a wooden gate.
+7-10s: Crane up from behind the POV shoulder: the small farm, the road, and far away the fortress walls on the horizon at golden hour.
+
+Camera: First-person walking at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+AUDIO (spoken lines, sound only):
+- 0.5-3s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "Now I get land. Or cash."
+- 6.5-9.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, English with a neutral accent, short pauses between sentences: "First thing I'll do? Sleep in."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
+```
+
+## Bài đăng X
+
+```
+My last day as a Roman legionary, about 100 AD.
+
+25 years. I started hitting a post with a wooden sword. Now I hand my shield to a kid.
+
+Veterans got cash or land. Trajan built whole towns for us.
+
+Would you make it to 25?
+
+AI-generated · #history #romanempire
+```
+
+## Nguồn
+
+- **A** · Augustus lập quỹ trả thưởng giải ngũ (khoảng 3.000 denarii cho lính lê dương) (Cassius Dio 55.23).
+- **A** · Cựu binh được cấp đất ở thuộc địa; Trajan lập thành Timgad (Bắc Phi) cho cựu binh năm 100.
+- **B** · Hạn phục vụ 25 năm (20 năm cộng 5 năm dự bị) vào khoảng năm 100; con số thay đổi theo thời kỳ.
+- **B** · Giải ngũ danh dự (honesta missio). Bằng đồng (diploma) là của lính phụ trợ, không phải lê dương, nên clip không có.
+- **B** · Khẩu lệnh Latin: nghĩa từ đúng (*vale* = tạm biệt), nhưng câu hô chính xác trong quân đội không được ghi lại; là dựng lại hợp lý.
+- **C** · Nhân vật người lính và lời tiếng Anh (giọng trong đầu) là hư cấu; người La Mã nói tiếng Latin.

@@ -48,3 +48,7 @@ SHORT = {
         "**B** · Hình trên khiên: cánh và tia sét là mẫu hay gặp (cột Trajan), không phải mẫu duy nhất.",
     ],
 }
+
+SHORT["lines"] = [{'clip': 1, 't': (0.5, 3.5), 'lang': 'en', 'text': 'Spring, 101. Trajan is marching us north.'}, {'clip': 1, 't': (5.5, 8), 'lang': 'en', 'text': 'Twenty miles. Every single day.'}, {'clip': 2, 't': (0.5, 1.5), 'lang': 'la', 'text': 'Consistite!', 'sub': '[Halt!]'}, {'clip': 2, 't': (6, 9.5), 'lang': 'en', 'text': 'Then we dig a fort before we sleep.'}]
+SHORT["sources"].append("**B** · Khẩu lệnh Latin: nghĩa từ đúng (*consistite* = dừng lại (số nhiều)), nhưng câu hô chính xác trong quân đội không được ghi lại; là dựng lại hợp lý.")
+SHORT["sources"].append("**C** · Lời lính bằng tiếng Anh là giọng trong đầu nhân vật hư cấu (người La Mã nói tiếng Latin).")

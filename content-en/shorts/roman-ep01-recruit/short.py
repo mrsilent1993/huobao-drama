@@ -62,3 +62,7 @@ SHORT = {
         "thực tế tân binh tập nhiều tháng.",
     ],
 }
+
+SHORT["lines"] = [{'clip': 1, 't': (0.5, 3.5), 'lang': 'en', 'text': 'Day one. My sword is wood.'}, {'clip': 1, 't': (5, 6), 'lang': 'la', 'text': 'Iterum!', 'sub': '[Again!]'}, {'clip': 2, 't': (1, 4), 'lang': 'en', 'text': 'Twice the weight of the real one.'}, {'clip': 2, 't': (6, 9.5), 'lang': 'en', 'text': 'Now the real one feels like nothing.'}]
+SHORT["sources"].append("**B** · Khẩu lệnh Latin: nghĩa từ đúng (*Iterum* = lại lần nữa), nhưng câu hô chính xác trong quân đội không được ghi lại; là dựng lại hợp lý.")
+SHORT["sources"].append("**C** · Lời lính bằng tiếng Anh là giọng trong đầu nhân vật hư cấu (người La Mã nói tiếng Latin).")
