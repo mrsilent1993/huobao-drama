@@ -75,6 +75,8 @@ EMBERS = ("Embers: a few glowing orange sparks drifting up from the named fire a
           "trajectories, never a blizzard of sparks.")
 RAIN = ("Rain, done right: drops backlit so they read as silver streaks, ground wet and reflecting the light, "
         "drops the right size.")
+LOCKED = ("Locked-off shot, done right: the camera is perfectly still as if on a heavy tripod, no drift, no breathing, "
+          "no zoom; only the people, the water and the light move.")
 DAPPLED = ("Dappled light: sun through real leaves overhead, irregular leaf-shaped patches moving gently on faces "
            "and clothes.")
 
@@ -102,8 +104,9 @@ def luat(mo_ta, dem=False, chien=False, toi_da=4):
         (_co(t, r"rack focus", r"focus (pulls|shifts|racks)"), RACK),
         (_co(t, r"low angle", r"from below"), LOW),
         (_co(t, r"establishing", r"extreme long shot"), ESTABLISH),
+        (_co(t, r"camera locked", r"locked camera", r"^static", r"\bstatic,"), LOCKED),
     ]:
-        if ok and len(may) < 2 and not (r is PULL and CRANE in may):
+        if ok and len(may) < 2 and not (r is PULL and CRANE in may) and not (r is LOCKED and _co(t, r"time-lapse", r"timelapse")):
             may.append(r)
     if _co(t, r"time-lapse", r"timelapse"):
         may.append(TIMELAPSE)
@@ -113,7 +116,7 @@ def luat(mo_ta, dem=False, chien=False, toi_da=4):
         may.append(EATING)
     # ánh sáng: một loại
     for ok, r in [
-        (_co(t, r"golden", r"sunrise", r"sunset", r"dawn"), GOLDEN),
+        (_co(t, r"golden", r"sunrise", r"sunset") or (_co(t, r"dawn") and not _co(t, r"cold dawn", r"blue dawn", r"grey dawn")), GOLDEN),
         (_co(t, r"oil lamp", r"candle"), CANDLE),
         (_co(t, r"low-key", r"one pool of light", r"firelight"), LOWKEY),
         (dem and chien, BLUE),
