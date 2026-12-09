@@ -1,0 +1,18 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-n2-ngua-mong-co.plan.txt mc1258-n2-ngua-mong-co.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Mỗi lính Mông Cổ / dắt theo mấy con ngựa
+end: Tối nay 19h / Sửa khí giới cả nước →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: mc1258-n2-ngua-mong-co-1.mp4 | Biên giới · cuối năm 1257
+clip: mc1258-n2-ngua-mong-co-2.mp4 |  | chuyen=cat
+clip: mc1258-n2-ngua-mong-co-3.mp4 |  | chuyen=cat
+clip: mc1258-n2-ngua-mong-co-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Ra biên giới rồi. / Nghe người buôn kể: / lính Mông Cổ / mỗi người / dắt theo mấy con ngựa.
+sub: 2 | 0.4-9.2 | Một con cưỡi, / một con thồ, / mệt thì đổi con khác. / Em thì có / mỗi đôi chân… / không đổi được.
+sub: 3 | 0.4-9.2 | Ăn trên lưng ngựa, / nghỉ trên lưng ngựa. / Họ sống trên lưng ngựa / còn nhiều hơn / em sống / trên mặt đất.
+sub: 4 | 0.4-9.2 | Cai đội bảo: / ngựa nhanh mấy / cũng phải lội sông. / Sông này, / người mình bơi từ bé… / trừ em.
+
+chu: 1 | 0.6-4.0 | Chòi canh quân Trần | ly

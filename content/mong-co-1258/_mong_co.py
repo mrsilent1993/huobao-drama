@@ -340,6 +340,148 @@ phe(EPS["c1"], {1: [(2.0, 5.6, "Sứ giả Mông Cổ", "tong")],
                 7: [(0.8, 4.6, "Quân Mông Cổ ở Vân Nam", "tong")],
                 8: [(0.6, 4.0, "Kinh thành Thăng Long", "ly")]})
 
+# ───────────── Bối cảnh ngày 23/1 ─────────────
+SC["BG"] = S("Chòi canh biên giới trên núi, nhìn xuống thung lũng sông Thao",
+             "SCENE BG (keep IDENTICAL in every clip of this scene): a Trần border watch post on a high ridge above the wide "
+             "valley of the Thao river in late 1257, cold misty morning: a tall bamboo watchtower with a big war drum on its "
+             "platform, a palisade of sharpened bamboo, a thatched hut, a narrow ridge trail; below, layers of mist in the "
+             "valley and blue mountain ridges stretching north-west; a few Trần soldiers on guard; a local trader with a "
+             f"laden pack horse walks the trail; {CAI}; Anh Tư walks along the ridge trail.",
+             "Cinematic misty-morning shot of a border watch post on a high ridge above a wide river valley, a tall bamboo "
+             "watchtower with a big war drum, a sharpened bamboo palisade, a thatched hut, layers of mist in the valley and "
+             "blue mountain ridges, a few soldiers on guard, a trader with a laden pack horse on the trail, {FACE}, walking "
+             "along the ridge trail",
+             "wind on the ridge, a horse's bells, far birds, the bamboo creaking")
+SC["LR"] = S("Lò rèn trong trại biên giới",
+             "SCENE LR (keep IDENTICAL in every clip of this scene): a forge shed in the border camp in late 1257, night: "
+             "an open thatched shed, a glowing charcoal forge, a big bamboo bellows, an anvil, spear heads cooling in a "
+             "water trough, racks of new spears; a smith hammers red iron; Anh Tư works the bellows.",
+             "Cinematic low-key firelight shot of an open thatched forge shed at night, a glowing charcoal forge, a big bamboo "
+             "bellows, an anvil, spear heads cooling in a water trough, racks of new spears, a smith hammering red iron, "
+             "{FACE}, working the bellows",
+             "hammer on iron, the bellows breathing, hissing steam, crackling charcoal")
+SC["DV"] = S("Đồng bằng sông Hồng từ trên cao, mùa thu 1257",
+             "SCENE DV: the Red River delta seen from very high in golden autumn morning light: the wide brown river winding "
+             "through green and yellow rice fields, villages in bamboo groves, and from many villages thin columns of forge "
+             "smoke rising straight up into the still air; boats on the river.",
+             "Epic very high aerial shot of a wide brown river winding through green and yellow rice fields and villages in "
+             "bamboo groves, many thin columns of forge smoke rising from the villages, boats on the river, golden autumn morning",
+             f"wind high up, far hammering from many villages, {EPIC} low")
+SC["BV"] = S("Bãi sông luyện voi chiến",
+             "SCENE BV: a wide sandy river flat at golden late afternoon in 1257: a line of Trần war elephants with mahouts "
+             "on their necks wades through the shallow river in single file, Trần soldiers with spears and rattan shields "
+             "drill in ranks on the sand beyond, stacks of crossbows and shields under thatched shelters.",
+             "Epic golden late-afternoon shot of a line of war elephants with mahouts wading through a shallow river in "
+             "single file, soldiers with spears and rattan shields drilling in ranks on a sandy flat beyond, stacks of "
+             "crossbows and shields under thatched shelters",
+             "elephants trumpeting, water splashing, a drill chant, drums")
+SC["TS"] = S("Thượng nguồn sông Thao, tháng Chạp",
+             "SCENE TS: the upper valley of the Thao river in the last lunar month of 1257, seen from very high at cold dawn: "
+             "steep forested ridges, the river a silver thread, layers of mist in the valley; far up the valley a soft "
+             "brown haze of dust rises where a long column of Mongol riders, only tiny dots, comes down the river road.",
+             "Epic very high aerial shot at cold dawn of a deep mountain valley with steep forested ridges, a river like a "
+             "silver thread, layers of mist, far up the valley a brown haze of dust over a long column of tiny riders",
+             f"high wind, a far rumble of hooves, {EPIC} rising")
+
+# ═════════════════ Tập nhỏ 2 · Ngựa Mông Cổ (23/1, 12h) ═════════════════
+_W2 = ("walk-and-talk: " + NOI_CAM + "cold misty morning on the ridge; in the background soldiers sharpen bamboo stakes, "
+       "the trader leads his pack horse along the trail, mist rolls in the valley below; ")
+ep("n2", "2", "ngua-mong-co", "Ngựa Mông Cổ", "late 1257, a Trần border watch post above the Thao river",
+   "Mỗi lính Mông Cổ / dắt theo mấy con ngựa", "Tối nay 19h / Sửa khí giới cả nước →", [
+       C("BG", "tu", 0.4, "Ra biên giới rồi. / Nghe người buôn kể: / lính Mông Cổ / mỗi người / dắt theo mấy con ngựa.",
+         "medium shot, 50mm; " + _W2 + "he walks beside the trader's laden pack horse, pats its neck, then counts on his "
+         "fingers one, two, three with wide eyes; the trader never speaks; only Anh Tư speaks",
+         "Anh Tư counting three fingers beside the pack horse", label="Biên giới · cuối năm 1257"),
+       C("BG", "tu", 0.4, "Một con cưỡi, / một con thồ, / mệt thì đổi con khác. / Em thì có / mỗi đôi chân… / không đổi được.",
+         _W2 + "he mimes riding, then carrying, then swapping, hopping from one foot to the other; then looks down at "
+         "his own bare muddy feet and lifts one of them sadly; only Anh Tư speaks",
+         "Anh Tư looking down at his bare muddy feet"),
+       C("BG", "tu", 0.4, "Ăn trên lưng ngựa, / nghỉ trên lưng ngựa. / Họ sống trên lưng ngựa / còn nhiều hơn / em sống / trên mặt đất.",
+         _W2 + "he passes the pack horse again and eyes its back as if measuring it for a bed, then stamps the ground "
+         "with his foot to test it; only Anh Tư speaks",
+         "Anh Tư stamping the ground with his foot"),
+       C("BG", "tu", 0.4, "Cai đội bảo: / ngựa nhanh mấy / cũng phải lội sông. / Sông này, / người mình bơi từ bé… / trừ em.",
+         "one continuous shot: medium, 50mm, Anh Tư stops at the edge of the ridge and points down at the river with "
+         "confidence, then remembers, drops his hand and admits it to the camera with a sheepish face; then a slow crane up "
+         "and backward, the bamboo watchtower as the foreground anchor, reveals the vast Thao river valley, the silver "
+         "river winding between the ridges in layers of mist, Anh Tư tiny on the ridge; only Anh Tư speaks",
+         "the vast misty river valley, Anh Tư tiny on the ridge", chuyen="fadeblack:0.4"),
+   ], ["Tập nhỏ 12h ngày 23/1. Nối tập 1 (\"mai ra biên giới canh tiếp\"): Anh Tư đã lên chòi canh biên giới trên núi, nhìn xuống thung lũng sông Thao.",
+       "**Mạch (Anh Tư đi dọc lối mòn trên núi, nói liền mạch):** nghe người buôn kể lính Mông Cổ mỗi người dắt mấy con ngựa → \"mệt thì đổi con khác, em có mỗi đôi chân không đổi được\" → \"họ sống trên lưng ngựa còn nhiều hơn em sống trên mặt đất\" → cai đội: \"ngựa nhanh mấy cũng phải lội sông; sông này người mình bơi từ bé…\" → \"trừ em\" (gọi lại chuyện Anh Tư không biết bơi ở loạt Như Nguyệt), cẩu lên lộ cả thung lũng."],
+   ["**Sử và hiểu biết chung (B):** kỵ binh Mông Cổ thường mang nhiều ngựa dự bị mỗi người để thay đổi khi hành quân xa.",
+    "**Truyền tụng (C):** \"ăn, nghỉ trên lưng ngựa\" là lời kể, Anh Tư nói lại như chuyện nghe đồn.",
+    "**Hư cấu:** người buôn, lời Anh Tư."],
+   dang("Ngựa Mông Cổ", "Ra biên giới, Anh Tư nghe người buôn kể: lính Mông Cổ mỗi người dắt theo mấy con ngựa 🐎 Một con cưỡi, một con thồ, mệt thì đổi. Anh Tư có mỗi đôi chân, không đổi được. Cai đội bảo: ngựa nhanh mấy cũng phải lội sông… mà sông này người mình bơi từ bé. Trừ Anh Tư.",
+        "Bạn có biết ngựa Mông Cổ khác ngựa thường thế nào không?", "Tối nay 19h: tập 2 \"Sửa khí giới cả nước\" ⚒️",
+        ["(Hỏi ngựa) \"Kỵ binh Mông Cổ hay mang nhiều ngựa dự bị để thay khi đi xa; con số mỗi người mấy con thì sách ghi khác nhau.\""],
+        "ngựa mông cổ, kỵ binh mông cổ, biên giới nhà trần", icon="🐎", alt=["Em có mỗi đôi chân / không đổi được"]),
+   loai="tập nhỏ", gio="12h trưa", lien_tuc=True)
+phe(EPS["n2"], {1: [(0.6, 4.0, "Chòi canh quân Trần", "ly")]})
+
+# ═════════════════ Tập chính 2 · Sửa khí giới cả nước (23/1, 19h) ═════════════════
+ep("c2", "2", "sua-khi-gioi-ca-nuoc", "Sửa khí giới cả nước", "autumn and winter 1257, Đại Việt prepares for the Mongol invasion",
+   "Cả nước / mài giáo một lúc", "Follow để xem / Từ thượng nguồn →", [
+       C("DV", "narr", 0.8, "Mùa thu năm 1257, / chiếu vua ban xuống: / cả nước / sửa sang khí giới, / chuẩn bị đánh giặc.",
+         "Aerial, very high, slow and level, golden autumn morning: the delta reads like a map, the river a brown ribbon "
+         "through green and yellow fields; from village after village thin columns of forge smoke rise straight up into "
+         "the still air, dozens of them, like a forest of smoke; boats move on the river like specks; the camera drifts "
+         "forward without ever descending",
+         "a forest of thin forge smokes over the delta", label="Đại Việt · mùa thu năm 1257"),
+       C("TLC", "narr", 0.8, "Lò rèn / đỏ lửa ngày đêm. / Dưới bến, / thuyền chiến / đóng xong chiếc này / hạ thủy chiếc khác.",
+         "Time-lapse, LOCKED camera high above Thăng Long, the same view as the attached image, no zoom, no pan, no cut: "
+         "days and nights flash by; along the riverside wharf new slim war boats appear one by one on the slipways and "
+         "slide into the water, the line of finished boats growing along the whole wharf; at night the forges in the "
+         "streets glow orange like embers; the walls, the river and the giant banyan tree never move",
+         "the whole wharf lined with new war boats at dusk, forges glowing", label="Thăng Long"),
+       C("LR", "tu", 0.4, "Em được giao / kéo bễ lò rèn. / Lửa lên thì / giáo thành giáo. / Lửa tắt thì… / cai đội nổi lửa.",
+         "medium shot, 50mm, low-key firelight from the forge as the one warm pool of light, deep shadow around, embers "
+         "drifting up, steam hissing from the water trough: Anh Tư pumps the big bamboo bellows with both arms, the coals "
+         "flaring with each push; he slows down, the fire dims, and the squad leader's angry face appears in the glow "
+         "behind him; Anh Tư pumps twice as fast and speaks to the camera; only Anh Tư speaks",
+         "Anh Tư pumping the bellows fast, the squad leader glowering behind", label="Trại biên giới"),
+       C("BV", "narr", 0.8, "Voi chiến / luyện ngoài bãi sông. / Nỏ, khiên, giáo / chất đầy kho. / Quân các lộ / kéo lên biên giới.",
+         "One continuous slow crane up, about 6 seconds, golden late afternoon: it starts close behind a mahout on the "
+         "neck of the first war elephant, his back and the elephant's huge ear as the foreground anchor, water dripping "
+         "from its trunk; the camera rises over them and eases backward to reveal the whole line of elephants wading "
+         "through the shining shallow river, the ranks of soldiers drilling on the sand beyond, the stacks of crossbows "
+         "and shields, long shadows across the water",
+         "the line of elephants in the shining river, the drilling ranks beyond"),
+       C("BG", "cai", 0.4, "Thằng Tư! / Mày lên chòi canh / nhìn về phía Vân Nam. / Thấy bụi bốc lên / thì đánh trống ngay!",
+         "over-the-shoulder, 50mm, cold misty morning: from behind Anh Tư's shoulder (soft in the foreground) onto the "
+         "squad leader, sharp, who points hard up at the bamboo watchtower and then out at the mountains to the north-west; "
+         "only the squad leader speaks",
+         "the squad leader pointing at the watchtower", label="Biên giới · tháng Chạp"),
+       C("BG", "tu", 0.4, "Em nhìn cả ngày. / Bụi thì không thấy… / chỉ thấy mây. / Mây trên núi / trông cứ như / quân giặc.",
+         "medium shot, 50mm, on the watchtower platform beside the big drum: Anh Tư shades his eyes and stares at the "
+         "valley, where cloud shadows race over the ridges and mist curls up like smoke; he lifts the drumstick, hesitates, "
+         "lowers it, and speaks to the camera, unsure; only Anh Tư speaks",
+         "Anh Tư with the drumstick half raised, mist curling in the valley"),
+       C("TS", "narr", 0.8, "Rồi một sáng / tháng Chạp, / ở thượng nguồn sông Thao, / bụi bốc lên thật. / Không phải mây nữa.",
+         "Aerial, very high, slow and level, cold dawn: the deep valley reads like a map, the river a silver thread between "
+         "steep forested ridges, layers of mist; far up the valley a soft brown haze of dust rises and grows, and under it "
+         "a long column of tiny riders comes down the river road, only dots; nothing sharp far away; the camera never "
+         "descends",
+         "the brown dust haze over the tiny column far up the valley", label="Thượng nguồn sông Thao"),
+       C("BG", "tu", 0.4, "Em đánh trống / to nhất đời mình. / Cai đội bảo: / lần đầu tiên / mày nhìn đúng… / mà tao lại mong mày sai.",
+         "one continuous shot, cold dawn: medium, 50mm, Anh Tư beats the big war drum on the watchtower with all his "
+         "strength, then stops and speaks to the camera, serious for once; then a slow crane up and backward, the drum as "
+         "the foreground anchor, reveals the whole ridge and the valley, and beyond it, ridge after ridge toward the "
+         "delta, signal fires lighting one after another into the distance; Anh Tư tiny on the tower; only Anh Tư speaks",
+         "signal fires lighting ridge after ridge, Anh Tư tiny on the tower", chuyen="fadeblack:0.5"),
+   ], ["Tập chính 19h ngày 23/1. **Chuẩn hoành tráng:** clip 1 bay rất cao trên đồng bằng, khói lò rèn như rừng; clip 2 ⏱ time-lapse máy khóa bến Thăng Long (cùng góc máy video quảng bá): thuyền chiến hạ thủy kín bến; clip 4 cẩu lên sau lưng quản tượng lộ hàng voi lội sông; clip 7 bay cao trên thung lũng sông Thao, bụi giặc như sợi chỉ; clip 8 cẩu lên từ mặt trống lộ lửa hiệu cháy từ núi này sang núi khác.",
+       "**Mạch:** chiếu vua: cả nước sửa khí giới → lò rèn đỏ lửa, thuyền hạ thủy (⏱) → Anh Tư kéo bễ: \"lửa tắt thì cai đội nổi lửa\" → luyện voi, kho đầy nỏ khiên giáo, quân các lộ lên biên giới → cai đội sai Anh Tư lên chòi: \"thấy bụi thì đánh trống\" → \"chỉ thấy mây… mây trên núi trông cứ như quân giặc\" (gài) → một sáng tháng Chạp, bụi bốc lên thật → trả: Anh Tư đánh trống to nhất đời, \"lần đầu tiên mày nhìn đúng… mà tao lại mong mày sai\"."],
+   ["**Sử chép (A):** năm 1257 vua Trần Thái Tông xuống chiếu cho cả nước sửa sang khí giới, sai tướng đem quân lên giữ biên giới phía tây bắc (*Toàn thư*).",
+    "**Sử chép (A):** tháng Chạp năm Đinh Tỵ (cuối 1257 – đầu 1258) quân Mông Cổ theo đường sông Thao tiến vào.",
+    "**Dựng hình:** đóng thuyền ở bến Thăng Long, luyện voi, lửa hiệu trên núi (không thấy sử chép chi tiết, dựng cho rõ không khí chuẩn bị)."],
+   dang("Sửa khí giới cả nước", "Mùa thu năm 1257, chiếu vua ban xuống: cả nước sửa sang khí giới ⚒️ Lò rèn đỏ lửa ngày đêm, thuyền chiến hạ thủy kín bến, voi chiến luyện ngoài bãi sông. Anh Tư lên chòi canh biên giới, nhìn mây cứ tưởng quân giặc… cho đến một sáng tháng Chạp, bụi bốc lên thật.",
+        "Nếu ngồi trên chòi canh, bạn có dám đánh trống không?", "Tập 3: \"Từ thượng nguồn sông Thao\" 🐎",
+        ["(Hỏi chiếu sửa khí giới) \"Toàn thư chép năm 1257 vua Trần xuống chiếu cho cả nước sửa sang khí giới.\"",
+         "(Hỏi lửa hiệu) \"Lửa hiệu trên núi trong video là dựng lại cho rõ không khí, sử không chép chi tiết.\""],
+        "sửa sang khí giới, nhà trần 1257, chuẩn bị chống mông cổ", icon="⚒️", alt=["Lần đầu mày nhìn đúng / mà tao mong mày sai"]))
+phe(EPS["c2"], {4: [(2.0, 5.6, "Quân Trần luyện voi", "ly")],
+                7: [(2.0, 5.6, "Quân Mông Cổ tiến vào", "tong")],
+                8: [(0.6, 4.0, "Chòi canh quân Trần", "ly")]})
+
 if __name__ == "__main__":
     for k in sys.argv[1:] or list(EPS):
         build(EPS[k])

@@ -1,0 +1,28 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-c2-sua-khi-gioi-ca-nuoc.plan.txt mc1258-c2-sua-khi-gioi-ca-nuoc.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Cả nước / mài giáo một lúc
+end: Follow để xem / Từ thượng nguồn →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: mc1258-c2-sua-khi-gioi-ca-nuoc-1.mp4 | Đại Việt · mùa thu năm 1257
+clip: mc1258-c2-sua-khi-gioi-ca-nuoc-2.mp4 | Thăng Long
+clip: mc1258-c2-sua-khi-gioi-ca-nuoc-3.mp4 | Trại biên giới
+clip: mc1258-c2-sua-khi-gioi-ca-nuoc-4.mp4 | 
+clip: mc1258-c2-sua-khi-gioi-ca-nuoc-5.mp4 | Biên giới · tháng Chạp
+clip: mc1258-c2-sua-khi-gioi-ca-nuoc-6.mp4 | 
+clip: mc1258-c2-sua-khi-gioi-ca-nuoc-7.mp4 | Thượng nguồn sông Thao
+clip: mc1258-c2-sua-khi-gioi-ca-nuoc-8.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Mùa thu năm 1257, / chiếu vua ban xuống: / cả nước / sửa sang khí giới, / chuẩn bị đánh giặc.
+sub: 2 | 0.8-9.2 | Lò rèn / đỏ lửa ngày đêm. / Dưới bến, / thuyền chiến / đóng xong chiếc này / hạ thủy chiếc khác.
+sub: 3 | 0.4-9.2 | Em được giao / kéo bễ lò rèn. / Lửa lên thì / giáo thành giáo. / Lửa tắt thì… / cai đội nổi lửa.
+sub: 4 | 0.8-9.2 | Voi chiến / luyện ngoài bãi sông. / Nỏ, khiên, giáo / chất đầy kho. / Quân các lộ / kéo lên biên giới.
+sub: 5 | 0.4-9.2 | Thằng Tư! / Mày lên chòi canh / nhìn về phía Vân Nam. / Thấy bụi bốc lên / thì đánh trống ngay!
+sub: 6 | 0.4-9.2 | Em nhìn cả ngày. / Bụi thì không thấy… / chỉ thấy mây. / Mây trên núi / trông cứ như / quân giặc.
+sub: 7 | 0.8-9.2 | Rồi một sáng / tháng Chạp, / ở thượng nguồn sông Thao, / bụi bốc lên thật. / Không phải mây nữa.
+sub: 8 | 0.4-9.2 | Em đánh trống / to nhất đời mình. / Cai đội bảo: / lần đầu tiên / mày nhìn đúng… / mà tao lại mong mày sai.
+
+chu: 4 | 2.0-5.6 | Quân Trần luyện voi | ly
+chu: 7 | 2.0-5.6 | Quân Mông Cổ tiến vào | tong
+chu: 8 | 0.6-4.0 | Chòi canh quân Trần | ly

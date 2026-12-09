@@ -6,7 +6,7 @@
 
 **Khác tập lẻ cũ** `tran-danh-noi-tieng/tap-1` (Anh Tư chèo thuyền đưa vua, nghe câu của Trần Thủ Độ): loạt mới không để Anh Tư chèo thuyền vua. Câu "đầu thần chưa rơi" đặt cạnh câu "nhập Tống" của Trần Nhật Hiệu, thành một cặp hai câu trả lời.
 
-**Đã dựng (09/12):** qb1, qb2, qb3 (video 30 giây quảng bá), n1, c1. Bộ sinh `_mong_co.py` (`python3 _mong_co.py [qb1 c1 …]`), gói `../xuat/mong-co-1258.zip`. Kiểm tra phụ đề: `python3 ../tools/chk_tc.py`.
+**Đã dựng:** qb1, qb2, qb3 (video 30 giây quảng bá), n1, c1 (09/12); n2, c2 (10/12). Bộ sinh `_mong_co.py` (`python3 _mong_co.py [qb1 c1 …]`), gói `../xuat/mong-co-1258.zip`. Kiểm tra phụ đề: `python3 ../tools/chk_tc.py`.
 
 ## Luật riêng của loạt
 
