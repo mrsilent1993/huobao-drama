@@ -24,6 +24,36 @@
 - Không cờ, không máu, không trẻ em. Cảnh trận theo luật an toàn (AN_TOAN).
 - **Mỗi tập chính có đúng một clip time-lapse máy khóa** (đánh dấu ⏱ ở bảng dưới), còn lại theo `NGU-PHAP-MAY-QUAY-MUSE.md`.
 
+## Chuẩn hoành tráng cho mọi tập chính (anh dặn 09/12)
+
+**Luật bắt buộc, áp cho cả 10 tập chính** (bật `may_quay` cho cả loạt ngay từ c1):
+1. **Clip 1 luôn là cảnh lớn**: bay cao, cẩu máy hoặc time-lapse. Không mở bằng cảnh nói chuyện.
+2. **Ít nhất 4 trên 8 clip là cảnh lớn.** Có 1 clip time-lapse máy khóa (⏱), và ít nhất 1 cú cẩu máy có vật mốc ở tiền cảnh.
+3. **Hoành tráng bằng tầm vóc, không bằng đám đông gần:**
+   - Người nhỏ trong cảnh rộng; đám đông ở xa, mờ trong sương, khói, bụi.
+   - Tối đa 3 người rõ mặt mỗi clip.
+4. **Mỗi clip một công thức:** 1 cỡ cảnh, 1 chuyển động, 1 góc máy, 1 kiểu ánh sáng. Thứ gì cũng phải có nguồn (khói từ lửa, tia sáng từ cửa).
+5. **Clip cuối kết bằng cẩu lên lộ toàn cảnh**, Anh Tư tí hon trong đó (như c3 và c5 Như Nguyệt bản mới).
+6. **Ánh sáng đẹp nhất có thể:** cảnh lớn đặt vào giờ vàng, giờ xanh hoặc rạng sáng có sương. Không có nắng trưa gắt.
+7. **Clip lời thoại vẫn có chiều sâu:** tiền cảnh, trung cảnh và hậu cảnh đều có việc đang xảy ra.
+
+**Cảnh lớn của từng tập:**
+
+| Tập | Cảnh lớn chính (kỹ thuật) | Cảnh lớn phụ |
+|---|---|---|
+| c1 Sứ giả không về | Đoàn sứ Mông Cổ cưỡi ngựa qua cổng thành Thăng Long lúc rạng sáng, **cẩu lên** lộ cả kinh thành trong sương | Điện triều: vua xa mờ, tia nắng xuyên cửa, **bố cục cân đối** |
+| c2 Sửa khí giới | ⏱ Bến sông Thăng Long thuyền tụ kín, lò rèn đỏ lửa ngày đêm | **Bay cao** trên đoàn quân ra biên giới như sợi chỉ qua núi |
+| c3 Từ thượng nguồn | ⏱ Đoàn ngựa Mông Cổ lần xuống thung lũng sông Thao | **Góc thấp, bóng đen**: kỵ binh trên đỉnh đèo, trời vàng phía sau |
+| c4 Bình Lệ Nguyên | **Cẩu lên sau hàng voi chiến** lộ hai trận tuyến trong bụi vàng (trận chỉ nghe tiếng) | **Nhìn thẳng từ trên cao**: hàng voi quay đầu như sóng vỡ (không ai ngã) |
+| c5 Lê Phụ Trần | **Nhìn thẳng từ trên cao**: thuyền vua rời bến, vệt tên xa như mưa, không ai trúng | **Cẩu xuống** từ mặt sông mưa đến thuyền nhỏ đi trong đêm |
+| c6 Thăng Long bỏ trống | ⏱ Phố đông → dân dọn đi → thành trống (khuôn video thắng) | **Bay cao** trên đoàn thuyền dân xuôi sông Hồng lúc hoàng hôn |
+| c7 Hai câu trả lời | ⏱ Bến Thiên Mạc, thuyền các nơi tụ về | **Cẩu lên** từ mặt nước có hai chữ đang tan, lộ cả đoàn thuyền vua giữa dòng lúc giờ xanh |
+| c8 Chín ngày thành trống | ⏱ Khói bếp trại Mông Cổ thưa dần trong thành trống | **Đẩy máy chậm** dọc phố vắng: cửa mở, gió lùa, một con ngựa gầy đứng giữa đường |
+| c9 Đêm trước Đông Bộ Đầu | ⏱ Sông Hồng từ đêm tối → giờ xanh → rạng sáng, thuyền áp dần vào bến | **Bóng đen**: hàng người chèo trên nền trời giờ xanh, mái chèo nhấc lên đều |
+| c10 Đông Bộ Đầu | **Cẩu lên từ mũi thuyền** lúc mặt trời mọc, lộ hàng trăm thuyền đổ vào bến (trận chỉ nghe tiếng) | ⏱ Kết: khói bếp nhà dân nhóm lại từng nhà (trước–sau với c6), cẩu lên, Anh Tư tí hon |
+
+**Tập nhỏ** giữ kiểu đi và nói liền mạch, nhưng có một clip cảnh lớn khi hợp: n3 thảo nguyên trong ký ức (bay cao), n6 dòng người rời kinh (cẩu lên), n9 thuyền đưa tin trên sông đêm (bay cao, giờ xanh).
+
 ## 20 tập
 
 | Ngày | 12h · tập nhỏ | 19h · tập chính | ⏱ Clip time-lapse của tập chính |
