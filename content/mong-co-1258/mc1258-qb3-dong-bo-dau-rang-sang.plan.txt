@@ -1,0 +1,14 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-qb3-dong-bo-dau-rang-sang.plan.txt mc1258-qb3-dong-bo-dau-rang-sang.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Đêm cuối tháng Chạp / thuyền đi không một tiếng
+end: Loạt mới / Mông Cổ 1258 · 22/1 →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: mc1258-qb3-dong-bo-dau-rang-sang-1.mp4 | Sông Hồng · cuối tháng Chạp
+clip: mc1258-qb3-dong-bo-dau-rang-sang-2.mp4 |  | chuyen=cat
+clip: mc1258-qb3-dong-bo-dau-rang-sang-3.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Cuối tháng Chạp, / đoàn thuyền quân Trần / ngược sông Hồng / trong đêm. / Vua và Thái tử / cùng đi.
+sub: 2 | 0.8-9.2 | Mái chèo / nhấc lên, hạ xuống / đều đều, / không một tiếng động. / Trước mặt: / bến Đông Bộ Đầu.
+sub: 3 | 0.8-9.2 | Rạng sáng / 24 tháng Chạp, / trống trận nổi lên. / Kinh thành / sắp trở về. / Loạt mới: Mông Cổ 1258.

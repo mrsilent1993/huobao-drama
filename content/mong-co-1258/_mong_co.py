@@ -1,0 +1,345 @@
+#!/usr/bin/env python3
+"""Loạt "Mông Cổ lần 1 · 1258" (khung duyệt 09/12/2026, xem README.md).
+
+Dùng chung khung dựng `../bach-dang-1288/_nt_engine.py` và các luật đầu prompt của loạt Như Nguyệt (HARD RULES, nối khung
+cuối, ảnh mẫu). Mọi tập bật ngữ pháp máy quay (may_quay). Tập chính theo "Chuẩn hoành tráng" trong README.
+Chạy: python3 _mong_co.py            → dựng mọi tập đã viết
+      python3 _mong_co.py qb1 c1     → dựng tập chọn
+Khóa: qb1–qb3 (video 30 giây quảng bá), c1–c10 (tập chính 19h), n1–n10 (tập nhỏ 12h).
+"""
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "nhu-nguyet-1077"))
+sys.path.insert(0, os.path.join(HERE, "..", "bach-dang-1288"))
+
+import _nguon as NN  # noqa: E402  (luật HARD RULES, nối khung cuối, ảnh mẫu của loạt Như Nguyệt)
+import _nt_engine as E  # noqa: E402
+from _nt_engine import EPIC, build  # noqa: E402
+
+BASE_MC = ("Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, {era}. "
+           "TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark "
+           "trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, "
+           "crossbows, round rattan shields; NO metal helmets. "
+           "MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or "
+           "simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with "
+           "thick manes; NO plate armor, NO writing on clothes. "
+           "The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real "
+           "general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. "
+           "Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no "
+           "readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no "
+           "blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children.")
+QUAN_PHUC = (" Period costume, the same in every image of this series (1257-1258): Trần soldiers wear short brown or indigo "
+             "cotton jackets, loose dark trousers, bare feet, topknots or cloth headbands, round rattan shields, spears, "
+             "crossbows, NO metal helmets; Mongol riders wear long fur-trimmed deel robes in brown, grey or dark blue, fur "
+             "hats or leather helmets, composite bows, small horses with thick manes; no flags or banners, no readable writing")
+_CO_LINH = re.compile(r"soldier|squad leader|\{FACE\}|guards|army|camp|riders|horsemen|rowers|war boats|envoys", re.I)
+CAI = ("the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather "
+       "lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet")
+NOI_CAM = ("Steadicam floating backward in front of Anh Tư at walking pace, 35mm, while he walks and talks to the camera like "
+           "telling a friend; ")
+
+
+def S(name, lock, img, amb):
+    them = QUAN_PHUC if _CO_LINH.search(img) else ""
+    return dict(name=name, lock=lock, img=img + "," + them + (", " if them else " ") + "realistic, vertical 9:16.", amb=amb)
+
+
+def C(scene, who, a, text, cam, end, **kw):
+    return dict(scene=scene, who=who, line=(a, 9.2, text), cam=cam, end=end, **kw)
+
+
+def dang(tieu_de, mo_ta, hoi, ghim, tra_loi, the, icon="⚔️", alt=None):
+    return dict(tieu_de=tieu_de, icon=icon, tag_tt="#nhatran", hook_alt=alt or [tieu_de], mo_ta=mo_ta, hoi=hoi, ghim=ghim,
+                tra_loi=tra_loi, nguon="Đại Việt sử ký toàn thư, Nguyên sử",
+                the=the + ", nhà trần, kháng chiến chống mông cổ, đông bộ đầu", fb=mo_ta)
+
+
+COMMON = dict(loat="Mông Cổ 1258", loat_tag="#mongco1258", loat_fb="#MongCo1258", tag="#khangchienchongmongco",
+              tag_fb="#KhangChienChongMongCo", base_t=BASE_MC, dir=HERE, the_duoi="mông cổ 1258, trần thái tông, trần thủ độ",
+              so_tieu_de=True, khong_mit=True, khong_anh_mau=NN.KHONG_ANH_MAU, cam_dau=NN.CAM_DAU,
+              ref_scope=NN.REF_SCOPE, cam_noi=NN.CAM_NOI, may_quay=True, phe_ten=("Trần", "Mông Cổ"))
+SC = {}
+EPS = {}
+
+
+def ep(key, so, slug, title, era, hook, end, clips, mach, lich_su, d, loai="tập", tong="/10", gio="19h tối",
+       dat_xem=None, **kw):
+    e = dict(COMMON, so=so, base=f"mc1258-{key}-{slug}", title=title, era=era, hook=hook, end=end, clips=clips,
+             scenes={k: SC[k] for k in dict.fromkeys(c["scene"] for c in clips)}, mach=mach, lich_su=lich_su, dang=d,
+             loai=loai, tong=tong, gio=gio, dat_xem=dat_xem or f"{loai}, đăng {gio[:3]} · {len(clips)} clip", **kw)
+    EPS[key] = e
+    return e
+
+
+def phe(e, m):
+    """Chữ chú thích phe: {clip: [(giây đầu, giây cuối, chữ ≤25 ký tự, "ly" = quân Trần ô chàm | "tong" = Mông Cổ ô đỏ)]}."""
+    for i, v in m.items():
+        e["clips"][i - 1]["phe"] = v
+
+
+# ───────────────────────── Bối cảnh ─────────────────────────
+SC["TLC"] = S("Thăng Long nhìn từ trên cao (một góc máy khóa cho cả video)",
+              "SCENE TLC (keep IDENTICAL in every clip of this scene): the capital Thăng Long at the end of 1257 seen from "
+              "high above, camera locked: the earth-and-brick citadel walls, curved tiled roofs of palaces and temples "
+              "inside, streets of tiled and thatched houses with markets, the wide brown Red River along the bottom of the "
+              "frame with a long riverside wharf (Đông Bộ Đầu) and many boats, one giant old banyan tree at the river gate "
+              "as a permanent landmark, the lake to the upper left, low winter mist.",
+              "Epic high aerial view of an ancient Vietnamese walled capital by a wide brown river, earth-and-brick citadel "
+              "walls, curved tiled palace roofs, streets of tiled and thatched houses and markets, a long riverside wharf "
+              "with many wooden boats, a giant old banyan tree at the river gate, a lake in the upper left, low winter mist, "
+              "pale morning light",
+              f"wind over the city, distant market voices, river water, {EPIC} low")
+SC["SHB"] = S("Sông Hồng đêm cuối tháng Chạp, bến Đông Bộ Đầu phía trước",
+              "SCENE SHB (keep IDENTICAL in every clip of this scene): the wide Red River at night at the end of the lunar "
+              "year, seen from a high fixed point above the water looking upstream: a long column of slim Trần war boats "
+              "with many rowers moves upstream in the dark, without torches; ahead on the right bank the long wharf of Đông "
+              "Bộ Đầu below the dark walls of Thăng Long, a few far campfires of the Mongol camp; the giant banyan tree at "
+              "the river gate as a landmark; thin mist on the water.",
+              "Epic high aerial night view of a wide river with a long column of slim wooden war boats and many rowers "
+              "moving upstream without torches, ahead on the right bank a long wharf below the dark walls of an ancient "
+              "city, a few far campfires, a giant banyan tree at the river gate, thin mist on the water, deep blue night",
+              f"oars dipping softly, water, a far dog barking, {EPIC} very low")
+SC["CT"] = S("Cổng thành Thăng Long rạng sáng",
+             "SCENE CT (keep IDENTICAL in every clip of this scene): the great wooden gate tower of the Thăng Long citadel "
+             "at misty dawn in 1257, a curved tiled roof over a thick earth-and-brick wall, a stone-paved road leading in, "
+             "Trần guards with spears and rattan shields on both sides; a small group of Mongol envoys on small sturdy "
+             "horses rides in through the gate; Anh Tư stands guard on the left side of the gate.",
+             "Cinematic misty dawn shot of a great wooden gate tower with a curved tiled roof on a thick earth-and-brick "
+             "citadel wall, a stone road leading in, guards with spears and rattan shields on both sides, a small group of "
+             "envoys in fur-trimmed robes on small sturdy horses riding in, {FACE}, standing guard on the left of the gate",
+             "hooves on stone, horses snorting, dawn birds, a low gong far inside")
+SC["DT"] = S("Điện triều Trần",
+             "SCENE DT (keep IDENTICAL in every clip of this scene): a great wooden hall of the Trần court in 1257, "
+             "red-lacquered columns in two long rows, golden morning shafts of light through high lattice windows, dust "
+             "hanging in them; officials in dark robes kneel in rows on both sides; far at the end on a raised dais the "
+             "king sits, small and blurred; in the middle of the hall a Mongol envoy in a fur-trimmed robe stands seen "
+             "only from behind, holding an unrolled letter with only blurred marks.",
+             "Cinematic wide shot of a great wooden royal hall with red-lacquered columns, golden shafts of morning light "
+             "through high lattice windows with hanging dust, officials in dark robes kneeling in rows, a small blurred "
+             "figure on a raised dais far away, an envoy in a fur-trimmed robe seen from behind in the middle of the hall",
+             "silence, robes rustling, a far gong, a low drone")
+SC["NG"] = S("Cổng ngục giam sứ",
+             "SCENE NG (keep IDENTICAL in every clip of this scene): a small walled courtyard inside the citadel in "
+             "autumn 1257: a heavy wooden door with a bar, a thatched guard shelter, a big old frangipani tree, a stone "
+             f"water jar; {CAI} stands by the door; Anh Tư on guard with a spear.",
+             "Cinematic shot of a small walled courtyard with a heavy barred wooden door, a thatched guard shelter, an old "
+             "frangipani tree, a stone water jar, a gruff squad leader by the door, {FACE}, on guard with a spear",
+             "crickets, wind in the tree, a far gong, footsteps")
+SC["VN"] = S("Trại Mông Cổ ở thung lũng Vân Nam",
+             "SCENE VN (keep IDENTICAL in every clip of this scene): a Mongol camp in a wide mountain valley of Yunnan at "
+             "dusk in 1257: round felt tents in long rows, herds of small horses, cooking fires, layered blue mountain "
+             "ridges fading into haze; on a rocky ridge above the camp the Mongol commander stands far away, seen only "
+             "from behind, looking south.",
+             "Epic aerial dusk shot of a vast camp of round felt tents in a wide mountain valley, herds of small horses, "
+             "cooking fires, riders in fur-trimmed robes, layered blue mountain ridges fading into haze, a lone commander "
+             "far away on a rocky ridge seen from behind",
+             f"wind, horses, a far throat-song hum, {EPIC} low")
+SC["TTL"] = S("Thành Thăng Long lúc hoàng hôn, trên mặt thành",
+              "SCENE TTL (keep IDENTICAL in every clip of this scene): the top of the earth-and-brick citadel wall of Thăng "
+              "Long at golden dusk in 1257, a walkway with a low parapet, torches being lit along it; below, the roofs of "
+              "the capital and the wide Red River glowing; Anh Tư stands on the wall with his spear; the squad leader "
+              "walks past behind him.",
+              "Cinematic golden dusk shot on top of an ancient earth-and-brick citadel wall with a low parapet and torches "
+              "being lit, the tiled roofs of a capital and a wide glowing river below, {FACE}, standing on the wall with "
+              "his spear",
+              "wind on the wall, torches catching, far bells, the bamboo flute motif")
+SC["DTR"] = S("Doanh trại nhà Trần trong kinh thành, buổi sáng",
+              "SCENE DTR (keep IDENTICAL in every clip of this scene): a Trần army camp inside Thăng Long in autumn 1257, "
+              "soft golden morning light through thin mist: long thatched barracks, a packed-earth training yard where "
+              "soldiers practise with crossbows at straw targets and drill with spears, weapon racks, a stone water jar; "
+              f"{CAI} at the start; Anh Tư walks across the yard.",
+              "Cinematic golden-morning shot of an army camp of long thatched barracks and a packed-earth training yard, "
+              "soldiers practising with crossbows at straw targets and drilling with spears, weapon racks, thin mist, "
+              "{FACE}, walking across the yard",
+              "crossbow strings, wooden spears clacking, a drill chant, morning birds")
+
+
+# ═════════════════ 3 video 30 giây quảng bá (time-lapse máy khóa, khuôn video đang thắng) ═════════════════
+_KHOA = ("Time-lapse, LOCKED camera high above for all 10 seconds, the same view as the attached image: no zoom, no pan, "
+         "no cut; the city walls, the river, the wharf and the giant banyan tree never move; ")
+QB = dict(loai="video giới thiệu", tong="/3", gio="19h tối", lien_tuc=True, noi_tat_ca=True,
+          dat_xem="video 30 giây quảng bá loạt Mông Cổ 1258 · 3 clip nối liền một góc máy")
+
+ep("qb1", "1", "thang-long-bo-trong", "Thăng Long bỏ trống", "the end of 1257, the Mongol invasion",
+   "Giặc vào kinh thành / không gặp một ai", "Loạt mới / Mông Cổ 1258 · 22/1 →", [
+       C("TLC", "narr", 0.8, "Cuối năm 1257, / quân Mông Cổ / từ Vân Nam tràn xuống. / Triều Trần ra lệnh: / dân rời kinh thành.",
+         _KHOA + "days flash by in pale winter light: at first the streets are crowded with tiny people, market stalls "
+         "and carts; then long lines of people with shoulder poles and carts begin to stream out of the gates toward the "
+         "river, and boats crowd the wharf being loaded",
+         "long lines of tiny people streaming toward the crowded wharf", label="Thăng Long · cuối năm 1257"),
+       C("TLC", "narr", 0.8, "Thuyền chở người, / chở lương, / xuôi sông Hồng. / Phố xá, cung điện… / bỏ lại / một thành trống không.",
+         _KHOA + "the loaded boats push off from the wharf and stream downstream in long lines; the markets fold away, "
+         "the streets thin out day by day, cooking smoke disappears from the roofs one by one, until the city lies still",
+         "the empty city, the last boats far downstream"),
+       C("TLC", "narr", 0.8, "Quân Mông Cổ / vào được kinh thành… / nhưng không gặp một ai, / không có gì ăn. / Chín ngày sau…",
+         _KHOA + "the time-lapse slows to real time at golden dusk: far at the northern gate a soft haze of dust rises and "
+         "small riders in fur-trimmed robes enter the empty streets, tiny and soft; they slow down and stop in the empty "
+         "squares; the light turns to blue hour, deep cobalt still glowing; only a few Mongol campfires bloom in the vast "
+         "dark city",
+         "blue hour, a few campfires in the vast empty city, stable and clean", chuyen="fadeblack:0.5"),
+   ], ["Video quảng bá 1/3 (đăng 15/1), khuôn time-lapse máy khóa của video 30 giây \"Dựng phòng tuyến Như Nguyệt\" đang thắng.",
+       "**Cấu trúc:** Trước–Sau. Thành đông đúc → dân rời đi → giặc vào thành trống; câu cuối \"Chín ngày sau…\" để ngỏ, dẫn sang loạt."],
+   ["**Sử chép (A):** cuối năm 1257 quân Mông Cổ (Ngột Lương Hợp Thai) từ Vân Nam tràn vào; triều Trần lui khỏi kinh thành, quân Mông Cổ vào Thăng Long.",
+    "**Dựng hình:** cảnh dân rời kinh bằng thuyền; số người, số thuyền không nêu."],
+   dang("Thăng Long bỏ trống", "Cuối năm 1257, quân Mông Cổ từ Vân Nam tràn xuống. Triều Trần ra lệnh rời kinh thành 🏯 Thuyền chở người, chở lương xuôi sông Hồng. Quân Mông Cổ vào được kinh thành… nhưng không gặp một ai, không có gì ăn.",
+        "Bạn có biết chín ngày sau chuyện gì xảy ra không?", "Loạt mới \"Mông Cổ 1258\" bắt đầu 22/1 🔥",
+        ["(Hỏi bỏ trống kinh thành) \"Sử chép triều Trần lui khỏi Thăng Long, quân Mông Cổ vào thành trống; cảnh trong video là dựng lại.\""],
+        "thăng long 1258, vườn không nhà trống, mông cổ đánh đại việt", icon="🏯", alt=["Thăng Long / bỏ trống"]), **QB)
+
+ep("qb2", "2", "chin-ngay-thanh-trong", "Chín ngày trong thành trống", "early 1258, the Mongol army inside the empty capital",
+   "Chiếm được kinh thành… / mà không có gì ăn", "Loạt mới / Mông Cổ 1258 · 22/1 →", [
+       C("TLC", "narr", 0.8, "Quân Mông Cổ / đóng trong thành trống. / Ngày đầu, / khói bếp của họ / bốc lên khắp phố.",
+         _KHOA + "the city is empty of townspeople; Mongol riders and their small horses fill the squares, tiny and soft; "
+         "on the first day many columns of cooking smoke rise from all over the city; clouds race across",
+         "many columns of cooking smoke over the occupied city", label="Thăng Long · đầu năm 1258"),
+       C("TLC", "narr", 0.8, "Nhưng kho đã hết lương, / đồng không còn lúa. / Ngựa đói / gặm trơ cả cỏ / ven đường.",
+         _KHOA + "days flash by: the fields around the walls are bare stubble, the grass along the streets and the river "
+         "bank turns from green to bare brown earth as the herds of horses graze it down; riders come back from the "
+         "countryside with nothing on their saddles",
+         "bare brown earth along the streets, the herds standing still"),
+       C("TLC", "narr", 0.8, "Khói bếp / thưa dần mỗi ngày. / Còn ngoài sông, / thuyền quân Trần / đang lặng lẽ tụ về.",
+         _KHOA + "the columns of smoke over the city grow fewer day by day; the time-lapse slows at golden dusk; far "
+         "downstream at the bottom edge of the frame, in the mist on the river, a long column of slim Trần boats gathers "
+         "silently without torches; the light turns to blue hour",
+         "blue hour, only a few thin smokes over the city, the boats gathered far downstream", chuyen="fadeblack:0.5"),
+   ], ["Video quảng bá 2/3 (đăng 18/1). Cùng góc máy với qb1 (cùng ảnh cảnh TLC), nên ba video xem liền như một câu chuyện."],
+   ["**Sử chép (A/B):** quân Mông Cổ ở Thăng Long khoảng chín ngày (các sách ghi khác nhau), thiếu lương; rồi quân Trần phản công ở Đông Bộ Đầu.",
+    "**Dựng hình:** ngựa gặm cỏ, khói bếp thưa dần."],
+   dang("Chín ngày trong thành trống", "Quân Mông Cổ chiếm được Thăng Long… nhưng kho không còn lương, đồng không còn lúa 🐎 Ngựa đói gặm trơ cả cỏ ven đường, khói bếp thưa dần mỗi ngày. Còn ngoài sông, thuyền quân Trần đang lặng lẽ tụ về.",
+        "Theo bạn, vì sao chiếm được kinh thành mà vẫn thua?", "Loạt mới \"Mông Cổ 1258\" bắt đầu 22/1 🔥",
+        ["(Hỏi chín ngày) \"Sử Việt chép quân Mông Cổ ở Thăng Long khoảng chín ngày; các sách ghi khác nhau.\""],
+        "mông cổ 1258, thăng long, chín ngày", icon="🐎", alt=["Chín ngày / trong thành trống"]), **QB)
+
+ep("qb3", "3", "dong-bo-dau-rang-sang", "Đông Bộ Đầu rạng sáng", "the end of the lunar year, early 1258, the Trần counterattack",
+   "Đêm cuối tháng Chạp / thuyền đi không một tiếng", "Loạt mới / Mông Cổ 1258 · 22/1 →", [
+       C("SHB", "narr", 0.8, "Cuối tháng Chạp, / đoàn thuyền quân Trần / ngược sông Hồng / trong đêm. / Vua và Thái tử / cùng đi.",
+         "Camera LOCKED high above the river for all 10 seconds, no zoom, no pan, no cut; the river, the wharf, the "
+         "walls and the banyan tree never move; deep blue night: the long column of slim boats slides upstream through "
+         "thin mist, oars moving together, no torches; one larger boat in the middle of the column, its people only "
+         "small dark shapes",
+         "the dark column of boats halfway up the frame", label="Sông Hồng · cuối tháng Chạp"),
+       C("SHB", "narr", 0.8, "Mái chèo / nhấc lên, hạ xuống / đều đều, / không một tiếng động. / Trước mặt: / bến Đông Bộ Đầu.",
+         "Camera LOCKED, same view, time-lapse: the night slowly turns to blue hour, the sky warming to deep cobalt at "
+         "the horizon; the column of boats draws closer and closer to the wharf, the oars rising and falling in "
+         "perfect rhythm, silver ripples behind each boat; the Mongol campfires on the bank burn low",
+         "blue hour, the boats close to the wharf"),
+       C("SHB", "narr", 0.8, "Rạng sáng / 24 tháng Chạp, / trống trận nổi lên. / Kinh thành / sắp trở về. / Loạt mới: Mông Cổ 1258.",
+         "Camera LOCKED, same view, time-lapse slowing to real time: the sun rises behind the city, golden light breaks "
+         "across the mist; the boats reach the wharf all along its length; the sound of war drums; far on the bank tiny "
+         "riders turn their horses away from the river; no fighting is seen, nobody falls",
+         "golden sunrise over the city, the boats along the whole wharf", chuyen="fadeblack:0.5"),
+   ], ["Video quảng bá 3/3 (đăng 21/1, hôm trước khi loạt bắt đầu). Một góc máy khóa trên sông, đêm → giờ xanh → rạng sáng."],
+   ["**Sử chép (A):** ngày 24 tháng Chạp năm Đinh Tỵ, vua Trần Thái Tông và Thái tử ngự thuyền tiến đến Đông Bộ Đầu đánh, quân Mông Cổ thua chạy.",
+    "**Dựng hình:** đêm hôm trước thuyền ngược sông trong im lặng."],
+   dang("Đông Bộ Đầu rạng sáng", "Cuối tháng Chạp, đoàn thuyền quân Trần ngược sông Hồng trong đêm, vua và Thái tử cùng đi 🌅 Mái chèo nhấc lên, hạ xuống, không một tiếng động. Rạng sáng 24 tháng Chạp, trống trận nổi lên ở bến Đông Bộ Đầu.",
+        "Bạn đã nghe về trận Đông Bộ Đầu chưa?", "Loạt mới \"Mông Cổ 1258\" bắt đầu ngày mai, 22/1 🔥",
+        ["(Hỏi ngày) \"Sử chép ngày 24 tháng Chạp năm Đinh Tỵ; năm nay 24 tháng Chạp rơi vào cuối tháng 1, tập cuối của loạt đăng đúng ngày ấy.\""],
+        "đông bộ đầu, trần thái tông, mông cổ 1258", icon="🌅", alt=["Rạng sáng / 24 tháng Chạp"]), **QB)
+
+# ═════════════════ Tập nhỏ 1 · Anh Tư lính nhà Trần (22/1, 12h) ═════════════════
+_W1 = ("walk-and-talk: " + NOI_CAM + "soft golden morning light through thin mist; in the background soldiers shoot "
+       "crossbows at straw targets, a pair drill with spears, a man carries a water jar; ")
+ep("n1", "1", "anh-tu-linh-nha-tran", "Anh Tư lính nhà Trần", "autumn 1257, a Trần army camp in Thăng Long",
+   "Đổi triều rồi / mà em vẫn đi lính", "Tối nay 19h / Sứ giả không về →", [
+       C("DTR", "tu", 1.2, "Đổi triều rồi / mà em vẫn đi lính. / Nhà Lý xong, / giờ sang nhà Trần. / Áo đổi, / cai đội… vẫn thế.",
+         "medium shot, 50mm, the first second: the squad leader tosses a rolled brown jacket at Anh Tư's chest and walks "
+         "off without a word; then " + _W1 + "Anh Tư pulls the jacket on as he walks, looks back at the squad leader and "
+         "then at the camera, resigned; only Anh Tư speaks",
+         "Anh Tư in the new jacket, glancing back at the squad leader", label="Thăng Long · mùa thu năm 1257"),
+       C("DTR", "tu", 0.4, "Lính nhà Trần / búi tóc, nhuộm răng đen. / Em nhuộm hôm qua, / cười một cái… / cả trại tưởng / em mất răng.",
+         _W1 + "he taps his topknot, then gives the camera a wide proud grin showing his freshly lacquered black teeth; "
+         "two soldiers behind him stop and stare; only Anh Tư speaks",
+         "Anh Tư grinning with black teeth, two soldiers staring"),
+       C("DTR", "tu", 0.4, "Nghe đồn / giặc lần này / là quân Mông Cổ, / đánh đâu thắng đấy, / ngựa chạy / nhanh như gió.",
+         _W1 + "he lowers his voice like telling a secret, then gallops two fingers through the air fast like a horse; "
+         "a gust of wind blows dust across the yard behind him; only Anh Tư speaks",
+         "Anh Tư's two fingers galloping in the air, dust blowing behind"),
+       C("DTR", "tu", 0.4, "Ngựa họ / chạy nhanh như gió. / Em không nhanh bằng ngựa… / nhưng chạy về nhà / thì em / thuộc đường hơn.",
+         _W1 + "he stops at the camp gate, looks out at the road toward the city with a sly confident smile, taps his "
+         "temple, then the squad leader's hand lands on his shoulder and turns him back toward the yard; Anh Tư looks "
+         "at the camera, caught; then the camera cranes up slowly over the gate to reveal the whole camp and the roofs "
+         "of Thăng Long in the morning mist; only Anh Tư speaks",
+         "the whole camp and the roofs of Thăng Long in the morning mist, Anh Tư tiny at the gate", chuyen="fadeblack:0.4"),
+   ], ["Tập nhỏ 12h ngày 22/1, mở loạt. Anh Tư đi dọc sân tập, nói liền mạch, kết bằng cẩu lên lộ cả doanh trại và mái nhà Thăng Long.",
+       "**Mạch:** đổi triều mà vẫn đi lính, áo đổi mà cai đội vẫn thế (gài: Anh Tư lính lâu năm nhất kênh) → nhuộm răng đen, cười một cái cả trại tưởng mất răng → nghe đồn ngựa Mông Cổ nhanh như gió → \"em không nhanh bằng ngựa, nhưng chạy về nhà thì thuộc đường hơn\", bị cai đội xoay vai lại."],
+   ["**Đúng thời:** búi tóc, nhuộm răng đen là phong tục người Việt thời ấy; lính Trần phần nhiều không giáp, không mũ sắt.",
+    "**Hư cấu:** toàn bộ lời Anh Tư."],
+   dang("Anh Tư lính nhà Trần", "Đổi triều rồi mà Anh Tư vẫn đi lính: nhà Lý xong, giờ sang nhà Trần 😅 Áo đổi, cai đội vẫn thế. Nghe đồn giặc lần này là quân Mông Cổ, ngựa chạy nhanh như gió… Anh Tư không nhanh bằng ngựa, nhưng chạy về nhà thì thuộc đường hơn.",
+        "Bạn có biết vì sao người Việt xưa nhuộm răng đen không?", "Tối nay 19h: tập 1 \"Sứ giả không về\" 🐎",
+        ["(Hỏi răng đen) \"Nhuộm răng đen là phong tục lâu đời của người Việt, vừa làm đẹp vừa giữ răng theo quan niệm xưa.\""],
+        "lính nhà trần, nhuộm răng đen, mông cổ 1258", icon="😅", alt=["Áo đổi / cai đội vẫn thế"]),
+   loai="tập nhỏ", gio="12h trưa", lien_tuc=True)
+phe(EPS["n1"], {1: [(1.4, 5.0, "Quân Trần · Thăng Long", "ly")]})
+
+# ═════════════════ Tập chính 1 · Sứ giả không về (22/1, 19h) ═════════════════
+ep("c1", "1", "su-gia-khong-ve", "Sứ giả không về", "autumn 1257, before the Mongol invasion",
+   "Sứ giặc đến đòi hàng… / vua sai giam lại", "Follow để xem / Sửa khí giới cả nước →", [
+       C("CT", "narr", 0.8, "Năm 1257, / sứ giả Mông Cổ / phi ngựa đến Thăng Long, / mang lời đòi / vua Trần thần phục.",
+         "One continuous crane up, about 6 seconds, misty dawn: it starts low on the stone road just behind the hooves of "
+         "the envoys' small horses as the foreground anchor, dust and mist kicked up; the riders pass under the great "
+         "gate tower; the camera rises over the gate roof and eases backward to reveal the whole citadel and the curved "
+         "roofs of Thăng Long in layers of pale mist, the Red River glowing beyond, the riders now tiny on the road inside",
+         "the whole capital in the dawn mist, the envoys tiny inside the gate", label="Thăng Long · năm 1257"),
+       C("CT", "tu", 0.4, "Đoàn sứ đi qua, / ngựa thấp mà khỏe, / người ngồi trên / mặt lạnh như tiền. / Em đứng gác… / em cũng lạnh.",
+         "medium shot, 50mm, golden dawn light from the side, rack focus: the last envoy rides past in the soft "
+         "foreground; focus pulls to Anh Tư standing guard at the gate, stiff as a post, spear upright; he lets out a "
+         "breath when the riders have passed, shivers, and speaks to the camera; in the background guards close a side "
+         "door, a dog trots past; only Anh Tư speaks",
+         "Anh Tư shivering at his post after the riders pass"),
+       C("DT", "narr", 0.8, "Trong điện, / sứ giả đọc thư: / Đại Việt phải mở đường / và quy phục. / Cả điện / im phăng phắc.",
+         "Static, perfectly symmetrical wide of the great hall, low-key with golden shafts of light through the high "
+         "windows as the only source, dust hanging in the beams: the envoy, seen only from behind, holds the unrolled "
+         "letter in the centre; the rows of kneeling officials do not move; the king far away on the dais, small and "
+         "blurred; then a very slow push-in down the centre aisle toward the envoy's back",
+         "the envoy from behind in the shaft of light, the silent hall", label="Điện triều Trần"),
+       C("DT", "narr", 0.8, "Vua Trần / không nhận lời. / Sứ giả bị giam lại, / còn cả nước / được lệnh / sửa sang khí giới.",
+         "Low angle, 35mm, camera slightly below eye height, golden shafts of light: two Trần guards step in from both "
+         "sides of the frame and stand beside the envoy, who is seen only from behind; he slowly rolls up his letter; the "
+         "officials rise from their knees together in silhouette against the bright windows; the king remains far and "
+         "blurred; nobody is touched roughly",
+         "the officials rising in silhouette, the envoy between two guards"),
+       C("NG", "cai", 0.4, "Thằng Tư! / Từ hôm nay / mày canh ngục sứ giả. / Không cho ai vào, / không cho ai ra!",
+         "medium shot, 50mm, dappled autumn light through the frangipani leaves: the squad leader slams the bar across "
+         "the heavy door, turns and points two fingers at his own eyes and then at Anh Tư, stern; Anh Tư stays out of "
+         "frame; only the squad leader speaks",
+         "the squad leader pointing, the barred door behind him"),
+       C("NG", "tu", 0.8, "Canh ngày, / canh đêm. / Sứ giả không trốn được… / còn em / thì không được về / ăn cơm nhà.",
+         "Camera LOCKED, medium-wide of the courtyard, time-lapse: days and nights flash by, the frangipani drops its "
+         "leaves, rain comes and goes, the shadows swing across the yard; the barred door never opens; Anh Tư stands by "
+         "the door, sits, dozes against the wall, is woken by the squad leader, stands again, over and over; Anh Tư's "
+         "voice is heard as an off-screen voice-over, his lips do not need to move",
+         "Anh Tư dozing against the wall at dusk, the door still barred"),
+       C("VN", "narr", 0.8, "Trong khi đó, / ở Vân Nam, / tướng Mông Cổ / Ngột Lương Hợp Thai / đợi mãi / không thấy sứ về.",
+         "Aerial, very high, slow and level, golden dusk: the vast Mongol camp in the mountain valley reads like a map, "
+         "rows of round felt tents, herds of horses moving like dark water, cooking smoke rising in many thin columns, "
+         "layered blue ridges fading into haze to the south; at the end the camera drifts toward the lone commander far "
+         "away on the rocky ridge, seen only from behind, a dark silhouette against the sunset, looking south",
+         "the commander's silhouette on the ridge above the vast camp", label="Vân Nam · cuối năm 1257"),
+       C("TTL", "tu", 0.4, "Sứ không về, / thì giặc sẽ tự đến. / Cai đội bảo: / mày canh ngục giỏi… / mai ra biên giới / canh tiếp.",
+         "One continuous shot, golden dusk: medium, 50mm, Anh Tư stands on the citadel wall as torches are lit along the "
+         "walkway; the squad leader walks past behind him and drops a travel bundle into his arms; Anh Tư looks at the "
+         "bundle, then at the camera; then a slow crane up and backward, with the torch on the parapet as the foreground "
+         "anchor, reveals the whole citadel, the roofs of Thăng Long and the glowing Red River, Anh Tư tiny on the wall; "
+         "only Anh Tư speaks",
+         "the whole capital at dusk with torches along the walls, Anh Tư tiny with his bundle", chuyen="fadeblack:0.5"),
+   ], ["Tập chính 19h ngày 22/1, mở loạt. **Chuẩn hoành tráng:** clip 1 cẩu lên từ vó ngựa sứ qua cổng thành lộ cả kinh thành trong sương; clip 3 điện triều cân đối, tia nắng; clip 6 ⏱ time-lapse máy khóa cổng ngục; clip 7 bay cao trên trại Mông Cổ ở Vân Nam, tướng thành bóng đen; clip 8 cẩu lên lộ cả kinh thành lúc hoàng hôn.",
+       "**Mạch:** sứ Mông Cổ phi ngựa đến đòi thần phục → Anh Tư gác cổng: \"mặt lạnh như tiền… em cũng lạnh\" → điện triều: sứ đọc thư, cả điện im → vua không nhận lời, giam sứ, cả nước sửa khí giới → cai đội giao Anh Tư canh ngục → ⏱ canh ngày canh đêm, \"không được về ăn cơm nhà\" → ở Vân Nam tướng Mông Cổ đợi mãi không thấy sứ về → kết: \"sứ không về thì giặc sẽ tự đến… mày canh ngục giỏi, mai ra biên giới canh tiếp\"."],
+   ["**Sử chép (A):** năm 1257 Ngột Lương Hợp Thai sai sứ sang đòi thần phục; vua Trần Thái Tông sai giam sứ, xuống chiếu cho cả nước sửa sang khí giới (*Toàn thư*).",
+    "**Không nói:** chuyện một sứ giả chết trong ngục (sử có chép), số quân.",
+    "**Hư cấu:** Anh Tư canh ngục, lời cai đội."],
+   dang("Sứ giả không về", "Năm 1257, sứ giả Mông Cổ phi ngựa đến Thăng Long đòi vua Trần thần phục 🐎 Vua Trần không nhận lời: giam sứ lại, cả nước sửa sang khí giới. Ở Vân Nam, tướng Mông Cổ đợi mãi không thấy sứ về… Còn Anh Tư: canh ngục giỏi quá, được thưởng ra biên giới canh tiếp.",
+        "Nếu là vua Trần, bạn có giam sứ giả không?", "Tập 2: \"Sửa khí giới cả nước\" ⚔️",
+        ["(Hỏi giam sứ) \"Toàn thư chép vua Trần Thái Tông sai giam sứ Mông Cổ năm 1257, rồi cho cả nước sửa sang khí giới.\"",
+         "(Hỏi Ngột Lương Hợp Thai) \"Tướng Mông Cổ chỉ huy cuộc tiến quân từ Vân Nam năm 1257–1258.\""],
+        "sứ giả mông cổ, trần thái tông, ngột lương hợp thai, 1257", icon="🐎", alt=["Sứ không về / thì giặc tự đến"]))
+phe(EPS["c1"], {1: [(2.0, 5.6, "Sứ giả Mông Cổ", "tong")],
+                3: [(0.6, 4.2, "Triều đình nhà Trần", "ly"), (4.6, 8.4, "Sứ giả Mông Cổ", "tong")],
+                7: [(0.8, 4.6, "Quân Mông Cổ ở Vân Nam", "tong")],
+                8: [(0.6, 4.0, "Kinh thành Thăng Long", "ly")]})
+
+if __name__ == "__main__":
+    for k in sys.argv[1:] or list(EPS):
+        build(EPS[k])

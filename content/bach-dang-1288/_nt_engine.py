@@ -42,7 +42,11 @@ def noi_tiep(ep, i):
     if not ep.get("lien_tuc") or i == 0:
         return None
     c, p = ep["clips"][i], ep["clips"][i - 1]
-    if c["scene"] != p["scene"] or not (face_in(c, ep["scenes"]) and face_in(p, ep["scenes"])):
+    if c["scene"] != p["scene"]:
+        return None
+    if ep.get("noi_tat_ca"):  # 09/12: video time-lapse máy khóa (không có Anh Tư) cũng nối khung cuối
+        return p
+    if not (face_in(c, ep["scenes"]) and face_in(p, ep["scenes"])):
         return None
     return p
 
@@ -211,7 +215,7 @@ def build(ep):
                "**Video (Muse)**", "```", video_prompt(ep, c, p), "```", ""]
         if c.get("phe"):                       # chữ chú thích phe (Tống/Lý), hậu kỳ chèn
             md[-1:-1] = ["**Chữ chú thích phe (hậu kỳ chèn, Muse không tạo chữ):** " + " · ".join(
-                f"\"{pt}\" ({'ô đỏ, Tống' if ps == 'tong' else 'ô chàm, Lý'}) {pa:g}–{pb:g}s" for pa, pb, pt, ps in c["phe"]), ""]
+                f"\"{pt}\" ({'ô đỏ, ' + ep.get('phe_ten', ('Lý', 'Tống'))[1] if ps == 'tong' else 'ô chàm, ' + ep.get('phe_ten', ('Lý', 'Tống'))[0]}) {pa:g}–{pb:g}s" for pa, pb, pt, ps in c["phe"]), ""]
         extra = (f" | chuyen={c['chuyen']}" if c.get("chuyen") else "") + (f" | nhan={c['nhan']}" if c.get("nhan") else "")
         plan.append(f"clip: {f} | {c.get('label', '')}{extra}")
         subs.append(f"sub: {i} | {a}-{b} | {text}")

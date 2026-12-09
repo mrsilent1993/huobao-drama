@@ -1,10 +1,12 @@
-# Mông Cổ lần 1 · 1258: khung 20 tập (bản đề xuất 09/12/2026, chờ anh duyệt)
+# Mông Cổ lần 1 · 1258: khung 20 tập (anh duyệt 09/12/2026)
 
 **Lịch:** 22/1 → 31/1/2027, mỗi ngày 2 tập: tập nhỏ 12h (4 clip, khoảng 40 giây) và tập chính 19h (8 clip, khoảng 78 giây).
 - Tập cuối "Đông Bộ Đầu" đăng đúng ngày **24 tháng Chạp âm lịch**. Em tính ra khoảng 30 hoặc 31/1/2027, **anh tra lịch giúp trước khi chốt**; nếu là 30/1 thì cả loạt lùi sớm một ngày.
 - **3 video 30 giây quảng bá** (time-lapse máy khóa, khuôn video đang thắng) đăng trước loạt: **15/1** "Thăng Long bỏ trống", **18/1** "Chín ngày trong thành trống", **21/1** "Đông Bộ Đầu rạng sáng".
 
 **Khác tập lẻ cũ** `tran-danh-noi-tieng/tap-1` (Anh Tư chèo thuyền đưa vua, nghe câu của Trần Thủ Độ): loạt mới không để Anh Tư chèo thuyền vua. Câu "đầu thần chưa rơi" đặt cạnh câu "nhập Tống" của Trần Nhật Hiệu, thành một cặp hai câu trả lời.
+
+**Đã dựng (09/12):** qb1, qb2, qb3 (video 30 giây quảng bá), n1, c1. Bộ sinh `_mong_co.py` (`python3 _mong_co.py [qb1 c1 …]`), gói `../xuat/mong-co-1258.zip`. Kiểm tra phụ đề: `python3 ../tools/chk_tc.py`.
 
 ## Luật riêng của loạt
 

@@ -1,0 +1,14 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-qb1-thang-long-bo-trong.plan.txt mc1258-qb1-thang-long-bo-trong.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Giặc vào kinh thành / không gặp một ai
+end: Loạt mới / Mông Cổ 1258 · 22/1 →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: mc1258-qb1-thang-long-bo-trong-1.mp4 | Thăng Long · cuối năm 1257
+clip: mc1258-qb1-thang-long-bo-trong-2.mp4 |  | chuyen=cat
+clip: mc1258-qb1-thang-long-bo-trong-3.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Cuối năm 1257, / quân Mông Cổ / từ Vân Nam tràn xuống. / Triều Trần ra lệnh: / dân rời kinh thành.
+sub: 2 | 0.8-9.2 | Thuyền chở người, / chở lương, / xuôi sông Hồng. / Phố xá, cung điện… / bỏ lại / một thành trống không.
+sub: 3 | 0.8-9.2 | Quân Mông Cổ / vào được kinh thành… / nhưng không gặp một ai, / không có gì ăn. / Chín ngày sau…

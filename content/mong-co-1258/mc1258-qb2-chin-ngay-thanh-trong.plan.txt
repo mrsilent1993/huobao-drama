@@ -1,0 +1,14 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-qb2-chin-ngay-thanh-trong.plan.txt mc1258-qb2-chin-ngay-thanh-trong.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Chiếm được kinh thành… / mà không có gì ăn
+end: Loạt mới / Mông Cổ 1258 · 22/1 →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: mc1258-qb2-chin-ngay-thanh-trong-1.mp4 | Thăng Long · đầu năm 1258
+clip: mc1258-qb2-chin-ngay-thanh-trong-2.mp4 |  | chuyen=cat
+clip: mc1258-qb2-chin-ngay-thanh-trong-3.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Quân Mông Cổ / đóng trong thành trống. / Ngày đầu, / khói bếp của họ / bốc lên khắp phố.
+sub: 2 | 0.8-9.2 | Nhưng kho đã hết lương, / đồng không còn lúa. / Ngựa đói / gặm trơ cả cỏ / ven đường.
+sub: 3 | 0.8-9.2 | Khói bếp / thưa dần mỗi ngày. / Còn ngoài sông, / thuyền quân Trần / đang lặng lẽ tụ về.
