@@ -804,7 +804,7 @@ ep("n4", "4", "voi-chien-nha-tran", "Voi chiến nhà Trần", "the last lunar m
         "Voi chiến hay kỵ binh, bạn chọn bên nào?", "Tối nay 19h: tập 4 \"Bình Lệ Nguyên\" ⚔️",
         ["(Hỏi voi sợ tiếng động) \"Voi chiến được luyện nhiều năm, nhưng tiếng động lạ và tên bắn vẫn làm voi hoảng; tối nay xem chuyện ở Bình Lệ Nguyên.\""],
         "voi chiến, nhà trần, bình lệ nguyên", icon="🐘", alt=["Voi chẳng sợ gì / chỉ sợ voi sợ"]),
-   loai="tập nhỏ", gio="12h trưa", lien_tuc=True)
+   loai="tập nhỏ", gio="12h trưa", lien_tuc=True, viet_tay=True)
 
 # ═════════════════ Tập chính 4 · Bình Lệ Nguyên (25/1, 19h) ═════════════════
 ep("c4", "4", "binh-le-nguyen", "Bình Lệ Nguyên", "the last lunar month of 1257, the battle of Bình Lệ Nguyên",
