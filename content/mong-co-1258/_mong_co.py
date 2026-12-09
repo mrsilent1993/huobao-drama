@@ -891,7 +891,7 @@ ep("c4", "4", "binh-le-nguyen", "Bình Lệ Nguyên", "the last lunar month of 1
         ["(Hỏi voi quay đầu) \"Chi tiết này theo Nguyên sử (sử phía Mông Nguyên); Toàn thư chép vua thân đốc chiến rồi lui quân.\"",
          "(Hỏi Bình Lệ Nguyên ở đâu) \"Thường xác định ở vùng Vĩnh Phúc ngày nay, vị trí cụ thể còn bàn.\""],
         "bình lệ nguyên, trần thái tông thân chinh, voi chiến, ngột lương hợp thai", icon="⚔️",
-        alt=["Thua một trận / chưa phải thua cả nước"]))
+        alt=["Thua một trận / chưa phải thua cả nước"]), viet_tay=True)
 phe(EPS["c4"], {1: [(2.0, 5.6, "Quân Trần", "ly"), (6.0, 9.4, "Quân Mông Cổ", "tong")],
                 2: [(4.0, 7.6, "Voi chiến quân Trần", "ly")],
                 4: [(2.0, 5.6, "Vua Trần thân chinh", "ly")],
@@ -1070,5 +1070,6 @@ phe(EPS["c5"], {2: [(2.0, 5.6, "Lê Phụ Trần", "ly")],
                 6: [(5.0, 8.6, "Quân Mông Cổ", "tong")]})
 
 if __name__ == "__main__":
-    for k in sys.argv[1:] or list(EPS):
+    # viet_tay: file md viết tay theo prompt mẫu anh gửi (c4, 09/12); chỉ dựng lại khi gọi đích danh.
+    for k in sys.argv[1:] or [k for k in EPS if not EPS[k].get("viet_tay")]:
         build(EPS[k])

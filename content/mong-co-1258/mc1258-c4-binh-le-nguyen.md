@@ -1,307 +1,235 @@
 # Mông Cổ 1258, tập 4: Bình Lệ Nguyên
 
-**Loạt:** Mông Cổ 1258, tập 4/10 · **8 clip, khoảng 1 phút 17 giây**, một bản dùng chung TikTok, YouTube, Facebook · **tập, đăng 19h · 8 clip**
+**Đăng 19h tối ngày 25/1/2027 · 8 clip × 10 giây, khoảng 78 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook. Phía dưới có thêm **bản 30 giây** (3 clip) để đăng riêng hoặc làm video giới thiệu.
 
-**File Muse đặt tên:** `mc1258-c4-binh-le-nguyen-1..8.mp4` · **Người nói:** Anh Tư, Dẫn chuyện. Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc trầm. Anh Tư đi một mình, nói thẳng với người xem.
+**Viết lại 09/12 theo 2 prompt mẫu anh gửi:**
+- **Mẫu "voi đấu":** mỗi clip 10 giây chia 3 nhịp 0–3s / 3–7s / 7–10s; máy chạy ngang theo voi xung trận; đồng bụi đỏ, nắng vàng mờ bụi, mồ hôi và bụi đất trên da, chân chạy nhòe chuyển động.
+- **Mẫu "trại Bang Rachan":** mở bằng cảnh bay cao hạ dần trên một trại có rào gỗ; cổng bật mở, quân xông ra, bụi tung từ chân trần; kết bằng đẩy máy chậm trên trại tan hoang, khói mỏng, tro và than hồng, có vật cắm ở tiền cảnh, ánh vàng chuyển sang đỏ như máu.
+- **Không có time-lapse** (anh dặn).
 
-## Mạch tập
+**Sửa theo sử và luật kênh:**
+- **Không có cảnh voi đấu voi:** quân Mông Cổ không dùng voi. Theo *Nguyên sử*, cung thủ Mông Cổ bắn vào voi, voi quay đầu. Video dựng đúng chuyện ấy.
+- **Không giáp chiến cận cảnh, không chém nhau, không máu:** quân Mông Cổ luôn ở xa. Tên chỉ là vệt xa, không trúng người hay voi trên hình, không ai ngã. Muse dựng cảnh va chạm đông người hay méo hình.
+- **Không cờ:** lá cờ cắm trên tro ở mẫu Bang Rachan đổi thành ngọn giáo và khiên mây vỡ.
+- **Vua Trần Thái Tông** chỉ ở xa, mờ, quay lưng.
+- **Chữ trên video:** chèn ở hậu kỳ, Muse không tạo chữ.
 
-- Tập chính 19h ngày 25/1. **Chuẩn hoành tráng:** **làm lại 09/12 (lần 2), ghép 2 khuôn prompt anh gửi (voi xung trận + trại Bang Rachan):** cả 8 clip đều là cảnh lớn, mỗi clip 3 nhịp (0–3s / 3–7s / 7–10s), đồng bụi đỏ, nắng vàng mờ bụi, mồ hôi bụi đất trên da, chân chạy nhòe chuyển động. **Tập này anh dặn bỏ time-lapse.** Clip 1 bay cao trên đại trại quân Trần (rào tre, nhà sàn, chòi canh, khói bếp) rồi hạ dần qua cổng lộ cả cánh đồng và quân Mông Cổ phía xa; clip 2 trống trận bên cổng → cổng mở toang, voi và quân xông ra, bụi từ hàng trăm bàn chân trần → bay lên lộ đại quân tràn ra đồng; clip 3 chân voi lướt qua Anh Tư → bay lên; clip 4 ống dài qua rừng giáo → tìm thấy vua xa mờ → bay lên; clip 5 máy chạy ngang theo kỵ cung Mông Cổ → giương cung → mây tên bay lên trời; clip 6 voi ngà trắng xông qua đồng bụi đỏ → tên rơi xa, voi phanh gấp quay đầu → kéo lùi bay lên; clip 7 máy cầm tay dồn dập, Anh Tư chạy trong bùn và khói → bay lên lộ cả cánh đồng; clip 8 ánh vàng chuyển đỏ như máu: đẩy máy chậm trên tro trại bỏ lại, khiên vỡ và ngọn giáo cắm trên tro, không người → bay lên qua rào → đạo quân và voi lui dọc đê thành bóng đen trên mặt trời đỏ, Anh Tư tí hon cuối hàng.
-- **Luật cảnh trận an toàn** (mọi clip): hai bên không giáp nhau, quân Mông Cổ luôn ở xa; không tên nào trúng người hay voi trên hình, không ai ngã; không cờ.
-- **Mạch:** hai đạo quân dàn trận → rạng sáng cổng trại mở toang, voi xông lên hàng đầu → Anh Tư buộc chặt nồi sau lưng "cấm có tiếng choang nào" (gọi lại tập nhỏ 4) → vua Trần Thái Tông đích thân ra trận, tên bay sát người vẫn không lùi → tướng Mông Cổ lệnh dồn tên vào chân voi → voi quay đầu, trận tuyến vỡ → Anh Tư ôm nồi chạy "hóa ra không phải tại cái nồi" → chiều lui quân, cai đội "thua một trận chưa phải thua cả nước", "em vẫn còn nồi".
+**Kiến thức đưa vào hình:**
+- Bình Lệ Nguyên ở vùng trung du (thường xác định ở Vĩnh Phúc): đồi thấp đất đỏ, ruộng đã gặt.
+- Tháng Chạp là mùa khô, trời hanh, nhiều bụi, nắng vàng xiên.
+- Quân Trần búi tóc, răng đen, chân đất, áo nâu và chàm, khiên mây, giáo, nỏ, không mũ sắt. Quản tượng cởi trần, cưỡi trần trên cổ voi.
+- Quân Mông Cổ đi từ Vân Nam xuống: kỵ cung áo deel viền lông, ngựa thấp bờm dày, cung sừng.
 
-**Lịch sử:**
+**Phần này em chưa đổi:** bộ sinh `_mong_co.py` vẫn giữ lời c4 để máy kiểm tra phụ đề chạy. Chạy `python3 _mong_co.py` không ghi đè file này (c4 đặt bỏ qua, chỉ dựng khi gọi đích danh `python3 _mong_co.py c4`).
+
+## Xem nhanh: lời
+
+| Clip | Người nói | Câu |
+|---|---|---|
+| 1 | Dẫn chuyện | Tháng Chạp năm 1257, hai đạo quân dàn trận đối mặt trên cánh đồng rộng Bình Lệ Nguyên. |
+| 2 | Dẫn chuyện | Rạng sáng, cổng trại mở toang, trống trận dội khắp đồng. Voi chiến nhà Trần xông lên hàng đầu. |
+| 3 | Anh Tư | Hàng voi như núi di động. Em đứng sau voi, nồi cơm buộc chặt sau lưng. Cấm có tiếng choang nào. |
+| 4 | Dẫn chuyện | Vua Trần Thái Tông đích thân ra trận, đứng giữa hàng quân đốc chiến, tên bay sát người vẫn không lùi. |
+| 5 | Dẫn chuyện | Tướng Mông Cổ ra lệnh cho cung thủ: dồn hết tên vào chân những con voi đi đầu. |
+| 6 | Dẫn chuyện | Voi trúng tên hoảng loạn quay đầu, lao ngược vào hàng quân phía sau. Trận tuyến vỡ ra từng mảng. |
+| 7 | Anh Tư | Voi quay đầu, cả hàng dạt ra. Em ôm nồi chạy, nhanh nhất đời em. Hóa ra không phải tại cái nồi. |
+| 8 | Anh Tư (lồng tiếng) | Chiều ấy, cả đạo quân lui về. Cai đội bảo: thua một trận chưa phải thua cả nước. Em vẫn còn nồi. |
+
+Lời giữ nguyên bản đã qua kiểm tra phụ đề (16–22 chữ mỗi câu, đọc 0,8–9,2 giây; mỗi dòng phụ đề tối đa 25 ký tự).
+
+**Hook** (chữ to ở giây đầu, dùng luôn làm chữ trên ảnh bìa): `Vua đích thân ra trận / và… voi quay đầu`
+
+**Câu cuối trên màn hình:** `Follow để xem / Lê Phụ Trần cứu vua →`
+
+## Ảnh mẫu dùng chung
+
+- **Anh Tư** (clip 3, 7, 8): đính kèm `anh_tu_ref.png` khi tạo video.
+- **Mô tả dán sẵn trong prompt:** người đàn ông Việt khoảng 30 tuổi, da rám nắng, búi tóc nhỏ trên khăn vải nâu, ria mỏng, răng đen, sẹo mảnh gần lông mày, áo nâu dài tay, quần đen, chân đất. Từ tập nhỏ 4 Anh Tư luôn mang theo **một cái nồi đồng**.
+
+## Clip 1 · Đại trại quân Trần, hai đạo quân dàn trận
+
+File Muse: `mc1258-c4-binh-le-nguyen-1.mp4` · **Chữ hậu kỳ:** "Bình Lệ Nguyên · tháng Chạp 1257" 0.6–3.6s; ô chàm "Quân Trần" 2–5.6s, ô đỏ "Quân Mông Cổ" 6–9.4s
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Đại Việt in the last lunar month of 1257, the Trần army camp at Bình Lệ Nguyên before the battle against the Mongols, low red-dirt midland hills and harvested rice fields, dry winter haze, warm golden dawn light, dust hanging in the air.
+
+0-3s: Aerial establishing shot high above a great army camp inside a rough palisade of sharpened bamboo and wooden stakes: rows of thatched huts and long stilt sheds, tall bamboo watchtowers, thin columns of cooking smoke rising straight up, soldiers in brown and indigo jackets walking between the huts, a line of huge grey war elephants standing in their lines, red-dirt fields and clumps of bamboo and palm trees outside.
+3-7s: The camera descends slowly over the watchtowers and the elephant lines toward the big wooden gate that faces the open plain.
+7-10s: Still descending and gliding forward over the gate, the vast red-dust plain opens out, and far across it a long dark line of Mongol cavalry waits motionless in the golden haze; the two armies fill the frame and never move toward each other, epic ancient battle scale.
+
+Audio: Vietnamese voice-over only, a calm deep slow male baritone, Northern Vietnamese accent, documentary style, off-screen, from 0.8s to 9.2s, exactly: "Tháng Chạp năm một nghìn hai trăm năm mươi bảy, hai đạo quân dàn trận đối mặt trên cánh đồng rộng Bình Lệ Nguyên." Under it: camp noise, elephants rumbling, roosters, distant war drums, an epic orchestral score with low drums and a bamboo flute, always under the voice.
+
+Style: photorealistic historical epic film, warm golden dust light, three layers of depth, real textures of thatch, bamboo and red earth. Trần soldiers: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, round rattan shields, long spears, no metal helmets. Mongol riders: long fur-trimmed deel robes, fur hats, small horses with thick manes, composite bows. No flags or banners, no text, no blood, no children, no modern objects, no watermark.
+```
+
+## Clip 2 · Cổng trại mở toang, voi xông ra
+
+File Muse: `mc1258-c4-binh-le-nguyen-2.mp4` · **Chữ hậu kỳ:** ô chàm "Voi chiến quân Trần" 4–7.6s
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Đại Việt 1257, the gate of the Trần army camp at Bình Lệ Nguyên at golden dawn on the morning of the battle, red-dirt ground, golden hazy sunlight, dust everywhere.
+
+0-3s: Low and close beside the big wooden gate: shirtless Trần drummers pound huge war drums on wooden stands, red dust jumping off the drum skins with every beat, sweat flying from their arms and backs.
+3-7s: The gate bursts open and huge grey war elephants with long white tusks surge out shouldering past the camera, two shirtless mahouts bareback on each elephant's neck and back shouting and gripping ropes, Trần infantry with spears and round rattan shields running out beside them, dust rising from hundreds of bare feet, motion blur on the charging legs.
+7-10s: The camera rises over the gate and pulls back: the whole army pours out of the camp onto the golden red-dust plain, the elephant line taking the front; the enemy is only a dark band far away in the haze.
+
+Audio: Vietnamese voice-over only, the same calm deep Northern Vietnamese male narrator, off-screen, from 0.8s to 9.2s, exactly: "Rạng sáng, cổng trại mở toang, trống trận dội khắp đồng. Voi chiến nhà Trần xông lên hàng đầu." Under it: thundering war drums, the gate creaking open, elephants trumpeting, hundreds of bare feet, an epic orchestral score rising, always under the voice.
+
+Style: photorealistic historical epic film, warm golden dust light, real sweat and dirt on skin, motion blur on charging legs, no howdah, no armor on the elephants. Trần soldiers: topknots, bare feet, brown and indigo cotton jackets, rattan shields, spears, no metal helmets. No flags or banners, no text, no blood, no children, no modern objects, no watermark.
+```
+
+## Clip 3 · Anh Tư sau hàng voi
+
+File Muse: `mc1258-c4-binh-le-nguyen-3.mp4` · **Đính kèm:** `anh_tu_ref.png`
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Đại Việt 1257, the Trần battle line on the red-dust plain of Bình Lệ Nguyên, golden morning haze, dust drifting.
+
+Anh Tư (same man as the attached reference photo): a lean Vietnamese man around 30, deeply tanned, small topknot above a faded brown cloth headband, thin mustache, black-lacquered teeth, thin scar near his eyebrow, coarse dark-brown long-sleeved cotton tunic with a brown sash, loose black trousers, barefoot; a big bronze rice pot tied on his back with rope.
+
+0-3s: Low angle, close: Anh Tư stands behind the huge grey legs of the war elephants, tugs the rope of the pot on his back twice and presses the lid down with one hand, then speaks to the camera in a low voice like sharing a secret.
+3-7s: The elephants start forward; their huge legs and swinging tails pass right beside him in slow motion, red dust rolling over his bare feet; he keeps the lid pressed down.
+7-10s: The camera rises behind him and reveals the whole line of elephants moving off into the golden dust ahead of thousands of soldiers with spears and round shields; Anh Tư small at the bottom of the frame.
+
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Hàng voi như núi di động. Em đứng sau voi, nồi cơm buộc chặt sau lưng. Cấm có tiếng choang nào." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, relaxed, gentle dry humor, never shouting. Everyone else keeps their mouth closed. Under it: elephants' heavy footfalls, war drums, wind.
+
+Style: photorealistic historical epic film, warm golden dust light, real sweat and dirt on skin, natural small reactions (a glance, a sigh, a faint smile), no grinning, no winking. No flags or banners, no text, no blood, no children, no modern objects, no watermark.
+```
+
+## Clip 4 · Vua Trần Thái Tông thân chinh
+
+File Muse: `mc1258-c4-binh-le-nguyen-4.mp4` · **Chữ hậu kỳ:** ô chàm "Vua Trần thân chinh" 2–5.6s
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Đại Việt 1257, the battle of Bình Lệ Nguyên, golden backlight through thick dust, the king leading his army in person.
+
+0-3s: Telephoto, 135mm, compressed depth: the camera looks through a dense forest of spear shafts and round rattan shields in soft focus, golden light flaring through the dust.
+3-7s: A slow push-in and rack focus finds, far in the middle of the ranks, the king on a tall war elephant under a plain parasol, small and blurred, always seen from behind; high above, thin dark streaks of arrows arc far overhead and vanish into the dust; nobody is hit.
+7-10s: The camera pulls back and rises to reveal the king's elephant at the heart of a vast army, the battle dust rolling across the whole plain beyond.
+
+Audio: Vietnamese voice-over only, the same calm deep Northern Vietnamese male narrator, off-screen, from 0.8s to 9.2s, exactly: "Vua Trần Thái Tông đích thân ra trận, đứng giữa hàng quân đốc chiến, tên bay sát người vẫn không lùi." Under it: war drums, a far hiss of arrows, wind, an epic orchestral score, always under the voice.
+
+Style: photorealistic historical epic film, warm golden dust light. The king is never seen from the front, never in focus, never speaks. No flags or banners, no text, no blood, no children, no modern objects, no watermark.
+```
+
+## Clip 5 · Cung thủ Mông Cổ nhắm vào voi
+
+File Muse: `mc1258-c4-binh-le-nguyen-5.mp4` · **Chữ hậu kỳ:** "Theo Nguyên sử" 0.6–3.6s; ô đỏ "Cung thủ Mông Cổ" 2–5.6s
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the Mongol army at Bình Lệ Nguyên in 1257, horse archers on a dusty red-dirt plain, golden hazy sunlight, dust clouds everywhere.
+
+0-3s: Side tracking shot at full gallop alongside a line of Mongol horse archers: long fur-trimmed deel robes in brown, grey and dark blue flapping, fur hats, small sturdy horses with thick manes, motion blur on the galloping legs, dust exploding from the hooves.
+3-7s: All together they rise in their stirrups and draw their composite bows, dark silhouettes against the low golden sun; their commander, far behind and seen only from behind, lifts one arm.
+7-10s: The camera rises and pulls back: hundreds of riders sweep across the plain in a great arc, and a cloud of arrows rises into the golden sky with one long hiss, never seen landing.
+
+Audio: Vietnamese voice-over only, the same calm deep Northern Vietnamese male narrator, off-screen, from 0.8s to 9.2s, exactly: "Tướng Mông Cổ ra lệnh cho cung thủ: dồn hết tên vào chân những con voi đi đầu." Under it: thundering hooves, bowstrings creaking, one long hiss of arrows, an epic orchestral score, always under the voice.
+
+Style: photorealistic historical epic film, warm golden dust light, real sweat and dirt on faces, the riders shown as tired, serious human beings far from home, never as a joke. No plate armor, no flags or banners, no text, no blood, no children, no modern objects, no watermark.
+```
+
+## Clip 6 · Voi quay đầu
+
+File Muse: `mc1258-c4-binh-le-nguyen-6.mp4` · **Chữ hậu kỳ:** ô chàm "Voi chiến quân Trần" 2–5.6s
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Đại Việt 1257, the war elephants of the Trần army charging at Bình Lệ Nguyên, dusty red-dirt battlefield, golden hazy sunlight, dust clouds everywhere.
+
+0-3s: Side tracking shot, low and close at the elephant's pace: a huge grey war elephant with long white tusks charges across the dusty field, two shirtless mahouts bareback on its neck and back gripping ropes, one raising a hooked goad overhead; more elephants charge in a line behind it, and behind them Trần infantry with spears and round rattan shields run through the dust.
+3-7s: Far ahead, soft in the haze, thin dark streaks arc up from the distant Mongol line and fall into the dust; the lead elephant brakes hard, throws up its head and trunk, trumpets and swings round, red dust exploding around its feet; the riders lean forward, shouting, clinging to the ropes; nothing is seen hitting any animal or person.
+7-10s: The camera pulls back and rises: the whole line of elephants turns back toward its own ranks, the infantry part to both sides like water around rocks, open lanes in the dust, nobody falls, round shields and spear tips filling the background, epic ancient battle scale; the Mongol line stays far away.
+
+Audio: Vietnamese voice-over only, the same calm deep Northern Vietnamese male narrator, off-screen, from 0.8s to 9.2s, exactly: "Voi trúng tên hoảng loạn quay đầu, lao ngược vào hàng quân phía sau. Trận tuyến vỡ ra từng mảng." Under it: elephants trumpeting, thundering feet, shouting, a far hiss of arrows, war drums faltering, always under the voice.
+
+Style: photorealistic historical epic film, warm golden dust light, real sweat and dirt on skin, motion blur on charging legs, no howdah, no armor on the elephants. The two armies never touch. No flags or banners, no text, no blood, no wounds, no children, no modern objects, no watermark.
+```
+
+## Clip 7 · Anh Tư ôm nồi chạy
+
+File Muse: `mc1258-c4-binh-le-nguyen-7.mp4` · **Đính kèm:** `anh_tu_ref.png`
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Đại Việt 1257, the Trần line breaking at Bình Lệ Nguyên, mud, smoke and thick red-gold dust, golden hazy light.
+
+Anh Tư (same man as the attached reference photo, same description as before), hugging a big bronze rice pot in both arms, the rope trailing.
+
+0-3s: Chaotic handheld energy, low and close, the camera tracks backward in front of Anh Tư as he sprints toward it through mud and drifting smoke, dirt and sweat on his face, mud splashing from his bare feet.
+3-7s: Behind him, far and huge in the smoke and dust, the turned elephants thunder past from left to right and the ranks part around them like water around rocks; no one is near him, nobody falls, no fighting is shown.
+7-10s: He slows, glances back at the elephants, then down at the pot, and speaks to the camera out of breath, as the camera rises over him to reveal the whole plain churning with dust and smoke, elephants and soldiers scattering far away.
+
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Voi quay đầu, cả hàng dạt ra. Em ôm nồi chạy, nhanh nhất đời em. Hóa ra không phải tại cái nồi." The same warm, slightly husky Northern (Hà Nội) voice, out of breath but dry and funny, never shouting. Under it: running feet in mud, elephants trumpeting far away, wind, drums.
+
+Style: photorealistic historical epic film, gritty handheld energy, warm golden dust light, real sweat and dirt on skin, no gore. No flags or banners, no text, no blood, no children, no modern objects, no watermark.
+```
+
+## Clip 8 · Trại bỏ lại, quân Trần lui (kết)
+
+File Muse: `mc1258-c4-binh-le-nguyen-8.mp4` · **Đính kèm:** `anh_tu_ref.png` · **Chữ hậu kỳ:** "Quân Trần lui" 0.6–3.6s; ô chàm "Quân Trần lui về sông" 2.6–6.2s; cuối: "Follow để xem / Lê Phụ Trần cứu vua →"
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Đại Việt 1257, the evening after the battle of Bình Lệ Nguyên, warm golden light turning to a blood-red sunset, somber and epic.
+
+0-3s: A slow low push-in over the ash of the abandoned Trần camp toward a broken round rattan shield and a single spear planted upright in the ash in the foreground; scorched palisade stakes, collapsed thatched roofs, embers and ash drifting, thin smoke; no people.
+3-7s: The camera rises slowly past the spear and over the broken palisade.
+7-10s: Still rising, it reveals beyond the palisade the long orderly Trần column and the war elephants withdrawing along an earthen dike as dark silhouettes against a huge blood-red sun, toward a shining river; at the very end of the column one small figure hugging a pot: Anh Tư, tiny.
+
+Audio: only Anh Tư speaks, as an off-screen voice-over (his lips are not seen), in Vietnamese, from 0.4s to 9.2s, exactly: "Chiều ấy, cả đạo quân lui về. Cai đội bảo: thua một trận chưa phải thua cả nước. Em vẫn còn nồi." The same warm, slightly husky Northern (Hà Nội) voice, tired but brave. Under it: wind, crackling embers, a far elephant, a low lonely bamboo flute.
+
+Style: photorealistic historical epic film, blood-red sunset sky, ash and embers, thin drifting smoke. No flags or banners, no blood, no bodies, no text, no children, no modern objects, no watermark.
+```
+
+## Bản 30 giây (3 clip × 10 giây, theo dạng mẫu Bang Rachan)
+
+Dùng để đăng riêng hoặc làm video giới thiệu tập 4. Dùng lại 3 câu dẫn chuyện của bản dài.
+
+Clip 2 và 3 lấy **khung cuối clip trước** làm ảnh khung đầu.
+- File Muse: `mc1258-c4-30s-1..3.mp4`.
+- **Chữ hậu kỳ:** "1257 · Bình Lệ Nguyên" 0.6–3.6s ở clip 1.
+
+**30s · Clip 1 (0–10s): trại và cánh đồng**
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film about the battle of Bình Lệ Nguyên in Đại Việt, 1257, warm golden dawn light, red-dirt midland plain, dust in the air. 0-10s: aerial establishing shot descending over the great Trần army camp inside a rough bamboo and wooden palisade, thatched huts and stilt sheds, bamboo watchtowers, soldiers moving between huts, cooking smoke, war elephants in their lines, harvested rice fields and palm clumps outside; the camera glides over the gate to reveal the vast plain and, far away in the golden haze, the dark line of Mongol cavalry. Audio: calm deep Northern Vietnamese male narrator, off-screen, 0.8s to 9.2s, exactly: "Tháng Chạp năm một nghìn hai trăm năm mươi bảy, hai đạo quân dàn trận đối mặt trên cánh đồng rộng Bình Lệ Nguyên." Style: photorealistic historical epic, no flags or banners, no text, no blood, no children, no modern objects, no watermark.
+```
+
+**30s · Clip 2 (10–20s): voi xung trận rồi quay đầu**
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Bình Lệ Nguyên 1257, dusty red-dirt battlefield, golden hazy sunlight, dust clouds everywhere. 0-4s: the camp gate bursts open and huge grey war elephants with long white tusks charge out, shirtless mahouts bareback on their necks shouting, Trần infantry with spears and round rattan shields running beside them, dust rising from bare feet, side tracking shot with motion blur on the charging legs. 4-10s: far ahead thin streaks of arrows fall into the dust from the distant Mongol line; the lead elephant brakes, trumpets and swings round, red dust exploding around its feet, the whole line turns back and the infantry part around them like water around rocks; nobody falls, nothing is seen hitting anyone, the two armies never touch. Audio: the same narrator, 0.8s to 9.2s, exactly: "Voi trúng tên hoảng loạn quay đầu, lao ngược vào hàng quân phía sau. Trận tuyến vỡ ra từng mảng." Style: photorealistic historical epic, real sweat and dirt on skin, no howdah, no flags or banners, no text, no blood, no children, no modern objects, no watermark.
+```
+
+**30s · Clip 3 (20–30s): trại tan, mặt trời đỏ**
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the evening after the battle of Bình Lệ Nguyên, 1257, blood-red sunset sky, somber and epic. 0-10s: slow push-in over the abandoned Trần camp, scorched palisade stakes, collapsed thatched roofs, ash and embers, thin smoke drifting, a broken round rattan shield and a single spear planted upright in the ash in the foreground, no people; the camera rises past the spear to reveal the Trần column and war elephants withdrawing along a dike as dark silhouettes against the huge red sun. Audio: the same narrator, 0.8s to 9.2s, exactly: "Chiều ấy, cả đạo quân lui về sông. Thua một trận, nhưng chưa phải thua cả nước." Style: photorealistic historical epic, no flags or banners, no text, no blood, no bodies, no children, no modern objects, no watermark.
+```
+
+Câu clip 3 của bản 30 giây là câu dẫn chuyện mới (16 chữ). Phụ đề: "Chiều ấy, / cả đạo quân lui về sông. / Thua một trận, / nhưng chưa phải / thua cả nước."
+
+## Lịch sử
+
 - **Sử chép (A):** ngày 12 tháng Chạp năm Đinh Tỵ (1257), vua Trần Thái Tông thân chinh đốc chiến ở Bình Lệ Nguyên, xông pha tên đạn; quân Trần lui (*Toàn thư*).
-- **Sử chép (B):** chuyện quân Mông Cổ bắn voi, voi quay đầu giẫm vào hàng quân Trần là theo *Nguyên sử* (sử phía Mông Nguyên chép); video gắn nhãn "Theo Nguyên sử".
-- **Không nêu:** số quân, thương vong. Vị trí Bình Lệ Nguyên còn bàn (thường xác định ở vùng Vĩnh Phúc).
-- **Dựng hình:** đại trại quân Trần và cảnh trại bỏ lại lúc hoàng hôn (không có ghi chép cụ thể), Anh Tư và cái nồi.
-
-## Xem nhanh: toàn bộ hội thoại
-
-| Clip | Cảnh | Người nói (duy nhất) | Câu |
-|---|---|---|---|
-| 1 | TRAI · Đại trại quân Trần ở Bình Lệ Nguyên | Dẫn chuyện | Tháng Chạp năm 1257, hai đạo quân dàn trận đối mặt trên cánh đồng rộng Bình Lệ Nguyên. |
-| 2 | TRAI · Đại trại quân Trần ở Bình Lệ Nguyên | Dẫn chuyện | Rạng sáng, cổng trại mở toang, trống trận dội khắp đồng. Voi chiến nhà Trần xông lên hàng đầu. |
-| 3 | BLN · Cánh đồng Bình Lệ Nguyên buổi sáng ra trận | Anh Tư | Hàng voi như núi di động. Em đứng sau voi, nồi cơm buộc chặt sau lưng. Cấm có tiếng choang nào. |
-| 4 | XA · Vua thân chinh giữa hàng quân | Dẫn chuyện | Vua Trần Thái Tông đích thân ra trận, đứng giữa hàng quân đốc chiến, tên bay sát người vẫn không lùi. |
-| 5 | CU · Cung thủ Mông Cổ trên gò thấp | Dẫn chuyện | Tướng Mông Cổ ra lệnh cho cung thủ: dồn hết tên vào chân những con voi đi đầu. |
-| 6 | XV · Voi chiến xung trận trên đồng bụi đỏ | Dẫn chuyện | Voi trúng tên hoảng loạn quay đầu, lao ngược vào hàng quân phía sau. Trận tuyến vỡ ra từng mảng. |
-| 7 | BLN · Cánh đồng Bình Lệ Nguyên buổi sáng ra trận | Anh Tư | Voi quay đầu, cả hàng dạt ra. Em ôm nồi chạy, nhanh nhất đời em. Hóa ra không phải tại cái nồi. |
-| 8 | TRT · Đại trại bỏ lại lúc hoàng hôn đỏ | Anh Tư | Chiều ấy, cả đạo quân lui về. Cai đội bảo: thua một trận chưa phải thua cả nước. Em vẫn còn nồi. |
-
-## Ảnh khung đầu từng cảnh (tạo một lần, dùng chung cho các clip cùng cảnh, kèm `anh_tu_ref.png`)
-
-**Cảnh TRAI · Đại trại quân Trần ở Bình Lệ Nguyên** (clip 1, 2): lưu thành `mc1258-c4-binh-le-nguyen-canh-TRAI.png`
-```
-Epic golden-dawn aerial view of a great army camp inside a rough palisade of sharpened bamboo and wooden stakes, rows of thatched huts and stilt sheds, tall bamboo watchtowers, cooking smoke rising, soldiers moving between huts, war elephants in lines, a big wooden gate facing a red-dirt plain with palm and bamboo clumps, a dark band of riders far away in the haze, Period costume, the same in every image of this series (1257-1258): Trần soldiers wear short brown or indigo cotton jackets, loose dark trousers, bare feet, topknots or cloth headbands, round rattan shields, spears, crossbows, NO metal helmets; Mongol riders wear long fur-trimmed deel robes in brown, grey or dark blue, fur hats or leather helmets, composite bows, small horses with thick manes; no flags or banners, no readable writing, realistic, vertical 9:16.
-```
-
-**Cảnh BLN · Cánh đồng Bình Lệ Nguyên buổi sáng ra trận** (clip 3, 7): lưu thành `mc1258-c4-binh-le-nguyen-canh-BLN.png`
-```
-Epic golden-morning shot of a wide flat plain of dry rice fields and low dikes, golden dust in the low sun, in the foreground a row of huge grey war elephants with mahouts and soldiers with spears and round rattan shields behind them, far across the plain a long soft line of riders on small horses in the dust, Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces, standing behind the elephants with a big bronze rice pot tied on his back, Period costume, the same in every image of this series (1257-1258): Trần soldiers wear short brown or indigo cotton jackets, loose dark trousers, bare feet, topknots or cloth headbands, round rattan shields, spears, crossbows, NO metal helmets; Mongol riders wear long fur-trimmed deel robes in brown, grey or dark blue, fur hats or leather helmets, composite bows, small horses with thick manes; no flags or banners, no readable writing, realistic, vertical 9:16. Reference photo rule: use the attached photo of Anh Tư ONLY for his face, hair, headband and clothes. Do NOT copy its background (no riverbank, no reeds, no grey sky), do NOT copy its pose (he is not standing still holding a spear), do NOT copy its framing or light: place him inside THIS scene, doing what this prompt describes.
-```
-
-**Cảnh XA · Vua thân chinh giữa hàng quân** (clip 4): lưu thành `mc1258-c4-binh-le-nguyen-canh-XA.png`
-```
-Epic golden telephoto shot from behind rows of soldiers with spears and round rattan shields on a dusty plain, far in the middle of the ranks a small blurred figure on a tall war elephant under a plain parasol, seen from behind, golden dust and low sun, Period costume, the same in every image of this series (1257-1258): Trần soldiers wear short brown or indigo cotton jackets, loose dark trousers, bare feet, topknots or cloth headbands, round rattan shields, spears, crossbows, NO metal helmets; Mongol riders wear long fur-trimmed deel robes in brown, grey or dark blue, fur hats or leather helmets, composite bows, small horses with thick manes; no flags or banners, no readable writing, realistic, vertical 9:16.
-```
-
-**Cảnh CU · Cung thủ Mông Cổ trên gò thấp** (clip 5): lưu thành `mc1258-c4-binh-le-nguyen-canh-CU.png`
-```
-Epic low-angle golden shot from behind and below of a long line of mounted archers in fur-trimmed robes on small horses along a grassy crest, dark silhouettes against bright golden dust, a commander far at the end of the line seen from behind, realistic, vertical 9:16.
-```
-
-**Cảnh XV · Voi chiến xung trận trên đồng bụi đỏ** (clip 6): lưu thành `mc1258-c4-binh-le-nguyen-canh-XV.png`
-```
-Epic golden side view of a huge grey war elephant with long white tusks charging across a dusty red-dirt field, two shirtless mahouts bareback on its neck and back gripping ropes, no howdah, more elephants and soldiers with spears and round rattan shields behind in thick golden dust, a soft dark band of riders far away in the haze, Period costume, the same in every image of this series (1257-1258): Trần soldiers wear short brown or indigo cotton jackets, loose dark trousers, bare feet, topknots or cloth headbands, round rattan shields, spears, crossbows, NO metal helmets; Mongol riders wear long fur-trimmed deel robes in brown, grey or dark blue, fur hats or leather helmets, composite bows, small horses with thick manes; no flags or banners, no readable writing, realistic, vertical 9:16.
-```
-
-**Cảnh TRT · Đại trại bỏ lại lúc hoàng hôn đỏ** (clip 8): lưu thành `mc1258-c4-binh-le-nguyen-canh-TRT.png`
-```
-Epic blood-red sunset shot of an abandoned army camp, a rough palisade with broken scorched stakes, collapsed thatched roofs, smouldering fires, ash and embers drifting, thin smoke, a broken round rattan shield and a single spear planted upright in the ash in the foreground, beyond it a column with war elephants in silhouette on a dike against a huge red sun, Period costume, the same in every image of this series (1257-1258): Trần soldiers wear short brown or indigo cotton jackets, loose dark trousers, bare feet, topknots or cloth headbands, round rattan shields, spears, crossbows, NO metal helmets; Mongol riders wear long fur-trimmed deel robes in brown, grey or dark blue, fur hats or leather helmets, composite bows, small horses with thick manes; no flags or banners, no readable writing, realistic, vertical 9:16.
-```
-
-## Clip 1 · cảnh TRAI · Đại trại quân Trần ở Bình Lệ Nguyên
-File Muse đặt tên: `mc1258-c4-binh-le-nguyen-1.mp4` · Ảnh khung đầu: `mc1258-c4-binh-le-nguyen-canh-TRAI.png`
-
-**Chỉ Dẫn chuyện nói (0.8–9.2s):** "Tháng Chạp năm 1257, hai đạo quân dàn trận đối mặt trên cánh đồng rộng Bình Lệ Nguyên." · *Muse đọc:* "Tháng Chạp năm một nghìn hai trăm năm mươi bảy, hai đạo quân dàn trận đối mặt trên cánh đồng rộng Bình Lệ Nguyên."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Tháng Chạp năm một nghìn hai trăm năm mươi bảy, hai đạo quân dàn trận đối mặt trên cánh đồng rộng Bình Lệ Nguyên." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: Battle-safe staging, strictly: no cuts; the two armies never touch or clash, the enemy stays far away, small and soft in the dust; no arrow ever hits a person or an animal on screen; nobody falls; at most 3 people clearly visible, the rest far, soft, in dust; nothing morphs; no flags or banners. Style: photorealistic historical epic, warm golden dust light, real sweat and dirt on skin, motion blur on charging legs, no howdah, no armor on the elephants, no modern objects. One continuous 10-second shot in three beats. 0-3s: aerial establishing shot high above the great Trần camp at golden dawn: the rough palisade, rows of thatched huts and stilt sheds, bamboo watchtowers, cooking smoke rising straight up, soldiers moving between the huts, red-dirt fields and palm clumps outside. 3-7s: the camera descends slowly over the watchtowers and the elephant lines toward the big gate facing the plain. 7-10s: still descending and gliding forward over the gate: the vast red-dust plain opens out, and far across it the long dark line of Mongol cavalry waits in the golden haze; the two armies never move toward each other, epic scale. Aerial, done right: the camera stays high and flies slowly and level, horizon stable, the land reads like a map, people are only small specks, scale first; no snap zoom, never dive down into the scene. This overrides any handheld note. Establishing wide, done right: place, time of day and who is where read in one frame; only a small living motion (smoke, water, wind); no touring, not a postcard. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. Smoke only from a visible source (fire, torch, kitchen, burning store), lit from the side or behind so the volume shows; faces stay clean; far crowds appear late and soft through it. SCENE TRAI (keep IDENTICAL in every clip of this scene): the great camp of the Trần army at the edge of the plain of Bình Lệ Nguyên in the last lunar month of 1257, golden dawn: a rough palisade of sharpened bamboo and wooden stakes around rows of thatched huts and long stilt sheds, tall bamboo watchtowers, cooking smoke rising, soldiers moving between the huts, war elephants in their lines, a big wooden gate facing the plain; outside, dry red-dirt rice fields, palm and bamboo clumps, and far across the plain a dark band of Mongol riders in the haze. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, the last lunar month of 1257, the battle of Bình Lệ Nguyên. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: camp noise, elephants rumbling, roosters, far drums, an original epic orchestral score with thundering war drums, low male choir, low strings, horns and a bamboo flute motif; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: the camp gate and the vast plain with the far line of riders in the golden haze, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-**Chữ chú thích phe (hậu kỳ chèn, Muse không tạo chữ):** "Quân Trần" (ô chàm, Trần) 2–5.6s · "Quân Mông Cổ" (ô đỏ, Mông Cổ) 6–9.4s
-
-
-## Clip 2 · cảnh TRAI · Đại trại quân Trần ở Bình Lệ Nguyên
-File Muse đặt tên: `mc1258-c4-binh-le-nguyen-2.mp4` · Ảnh khung đầu: `mc1258-c4-binh-le-nguyen-canh-TRAI.png`
-
-**Chỉ Dẫn chuyện nói (0.8–9.2s):** "Rạng sáng, cổng trại mở toang, trống trận dội khắp đồng. Voi chiến nhà Trần xông lên hàng đầu."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Rạng sáng, cổng trại mở toang, trống trận dội khắp đồng. Voi chiến nhà Trần xông lên hàng đầu." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: Battle-safe staging, strictly: no cuts; the two armies never touch or clash, the enemy stays far away, small and soft in the dust; no arrow ever hits a person or an animal on screen; nobody falls; at most 3 people clearly visible, the rest far, soft, in dust; nothing morphs; no flags or banners. Style: photorealistic historical epic, warm golden dust light, real sweat and dirt on skin, motion blur on charging legs, no howdah, no armor on the elephants, no modern objects. One continuous 10-second shot in three beats. 0-3s: low and close behind the big wooden gate of the camp: shirtless drummers pound huge war drums beside it, red dust jumping off the drum skins, sweat flying. 3-7s: the gate bursts open and the war elephants with long white tusks surge out shouldering past the camera, shirtless mahouts shouting on their necks, Trần infantry with spears and round rattan shields running out beside them, dust rising from hundreds of bare feet, motion blur on the legs. 7-10s: the camera rises over the gate and pulls back: the whole army pours out of the camp onto the golden red-dust plain, the elephant line taking the front; the enemy far away in the haze. Crane move, done right: a real physical rise with a slight backward boom, one continuous slow ascent of about 6 seconds; keep one foreground anchor in frame at the start (a bamboo stake, the rampart edge, a shoulder) so the parallax proves the height; the main figure stays the same person and simply grows smaller; never fake it with a tilt-up, a zoom-out or a cut to a wide shot. This overrides any handheld note. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. SCENE TRAI (keep IDENTICAL in every clip of this scene): the great camp of the Trần army at the edge of the plain of Bình Lệ Nguyên in the last lunar month of 1257, golden dawn: a rough palisade of sharpened bamboo and wooden stakes around rows of thatched huts and long stilt sheds, tall bamboo watchtowers, cooking smoke rising, soldiers moving between the huts, war elephants in their lines, a big wooden gate facing the plain; outside, dry red-dirt rice fields, palm and bamboo clumps, and far across the plain a dark band of Mongol riders in the haze. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, the last lunar month of 1257, the battle of Bình Lệ Nguyên. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: camp noise, elephants rumbling, roosters, far drums, an original epic orchestral score with thundering war drums, low male choir, low strings, horns and a bamboo flute motif; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: the army pouring out of the gate onto the plain, elephants in front, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-**Chữ chú thích phe (hậu kỳ chèn, Muse không tạo chữ):** "Voi chiến quân Trần" (ô chàm, Trần) 4–7.6s
-
-
-## Clip 3 · cảnh BLN · Cánh đồng Bình Lệ Nguyên buổi sáng ra trận
-File Muse đặt tên: `mc1258-c4-binh-le-nguyen-3.mp4` · Ảnh khung đầu: `mc1258-c4-binh-le-nguyen-canh-BLN.png` (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
-
-**Chỉ Anh Tư nói (0.4–9.2s):** "Hàng voi như núi di động. Em đứng sau voi, nồi cơm buộc chặt sau lưng. Cấm có tiếng choang nào."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- Never show Anh Tư standing still full-body facing the camera holding a spear; never show a riverbank with reeds and a grey sky unless this scene is one.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Hàng voi như núi di động. Em đứng sau voi, nồi cơm buộc chặt sau lưng. Cấm có tiếng choang nào." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: Battle-safe staging, strictly: no cuts; the two armies never touch or clash, the enemy stays far away, small and soft in the dust; no arrow ever hits a person or an animal on screen; nobody falls; at most 3 people clearly visible, the rest far, soft, in dust; nothing morphs; no flags or banners. Style: photorealistic historical epic, warm golden dust light, real sweat and dirt on skin, motion blur on charging legs, no howdah, no armor on the elephants, no modern objects. One continuous 10-second shot in three beats. 0-3s: low angle, close: Anh Tư behind the huge grey legs of the elephants tugs the rope of the bronze pot on his back twice and presses the lid down, whispering to the camera. 3-7s: the elephants start forward, huge legs and swinging tails passing right past him in slow motion, red dust rolling over his bare feet; he holds the lid tight. 7-10s: the camera rises behind him and reveals the whole line of elephants moving off into the golden dust ahead of thousands of soldiers, Anh Tư small at the bottom of the frame; only Anh Tư speaks. Crane move, done right: a real physical rise with a slight backward boom, one continuous slow ascent of about 6 seconds; keep one foreground anchor in frame at the start (a bamboo stake, the rampart edge, a shoulder) so the parallax proves the height; the main figure stays the same person and simply grows smaller; never fake it with a tilt-up, a zoom-out or a cut to a wide shot. This overrides any handheld note. Low angle, done right: camera only slightly below eye height, tilted up, sky in frame, the figure monumental; never a worm's-eye view of boots or nostrils. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. SCENE BLN (keep IDENTICAL in every clip of this scene): the wide flat plain of Bình Lệ Nguyên on a golden winter morning in the last lunar month of 1257, dry harvested rice fields and low earthen dikes, golden dust hanging in the low sun: in the foreground the Trần battle line, a row of huge grey war elephants with mahouts and soldiers with spears and round rattan shields behind them; far across the plain, small and soft in the dust, the long line of Mongol riders on small horses; Anh Tư stands behind the elephants with a big bronze rice pot tied on his back. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, the last lunar month of 1257, the battle of Bình Lệ Nguyên. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: wind, elephants rumbling, horses far away, war drums, an original epic orchestral score with thundering war drums, low male choir, low strings, horns and a bamboo flute motif; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: Anh Tư small below the elephant line moving off into the golden dust, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-
-## Clip 4 · cảnh XA · Vua thân chinh giữa hàng quân
-File Muse đặt tên: `mc1258-c4-binh-le-nguyen-4.mp4` · Ảnh khung đầu: `mc1258-c4-binh-le-nguyen-canh-XA.png`
-
-**Chỉ Dẫn chuyện nói (0.8–9.2s):** "Vua Trần Thái Tông đích thân ra trận, đứng giữa hàng quân đốc chiến, tên bay sát người vẫn không lùi."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Vua Trần Thái Tông đích thân ra trận, đứng giữa hàng quân đốc chiến, tên bay sát người vẫn không lùi." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: Battle-safe staging, strictly: no cuts; the two armies never touch or clash, the enemy stays far away, small and soft in the dust; no arrow ever hits a person or an animal on screen; nobody falls; at most 3 people clearly visible, the rest far, soft, in dust; nothing morphs; no flags or banners. Style: photorealistic historical epic, warm golden dust light, real sweat and dirt on skin, motion blur on charging legs, no howdah, no armor on the elephants, no modern objects. One continuous 10-second shot in three beats. 0-3s: telephoto, 135mm, through a forest of spear shafts in soft focus, golden backlight in the dust. 3-7s: a slow push-in and rack focus finds, far in the middle of the ranks, the king on a tall elephant under a plain parasol, small and blurred, seen from behind; high above, thin dark streaks of arrows arc far overhead and vanish; nobody is hit. 7-10s: the camera pulls back and rises to reveal the king's elephant at the heart of the vast army, the battle dust rolling across the whole plain beyond. Crane move, done right: a real physical rise with a slight backward boom, one continuous slow ascent of about 6 seconds; keep one foreground anchor in frame at the start (a bamboo stake, the rampart edge, a shoulder) so the parallax proves the height; the main figure stays the same person and simply grows smaller; never fake it with a tilt-up, a zoom-out or a cut to a wide shot. This overrides any handheld note. Push-in, done right: the camera physically moves closer, slow and steady over about 6 seconds, true parallax; not a zoom, no cut. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. SCENE XA: behind the Trần ranks on the plain of Bình Lệ Nguyên in the golden dust of the battle morning: rows of soldiers with spears and rattan shields seen from behind; in the middle of the ranks, far away, the king on a tall war elephant under a plain parasol, small and blurred, never facing the camera. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, the last lunar month of 1257, the battle of Bình Lệ Nguyên. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: war drums, wind, far shouts, an original epic orchestral score with thundering war drums, low male choir, low strings, horns and a bamboo flute motif; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: the far small parasol at the heart of the vast army in golden dust, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-**Chữ chú thích phe (hậu kỳ chèn, Muse không tạo chữ):** "Vua Trần thân chinh" (ô chàm, Trần) 2–5.6s
-
-
-## Clip 5 · cảnh CU · Cung thủ Mông Cổ trên gò thấp
-File Muse đặt tên: `mc1258-c4-binh-le-nguyen-5.mp4` · Ảnh khung đầu: `mc1258-c4-binh-le-nguyen-canh-CU.png`
-
-**Chỉ Dẫn chuyện nói (0.8–9.2s):** "Tướng Mông Cổ ra lệnh cho cung thủ: dồn hết tên vào chân những con voi đi đầu."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Tướng Mông Cổ ra lệnh cho cung thủ: dồn hết tên vào chân những con voi đi đầu." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: Battle-safe staging, strictly: no cuts; the two armies never touch or clash, the enemy stays far away, small and soft in the dust; no arrow ever hits a person or an animal on screen; nobody falls; at most 3 people clearly visible, the rest far, soft, in dust; nothing morphs; no flags or banners. Style: photorealistic historical epic, warm golden dust light, real sweat and dirt on skin, motion blur on charging legs, no howdah, no armor on the elephants, no modern objects. One continuous 10-second shot in three beats. 0-3s: side tracking shot at full gallop alongside a line of Mongol horse archers, fur-trimmed robes flapping, small horses with thick manes, motion blur on the galloping legs, dust everywhere. 3-7s: they rise in their stirrups and draw their bows all together, dark silhouettes against the low golden sun; the commander far behind, seen only from behind, lifts one arm. 7-10s: the camera rises and pulls back: hundreds of riders sweep across the plain in a great arc, and a cloud of arrows rises into the golden sky with one long hiss, never seen landing. Crane move, done right: a real physical rise with a slight backward boom, one continuous slow ascent of about 6 seconds; keep one foreground anchor in frame at the start (a bamboo stake, the rampart edge, a shoulder) so the parallax proves the height; the main figure stays the same person and simply grows smaller; never fake it with a tilt-up, a zoom-out or a cut to a wide shot. This overrides any handheld note. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. SCENE CU: a low grassy rise on the far side of the plain of Bình Lệ Nguyên, battle morning: a long line of Mongol horse archers in fur-trimmed robes on small horses stands along the crest, seen from behind and below as dark silhouettes against the bright golden dust; the Mongol commander far away at the end of the line, seen only from behind. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, the last lunar month of 1257, the battle of Bình Lệ Nguyên. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: wind, horses snorting, bowstrings creaking, an original epic orchestral score with thundering war drums, low male choir, low strings, horns and a bamboo flute motif; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: the great arc of riders and the cloud of arrows rising into the golden sky, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-**Chữ chú thích phe (hậu kỳ chèn, Muse không tạo chữ):** "Cung thủ Mông Cổ" (ô đỏ, Mông Cổ) 2–5.6s
-
-
-## Clip 6 · cảnh XV · Voi chiến xung trận trên đồng bụi đỏ
-File Muse đặt tên: `mc1258-c4-binh-le-nguyen-6.mp4` · Ảnh khung đầu: `mc1258-c4-binh-le-nguyen-canh-XV.png`
-
-**Chỉ Dẫn chuyện nói (0.8–9.2s):** "Voi trúng tên hoảng loạn quay đầu, lao ngược vào hàng quân phía sau. Trận tuyến vỡ ra từng mảng."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Voi trúng tên hoảng loạn quay đầu, lao ngược vào hàng quân phía sau. Trận tuyến vỡ ra từng mảng." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: Battle-safe staging, strictly: no cuts; the two armies never touch or clash, the enemy stays far away, small and soft in the dust; no arrow ever hits a person or an animal on screen; nobody falls; at most 3 people clearly visible, the rest far, soft, in dust; nothing morphs; no flags or banners. Style: photorealistic historical epic, warm golden dust light, real sweat and dirt on skin, motion blur on charging legs, no howdah, no armor on the elephants, no modern objects. One continuous 10-second shot in three beats. 0-3s: side tracking shot at the elephant's pace, low and close: a huge grey war elephant with long white tusks charges across the dusty red-dirt field, two shirtless mahouts bareback on its neck and back gripping ropes, one raising a hooked goad overhead; more elephants charge in a line behind it, and behind them Trần infantry with spears and round rattan shields run through the dust, motion blur on the charging legs. 3-7s: far ahead, soft in the haze, thin dark streaks arc up from the distant Mongol line and fall short into the dust; the lead elephant brakes hard, throws up its head and trunk, trumpets and swings round, red dust exploding around its feet; the riders lean forward and cling to the ropes, shouting; nothing is seen hitting any animal or person. 7-10s: the camera pulls back and rises: the whole line of elephants turns back toward its own ranks, the infantry part to both sides like water around rocks, open lanes in the dust, nobody falls, round shields and spear tips filling the background, epic scale; the Mongol line stays far away and never comes close. Crane move, done right: a real physical rise with a slight backward boom, one continuous slow ascent of about 6 seconds; keep one foreground anchor in frame at the start (a bamboo stake, the rampart edge, a shoulder) so the parallax proves the height; the main figure stays the same person and simply grows smaller; never fake it with a tilt-up, a zoom-out or a cut to a wide shot. This overrides any handheld note. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. SCENE XV: the plain of Bình Lệ Nguyên in the battle morning, a dusty red-dirt field of harvested rice and low dikes, golden hazy sunlight, dust clouds everywhere: a line of huge grey Trần war elephants with long white tusks, each with two shirtless mahouts bareback on its neck and back, no howdah; Trần infantry with spears and round rattan shields behind them; the Mongol line only a soft dark band far away in the haze. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, the last lunar month of 1257, the battle of Bình Lệ Nguyên. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: elephants trumpeting, thundering feet, war drums, a far hiss of arrows, an original epic orchestral score with thundering war drums, low male choir, low strings, horns and a bamboo flute motif; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: the turned elephants and the parted ranks in rising red-gold dust, seen from above, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-**Chữ chú thích phe (hậu kỳ chèn, Muse không tạo chữ):** "Voi chiến quân Trần" (ô chàm, Trần) 2–5.6s
-
-
-## Clip 7 · cảnh BLN · Cánh đồng Bình Lệ Nguyên buổi sáng ra trận
-File Muse đặt tên: `mc1258-c4-binh-le-nguyen-7.mp4` · Ảnh khung đầu: `mc1258-c4-binh-le-nguyen-canh-BLN.png` (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
-
-**Chỉ Anh Tư nói (0.4–9.2s):** "Voi quay đầu, cả hàng dạt ra. Em ôm nồi chạy, nhanh nhất đời em. Hóa ra không phải tại cái nồi."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- Never show Anh Tư standing still full-body facing the camera holding a spear; never show a riverbank with reeds and a grey sky unless this scene is one.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Voi quay đầu, cả hàng dạt ra. Em ôm nồi chạy, nhanh nhất đời em. Hóa ra không phải tại cái nồi." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: Battle-safe staging, strictly: no cuts; the two armies never touch or clash, the enemy stays far away, small and soft in the dust; no arrow ever hits a person or an animal on screen; nobody falls; at most 3 people clearly visible, the rest far, soft, in dust; nothing morphs; no flags or banners. Style: photorealistic historical epic, warm golden dust light, real sweat and dirt on skin, motion blur on charging legs, no howdah, no armor on the elephants, no modern objects. One continuous 10-second shot in three beats. 0-3s: chaotic handheld energy, low and close, tracking backward in front of Anh Tư as he sprints through mud and drifting smoke hugging the bronze pot, the rope trailing, dirt and sweat on his face, mud splashing from his bare feet. 3-7s: behind him, far and huge in the smoke and dust, the turned elephants thunder past and the ranks part around them like water around rocks; no one is near him, nobody falls, no fighting is shown. 7-10s: he slows, glances back, then at the pot, and speaks to the camera out of breath, as the camera rises over him to reveal the whole plain churning with dust and smoke, elephants and soldiers scattering far away; only Anh Tư speaks. Crane move, done right: a real physical rise with a slight backward boom, one continuous slow ascent of about 6 seconds; keep one foreground anchor in frame at the start (a bamboo stake, the rampart edge, a shoulder) so the parallax proves the height; the main figure stays the same person and simply grows smaller; never fake it with a tilt-up, a zoom-out or a cut to a wide shot. This overrides any handheld note. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. Smoke only from a visible source (fire, torch, kitchen, burning store), lit from the side or behind so the volume shows; faces stay clean; far crowds appear late and soft through it. SCENE BLN (keep IDENTICAL in every clip of this scene): the wide flat plain of Bình Lệ Nguyên on a golden winter morning in the last lunar month of 1257, dry harvested rice fields and low earthen dikes, golden dust hanging in the low sun: in the foreground the Trần battle line, a row of huge grey war elephants with mahouts and soldiers with spears and round rattan shields behind them; far across the plain, small and soft in the dust, the long line of Mongol riders on small horses; Anh Tư stands behind the elephants with a big bronze rice pot tied on his back. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, the last lunar month of 1257, the battle of Bình Lệ Nguyên. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: wind, elephants rumbling, horses far away, war drums, an original epic orchestral score with thundering war drums, low male choir, low strings, horns and a bamboo flute motif; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: Anh Tư small in the foreground, the whole smoky plain churning far behind him, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-
-## Clip 8 · cảnh TRT · Đại trại bỏ lại lúc hoàng hôn đỏ
-File Muse đặt tên: `mc1258-c4-binh-le-nguyen-8.mp4` · Ảnh khung đầu: `mc1258-c4-binh-le-nguyen-canh-TRT.png` (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
-
-**Chỉ Anh Tư nói (0.4–9.2s):** "Chiều ấy, cả đạo quân lui về. Cai đội bảo: thua một trận chưa phải thua cả nước. Em vẫn còn nồi."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- Never show Anh Tư standing still full-body facing the camera holding a spear; never show a riverbank with reeds and a grey sky unless this scene is one.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Chiều ấy, cả đạo quân lui về. Cai đội bảo: thua một trận chưa phải thua cả nước. Em vẫn còn nồi." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: Battle-safe staging, strictly: no cuts; the two armies never touch or clash, the enemy stays far away, small and soft in the dust; no arrow ever hits a person or an animal on screen; nobody falls; at most 3 people clearly visible, the rest far, soft, in dust; nothing morphs; no flags or banners. Style: photorealistic historical epic, warm golden dust light, real sweat and dirt on skin, motion blur on charging legs, no howdah, no armor on the elephants, no modern objects. One continuous 10-second shot in three beats. Somber and epic, golden light turned to a blood-red sunset. 0-3s: a slow low push-in over the ash of the abandoned camp toward the broken rattan shield and the single spear planted upright in the foreground, embers drifting, thin smoke, collapsed thatched roofs; no people. 3-7s: the camera rises slowly past the spear and over the scorched palisade stakes. 7-10s: still rising, it reveals beyond the palisade the long Trần column and the war elephants withdrawing along the dike as dark silhouettes against the huge blood-red sun, and at the very end of the column one small figure hugging a pot: Anh Tư, tiny. Anh Tư's voice is heard as an off-screen voice-over, tired but brave; only Anh Tư speaks. Crane move, done right: a real physical rise with a slight backward boom, one continuous slow ascent of about 6 seconds; keep one foreground anchor in frame at the start (a bamboo stake, the rampart edge, a shoulder) so the parallax proves the height; the main figure stays the same person and simply grows smaller; never fake it with a tilt-up, a zoom-out or a cut to a wide shot. This overrides any handheld note. Push-in, done right: the camera physically moves closer, slow and steady over about 6 seconds, true parallax; not a zoom, no cut. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. Smoke only from a visible source (fire, torch, kitchen, burning store), lit from the side or behind so the volume shows; faces stay clean; far crowds appear late and soft through it. SCENE TRT: the same Trần camp at Bình Lệ Nguyên abandoned at a blood-red sunset: the rough palisade with broken and scorched stakes, collapsed thatched roofs, smouldering cooking fires, ash and embers drifting, thin smoke; in the foreground a broken round rattan shield and a single spear planted upright in the ash; no people inside; beyond the palisade a long earthen dike where the Trần column with war elephants withdraws as silhouettes against the huge red sun. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, the last lunar month of 1257, the battle of Bình Lệ Nguyên. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: wind, crackling embers, a far elephant, a low lonely flute, an original epic orchestral score with thundering war drums, low male choir, low strings, horns and a bamboo flute motif low; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: the column and elephants in silhouette against the blood-red sun beyond the ruined camp, Anh Tư tiny at the end, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-**Chữ chú thích phe (hậu kỳ chèn, Muse không tạo chữ):** "Quân Trần lui về sông" (ô chàm, Trần) 2.6–6.2s
-
+- **Sử chép (B):** quân Mông Cổ bắn voi, voi quay đầu giẫm vào hàng quân Trần là chuyện theo *Nguyên sử* (sử phía Mông Nguyên chép). Video gắn nhãn "Theo Nguyên sử".
+- **Không nêu:** số quân, thương vong. Vị trí Bình Lệ Nguyên còn bàn, thường xác định ở vùng Vĩnh Phúc.
+- **Dựng hình:** đại trại quân Trần, cảnh trại bỏ lại lúc hoàng hôn (sử không chép), Anh Tư và cái nồi.
 
 ## Đăng TikTok
 
-**Hook** (chữ to ở giây đầu, dùng luôn làm chữ trên ảnh bìa):
-```
-Vua đích thân ra trận / và… voi quay đầu
-```
+**Hook:** `Vua đích thân ra trận / và… voi quay đầu` · Hook dự phòng: `Thua một trận / chưa phải thua cả nước`
 
-Hook dự phòng:
-```
-Thua một trận / chưa phải thua cả nước
-```
-
-**Tiêu đề:**
-```
-Bình Lệ Nguyên | Mông Cổ 1258 tập 4/10
-```
-
-**Mô tả và hashtag:**
-```
-Tháng Chạp năm 1257, vua Trần Thái Tông đích thân ra trận ở Bình Lệ Nguyên, tên bay sát người vẫn không lùi ⚔️ Sử Mông Nguyên chép: tướng Mông Cổ lệnh dồn tên vào hàng voi đi đầu, voi hoảng loạn quay đầu, trận tuyến vỡ. Chiều ấy quân Trần lui… nhưng thua một trận chưa phải thua cả nước. Đây là tập 4/10 của loạt Mông Cổ 1258. Nếu là bạn, bạn sẽ đặt voi ở hàng đầu hay hàng sau? 👇
-#povlichsu #POV #lichsuvietnam #xuhuong #fyp #mongco1258 #khangchienchongmongco #anhtu #nhatran
-```
-
-**Bình luận ghim:**
-```
-Tập 5: "Lê Phụ Trần cứu vua" 🛡️
-```
-
-**Mẫu trả lời 60 phút đầu:**
-1. (Hỏi voi quay đầu) "Chi tiết này theo Nguyên sử (sử phía Mông Nguyên); Toàn thư chép vua thân đốc chiến rồi lui quân."
-2. (Hỏi Bình Lệ Nguyên ở đâu) "Thường xác định ở vùng Vĩnh Phúc ngày nay, vị trí cụ thể còn bàn."
-
-Khi đăng: bật nhãn "Nội dung do AI tạo".
-
-## Đăng YouTube Shorts
-
-**Tiêu đề:**
-```
-Bình Lệ Nguyên | Mông Cổ 1258 tập 4/10 #Shorts
-```
+**Tiêu đề:** Mông Cổ 1258 · Tập 4: Bình Lệ Nguyên ⚔️
 
 **Mô tả:**
 ```
-Tháng Chạp năm 1257, vua Trần Thái Tông đích thân ra trận ở Bình Lệ Nguyên, tên bay sát người vẫn không lùi ⚔️ Sử Mông Nguyên chép: tướng Mông Cổ lệnh dồn tên vào hàng voi đi đầu, voi hoảng loạn quay đầu, trận tuyến vỡ. Chiều ấy quân Trần lui… nhưng thua một trận chưa phải thua cả nước. Tập của loạt Mông Cổ 1258.
-
-Video do AI tạo, dựa trên sử liệu (Đại Việt sử ký toàn thư, Nguyên sử); nhân vật Anh Tư và lời thoại là hư cấu.
-
-#Shorts #povlichsu #lichsuvietnam #mongco1258 #anhtu #nhatran
-```
-
-**Thẻ:**
-```
-bình lệ nguyên, trần thái tông thân chinh, voi chiến, ngột lương hợp thai, nhà trần, kháng chiến chống mông cổ, đông bộ đầu, mông cổ 1258, trần thái tông, trần thủ độ, lịch sử việt nam, pov lịch sử, anh tư, đại việt, shorts
-```
-
-Mục **"Sử dụng AI"** (AI use) trong phần Thuộc tính chọn **Có**.
-
-## Đăng Facebook
-
-**Caption:**
-```
-Cả nhà ơi, 19h tối nay có tập Mông Cổ 1258: bình lệ nguyên ⚔️
-
 Tháng Chạp năm 1257, vua Trần Thái Tông đích thân ra trận ở Bình Lệ Nguyên, tên bay sát người vẫn không lùi ⚔️ Sử Mông Nguyên chép: tướng Mông Cổ lệnh dồn tên vào hàng voi đi đầu, voi hoảng loạn quay đầu, trận tuyến vỡ. Chiều ấy quân Trần lui… nhưng thua một trận chưa phải thua cả nước.
 
-Nếu là bạn, bạn sẽ đặt voi ở hàng đầu hay hàng sau? 👇
+Nếu là bạn, bạn sẽ đặt voi ở hàng đầu hay hàng sau?
 
-#MongCo1258 #KhangChienChongMongCo #POVMotNgayODaiViet #LichSuVietNam
+Tập 5: "Lê Phụ Trần cứu vua" 🛡️
+
+Video AI tái hiện · Nguồn: Đại Việt sử ký toàn thư, Nguyên sử
+#mongco1258 #nhatran #khangchienchongmongco #lichsuvietnam #fyp #xuhuong
 ```
 
-Đăng dạng **Reel**, cùng một bản với TikTok và YouTube. Bật "Thông tin về AI".
+**Ghim bình luận / trả lời sẵn:**
+- (Hỏi voi quay đầu) "Chi tiết này theo Nguyên sử (sử phía Mông Nguyên); Toàn thư chép vua thân đốc chiến rồi lui quân."
+- (Hỏi Bình Lệ Nguyên ở đâu) "Thường xác định ở vùng Vĩnh Phúc ngày nay, vị trí cụ thể còn bàn."
 
-## Chữ trên video (mình chèn ở hậu kỳ)
-
-```
-# Dựng: python3 ../tools/tiktok.py mc1258-c4-binh-le-nguyen.plan.txt mc1258-c4-binh-le-nguyen.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: Vua đích thân ra trận / và… voi quay đầu
-end: Follow để xem / Lê Phụ Trần cứu vua →
-nhan: AI tái hiện · lời thoại hư cấu
-end_giay: 1.6
-chuyen: fade 0.3
-
-clip: mc1258-c4-binh-le-nguyen-1.mp4 | Bình Lệ Nguyên · tháng Chạp 1257
-clip: mc1258-c4-binh-le-nguyen-2.mp4 | 
-clip: mc1258-c4-binh-le-nguyen-3.mp4 | 
-clip: mc1258-c4-binh-le-nguyen-4.mp4 | Vua Trần thân chinh
-clip: mc1258-c4-binh-le-nguyen-5.mp4 | Theo Nguyên sử
-clip: mc1258-c4-binh-le-nguyen-6.mp4 | 
-clip: mc1258-c4-binh-le-nguyen-7.mp4 | 
-clip: mc1258-c4-binh-le-nguyen-8.mp4 | Quân Trần lui | chuyen=fadeblack:0.5
-
-sub: 1 | 0.8-9.2 | Tháng Chạp năm 1257, / hai đạo quân / dàn trận đối mặt / trên cánh đồng rộng / Bình Lệ Nguyên.
-sub: 2 | 0.8-9.2 | Rạng sáng, / cổng trại mở toang, / trống trận dội khắp đồng. / Voi chiến nhà Trần / xông lên / hàng đầu.
-sub: 3 | 0.4-9.2 | Hàng voi / như núi di động. / Em đứng sau voi, / nồi cơm / buộc chặt sau lưng. / Cấm có tiếng choang nào.
-sub: 4 | 0.8-9.2 | Vua Trần Thái Tông / đích thân ra trận, / đứng giữa hàng quân / đốc chiến, / tên bay sát người / vẫn không lùi.
-sub: 5 | 0.8-9.2 | Tướng Mông Cổ / ra lệnh cho cung thủ: / dồn hết tên / vào chân / những con voi đi đầu.
-sub: 6 | 0.8-9.2 | Voi trúng tên / hoảng loạn quay đầu, / lao ngược vào / hàng quân phía sau. / Trận tuyến / vỡ ra từng mảng.
-sub: 7 | 0.4-9.2 | Voi quay đầu, / cả hàng dạt ra. / Em ôm nồi chạy, / nhanh nhất đời em. / Hóa ra / không phải tại cái nồi.
-sub: 8 | 0.4-9.2 | Chiều ấy, / cả đạo quân lui về. / Cai đội bảo: / thua một trận / chưa phải thua cả nước. / Em vẫn còn nồi.
-
-chu: 1 | 2.0-5.6 | Quân Trần | ly
-chu: 1 | 6.0-9.4 | Quân Mông Cổ | tong
-chu: 2 | 4.0-7.6 | Voi chiến quân Trần | ly
-chu: 4 | 2.0-5.6 | Vua Trần thân chinh | ly
-chu: 5 | 2.0-5.6 | Cung thủ Mông Cổ | tong
-chu: 6 | 2.0-5.6 | Voi chiến quân Trần | ly
-chu: 8 | 2.6-6.2 | Quân Trần lui về sông | ly
-```
-
+**YouTube Shorts / Facebook:** dùng mô tả TikTok, bỏ `#fyp #xuhuong`; bật "Thông tin về AI" (YouTube) / nhãn nội dung AI (Facebook).
