@@ -1,0 +1,64 @@
+# Lịch đăng · Mông Cổ lần 1 · 1258
+
+**Kênh:** POV – Một Ngày Ở Đại Việt, kể qua anh lính Anh Tư.
+**Thời gian:** 3 video giới thiệu (15, 18, 21/1/2027), rồi 20 tập từ 22/1 đến 31/1/2027.
+**Mỗi ngày đăng 2 tập:**
+- 12h trưa: tập nhỏ (4 clip, khoảng 40 giây)
+- 19h tối: tập chính (8 clip, khoảng 78 giây)
+
+**Đăng ở đâu:** TikTok, YouTube Shorts và Facebook cùng giờ. Hook, tiêu đề, mô tả, hashtag và bình luận ghim của mỗi nền tảng có sẵn trong file md của từng tập.
+
+**Ký hiệu cột Trạng thái:**
+- ✅ đã có kịch bản (file nằm trong thư mục này)
+- ⏳ chưa dựng
+
+> ⚠️ **Anh tra lịch giúp em:** tập cuối "Đông Bộ Đầu" (c10) nên đăng đúng ngày **24 tháng Chạp âm lịch**. Em tính ra khoảng 30 hoặc 31/1/2027. Nếu là 30/1 thì cả loạt lùi sớm 1 ngày, tức tập 1 đăng 21/1 và video giới thiệu 3 đăng 20/1.
+
+## Video giới thiệu (30 giây, time-lapse máy khóa)
+
+| Ngày | Giờ | Video | Hook | File | Trạng thái |
+|---|---|---|---|---|---|
+| Thứ Sáu 15/1 | 19h | Giới thiệu 1 · Thăng Long bỏ trống | Giặc vào kinh thành / không gặp một ai | `mc1258-qb1-thang-long-bo-trong.md` | ✅ |
+| Thứ Hai 18/1 | 19h | Giới thiệu 2 · Chín ngày trong thành trống | Chiếm được kinh thành… / mà không có gì ăn | `mc1258-qb2-chin-ngay-thanh-trong.md` | ✅ |
+| Thứ Năm 21/1 | 19h | Giới thiệu 3 · Đông Bộ Đầu rạng sáng | Đêm cuối tháng Chạp / thuyền đi không một tiếng | `mc1258-qb3-dong-bo-dau-rang-sang.md` | ✅ |
+
+## 20 tập chính và tập nhỏ
+
+| Ngày | Giờ | Tập | Hook (chữ to giây đầu) | File | Trạng thái |
+|---|---|---|---|---|---|
+| **Thứ Sáu 22/1** | 12h | Nhỏ 1 · Anh Tư lính nhà Trần | Đổi triều rồi / mà em vẫn đi lính | `mc1258-n1-anh-tu-linh-nha-tran.md` | ✅ |
+| | 19h | Chính 1 · Sứ giả không về | Sứ giặc đến đòi hàng… / vua sai giam lại | `mc1258-c1-su-gia-khong-ve.md` | ✅ |
+| **Thứ Bảy 23/1** | 12h | Nhỏ 2 · Kỵ binh trâu | Giặc có ngựa… / đồn mình có một con trâu | `mc1258-n2-ky-binh-trau.md` | ✅ |
+| | 19h | Chính 2 · Sửa khí giới cả nước | Cả nước / mài giáo một lúc | `mc1258-c2-sua-khi-gioi-ca-nuoc.md` | ✅ |
+| **Chủ Nhật 24/1** | 12h | Nhỏ 3 · Xa nhà ba tuần | Xa nhà ba tuần / em khóc hai lần | `mc1258-n3-xa-nha-ba-tuan.md` | ✅ |
+| | 19h | Chính 3 · Từ thượng nguồn sông Thao | Họ không đến từ phía bắc / mà từ thượng nguồn | `mc1258-c3-tu-thuong-nguon-song-thao.md` | ✅ |
+| **Thứ Hai 25/1** | 12h | Nhỏ 4 · Voi chiến nhà Trần | (dự kiến) Voi to hơn ngựa giặc… / chỉ sợ voi sợ | | ⏳ |
+| | 19h | Chính 4 · Bình Lệ Nguyên | (dự kiến) Vua đích thân ra trận / và… voi quay đầu | | ⏳ |
+| **Thứ Ba 26/1** | 12h | Nhỏ 5 · Lui về Phù Lỗ | (dự kiến) Lui có trật tự… / trừ em | | ⏳ |
+| | 19h | Chính 5 · Lê Phụ Trần cứu vua | (dự kiến) Tên bay như mưa / một người lấy ván che vua | | ⏳ |
+| **Thứ Tư 27/1** | 12h | Nhỏ 6 · Dân rời kinh thành | (dự kiến) Bà mang nồi… / em mang cả cái chạn | | ⏳ |
+| | 19h | Chính 6 · Thăng Long bỏ trống | (sẽ viết hook mới, khác video giới thiệu 1) | | ⏳ |
+| **Thứ Năm 28/1** | 12h | Nhỏ 7 · Ăn gì trên thuyền chạy giặc | (dự kiến) Chạy giặc / mà em béo lên | | ⏳ |
+| | 19h | Chính 7 · Hai câu trả lời | (dự kiến) Một người bảo sang Tống / một người bảo đừng lo | | ⏳ |
+| **Thứ Sáu 29/1** | 12h | Nhỏ 8 · Ngựa gầy | (dự kiến) Bên kia ngựa gầy… / bên này em cũng gầy | | ⏳ |
+| | 19h | Chính 8 · Chín ngày trong thành trống | (sẽ viết hook mới, khác video giới thiệu 2) | | ⏳ |
+| **Thứ Bảy 30/1** | 12h | Nhỏ 9 · Người đưa tin | (dự kiến) Một chiếc thuyền nhỏ / chèo trong đêm | | ⏳ |
+| | 19h | Chính 9 · Đêm trước Đông Bộ Đầu | (sẽ viết hook mới, khác video giới thiệu 3) | | ⏳ |
+| **Chủ Nhật 31/1** | 12h | Nhỏ 10 · "Giặc Phật" | (dự kiến) Giặc hiền… / mà em vẫn chạy nhanh | | ⏳ |
+| | 19h | Chính 10 · Đông Bộ Đầu (tập cuối) | (dự kiến) Rạng sáng 24 tháng Chạp / kinh thành trở về | | ⏳ |
+
+## Tiến độ
+
+- **Đã có kịch bản:**
+  - 3 video giới thiệu
+  - Tập 1 đến tập 3 (6 file: n1, c1, n2, c2, n3, c3)
+- **Còn lại:** tập 4 đến tập 10 (14 file). Em làm từng ngày khi anh nhắn "tập 4", "tập 5"…
+- **Hạn tạo video:** video giới thiệu 1 phải xong trước 15/1. Tập 1 phải xong trước 22/1.
+
+## Mỗi lần đăng, anh làm theo thứ tự
+
+1. Mở file md của tập, tạo video từng clip theo prompt rồi ghép lại.
+2. Chèn chữ hậu kỳ theo mục "Chữ trên video" trong file: hook giây đầu, chú thích phe (ô chàm cho quân Trần, ô đỏ cho quân Mông Cổ), câu chốt cuối.
+3. Dán tiêu đề, mô tả và hashtag theo mục "Đăng TikTok", "Đăng YouTube Shorts", "Đăng Facebook".
+4. Ghim bình luận gợi ý trong file. Trả lời bình luận theo các câu soạn sẵn.
+5. Video ngày nào phải xong trước 12h trưa hôm đó.
