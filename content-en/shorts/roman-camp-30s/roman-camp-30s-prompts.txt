@@ -1,5 +1,10 @@
 ===== ANH KHUNG DAU (roman-camp-canh.png) =====
-Vertical 9:16, photorealistic historical reconstruction, high aerial view looking down at an angle onto a wide flat grassy plateau beside a bend of a green river in the hills north of the Danube, spring 101 AD, bright early afternoon light. The plateau is empty open grass. Fixed landmarks: the river bend along the bottom of the frame, one giant old oak tree standing alone near the river outside where the camp will be, and a grey rocky outcrop at the right edge. Four tiny surveyors in red tunics stand on the grass planting tall plain white-painted wooden poles to mark the corners of a large square; one of them sights along a groma, a wooden cross on a pole with four hanging plumb lines. At the top left edge of the frame, the head of a long column of tiny Roman legionaries is just arriving along a dirt road, dust rising. Period: 101 AD, segmented plate armour, red tunics, large curved red rectangular shields carried on the back, packs on poles. No flags or banners, no text, no modern objects, no children.
+Vertical 9:16, epic photorealistic historical reconstruction, ultra-wide 16mm lens, very high viewpoint from a rocky mountain ledge looking down over a vast green valley in Dacia, spring 101 AD.
+FOREGROUND (bottom of the frame, close to the camera): a grey rocky ledge; on it a single Roman standard-bearer seen from behind, a lion skin over his helmet and shoulders, red cloak blowing in the wind, holding a tall pole topped with a golden eagle with spread wings; he is small against the huge view.
+MIDGROUND (middle of the frame, far below): a wide flat grassy plateau beside a bend of a broad river; one giant ancient oak tree stands alone near the river bank; tiny surveyors in red tunics plant tall plain white wooden poles marking the corners of an enormous square several hundred metres across.
+BACKGROUND (top of the frame): the wide silver Danube winding through the valley, forested ridges, and the snow-capped Carpathian peaks on the horizon; along a dirt road curving down from the mountains, a column of thousands of tiny legionaries miles long, glinting armour, dust rising along its whole length.
+Light: dark storm clouds breaking apart, shafts of sunlight pouring through the gaps onto the valley floor, fast cloud shadows sweeping the grass, rain-washed air, deep contrast.
+Period: 101 AD, segmented plate armour, red tunics, large curved red rectangular shields, packs on poles. No flags or banners, no text, no letters, no modern objects, no children.
 
 
 ===== CLIP 1 (roman-camp-1.mp4) =====
@@ -8,62 +13,61 @@ HARD RULES, highest priority, never break any of them:
 - The camera is LOCKED: same height, same angle, same framing for all 10 seconds; no zoom, no pan, no cut.
 - No flags or banners, no on-screen text, letters or numbers, no blood, no children, no modern objects.
 
-Vertical 9:16, one continuous 10-second shot. Photorealistic historical reconstruction, aerial time-lapse of a single afternoon.
+Vertical 9:16, one continuous 10-second shot. Epic photorealistic historical reconstruction, ultra-wide aerial time-lapse of a single afternoon.
 
-Time-lapse, done right: the camera and the geography stay fixed (the same river bend, the same giant oak tree, the same grey rocky outcrop); only light, racing cloud shadows, water and the flowing lines of tiny people move. No camera shake, nothing morphs; every structure is built piece by piece and then stays exactly where it is.
+Time-lapse, done right: the camera and the geography stay fixed (the rocky ledge with the eagle-bearer in the foreground, the giant oak tree, the river bend, the snow peaks); only light, racing cloud shadows, water, dust and the flowing rivers of tiny people move. No camera shake, nothing morphs; every structure is built piece by piece and then stays exactly where it is.
+Three planes act at once: in the foreground the eagle-bearer's red cloak whips in the wind and he never moves from his spot; in the midground the camp is dug; in the background the column keeps pouring down the mountain road.
 
-0-3s: the long column of tiny legionaries pours onto the plateau and spreads out along the lines between the white corner poles; packs and shields are stacked in neat piles.
-3-10s: a deep ditch is dug around all four sides of the square at once, thousands of tiny men with short pick-axes and wicker baskets; the dug earth is thrown inward and a low brown earth rampart rises along the inside of the ditch, section by section, all the way round; four gaps are left open in the middle of each side as gates.
+0-3s: the endless column floods down from the mountains onto the plateau like a river of armour, spreading out along the lines between the white corner poles; shields and packs are stacked in long neat rows; shafts of sunlight sweep across them through the breaking storm clouds.
+3-10s: an enormous ditch is cut around all four sides of the huge square at once by thousands of tiny men; the dug earth is thrown inward and a long brown earth rampart rises section by section all the way round, hundreds of metres on each side; four wide gaps are left in the middle of each side as gates; dust rises from the work like a golden haze.
 
 Spoken audio, nobody on screen moves their lips:
 - 0.8-4.0s, voice-over, the soldier's own inner voice: a deep, low, calm young male voice, quiet and tired, English with a neutral accent: "Twenty miles marched. Now we build a fort."
 - 6.0-7.0s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c like k, v like w): "Fodite!"
 
-Audio: wind over the grass, thousands of picks hitting earth, baskets, distant shouted orders, a horn call.
+Audio: strong wind on the ledge, cloak snapping, a vast distant rumble of thousands of picks and feet, deep bronze horn calls echoing across the valley, low epic drums.
 
-Final frame: an empty square of fresh brown rampart and ditch with four gate gaps, the oak tree, the river bend and the rocky outcrop unchanged, stable and clean.
+Final frame: a gigantic empty square of fresh brown rampart and ditch with four gate gaps on the plateau; the eagle-bearer on the ledge, the oak tree, the river bend and the snow peaks unchanged; stable and clean.
 
 
 ===== CLIP 2 (roman-camp-2.mp4) =====
 HARD RULES, highest priority, never break any of them:
-- This clip is the DIRECT CONTINUATION of the previous clip: the attached image is its LAST FRAME. Start exactly on it: same view, same light, same rampart, same oak tree, same river bend; then the time-lapse simply carries on.
+- This clip is the DIRECT CONTINUATION of the previous clip: the attached image is its LAST FRAME. Start exactly on it: same view, same light, same rampart, same eagle-bearer, same oak tree; then the time-lapse simply carries on.
 - The camera is LOCKED: same height, same angle, same framing for all 10 seconds; no zoom, no pan, no cut. Never re-establish the scene, never go back to the empty plateau.
 - No flags or banners, no on-screen text, letters or numbers, no blood, no children, no modern objects.
 
-Vertical 9:16, one continuous 10-second shot. Photorealistic historical reconstruction, aerial time-lapse of the same afternoon, the sun lowering.
+Vertical 9:16, one continuous 10-second shot. Epic photorealistic historical reconstruction, ultra-wide aerial time-lapse of the same afternoon, the sun lowering.
 
-Time-lapse, done right: the camera and the geography stay fixed; only light, cloud shadows, water and the flowing lines of tiny people move. Every structure is built piece by piece and then stays exactly where it is; nothing melts, slides or morphs into place.
+Time-lapse, done right: the camera and the geography stay fixed; only light, cloud shadows, water, dust and the flowing lines of tiny people move. Every structure is built piece by piece and then stays exactly where it is; nothing melts, slides or morphs into place.
+Three planes act at once: the eagle-bearer's cloak blows in the foreground; the camp grows in the midground; the last of the column still winds down the mountain road in the background.
 
-0-4s: along the top of the whole rampart, rows of short sharpened wooden stakes are set in, section by section, until a spiky palisade line runs all the way round the square.
-4-10s: inside the square, rows of brown leather tents pop up in perfectly straight lines along two wide crossing streets; a larger tent rises at the very centre where the streets meet; mules and carts are led into lines; the shadows grow long.
+0-4s: along the top of the whole gigantic rampart, a palisade of sharpened wooden stakes rises section by section until a spiky wall runs all the way round the square, its long shadow stretching over the ditch.
+4-10s: inside the square, a city of thousands of brown leather tents appears in perfectly straight rows, block after block, along two wide crossing avenues; a great tent rises where the avenues meet; long lines of mules and carts file in through the gates; low sun turns the dust over the camp into a glowing golden haze.
 
 Spoken audio, nobody on screen moves their lips:
-- 0.8-4.2s, the same voice-over, the soldier's own inner voice: the same deep, low, calm young male voice, quiet and tired, English: "Ditch, wall, stakes. Then the tents. Every night."
+- 0.8-4.2s, the same voice-over, the soldier's own inner voice: the same deep, low, calm young male voice, quiet and tired, English: "Ten thousand men. One wall. Before dark."
 
-Audio: mallets on stakes, leather tents flapping, mules, a distant horn call.
+Audio: thousands of mallets on stakes like distant rain, tents snapping in the wind, mules, deep bronze horn calls, drums building.
 
-Final frame: the finished square camp, palisade all round, straight streets of brown tents, the central tent, the oak tree and the river bend unchanged, late afternoon light, stable and clean.
+Final frame: the finished gigantic square camp with its palisade, the city of tents in straight blocks, the great central tent, the eagle-bearer on the ledge, the oak tree and the river unchanged, warm low sun, stable and clean.
 
 
 ===== CLIP 3 (roman-camp-3.mp4) =====
 HARD RULES, highest priority, never break any of them:
-- This clip is the DIRECT CONTINUATION of the previous clip: the attached image is its LAST FRAME. Start exactly on it, then the time-lapse carries on and slows down to real time.
-- The camera is LOCKED: same height, same angle, same framing for all 10 seconds; no zoom, no pan, no cut.
+- This clip is the DIRECT CONTINUATION of the previous clip: the attached image is its LAST FRAME. Start exactly on it.
+- 0-5s the camera stays LOCKED. 5-10s ONE crane up only, as described below; no zoom, no pan, no cut.
 - No flags or banners, no on-screen text, letters or numbers, no blood, no fighting, no children, no modern objects.
 
-Vertical 9:16, one continuous 10-second shot. Photorealistic historical reconstruction, aerial time-lapse slowing to real time.
+Vertical 9:16, one continuous 10-second shot. Epic photorealistic historical reconstruction; the time-lapse slows to real time.
 
-Time-lapse, done right: the camera and the geography stay fixed; the finished camp, the oak tree, the rocky outcrop and the river bend never change.
-
-0-5s: the time-lapse slows: low golden sun raking across the camp, long shadows of the palisade stakes over the ditch; small cooking fires light up in rows between the tents, thin smoke rising; tiny sentries take their places on the rampart at the four gates; the golden eagle standard is planted in front of the central tent and catches the last sun.
-5-10s: the sky deepens into blue hour, deep cobalt still glowing at the horizon; torches light up one by one along the whole rampart, a square of warm points mirrored in the river bend; the campfires glow in straight rows; everything goes still.
+0-5s (camera locked): the golden sun sinks behind the snow peaks; thousands of small cooking fires light up in rows between the tents; on the far side of the river a second Roman camp of the same size, built by the other column, glows with its own fires; sentries with torches take their places along the whole palisade; in the foreground the eagle-bearer lifts the golden eagle and it catches the very last ray of sun.
+5-10s (crane up, done right): the camera rises and eases slightly backward, one continuous slow ascent past the eagle-bearer's shoulder, which stays as the foreground anchor at the start, so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. The view opens to the entire valley at blue hour: two great squares of torchlight mirrored in the Danube, thousands of campfires like a second sky, dark forested ridges, the snow peaks still glowing pink, the first stars above.
 
 Light: golden hour turning into blue hour; never a pitch-black sky; every shape stays readable.
-Crowds far away are hidden by distance and smoke: figures soft, torches bloom into round glows, nothing sharp far away.
+Crowds far away are hidden by distance and smoke: figures soft, fires and torches bloom into round glows, nothing sharp far away.
 
 Spoken audio, nobody on screen moves their lips:
-- 5.5-9.0s, the same voice-over, the soldier's own inner voice: the same deep, low, calm young male voice, quiet and tired, English, slower, with a pause before the last words: "Tomorrow we tear it down. And march."
+- 1.0-4.0s, the same voice-over, the soldier's own inner voice: the same deep, low, calm young male voice, quiet and tired, English, slower: "Tomorrow we tear it down. And march."
+- 5-10s: no voice; one long deep bronze horn call echoes across the valley, answered by the other camp, then a low choir rises and holds.
 
-Audio: crackling fires, low voices, the river, one long distant horn, then quiet.
-
-Final frame: blue hour, the square of torches along the rampart mirrored in the river, rows of campfires inside, the eagle standard at the centre, stable and clean.
+Final frame: high above the valley at blue hour, two squares of torchlight mirrored in the river, thousands of fires, snow peaks glowing, first stars; stable and clean.
