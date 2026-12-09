@@ -1,0 +1,9 @@
+Mông Cổ 1258, tập 4: Bình Lệ Nguyên · 8 clip × 10 giây (Muse)
+
+1. Tạo ảnh khung đầu từng cảnh trước (anh-canh-*.txt), mỗi cảnh một lần, dùng chung cho các clip cùng cảnh.
+1b. Cảnh có Anh Tư: đính kèm anh_tu_ref.jpg KHI TẠO ẢNH KHUNG ĐẦU (để Anh Tư đúng mặt, đúng áo).
+2. Mỗi clip: dán nội dung clip-NN.txt vào Muse, CHỈ đính kèm ảnh khung đầu của cảnh đó. KHÔNG đính kèm anh_tu_ref khi tạo video (Muse sẽ chèn nguyên ảnh mẫu vào chỗ chuyển cảnh). Anh Tư đã có sẵn trong ảnh khung đầu nên vẫn giữ đúng mặt.
+3. Clip có cọc: đính kèm thêm ảnh cọc mẫu để cọc ra đúng độ to.
+4. Đặt tên file Muse đúng như kịch bản (mc1258-c4-binh-le-nguyen-1.mp4 …), bỏ vào một thư mục Drive mới rồi gửi link để kiểm tra.
+
+Cảnh của từng clip: 1 BLN · 2 DN · 3 BLN · 4 XA · 5 CU · 6 VO · 7 BLN · 8 RUT

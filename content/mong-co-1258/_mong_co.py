@@ -646,6 +646,190 @@ phe(EPS["c3"], {1: [(2.0, 5.6, "Kỵ binh Mông Cổ", "tong")],
                 5: [(2.0, 5.6, "Vua Trần thân chinh", "ly")],
                 8: [(2.6, 6.2, "Đại quân Trần", "ly"), (6.6, 9.4, "Bụi quân Mông Cổ", "tong")]})
 
+# ───────────── Ngày 25/1 ─────────────
+AN_TOAN = ("Battle-safe staging, strictly: ONE continuous camera move, no cuts; the fighting itself stays OFF-SCREEN and is "
+           "only HEARD (drums, shouts, arrows whistling far away), never shown; at most 3 people clearly visible, all other "
+           "people only far away, small, soft, in dust, mist or silhouette; the two sides never touch or clash; no arrow "
+           "ever hits a person or an animal on screen; nobody falls; nothing morphs; slow, calm, heavy movement. ")
+SC["TV"] = S("Trại voi chiến bên suối, gần Bình Lệ Nguyên",
+             "SCENE TV (keep IDENTICAL in every clip of this scene): the war-elephant lines of the Trần army in a camp by a "
+             "shallow stream near Bình Lệ Nguyên, cold misty morning in the last lunar month of 1257: four huge grey war "
+             "elephants stand in a row in the shallow water, mahouts on their necks; a thatched feed shed piled with "
+             "banana trunks and sugar cane on the bank; a small cooking fire with a big bronze rice pot; Trần soldiers "
+             f"carry water; {CAI}; Anh Tư in the water with a big coconut-husk brush, scrubbing the nearest elephant's leg.",
+             "Cinematic misty-morning shot of four huge grey war elephants standing in a row in a shallow stream with "
+             "mahouts on their necks, a thatched feed shed piled with banana trunks and sugar cane on the bank, a small "
+             "cooking fire with a big bronze rice pot, soldiers carrying water, {FACE}, standing knee-deep in the water "
+             "scrubbing an elephant's huge leg with a coconut-husk brush",
+             "water splashing, elephants rumbling and flapping their ears, a fire crackling, far drums")
+SC["BLN"] = S("Cánh đồng Bình Lệ Nguyên buổi sáng ra trận",
+              "SCENE BLN (keep IDENTICAL in every clip of this scene): the wide flat plain of Bình Lệ Nguyên on a golden "
+              "winter morning in the last lunar month of 1257, dry harvested rice fields and low earthen dikes, golden dust "
+              "hanging in the low sun: in the foreground the Trần battle line, a row of huge grey war elephants with "
+              "mahouts and soldiers with spears and round rattan shields behind them; far across the plain, small and soft "
+              "in the dust, the long line of Mongol riders on small horses; Anh Tư stands behind the elephants with a big "
+              "bronze rice pot tied on his back.",
+              "Epic golden-morning shot of a wide flat plain of dry rice fields and low dikes, golden dust in the low sun, "
+              "in the foreground a row of huge grey war elephants with mahouts and soldiers with spears and round rattan "
+              "shields behind them, far across the plain a long soft line of riders on small horses in the dust, {FACE}, "
+              "standing behind the elephants with a big bronze rice pot tied on his back",
+              f"wind, elephants rumbling, horses far away, war drums, {EPIC}")
+SC["DN"] = S("Bình Lệ Nguyên đêm trước trận (một góc máy khóa)",
+             "SCENE DN: the plain of Bình Lệ Nguyên seen from very high, camera locked, in the night before the battle: on "
+             "the near side the Trần camp, on the far side the Mongol camp, the dark fields and dikes between them; low "
+             "hills on the horizon.",
+             "Epic very high locked view of a wide plain at dusk with two army camps facing each other across dark rice "
+             "fields and low dikes, the first campfires appearing, low hills on the horizon, deep blue sky",
+             f"night wind, far drums from both camps, crickets, {EPIC} very low")
+SC["XA"] = S("Vua thân chinh giữa hàng quân",
+             "SCENE XA: behind the Trần ranks on the plain of Bình Lệ Nguyên in the golden dust of the battle morning: rows "
+             "of soldiers with spears and rattan shields seen from behind; in the middle of the ranks, far away, the king "
+             "on a tall war elephant under a plain parasol, small and blurred, never facing the camera.",
+             "Epic golden telephoto shot from behind rows of soldiers with spears and round rattan shields on a dusty "
+             "plain, far in the middle of the ranks a small blurred figure on a tall war elephant under a plain parasol, "
+             "seen from behind, golden dust and low sun",
+             f"war drums, wind, far shouts, {EPIC}")
+SC["CU"] = S("Cung thủ Mông Cổ trên gò thấp",
+             "SCENE CU: a low grassy rise on the far side of the plain of Bình Lệ Nguyên, battle morning: a long line of "
+             "Mongol horse archers in fur-trimmed robes on small horses stands along the crest, seen from behind and below "
+             "as dark silhouettes against the bright golden dust; the Mongol commander far away at the end of the line, "
+             "seen only from behind.",
+             "Epic low-angle golden shot from behind and below of a long line of mounted archers in fur-trimmed robes on "
+             "small horses along a grassy crest, dark silhouettes against bright golden dust, a commander far at the end "
+             "of the line seen from behind",
+             f"wind, horses snorting, bowstrings creaking, {EPIC}")
+SC["VO"] = S("Hàng voi quay đầu, nhìn thẳng từ trên cao",
+             "SCENE VO: the plain of Bình Lệ Nguyên seen straight down from very high in thick golden dust: a row of huge "
+             "grey war elephants in the middle of the frame, ranks of Trần soldiers behind them as small dark dots with "
+             "round shields; no arrows visible.",
+             "Epic top-down view from very high of a row of huge grey war elephants on a dusty plain, ranks of tiny "
+             "soldiers with round shields behind them, thick golden dust drifting",
+             f"elephants trumpeting, a roar of wind and dust, drums, {EPIC}")
+SC["RUT"] = S("Quân Trần lui khỏi Bình Lệ Nguyên lúc hoàng hôn",
+              "SCENE RUT (keep IDENTICAL in every clip of this scene): the edge of the plain of Bình Lệ Nguyên at golden "
+              "dusk in the last lunar month of 1257: a long earthen dike with one big old tamarind tree; the Trần army "
+              "withdraws in a long orderly column along the dike toward a river, war elephants walking slowly among them; "
+              f"far behind, a brown dust haze over the plain; {CAI}; Anh Tư walks at the end with the bronze rice pot in "
+              "his arms.",
+              "Cinematic golden-dusk shot of a long earthen dike with one big old tamarind tree, a long orderly column of "
+              "soldiers with spears and rattan shields and slow war elephants withdrawing along it toward a river, a brown "
+              "dust haze far behind over the plain, {FACE}, walking at the end of the column hugging a big bronze rice pot",
+              "tired footsteps, elephants rumbling, wind, a far drum, a low flute")
+
+# ═════════════════ Tập nhỏ 4 · Voi chiến nhà Trần (25/1, 12h) ═════════════════
+_W4 = ("walk-and-talk: " + NOI_CAM + "cold misty morning by the stream; in the background mahouts wash the elephants, "
+       "one elephant sprays water over its own back, a soldier stacks banana trunks; ")
+ep("n4", "4", "voi-chien-nha-tran", "Voi chiến nhà Trần", "the last lunar month of 1257, the war-elephant camp of the Trần army near Bình Lệ Nguyên",
+   "Voi to hơn ngựa giặc / chỉ sợ… voi sợ", "Tối nay 19h / Bình Lệ Nguyên →", [
+       C("TV", "tu", 0.4, "Về đại quân, / em được giao / tắm cho voi chiến. / Voi to bằng / cái chòi canh, / em to bằng… cái chân voi.",
+         "medium shot, 50mm; " + _W4 + "he scrubs the huge grey leg, then stands beside it and measures himself against "
+         "it with his hand: he only reaches its knee; the elephant lifts its trunk and drips water on his head; only Anh "
+         "Tư speaks",
+         "Anh Tư measuring himself against the elephant's leg, water dripping on him", label="Bình Lệ Nguyên · tháng Chạp 1257"),
+       C("TV", "tu", 0.4, "Ngựa giặc / thấp, bờm dày. / Đứng cạnh voi / chỉ cao bằng / cái bụng voi. / Em thấy mình thắng chắc.",
+         _W4 + "he wades out, holds his hand flat at the height of a small horse, then raises it to the elephant's belly "
+         "and grins proudly, puffing out his chest; only Anh Tư speaks",
+         "Anh Tư grinning proudly, chest puffed out"),
+       C("TV", "tu", 0.4, "Rồi em đánh rơi / cái nồi đồng. / Choang một tiếng, / voi rống lên, / lùi ba bước, / ngồi đè lên chòi.",
+         _W4 + "he picks up the big bronze rice pot by the fire and it slips from his hands onto a stone with a loud "
+         "clang; the nearest elephant trumpets, takes three heavy steps back and sits down slowly on the empty thatched "
+         "feed shed, which sags flat under it like a cushion; nobody is near the shed, nobody is hurt; Anh Tư freezes, "
+         "holding the pot lid; only Anh Tư speaks",
+         "the elephant sitting on the flattened empty shed, Anh Tư frozen with the pot lid"),
+       C("TV", "tu", 0.4, "Cai đội bảo: / voi to hơn ngựa giặc, / chẳng sợ gì… / chỉ sợ voi sợ. / Từ mai / mày cấm cầm nồi.",
+         "one continuous shot: medium, 50mm, the squad leader takes the pot from Anh Tư's hands without a word and "
+         "walks away with it; Anh Tư looks at his empty hands, then at the camera; then a slow crane up and backward, "
+         "the elephant's huge ear as the foreground anchor, reveals the whole camp by the stream and, beyond the trees, "
+         "the wide plain of Bình Lệ Nguyên in the morning mist with the far dust of the enemy; Anh Tư tiny by the "
+         "elephants; only Anh Tư speaks",
+         "the camp and the wide misty plain, Anh Tư tiny by the elephants", chuyen="fadeblack:0.4"),
+   ], ["Tập nhỏ 12h ngày 25/1. Đi và nói, khung hài 4 nhịp:",
+       "1. Gieo: được giao tắm cho voi chiến: \"voi to bằng cái chòi canh, em to bằng… cái chân voi\".",
+       "2. Đẩy: ngựa giặc thấp, đứng cạnh voi chỉ cao bằng bụng voi, \"em thấy mình thắng chắc\".",
+       "3. Lật: Anh Tư đánh rơi nồi đồng, \"choang\" một tiếng, voi rống, lùi ba bước, ngồi đè lên chòi trống (không ai ở gần).",
+       "4. Chốt: cai đội: \"voi to hơn ngựa giặc, chẳng sợ gì… chỉ sợ voi sợ. Từ mai mày cấm cầm nồi\"; cẩu lên lộ đồng Bình Lệ Nguyên.",
+       "**Gài cho tập chính 4:** voi giật mình vì tiếng động lớn, tối nay voi quay đầu giữa trận."],
+   ["**Sử chép (A):** quân Trần có voi chiến; ở Bình Lệ Nguyên vua Trần Thái Tông dàn quân có voi.",
+    "**Hư cấu:** toàn bộ lời Anh Tư, chuyện cái nồi."],
+   dang("Voi chiến nhà Trần", "Anh Tư được giao tắm cho voi chiến: voi to bằng cái chòi canh, Anh Tư to bằng cái chân voi 🐘 Ngựa giặc đứng cạnh chỉ cao bằng bụng voi, thắng chắc rồi… cho đến khi Anh Tư đánh rơi cái nồi đồng. Cai đội bảo: voi chẳng sợ gì, chỉ sợ voi sợ.",
+        "Voi chiến hay kỵ binh, bạn chọn bên nào?", "Tối nay 19h: tập 4 \"Bình Lệ Nguyên\" ⚔️",
+        ["(Hỏi voi sợ tiếng động) \"Voi chiến được luyện nhiều năm, nhưng tiếng động lạ và tên bắn vẫn làm voi hoảng; tối nay xem chuyện ở Bình Lệ Nguyên.\""],
+        "voi chiến, nhà trần, bình lệ nguyên", icon="🐘", alt=["Voi chẳng sợ gì / chỉ sợ voi sợ"]),
+   loai="tập nhỏ", gio="12h trưa", lien_tuc=True)
+
+# ═════════════════ Tập chính 4 · Bình Lệ Nguyên (25/1, 19h) ═════════════════
+ep("c4", "4", "binh-le-nguyen", "Bình Lệ Nguyên", "the last lunar month of 1257, the battle of Bình Lệ Nguyên",
+   "Vua đích thân ra trận / và… voi quay đầu", "Follow để xem / Lê Phụ Trần cứu vua →", [
+       C("BLN", "narr", 0.8, "Tháng Chạp năm 1257, / hai đạo quân / dàn trận đối mặt / trên cánh đồng rộng / Bình Lệ Nguyên.",
+         AN_TOAN + "One continuous slow crane up, about 6 seconds, golden morning: it starts low behind the swaying grey "
+         "back and huge ear of a war elephant as the foreground anchor, golden dust in the low sun; the camera rises over "
+         "it and eases backward to reveal the whole row of elephants and the Trần ranks, and far across the empty plain "
+         "the long soft line of Mongol riders in the dust; the two lines never move toward each other",
+         "the two battle lines facing each other across the golden plain", label="Bình Lệ Nguyên · tháng Chạp 1257"),
+       C("DN", "narr", 0.8, "Đêm trước trận, / lửa trại hai bên / sáng kín cánh đồng, / cách nhau / chỉ vài dặm ruộng.",
+         "Time-lapse, LOCKED camera very high above the plain, no zoom, no pan, no cut: dusk turns to deep night and "
+         "then to grey dawn; campfires spread one by one on both sides until the two camps glow like two cities, the "
+         "dark fields between them stay empty; stars wheel overhead; toward dawn the fires die down and golden dust "
+         "begins to rise as both armies form lines; the plain and the hills never move",
+         "two armies forming lines at dawn, the empty fields between them"),
+       C("BLN", "tu", 0.4, "Hàng voi / như núi di động. / Em đứng sau voi, / nồi cơm / buộc chặt sau lưng. / Cấm có tiếng choang nào.",
+         "Low angle, 35mm, golden morning, camera slightly below eye height: Anh Tư stands behind the huge grey legs of "
+         "the elephants, the bronze rice pot tied tightly on his back with rope; he tugs the knot twice, presses the lid "
+         "down with one hand and whispers to the camera; elephants' tails swish above him; only Anh Tư speaks",
+         "Anh Tư pressing the pot lid down behind the elephants' legs"),
+       C("XA", "narr", 0.8, "Vua Trần Thái Tông / đích thân ra trận, / đứng giữa hàng quân / đốc chiến, / tên bay sát người / vẫn không lùi.",
+         AN_TOAN + "Telephoto, 135mm, compressed depth, golden backlight through the dust, a very slow push-in from "
+         "behind the ranks: rows of spears and round shields in soft focus in the foreground, and far in the middle the "
+         "king on a tall elephant under a plain parasol, small and blurred, never facing the camera; high above, thin "
+         "dark streaks of arrows arc far overhead and vanish into the dust; nobody is hit",
+         "the far blurred figure under the parasol, unmoving in the golden dust", label="Vua Trần thân chinh"),
+       C("CU", "narr", 0.8, "Tướng Mông Cổ / ra lệnh cho cung thủ: / dồn hết tên / vào chân / những con voi đi đầu.",
+         AN_TOAN + "Low angle, 35mm, from behind and below the crest, golden dust: the long line of Mongol horse archers "
+         "stands in dark silhouette against the bright dust; one by one along the line they raise their bows together "
+         "and draw; the commander far at the end of the line seen only from behind lifts one arm; the camera slowly "
+         "tracks along the line; the release is only heard as one great hiss",
+         "the line of raised bows in silhouette against the golden dust", label="Theo Nguyên sử"),
+       C("VO", "narr", 0.8, "Voi trúng tên / hoảng loạn quay đầu, / lao ngược vào / hàng quân phía sau. / Trận tuyến / vỡ ra từng mảng.",
+         AN_TOAN + "Bird's-eye view straight down from very high, locked height, slow drift: in the golden dust the row "
+         "of huge grey elephants swings round all together like a wave breaking backward; the tiny ranks of soldiers "
+         "behind them part to both sides like water around rocks, open lanes in the dust, and nobody falls; no arrows "
+         "are visible; the dust rises and swallows the line",
+         "the parted ranks and the turned elephants in rising dust"),
+       C("BLN", "tu", 0.4, "Voi quay đầu, / cả hàng dạt ra. / Em ôm nồi chạy, / nhanh nhất đời em. / Hóa ra / không phải tại cái nồi.",
+         AN_TOAN + "Handheld at shoulder height, 35mm, thick golden dust: Anh Tư runs toward the camera hugging the bronze "
+         "pot in both arms, the rope trailing; far behind him in the dust the huge soft shapes of turning elephants and "
+         "running soldiers, no one near him; he slows, glances back at the elephants, then at the pot, and speaks to "
+         "the camera out of breath; only Anh Tư speaks",
+         "Anh Tư out of breath hugging the pot, the dust behind him"),
+       C("RUT", "tu", 0.4, "Chiều ấy, / cả đạo quân lui về. / Cai đội bảo: / thua một trận / chưa phải thua cả nước. / Em vẫn còn nồi.",
+         "one continuous shot, golden dusk: medium, 50mm, Anh Tư walks at the end of the column on the dike hugging the "
+         "pot, the squad leader beside him gives his shoulder a firm shake; Anh Tư lifts the pot slightly to the camera "
+         "with a tired brave smile; then a slow crane up and backward, the big old tamarind tree as the foreground "
+         "anchor, reveals the long orderly column and the slow elephants winding along the dike toward the shining "
+         "river, the plain of Bình Lệ Nguyên empty behind them under a brown dust haze; Anh Tư tiny at the end of the "
+         "column; only Anh Tư speaks",
+         "the long column on the dike toward the river at dusk, Anh Tư tiny at the end", chuyen="fadeblack:0.5",
+         label="Quân Trần lui"),
+   ], ["Tập chính 19h ngày 25/1. **Chuẩn hoành tráng:** clip 1 cẩu lên từ lưng voi lộ hai trận tuyến trong bụi vàng; clip 2 ⏱ time-lapse máy khóa: lửa trại hai bên sáng kín cánh đồng suốt đêm; clip 4 ống dài, vua ở xa mờ giữa hàng quân, tên chỉ là vệt xa; clip 5 góc thấp, cung thủ Mông Cổ thành bóng đen; clip 6 nhìn thẳng từ trên cao: hàng voi quay đầu như sóng vỡ, hàng quân rẽ ra, không ai ngã; clip 8 cẩu lên từ cây me lộ đạo quân lui dọc đê về sông.",
+       "**Luật cảnh trận an toàn** (clip 1, 4, 5, 6, 7): trận đánh ngoài khung, chỉ nghe tiếng; không ai trúng tên trên hình, không ai ngã.",
+       "**Mạch:** hai đạo quân gặp nhau → ⏱ đêm trước trận → Anh Tư buộc chặt nồi sau lưng \"cấm có tiếng choang nào\" (gọi lại tập nhỏ 4) → vua Trần Thái Tông đích thân ra trận, tên bay sát người vẫn không lùi → tướng Mông Cổ lệnh dồn tên vào chân voi → voi quay đầu, trận tuyến vỡ → Anh Tư ôm nồi chạy \"hóa ra không phải tại cái nồi\" → chiều lui quân, cai đội \"thua một trận chưa phải thua cả nước\", \"em vẫn còn nồi\"."],
+   ["**Sử chép (A):** ngày 12 tháng Chạp năm Đinh Tỵ (1257), vua Trần Thái Tông thân chinh đốc chiến ở Bình Lệ Nguyên, xông pha tên đạn; quân Trần lui (*Toàn thư*).",
+    "**Sử chép (B):** chuyện quân Mông Cổ bắn voi, voi quay đầu giẫm vào hàng quân Trần là theo *Nguyên sử* (sử phía Mông Nguyên chép); video gắn nhãn \"Theo Nguyên sử\".",
+    "**Không nêu:** số quân, thương vong. Vị trí Bình Lệ Nguyên còn bàn (thường xác định ở vùng Vĩnh Phúc).",
+    "**Dựng hình:** lửa trại đêm trước trận, Anh Tư và cái nồi."],
+   dang("Bình Lệ Nguyên", "Tháng Chạp năm 1257, vua Trần Thái Tông đích thân ra trận ở Bình Lệ Nguyên, tên bay sát người vẫn không lùi ⚔️ Sử Mông Nguyên chép: tướng Mông Cổ lệnh dồn tên vào hàng voi đi đầu, voi hoảng loạn quay đầu, trận tuyến vỡ. Chiều ấy quân Trần lui… nhưng thua một trận chưa phải thua cả nước.",
+        "Nếu là bạn, bạn sẽ đặt voi ở hàng đầu hay hàng sau?", "Tập 5: \"Lê Phụ Trần cứu vua\" 🛡️",
+        ["(Hỏi voi quay đầu) \"Chi tiết này theo Nguyên sử (sử phía Mông Nguyên); Toàn thư chép vua thân đốc chiến rồi lui quân.\"",
+         "(Hỏi Bình Lệ Nguyên ở đâu) \"Thường xác định ở vùng Vĩnh Phúc ngày nay, vị trí cụ thể còn bàn.\""],
+        "bình lệ nguyên, trần thái tông thân chinh, voi chiến, ngột lương hợp thai", icon="⚔️",
+        alt=["Thua một trận / chưa phải thua cả nước"]))
+phe(EPS["c4"], {1: [(2.0, 5.6, "Quân Trần", "ly"), (6.0, 9.4, "Quân Mông Cổ", "tong")],
+                2: [(1.0, 4.6, "Trại quân Trần", "ly"), (5.0, 8.6, "Trại quân Mông Cổ", "tong")],
+                4: [(2.0, 5.6, "Vua Trần thân chinh", "ly")],
+                5: [(2.0, 5.6, "Cung thủ Mông Cổ", "tong")],
+                6: [(2.0, 5.6, "Voi chiến quân Trần", "ly")],
+                8: [(2.6, 6.2, "Quân Trần lui về sông", "ly")]})
+
 if __name__ == "__main__":
     for k in sys.argv[1:] or list(EPS):
         build(EPS[k])

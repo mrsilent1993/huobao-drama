@@ -32,8 +32,8 @@
 | | 19h | Chính 2 · Sửa khí giới cả nước | Cả nước / mài giáo một lúc | `mc1258-c2-sua-khi-gioi-ca-nuoc.md` | ✅ |
 | **Chủ Nhật 24/1** | 12h | Nhỏ 3 · Xa nhà ba tuần | Xa nhà ba tuần / em khóc hai lần | `mc1258-n3-xa-nha-ba-tuan.md` | ✅ |
 | | 19h | Chính 3 · Từ thượng nguồn sông Thao | Họ không đến từ phía bắc / mà từ thượng nguồn | `mc1258-c3-tu-thuong-nguon-song-thao.md` | ✅ |
-| **Thứ Hai 25/1** | 12h | Nhỏ 4 · Voi chiến nhà Trần | (dự kiến) Voi to hơn ngựa giặc… / chỉ sợ voi sợ | | ⏳ |
-| | 19h | Chính 4 · Bình Lệ Nguyên | (dự kiến) Vua đích thân ra trận / và… voi quay đầu | | ⏳ |
+| **Thứ Hai 25/1** | 12h | Nhỏ 4 · Voi chiến nhà Trần | Voi to hơn ngựa giặc / chỉ sợ… voi sợ | `mc1258-n4-voi-chien-nha-tran.md` | ✅ |
+| | 19h | Chính 4 · Bình Lệ Nguyên | Vua đích thân ra trận / và… voi quay đầu | `mc1258-c4-binh-le-nguyen.md` | ✅ |
 | **Thứ Ba 26/1** | 12h | Nhỏ 5 · Lui về Phù Lỗ | (dự kiến) Lui có trật tự… / trừ em | | ⏳ |
 | | 19h | Chính 5 · Lê Phụ Trần cứu vua | (dự kiến) Tên bay như mưa / một người lấy ván che vua | | ⏳ |
 | **Thứ Tư 27/1** | 12h | Nhỏ 6 · Dân rời kinh thành | (dự kiến) Bà mang nồi… / em mang cả cái chạn | | ⏳ |
@@ -51,8 +51,8 @@
 
 - **Đã có kịch bản:**
   - 3 video giới thiệu
-  - Tập 1 đến tập 3 (6 file: n1, c1, n2, c2, n3, c3)
-- **Còn lại:** tập 4 đến tập 10 (14 file). Em làm từng ngày khi anh nhắn "tập 4", "tập 5"…
+  - Tập 1 đến tập 4 (8 file: n1, c1, n2, c2, n3, c3, n4, c4)
+- **Còn lại:** tập 5 đến tập 10 (12 file). Em làm từng ngày khi anh nhắn "tập 5", "tập 6"…
 - **Hạn tạo video:** video giới thiệu 1 phải xong trước 15/1. Tập 1 phải xong trước 22/1.
 
 ## Mỗi lần đăng, anh làm theo thứ tự

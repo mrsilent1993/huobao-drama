@@ -78,7 +78,7 @@ Anh duyệt ý nào thì em dựng và điền vào bảng này.
 | Thứ Sáu 22/1 | Nhỏ 1 · Anh Tư lính nhà Trần | Chính 1 · Sứ giả không về | ✅ |
 | Thứ Bảy 23/1 | Nhỏ 2 · Kỵ binh trâu | Chính 2 · Sửa khí giới cả nước | ✅ |
 | Chủ Nhật 24/1 | Nhỏ 3 · Xa nhà ba tuần | Chính 3 · Từ thượng nguồn sông Thao | ✅ |
-| Thứ Hai 25/1 | Nhỏ 4 · Voi chiến nhà Trần | Chính 4 · Bình Lệ Nguyên | ⏳ |
+| Thứ Hai 25/1 | Nhỏ 4 · Voi chiến nhà Trần | Chính 4 · Bình Lệ Nguyên | ✅ |
 | Thứ Ba 26/1 | Nhỏ 5 · Lui về Phù Lỗ | Chính 5 · Lê Phụ Trần cứu vua | ⏳ |
 | Thứ Tư 27/1 | Nhỏ 6 · Dân rời kinh thành | Chính 6 · Thăng Long bỏ trống | ⏳ |
 | Thứ Năm 28/1 | Nhỏ 7 · Ăn gì trên thuyền chạy giặc | Chính 7 · Hai câu trả lời | ⏳ |
@@ -86,6 +86,6 @@ Anh duyệt ý nào thì em dựng và điền vào bảng này.
 | Thứ Bảy 30/1 | Nhỏ 9 · Người đưa tin | Chính 9 · Đêm trước Đông Bộ Đầu | ⏳ |
 | Chủ Nhật 31/1 | Nhỏ 10 · "Giặc Phật" | Chính 10 · Đông Bộ Đầu (tập cuối) | ⏳ |
 
-**Tiến độ Mông Cổ:** xong 3 video giới thiệu và tập 1–3. Còn tập 4–10 (14 file), em làm từng ngày khi anh nhắn "tập 4", "tập 5"…
+**Tiến độ Mông Cổ:** xong 3 video giới thiệu và tập 1–4. Còn tập 5–10 (12 file), em làm từng ngày khi anh nhắn "tập 5", "tập 6"…
 
 Chi tiết hook và tên file từng tập Mông Cổ: `mong-co-1258/LICH-DANG.md`.

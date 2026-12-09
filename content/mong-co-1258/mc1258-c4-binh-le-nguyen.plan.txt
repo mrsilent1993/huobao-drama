@@ -1,0 +1,33 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-c4-binh-le-nguyen.plan.txt mc1258-c4-binh-le-nguyen.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Vua đích thân ra trận / và… voi quay đầu
+end: Follow để xem / Lê Phụ Trần cứu vua →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: mc1258-c4-binh-le-nguyen-1.mp4 | Bình Lệ Nguyên · tháng Chạp 1257
+clip: mc1258-c4-binh-le-nguyen-2.mp4 | 
+clip: mc1258-c4-binh-le-nguyen-3.mp4 | 
+clip: mc1258-c4-binh-le-nguyen-4.mp4 | Vua Trần thân chinh
+clip: mc1258-c4-binh-le-nguyen-5.mp4 | Theo Nguyên sử
+clip: mc1258-c4-binh-le-nguyen-6.mp4 | 
+clip: mc1258-c4-binh-le-nguyen-7.mp4 | 
+clip: mc1258-c4-binh-le-nguyen-8.mp4 | Quân Trần lui | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Tháng Chạp năm 1257, / hai đạo quân / dàn trận đối mặt / trên cánh đồng rộng / Bình Lệ Nguyên.
+sub: 2 | 0.8-9.2 | Đêm trước trận, / lửa trại hai bên / sáng kín cánh đồng, / cách nhau / chỉ vài dặm ruộng.
+sub: 3 | 0.4-9.2 | Hàng voi / như núi di động. / Em đứng sau voi, / nồi cơm / buộc chặt sau lưng. / Cấm có tiếng choang nào.
+sub: 4 | 0.8-9.2 | Vua Trần Thái Tông / đích thân ra trận, / đứng giữa hàng quân / đốc chiến, / tên bay sát người / vẫn không lùi.
+sub: 5 | 0.8-9.2 | Tướng Mông Cổ / ra lệnh cho cung thủ: / dồn hết tên / vào chân / những con voi đi đầu.
+sub: 6 | 0.8-9.2 | Voi trúng tên / hoảng loạn quay đầu, / lao ngược vào / hàng quân phía sau. / Trận tuyến / vỡ ra từng mảng.
+sub: 7 | 0.4-9.2 | Voi quay đầu, / cả hàng dạt ra. / Em ôm nồi chạy, / nhanh nhất đời em. / Hóa ra / không phải tại cái nồi.
+sub: 8 | 0.4-9.2 | Chiều ấy, / cả đạo quân lui về. / Cai đội bảo: / thua một trận / chưa phải thua cả nước. / Em vẫn còn nồi.
+
+chu: 1 | 2.0-5.6 | Quân Trần | ly
+chu: 1 | 6.0-9.4 | Quân Mông Cổ | tong
+chu: 2 | 1.0-4.6 | Trại quân Trần | ly
+chu: 2 | 5.0-8.6 | Trại quân Mông Cổ | tong
+chu: 4 | 2.0-5.6 | Vua Trần thân chinh | ly
+chu: 5 | 2.0-5.6 | Cung thủ Mông Cổ | tong
+chu: 6 | 2.0-5.6 | Voi chiến quân Trần | ly
+chu: 8 | 2.6-6.2 | Quân Trần lui về sông | ly
