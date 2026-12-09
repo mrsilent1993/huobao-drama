@@ -383,40 +383,55 @@ SC["TS"] = S("Thượng nguồn sông Thao, tháng Chạp",
              "silver thread, layers of mist, far up the valley a brown haze of dust over a long column of tiny riders",
              f"high wind, a far rumble of hooves, {EPIC} rising")
 
-# ═════════════════ Tập nhỏ 2 · Ngựa Mông Cổ (23/1, 12h) ═════════════════
+# ═════════════════ Tập nhỏ 2 · Kỵ binh trâu (23/1, 12h) ═════════════════
+# 09/12: anh chê bản đầu không hài ("đi nói không thì phải nói hài") → viết lại hẳn: Anh Tư luyện "kỵ binh" bằng con
+# trâu của đồn. Khung hài: gieo (giặc mấy ngựa, đồn mình một con trâu) → đẩy (cưỡi trâu luyện kỵ binh) → lật (trâu nằm
+# xuống vũng bùn) → chốt (cai đội: kỵ binh trâu chưa đánh được giặc nhưng cày được ruộng).
+SC["BGT"] = dict(SC["BG"], name="Chòi canh biên giới, con trâu của đồn",
+                 lock=SC["BG"]["lock"].replace("SCENE BG", "SCENE BGT") + " A big sleepy grey water buffalo with a rope "
+                 "through its nose is tied to a post beside a wide mud puddle near the hut.",
+                 img=SC["BG"]["img"].replace(", {FACE}", ", a big sleepy grey water buffalo tied to a post beside a wide "
+                                              "mud puddle, {FACE}"))
 _W2 = ("walk-and-talk: " + NOI_CAM + "cold misty morning on the ridge; in the background soldiers sharpen bamboo stakes, "
-       "the trader leads his pack horse along the trail, mist rolls in the valley below; ")
-ep("n2", "2", "ngua-mong-co", "Ngựa Mông Cổ", "late 1257, a Trần border watch post above the Thao river",
-   "Mỗi lính Mông Cổ / dắt theo mấy con ngựa", "Tối nay 19h / Sửa khí giới cả nước →", [
-       C("BG", "tu", 0.4, "Ra biên giới rồi. / Nghe người buôn kể: / lính Mông Cổ / mỗi người / dắt theo mấy con ngựa.",
-         "medium shot, 50mm; " + _W2 + "he walks beside the trader's laden pack horse, pats its neck, then counts on his "
-         "fingers one, two, three with wide eyes; the trader never speaks; only Anh Tư speaks",
-         "Anh Tư counting three fingers beside the pack horse", label="Biên giới · cuối năm 1257"),
-       C("BG", "tu", 0.4, "Một con cưỡi, / một con thồ, / mệt thì đổi con khác. / Em thì có / mỗi đôi chân… / không đổi được.",
-         _W2 + "he mimes riding, then carrying, then swapping, hopping from one foot to the other; then looks down at "
-         "his own bare muddy feet and lifts one of them sadly; only Anh Tư speaks",
-         "Anh Tư looking down at his bare muddy feet"),
-       C("BG", "tu", 0.4, "Ăn trên lưng ngựa, / nghỉ trên lưng ngựa. / Họ sống trên lưng ngựa / còn nhiều hơn / em sống / trên mặt đất.",
-         _W2 + "he passes the pack horse again and eyes its back as if measuring it for a bed, then stamps the ground "
-         "with his foot to test it; only Anh Tư speaks",
-         "Anh Tư stamping the ground with his foot"),
-       C("BG", "tu", 0.4, "Cai đội bảo: / ngựa nhanh mấy / cũng phải lội sông. / Sông này, / người mình bơi từ bé… / trừ em.",
-         "one continuous shot: medium, 50mm, Anh Tư stops at the edge of the ridge and points down at the river with "
-         "confidence, then remembers, drops his hand and admits it to the camera with a sheepish face; then a slow crane up "
-         "and backward, the bamboo watchtower as the foreground anchor, reveals the vast Thao river valley, the silver "
-         "river winding between the ridges in layers of mist, Anh Tư tiny on the ridge; only Anh Tư speaks",
-         "the vast misty river valley, Anh Tư tiny on the ridge", chuyen="fadeblack:0.4"),
-   ], ["Tập nhỏ 12h ngày 23/1. Nối tập 1 (\"mai ra biên giới canh tiếp\"): Anh Tư đã lên chòi canh biên giới trên núi, nhìn xuống thung lũng sông Thao.",
-       "**Mạch (Anh Tư đi dọc lối mòn trên núi, nói liền mạch):** nghe người buôn kể lính Mông Cổ mỗi người dắt mấy con ngựa → \"mệt thì đổi con khác, em có mỗi đôi chân không đổi được\" → \"họ sống trên lưng ngựa còn nhiều hơn em sống trên mặt đất\" → cai đội: \"ngựa nhanh mấy cũng phải lội sông; sông này người mình bơi từ bé…\" → \"trừ em\" (gọi lại chuyện Anh Tư không biết bơi ở loạt Như Nguyệt), cẩu lên lộ cả thung lũng."],
-   ["**Sử và hiểu biết chung (B):** kỵ binh Mông Cổ thường mang nhiều ngựa dự bị mỗi người để thay đổi khi hành quân xa.",
-    "**Truyền tụng (C):** \"ăn, nghỉ trên lưng ngựa\" là lời kể, Anh Tư nói lại như chuyện nghe đồn.",
-    "**Hư cấu:** người buôn, lời Anh Tư."],
-   dang("Ngựa Mông Cổ", "Ra biên giới, Anh Tư nghe người buôn kể: lính Mông Cổ mỗi người dắt theo mấy con ngựa 🐎 Một con cưỡi, một con thồ, mệt thì đổi. Anh Tư có mỗi đôi chân, không đổi được. Cai đội bảo: ngựa nhanh mấy cũng phải lội sông… mà sông này người mình bơi từ bé. Trừ Anh Tư.",
-        "Bạn có biết ngựa Mông Cổ khác ngựa thường thế nào không?", "Tối nay 19h: tập 2 \"Sửa khí giới cả nước\" ⚒️",
-        ["(Hỏi ngựa) \"Kỵ binh Mông Cổ hay mang nhiều ngựa dự bị để thay khi đi xa; con số mỗi người mấy con thì sách ghi khác nhau.\""],
-        "ngựa mông cổ, kỵ binh mông cổ, biên giới nhà trần", icon="🐎", alt=["Em có mỗi đôi chân / không đổi được"]),
+       "one hangs washing on the palisade, mist rolls in the valley below; ")
+ep("n2", "2", "ky-binh-trau", "Kỵ binh trâu", "late 1257, a Trần border watch post above the Thao river",
+   "Giặc có ngựa… / đồn mình có một con trâu", "Tối nay 19h / Sửa khí giới cả nước →", [
+       C("BGT", "tu", 0.4, "Nghe đồn lính Mông Cổ / mỗi người mấy con ngựa. / Đồn mình / cả chòi / có đúng… một con trâu.",
+         "medium shot, 50mm; " + _W2 + "he counts several horses on his fingers with wide eyes, then stops beside the "
+         "big sleepy buffalo tied at the post, which slowly turns its head and stares at him, chewing; he points at it "
+         "with a flat face; only Anh Tư speaks",
+         "Anh Tư pointing at the chewing buffalo, flat face", label="Biên giới · cuối năm 1257"),
+       C("BGT", "tu", 0.4, "Em quyết / luyện thành kỵ binh. / Ngựa không có, / thì cưỡi trâu. / Trâu cũng bốn chân, / chỉ hơi… chậm.",
+         "medium shot, 50mm, the camera keeps the same distance, one continuous shot: Anh Tư unties the rope, climbs "
+         "onto the buffalo's broad back with great effort, sits up straight like a general, raises a bamboo stick like a "
+         "sabre and speaks to the camera proudly during a slow push-in toward his proud face; the buffalo does not move at all; only Anh Tư speaks",
+         "Anh Tư sitting proudly on the motionless buffalo, stick raised"),
+       C("BGT", "tu", 0.4, "Hô một tiếng: xung phong! / Trâu nhìn em, / nhai cỏ, / rồi nằm xuống / giữa vũng bùn. / Cả đồn vỗ tay.",
+         "medium-wide shot, 35mm, locked camera: Anh Tư kicks his heels and points the stick forward; the buffalo turns "
+         "its head, looks back at him, keeps chewing, walks two slow steps into the mud puddle and lies down in it with a "
+         "big splash, Anh Tư still on its back, sinking to the waist; behind him the soldiers stop working and clap; on the "
+         "last words a comic snap zoom onto Anh Tư's mud-splattered face; only Anh Tư speaks",
+         "Anh Tư in the mud on the lying buffalo, soldiers clapping"),
+       C("BGT", "tu", 0.4, "Cai đội bảo: / kỵ binh trâu / chưa đánh được giặc… / nhưng cày được ruộng. / Từ mai / mày đi cày.",
+         "one continuous shot: medium, 50mm, the squad leader walks into frame and drops a wooden plough yoke onto Anh "
+         "Tư's muddy shoulder without a word; Anh Tư, covered in mud, looks at the yoke, then at the camera, deadpan; "
+         "then a slow crane up and backward, the bamboo watchtower as the foreground anchor, reveals the whole ridge, Anh "
+         "Tư and the buffalo tiny in the mud, and the vast Thao river valley in layers of mist; only Anh Tư speaks",
+         "the vast misty valley, Anh Tư and the buffalo tiny in the mud", chuyen="fadeblack:0.4"),
+   ], ["Tập nhỏ 12h ngày 23/1. Nối tập 1 (\"mai ra biên giới canh tiếp\"): Anh Tư đã ở chòi canh biên giới trên núi, nhìn xuống thung lũng sông Thao.",
+       "**Làm lại 09/12 cho hài (anh dặn: đi nói thì phải nói hài).** Khung hài 4 nhịp, mỗi clip có một cái cười bằng hình:",
+       "1. Gieo: lính Mông Cổ mỗi người mấy con ngựa, \"đồn mình cả chòi có đúng… một con trâu\" (trâu quay sang nhìn, nhai).",
+       "2. Đẩy: \"em quyết luyện thành kỵ binh, ngựa không có thì cưỡi trâu… trâu cũng bốn chân, chỉ hơi chậm\" (ngồi oai như tướng, trâu không nhúc nhích).",
+       "3. Lật: \"hô một tiếng xung phong! trâu nhìn em, nhai cỏ, rồi nằm xuống giữa vũng bùn, cả đồn vỗ tay\" (zoom giật vào mặt dính bùn).",
+       "4. Chốt: \"cai đội bảo: kỵ binh trâu chưa đánh được giặc… nhưng cày được ruộng. Từ mai mày đi cày\" (cai đặt cái ách lên vai), cẩu lên lộ cả thung lũng."],
+   ["**Sử và hiểu biết chung (B):** kỵ binh Mông Cổ thường mang nhiều ngựa dự bị mỗi người khi hành quân xa; quân Trần chủ yếu là bộ binh và thủy binh.",
+    "**Hư cấu:** con trâu, toàn bộ lời Anh Tư."],
+   dang("Kỵ binh trâu", "Nghe đồn lính Mông Cổ mỗi người mấy con ngựa, còn đồn của Anh Tư có đúng một con trâu 🐃 Anh Tư quyết luyện thành kỵ binh: hô xung phong, trâu nhìn, nhai cỏ, rồi nằm xuống giữa vũng bùn. Cai đội bảo: kỵ binh trâu chưa đánh được giặc… nhưng cày được ruộng.",
+        "Bạn chọn cưỡi ngựa Mông Cổ hay trâu nhà mình?", "Tối nay 19h: tập 2 \"Sửa khí giới cả nước\" ⚒️",
+        ["(Hỏi ngựa) \"Kỵ binh Mông Cổ hay mang nhiều ngựa dự bị khi đi xa; quân Trần mạnh về bộ binh và thủy binh.\""],
+        "kỵ binh mông cổ, cưỡi trâu, lính nhà trần", icon="🐃", alt=["Kỵ binh trâu / chưa đánh được giặc"]),
    loai="tập nhỏ", gio="12h trưa", lien_tuc=True)
-phe(EPS["n2"], {1: [(0.6, 4.0, "Chòi canh quân Trần", "ly")]})
+phe(EPS["n2"], {1: [(0.6, 4.0, "Đồn biên giới quân Trần", "ly")]})
 
 # ═════════════════ Tập chính 2 · Sửa khí giới cả nước (23/1, 19h) ═════════════════
 ep("c2", "2", "sua-khi-gioi-ca-nuoc", "Sửa khí giới cả nước", "autumn and winter 1257, Đại Việt prepares for the Mongol invasion",

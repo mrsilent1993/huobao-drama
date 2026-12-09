@@ -1,0 +1,18 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-n2-ky-binh-trau.plan.txt mc1258-n2-ky-binh-trau.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Giặc có ngựa… / đồn mình có một con trâu
+end: Tối nay 19h / Sửa khí giới cả nước →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: mc1258-n2-ky-binh-trau-1.mp4 | Biên giới · cuối năm 1257
+clip: mc1258-n2-ky-binh-trau-2.mp4 |  | chuyen=cat
+clip: mc1258-n2-ky-binh-trau-3.mp4 |  | chuyen=cat
+clip: mc1258-n2-ky-binh-trau-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Nghe đồn lính Mông Cổ / mỗi người mấy con ngựa. / Đồn mình / cả chòi / có đúng… một con trâu.
+sub: 2 | 0.4-9.2 | Em quyết / luyện thành kỵ binh. / Ngựa không có, / thì cưỡi trâu. / Trâu cũng bốn chân, / chỉ hơi… chậm.
+sub: 3 | 0.4-9.2 | Hô một tiếng: xung phong! / Trâu nhìn em, / nhai cỏ, / rồi nằm xuống / giữa vũng bùn. / Cả đồn vỗ tay.
+sub: 4 | 0.4-9.2 | Cai đội bảo: / kỵ binh trâu / chưa đánh được giặc… / nhưng cày được ruộng. / Từ mai / mày đi cày.
+
+chu: 1 | 0.6-4.0 | Đồn biên giới quân Trần | ly
