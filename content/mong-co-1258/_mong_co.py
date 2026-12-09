@@ -497,6 +497,155 @@ phe(EPS["c2"], {4: [(2.0, 5.6, "Quân Trần luyện voi", "ly")],
                 7: [(2.0, 5.6, "Quân Mông Cổ tiến vào", "tong")],
                 8: [(0.6, 4.0, "Chòi canh quân Trần", "ly")]})
 
+# ───────────── Ngày 24/1 ─────────────
+E.WHO.update(mg="A YOUNG MONGOL SOLDIER (unnamed, fictional)")
+E.NAME.update(mg="Lính Mông Cổ trẻ")
+E.VOICE.update(mg=("a quiet, tired young male voice in his early 20s, speaking Vietnamese slowly with a slight foreign "
+                   "accent, gentle and homesick, never comic"))
+SC["DE"] = S("Đỉnh đèo biên giới, kỵ binh Mông Cổ",
+             "SCENE DE: a high mountain pass on the border at golden dawn in the last lunar month of 1257: a bare rocky "
+             "ridge line against a bright golden sky, a line of Mongol riders on small sturdy horses appears over the crest, "
+             "seen from below; below them the deep valley of the Thao river full of mist.",
+             "Epic low-angle golden dawn shot of a bare rocky ridge line against a bright golden sky, a line of riders in "
+             "fur-trimmed robes on small sturdy horses appearing over the crest, a deep misty valley below",
+             f"wind on the pass, hooves on rock, horses snorting, {EPIC} rising")
+SC["MT"] = S("Trại đêm của quân Mông Cổ trong thung lũng ẩm",
+             "SCENE MT (keep IDENTICAL in every clip of this scene): a Mongol night camp in a damp jungle valley by the Thao "
+             "river, cold drizzle: small cooking fires under dripping trees, small horses with wet manes tethered in rows, "
+             "round felt tents dark with rain; a YOUNG MONGOL SOLDIER, unnamed, in his early 20s, in a wet fur-trimmed deel "
+             "robe, sits on a saddle by a small fire drying his bowstring.",
+             "Cinematic night shot of a damp jungle valley camp in cold drizzle, small cooking fires under dripping trees, "
+             "small horses with wet manes in rows, rain-dark round felt tents, a young soldier in a wet fur-trimmed robe "
+             "sitting on a saddle by a small fire drying his bowstring",
+             "drizzle on leaves, a small fire hissing, horses shifting, a far throat-song hum")
+SC["LHI"] = S("Lửa hiệu trên các đỉnh núi, đêm",
+              "SCENE LHI: the northern mountains of Đại Việt at blue hour, seen from very high: ridge after ridge fading "
+              "toward the delta, and on the peaks one signal fire after another lighting up in a long chain toward the "
+              "plains, each a warm point with a thin column of smoke against the deep cobalt sky.",
+              "Epic very high aerial at blue hour of ridge after ridge of mountains fading toward a delta, a long chain "
+              "of signal fires on the peaks with thin columns of smoke against a deep cobalt sky",
+              f"high wind, far drums echoing, {EPIC} low")
+SC["XQ"] = S("Đoàn quân vua rời Thăng Long rạng sáng",
+             "SCENE XQ: the great gate of the Thăng Long citadel at misty dawn in 1257, seen from above and behind: a long "
+             "column of Trần soldiers with spears and rattan shields and a line of war elephants march out of the gate and "
+             "along the road north-west; in the middle of the column, far away and blurred, the king rides on a tall "
+             "elephant under a plain parasol; townspeople line the road in silence.",
+             "Epic misty-dawn shot from above and behind of a long column of soldiers with spears and rattan shields and a "
+             "line of war elephants marching out of a great citadel gate along a road, far in the middle a blurred figure "
+             "on a tall elephant under a plain parasol, townspeople lining the road",
+             f"marching feet, elephants, a single deep drum, {EPIC}")
+SC["DQ"] = S("Đường núi xuống Bình Lệ Nguyên lúc hoàng hôn",
+             "SCENE DQ (keep IDENTICAL in every clip of this scene): a mountain trail descending toward a wide plain (Bình "
+             "Lệ Nguyên) at golden dusk in 1257: a column of Trần soldiers from the border post walks down with spears and "
+             f"bundles; at the end of the column Anh Tư leads the big grey water buffalo by its nose rope; {CAI}; far below "
+             "on the plain the camp of the Trần army with war elephants and many campfires in the evening mist.",
+             "Cinematic golden-dusk shot of a mountain trail descending toward a wide misty plain, a column of soldiers "
+             "with spears and bundles walking down, at the end {FACE}, leading a big grey water buffalo by its nose rope, "
+             "far below a vast army camp with war elephants and campfires",
+             "footsteps on the trail, the buffalo's bell, evening insects, far drums")
+
+# ═════════════════ Tập nhỏ 3 · Xa nhà ba tuần (24/1, 12h) ═════════════════
+_W3 = ("walk-and-talk: " + NOI_CAM + "grey misty afternoon on the ridge; in the background the buffalo chews by its post, "
+       "a soldier mends a sandal, another stirs a rice pot over a small fire; ")
+ep("n3", "3", "xa-nha-ba-tuan", "Xa nhà ba tuần", "the last lunar month of 1257, a Trần border watch post above the Thao river",
+   "Xa nhà ba tuần / em khóc hai lần", "Tối nay 19h / Từ thượng nguồn →", [
+       C("BGT", "tu", 0.4, "Lên biên giới / được ba tuần, / em nhớ nhà / khóc hai lần. / Một lần nhớ mẹ, / một lần nhớ… nồi cơm.",
+         "medium shot, 50mm; " + _W3 + "he holds up two fingers, then looks longingly at the rice pot bubbling on the "
+         "fire as he passes and swallows; only Anh Tư speaks",
+         "Anh Tư gazing longingly at the rice pot", label="Biên giới · tháng Chạp 1257"),
+       C("BGT", "tu", 0.4, "Nghe người buôn kể: / lính Mông Cổ / đi từ thảo nguyên / đến đây / mất mấy năm trời.",
+         _W3 + "he stops, turns to look north-west at the endless blue ridges, and counts on his fingers, then runs out "
+         "of fingers and stares at his hands; only Anh Tư speaks",
+         "Anh Tư staring at his hands, out of fingers"),
+       C("BGT", "tu", 0.4, "Mấy năm… / em mới ba tuần / đã khóc hai lần. / Họ mà như em / thì thảo nguyên / ngập nước mắt rồi.",
+         _W3 + "his lip trembles, he wipes his eyes dramatically with his sleeve; a soldier behind him silently hands him a "
+         "rag, then takes it back to wipe the rice pot lid; only Anh Tư speaks",
+         "Anh Tư wiping his eyes, a soldier taking the rag back"),
+       C("BGT", "tu", 0.4, "Cai đội bảo: / nhớ nhà là tốt, / nhớ nhà thì / giữ nhà cho chặt. / Rồi giao em / gác thêm hai đêm.",
+         "one continuous shot: medium, 50mm, the squad leader pats Anh Tư's shoulder kindly, then hands him the spear and "
+         "points at the watchtower; Anh Tư's face falls and he looks at the camera; then a slow crane up and backward, "
+         "the watchtower as the foreground anchor, reveals the whole ridge and the vast valley of the Thao river in grey "
+         "mist, Anh Tư climbing the tower ladder, tiny; only Anh Tư speaks",
+         "the vast misty valley, Anh Tư tiny climbing the watchtower", chuyen="fadeblack:0.4"),
+   ], ["Tập nhỏ 12h ngày 24/1. Đi và nói, khung hài 4 nhịp:",
+       "1. Gieo: lên biên giới ba tuần, khóc hai lần: \"một lần nhớ mẹ, một lần nhớ… nồi cơm\".",
+       "2. Đẩy: lính Mông Cổ đi từ thảo nguyên đến đây mất mấy năm trời (Anh Tư đếm hết ngón tay).",
+       "3. Lật: \"em mới ba tuần đã khóc hai lần, họ mà như em thì thảo nguyên ngập nước mắt rồi\" (lính đưa giẻ lau mắt rồi lấy lại lau vung nồi).",
+       "4. Chốt: cai đội: \"nhớ nhà thì giữ nhà cho chặt\", rồi giao gác thêm hai đêm; cẩu lên lộ thung lũng.",
+       "Lính Mông Cổ chỉ được nhắc tới, dựng thông cảm (người lính xa nhà); cái cười nhắm vào Anh Tư."],
+   ["**Sử chép (A/B):** đạo quân Ngột Lương Hợp Thai đánh Đại Lý (Vân Nam) từ năm 1253 rồi mới xuống Đại Việt cuối năm 1257, nên lính đã xa thảo nguyên nhiều năm.",
+    "**Hư cấu:** toàn bộ lời Anh Tư."],
+   dang("Xa nhà ba tuần", "Lên biên giới ba tuần, Anh Tư nhớ nhà khóc hai lần: một lần nhớ mẹ, một lần nhớ… nồi cơm 🍚 Nghe kể lính Mông Cổ đi từ thảo nguyên đến đây mất mấy năm trời. Họ mà như Anh Tư thì thảo nguyên ngập nước mắt rồi. Cai đội bảo: nhớ nhà thì giữ nhà cho chặt… rồi giao gác thêm hai đêm.",
+        "Bạn xa nhà lâu nhất bao lâu?", "Tối nay 19h: tập 3 \"Từ thượng nguồn sông Thao\" 🐎",
+        ["(Hỏi mấy năm) \"Đạo quân này đánh Đại Lý từ năm 1253, cuối năm 1257 mới xuống Đại Việt.\""],
+        "lính mông cổ, xa nhà, lính nhà trần", icon="🍚", alt=["Một lần nhớ mẹ / một lần nhớ nồi cơm"]),
+   loai="tập nhỏ", gio="12h trưa", lien_tuc=True)
+
+# ═════════════════ Tập chính 3 · Từ thượng nguồn sông Thao (24/1, 19h) ═════════════════
+ep("c3", "3", "tu-thuong-nguon-song-thao", "Từ thượng nguồn sông Thao", "the last lunar month of 1257, the Mongol army comes down the Thao river",
+   "Họ không đến từ phía bắc / mà từ thượng nguồn", "Follow để xem / Bình Lệ Nguyên →", [
+       C("DE", "narr", 0.8, "Tháng Chạp năm 1257, / quân Mông Cổ / từ Vân Nam / theo sông Thao / tràn xuống Đại Việt.",
+         "Low angle, 35mm, camera slightly below eye height, golden dawn: riders appear one after another over the bare "
+         "crest as dark silhouettes against the bright golden sky, limbs and bows clearly separated, horses' breath "
+         "misting in the cold air; a very slow push-in; the line of silhouettes stretches along the whole ridge; nobody's face is seen",
+         "the line of rider silhouettes along the golden crest", label="Biên giới tây bắc · tháng Chạp 1257"),
+       C("TS", "narr", 0.8, "Ngày đi, / đêm nghỉ, / đoàn ngựa / lần theo bờ sông / như một sợi chỉ / chạy dài qua núi.",
+         "Time-lapse, LOCKED camera very high above the valley, no zoom, no pan, no cut: days and nights flash by, cloud "
+         "shadows race over the ridges, mist fills and drains the valley; the thin dark column of tiny riders threads "
+         "down along the river road from the top of the frame toward the bottom, the dust haze moving with it; at night "
+         "small campfires appear along the river and vanish at dawn; the ridges and the river never move",
+         "the thread of riders reaching the bottom of the valley at dusk"),
+       C("MT", "mg", 0.4, "Ở nhà tôi, / cỏ mọc đến chân trời. / Ở đây / chỉ có núi, / rừng, / và mưa không dứt.",
+         "Medium, 50mm, low-key firelight from the small fire as the one warm pool of light, deep shadow around, cold "
+         "rain backlit into silver streaks, a thin vapour rising from his wet robe: the young Mongol soldier dries his "
+         "bowstring over the fire and speaks quietly, looking into the dark trees, tired and human, with dignity, never "
+         "mocked; a very slow push-in; only he speaks",
+         "the young soldier looking into the dark rain, the small fire", label="Trại quân Mông Cổ · dựng lại"),
+       C("LHI", "narr", 0.8, "Lửa hiệu / truyền từ núi này / sang núi khác. / Chỉ vài ngày, / tin giặc / đã về đến kinh thành.",
+         "Aerial, very high, slow and level, blue hour: the mountains read like a map; on the nearest peak a signal fire "
+         "flares, then the next ridge, then the next, a chain of warm points with thin smoke racing away toward the dim "
+         "delta on the horizon; the camera drifts with the chain and never descends",
+         "the chain of signal fires reaching the far delta"),
+       C("XQ", "narr", 0.8, "Vua Trần Thái Tông / quyết định / thân chinh, / đem quân lên / chặn giặc / ở Bình Lệ Nguyên.",
+         "One continuous slow crane up, about 6 seconds, misty dawn: it starts low behind the swaying grey back and ear of "
+         "a war elephant as the foreground anchor; the camera rises over it and eases backward to reveal the long column "
+         "of soldiers and elephants marching out of the citadel gate into the mist, the king far away on a tall elephant "
+         "under a plain parasol, small and blurred, the silent townspeople lining the road",
+         "the long column leaving the citadel into the mist, the king far and blurred", label="Thăng Long"),
+       C("DQ", "tu", 0.4, "Đồn rút về / nhập đại quân. / Ai cũng mang / giáo với khiên, / riêng em / dắt theo… con trâu.",
+         "follow shot then turn: the camera trails the column down the mountain trail at walking pace, golden dusk, then "
+         "comes round to Anh Tư at the very end, pulling with both hands on the nose rope of the big grey buffalo, which "
+         "plants its feet and refuses to move; he speaks to the camera, out of breath; only Anh Tư speaks",
+         "Anh Tư pulling the stubborn buffalo on the trail", label="Đường về Bình Lệ Nguyên"),
+       C("DQ", "cai", 0.4, "Thằng Tư! / Mày định / cưỡi trâu ra trận à? / Thả nó về làng, / nó còn phải cày!",
+         "over-the-shoulder, 50mm, golden dusk: from behind Anh Tư's shoulder (soft in the foreground) onto the squad "
+         "leader, sharp, who has walked back up the trail; he points at the buffalo, then back up the trail toward the "
+         "villages; only the squad leader speaks",
+         "the squad leader pointing back up the trail"),
+       C("DQ", "tu", 0.4, "Em thả trâu về. / Nó đi một mạch, / không ngoái lại. / Hóa ra / nó mới là đứa / nhớ nhà nhất đồn.",
+         "one continuous shot, golden dusk: medium, 50mm, Anh Tư unties the rope; the buffalo immediately turns and trots "
+         "back up the trail without looking back; Anh Tư watches it go, then looks at the camera, betrayed; then a slow "
+         "crane up and backward, the trail's pine tree as the foreground anchor, reveals the wide plain of Bình Lệ Nguyên "
+         "below in the evening mist, the vast Trần camp with war elephants and campfires, and far to the north-west a "
+         "brown dust haze rising; Anh Tư tiny on the trail; only Anh Tư speaks",
+         "the vast camp on the misty plain, the dust haze far away, Anh Tư tiny on the trail", chuyen="fadeblack:0.5"),
+   ], ["Tập chính 19h ngày 24/1. **Chuẩn hoành tráng:** clip 1 góc thấp, kỵ binh thành bóng đen trên đỉnh đèo vàng; clip 2 ⏱ time-lapse máy khóa: đoàn ngựa như sợi chỉ lần xuống thung lũng qua nhiều ngày; clip 4 bay cao, lửa hiệu nối nhau từ núi về đồng bằng lúc giờ xanh; clip 5 cẩu lên từ lưng voi lộ đoàn quân vua rời kinh trong sương; clip 8 cẩu lên lộ cả đồng Bình Lệ Nguyên, đại quân Trần và bụi giặc phía xa.",
+       "**Mạch:** quân Mông Cổ theo sông Thao tràn xuống → ⏱ ngày đi đêm nghỉ, như sợi chỉ qua núi → lính Mông Cổ trẻ bên lửa trong mưa: \"ở nhà tôi cỏ mọc đến chân trời, ở đây chỉ có núi, rừng và mưa\" (dựng thông cảm) → lửa hiệu báo tin về kinh → vua Trần Thái Tông thân chinh lên Bình Lệ Nguyên → Anh Tư rút về nhập đại quân, \"ai cũng mang giáo với khiên, riêng em dắt theo con trâu\" (gọi lại tập nhỏ 2) → cai đội: \"thả nó về làng, nó còn phải cày\" → \"nó đi một mạch không ngoái lại, hóa ra nó mới là đứa nhớ nhà nhất đồn\" (gọi lại tập nhỏ 3)."],
+   ["**Sử chép (A):** tháng Chạp năm Đinh Tỵ, quân Mông Cổ do Ngột Lương Hợp Thai từ Vân Nam theo sông Thao tiến xuống; vua Trần Thái Tông thân chinh, đóng quân chặn ở Bình Lệ Nguyên (*Toàn thư*).",
+    "**Sử chép (A):** trước đó Trần Quốc Tuấn được giao đem quân giữ biên giới phía tây bắc (video không nêu tên, không đưa lên hình).",
+    "**Dựng hình:** lửa hiệu trên núi, người lính Mông Cổ trẻ (hư cấu, không tên), con trâu."],
+   dang("Từ thượng nguồn sông Thao", "Tháng Chạp năm 1257, quân Mông Cổ không đến từ phía bắc mà từ Vân Nam, theo sông Thao tràn xuống 🐎 Lửa hiệu truyền từ núi này sang núi khác, vua Trần Thái Tông thân chinh lên Bình Lệ Nguyên. Còn Anh Tư rút về nhập đại quân… dắt theo con trâu.",
+        "Bạn có biết Bình Lệ Nguyên nay ở đâu không?", "Tập 4: \"Bình Lệ Nguyên\" ⚔️",
+        ["(Hỏi đường tiến) \"Sử chép quân Mông Cổ từ Vân Nam theo sông Thao xuống; video không nêu số quân.\"",
+         "(Hỏi Bình Lệ Nguyên) \"Các nhà nghiên cứu thường xác định ở vùng Vĩnh Phúc ngày nay, vẫn còn bàn.\""],
+        "sông thao, ngột lương hợp thai, trần thái tông thân chinh, bình lệ nguyên", icon="🐎",
+        alt=["Ai cũng mang giáo khiên / riêng em dắt con trâu"]))
+phe(EPS["c3"], {1: [(2.0, 5.6, "Kỵ binh Mông Cổ", "tong")],
+                3: [(0.6, 4.0, "Trại quân Mông Cổ", "tong")],
+                4: [(2.0, 5.6, "Lửa hiệu quân Trần", "ly")],
+                5: [(2.0, 5.6, "Vua Trần thân chinh", "ly")],
+                8: [(2.6, 6.2, "Đại quân Trần", "ly"), (6.6, 9.4, "Bụi quân Mông Cổ", "tong")]})
+
 if __name__ == "__main__":
     for k in sys.argv[1:] or list(EPS):
         build(EPS[k])

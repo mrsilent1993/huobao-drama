@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-n3-xa-nha-ba-tuan.plan.txt mc1258-n3-xa-nha-ba-tuan.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Xa nhà ba tuần / em khóc hai lần
+end: Tối nay 19h / Từ thượng nguồn →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: mc1258-n3-xa-nha-ba-tuan-1.mp4 | Biên giới · tháng Chạp 1257
+clip: mc1258-n3-xa-nha-ba-tuan-2.mp4 |  | chuyen=cat
+clip: mc1258-n3-xa-nha-ba-tuan-3.mp4 |  | chuyen=cat
+clip: mc1258-n3-xa-nha-ba-tuan-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Lên biên giới / được ba tuần, / em nhớ nhà / khóc hai lần. / Một lần nhớ mẹ, / một lần nhớ… nồi cơm.
+sub: 2 | 0.4-9.2 | Nghe người buôn kể: / lính Mông Cổ / đi từ thảo nguyên / đến đây / mất mấy năm trời.
+sub: 3 | 0.4-9.2 | Mấy năm… / em mới ba tuần / đã khóc hai lần. / Họ mà như em / thì thảo nguyên / ngập nước mắt rồi.
+sub: 4 | 0.4-9.2 | Cai đội bảo: / nhớ nhà là tốt, / nhớ nhà thì / giữ nhà cho chặt. / Rồi giao em / gác thêm hai đêm.

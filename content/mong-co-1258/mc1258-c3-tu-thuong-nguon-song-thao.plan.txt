@@ -1,0 +1,31 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-c3-tu-thuong-nguon-song-thao.plan.txt mc1258-c3-tu-thuong-nguon-song-thao.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Họ không đến từ phía bắc / mà từ thượng nguồn
+end: Follow để xem / Bình Lệ Nguyên →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: mc1258-c3-tu-thuong-nguon-song-thao-1.mp4 | Biên giới tây bắc · tháng Chạp 1257
+clip: mc1258-c3-tu-thuong-nguon-song-thao-2.mp4 | 
+clip: mc1258-c3-tu-thuong-nguon-song-thao-3.mp4 | Trại quân Mông Cổ · dựng lại
+clip: mc1258-c3-tu-thuong-nguon-song-thao-4.mp4 | 
+clip: mc1258-c3-tu-thuong-nguon-song-thao-5.mp4 | Thăng Long
+clip: mc1258-c3-tu-thuong-nguon-song-thao-6.mp4 | Đường về Bình Lệ Nguyên
+clip: mc1258-c3-tu-thuong-nguon-song-thao-7.mp4 | 
+clip: mc1258-c3-tu-thuong-nguon-song-thao-8.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Tháng Chạp năm 1257, / quân Mông Cổ / từ Vân Nam / theo sông Thao / tràn xuống Đại Việt.
+sub: 2 | 0.8-9.2 | Ngày đi, / đêm nghỉ, / đoàn ngựa / lần theo bờ sông / như một sợi chỉ / chạy dài qua núi.
+sub: 3 | 0.4-9.2 | Ở nhà tôi, / cỏ mọc đến chân trời. / Ở đây / chỉ có núi, / rừng, / và mưa không dứt.
+sub: 4 | 0.8-9.2 | Lửa hiệu / truyền từ núi này / sang núi khác. / Chỉ vài ngày, / tin giặc / đã về đến kinh thành.
+sub: 5 | 0.8-9.2 | Vua Trần Thái Tông / quyết định / thân chinh, / đem quân lên / chặn giặc / ở Bình Lệ Nguyên.
+sub: 6 | 0.4-9.2 | Đồn rút về / nhập đại quân. / Ai cũng mang / giáo với khiên, / riêng em / dắt theo… con trâu.
+sub: 7 | 0.4-9.2 | Thằng Tư! / Mày định / cưỡi trâu ra trận à? / Thả nó về làng, / nó còn phải cày!
+sub: 8 | 0.4-9.2 | Em thả trâu về. / Nó đi một mạch, / không ngoái lại. / Hóa ra / nó mới là đứa / nhớ nhà nhất đồn.
+
+chu: 1 | 2.0-5.6 | Kỵ binh Mông Cổ | tong
+chu: 3 | 0.6-4.0 | Trại quân Mông Cổ | tong
+chu: 4 | 2.0-5.6 | Lửa hiệu quân Trần | ly
+chu: 5 | 2.0-5.6 | Vua Trần thân chinh | ly
+chu: 8 | 2.6-6.2 | Đại quân Trần | ly
+chu: 8 | 6.6-9.4 | Bụi quân Mông Cổ | tong
