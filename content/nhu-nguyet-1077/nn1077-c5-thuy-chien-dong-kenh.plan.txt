@@ -1,5 +1,5 @@
 # Dựng: python3 ../tools/tiktok.py nn1077-c5-thuy-chien-dong-kenh.plan.txt nn1077-c5-thuy-chien-dong-kenh.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: Thuyền Tống / định vào sông… / ngoài biển có người chặn
+hook: Thuyền Tống to như nhà… / vẫn không vào được sông
 end: Follow để xem / Chi Lăng, / đường đến sông →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
@@ -22,3 +22,14 @@ sub: 5 | 0.8-7.6 | Thuyền Tống / to như nhà, / thuyền Lý / nhỏ mà nh
 sub: 6 | 0.8-8.0 | Thủy quân Tống / không vào được sông. / Kế gặp nhau bên sông / của triều Tống / gãy một nửa.
 sub: 7 | 0.4-9.2 | Đời là bể khổ… / mà em không biết bơi. / May mà / ông chài dạy rồi: / bơi như trâu. / Chậm, mà vẫn khổ.
 sub: 8 | 0.4-7.2 | Thuyền không tới / thì giặc đi bộ tới. / Đừng mừng sớm! / Cắm thêm tre, / cắm dày vào!
+
+chu: 1 | 0.8-4.6 | Thủy quân Tống | tong
+chu: 2 | 0.6-4.0 | Triều Tống | tong
+chu: 3 | 0.6-4.0 | Triều Tống | tong
+chu: 4 | 2.0-5.6 | Thủy quân Lý | ly
+chu: 4 | 6.0-9.4 | Thuyền Tống trong sương | tong
+chu: 5 | 0.8-4.6 | Thuyền to: quân Tống | tong
+chu: 5 | 5.0-8.8 | Thuyền nhỏ: quân Lý | ly
+chu: 6 | 0.8-4.6 | Quân Lý giữ cửa sông | ly
+chu: 6 | 5.0-8.8 | Thuyền Tống quay ra biển | tong
+chu: 7 | 0.6-4.0 | Quân Lý · lũy bờ nam | ly

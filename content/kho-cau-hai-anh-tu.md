@@ -34,6 +34,7 @@ Nguồn: file anh gửi `comment-hai-huoc-loc-cho-anh-tu.md` (lưu cạnh file n
 | 17 | Thánh nhân đãi kẻ khù khờ | Đặt cạnh bất ngờ | n6 Nuôi voi chiến hoặc c6 | Anh Tư | Voi chiến / không thèm nhìn ai, / chỉ ăn chuối của em. / Thánh nhân / đãi kẻ khù khờ… / voi cũng thế. | 20 |
 | 18 | Đúng nhận, sai cãi | Quy tắc 3, phá ở nhịp ba | c4 hoặc n7 | Anh Tư | Đúng thì em nhận. / Sai thì em cãi. / Cãi không lại… / thì em đi / cắm tre. | 16 |
 | 19 | Không biết, không nhớ (bản giọng Bắc) | Giữ vai, tự lộ | n8 hoặc c8 | Anh Tư | Ai ăn nắm cơm của cai? / Em không biết. / Em không nhớ. / Mà nếu nhớ… / thì cũng no rồi. | 19 |
+| 20 | Bên kia chờ X, bên này chờ Y; cả hai đều bị chặn | Đặt song song, phá ở nhịp cuối | n5 Hai tướng Tống bất hòa (đã dùng 09/12) | Anh Tư | Bên kia / ngóng thuyền. / Bên này / em ngóng cơm. / Thuyền bị chặn ở biển… / cơm bị cai đội chặn. | 19 |
 
 Câu 11a và 11b là một cặp 2 clip: clip trước Anh Tư hỏi, clip sau cai đội đáp (đã làm mềm câu gốc "do mày quá ngu").
 

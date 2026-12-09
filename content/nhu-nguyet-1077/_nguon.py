@@ -1573,6 +1573,69 @@ for _k, _m in {"n8": {1: [(1.6, 5.2, "Quân Lý · lũy bờ nam", "ly"), (5.6, 
     for _i, _v in _m.items():
         EPS[_k]["clips"][_i - 1]["phe"] = _v
 
+# 09/12: anh bảo làm lại tập 5 lớn và nhỏ "phải hoành tráng". Tập nhỏ 5 giữ chủ đề hai tướng bất hòa, chuyển sang bờ bắc
+# Như Nguyệt: cả đạo quân chờ thủy quân không đến (nối thẳng tập chính 5 tối cùng ngày). Clip 1 theo khuôn time-lapse máy
+# khóa của video 30 giây đang thắng; clip 2 cẩu lên sau lưng hai tướng; clip 3 lính hầu đi giữa hai lều; clip 4 Anh Tư.
+SC["TN"] = S("Bờ bắc Như Nguyệt, đại quân Tống chờ thuyền",
+             "SCENE TN (keep IDENTICAL in every clip of this scene): the north bank of the Như Nguyệt river in January 1077 "
+             "seen from high above: flat winter fields, the wide brown river curving away east toward the distant sea, the "
+             "long Lý earth rampart with bamboo fences along the south bank at the bottom edge of the frame; on the north "
+             "bank the Song army camps: rows of grey tents, wooden traction trebuchets, cooking smoke; a tall wooden "
+             f"watchtower at the river's edge where {SONG_GEN} stand looking downstream.",
+             "Epic high aerial shot of a wide brown river curving east through flat winter fields, a long earth rampart "
+             "with bamboo fences along the near bank, on the far bank a vast camp of grey tents with wooden traction "
+             "trebuchets and cooking smoke, a tall wooden watchtower at the water's edge, soldiers in padded red-brown coats",
+             f"wind over the plain, a far camp murmur, a deep drum pulse, {EPIC} low")
+EPS["n5"]["hook"] = "Cả đạo quân / đứng bên sông… / chờ một chiếc thuyền"
+N5 = [
+    ("TN", "narr", 0.8, "Quân Tống đến / bờ bắc sông Như Nguyệt. / Chủ tướng Quách Quỳ / ra lệnh: / dựng trại, / chờ thủy quân.",
+     "High aerial, camera locked, time-lapse: over the days the Song camp spreads across the north bank like a grey "
+     "tide, rows of tents and wooden trebuchets appear, cooking smoke thickens; cloud shadows race across, the light "
+     "cycles from pale day to blue-hour torches and back; the wide river downstream to the east stays EMPTY, not a "
+     "single sail ever arrives; the river, the watchtower and the Lý rampart on the south bank never move",
+     "the vast camp on the north bank, the empty river winding east"),
+    ("TN", "narr", 0.8, "Phó tướng Triệu Tiết / muốn đánh ngay. / Quách Quỳ lắc đầu: / không có thuyền, / không qua được sông.",
+     "one continuous slow crane up, golden dusk: it starts close behind the two Song generals on the wooden watchtower, "
+     "seen ONLY from behind, the tower's railing as the foreground anchor; one points hard across the river, the other "
+     "shakes his head and turns to look downstream; the camera rises over them and eases backward to reveal the endless "
+     "camp glowing with orange fires and the empty river winding east toward the sea, no sail on it",
+     "the two generals tiny on the tower, the empty river at dusk"),
+    ("TQ", "pt", 0.4, "Chủ tướng bảo: / chờ thuyền. / Phó tướng bảo: / chờ thì cạn lương. / Tôi chạy giữa hai lều… / cả đêm.",
+     "walk-and-talk in the cold night camp: Steadicam floating backward in front of the young Song aide, 35mm, as he walks "
+     "quickly with an oil lamp between two lit command tents, the generals' silhouettes on the canvas (only as shadows); "
+     "the oil lamp is the key light on his tired face; in the background sentries warm their hands at a fire, a horse "
+     "stamps, smoke drifts; he glances back at one tent, then ahead at the other, and speaks quietly to the camera, tired "
+     "and human, with dignity, never mocked; only the aide speaks",
+     "the aide with his oil lamp between the two lit tents"),
+    ("NB", "tu", 0.4, "Bên kia / ngóng thuyền. / Bên này / em ngóng cơm. / Thuyền bị chặn ở biển… / cơm bị cai đội chặn.",
+     "one continuous shot, golden dusk on the south rampart: medium, 50mm, Anh Tư holds an empty rice bowl and gazes "
+     "downstream exactly like the far Song generals, then turns to look at the squad leader sitting on the rice pot with "
+     "his arms crossed; Anh Tư speaks to the camera, deadpan; then a slow crane up and backward, the rice pot as the "
+     "foreground anchor, reveals both banks: the long Lý rampart with its bamboo fences, the wide river, and the vast "
+     "Song camp glowing with orange fires on the far bank, Anh Tư tiny with his bowl; only Anh Tư speaks",
+     "both banks at dusk, Anh Tư tiny with his empty bowl"),
+]
+for _i, (_sc, _who, _a, _t, _cam, _end) in enumerate(N5):
+    EPS["n5"]["clips"][_i].update(scene=_sc, who=_who, line=(_a, 9.2, _t), cam=_cam, end=_end, chuyen=None)
+EPS["n5"]["clips"][-1]["chuyen"] = "fadeblack:0.4"
+EPS["n5"]["clips"][0]["label"] = "Như Nguyệt · tháng 1 năm 1077"
+EPS["n5"]["scenes"] = scenes_for(EPS["n5"]["clips"])
+EPS["n5"]["may_quay"] = True
+for _i in (0, 1):
+    EPS["n5"]["clips"][_i]["ro_phe"] = True
+EPS["n5"]["mach"] = ["Tập nhỏ 12h ngày 5, trước tập chính \"Thủy chiến Đông Kênh\". Hai tướng Tống là người thật nên chỉ quay từ phía sau; lính hầu là nhân vật hư cấu, dựng thông cảm.",
+                     "**Làm lại 09/12, bản hoành tráng:** **time-lapse máy khóa** từ trên cao (khuôn video 30 giây đang thắng): trại Tống lan kín bờ bắc như thủy triều xám, ngày đêm trôi, khúc sông về phía biển vẫn trống, không một cánh buồm → **cẩu lên sau lưng hai tướng** trên chòi gỗ: một người chỉ sang sông, một người lắc đầu nhìn về phía biển (\"không có thuyền, không qua được sông\") → lính hầu cầm đèn dầu đi giữa hai lều (**Steadicam, đèn dầu là nguồn sáng**) → Anh Tư: \"bên kia ngóng thuyền, bên này em ngóng cơm… thuyền bị chặn ở biển, cơm bị cai đội chặn\", **cẩu lên** lộ cả hai bờ lúc hoàng hôn (móc sang tập chính tối nay: thuyền ấy bị chặn ở Đông Kênh).",
+                     "Câu hài mới (thêm vào kho): \"bên kia ngóng thuyền, bên này em ngóng cơm\"."]
+EPS["n5"]["lich_su"] = ["**Sử chép (B):** quân Tống đến bờ bắc sông Như Nguyệt khoảng giữa tháng 1/1077; chủ tướng Quách Quỳ thận trọng, chờ thủy quân và lương, phó tướng Triệu Tiết muốn đánh nhanh (sử Tống chép).",
+                        "**Sử chép (A/B):** thủy quân Tống bị Lý Kế Nguyên chặn ngoài biển, không đến được (tập chính 5).",
+                        "**Hư cấu:** lính hầu Tống và lời của anh ta, lời Anh Tư, cảnh chòi gỗ."]
+EPS["n5"]["dang"].update(mo_ta="Quân Tống kéo đến bờ bắc sông Như Nguyệt. Chủ tướng Quách Quỳ ra lệnh dựng trại, chờ thủy quân; phó tướng Triệu Tiết muốn đánh ngay ⚖️ Cả đạo quân đứng bên sông… chờ một chiếc thuyền không bao giờ đến. Bên này, Anh Tư cũng ngóng: ngóng cơm.",
+                         hook_alt=["Bên kia ngóng thuyền / bên này em ngóng cơm"])
+EPS["n5"]["dang"]["fb"] = EPS["n5"]["dang"]["mo_ta"]
+EPS["n5"]["clips"][0]["phe"] = [(0.8, 4.6, "Bờ bắc: đại quân Tống", "tong"), (5.0, 8.8, "Bờ nam: lũy quân Lý", "ly")]
+EPS["n5"]["clips"][1]["phe"] = [(0.6, 4.2, "Hai tướng Tống", "tong")]
+EPS["n5"]["clips"][3]["phe"] = [(0.6, 4.0, "Quân Lý · lũy bờ nam", "ly")]
+
 if __name__ == "__main__":
     # Tập chính c1–c10 làm lại theo kiểu trailer (02–03/12): dựng bằng _tap_chinh.py; ở đây chỉ còn giữ nguồn sử,
     # phần đăng bài, tên file của tập chính để _tap_chinh.py dùng lại.

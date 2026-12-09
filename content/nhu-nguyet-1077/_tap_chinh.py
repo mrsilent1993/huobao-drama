@@ -1466,6 +1466,90 @@ NOI_DUNG["c3"] = dict(
     lich_su_them=["**Sử chép (A/B):** viện binh Tống từ Quế Châu bị quân Lý chặn ở ải Côn Lôn, không đến được Ung Châu (video không nêu tên, không nêu số người chết)."])
 MAY_QUAY.add("c3")
 
+# 09/12: anh bảo làm lại tập 5 "phải hoành tráng" → theo ngữ pháp máy quay (như c3) và khuôn time-lapse máy khóa của
+# video 30 giây đang thắng (clip 6). Lời thoại cũ giữ nguyên (đã qua kiểm tra), chỉ thay hình. Cảnh biển không dùng
+# RO_PHE (luật ấy nói về hai bờ sông); phân phe ghi thẳng trong hình: thuyền Tống to buồm cói, áo bông nâu đỏ; thuyền Lý
+# thon, áo chàm nâu, khiên mây.
+_THUYEN = ("Side clarity at sea: SONG ships are tall, heavy, many-decked wooden junks with brown matting sails, their men in "
+           "dull red-brown padded coats and wide-brimmed hats; LÝ boats are long, slim, low war boats with many oars, their "
+           "men in short indigo and brown jackets with topknots and round rattan shields. Never mix the two in one boat.")
+NOI_DUNG["c5"] = dict(
+    hook="Thuyền Tống to như nhà… / vẫn không vào được sông",
+    chon=[K("BI", "narr", "Cùng lúc ấy, / thủy quân Tống / từ Lôi Châu / vượt biển xuống nam, / định chở quân / vào sông nước ta.",
+            "Aerial, very high, slow and level, cold grey morning over the open sea: the Song fleet reads like a map, dozens of "
+            "tall junks with brown matting sails in long V-shaped lines, each drawing a white wake across the dark water, "
+            "cloud shadows sliding over them; the camera drifts forward with the fleet without ever descending; the ships are "
+            "small, the sea is enormous, a misty coast far on the right. " + _THUYEN,
+            "the narrator's voice, wind, heavy swell, a low drum pulse, a deep brass drone",
+            "the fleet in long lines across the grey sea, seen from high above",
+            "Function: Hook, the second Song arm arrives by sea, as scale. Emotion: threat.",
+            label="Biển phía bắc · cuối năm 1076"),
+          K("TX", "chien", "Thủy quân đi biển, / bộ binh đi núi. / Gặp nhau bên sông / là Thăng Long / chỉ còn một bước!",
+            "Low angle, 35mm, camera slightly below eye height, cold grey winter light from the tall doors: the war-party "
+            "minister stands over the map table and sweeps his hand down the painted coast, then brings both hands together "
+            "on the river with a slap; a slow push-in on him as he looks up, certain; behind him the blurred figure of the "
+            "emperor on the far throne.",
+            "a confident voice, silk rustling, the slap of palms on the table, a distant gong", "the minister looking up, certain",
+            "Function: The Song plan. Emotion: confidence.", label="Biện Kinh · cuối năm 1076 · dựng lại"),
+          K("TX", "hoa", "Biển phương Nam / sóng to, đá ngầm. / Thuyền to chưa chắc đã / vào lọt / cửa sông nhỏ.",
+            "Static, 85mm, cold grey light: across the table the peace-party minister speaks without looking up; in the near "
+            "foreground, soft at first, his finger rests on the painted coastline full of tiny islands; on the last words a "
+            "rack focus over two seconds from his face to an insert of his fingertip on one narrow river mouth between the "
+            "painted islands, sharp, everything else soft.",
+            "wind at the doors, a quiet voice", "his fingertip on the narrow painted river mouth, sharp",
+            "Function: Foreshadowing (the planted object, paid off in clip 6). Emotion: weary doubt."),
+          K("BI", "narr", "Nhưng ngoài biển, / Lý Kế Nguyên / đem thủy quân / chặn ở Đông Kênh, / đánh chặn nhiều trận.",
+            "One continuous slow crane up, about 6 seconds, golden dawn: it starts low at the bow of a slim Lý war boat, a big "
+            "war drum and the drummer's back in silhouette against the low sun as the foreground anchor, spray jumping off the "
+            "drum skin at each beat; the camera rises over him and eases backward to reveal dozens of slim Lý boats gliding "
+            "out from between towering limestone islands in a long line, oars rising and falling together, two or three pale "
+            "layers of mist on the water; far ahead, soft in the mist, the tall dark shapes of the Song junks; the Lý "
+            "commander is only a tiny far figure at one bow. " + _THUYEN,
+            "war drums from the boats, oars in rhythm, a low male choir rising, gulls",
+            "the long line of Lý boats between the limestone islands, the Song junks far in the mist",
+            "Function: The Lý answer at sea. Emotion: rising pride. Lý Kế Nguyên is seen only far away.",
+            label="Đông Kênh · đầu năm 1077"),
+          dict(K("BI", "narr", "Thuyền Tống / to như nhà, / thuyền Lý / nhỏ mà nhanh. / Đánh rồi lui, / lui rồi lại đánh.",
+                 "Bird's-eye view straight down from a great height, slow and level, golden morning: the channels between the "
+                 "limestone islands look like a map; the tall Song junks move slowly like heavy blocks, while the slim Lý boats "
+                 "dart out from behind the islands like a school of fish, strike along a junk's side, and slip back into the "
+                 "narrow channels where the big ships cannot turn, their white wakes drawing curves on the green water; the "
+                 "fighting is only heard, everyone is tiny, nobody is hit. " + _THUYEN,
+                 "drums, oars, distant shouts, wood creaking, the narrator's voice",
+                 "the slim boats curving back between the islands, the junks stuck in the channel",
+                 "Function: How the small beat the big, shown as a pattern from above. Emotion: excitement. No blood, nobody falls."),
+               an_toan=True),
+          K("BI", "narr", "Thủy quân Tống / không vào được sông. / Kế gặp nhau bên sông / của triều Tống / gãy một nửa.",
+            "High aerial, camera locked, time-lapse: the river mouth between the limestone islands seen from above, the slim Lý "
+            "boats holding a line across it; over the hours the tall Song junks turn their brown matting sails one after "
+            "another and head back out to the open sea, shrinking toward the horizon; the sun sinks from afternoon to a golden "
+            "sunset, the islands' long shadows sweeping across the water; the river mouth, the islands and the Lý line never "
+            "move. " + _THUYEN,
+            "wind, waves, one deep drum, the choir resolving, the narrator's voice",
+            "golden sunset, the Lý line still across the river mouth, the last Song sails tiny on the horizon",
+            "Function: The result: the narrow river mouth from clip 3 pays off. Emotion: triumph without cruelty."),
+          K("NB", "tu", "Đời là bể khổ… / mà em không biết bơi. / May mà / ông chài dạy rồi: / bơi như trâu. / Chậm, mà vẫn khổ.",
+            "Medium, 50mm, golden daylight on the Như Nguyệt rampart, one continuous shot: a messenger runs past behind him "
+            "shouting the news; Anh Tư looks out at the wide river, mimes the slow buffalo paddle with both arms, head held "
+            "stiffly high, then drops his arms with a sigh; on the last words a comic snap zoom onto his dry, honest face; "
+            "only Anh Tư speaks.",
+            "a running messenger's footsteps, wind over the river, the bamboo flute motif", "Anh Tư's dry face after the snap zoom",
+            "Function: Comic relief, relief he is not at sea (callback to the swimming lesson). Emotion: dry humor.",
+            label="Lũy Như Nguyệt"),
+          K("NB", "cai", "Thuyền không tới / thì giặc đi bộ tới. / Đừng mừng sớm! / Cắm thêm tre, / cắm dày vào!",
+            "One continuous shot, golden dusk: medium, 50mm, the squad leader drops a big bundle of fresh bamboo stakes on the "
+            "rampart and points at the empty river, stern; then a slow crane up and backward, with the bamboo bundle on Anh "
+            "Tư's shoulder as the foreground anchor, reveals the whole long rampart curving along the river, endless rows of "
+            "bamboo stakes, cooking smoke rising, Anh Tư tiny as he trudges along it.",
+            "bamboo clattering, wind, a distant drum, the choir swelling", "the endless rampart at dusk, Anh Tư tiny with his bundle",
+            "Function: Reality check and hook to the land war. Emotion: sternness, resolve.", chuyen="fadeblack:0.5")],
+    mach=["**Làm lại 09/12, bản hoành tráng theo ngữ pháp máy quay:** mỗi clip một công thức; hoành tráng bằng tầm vóc; lời thoại giữ nguyên.",
+          "Mở bằng **bay cao, ngang**: hạm đội Tống như bản đồ trên biển xám → triều Tống: quan chủ chiến **góc thấp, tiến chậm**, \"gặp nhau bên sông\" → quan chủ hòa: **kéo nét** sang đầu ngón tay đặt trên cửa sông hẹp (gài vật, trả ở clip 6).",
+          "Đông Kênh: **cẩu lên từ sau mặt trống** ở mũi thuyền Lý (bóng đen, nước bắn trên mặt trống) lộ hàng thuyền thon giữa đảo đá vôi trong sương → **nhìn thẳng từ trên cao**: thuyền Lý như đàn cá luồn lách, thuyền Tống to như khối nhà mắc kẹt (đánh nhau chỉ nghe tiếng) → **time-lapse máy khóa** (khuôn video 30 giây đang thắng): thuyền Tống lần lượt quay buồm ra biển, nắng chiều tắt dần, hàng thuyền Lý giữ nguyên ở cửa sông.",
+          "Anh Tư trên lũy (kho câu hài #9): \"bơi như trâu, chậm mà vẫn khổ\", **zoom giật** vào mặt → cai đội: \"cắm thêm tre\", **cẩu lên** lộ cả phòng tuyến lúc hoàng hôn, Anh Tư tí hon vác tre."],
+    lich_su_them=["**Sử chép (A/B):** thủy quân Tống (Dương Tùng Tiên) bị Lý Kế Nguyên chặn ở vùng Đông Kênh (ven biển Quảng Ninh), không vào được sông để hội với bộ binh; video không nêu số trận, số thuyền, số người."])
+MAY_QUAY.add("c5")
+
 _CU = EPS
 EPS = {}
 for _k, _nd in NOI_DUNG.items():
@@ -1516,6 +1600,14 @@ for _k, _e in EPS.items():
 # 05/12: chữ chú thích phe trên màn hình (từ tập 8): người xem biết bên nào là quân Tống, bên nào là quân Lý.
 # {tập: {clip: [(giây đầu, giây cuối, chữ ≤25 ký tự, "tong"/"ly")]}}; tiktok.py vẽ ô đỏ sẫm (Tống) hoặc xanh chàm (Lý).
 PHE = {
+    # 09/12: tập 5 làm lại có chữ phe
+    "c5": {1: [(0.8, 4.6, "Thủy quân Tống", "tong")],
+           2: [(0.6, 4.0, "Triều Tống", "tong")],
+           3: [(0.6, 4.0, "Triều Tống", "tong")],
+           4: [(2.0, 5.6, "Thủy quân Lý", "ly"), (6.0, 9.4, "Thuyền Tống trong sương", "tong")],
+           5: [(0.8, 4.6, "Thuyền to: quân Tống", "tong"), (5.0, 8.8, "Thuyền nhỏ: quân Lý", "ly")],
+           6: [(0.8, 4.6, "Quân Lý giữ cửa sông", "ly"), (5.0, 8.8, "Thuyền Tống quay ra biển", "tong")],
+           7: [(0.6, 4.0, "Quân Lý · lũy bờ nam", "ly")]},
     # 07/12: tập 3 làm lại có chữ phe
     "c3": {1: [(2.6, 6.0, "Thành Ung Châu · nhà Tống", "tong"), (2.6, 6.0, "Trại quân Lý vây quanh", "ly")],
            2: [(0.6, 4.0, "Triều Tống", "tong")],

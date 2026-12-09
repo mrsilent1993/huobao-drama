@@ -1,16 +1,21 @@
 # Dựng: python3 ../tools/tiktok.py nn1077-n5-hai-tuong-tong.plan.txt nn1077-n5-hai-tuong-tong.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: Hai tướng cầm quân / mỗi người / một ý
+hook: Cả đạo quân / đứng bên sông… / chờ một chiếc thuyền
 end: Tối nay 19h / Thủy chiến Đông Kênh →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3
 
-clip: nn1077-n5-hai-tuong-tong-1.mp4 | Trại Tống · đầu năm 1077 · dựng lại
+clip: nn1077-n5-hai-tuong-tong-1.mp4 | Như Nguyệt · tháng 1 năm 1077
 clip: nn1077-n5-hai-tuong-tong-2.mp4 | 
 clip: nn1077-n5-hai-tuong-tong-3.mp4 | 
 clip: nn1077-n5-hai-tuong-tong-4.mp4 |  | chuyen=fadeblack:0.4
 
-sub: 1 | 0.8-9.2 | Trong trại Tống, / hai tướng cầm quân / không cùng một ý. / Chủ tướng Quách Quỳ / muốn đi chậm mà chắc.
-sub: 2 | 0.8-9.2 | Phó tướng Triệu Tiết / muốn đánh nhanh, / vượt núi / tiến thẳng về Thăng Long / trước khi cạn lương.
+sub: 1 | 0.8-9.2 | Quân Tống đến / bờ bắc sông Như Nguyệt. / Chủ tướng Quách Quỳ / ra lệnh: / dựng trại, / chờ thủy quân.
+sub: 2 | 0.8-9.2 | Phó tướng Triệu Tiết / muốn đánh ngay. / Quách Quỳ lắc đầu: / không có thuyền, / không qua được sông.
 sub: 3 | 0.4-9.2 | Chủ tướng bảo: / chờ thuyền. / Phó tướng bảo: / chờ thì cạn lương. / Tôi chạy giữa hai lều… / cả đêm.
-sub: 4 | 0.4-9.2 | Nghe đồn bên kia / hai tướng cãi nhau. / Bên này / em với cai đội / không bao giờ cãi. / Cai đội nói, em… cắm.
+sub: 4 | 0.4-9.2 | Bên kia / ngóng thuyền. / Bên này / em ngóng cơm. / Thuyền bị chặn ở biển… / cơm bị cai đội chặn.
+
+chu: 1 | 0.8-4.6 | Bờ bắc: đại quân Tống | tong
+chu: 1 | 5.0-8.8 | Bờ nam: lũy quân Lý | ly
+chu: 2 | 0.6-4.2 | Hai tướng Tống | tong
+chu: 4 | 0.6-4.0 | Quân Lý · lũy bờ nam | ly
