@@ -31,6 +31,7 @@ Dự án lần này: <anh ghi dự án mới ở đây>.
 - Khi anh chê ("chưa hay", "chưa hoành tráng"), **viết lại hẳn**, đừng vá nhẹ.
 - Anh thích **hình hoành tráng, điện ảnh**, và hài **nhắm vào chính nhân vật Anh Tư**.
 - Mỗi tập xong: kiểm tra, xuất Word/PDF/prompt, đẩy git, **gửi file cho anh**, rồi tóm tắt bằng tiếng Việt.
+- **Cách gửi (anh dặn 09/12):** mỗi ngày gửi **2 file .md riêng**, một tập lớn và một tập nhỏ. Không gửi zip, không gửi kèm PDF.
 - Nói rõ chỗ chưa chắc (ngày tháng, sử liệu xếp A/B), không bịa.
 - Trước khi gợi ý chủ đề mới: **rà kho `content/` xem đã làm chưa** (ví dụ Quang Trung, Tây Sơn, Tết Kỷ Dậu đã làm rồi).
 
