@@ -15,7 +15,7 @@ clip: mc1258-c4-binh-le-nguyen-7.mp4 |
 clip: mc1258-c4-binh-le-nguyen-8.mp4 | Quân Trần lui | chuyen=fadeblack:0.5
 
 sub: 1 | 0.8-9.2 | Tháng Chạp năm 1257, / hai đạo quân / dàn trận đối mặt / trên cánh đồng rộng / Bình Lệ Nguyên.
-sub: 2 | 0.8-9.2 | Đêm trước trận, / lửa trại hai bên / sáng kín cánh đồng, / cách nhau / chỉ vài dặm ruộng.
+sub: 2 | 0.8-9.2 | Rạng sáng, / trống trận / dội khắp cánh đồng. / Voi chiến nhà Trần / chậm rãi tiến lên / hàng đầu.
 sub: 3 | 0.4-9.2 | Hàng voi / như núi di động. / Em đứng sau voi, / nồi cơm / buộc chặt sau lưng. / Cấm có tiếng choang nào.
 sub: 4 | 0.8-9.2 | Vua Trần Thái Tông / đích thân ra trận, / đứng giữa hàng quân / đốc chiến, / tên bay sát người / vẫn không lùi.
 sub: 5 | 0.8-9.2 | Tướng Mông Cổ / ra lệnh cho cung thủ: / dồn hết tên / vào chân / những con voi đi đầu.
@@ -25,8 +25,7 @@ sub: 8 | 0.4-9.2 | Chiều ấy, / cả đạo quân lui về. / Cai đội bả
 
 chu: 1 | 2.0-5.6 | Quân Trần | ly
 chu: 1 | 6.0-9.4 | Quân Mông Cổ | tong
-chu: 2 | 1.0-4.6 | Trại quân Trần | ly
-chu: 2 | 5.0-8.6 | Trại quân Mông Cổ | tong
+chu: 2 | 4.0-7.6 | Voi chiến quân Trần | ly
 chu: 4 | 2.0-5.6 | Vua Trần thân chinh | ly
 chu: 5 | 2.0-5.6 | Cung thủ Mông Cổ | tong
 chu: 6 | 2.0-5.6 | Voi chiến quân Trần | ly
