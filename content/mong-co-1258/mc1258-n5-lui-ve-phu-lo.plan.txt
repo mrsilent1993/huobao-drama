@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-n5-lui-ve-phu-lo.plan.txt mc1258-n5-lui-ve-phu-lo.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Lui có trật tự… / trừ em
+end: Tối nay 19h / Lê Phụ Trần cứu vua →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: mc1258-n5-lui-ve-phu-lo-1.mp4 | Cầu Phù Lỗ · tháng Chạp 1257
+clip: mc1258-n5-lui-ve-phu-lo-2.mp4 |  | chuyen=cat
+clip: mc1258-n5-lui-ve-phu-lo-3.mp4 |  | chuyen=cat
+clip: mc1258-n5-lui-ve-phu-lo-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Lui quân / phải có trật tự. / Cai đội dặn: / không chạy, / không chen, / không ai được quay lại.
+sub: 2 | 0.4-9.2 | Cả đạo quân / qua cầu Phù Lỗ / im lặng, / đều bước / trong mưa. / Ai cũng làm đúng.
+sub: 3 | 0.4-9.2 | Trừ em. / Đi đến giữa cầu, / em quay ngược lại… / vì để quên cái nồi / ở bờ bên kia.
+sub: 4 | 0.4-9.2 | Cai đội bảo: / cả nước lui, / mình mày tiến. / Gan thế / sao không ở lại / chặn giặc luôn?

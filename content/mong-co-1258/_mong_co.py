@@ -830,6 +830,176 @@ phe(EPS["c4"], {1: [(2.0, 5.6, "Quân Trần", "ly"), (6.0, 9.4, "Quân Mông C�
                 6: [(2.0, 5.6, "Voi chiến quân Trần", "ly")],
                 8: [(2.6, 6.2, "Quân Trần lui về sông", "ly")]})
 
+# ───────────── Ngày 26/1 ─────────────
+SC["PL"] = S("Cầu gỗ Phù Lỗ trong đêm mưa",
+             "SCENE PL (keep IDENTICAL in every clip of this scene): a long wooden plank bridge on bamboo piles over a dark "
+             "river at Phù Lỗ, night, steady cold rain in the last lunar month of 1257: the Trần army crosses in a long "
+             "silent orderly column, soldiers holding round rattan shields over their heads against the rain, a few "
+             "sheltered torches on the bridge posts hissing in the rain; a war elephant wades the shallows beside the "
+             f"bridge; {CAI}; Anh Tư in the column.",
+             "Cinematic night shot in steady rain of a long wooden plank bridge on bamboo piles over a dark river, a "
+             "long silent column of soldiers crossing with round rattan shields held over their heads, a few sheltered "
+             "torches hissing on the bridge posts, a war elephant wading the shallows beside it, {FACE}, walking in the "
+             "column",
+             "steady rain, footsteps on wet planks, torches hissing, the river rushing below")
+SC["LT"] = S("Cánh đồng Bình Lệ Nguyên chiều tàn trận, nhìn từ trên cao",
+             "SCENE LT: the plain of Bình Lệ Nguyên seen from high above in the late afternoon of the battle, thick golden "
+             "dust in the low sun: the broken Trần lines and slow elephants far apart in the haze, the dust wall of the "
+             "Mongol riders far away; one lone rider on a dark horse gallops along between them, small, seen from above "
+             "and behind.",
+             "Epic high aerial late-afternoon shot of a wide dusty plain in thick golden haze, broken lines of soldiers "
+             "and slow war elephants far apart, a far wall of dust, one lone rider on a dark horse galloping between them "
+             "seen from above and behind",
+             f"wind, far drums, hooves, {EPIC}")
+SC["LV"] = S("Lê Phụ Trần phi ngựa đến bên voi vua",
+             "SCENE LV: behind the Trần ranks on the plain in golden dust, late afternoon: the king far away on a tall "
+             "war elephant under a plain parasol, small and blurred, seen from behind; a general in a dark leather "
+             "lamellar vest on a dark horse, seen ONLY from behind, rides up beside the elephant and raises one arm toward "
+             "the river in the distance.",
+             "Epic golden telephoto shot from behind of a general in a dark leather lamellar vest on a dark horse riding "
+             "up beside a tall war elephant carrying a small blurred figure under a plain parasol, golden dust, rows of "
+             "spears soft in the foreground, a shining river far away",
+             f"war drums, hooves, wind, {EPIC}")
+SC["BS"] = S("Bến sông nơi thuyền vua đậu",
+             "SCENE BS (keep IDENTICAL in every clip of this scene): a muddy river landing at the edge of the plain at "
+             "dusk, golden light through dust: slim Trần war boats tied to wooden mooring posts, one larger boat with a "
+             "plain cloth canopy (the king's boat) at the end of the landing; Trần soldiers in a line along the bank "
+             "holding round rattan shields; far across the fields a brown dust haze coming closer; Anh Tư in the shield "
+             "line with the bronze rice pot tied on his back.",
+             "Cinematic golden-dusk shot of a muddy river landing with slim wooden war boats tied to mooring posts, one "
+             "larger boat with a plain cloth canopy at the end, soldiers in a line along the bank holding round rattan "
+             "shields, a brown dust haze coming across the fields, {FACE}, in the shield line with a bronze rice pot tied "
+             "on his back",
+             "river water, oars knocking, wind, far drums and hooves coming closer")
+SC["BSD"] = S("Thuyền vua rời bến, nhìn thẳng từ trên cao",
+              "SCENE BSD: the river seen straight down from very high at golden dusk: the king's boat with a plain cloth "
+              "canopy pulls away from the muddy landing into the brown current, rowers in two rows, a man standing in the "
+              "boat holding a wide wooden plank up like a roof over a seated figure; other boats follow.",
+              "Epic top-down view from very high of a wooden boat with a plain cloth canopy pulling away from a muddy "
+              "landing into a brown river, two rows of rowers, a standing man holding a wide wooden plank like a roof "
+              "over a seated figure, other boats following, golden dusk light on the water",
+              f"oars, rushing water, a far hiss of arrows, {EPIC}")
+SC["BSL"] = S("Bến sông (một góc máy khóa)",
+              "SCENE BSL: the same muddy river landing seen from high above on the far bank, camera locked, from late "
+              "afternoon into night: the landing with its mooring posts, the wide brown river, the fields beyond.",
+              "Epic high locked view across a wide brown river onto a muddy landing with wooden mooring posts and boats, "
+              "fields and a dust haze beyond, golden late afternoon",
+              f"river, wind, far hooves, {EPIC} low")
+SC["SD"] = S("Thuyền nhỏ trên sông đêm mưa",
+             "SCENE SD (keep IDENTICAL in every clip of this scene): a wide dark river at night in cold rain easing into "
+             "blue hour: a line of small Trần boats rows downstream without torches, rain dimpling the black water; in "
+             f"the last small boat Anh Tư rows with {CAI} at the stern; the king's boat with a plain cloth canopy far ahead.",
+             "Cinematic night shot of a wide dark river in cold rain, a line of small wooden boats rowing downstream "
+             "without torches, rain dimpling the black water, in the last boat {FACE}, rowing, a gruff squad leader at the "
+             "stern, a boat with a plain cloth canopy far ahead, deep blue light",
+             "rain on water, oars, a low flute, far thunder")
+
+# ═════════════════ Tập nhỏ 5 · Lui về Phù Lỗ (26/1, 12h) ═════════════════
+_W5 = ("walk-and-talk: " + NOI_CAM + "night, steady rain on the bridge; in the background soldiers walk in silence with "
+       "shields over their heads, rain streams off the shield rims, the elephant wades below; ")
+ep("n5", "5", "lui-ve-phu-lo", "Lui về Phù Lỗ", "the last lunar month of 1257, the Trần army withdraws over the bridge at Phù Lỗ",
+   "Lui có trật tự… / trừ em", "Tối nay 19h / Lê Phụ Trần cứu vua →", [
+       C("PL", "tu", 0.4, "Lui quân / phải có trật tự. / Cai đội dặn: / không chạy, / không chen, / không ai được quay lại.",
+         "medium shot, 50mm; " + _W5 + "he holds his shield over his head like everyone, counts the three rules on his "
+         "fingers seriously, nodding to the camera; the squad leader passes in the background; only Anh Tư speaks",
+         "Anh Tư counting the rules on three fingers under his shield", label="Cầu Phù Lỗ · tháng Chạp 1257"),
+       C("PL", "tu", 0.4, "Cả đạo quân / qua cầu Phù Lỗ / im lặng, / đều bước / trong mưa. / Ai cũng làm đúng.",
+         _W5 + "he marches in perfect step with the column, proud, glancing approvingly at the neat lines of shields "
+         "in front and behind; only Anh Tư speaks",
+         "Anh Tư marching proudly in step on the wet planks"),
+       C("PL", "tu", 0.4, "Trừ em. / Đi đến giữa cầu, / em quay ngược lại… / vì để quên cái nồi / ở bờ bên kia.",
+         _W5 + "in the middle of the bridge he suddenly stops, pats his empty back, his face drops; he turns round and "
+         "squeezes back against the whole column, apologising, shields bumping gently over his head; the soldiers stare "
+         "at him; only Anh Tư speaks",
+         "Anh Tư squeezing back against the column on the bridge"),
+       C("PL", "tu", 0.4, "Cai đội bảo: / cả nước lui, / mình mày tiến. / Gan thế / sao không ở lại / chặn giặc luôn?",
+         "one continuous shot: medium, 50mm, Anh Tư comes back across the bridge last of all, hugging the bronze pot, "
+         "soaked; the squad leader waits at the end with his arms crossed; Anh Tư grins weakly at the camera; then a slow "
+         "crane up and backward, the wet bridge post with its hissing torch as the foreground anchor, reveals the long "
+         "column with shields winding away in the steady rain along the dark river and the empty bank behind; Anh Tư tiny "
+         "at the end; only Anh Tư speaks",
+         "the long column with shields in the rainy dark, Anh Tư tiny at the end", chuyen="fadeblack:0.4"),
+   ], ["Tập nhỏ 12h ngày 26/1. Đi và nói, khung hài 4 nhịp:",
+       "1. Gieo: cai đội dặn lui quân phải có trật tự: không chạy, không chen, không ai được quay lại.",
+       "2. Đẩy: cả đạo quân qua cầu Phù Lỗ im lặng, đều bước trong mưa, \"ai cũng làm đúng\".",
+       "3. Lật: \"Trừ em\": đến giữa cầu quay ngược lại vì để quên cái nồi ở bờ bên kia (chen ngược cả đạo quân).",
+       "4. Chốt: cai đội: \"cả nước lui, mình mày tiến. Gan thế sao không ở lại chặn giặc luôn?\"; cẩu lên lộ đoàn quân trong mưa.",
+       "Gọi lại cái nồi của tập nhỏ 4 và tập chính 4."],
+   ["**Sử chép (A):** sau trận Bình Lệ Nguyên, quân Trần lui về giữ Phù Lỗ (*Toàn thư*).",
+    "**Hư cấu:** cây cầu, đêm mưa, toàn bộ lời Anh Tư."],
+   dang("Lui về Phù Lỗ", "Lui quân phải có trật tự: không chạy, không chen, không ai được quay lại. Cả đạo quân qua cầu Phù Lỗ đều bước trong mưa… trừ Anh Tư, quay ngược lại giữa cầu vì quên cái nồi 🍲 Cai đội bảo: gan thế sao không ở lại chặn giặc luôn?",
+        "Bạn từng quay lại lấy món gì lúc đang vội?", "Tối nay 19h: tập 5 \"Lê Phụ Trần cứu vua\" 🛡️",
+        ["(Hỏi Phù Lỗ ở đâu) \"Phù Lỗ nay thuộc vùng Sóc Sơn, Hà Nội, bên sông Cà Lồ.\""],
+        "phù lỗ, lui quân, nhà trần", icon="🍲", alt=["Cả nước lui / mình mày tiến"]),
+   loai="tập nhỏ", gio="12h trưa", lien_tuc=True)
+
+# ═════════════════ Tập chính 5 · Lê Phụ Trần cứu vua (26/1, 19h) ═════════════════
+ep("c5", "5", "le-phu-tran-cuu-vua", "Lê Phụ Trần cứu vua", "the last lunar month of 1257, the end of the battle of Bình Lệ Nguyên",
+   "Tên bay như mưa / một người lấy ván che vua", "Follow để xem / Thăng Long bỏ trống →", [
+       C("LT", "narr", 0.8, "Giữa trận Bình Lệ Nguyên, / có một võ tướng / một mình một ngựa / ra vào trận giặc, / nét mặt không đổi.",
+         AN_TOAN + "Aerial, high, slow and level, golden late afternoon in thick dust: the camera follows the lone rider "
+         "from above and behind as he gallops along the gap between the far broken lines, a thin trail of dust behind "
+         "his horse; he never meets anyone; the camera never descends",
+         "the lone rider small in the golden dust", label="Bình Lệ Nguyên · tháng Chạp 1257"),
+       C("LV", "narr", 0.8, "Đó là Lê Phụ Trần. / Thấy vua / vẫn đứng giữa hàng quân, / ông phi ngựa đến / khuyên vua lui.",
+         AN_TOAN + "Telephoto, 135mm, compressed depth, golden backlight through the dust, a very slow push-in from "
+         "behind the ranks: spears soft in the foreground; the general seen only from behind rides up beside the king's "
+         "tall elephant, reins in his horse and raises his arm toward the far shining river; the king stays small and "
+         "blurred under the parasol; no face is ever seen",
+         "the general's raised arm pointing to the far river, the blurred king beside him"),
+       C("BS", "narr", 0.8, "Vua nghe lời can, / rút về bến sông / xuống thuyền. / Quân Mông Cổ / đuổi đến sát bờ.",
+         AN_TOAN + "One continuous slow crane up, about 6 seconds, golden dusk: it starts low behind a wet wooden mooring "
+         "post with a coiled rope as the foreground anchor; the camera rises and eases backward to reveal the whole "
+         "landing, the line of shields along the bank, the canopied boat at the end, a small blurred figure being helped "
+         "aboard far away, and the brown dust haze rolling across the fields toward the river",
+         "the landing with the shield line and the dust haze coming closer"),
+       C("BS", "tu", 0.4, "Em giữ bến / cùng cả đội. / Khiên giơ trên đầu, / nồi buộc sau lưng. / Hóa ra cái nồi / cũng là áo giáp.",
+         AN_TOAN + "Low angle, 35mm, golden dusk: Anh Tư crouches in the shield line with his rattan shield raised, the "
+         "bronze pot tied on his back; thin dark streaks of arrows pass far overhead and fall into the river behind; a "
+         "hollow 'tock' is heard from somewhere out of frame; he twists round to look at his pot, then at the camera "
+         "with wide eyes; nobody is hit; only Anh Tư speaks",
+         "Anh Tư looking at his pot with wide eyes in the shield line"),
+       C("BSD", "narr", 0.8, "Tên giặc / bắn theo thuyền vua / như mưa. / Lê Phụ Trần / lấy ván thuyền / che cho vua.",
+         AN_TOAN + "Bird's-eye view straight down from very high, golden dusk, locked height, slow drift with the boat: the canopied "
+         "boat pulls away into the brown current, the man standing in it holds the wide plank up like a roof over the "
+         "seated figure; thin streaks fall far around the boat into the water in a dense shower, tiny rings spread on the "
+         "surface; nothing ever hits the boat or anyone",
+         "the boat in mid-river under the raised plank, rings on the water", label="Thuyền vua"),
+       C("BSL", "narr", 0.8, "Khi quân Mông Cổ / tràn tới bến, / thuyền vua / đã ra giữa dòng, / chỉ còn lại / mặt sông trống.",
+         "Time-lapse, LOCKED camera high on the far bank, no zoom, no pan, no cut: golden late afternoon turns to dusk "
+         "and night; the boats leave the landing one by one and slide away downstream; the dust haze reaches the bank "
+         "and Mongol riders, small and soft, fill the landing and stop at the water's edge; at night their campfires "
+         "dot the bank while the wide river stays dark and empty; the landing and the river never move",
+         "the dark empty river and the far campfires on the bank"),
+       C("SD", "cai", 0.4, "Thằng Tư! / Ngồi im mà chèo! / Vua qua được sông / là còn nước. / Nồi mày / tao không cứu đâu.",
+         "One continuous slow crane down, night rain: it starts high above the black river with raindrops dimpling the "
+         "water and descends to the last small boat; the squad leader at the stern points firmly forward while Anh Tư "
+         "leans over the side reaching for the bronze pot floating away in the current; only the squad leader speaks",
+         "Anh Tư's hand reaching after the floating pot, the squad leader pointing forward", label="Sông đêm"),
+       C("SD", "tu", 0.4, "Đêm ấy / vua qua sông an toàn. / Còn em / mất cái nồi. / Nó che em cả ngày, / em không giữ nổi nó.",
+         "one continuous shot, the rain easing into blue hour: medium, 50mm, Anh Tư rows on, watching the pot drift "
+         "away and vanish into the dark; he gives it a small sad salute and looks at the camera; then a slow crane up "
+         "and backward, the wet curved bow of the boat as the foreground anchor, reveals the wide river at blue hour, "
+         "the long line of small boats following the far canopied boat downstream, the dark land on both banks; Anh "
+         "Tư tiny in the last boat; only Anh Tư speaks",
+         "the line of boats on the wide blue river, Anh Tư tiny in the last boat", chuyen="fadeblack:0.5"),
+   ], ["Tập chính 19h ngày 26/1. **Chuẩn hoành tráng:** clip 1 bay cao theo một kỵ sĩ một mình giữa bụi vàng; clip 3 cẩu lên từ cọc buộc thuyền lộ bến sông và bụi giặc đang tới; clip 5 nhìn thẳng từ trên cao: thuyền vua rời bến, vệt tên như mưa rơi xuống nước, không trúng ai; clip 6 ⏱ time-lapse máy khóa: thuyền đi hết, giặc tới bến thì mặt sông đã trống; clip 7 cẩu xuống từ mặt sông mưa đến thuyền nhỏ; clip 8 cẩu lên lộ cả đoàn thuyền trên sông giờ xanh.",
+       "**Luật cảnh trận an toàn** (clip 1–5): trận đánh ngoài khung, chỉ nghe tiếng; không ai trúng tên. Lê Phụ Trần chỉ quay từ phía sau, vua ở xa và mờ.",
+       "**Mạch:** một võ tướng một mình một ngựa ra vào trận giặc → đó là Lê Phụ Trần, khuyên vua lui → vua xuống thuyền, giặc đuổi sát → Anh Tư giữ bến \"hóa ra cái nồi cũng là áo giáp\" → tên bắn như mưa, Lê Phụ Trần lấy ván che vua → ⏱ giặc tới bến thì mặt sông đã trống → cai đội \"vua qua được sông là còn nước, nồi mày tao không cứu đâu\" → \"nó che em cả ngày, em không giữ nổi nó\"."],
+   ["**Sử chép (A):** ở trận Bình Lệ Nguyên, Lê Phụ Trần (Lê Tần) một mình một ngựa ra vào trận giặc, nét mặt không đổi; ông khuyên vua lui; khi vua xuống thuyền, quân giặc bắn như mưa, Lê Phụ Trần lấy ván thuyền che cho vua (*Toàn thư*).",
+    "**Không nêu:** lời nguyên văn Lê Phụ Trần can vua (video chỉ kể việc, không dựng câu nói); số quân, thương vong.",
+    "**Dựng hình:** bến sông, thuyền nhỏ đêm mưa, Anh Tư và cái nồi."],
+   dang("Lê Phụ Trần cứu vua", "Giữa trận Bình Lệ Nguyên, một võ tướng một mình một ngựa ra vào trận giặc, nét mặt không đổi: Lê Phụ Trần 🛡️ Ông khuyên vua lui, đưa vua xuống thuyền. Tên giặc bắn như mưa, Lê Phụ Trần lấy ván thuyền che cho vua. Còn Anh Tư… mất cái nồi.",
+        "Bạn biết gì thêm về Lê Phụ Trần?", "Tập 6: \"Thăng Long bỏ trống\" 🏯",
+        ["(Hỏi Lê Phụ Trần là ai) \"Tên thật Lê Tần, sau được vua gả công chúa Chiêu Thánh và đổi tên là Lê Phụ Trần (Toàn thư).\"",
+         "(Hỏi có thật lấy ván che vua) \"Toàn thư chép: khi vua xuống thuyền, giặc bắn như mưa, Phụ Trần lấy ván thuyền che cho vua.\""],
+        "lê phụ trần, lê tần, bình lệ nguyên, cứu vua", icon="🛡️",
+        alt=["Một người / một mình một ngựa / ra vào trận giặc"]))
+phe(EPS["c5"], {2: [(2.0, 5.6, "Lê Phụ Trần", "ly")],
+                3: [(2.0, 5.6, "Thuyền vua", "ly"), (6.0, 9.4, "Quân Mông Cổ đuổi tới", "tong")],
+                5: [(2.0, 5.6, "Thuyền vua", "ly")],
+                6: [(5.0, 8.6, "Quân Mông Cổ", "tong")]})
+
 if __name__ == "__main__":
     for k in sys.argv[1:] or list(EPS):
         build(EPS[k])

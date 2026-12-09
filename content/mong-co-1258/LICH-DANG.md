@@ -34,8 +34,8 @@
 | | 19h | Chính 3 · Từ thượng nguồn sông Thao | Họ không đến từ phía bắc / mà từ thượng nguồn | `mc1258-c3-tu-thuong-nguon-song-thao.md` | ✅ |
 | **Thứ Hai 25/1** | 12h | Nhỏ 4 · Voi chiến nhà Trần | Voi to hơn ngựa giặc / chỉ sợ… voi sợ | `mc1258-n4-voi-chien-nha-tran.md` | ✅ |
 | | 19h | Chính 4 · Bình Lệ Nguyên | Vua đích thân ra trận / và… voi quay đầu | `mc1258-c4-binh-le-nguyen.md` | ✅ |
-| **Thứ Ba 26/1** | 12h | Nhỏ 5 · Lui về Phù Lỗ | (dự kiến) Lui có trật tự… / trừ em | | ⏳ |
-| | 19h | Chính 5 · Lê Phụ Trần cứu vua | (dự kiến) Tên bay như mưa / một người lấy ván che vua | | ⏳ |
+| **Thứ Ba 26/1** | 12h | Nhỏ 5 · Lui về Phù Lỗ | Lui có trật tự… / trừ em | `mc1258-n5-lui-ve-phu-lo.md` | ✅ |
+| | 19h | Chính 5 · Lê Phụ Trần cứu vua | Tên bay như mưa / một người lấy ván che vua | `mc1258-c5-le-phu-tran-cuu-vua.md` | ✅ |
 | **Thứ Tư 27/1** | 12h | Nhỏ 6 · Dân rời kinh thành | (dự kiến) Bà mang nồi… / em mang cả cái chạn | | ⏳ |
 | | 19h | Chính 6 · Thăng Long bỏ trống | (sẽ viết hook mới, khác video giới thiệu 1) | | ⏳ |
 | **Thứ Năm 28/1** | 12h | Nhỏ 7 · Ăn gì trên thuyền chạy giặc | (dự kiến) Chạy giặc / mà em béo lên | | ⏳ |
@@ -51,8 +51,8 @@
 
 - **Đã có kịch bản:**
   - 3 video giới thiệu
-  - Tập 1 đến tập 4 (8 file: n1, c1, n2, c2, n3, c3, n4, c4)
-- **Còn lại:** tập 5 đến tập 10 (12 file). Em làm từng ngày khi anh nhắn "tập 5", "tập 6"…
+  - Tập 1 đến tập 5 (10 file: n1–n5, c1–c5)
+- **Còn lại:** tập 6 đến tập 10 (10 file). Em làm từng ngày khi anh nhắn "tập 6", "tập 7"…
 - **Hạn tạo video:** video giới thiệu 1 phải xong trước 15/1. Tập 1 phải xong trước 22/1.
 
 ## Mỗi lần đăng, anh làm theo thứ tự
