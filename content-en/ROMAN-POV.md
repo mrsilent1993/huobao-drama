@@ -12,6 +12,7 @@
 **Công thức giọng (chốt 08/12/2026): 80% tiếng Anh + 20% khẩu lệnh Latin**
 - Lính nói tiếng Anh: giọng trầm, mệt, như đang nghĩ trong đầu; 2–4 câu mỗi tập, mỗi câu tối đa 8 từ. Không giảng lịch sử.
 - Đúng 1 khẩu lệnh Latin mỗi tập: centurion hô từ xa, 1–3 từ, phụ đề tiếng Anh trong ngoặc vuông, ví dụ `Testudo!` → `[Form the tortoise!]`.
+- **Kênh tiếng Anh: mọi lời nói là tiếng Anh (trừ 1 khẩu lệnh Latin), không bao giờ tiếng Việt.** Mỗi prompt có dòng khóa `SPOKEN LANGUAGE: ENGLISH ONLY ... NEVER Vietnamese`. Gói zip cho Muse chỉ chứa prompt tiếng Anh, không kèm ghi chú tiếng Việt.
 - Không ai mấp máy môi trên hình (giọng trong đầu, người hô ở ngoài khung hình). Khối giọng cố định nằm trong `tools/short20.py` (`VOICE_EN`, `VOICE_LA`), bộ kiểm tra tự bắt lỗi số câu, số từ, thời lượng.
 
 **Luật:** không máu, không cảnh chết, không mặt trẻ em, không cờ, không chữ trong video. Nhân vật thật (Trajan…) chỉ ở xa hoặc quay lưng. Tránh chủ đề Thập tự chinh.

@@ -1,4 +1,4 @@
-===== ANH KHUNG DAU (roman-camp-canh.png) =====
+===== START FRAME IMAGE (roman-camp-canh.png) =====
 Vertical 9:16, epic photorealistic historical reconstruction, ultra-wide 16mm lens, very high viewpoint from a rocky mountain ledge looking down over a vast green valley in Dacia, spring 101 AD.
 FOREGROUND (bottom of the frame, close to the camera): a grey rocky ledge; on it a single Roman standard-bearer seen from behind, a lion skin over his helmet and shoulders, red cloak blowing in the wind, holding a tall pole topped with a golden eagle with spread wings; he is small against the huge view.
 MIDGROUND (middle of the frame, far below): a wide flat grassy plateau beside a bend of a broad river; one giant ancient oak tree stands alone near the river bank; tiny surveyors in red tunics plant tall plain white wooden poles marking the corners of an enormous square several hundred metres across.
@@ -21,9 +21,10 @@ Three planes act at once: in the foreground the eagle-bearer's red cloak whips i
 0-3s: the endless column floods down from the mountains onto the plateau like a river of armour, spreading out along the lines between the white corner poles; shields and packs are stacked in long neat rows; shafts of sunlight sweep across them through the breaking storm clouds.
 3-10s: an enormous ditch is cut around all four sides of the huge square at once by thousands of tiny men; the dug earth is thrown inward and a long brown earth rampart rises section by section all the way round, hundreds of metres on each side; four wide gaps are left in the middle of each side as gates; dust rises from the work like a golden haze.
 
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
 Spoken audio, nobody on screen moves their lips:
-- 0.8-4.0s, voice-over, the soldier's own inner voice: a deep, low, calm young male voice, quiet and tired, English with a neutral accent: "Twenty miles marched. Now we build a fort."
-- 6.0-7.0s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c like k, v like w): "Fodite!"
+- 0.8-4.0s, voice-over, the soldier's own inner voice: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent: "Twenty miles marched. Now we build a fort."
+- 6.0-7.0s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c like k, v like w), only this one Latin word, nothing else: "Fodite!"
 
 Audio: strong wind on the ledge, cloak snapping, a vast distant rumble of thousands of picks and feet, deep bronze horn calls echoing across the valley, low epic drums.
 
@@ -44,8 +45,9 @@ Three planes act at once: the eagle-bearer's cloak blows in the foreground; the 
 0-4s: along the top of the whole gigantic rampart, a palisade of sharpened wooden stakes rises section by section until a spiky wall runs all the way round the square, its long shadow stretching over the ditch.
 4-10s: inside the square, a city of thousands of brown leather tents appears in perfectly straight rows, block after block, along two wide crossing avenues; a great tent rises where the avenues meet; long lines of mules and carts file in through the gates; low sun turns the dust over the camp into a glowing golden haze.
 
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
 Spoken audio, nobody on screen moves their lips:
-- 0.8-4.2s, the same voice-over, the soldier's own inner voice: the same deep, low, calm young male voice, quiet and tired, English: "Ten thousand men. One wall. Before dark."
+- 0.8-4.2s, the same voice-over, the soldier's own inner voice: the same deep, low, calm young male voice, quiet and tired, ENGLISH ONLY: "Ten thousand men. One wall. Before dark."
 
 Audio: thousands of mallets on stakes like distant rain, tents snapping in the wind, mules, deep bronze horn calls, drums building.
 
@@ -66,8 +68,9 @@ Vertical 9:16, one continuous 10-second shot. Epic photorealistic historical rec
 Light: golden hour turning into blue hour; never a pitch-black sky; every shape stays readable.
 Crowds far away are hidden by distance and smoke: figures soft, fires and torches bloom into round glows, nothing sharp far away.
 
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
 Spoken audio, nobody on screen moves their lips:
-- 1.0-4.0s, the same voice-over, the soldier's own inner voice: the same deep, low, calm young male voice, quiet and tired, English, slower: "Tomorrow we tear it down. And march."
+- 1.0-4.0s, the same voice-over, the soldier's own inner voice: the same deep, low, calm young male voice, quiet and tired, ENGLISH ONLY, slower: "Tomorrow we tear it down. And march."
 - 5-10s: no voice; one long deep bronze horn call echoes across the valley, answered by the other camp, then a low choir rises and holds.
 
 Final frame: high above the valley at blue hour, two squares of torchlight mirrored in the river, thousands of fires, snow peaks glowing, first stars; stable and clean.

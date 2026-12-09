@@ -25,9 +25,11 @@ HARD = ("HARD RULES: no on-screen text, letters, numbers, subtitles, logos or wa
 POV_HANDS = "First-person view: exactly two hands with five fingers each, no extra arms or legs."
 # Voice formula: ~80% English inner voice of the POV soldier, ~20% one Latin command shouted off-screen.
 VOICE_EN = ("voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, "
-            "quiet and tired, English with a neutral accent, short pauses between sentences")
+            "quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences")
 VOICE_LA = ("a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically "
-            "(c always hard like k, v like w)")
+            "(c always hard like k, v like w), only the exact Latin word(s) given, nothing else")
+LANG_LOCK = ("SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short "
+             "Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.")
 VOICE_RULES = ("AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; "
                "nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.")
 EN_MAX_WORDS, LA_MAX_WORDS, WPS = 8, 3, 2.6  # words per second for a slow deep voice
@@ -54,7 +56,7 @@ def prompt(s, k):
         lines.append(POV_HANDS)
     said = [ln for ln in s.get("lines", []) if ln["clip"] == k + 1]
     if said:
-        lines += ["", "AUDIO (spoken lines, sound only):"]
+        lines += ["", LANG_LOCK, "AUDIO (spoken lines, sound only):"]
         for ln in said:
             a, b = ln["t"]
             who = VOICE_EN if ln["lang"] == "en" else VOICE_LA
@@ -152,6 +154,12 @@ def build(path):
     open(os.path.join(out, f"{slug}.md"), "w").write("\n".join(md))
     open(os.path.join(out, f"{slug}-prompts.txt"), "w").write(
         f"===== CLIP 1 ({slug}-1.mp4) =====\n{ps[0]}\n\n===== CLIP 2 ({slug}-2.mp4) =====\n{ps[1]}\n")
+    import zipfile
+    txt = os.path.join(out, f"{slug}-prompts.txt")
+    if any(ord(ch) > 0x2FF for ch in open(txt).read()):
+        print("  - WARNING: non-English characters in the Muse prompts")
+    with zipfile.ZipFile(os.path.join(out, f"{slug}-muse.zip"), "w") as z:
+        z.write(txt, os.path.basename(txt))
     print(f"ok -> {out}")
 
 
