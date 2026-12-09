@@ -131,7 +131,7 @@ def luat(mo_ta, dem=False, chien=False, toi_da=4):
         (_co(t, r"steam", r"steaming"), STEAM),
         (_co(t, r"\bmist", r"misty"), MIST),
         (_co(t, r"smoke", r"burn"), SMOKE),
-        (_co(t, r"ember", r"sparks"), EMBERS),
+        (_co(t, r"\bembers?\b", r"sparks"), EMBERS),
     ]:
         if ok:
             khi.append(r)
