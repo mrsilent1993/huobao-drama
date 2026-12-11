@@ -85,3 +85,11 @@ Các con số trọng số ("reply 5–20 điểm", "copy link ~20 điểm", tê
 1. Viết `shorts/<slug>/short.py`, chạy `python3 content-en/tools/short20.py build ...`, phải ra `bad 0`.
 2. Xuất Word/PDF, gói zip cho Muse.
 3. Anh làm clip 1 trên Muse/Flow → `short20.py lastframe` → làm clip 2 bằng ảnh khung cuối → `short20.py finish`.
+
+## Nhật ký số liệu X
+
+| Ngày chụp | Kỳ | Lượt xem | Tương tác % | Người tương tác | Vào hồ sơ | Trả lời | Thích | Đăng lại | Dấu trang | Chia sẻ | Follower xác minh | Lượt xem xác minh 90 ngày |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 11/12/2026 | khoảng 5–11/12 | 1.772 | 2,8% | 50 | 21 | 6 | 23 | 0 | 0 | 0 | 257/500 | khoảng 37K/500K (đọc từ thanh, hạng B) |
+
+Mục tiêu bật kiếm tiền: cần thêm 243 follower xác minh và khoảng 463K lượt xem xác minh trong 90 ngày (khoảng 5.200 lượt/ngày, hiện khoảng 250/ngày). Trả lời bình luận không được tính.
