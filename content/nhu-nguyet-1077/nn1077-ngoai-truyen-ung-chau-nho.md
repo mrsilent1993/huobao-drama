@@ -1,152 +1,151 @@
-# Như Nguyệt 1077 · Ngoại truyện Ung Châu, tập nhỏ: Đêm thứ bốn mươi mốt
+# Như Nguyệt 1077 · Ngoại truyện Ung Châu, tập nhỏ: Người hát theo
 
-**Thông số:** 4 clip × 10 giây, khoảng 39 giây, dọc 9:16. Một bản dùng chung cho Facebook, TikTok và YouTube.
-- **Giọng nghiêm túc, không hài.** Chỉ người lính giữ thành nói, nói nhỏ với người xem.
+**4 clip × 10 giây, khoảng 39 giây** · dọc 9:16 · một bản dùng chung Facebook, TikTok, YouTube.
+- Giọng nghiêm túc, không hài.
+- Chỉ Anh Tư nói, kể với người xem.
 - Không gắn link sản phẩm.
 
-**Đề xuất ngày đăng:** **12h trưa thứ Ba 29/12/2026**. Tập lớn đăng 19h cùng ngày. Ngày này rơi vào khoảng trống sau loạt ngoại truyện Như Nguyệt (17–28/12).
+**Đề xuất ngày đăng:** **12h trưa thứ Ba 29/12/2026**. Tập lớn "Điệu hát dưới chân thành" đăng 19h cùng ngày.
 
-**Góc nhìn:** người lính nỏ nhà Tống giữ thành Ung Châu, không tên, đêm cuối trước khi thành mất.
-- Tập này khác tập "Phía bên kia 1: Ngày thứ 42". Tập kia kể ban ngày, có bạn đồng ngũ Lão Trương và cú lật phe. Tập này là đêm trước đó, lặng và buồn.
-- **Sợi dây nối với tập lớn:** lá thư viết cho mẹ mà không gửi được. Tập lớn kết bằng cảnh anh đưa lá thư ấy cho mẹ, ba năm sau.
+## Làm lại ngày 11/12
 
-**Làm liên tục:**
-1. Tạo clip 1 từ ảnh khung đầu bên dưới.
-2. Clip 2, 3, 4 lấy **khung cuối clip trước** làm ảnh khung đầu. Lệnh: `python3 ../tools/khung_cuoi.py nn1077-uc-nho-1.mp4 nn1077-uc-nho-2.mp4 nn1077-uc-nho-3.mp4`
+**Đổi góc nhìn.** Tập nhỏ kể từ **dưới chân thành**: Anh Tư gánh đất và hát mỗi đêm. Tập lớn kể cùng câu chuyện từ **trên mặt thành**, qua mắt người lính nỏ nhà Tống. Hai tập soi vào nhau.
 
-**Mô tả người lính (dán sẵn trong mọi prompt):**
-- Người đàn ông Hán khoảng 40 tuổi, mặt sạm gió, râu ngắn lốm đốm bạc, mắt mệt.
-- Mũ vải mềm màu sẫm, áo bông dài tới gối màu nâu đỏ bạc, thắt lưng vải, cầm nỏ gỗ lớn.
-- **Giọng:** trầm, khàn, mệt, nói chậm và nhỏ, giọng Bắc, khác hẳn giọng Anh Tư.
-- Nếu Muse cho tải ảnh tham chiếu, tạo một ảnh chân dung riêng `linh_tong_ref.png` từ ảnh khung đầu và dùng lại ở tập lớn.
+**Treo ở câu cuối:** "Đêm thứ 41… có người hát theo." Người xem phải chờ đến 19h mới biết người hát theo là ai, và sáng hôm sau chuyện gì xảy ra.
+
+**Mở đầu cuốn hơn:** cảnh ban ngày, tên cắm phập vào khiên quanh Anh Tư. Ngẩng lên, anh thấy một lính nỏ ngắm thẳng vào mình… rồi hạ nỏ xuống.
+
+**Hình ảnh sáng và động hơn:**
+- Clip 1 quay ban ngày.
+- Ba clip đêm đều sáng đuốc, có dòng người gánh đất chuyển động liên tục.
+- Clip cuối cẩu lên.
+
+**Điệu hát** giống tập lớn: một làn điệu hò lao động Bắc Bộ, chậm, ngũ cung, lời nghe không rõ. Dùng đúng một giai điệu cho cả hai tập.
+
+**Không làm nối khung:** clip 1 ban ngày, ba clip sau ban đêm, nên mỗi clip tạo riêng.
 
 ## Xem nhanh: lời
 
-| Clip | Lời người lính | Cảnh |
+| Clip | Lời Anh Tư | Cảnh |
 |---|---|---|
-| 1 | Đêm thứ bốn mươi mốt. Dưới chân thành, tiếng đổ đất không ngừng. Trên mặt thành, không ai ngủ được. | Tựa lỗ châu mai nhìn xuống bóng con dốc đất trong đêm |
-| 2 | Tôi nhường nửa bát cơm cho thằng lính trẻ nhất đội. Nó chỉ hỏi một câu: viện binh đâu anh? | Ngồi sau tường, đưa bát; cậu lính trẻ cầm bát mà không ăn |
-| 3 | Tôi viết thư cho mẹ, mà không biết gửi theo đường nào. Bốn phía chỉ còn lửa trại quân Nam. | Viết thư, cất vào ngực áo; **cảnh lớn:** lửa trại vây kín như biển sao |
-| 4 | Gần sáng, tiếng đổ đất bỗng dừng. Cả mặt thành im phăng phắc. Ai cũng hiểu: trời sáng là hết. | Cả dãy lính đứng dậy trong sương xanh; **cẩu lên kết** |
+| 1 | Bốn mươi ngày em gánh đất dưới chân thành. Trên kia, có một lính nỏ chưa bắn em lần nào. | **Hook:** tên cắm vào khiên, Anh Tư ngẩng lên, lính nỏ ngắm rồi hạ nỏ |
+| 2 | Gánh đêm thì buồn ngủ, em hát cho đều chân. Cai đội mắng: hát to thế, trên kia nghe thấy hết. | Đêm có đuốc, cả dòng người bước theo nhịp hát của Anh Tư; cai đội quay lại lườm |
+| 3 | Em bảo: nghe thì càng tốt ạ. Biết đâu có người trên ấy cũng nhớ nhà như em. | Anh Tư ngẩng nhìn mặt thành; máy cẩu lên dọc tường tới một bóng người tựa lỗ châu mai |
+| 4 | Đêm thứ 41, em mới hát được nửa bài thì nghe trên mặt thành… có người hát theo. | Anh Tư khựng lại giữa dốc, cả dòng người dừng; cẩu lên, hai chấm người đối nhau |
 
 **Phụ đề** (dấu `/` là xuống dòng):
-1. Đêm thứ 41. / Dưới chân thành, / tiếng đổ đất không ngừng. / Trên mặt thành, / không ai ngủ được.
-2. Tôi nhường nửa bát cơm / cho thằng lính / trẻ nhất đội. / Nó chỉ hỏi một câu: / viện binh đâu anh?
-3. Tôi viết thư cho mẹ, / mà không biết gửi / theo đường nào. / Bốn phía chỉ còn / lửa trại quân Nam.
-4. Gần sáng, / tiếng đổ đất bỗng dừng. / Cả mặt thành / im phăng phắc. / Ai cũng hiểu: / trời sáng là hết.
+1. Bốn mươi ngày / em gánh đất / dưới chân thành. / Trên kia, có một lính nỏ / chưa bắn em lần nào.
+2. Gánh đêm thì buồn ngủ, / em hát cho đều chân. / Cai đội mắng: hát to thế, / trên kia / nghe thấy hết.
+3. Em bảo: / nghe thì càng tốt ạ. / Biết đâu / có người trên ấy / cũng nhớ nhà như em.
+4. Đêm thứ 41, / em mới hát được nửa bài / thì nghe trên mặt thành… / có người hát theo.
 
-**Đã kiểm tra:**
-- Mỗi câu 18–20 chữ, nói từ giây 0,4 đến 9,2, tốc độ 2,0–2,3 chữ/giây.
-- Mỗi dòng phụ đề tối đa 25 ký tự.
+**Đã kiểm tra:** mỗi câu 18–21 chữ, nói từ giây 0,4 đến 9,2, tốc độ 2,0–2,4 chữ/giây. Mỗi dòng phụ đề tối đa 25 ký tự.
 
-**Hook** (chữ to ở giây đầu, cũng dùng làm ảnh bìa): `Đêm cuối cùng / của thành Ung Châu`
-**Hook dự phòng:** `Bạn là lính giữ thành. / Trời sáng là hết.`
+**Hook** (chữ to ở giây đầu, dùng luôn làm ảnh bìa): `Bốn mươi ngày dưới chân thành / có một người không bắn em`
+**Hook dự phòng:** `Đêm thứ 41, / trên mặt thành có người hát theo`
 
-**Câu cuối trên màn hình:** `19h tối nay / Bốn mươi hai ngày trên mặt thành →`
+**Câu cuối trên màn hình:** `Người hát theo là ai? / 19h tối nay →`
 
-## Ảnh khung đầu clip 1
+**Ảnh mẫu:**
+- Anh Tư: đính kèm `anh_tu_ref.png`.
+- Người lính nỏ nhà Tống ở clip 1 và 3: tạo `linh_tong_ref.png` từ khung clip 1, rồi dùng lại ở tập lớn.
 
-Lưu thành `nn1077-uc-nho-canh.png`.
+## Clip 1 · Hook: người lính nỏ không bắn
 
-```
-Vertical 9:16, photorealistic cinematic historical film still, the night of the 41st day of the siege of Ung Châu, southern Song frontier, early spring 1076. On top of a massive rammed-earth city wall faced with grey brick, behind crenellated battlements lit by a few sputtering torches, a Song crossbowman leans against a merlon looking down over the edge: a weathered Han Chinese man around 40, short greying beard, tired eyes, a soft dark cloth cap, a knee-length padded dull red-brown cloth coat with a sash, a big wooden crossbow resting against the wall beside him. Below, in deep blue darkness, the black shape of a huge earth ramp of stacked sacks and baskets slopes up against the wall, already more than halfway to the top; beyond it, across the whole plain, hundreds of small orange campfires of the besieging army. Along the wall other Song defenders sit or stand wrapped in their padded coats, nobody sleeping. Cold blue moonlight, thin mist, desaturated grade, somber mood. No flags or banners, no writing anywhere, no text, no blood, no children, no modern objects, no watermark.
-```
-
-## Clip 1 · Tiếng đổ đất không ngừng
-
-File Muse: `nn1077-uc-nho-1.mp4`. Ảnh khung đầu: `nn1077-uc-nho-canh.png`. **Chữ hậu kỳ:** "Ung Châu · đêm thứ 41 · năm 1076", từ giây 0.6 đến 3.6.
+File Muse: `nn1077-uc-nho-1.mp4` · **Đính kèm:** `anh_tu_ref.png` · **Chữ hậu kỳ:** "Ung Châu · năm 1076" 0.6–3.6s
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the night of the 41st day of the siege of Ung Châu, southern Song frontier, early spring 1076, on top of the grey brick city wall, cold blue moonlight, thin mist, a few sputtering torches. The video starts exactly on the attached first-frame image; one continuous shot, no cut.
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the siege of Ung Châu, southern Song frontier, 1076, a hazy bright afternoon, golden dust, at the foot of a huge earth ramp against a towering grey brick city wall.
 
-The Song crossbowman (same man in every clip): a weathered Han Chinese man around 40, short greying beard, tired eyes, a soft dark cloth cap, a knee-length padded dull red-brown cloth coat with a sash, a big wooden crossbow.
+Anh Tư (same man as the attached reference photo): a lean Vietnamese man around 30, deeply tanned, small topknot above a faded brown cloth headband, thin mustache, black-lacquered teeth, thin scar near his eyebrow, coarse dark-brown cotton tunic, barefoot, shoulders covered in dried earth, carrying two baskets of earth on a bamboo shoulder pole.
 
-0-3s: Medium close-up, 85mm, very slow push-in: he leans against the merlon looking down into the dark, then turns his head slightly towards the camera and begins to speak quietly.
-3-7s: Over his shoulder, the camera tilts down past the edge of the wall: in the blue darkness far below, endless lines of small shadowy figures carry sacks and baskets up the black slope of the earth ramp and empty them, over and over; nobody looks up.
-7-10s: The camera drifts back up and along the wall: a row of Song defenders sit against the battlements with open eyes, crossbows on their knees, nobody sleeping, torchlight flickering on tired faces.
+0-3s: Handheld, low and close, walking with Anh Tư up the slope of the ramp among other carriers: arrows thud into the round rattan shields held up beside them and into the packed earth at their feet, dust puffing; nobody is hit; the carriers keep climbing, heads down.
+3-7s: Anh Tư stops and looks straight up: point of view up the towering wall to the battlements, where a Song crossbowman (a weathered Han Chinese man around 40, short greying beard, soft dark cloth cap, padded dull red-brown coat) leans out and aims his big crossbow directly down at the camera.
+7-10s: Hold: the crossbowman stays aimed for a long beat, then slowly lowers the crossbow and steps back out of sight; close on Anh Tư's face, dust on his skin, still looking up, then he shifts the pole on his shoulder and turns to the camera.
 
-Audio: only the Song crossbowman speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Đêm thứ bốn mươi mốt. Dưới chân thành, tiếng đổ đất không ngừng. Trên mặt thành, không ai ngủ được." His voice: a low, rough, tired male voice around 40, slow and quiet, Northern Vietnamese accent, clearly different from Anh Tư's voice. Everyone else keeps their mouth closed. Under it: the dull steady thud of earth being emptied far below, wind on the wall, a torch crackling, a low sustained cello note, no melody.
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Bốn mươi ngày em gánh đất dưới chân thành. Trên kia, có một lính nỏ chưa bắn em lần nào." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, quiet and serious here, never shouting. Everyone else keeps their mouth closed. Under it: arrows thudding into rattan and earth, shoulder poles creaking, heavy breathing, distant drums, a low tense string note.
 
-Style: photorealistic historical film, cold blue moonlight with small warm torch accents, desaturated somber grade, real textures of brick, padded cloth and wood, restrained natural acting, no smiling. No flags or banners, no writing anywhere, no text, no blood, no children, no modern objects, no watermark.
+Style: photorealistic historical epic film, hazy golden daylight, dust, real sweat and dirt on skin, restrained natural acting, no smiling. Lý soldiers: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, round rattan shields, no metal helmets. Nobody is hit, nobody falls. No blood, no flags or banners, no writing anywhere, no text, no children, no modern objects, no watermark.
 ```
 
-## Clip 2 · Nửa bát cơm
+## Clip 2 · Hát cho đều chân
 
-File Muse: `nn1077-uc-nho-2.mp4`. Ảnh khung đầu: `nn1077-uc-nho-1-cuoi.png`.
-
-```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the same night on the wall of Ung Châu, 1076, cold blue moonlight, a few torches. The video starts exactly on the attached first-frame image; one continuous shot, no cut.
-
-The Song crossbowman (same man as before), and a young Song soldier in his early twenties, thin, beardless, too-big padded coat, soft cloth cap.
-
-0-3s: Medium shot, slow handheld drift: the crossbowman sits down with his back against the battlements beside the young soldier, takes a small clay bowl with a little rice in it, and pours half of it into the young man's empty bowl.
-3-7s: The young soldier holds the bowl in both hands but does not eat; he only stares out through a gap in the battlements towards the north, into total darkness.
-7-10s: Close on the crossbowman: he follows the young man's gaze, says nothing for a moment, then lowers his eyes to his own half-empty bowl; behind them the torch gutters in the wind.
-
-Audio: only the Song crossbowman speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Tôi nhường nửa bát cơm cho thằng lính trẻ nhất đội. Nó chỉ hỏi một câu: viện binh đâu anh?" The same low, rough, tired Northern Vietnamese voice, quiet. Everyone else keeps their mouth closed. Under it: wind, the far thud of earth below, a torch fluttering, a single low string note.
-
-Style: photorealistic historical film, cold blue moonlight with a small warm torch glow, desaturated somber grade, restrained natural acting, no smiling. No flags or banners, no writing anywhere, no text, no blood, no children, no modern objects, no watermark.
-```
-
-## Clip 3 · Lá thư không gửi được
-
-File Muse: `nn1077-uc-nho-3.mp4`. Ảnh khung đầu: `nn1077-uc-nho-2-cuoi.png`.
+File Muse: `nn1077-uc-nho-2.mp4` · **Đính kèm:** `anh_tu_ref.png`
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the same night on the wall of Ung Châu, 1076, cold blue moonlight, torchlight. The video starts exactly on the attached first-frame image; one continuous shot, no cut.
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, night at the siege of Ung Châu, 1076, the earth ramp lit by many torches and campfires, warm orange light against blue moonlight, clearly visible.
 
-The Song crossbowman (same man as before).
+Anh Tư (same man as the attached reference photo, same description as before), carrying baskets of earth on a shoulder pole.
 
-0-3s: Close-up, 100mm macro: under the torch, his rough fingers write slowly with a brush on a small strip of coarse paper resting on a wooden board; the characters are blurred and unreadable.
-3-7s: Medium shot: he folds the paper small, presses it once to his chest and slips it inside the front of his padded coat, then stands up and looks out over the battlements.
-7-10s: The camera rises behind him and pulls back high above the wall: in every direction, as far as the eye can see, the plain is covered with the orange campfires of the besieging army like a sea of stars, the dark city a small island in the middle, the man a tiny figure on the wall, epic scale.
+0-3s: Side tracking shot at walking pace along a long torchlit line of carriers climbing the ramp: Anh Tư in the middle of the line sings softly as he walks, and the steps of the whole line fall into the rhythm of his song, poles swaying together.
+3-7s: He reaches the top of the slope, tips out his baskets with a thud of earth on the beat, turns and speaks to the camera, still keeping the rhythm with his shoulders.
+7-10s: A few steps above him, the squad leader, a stern man in his forties, turns and glares down at him, then points up at the dark battlements high above; Anh Tư glances up the wall, and the camera tilts with his eyes towards the torches on top of the wall.
 
-Audio: only the Song crossbowman speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Tôi viết thư cho mẹ, mà không biết gửi theo đường nào. Bốn phía chỉ còn lửa trại quân Nam." The same low, rough, tired Northern Vietnamese voice. Everyone else keeps their mouth closed. Under it: the soft scratch of the brush, wind, the far murmur of the camps, a lonely bamboo flute rising slowly with low strings.
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Gánh đêm thì buồn ngủ, em hát cho đều chân. Cai đội mắng: hát to thế, trên kia nghe thấy hết." The same warm, slightly husky Northern (Hà Nội) voice, quiet and serious. Everyone else keeps their mouth closed. Under it and between his phrases: his own soft singing of a slow, simple pentatonic Northern Vietnamese folk work-song melody, words indistinct, the thud of earth on each beat, crackling torches.
 
-Style: photorealistic historical epic film, deep blue night with a sea of warm orange campfires, desaturated somber grade, restrained natural acting. No legible writing on the paper, no flags or banners, no text, no blood, no children, no modern objects, no watermark.
+Style: photorealistic historical film, warm torchlight and campfires against blue moonlight, well exposed, not murky, real sweat and dust, restrained natural acting. No blood, no flags or banners, no writing anywhere, no text, no children, no modern objects, no watermark.
 ```
 
-## Clip 4 · Trời sáng là hết
+## Clip 3 · Biết đâu trên ấy cũng nhớ nhà
 
-File Muse: `nn1077-uc-nho-4.mp4`. Ảnh khung đầu: `nn1077-uc-nho-3-cuoi.png`. **Chữ hậu kỳ:** cuối clip hiện "19h tối nay / Bốn mươi hai ngày trên mặt thành →".
+File Muse: `nn1077-uc-nho-3.mp4` · **Đính kèm:** `anh_tu_ref.png`
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the last hour before dawn on the wall of Ung Châu, 1076, deep blue misty dawn light slowly growing pale, torches burned down to embers. The video starts exactly on the attached first-frame image; one continuous shot, no cut.
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the same night at the foot of the wall of Ung Châu, 1076, torchlight and blue moonlight.
 
-The Song crossbowman (same man as before).
+Anh Tư (same man as the attached reference photo, same description as before).
 
-0-3s: Medium close-up: he stands at the battlements in the grey-blue mist; the steady thud of earth below suddenly stops; he lifts his head and listens.
-3-7s: The camera tracks slowly along the wall: one by one, all the Song defenders rise to their feet in silence and pick up their crossbows and spears, faces pale in the dawn light, the young soldier among them holding his bowl still.
-7-10s: The camera cranes up and back very high: in the pale blue mist the black earth ramp now reaches almost to the top of the wall, the besieging army a dark mass silent around its foot, the line of defenders standing motionless on the wall, the crossbowman only a tiny dot among them, epic scale.
+0-3s: Medium close-up, 85mm: Anh Tư rests his pole on his shoulder, looks up at the top of the wall and answers quietly, half to the squad leader, half to the camera.
+3-7s: Crane shot rising slowly up the whole face of the grey brick wall from the ramp, past the torchlit bricks, towards the battlements high above.
+7-10s: At the top, the crane stops behind a Song crossbowman (a weathered Han Chinese man around 40, short greying beard, soft dark cloth cap, padded dull red-brown coat) who leans against a merlon in the dark, his crossbow resting beside him, looking down towards the singing, his face half lit by a torch; below him the long line of torches on the ramp, the sea of campfires beyond.
 
-Audio: only the Song crossbowman speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Gần sáng, tiếng đổ đất bỗng dừng. Cả mặt thành im phăng phắc. Ai cũng hiểu: trời sáng là hết." The same low, rough, tired Northern Vietnamese voice, almost a whisper. Everyone else keeps their mouth closed. Under it: sudden total silence, then only wind, a far rooster, and one slow deep drumbeat at the very end under a held string chord.
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Em bảo: nghe thì càng tốt ạ. Biết đâu có người trên ấy cũng nhớ nhà như em." The same warm, slightly husky Northern (Hà Nội) voice, quiet and gentle. Everyone else keeps their mouth closed. Under it: the folk melody hummed faintly by the carriers below, wind on the wall, crackling torches, a lonely bamboo flute.
 
-Style: photorealistic historical epic film, pale blue misty dawn, desaturated somber grade, restrained natural acting, no smiling. No flags or banners, no writing anywhere, no text, no blood, no children, no modern objects, no watermark.
+Style: photorealistic historical film, warm torchlight against blue moonlight, well exposed, restrained natural acting, no smiling. No blood, no flags or banners, no writing anywhere, no text, no children, no modern objects, no watermark.
+```
+
+## Clip 4 · Có người hát theo
+
+File Muse: `nn1077-uc-nho-4.mp4` · **Đính kèm:** `anh_tu_ref.png` · **Chữ hậu kỳ:** "Đêm thứ 41" 0.6–3.6s; cuối clip "Người hát theo là ai? / 19h tối nay →"
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the night of the 41st day at the siege of Ung Châu, 1076, torches and campfires against deep blue moonlight, the earth ramp now nearly at the top of the wall.
+
+Anh Tư (same man as the attached reference photo, same description as before), carrying baskets of earth.
+
+0-3s: Steadicam walking backward in front of Anh Tư as he climbs the torchlit ramp singing softly, the line of carriers behind him.
+3-7s: Halfway through the melody he suddenly stops dead in the middle of the slope, baskets swinging; the whole line behind him stops; in the silence he slowly lifts his head towards the top of the wall, listening, his eyes wide; he speaks to the camera in a whisper.
+7-10s: The camera cranes up and back very high: the tiny figure of Anh Tư standing still on the torchlit slope, the line of carriers frozen behind him, and at the top of the wall a single tiny figure leaning over the battlements; the two dots face each other across the dark height, the sea of campfires all around, epic scale.
+
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Đêm thứ bốn mươi mốt, em mới hát được nửa bài thì nghe trên mặt thành… có người hát theo." The same warm, slightly husky Northern (Hà Nội) voice, a whisper at the end. Everyone else keeps their mouth closed. Under it: his singing of the pentatonic folk melody, which stops; then from high above, faint and rough, another man's voice humming the same melody on its own; it holds over the crane-up with low strings.
+
+Style: photorealistic historical epic film, warm torchlight against deep blue moonlight, well exposed, restrained natural acting, no smiling. No blood, no flags or banners, no writing anywhere, no text, no children, no modern objects, no watermark.
 ```
 
 ## Lịch sử
 
-- **Sử chép (A):** quân Lý vây Ung Châu khoảng 42 ngày, từ khoảng 18/1 đến 1/3/1076. Nguồn: *Việt sử lược*, *Toàn thư*, *Tống sử*.
-- **Sử chép (B):** quân Lý xếp bao đất sát chân tường thành để leo lên. Viện binh Tống bị chặn ở ải Côn Lôn, không tới được thành.
-- **Hư cấu:** người lính nỏ, cậu lính trẻ, bát cơm, lá thư.
-- **Không nêu trong video, caption hay bình luận:** số phận tri châu Tô Giám, số người chết, số quân.
+**Sử chép:**
+- **Mức A:** quân Lý vây Ung Châu khoảng 42 ngày, từ khoảng 18/1 đến 1/3/1076.
+- **Mức B:** quân Lý xếp bao đất sát tường thành để leo lên (*Tống sử*).
+
+**Hư cấu:** Anh Tư, điệu hát, người lính nỏ không bắn.
+
+**Không nêu:** số phận tri châu Tô Giám, số người chết, số quân.
 
 ## Đăng bài
 
-**Tiêu đề:** Đêm cuối cùng của thành Ung Châu (1076) · Ngoại truyện Như Nguyệt
+**Tiêu đề:** Người hát theo · Đêm thứ 41 dưới chân thành Ung Châu (1076)
 
 **Mô tả:**
 ```
-Năm 1076, quân Lý vây thành Ung Châu bốn mươi hai ngày. Đây là đêm thứ bốn mươi mốt, kể qua mắt một người lính giữ thành nhà Tống: tiếng đổ đất không ngừng dưới chân tường, nửa bát cơm, và một lá thư không biết gửi về đâu.
+Năm 1076, quân Lý vây thành Ung Châu. Bốn mươi ngày, Anh Tư gánh đất dưới chân thành, đêm nào cũng hát cho đều chân. Trên mặt thành có một người lính nỏ chưa bắn anh lần nào… Đêm thứ 41, khi anh mới hát được nửa bài, trên mặt thành có người hát theo.
 
-Bên nào thì người lính cũng có mẹ đang chờ ở nhà.
+Người hát theo là ai? 19h tối nay: "Điệu hát dưới chân thành" 🎵
 
-19h tối nay: "Bốn mươi hai ngày trên mặt thành"
-
-Video AI tái hiện · Lời thoại và nhân vật là hư cấu · Nguồn: Việt sử lược, Tống sử
+Video AI tái hiện · Nhân vật là hư cấu · Nguồn: Việt sử lược, Tống sử
 #NhuNguyet1077 #UngChau #LyThuongKiet #LichSuVietNam #POVMotNgayODaiViet
 ```
 
-**Khi bấm đăng:**
-- Facebook: bật "Thêm nhãn AI". TikTok và YouTube: bật nhãn nội dung AI.
-- Ảnh bìa: khung biển lửa trại ở clip 3.
+**Khi đăng:**
+- Bật nhãn AI.
+- Ảnh bìa lấy khung clip 1, cảnh lính nỏ ngắm xuống.
