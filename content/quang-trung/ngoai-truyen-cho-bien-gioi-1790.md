@@ -48,8 +48,8 @@ Em chọn chuyện chợ biên giới vì:
 
 | Clip | Phụ đề | Chữ | Chữ/giây |
 |---|---|---|---|
-| 1 | Đánh tan quân Thanh / chưa được một năm, / em được giao việc mới: / gánh hàng / lên chợ biên giới. | 20 | 2,3 |
-| 2 | Vua xin / nhà Thanh mở cửa ải, / lập chợ / cho dân hai bên / buôn bán. / Hôm qua còn đánh nhau… | 21 | 2,4 |
+| 1 | Đánh tan quân Thanh / chưa được một năm, / em được giao việc mới: / gánh hàng / lên chợ biên giới. | 19 | 2,2 |
+| 2 | Vua xin / nhà Thanh mở cửa ải, / lập chợ / cho dân hai bên / buôn bán. / Hôm qua còn đánh nhau… | 20 | 2,3 |
 | 3 | Khách đầu tiên / là một bác lính Thanh. / Bác nhìn em, / em nhìn bác… / rồi hai bên / cùng mặc cả. | 20 | 2,3 |
 | 4 | Cai đội hỏi: / bán được mấy? / Em bảo: / không lãi đồng nào, / nhưng hai bên / chưa ai rút gươm. | 19 | 2,2 |
 
