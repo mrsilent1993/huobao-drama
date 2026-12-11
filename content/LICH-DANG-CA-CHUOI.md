@@ -8,7 +8,7 @@ Kênh **POV – Một Ngày Ở Đại Việt**. Tất cả video đăng cùng g
 |---|---|---|
 | 1. Như Nguyệt 1077 | 6/12 → 16/12/2026 | 1 trailer + 20 tập |
 | 2. Ngoại truyện Như Nguyệt (có link sản phẩm) | 17/12 → 28/12/2026 | 6 tập |
-| 3. Khoảng trống chưa có lịch | 29/12/2026 → 14/1/2027 | chưa có |
+| 3. Khoảng trống (có 1 ngoại truyện Quang Trung 1/1) | 29/12/2026 → 14/1/2027 | 1 video |
 | 4. Video giới thiệu Mông Cổ 1258 | 15/1 → 21/1/2027 | 3 video |
 | 5. Mông Cổ 1258 | 22/1 → 31/1/2027 | 20 tập |
 
@@ -47,7 +47,13 @@ Mỗi tập khoảng 40 giây + 5 giây đuôi sản phẩm anh tự quay. Nhãn
 | Thứ Sáu 25/12 | Ngoại truyện 5 · Giữ sông cả mùa, được cái chân gà | Chân gà Bà Tuyết | ✅ |
 | Thứ Hai 28/12 | Ngoại truyện 6 · Kể chuyện bên bếp lửa | Sách Truyện kể Anh Hùng Lịch Sử Việt Nam | ✅ |
 
-## 3. Khoảng trống 29/12/2026 → 14/1/2027 (chưa có lịch)
+## 3. Khoảng trống 29/12/2026 → 14/1/2027
+
+| Ngày | Video | |
+|---|---|---|
+| Thứ Sáu 1/1 · 19h | Ngoại truyện Quang Trung · Tết năm ấy, em để phần vua (`quang-trung/ngoai-truyen-tet-1793-de-phan-vua.md`) | ✅ |
+
+Các ngày còn lại chưa có lịch.
 
 17 ngày này chưa có video nào được duyệt. Các ý em đã đề xuất, **chưa duyệt**:
 
