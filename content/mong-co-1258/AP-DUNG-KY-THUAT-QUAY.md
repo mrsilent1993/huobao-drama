@@ -30,14 +30,19 @@ Thứ tự bắt buộc trong mỗi shot: **[máy quay] → [chủ thể + một
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Đại Việt, winter 1257–1258. [Nhân vật] is the same as image_1 in every shot. Multi-shot sequence with hard cuts:
 
-Shot 1, 0-3s, [cỡ cảnh + ống kính + tên chuyển động]: [chủ thể làm một việc], [nguồn sáng].
-Shot 2, 3-7s, hard cut, [cỡ cảnh + ống kính + tên chuyển động]: [...].
-Shot 3, 7-10s, hard cut, [cỡ cảnh + ống kính + tên chuyển động]: [...].
+RHYTHM: [một câu về nhịp của clip]. If [lỗi hay gặp nhất], it is wrong.
+[TÊN] RULE - VERY IMPORTANT: [tối đa 1–2 luật cho chỗ hay hỏng: cái nồi, hai bên không chạm nhau, người thật chỉ ở xa].
+
+Shot 1, 0-3s, [cỡ cảnh + ống kính + tên chuyển động]: [chủ thể làm một việc], [nguồn sáng]. Avoid: [2–3 lỗi riêng của shot].
+Shot 2, 3-7s, hard cut, [cỡ cảnh + ống kính + tên chuyển động]: [...]. Avoid: [...].
+Shot 3, 7-10s, hard cut, [cỡ cảnh + ống kính + tên chuyển động]: [...]. Avoid: [...].
 
 Audio: only [người nói] speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "[lời]". [giọng]. Nobody else speaks. Under it: [âm thanh nền cụ thể].
 
 Style: [dòng Style chuẩn ở mục 2.2]
 ```
+
+Hai dòng RHYTHM, RULE và chữ "Avoid" sau từng shot lấy từ kho 205 prompt Muse (`../nghien-cuu/ap-dung-kho-205-prompt-muse.md`, mục 1.3 và 1.4).
 
 **Ngoại lệ, viết một cú máy liền** (không cắt):
 - clip cuối có cú cẩu lên lộ toàn cảnh, Anh Tư tí hon;
@@ -64,7 +69,7 @@ Style: [dòng Style chuẩn ở mục 2.2]
 ### 2.2. Dòng Style chuẩn
 
 ```
-Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, slight handheld micro-shake on ground shots and perfectly smooth crane and drone moves, natural highlight roll-off, real skin texture with pores, sweat and dirt, natural fabric wrinkles, slightly desaturated earthy palette of indigo, mud brown and misty blue-green, soft motivated light from a visible source. Trần soldiers: topknots, blackened teeth, bare feet, brown and indigo cotton, rattan shields, no metal helmets. Mongol soldiers: brown and grey deel robes with fur trim, fur hats, leather lamellar armour, horn bows, short stocky horses with thick manes. No glossy CGI, no game render, no plastic skin, no beauty filter, no heavy HDR, no anime, no fantasy armour, no flags, no blood, no corpses, no children, no text, no watermark.
+Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, slight handheld micro-shake on ground shots and perfectly smooth crane and drone moves, natural highlight roll-off, real skin texture with pores, sweat and dirt, natural fabric wrinkles, slightly desaturated earthy palette of indigo, mud brown and misty blue-green, soft motivated light from a visible source. Trần soldiers: topknots, blackened teeth, bare feet, brown and indigo cotton, rattan shields, no metal helmets. Mongol soldiers: brown and grey deel robes with fur trim, fur hats, leather lamellar armour, horn bows, short stocky horses with thick manes. No glossy CGI, no game render, no plastic skin, no beauty filter, no heavy HDR, no anime, no fantasy armour, NO Chinese Song, Ming or Qing costumes, NO Japanese samurai armour, NO Korean hanbok, NO wuxia ribbons, NO Forbidden-City palace roofs, no flags, no blood, no corpses, no children, no text, no watermark.
 ```
 
 **Lý do có danh sách cấm:** theo X #7, phong cách chỉ giữ được khi prompt ghi rõ thứ cấm. Không cấm thì model trôi về kiểu mặc định: giáp fantasy, da nhựa, HDR.
@@ -253,6 +258,8 @@ Giữ kiểu đi và nói 4 clip, 4 nhịp hài. Thêm:
 ---
 
 ## 8. Kiểm tra trước khi tạo mỗi tập
+
+- [ ] **Một lần trước c6:** thử ảnh mẫu theo `../nghien-cuu/ap-dung-kho-205-prompt-muse.md` mục 1.2 (cùng clip, có và không có ảnh mẫu). Nếu ảnh mẫu không giúp gì, chuyển sang ảnh khung đầu.
 
 - [ ] Có câu nghịch lý làm xương sống; hook mỗi dòng ≤16 ký tự.
 - [ ] 6 clip. Clip 1 là cảnh lớn, clip 6 cẩu lên với Anh Tư tí hon.
