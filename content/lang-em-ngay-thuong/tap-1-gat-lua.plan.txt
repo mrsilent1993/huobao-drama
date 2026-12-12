@@ -1,0 +1,14 @@
+# Dựng: python3 ../tools/tiktok.py tap-1-gat-lua.plan.txt lang-em-1-gat-lua.mp4
+hook: Một hạt thóc / to bằng quả bưởi
+end: Hôm nay bạn / ăn hết bát cơm chưa? 👇
+nhan: Video AI tái hiện · chuyện hư cấu
+end_giay: 1.8
+chuyen: cat
+
+clip: lang-em-1-gat-lua-1.mp4 | Sáng sớm
+clip: lang-em-1-gat-lua-2.mp4 | Giữa trưa
+clip: lang-em-1-gat-lua-3.mp4 | Tối | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Mùa gặt làng em, / không ai gặt từng bó. / Cả làng xúm lại… / hạ từng cây lúa một.
+sub: 2 | 0.4-9.2 | Mỗi hạt thóc / to bằng quả bưởi. / Mẹ em gánh / hai hạt một chuyến. / Đi từ sáng… / đến trưa mới về.
+sub: 3 | 0.4-9.2 | Tối về, cả nhà / ngồi quanh một bát cơm. / Ăn chậm thôi. / Hai hạt… / là một chuyến gánh / của mẹ.
