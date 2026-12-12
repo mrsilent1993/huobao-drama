@@ -1,0 +1,14 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-ngoai-truyen-con-ngua-nho.plan.txt mc1258-nt-con-ngua-nho.mp4
+hook: Nhặt được / ngựa của giặc / nuôi kiểu gì?
+end: Nó nhìn gì / ở phía núi? / 19h tối nay 👇
+nhan: Hoạt hình AI · chuyện hư cấu
+end_giay: 1.8
+chuyen: cat
+
+clip: mc1258-nt-nho-1.mp4 | Ngày thứ nhất
+clip: mc1258-nt-nho-2.mp4 | Ngày thứ ba
+clip: mc1258-nt-nho-3.mp4 | Chiều
+
+sub: 1 | 0.4-9.2 | Em nhặt được / con ngựa của giặc. / Tổ trưởng bảo: / nuôi được thì nuôi, / nuôi không được… / thì nó nuôi mày.
+sub: 2 | 0.4-9.2 | Ngày đầu / em dạy nó ăn rơm. / Ngày hai / dạy nó lội ruộng. / Ngày ba… / nó dạy em chạy.
+sub: 3 | 0.4-9.2 | Con trâu nằm bùn, / nó cũng thử nằm. / Nằm được một chút… / rồi đứng dậy, / nhìn mãi về phía núi.

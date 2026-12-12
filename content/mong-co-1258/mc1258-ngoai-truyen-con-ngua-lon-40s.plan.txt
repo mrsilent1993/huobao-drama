@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-ngoai-truyen-con-ngua-lon-40s.plan.txt mc1258-nt-con-ngua-lon-40s.mp4
+hook: Giặc rút hết / chỉ con ngựa / ở lại
+end: Nếu là bạn / bạn có thả nó về? 👇
+nhan: Hoạt hình AI · chuyện hư cấu
+end_giay: 1.8
+chuyen: cat
+
+clip: mc1258-nt-ngua-1.mp4 | Thăng Long · 1258
+clip: mc1258-nt-ngua-3.mp4 | Ngày thứ ba
+clip: mc1258-nt-ngua-4.mp4 | Đêm | chuyen=fadeblack:0.5
+clip: mc1258-nt-ngua-6.mp4 | Đường ngược sông Thao | chuyen=fadewhite:0.3
+
+sub: 1 | 0.4-9.2 | Giặc rút rồi. / Thăng Long trống / chín ngày giờ mới / có người về. / Chỉ có một con ngựa… / ở lại.
+sub: 2 | 0.4-9.2 | Trời oi, ruộng lầy. / Trâu nhà em / nằm bùn sướng rơn. / Nó đứng bên cạnh, / nhìn vũng bùn / như nhìn… giặc.
+sub: 3 | 0.4-9.2 | Đêm nào nó cũng / nhìn một hướng. / Trên cương / có cái chuông nhỏ. / Ai đó buộc cho nó… / trước lúc đi.
+sub: 4 | 0.4-9.2 | Nó không thua ai cả, / nó chỉ nhớ cỏ quê. / Cái chuông / em để nguyên. / Ai buộc… / thì người ấy tháo.
