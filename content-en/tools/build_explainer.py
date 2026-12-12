@@ -37,9 +37,14 @@ LOOK = ("THE TINY ENGINEER (match the attached reference sheet exactly): a tiny 
 VOICE = ("Voice: Tiny Engineer = a high, squeaky, fast-talking boyish cartoon voice around age 10, General American "
          "accent, dead serious like a worker filing an urgent report, big dramatic emphasis on the punchline, "
          "identical voice in every clip.")
-STYLE = ("Hand-drawn colored-pencil and ink storybook illustration style, soft paper texture, warm hand-drawn "
-         "lines, expressive cartoon acting; the machine interior drawn in the same style, huge, detailed and "
-         "believable, lit from inside the machine.")
+STYLE = ("Hand-drawn storybook illustration in gouache and colored pencil with ink lines: visible dry-brush "
+         "texture and fine pencil hatching on clean off-white paper, irregular hand-painted edges. Bold but "
+         "controlled palette: the engineer's yellow raincoat, red scarf, green boots and blue backpack are the most "
+         "saturated colors in frame; the machine interior uses muted steel greys, cool blues and warm light. Simple "
+         "flat shading, soft contact shadows, readable silhouettes, asymmetric composition with clear space around "
+         "the engineer. The machine interior is drawn in the same style, huge, detailed and believable, lit from "
+         "inside the machine. Expressive cartoon acting. No yellowed filter, no grey haze, no anime face, no chibi, "
+         "no glossy vector, no plastic 3D, no photorealism.")
 REF_RULE = ("Reference image: attach tiny-engineer-ref.png. Copy the character design from it exactly (face, "
             "goggles, yellow raincoat, red scarf, green boots, blue backpack). Ignore the sheet's white background, "
             "its title and its text labels.")

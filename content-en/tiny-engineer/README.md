@@ -68,6 +68,11 @@ Khối mô tả tiếng Anh nằm trong `tools/build_explainer.py` (LOOK, STYLE)
 
 ## Ghi chú
 
+- Áp dụng tài liệu tham khảo 12/12/2026 (`../tham-khao/`):
+  - Phong cách: dòng STYLE viết lại theo cách tách 5 phần của HaileyAILabs (phong cách 01): chất liệu bột màu + chì màu, bảng màu khóa theo đồ của cậu kỹ sư, danh sách cấm. Tập 1–5 chưa làm clip nên đổi lúc này không lệch series.
+  - Nhịp cắt 3–4 giây: giữ cú máy liền trong Muse (cậu nói liên tục, cắt cứng trong clip dễ hỏng khẩu hình), `finish_explainer.py` tự punch-in ở đầu mỗi câu, khoảng 2,5 giây một nhịp.
+  - Tiền đề leo thang + đồ quen thuộc: series đã dựa trên đồ gia dụng ai cũng có; mỗi tập mới nên cho tình cảnh của cậu tệ dần đến clip cuối.
+  - Không áp: "lỗi máy quay thật" (Arri, film grain) chỉ dành cho kênh tả thực; Tiny Engineer là tranh vẽ.
 - Bài đăng (theo phân tích Grok bot 12/2026, hạng B/C): không hashtag (tối đa 1), kết bằng một câu hỏi để kéo reply, giữ nhãn "AI-generated". Trả lời bình luận trong 60 phút đầu: reply và thời gian xem là tín hiệu mạnh nhất. `build_explainer.py` tự kiểm hai điều đầu.
 - Nên đăng ở tài khoản riêng, tách khỏi Dave: khán giả khác nhau, và hai series cùng mở bằng "POV:" dễ lẫn.
 - Giờ đăng 21h giờ Việt Nam là 9h sáng giờ miền Đông Mỹ mùa đông, 10h sáng mùa hè (tháng 3–11).
