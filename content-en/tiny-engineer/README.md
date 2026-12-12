@@ -62,9 +62,12 @@ Khối mô tả tiếng Anh nằm trong `tools/build_explainer.py` (LOOK, STYLE)
 | 4 | Lò vi sóng | "POV: I'm inside your microwave. It shakes water molecules billions of times a second." | Kịch bản + giọng nháp, chờ clip |
 | 5 | Máy rửa bát | "POV: I'm inside your dishwasher. Bad news. There's no brush in here. Never was." | Kịch bản + giọng nháp, chờ clip |
 | 6 | Máy nướng bánh | "POV: I live inside your toaster. Someone just pushed the lever down. Again." | Kịch bản + giọng nháp, chờ clip |
-| 7 | Điều hòa | "POV: inside your air conditioner. It's a fridge for your room." | Ý tưởng |
-| 8 | Thang máy | Đối trọng nặng bằng cabin cộng khoảng 40–50% tải | Ý tưởng |
-| 9 | Nồi cơm điện | Nam châm mất từ tính khi đáy nồi vượt 100°C lúc hết nước | Ý tưởng |
+| 7 | Điều hòa | "POV: I'm inside your air conditioner. Plot twist. It's a fridge for your room." | Kịch bản + giọng nháp, chờ clip |
+| 8 | Thang máy | "POV: I live on top of your elevator. The view is great. The commute is vertical." | Kịch bản + giọng nháp, chờ clip |
+| 9 | Nồi cơm điện | "POV: I'm inside your rice cooker. This rice is about to drink the whole lake." | Kịch bản + giọng nháp, chờ clip |
+| 10 | Robot hút bụi | "POV: I'm the pilot of your robot vacuum. It doesn't need a pilot. Nobody hired me." | Kịch bản + giọng nháp, chờ clip |
+| 11 | Chuông báo khói | "POV: I live inside your smoke alarm. My job is screaming. I'm very good at it." | Kịch bản + giọng nháp, chờ clip |
+| 12+ | Ý tưởng tiếp | Máy pha cà phê, ấm siêu tốc, máy bán hàng tự động, cầu thang cuốn, bóng đèn LED | Ý tưởng |
 
 ## Ghi chú
 
