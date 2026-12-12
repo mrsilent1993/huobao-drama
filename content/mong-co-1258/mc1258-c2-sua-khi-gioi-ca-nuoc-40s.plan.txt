@@ -1,0 +1,18 @@
+# Bản 40 giây cho Facebook. Dựng: python3 ../tools/tiktok.py mc1258-c2-sua-khi-gioi-ca-nuoc-40s.plan.txt mc1258-c2-sua-khi-gioi-ca-nuoc-40s.mp4
+hook: Canh cả tháng / chỉ thấy mây… / rồi một sáng
+end: Follow để xem / Từ thượng nguồn →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: mc1258-c2-sua-khi-gioi-ca-nuoc-1.mp4 | Đại Việt · mùa thu năm 1257
+clip: mc1258-c2-sua-khi-gioi-ca-nuoc-3.mp4 | Trại biên giới
+clip: mc1258-c2-sua-khi-gioi-ca-nuoc-6.mp4 | 
+clip: mc1258-c2-sua-khi-gioi-ca-nuoc-8.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Mùa thu năm 1257, / chiếu vua ban xuống: / cả nước / sửa sang khí giới, / chuẩn bị đánh giặc.
+sub: 2 | 0.4-9.2 | Em được giao / kéo bễ lò rèn. / Lửa lên thì / giáo thành giáo. / Lửa tắt thì… / cai đội nổi lửa.
+sub: 3 | 0.4-9.2 | Em nhìn cả ngày. / Bụi thì không thấy… / chỉ thấy mây. / Mây trên núi / trông cứ như / quân giặc.
+sub: 4 | 0.4-9.2 | Em đánh trống / to nhất đời mình. / Cai đội bảo: / lần đầu tiên / mày nhìn đúng… / mà tao lại mong mày sai.
+
+chu: 4 | 0.6-4.0 | Chòi canh quân Trần | ly

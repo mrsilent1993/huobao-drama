@@ -1,0 +1,19 @@
+# Bản 40 giây cho Facebook. Dựng: python3 ../tools/tiktok.py mc1258-c1-su-gia-khong-ve-40s.plan.txt mc1258-c1-su-gia-khong-ve-40s.mp4
+hook: Giặc đòi hàng / vua giam luôn / người đưa thư
+end: Follow để xem / Sửa khí giới cả nước →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: mc1258-c1-su-gia-khong-ve-1.mp4 | Thăng Long · năm 1257
+clip: mc1258-c1-su-gia-khong-ve-4.mp4 | 
+clip: mc1258-c1-su-gia-khong-ve-6.mp4 | 
+clip: mc1258-c1-su-gia-khong-ve-8.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Năm 1257, / sứ giả Mông Cổ / phi ngựa đến Thăng Long, / mang lời đòi / vua Trần thần phục.
+sub: 2 | 0.8-9.2 | Vua Trần / không nhận lời. / Sứ giả bị giam lại, / còn cả nước / được lệnh / sửa sang khí giới.
+sub: 3 | 0.8-9.2 | Canh ngày, / canh đêm. / Sứ giả không trốn được… / còn em / thì không được về / ăn cơm nhà.
+sub: 4 | 0.4-9.2 | Sứ không về, / thì giặc sẽ tự đến. / Cai đội bảo: / mày canh ngục giỏi… / mai ra biên giới / canh tiếp.
+
+chu: 1 | 2.0-5.6 | Sứ giả Mông Cổ | tong
+chu: 4 | 0.6-4.0 | Kinh thành Thăng Long | ly

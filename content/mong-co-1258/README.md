@@ -8,6 +8,12 @@
 
 **Đã dựng:** qb1, qb2, qb3 (video 30 giây quảng bá), n1, c1 (09/12); n2, c2 (09/12); n3, c3 (09/12); n4, c4 (09/12); n5, c5 (09/12). Bộ sinh `_mong_co.py` (`python3 _mong_co.py [qb1 c1 …]`), gói `../xuat/mong-co-1258.zip`. Kiểm tra phụ đề: `python3 ../tools/chk_tc.py`.
 
+> **Cập nhật 12/12/2026:** áp dụng nghiên cứu kỹ thuật quay, xem `AP-DUNG-KY-THUAT-QUAY.md`.
+> - c6–c10 viết **6 clip**, có xương sống nghịch lý, **bỏ time-lapse**.
+> - Cắt cứng 3–4 giây, ảnh mẫu 6 góc, dòng Style mới.
+> - c1–c5 có thêm bản 40 giây cho Facebook.
+> - Các mục bên dưới nói "8 clip" và "⏱" là khung cũ, chỉ còn đúng cho c1–c5.
+
 ## Luật riêng của loạt
 
 - **Người thật:**

@@ -1,0 +1,19 @@
+# Bản 40 giây cho Facebook. Dựng: python3 ../tools/tiktok.py mc1258-c5-le-phu-tran-cuu-vua-40s.plan.txt mc1258-c5-le-phu-tran-cuu-vua-40s.mp4
+hook: Che vua / khỏi mưa tên / bằng… tấm ván
+end: Follow để xem / Thăng Long bỏ trống →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: mc1258-c5-le-phu-tran-cuu-vua-2.mp4 | Bình Lệ Nguyên · tháng Chạp 1257
+clip: mc1258-c5-le-phu-tran-cuu-vua-5.mp4 | Thuyền vua
+clip: mc1258-c5-le-phu-tran-cuu-vua-7.mp4 | Sông đêm
+clip: mc1258-c5-le-phu-tran-cuu-vua-8.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Đó là Lê Phụ Trần. / Thấy vua / vẫn đứng giữa hàng quân, / ông phi ngựa đến / khuyên vua lui.
+sub: 2 | 0.8-9.2 | Tên giặc / bắn theo thuyền vua / như mưa. / Lê Phụ Trần / lấy ván thuyền / che cho vua.
+sub: 3 | 0.4-9.2 | Thằng Tư! / Ngồi im mà chèo! / Vua qua được sông / là còn nước. / Nồi mày / tao không cứu đâu.
+sub: 4 | 0.4-9.2 | Đêm ấy / vua qua sông an toàn. / Còn em / mất cái nồi. / Nó che em cả ngày, / em không giữ nổi nó.
+
+chu: 1 | 2.0-5.6 | Lê Phụ Trần | ly
+chu: 2 | 2.0-5.6 | Thuyền vua | ly

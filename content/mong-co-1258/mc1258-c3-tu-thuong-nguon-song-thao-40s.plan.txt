@@ -1,0 +1,22 @@
+# Bản 40 giây cho Facebook. Dựng: python3 ../tools/tiktok.py mc1258-c3-tu-thuong-nguon-song-thao-40s.plan.txt mc1258-c3-tu-thuong-nguon-song-thao-40s.mp4
+hook: Giặc không đến / từ phía bắc
+end: Follow để xem / Bình Lệ Nguyên →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+clip: mc1258-c3-tu-thuong-nguon-song-thao-1.mp4 | Biên giới tây bắc · tháng Chạp 1257
+clip: mc1258-c3-tu-thuong-nguon-song-thao-3.mp4 | Trại quân Mông Cổ · dựng lại
+clip: mc1258-c3-tu-thuong-nguon-song-thao-4.mp4 | 
+clip: mc1258-c3-tu-thuong-nguon-song-thao-8.mp4 |  | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-9.2 | Tháng Chạp năm 1257, / quân Mông Cổ / từ Vân Nam / theo sông Thao / tràn xuống Đại Việt.
+sub: 2 | 0.4-9.2 | Ở nhà tôi, / cỏ mọc đến chân trời. / Ở đây / chỉ có núi, / rừng, / và mưa không dứt.
+sub: 3 | 0.8-9.2 | Lửa hiệu / truyền từ núi này / sang núi khác. / Chỉ vài ngày, / tin giặc / đã về đến kinh thành.
+sub: 4 | 0.4-9.2 | Em thả trâu về. / Nó đi một mạch, / không ngoái lại. / Hóa ra / nó mới là đứa / nhớ nhà nhất đồn.
+
+chu: 1 | 2.0-5.6 | Kỵ binh Mông Cổ | tong
+chu: 2 | 0.6-4.0 | Trại quân Mông Cổ | tong
+chu: 3 | 2.0-5.6 | Lửa hiệu quân Trần | ly
+chu: 4 | 2.6-6.2 | Đại quân Trần | ly
+chu: 4 | 6.6-9.4 | Bụi quân Mông Cổ | tong
