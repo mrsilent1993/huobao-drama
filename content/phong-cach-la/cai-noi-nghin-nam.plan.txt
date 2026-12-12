@@ -1,0 +1,14 @@
+# Dựng: python3 ../tools/tiktok.py cai-noi-nghin-nam.plan.txt cai-noi-nghin-nam.mp4
+hook: Một cái nồi / đi qua / nghìn năm đánh giặc
+end: Nhà bạn có món đồ / truyền mấy đời? 👇
+nhan: Hoạt hình AI · chuyện hư cấu
+end_giay: 1.8
+chuyen: cat
+
+clip: noi-nghin-nam-1.mp4 | Như Nguyệt 1077 → 1258
+clip: noi-nghin-nam-2.mp4 | Tết Kỷ Dậu 1789
+clip: noi-nghin-nam-3.mp4 | Hôm nay | chuyen=fadewhite:0.3
+
+sub: 1 | 0.4-9.2 | Cái nồi nhà em / giữ gần nghìn năm. / Năm 1077, / nó là cái mũ. / Năm 1258, / nó là cái trống.
+sub: 2 | 0.4-9.2 | Tết 1789, / nó luộc bánh chưng / cho cả đội. / Đi đánh giặc / mà vẫn phải… / ăn Tết cho đàng hoàng.
+sub: 3 | 0.4-9.2 | Giờ nó nấu canh cua. / Nghìn năm / chưa thủng lần nào. / Chỉ có cái vung… / mất từ năm 1258.
