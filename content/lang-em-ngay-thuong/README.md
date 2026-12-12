@@ -12,10 +12,11 @@
 | Tập | Chủ đề | File |
 |---|---|---|
 | 1 | Gặt lúa | `tap-1-gat-lua.md` |
+| 2 | Gói bánh chưng (đăng 28 Tết) | `tap-2-goi-banh-chung.md` |
 
 Các đề chờ làm, theo thứ tự trong ngày:
 - **Sáng:** gà gáy sáng, gọi trâu dậy đi cày.
 - **Trưa:** nghỉ trưa dưới cây đa.
 - **Chiều:** phiên chợ quả bí, trú mưa dưới lá sen.
 - **Tối:** tát nước đêm trăng, đom đóm soi đường về.
-- **Dịp Tết:** thả cá chép ngày ông Công ông Táo (23 tháng Chạp, khoảng 30/1/2027), gói bánh chưng.
+- **Dịp Tết:** thả cá chép ngày ông Công ông Táo (23 tháng Chạp, khoảng 30/1/2027).

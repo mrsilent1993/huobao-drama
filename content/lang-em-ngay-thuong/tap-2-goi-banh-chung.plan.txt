@@ -1,0 +1,14 @@
+# Dựng: python3 ../tools/tiktok.py tap-2-goi-banh-chung.plan.txt lang-em-2-banh-chung.mp4
+hook: Cả làng / gói chung / một chiếc bánh
+end: Nhà bạn năm nay / gói bánh chưa? 👇
+nhan: Video AI tái hiện · chuyện hư cấu
+end_giay: 1.8
+chuyen: cat
+
+clip: lang-em-2-banh-chung-1.mp4 | 28 Tết
+clip: lang-em-2-banh-chung-2.mp4 | Chiều 28
+clip: lang-em-2-banh-chung-3.mp4 | Đêm 29 | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Hai tám Tết, / làng em đi lấy lá dong. / Mỗi người vác một lá… / như vác cánh buồm.
+sub: 2 | 0.4-9.2 | Nhà nào cũng góp / một đấu gạo. / Bánh thì gói chung / một chiếc. / Buộc lạt… / mất cả xóm kéo.
+sub: 3 | 0.4-9.2 | Cả làng thức canh / một nồi bánh. / Nhà em năm nay / không gói riêng… / mà Tết thấy đông hơn / mọi năm.
