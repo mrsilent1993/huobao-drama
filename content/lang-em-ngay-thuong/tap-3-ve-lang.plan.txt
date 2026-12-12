@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py tap-3-ve-lang.plan.txt lang-em-3-ve-lang.mp4
+hook: Đi xa ba năm / về làng / không ai nhận ra
+end: Tết này / bạn có về quê không? 👇
+nhan: Video AI tái hiện · chuyện hư cấu
+end_giay: 1.8
+chuyen: fade 0.4
+
+clip: lang-em-3-ve-lang-1.mp4 | Làng em · sáng sớm
+clip: lang-em-3-ve-lang-2.mp4 | Bến đò
+clip: lang-em-3-ve-lang-3.mp4 | Cổng làng
+clip: lang-em-3-ve-lang-4.mp4 | Chiều | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Đi lính ba năm. / Đứng ở bờ đê, / chưa thấy làng… / đã thấy ngọn cây đa / đầu làng.
+sub: 2 | 0.4-9.2 | Đò ngang vẫn là / ông lái cũ. / Ông nhìn em mãi, / rồi hỏi: / anh tìm nhà ai thế?
+sub: 3 | 0.4-9.2 | Vào đến cổng làng, / chưa ai nhận ra em. / Chỉ có con chó vàng… / chạy ra từ đầu ngõ.
+sub: 4 | 0.4-9.2 | Mẹ đứng ở cổng, / không nói gì. / Chỉ bảo: / vào ăn cơm đi con, / mẹ nấu thừa… / ba năm nay rồi.

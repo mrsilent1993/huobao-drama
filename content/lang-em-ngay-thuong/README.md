@@ -13,6 +13,7 @@
 |---|---|---|
 | 1 | Gặt lúa | `tap-1-gat-lua.md` |
 | 2 | Gói bánh chưng (đăng 28 Tết) | `tap-2-goi-banh-chung.md` |
+| 3 | Về làng (ảnh thật, không siêu thực, có câu chuyện) | `tap-3-ve-lang.md` |
 
 Các đề chờ làm, theo thứ tự trong ngày:
 - **Sáng:** gà gáy sáng, gọi trâu dậy đi cày.
