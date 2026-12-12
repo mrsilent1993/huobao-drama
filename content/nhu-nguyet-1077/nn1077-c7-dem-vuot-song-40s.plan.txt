@@ -1,0 +1,22 @@
+# Bản cắt 40 giây cho Facebook (clip 2,4,7,8 của bản 8 clip). Dựng: python3 ../tools/tiktok.py nn1077-c7-dem-vuot-song-40s.plan.txt nn1077-c7-dem-vuot-song-40s.mp4
+hook: Quân Tống / vượt được sông… / sao lại quay về?
+end: Follow để xem / Nam quốc sơn hà →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+
+
+clip: nn1077-c7-dem-vuot-song-2.mp4 | Như Nguyệt · tháng 1 năm 1077
+clip: nn1077-c7-dem-vuot-song-4.mp4 |  | chuyen=cat
+clip: nn1077-c7-dem-vuot-song-7.mp4 | 
+clip: nn1077-c7-dem-vuot-song-8.mp4 | Sáng hôm sau | chuyen=fadeblack:0.5
+
+sub: 1 | 0.4-9.2 | Đá to bằng cái nồi / bay qua sông. / Em nấp sau lũy / đếm được đủ / một bộ nồi niêu. / Chỉ thiếu cơm.
+sub: 2 | 0.8-8.0 | Rồi một đêm, / quân Tống bắc cầu phao, / kết bè / lặng lẽ vượt sông, / đánh thẳng vào lũy.
+sub: 3 | 0.8-9.2 | Lý Thường Kiệt / tung quân đánh / vào hai bên sườn. / Quân Tống bị dồn / ra sát bờ sông, / phải rút về bờ bắc.
+sub: 4 | 0.4-8.8 | Giặc nhổ mười cây tre. / Sáng nay em cắm hai mươi. / Muốn qua lần nữa / thì… mời. / Em cắm bốn mươi.
+chu: 2 | 0.6-4.6 | Bè quân Tống vượt sông | tong
+chu: 3 | 1.0-5.4 | Hai cánh đuốc: quân Lý | ly
+chu: 3 | 1.0-5.4 | Lửa ở giữa: quân Tống | tong
+chu: 4 | 0.6-4.2 | Lũy quân Lý · bờ nam | ly

@@ -1,0 +1,22 @@
+# Bản cắt 40 giây cho Facebook (clip 3,4,5,8 của bản 8 clip). Dựng: python3 ../tools/tiktok.py nn1077-c8-nam-quoc-son-ha-40s.plan.txt nn1077-c8-nam-quoc-son-ha-40s.mp4
+hook: Một bài thơ / đọc giữa đêm / cả phòng tuyến / đứng dậy
+end: Follow để xem / Đêm vượt sông tập kích →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+
+
+clip: nn1077-c8-nam-quoc-son-ha-3.mp4 | Theo truyền tụng
+clip: nn1077-c8-nam-quoc-son-ha-4.mp4 | 
+clip: nn1077-c8-nam-quoc-son-ha-5.mp4 | 
+clip: nn1077-c8-nam-quoc-son-ha-8.mp4 | Rạng sáng | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-8.8 | Tương truyền, / giữa lúc giằng co, / trong đền thờ / Trương Hống, Trương Hát / bên sông, / vang lên tiếng đọc thơ.
+sub: 2 | 0.8-6.4 | Nam quốc sơn hà / Nam đế cư. / Tiệt nhiên định phận / tại thiên thư.
+sub: 3 | 0.8-6.4 | Như hà nghịch lỗ / lai xâm phạm? / Nhữ đẳng hành khan / thủ bại hư.
+sub: 4 | 0.4-9.2 | Thầy đồ giảng: / đất Nam thì người Nam ở, / ai xâm phạm sẽ thua. / Em nhớ mỗi thế / là đủ đứng lũy.
+chu: 1 | 0.6-4.2 | Đền thờ phía quân Lý | ly
+chu: 2 | 3.8-6.8 | Phòng tuyến Lý đứng dậy | ly
+chu: 3 | 0.6-3.3 | Trống trận quân Lý | ly
+chu: 3 | 3.8-6.8 | Bờ bắc: quân Tống | tong

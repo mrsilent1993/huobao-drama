@@ -1,0 +1,22 @@
+# Bản cắt 40 giây cho Facebook (clip 1,2,3,8 của bản 8 clip). Dựng: python3 ../tools/tiktok.py nn1077-c10-giang-hoa-40s.plan.txt nn1077-c10-giang-hoa-40s.mp4
+hook: Đang thắng… / sao lại / xin giảng hòa?
+end: Hết loạt Như Nguyệt / Cảm ơn cả nhà!
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+
+
+clip: nn1077-c10-giang-hoa-1.mp4 | Như Nguyệt · mùa xuân 1077
+clip: nn1077-c10-giang-hoa-2.mp4 | 
+clip: nn1077-c10-giang-hoa-3.mp4 | Biện Kinh · dựng lại | chuyen=cat
+clip: nn1077-c10-giang-hoa-8.mp4 | Sông Cầu · hôm nay | chuyen=fadeblack:0.5
+
+sub: 1 | 0.8-8.0 | Mùa xuân 1077, / đang thắng thế, / Lý Thường Kiệt / lại sai người / sang trại Tống / bàn giảng hòa.
+sub: 2 | 0.4-7.2 | Đang thắng sao lại hòa? / Giặc cùng đường / thì nó liều. / Mở cho nó / một đường về.
+sub: 3 | 0.4-8.0 | Lão thần: / Họ đang thắng / mà mở cho ta / một con đường về. / Người biết thắng như thế… / mới đáng sợ.
+sub: 4 | 0.4-9.2 | Sông Như Nguyệt / giờ hiền khô. / Ai qua sông Cầu thì nhớ: / gần nghìn năm trước, / có anh lính / cắm tre phồng tay.
+chu: 1 | 2.6-6.6 | Thuyền sứ giả nhà Lý | ly
+chu: 1 | 7.2-9.8 | Bờ bắc: quân Tống | tong
+chu: 2 | 0.6-4.2 | Quân Lý · lũy bờ nam | ly
+chu: 3 | 0.6-4.2 | Triều Tống | tong

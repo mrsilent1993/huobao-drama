@@ -1,0 +1,22 @@
+# Bản cắt 40 giây cho Facebook (clip 1,3,5,8 của bản 8 clip). Dựng: python3 ../tools/tiktok.py nn1077-c9-tap-kich-dem-40s.plan.txt nn1077-c9-tap-kich-dem-40s.mp4
+hook: Giặc chờ mình / qua sông… / mình qua thật, / lúc nửa đêm
+end: Follow để xem / tập cuối: Giảng hòa →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.3
+
+
+
+clip: nn1077-c9-tap-kich-dem-1.mp4 | Lũy Như Nguyệt · đêm
+clip: nn1077-c9-tap-kich-dem-3.mp4 |  | chuyen=cat
+clip: nn1077-c9-tap-kich-dem-5.mp4 | 
+clip: nn1077-c9-tap-kich-dem-8.mp4 | Rạng sáng | chuyen=fadeblack:0.5
+
+sub: 1 | 0.4-9.2 | Cai đội hỏi: / con gì đi về đêm? / Em bảo: con ma. / Cai đội bảo: / sai, quân ta. / Đêm nay… tập kích.
+sub: 2 | 0.4-8.4 | Lệnh: / tuyệt đối im lặng. / Cả thuyền im phăng phắc… / trừ tim em. / Tim em đập / như đánh trống trận.
+sub: 3 | 0.8-9.2 | Trại giặc rối loạn. / Lửa cháy kho cỏ, / ngựa sổng chuồng, / quân Tống chạy ra / mà không biết / giặc ở đâu.
+sub: 4 | 0.4-7.6 | Người ta bảo / quay đầu là bờ. / Em quay đầu… / thấy cả sông. / Thôi, / bơi như trâu vậy.
+chu: 1 | 0.6-4.2 | Quân Lý · lũy bờ nam | ly
+chu: 2 | 0.6-4.2 | Thuyền quân Lý | ly
+chu: 3 | 0.6-4.6 | Trại quân Tống bị đánh úp | tong
+chu: 4 | 0.6-4.2 | Anh Tư lỡ thuyền · bờ bắc | ly
