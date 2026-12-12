@@ -1,0 +1,22 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-c6-thang-long-bo-trong.plan.txt mc1258-c6-thang-long-bo-trong.mp4  (bản đủ: YouTube, TikTok)
+hook: Cả kinh thành / biến mất / trong một sáng
+end: Follow để xem / Hai câu trả lời →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: cat
+
+clip: mc1258-c6-thang-long-bo-trong-1.mp4 | Thăng Long · tháng Chạp 1257
+clip: mc1258-c6-thang-long-bo-trong-2.mp4 | Chợ cửa Đông
+clip: mc1258-c6-thang-long-bo-trong-3.mp4 | 
+clip: mc1258-c6-thang-long-bo-trong-4.mp4 | Bến sông
+clip: mc1258-c6-thang-long-bo-trong-5.mp4 | Mấy hôm sau | chuyen=fadeblack:0.4
+clip: mc1258-c6-thang-long-bo-trong-6.mp4 |  | chuyen=fadewhite:0.3
+
+sub: 1 | 0.8-9.2 | Sau trận Bình Lệ Nguyên, / triều đình lệnh dời / khỏi kinh thành. / Sáng hôm ấy, / Thăng Long vẫn còn… / khói bếp.
+sub: 2 | 0.8-9.2 | Chợ cửa Đông / đông nhất kinh thành. / Người ta dọn hàng, / gánh cả thóc lúa, / nồi niêu / theo xuống thuyền.
+sub: 3 | 0.8-9.2 | Không để lại cho giặc / một hạt gạo, một con gà. / Giếng đầu ngõ / chỉ còn cái gàu… / đung đưa.
+sub: 4 | 0.4-9.2 | Nhà nào cũng / mang nồi theo. / Riêng em mất nồi rồi, / nên em gánh hộ nồi / cho… cả phố.
+sub: 5 | 0.8-9.2 | Mấy hôm sau, / quân Mông Cổ / vào đến kinh thành. / Cổng mở toang. / Phố không / một bóng người.
+sub: 6 | 0.4-9.2 | Giặc vào kinh thành / mà không gặp một ai. / Em ngoái lại… / lần đầu thấy Thăng Long / im như thế.
+
+chu: 5 | 5.2-8.6 | Quân Mông Cổ | tong

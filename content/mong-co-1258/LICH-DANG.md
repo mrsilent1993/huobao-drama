@@ -4,7 +4,7 @@
 **Thời gian:** 3 video giới thiệu (15, 18, 21/1/2027), rồi 20 tập từ 22/1 đến 31/1/2027.
 **Mỗi ngày đăng 2 tập:**
 - 12h trưa: tập nhỏ (4 clip, khoảng 40 giây)
-- 19h tối: tập chính (8 clip, khoảng 78 giây)
+- 19h tối: tập chính. c1–c5 có 8 clip, khoảng 78 giây; từ c6 có 6 clip, khoảng 60 giây. Facebook đăng bản 40 giây (xem `AP-DUNG-KY-THUAT-QUAY.md`)
 
 **Đăng ở đâu:** TikTok, YouTube Shorts và Facebook cùng giờ. Hook, tiêu đề, mô tả, hashtag và bình luận ghim của mỗi nền tảng có sẵn trong file md của từng tập.
 
@@ -36,8 +36,8 @@
 | | 19h | Chính 4 · Bình Lệ Nguyên | Vua đích thân ra trận / và… voi quay đầu | `mc1258-c4-binh-le-nguyen.md` | ✅ |
 | **Thứ Ba 26/1** | 12h | Nhỏ 5 · Lui về Phù Lỗ | Lui có trật tự… / trừ em | `mc1258-n5-lui-ve-phu-lo.md` | ✅ |
 | | 19h | Chính 5 · Lê Phụ Trần cứu vua | Tên bay như mưa / một người lấy ván che vua | `mc1258-c5-le-phu-tran-cuu-vua.md` | ✅ |
-| **Thứ Tư 27/1** | 12h | Nhỏ 6 · Dân rời kinh thành | (dự kiến) Bà mang nồi… / em mang cả cái chạn | | ⏳ |
-| | 19h | Chính 6 · Thăng Long bỏ trống | (sẽ viết hook mới, khác video giới thiệu 1) | | ⏳ |
+| **Thứ Tư 27/1** | 12h | Nhỏ 6 · Dân rời kinh thành | Dời cả / kinh thành / em cõng cái chạn | `mc1258-n6-dan-roi-kinh-thanh.md` | ✅ |
+| | 19h | Chính 6 · Thăng Long bỏ trống | Cả kinh thành / biến mất / trong một sáng | `mc1258-c6-thang-long-bo-trong.md` | ✅ |
 | **Thứ Năm 28/1** | 12h | Nhỏ 7 · Ăn gì trên thuyền chạy giặc | (dự kiến) Chạy giặc / mà em béo lên | | ⏳ |
 | | 19h | Chính 7 · Hai câu trả lời | (dự kiến) Một người bảo sang Tống / một người bảo đừng lo | | ⏳ |
 | **Thứ Sáu 29/1** | 12h | Nhỏ 8 · Ngựa gầy | (dự kiến) Bên kia ngựa gầy… / bên này em cũng gầy | | ⏳ |

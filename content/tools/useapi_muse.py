@@ -96,8 +96,13 @@ def dung_prompt(c):
         dong.append("image_1 is the exact first frame. Animate image_1, keeping exactly 9:16 vertical aspect ratio.")
         i = 2
     for k in c["kem"]:
-        ten = TEN_ANH.get(os.path.splitext(k)[0], os.path.splitext(k)[0])
-        dong.append(f"image_{i} is the reference photo of {ten}: keep that person's face, build and costume identical.")
+        goc = os.path.splitext(k)[0]
+        ten = TEN_ANH.get(goc, goc)
+        if "-canh" in goc or goc.endswith(("-dong", "-trong")):
+            # ảnh bối cảnh (vd khung "trống" của cú cắt khớp hình): không coi là ảnh người
+            dong.append(f"image_{i} is a reference image of the setting ({ten}): match its camera position, framing and look exactly where the prompt names image_{i}.")
+        else:
+            dong.append(f"image_{i} is the reference photo of {ten}: keep that person's face, build and costume identical.")
         i += 1
     if not c["dau"]:
         dong.append("Output in exactly 9:16 vertical aspect ratio.")

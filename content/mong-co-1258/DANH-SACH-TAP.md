@@ -25,7 +25,7 @@
 | Chủ Nhật 24/1 | Nhỏ 3 · Xa nhà ba tuần ✅ | Chính 3 · Từ thượng nguồn sông Thao ✅ |
 | Thứ Hai 25/1 | Nhỏ 4 · Voi chiến nhà Trần ✅ | Chính 4 · Bình Lệ Nguyên ✅ |
 | Thứ Ba 26/1 | Nhỏ 5 · Lui về Phù Lỗ ✅ | Chính 5 · Lê Phụ Trần cứu vua ✅ |
-| Thứ Tư 27/1 | Nhỏ 6 · Dân rời kinh thành ⏳ | Chính 6 · Thăng Long bỏ trống ⏳ |
+| Thứ Tư 27/1 | Nhỏ 6 · Dân rời kinh thành ✅ | Chính 6 · Thăng Long bỏ trống ✅ |
 | Thứ Năm 28/1 | Nhỏ 7 · Ăn gì trên thuyền chạy giặc ⏳ | Chính 7 · Hai câu trả lời ⏳ |
 | Thứ Sáu 29/1 | Nhỏ 8 · Ngựa gầy ⏳ | Chính 8 · Chín ngày trong thành trống ⏳ |
 | Thứ Bảy 30/1 | Nhỏ 9 · Người đưa tin ⏳ | Chính 9 · Đêm trước Đông Bộ Đầu ⏳ |
@@ -50,7 +50,7 @@
 | N3 | 24/1 | Xa nhà ba tuần | Lên biên giới ba tuần khóc hai lần, "một lần nhớ mẹ, một lần nhớ… nồi cơm" | `mc1258-n3-xa-nha-ba-tuan.md` |
 | N4 | 25/1 | Voi chiến nhà Trần | Tắm cho voi; đánh rơi nồi đồng, voi giật mình ngồi đè lên chòi, "chỉ sợ voi sợ" | `mc1258-n4-voi-chien-nha-tran.md` |
 | N5 | 26/1 | Lui về Phù Lỗ | Cả đạo quân lui có trật tự qua cầu trong mưa… trừ Anh Tư quay lại lấy nồi | `mc1258-n5-lui-ve-phu-lo.md` |
-| N6 | 27/1 | Dân rời kinh thành | Anh Tư khuân đồ giúp một bà cụ, "bà mang nồi, em mang… cả cái chạn" | ⏳ |
+| N6 | 27/1 | Dân rời kinh thành | Anh Tư khuân đồ giúp một bà cụ, "bà mang nồi, em mang… cả cái chạn" | ✅ |
 | N7 | 28/1 | Ăn gì trên thuyền chạy giặc | Cơm nắm, cá khô, "chạy giặc mà em béo lên" | ⏳ |
 | N8 | 29/1 | Ngựa gầy | Quân Mông Cổ trong thành trống thiếu cỏ, thiếu lương (dựng thông cảm); "bên kia ngựa gầy, bên này em cũng gầy" | ⏳ |
 | N9 | 30/1 | Người đưa tin | Một người dân chèo thuyền đêm báo tin giặc đã mỏi (hư cấu, dựng trang trọng) | ⏳ |
@@ -65,7 +65,7 @@
 | C3 | 24/1 | Từ thượng nguồn sông Thao | Quân Mông Cổ từ Vân Nam theo sông Thao tràn xuống; lửa hiệu báo về kinh; vua thân chinh | `mc1258-c3-tu-thuong-nguon-song-thao.md` |
 | C4 | 25/1 | Bình Lệ Nguyên | Vua Trần Thái Tông đích thân ra trận; cung thủ Mông Cổ bắn voi, voi quay đầu, quân Trần lui | `mc1258-c4-binh-le-nguyen.md` |
 | C5 | 26/1 | Lê Phụ Trần cứu vua | Lê Phụ Trần một mình một ngựa ra vào trận giặc, khuyên vua lui, lấy ván thuyền che tên cho vua | `mc1258-c5-le-phu-tran-cuu-vua.md` |
-| C6 | 27/1 | Thăng Long bỏ trống | Triều đình và dân rời kinh, giặc vào kinh thành không gặp một ai | ⏳ |
+| C6 | 27/1 | Thăng Long bỏ trống | Triều đình và dân rời kinh, giặc vào kinh thành không gặp một ai | ✅ |
 | C7 | 28/1 | Hai câu trả lời | Trần Nhật Hiệu viết hai chữ "nhập Tống"; Trần Thủ Độ: "đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo" | ⏳ |
 | C8 | 29/1 | Chín ngày trong thành trống | Quân Mông Cổ ở Thăng Long khoảng chín ngày, đói và mỏi | ⏳ |
 | C9 | 30/1 | Đêm trước Đông Bộ Đầu | Thuyền quân Trần lặng lẽ ngược sông về kinh, vua và Thái tử cùng đi | ⏳ |
