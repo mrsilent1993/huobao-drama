@@ -43,7 +43,8 @@ import urllib.request
 BASE = "https://api.useapi.net/v1/muse"
 FF = os.environ.get("FFMPEG_BIN", "ffmpeg")
 CONTENT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TEN_ANH = {"anh_tu_ref": "Anh Tư", "linh_tong_ref": "the Song crossbowman"}
+TEN_ANH = {"anh_tu_ref": "Anh Tư", "linh_tong_ref": "the Song crossbowman",
+           "cai_doi_sheet": "the squad leader", "anh_tu_sheet": "Anh Tư"}
 
 
 class LoiDung(Exception):

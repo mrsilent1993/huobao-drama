@@ -38,8 +38,8 @@
 | | 19h | Chính 5 · Lê Phụ Trần cứu vua | Tên bay như mưa / một người lấy ván che vua | `mc1258-c5-le-phu-tran-cuu-vua.md` | ✅ |
 | **Thứ Tư 27/1** | 12h | Nhỏ 6 · Dân rời kinh thành | Dời cả / kinh thành / em cõng cái chạn | `mc1258-n6-dan-roi-kinh-thanh.md` | ✅ |
 | | 19h | Chính 6 · Thăng Long bỏ trống | Cả kinh thành / biến mất / trong một sáng | `mc1258-c6-thang-long-bo-trong.md` | ✅ |
-| **Thứ Năm 28/1** | 12h | Nhỏ 7 · Ăn gì trên thuyền chạy giặc | (dự kiến) Chạy giặc / mà em béo lên | | ⏳ |
-| | 19h | Chính 7 · Hai câu trả lời | (dự kiến) Một người bảo sang Tống / một người bảo đừng lo | | ⏳ |
+| **Thứ Năm 28/1** | 12h | Nhỏ 7 · Ăn gì trên thuyền chạy giặc | Chạy giặc / mà em / béo lên | `mc1258-n7-an-gi-tren-thuyen.md` | ✅ |
+| | 19h | Chính 7 · Hai câu trả lời | Một người bảo / sang Tống / một người bảo / đừng lo | `mc1258-c7-hai-cau-tra-loi.md` | ✅ |
 | **Thứ Sáu 29/1** | 12h | Nhỏ 8 · Ngựa gầy | (dự kiến) Bên kia ngựa gầy… / bên này em cũng gầy | | ⏳ |
 | | 19h | Chính 8 · Chín ngày trong thành trống | (sẽ viết hook mới, khác video giới thiệu 2) | | ⏳ |
 | **Thứ Bảy 30/1** | 12h | Nhỏ 9 · Người đưa tin | (dự kiến) Một chiếc thuyền nhỏ / chèo trong đêm | | ⏳ |
