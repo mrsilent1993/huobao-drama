@@ -185,3 +185,20 @@ Mỗi tập vẫn nghiêm, nhưng có một lượt đối đáp hài giữa Anh
 | Ảnh mẫu Anh Tư theo phong cách | 7 ảnh: đồ chơi, đất sét, 2D, cel, bột màu, len, sách dó. Em sẽ viết prompt cho từng ảnh |
 | Ảnh mẫu khác (như cũ) | `cai_doi_sheet`, `linh_mong_co_sheet`, `ngua_mong_co_sheet`, cộng `ngua_len` |
 | Muốn bớt việc | Giữ phong cách cho N1, N2, N4, N8, N10 (5 tập hài nhất); N3, N5, N6, N7, N9 làm cảnh thật kèm kỹ thuật như bảng trên |
+
+---
+
+## Trailer "Đại bàng từ phương bắc" (12/1, đề xuất thêm, chờ duyệt)
+
+Giữ nguyên phần cốt lõi anh đã chọn: sơn dầu sử thi (T01) chuyển sang cảnh thật qua biển mây, 4 clip, 40 giây.
+
+| # | Thêm gì | Ở đâu | Vì sao |
+|---|---|---|---|
+| 1 | **A3 tọa độ** thay dòng "Biên giới phía bắc · mùa đông 1257": `22.5° N · 103.9° E · mùa đông 1257`, 1,5 giây đầu | Clip 1 | Người xem dừng lại đoán "đây là đâu". Tọa độ là chỗ sông Thao vào đất Việt, đúng đường quân Mông Cổ sẽ đi |
+| 2 | **Cắt khớp con mắt:** cận mắt đại bàng nhìn xuống, cắt cứng sang mắt Anh Tư ngẩng lên, cùng vị trí trong khung | Cuối clip 3 → đầu clip 4 | Nối hai phía bằng một ánh nhìn mà hai bên không chạm nhau. Clip 4 không cần nối khung cuối nữa, nên tạo lại clip 4 không phải làm lại clip 3 |
+| 3 | **A4 dựng cảnh trống trước:** Thăng Long không người, máy cẩu đúng ý; rồi mới ghép Anh Tư gác cổng | Clip 4 | Mặt Anh Tư ít trôi; sửa mái kiểu Tử Cấm Thành trên ảnh tĩnh trước khi tốn lượt video |
+| 4 | **A12 tách lớp làm parallax** từ ảnh `k1` (núi, tướng, mây) | Ảnh bìa động và bản dự phòng clip 1 | Không tốn lượt Muse. Nếu Muse làm mất nét cọ ở clip 1 thì vẫn có clip 1 bằng tranh gốc chuyển động nhẹ |
+| 5 | **B7 phơi sáng kép** cho khung kết: bóng đại bàng sải cánh, bên trong là kinh thành Thăng Long lúc hoàng hôn | 1,6 giây khung kết (thay nền đen) | Gói ý cả loạt trong một hình, dùng luôn làm ảnh ghim |
+| 6 | **A13 poster chuyển động** từ ảnh kết | Bài ghim đầu trang Facebook | Một ảnh, hai lần dùng |
+
+**Không thêm:** đường đồng mức (để dành cho C3); mực loang (đã dùng ở GT2); tư liệu cũ giả (lệch không khí sơn dầu).
