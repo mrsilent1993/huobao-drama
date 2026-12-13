@@ -1,0 +1,18 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-nx-trailer-8-ngoai-truyen.plan.txt nn1077-nx-trailer-8-ngoai-truyen.mp4  (không phụ đề, không câu cuối theo luật 13/12)
+hook: 8 chuyện / sau trận / Như Nguyệt
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: cat
+
+clip: nn1077-nx-trailer-1.mp4 |
+clip: nn1077-nx-trailer-2.mp4 |
+clip: nn1077-nx-trailer-3.mp4 |
+clip: nn1077-nx-trailer-4.mp4 |
+
+chu: 1 | 2.7-4.9 | 18/12 · Khoa thi đầu tiên | ly
+chu: 1 | 5.2-8.4 | 20/12 · Đánh thua về còn bị phạt | ly
+chu: 2 | 0.4-4.6 | 22/12 · Bài thơ không ký tên | ly
+chu: 2 | 5.2-8.4 | 26/12 · Bên kia sông cũng nhớ nhà | ly
+chu: 3 | 0.4-4.6 | 3/1 · Phò mã giữ núi | ly
+chu: 3 | 5.2-8.4 | 6/1 · Đổi người lấy đất | ly
+chu: 4 | 0.4-3.8 | 9/1 · Đòi đất bằng ngòi bút | ly
+chu: 4 | 4.4-7.6 | 14/1 · Hết giặc về quê cấy lúa | ly

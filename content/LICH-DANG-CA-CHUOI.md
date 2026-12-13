@@ -76,6 +76,7 @@ Anh báo chuỗi Như Nguyệt xong 15/12. Lịch đề xuất lồng giữa 6 t
 | Ngày | Tập | File |
 |---|---|---|
 | 16/12 | Một vòng Thăng Long (đã viết, dời từ 29/12) | `nhu-nguyet-1077/nn1077-ngoai-truyen-mot-vong-thang-long.md` |
+| 17/12 (12h) | Trailer 8 ngoại truyện nối tiếp | `nhu-nguyet-1077/nn1077-nx-trailer-8-ngoai-truyen.md` |
 | 18/12 | nx1 · Khoa thi đầu tiên (1075) | `nhu-nguyet-1077/nn1077-nx1-khoa-thi-dau-tien.md` |
 | 20/12 | nx2 · Đánh thua về còn bị phạt | `nhu-nguyet-1077/nn1077-nx2-danh-thua-ve-con-bi-phat.md` |
 | 22/12 | nx3 · Bài thơ không ký tên | `nhu-nguyet-1077/nn1077-nx3-bai-tho-khong-ky-ten.md` |

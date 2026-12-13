@@ -65,7 +65,7 @@ Lời và luật ở `NGOAI-TRUYEN-CO-LINK.md`; bộ sinh `_ngoai_truyen.py` (`p
 
 ## Ngoại truyện nối tiếp (8 tập, không gắn link, 13/12)
 
-Bộ sinh `_ngoai_truyen_noi_tiep.py` (`python3 _ngoai_truyen_noi_tiep.py [nx1 …]`). Mỗi tập 4 clip ≈ 40 giây, lịch đề xuất ở `../LICH-DANG-CA-CHUOI.md` mục 3.
+Bộ sinh `_ngoai_truyen_noi_tiep.py` (`python3 _ngoai_truyen_noi_tiep.py [nx1 …]`). Mỗi tập 4 clip ≈ 40 giây. **Trailer giới thiệu cả 8 tập:** `nn1077-nx-trailer-8-ngoai-truyen.md` (4 clip, mỗi clip ghép 2 phong cách, đề xuất đăng 12h 17/12). Lịch đề xuất ở `../LICH-DANG-CA-CHUOI.md` mục 3.
 
 | Tập | Tên | Năm | Mức sử | Phong cách hình (chốt 13/12) |
 |---|---|---|---|---|
