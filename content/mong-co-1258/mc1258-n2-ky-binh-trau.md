@@ -1,205 +1,159 @@
-# Mông Cổ 1258, tập nhỏ 2: Kỵ binh trâu
+# Mông Cổ 1258, tập nhỏ 2: Kỵ binh trâu (bản 2, đất sét quay từng khung)
 
-**Loạt:** Mông Cổ 1258, tập nhỏ 2/10 · **4 clip, khoảng 0 phút 39 giây**, một bản dùng chung TikTok, YouTube, Facebook · **tập nhỏ, đăng 12h · 4 clip**
+**Đăng 12h trưa thứ Bảy 23/1/2027 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
+- Khung hài 4 nhịp (gieo / đẩy / lật / chốt), mỗi clip một cú hài bằng hình.
+- Mỗi clip một người nói.
 
-**File Muse đặt tên:** `mc1258-n2-ky-binh-trau-1..4.mp4` · **Người nói:** Anh Tư. Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc trầm. Anh Tư đi một mình, nói thẳng với người xem.
+**Phong cách (H03, đất sét quay từng khung, theo `BANG-KE-LAM-LAI.md`):**
+- Cả tập là phim hoạt hình đất sét nặn tay: hình nhân đất sét mờ, thấy vết ngón tay; bối cảnh mô hình làm tay (chòi tre, núi giấy bồi, sương bông gòn).
+- Chuyển động giật nhẹ 12 hình/giây như quay từng khung.
+- Con trâu đất sét nằm phịch xuống vũng bùn là cú hài chính.
 
-## Mạch tập
+**Kỹ thuật quay:**
+- Máy khóa nhìn ngang như sân khấu mô hình.
+- Clip 3: đẩy máy giật vào mặt Anh Tư dính bùn.
+- Clip 4 cẩu lên lộ cả mô hình đồn biên giới.
+- Clip 1 → 2 → 3 → 4 nối khung cuối. **Tạo lại clip N thì phải tạo lại mọi clip sau nó.**
 
-- Tập nhỏ 12h ngày 23/1. Nối tập 1 ("mai ra biên giới canh tiếp"): Anh Tư đã ở chòi canh biên giới trên núi, nhìn xuống thung lũng sông Thao.
-- **Làm lại 09/12 cho hài (anh dặn: đi nói thì phải nói hài).** Khung hài 4 nhịp, mỗi clip có một cái cười bằng hình:
-- 1. Gieo: lính Mông Cổ mỗi người mấy con ngựa, "đồn mình cả chòi có đúng… một con trâu" (trâu quay sang nhìn, nhai).
-- 2. Đẩy: "em quyết luyện thành kỵ binh, ngựa không có thì cưỡi trâu… trâu cũng bốn chân, chỉ hơi chậm" (ngồi oai như tướng, trâu không nhúc nhích).
-- 3. Lật: "hô một tiếng xung phong! trâu nhìn em, nhai cỏ, rồi nằm xuống giữa vũng bùn, cả đồn vỗ tay" (zoom giật vào mặt dính bùn).
-- 4. Chốt: "cai đội bảo: kỵ binh trâu chưa đánh được giặc… nhưng cày được ruộng. Từ mai mày đi cày" (cai đặt cái ách lên vai), cẩu lên lộ cả thung lũng.
+**Chữ trên hình (luật 13/12):** không phụ đề, không câu cuối màn hình. Giữ hook, chữ mốc đầu clip 1, ô chú thích phe.
+
+**Nối tập:**
+- Sau C1 tối qua ("mai ra biên giới canh tiếp"), Anh Tư đã ở đồn biên giới.
+- Tối nay C2: cả nước sửa khí giới, Anh Tư mài giáo rồi lên chòi canh.
 
 **Lịch sử:**
-- **Sử và hiểu biết chung (B):** kỵ binh Mông Cổ thường mang nhiều ngựa dự bị mỗi người khi hành quân xa; quân Trần chủ yếu là bộ binh và thủy binh.
-- **Hư cấu:** con trâu, toàn bộ lời Anh Tư.
+- **Hiểu biết chung (B):** kỵ binh Mông Cổ hành quân xa thường mang nhiều ngựa dự bị mỗi người; quân Trần chủ yếu là bộ binh và thủy binh.
+- **Hư cấu:** con trâu, toàn bộ lời.
 
-## Xem nhanh: toàn bộ hội thoại
+## Xem nhanh: lời (khung hài 4 nhịp)
 
-| Clip | Cảnh | Người nói (duy nhất) | Câu |
-|---|---|---|---|
-| 1 | BGT · Chòi canh biên giới, con trâu của đồn | Anh Tư | Nghe đồn lính Mông Cổ mỗi người mấy con ngựa. Đồn mình cả chòi có đúng… một con trâu. |
-| 2 | BGT · Chòi canh biên giới, con trâu của đồn | Anh Tư | Em quyết luyện thành kỵ binh. Ngựa không có, thì cưỡi trâu. Trâu cũng bốn chân, chỉ hơi… chậm. |
-| 3 | BGT · Chòi canh biên giới, con trâu của đồn | Anh Tư | Hô một tiếng: xung phong! Trâu nhìn em, nhai cỏ, rồi nằm xuống giữa vũng bùn. Cả đồn vỗ tay. |
-| 4 | BGT · Chòi canh biên giới, con trâu của đồn | Anh Tư | Cai đội bảo: kỵ binh trâu chưa đánh được giặc… nhưng cày được ruộng. Từ mai mày đi cày. |
+| Clip | Nhịp | Người nói | Câu | Cú hài bằng hình | Số chữ |
+|---|---|---|---|---|---|
+| 1 | Gieo | Anh Tư | Giặc mỗi người mấy con ngựa. Đồn mình cả chòi có đúng một con trâu, lại là trâu đi mượn. | Con trâu từ từ quay đầu nhìn thẳng vào máy, nhai, không chớp mắt | 20 |
+| 2 | Đẩy | Cai đội | Không có ngựa thì cưỡi trâu. Trâu cũng bốn chân, chỉ là nó nghĩ lâu hơn ngựa. | Cai đội đẩy Anh Tư lên lưng trâu; Anh Tư ngồi oai như tướng, giơ giáo; trâu đứng im như tượng | 17 |
+| 3 | Lật | Anh Tư | Em hô xung phong! Trâu nhìn em, nhai hết miếng cỏ, rồi từ từ nằm xuống giữa vũng bùn. | Trâu nằm phịch xuống vũng bùn, bùn đất sét bắn tung; máy giật vào mặt Anh Tư dính bùn | 19 |
+| 4 | Chốt | Anh Tư | Cả đồn ra vỗ tay. Không phải khen em đâu, mà khen con trâu nằm… rất đúng đội hình. | Lính đất sét vỗ tay cứng đơ; Anh Tư ngồi trong bùn mặt phẳng lì; cẩu lên thấy cả mô hình đồn | 19 |
 
-## Làm liên tục (đọc trước khi tạo)
+Lời nói từ giây 0.4 đến 9.2, tốc độ 1,9–2,3 chữ/giây.
 
-Các clip ghi **nối liền clip trước** phải tạo **lần lượt**: tạo xong clip trước, cắt **khung cuối** của nó làm ảnh khung đầu cho clip sau (không dùng lại ảnh cảnh chung, vì Muse sẽ quay lại từ đầu cảnh). Cắt khung cuối:
+**Hook:** `Giặc có ngựa… / đồn mình / có con trâu` · dự phòng: `Kỵ binh / nhà Trần / bốn chân`
+
+## Ảnh mẫu đất sét (làm một lần): `anh_tu_dat_set.png`
+
+Tạo bằng ảnh, **đính kèm `anh_tu_ref.png` và `cai_doi_sheet.png`**. Một tờ có cả ba "diễn viên".
 
 ```
-python3 ../tools/khung_cuoi.py mc1258-n2-ky-binh-trau-1.mp4 mc1258-n2-ky-binh-trau-2.mp4 mc1258-n2-ky-binh-trau-3.mp4
+Cast reference sheet, 16:9, plain warm grey background, handmade clay stop-motion puppets in matte plasticine with visible thumbprints and sculpting marks, simple sculpted faces, slightly exaggerated but not childish proportions, each shown front, three-quarter and side. LEFT: Anh Tư, a clay puppet of the man in the first attached photo: lean, deeply tanned, small topknot under a faded brown cloth headband, a thin scar across the left eyebrow, thin mustache, blackened teeth, dark-brown tunic with a brown sash, loose black trousers, bare feet, a small clay spear. MIDDLE: the squad leader, a clay puppet of the man in the second attached image: stocky, around 45, deep frown lines, short greying beard, small topknot under a dark indigo headband, indigo tunic, rattan shield on his back. RIGHT: a big grey-black clay water buffalo with wide curved horns, a sleepy face, heavy jaw, sculpted folds of skin. Soft studio light, real contact shadows. NO smooth plastic, NO commercial 3D render, NO cute baby faces, no text, no watermark.
 ```
 
-(ra `mc1258-n2-ky-binh-trau-1-cuoi.png`, `mc1258-n2-ky-binh-trau-2-cuoi.png`…; hoặc gửi clip cho em cắt hộ). Nếu Muse có chức năng "nối tiếp / extend từ khung cuối" thì dùng chức năng đó cũng được, vẫn dán prompt của clip sau.
+## Ảnh khung đầu clip 1: `mc1258-n2-canh-dat-set.png`
 
-## Ảnh khung đầu từng cảnh (tạo một lần, dùng chung cho các clip cùng cảnh, kèm `anh_tu_ref.png`)
+Đính kèm `anh_tu_dat_set.png`.
 
-**Cảnh BGT · Chòi canh biên giới, con trâu của đồn** (clip 1): lưu thành `mc1258-n2-ky-binh-trau-canh-BGT.png`
 ```
-Cinematic misty-morning shot of a border watch post on a high ridge above a wide river valley, a tall bamboo watchtower with a big war drum, a sharpened bamboo palisade, a thatched hut, layers of mist in the valley and blue mountain ridges, a few soldiers on guard, a trader with a laden pack horse on the trail, a big sleepy grey water buffalo tied to a post beside a wide mud puddle, Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces, walking along the ridge trail, Period costume, the same in every image of this series (1257-1258): Trần soldiers wear short brown or indigo cotton jackets, loose dark trousers, bare feet, topknots or cloth headbands, round rattan shields, spears, crossbows, NO metal helmets; Mongol riders wear long fur-trimmed deel robes in brown, grey or dark blue, fur hats or leather helmets, composite bows, small horses with thick manes; no flags or banners, no readable writing, realistic, vertical 9:16. Reference photo rule: use the attached photo of Anh Tư ONLY for his face, hair, headband and clothes. Do NOT copy its background (no riverbank, no reeds, no grey sky), do NOT copy its pose (he is not standing still holding a spear), do NOT copy its framing or light: place him inside THIS scene, doing what this prompt describes.
-```
-
-## Clip 1 · cảnh BGT · Chòi canh biên giới, con trâu của đồn
-File Muse đặt tên: `mc1258-n2-ky-binh-trau-1.mp4` · Ảnh khung đầu: `mc1258-n2-ky-binh-trau-canh-BGT.png` (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
-
-**Chỉ Anh Tư nói (0.4–9.2s):** "Nghe đồn lính Mông Cổ mỗi người mấy con ngựa. Đồn mình cả chòi có đúng… một con trâu."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- Never show Anh Tư standing still full-body facing the camera holding a spear; never show a riverbank with reeds and a grey sky unless this scene is one.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Nghe đồn lính Mông Cổ mỗi người mấy con ngựa. Đồn mình cả chòi có đúng, một con trâu." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: medium shot, 50mm; walk-and-talk: Steadicam floating backward in front of Anh Tư at walking pace, 35mm, while he walks and talks to the camera like telling a friend; cold misty morning on the ridge; in the background soldiers sharpen bamboo stakes, one hangs washing on the palisade, mist rolls in the valley below; he counts several horses on his fingers with wide eyes, then stops beside the big sleepy buffalo tied at the post, which slowly turns its head and stares at him, chewing; he points at it with a flat face; only Anh Tư speaks. Walk-and-talk, done right: Steadicam floating backward in front of him, the operator walking at a real human gait: smooth, no footfall shake, no handheld tremor, no weightless drift. Keep depth alive: the foreground, the midground and the background each have their own small action happening at the same time, never extras who only stand there. Mist: light, two or three paler layers drifting slowly, the main figure always clear and readable; never a white wall that hides him. SCENE BGT (keep IDENTICAL in every clip of this scene): a Trần border watch post on a high ridge above the wide valley of the Thao river in late 1257, cold misty morning: a tall bamboo watchtower with a big war drum on its platform, a palisade of sharpened bamboo, a thatched hut, a narrow ridge trail; below, layers of mist in the valley and blue mountain ridges stretching north-west; a few Trần soldiers on guard; a local trader with a laden pack horse walks the trail; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet; Anh Tư walks along the ridge trail. A big sleepy grey water buffalo with a rope through its nose is tied to a post beside a wide mud puddle near the hut. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, late 1257, a Trần border watch post above the Thao river. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: wind on the ridge, a horse's bells, far birds, the bamboo creaking; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: Anh Tư pointing at the chewing buffalo, flat face, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-**Chữ chú thích phe (hậu kỳ chèn, Muse không tạo chữ):** "Đồn biên giới quân Trần" (ô chàm, Trần) 0.6–4s
-
-
-## Clip 2 · cảnh BGT · Chòi canh biên giới, con trâu của đồn · nối liền clip trước
-File Muse đặt tên: `mc1258-n2-ky-binh-trau-2.mp4` · Ảnh khung đầu: **khung cuối của clip 1** `mc1258-n2-ky-binh-trau-1-cuoi.png` (KHÔNG dùng ảnh cảnh chung; tạo clip 1 xong mới cắt khung cuối rồi tạo clip này) (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
-
-**Chỉ Anh Tư nói (0.4–9.2s):** "Em quyết luyện thành kỵ binh. Ngựa không có, thì cưỡi trâu. Trâu cũng bốn chân, chỉ hơi… chậm."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- This clip is the DIRECT CONTINUATION of the previous clip, one unbroken moment: the attached image is the LAST FRAME of the previous clip. The video starts exactly on it: same place, same light, same camera position and distance, same people in the same positions, same props in the same hands, same walking direction; then the action simply carries on forward.
-- Never go back to the beginning of the scene, never re-establish the scene, never reset Anh Tư to where he started, never open with a new establishing shot.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Em quyết luyện thành kỵ binh. Ngựa không có, thì cưỡi trâu. Trâu cũng bốn chân, chỉ hơi, chậm." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: medium shot, 50mm, the camera keeps the same distance, one continuous shot: Anh Tư unties the rope, climbs onto the buffalo's broad back with great effort, sits up straight like a general, raises a bamboo stick like a sabre and speaks to the camera proudly during a slow push-in toward his proud face; the buffalo does not move at all; only Anh Tư speaks. Push-in, done right: the camera physically moves closer, slow and steady over about 6 seconds, true parallax; not a zoom, no cut. Setting, ALREADY ESTABLISHED in the previous clip, just keep going inside it (do not re-establish it, do not move anyone back to where the scene started): a Trần border watch post on a high ridge above the wide valley of the Thao river in late 1257, cold misty morning: a tall bamboo watchtower with a big war drum on its platform, a palisade of sharpened bamboo, a thatched hut, a narrow ridge trail; below, layers of mist in the valley and blue mountain ridges stretching north-west; a few Trần soldiers on guard; a local trader with a laden pack horse walks the trail; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet; Anh Tư walks along the ridge trail. A big sleepy grey water buffalo with a rope through its nose is tied to a post beside a wide mud puddle near the hut. The previous clip ended on: Anh Tư pointing at the chewing buffalo, flat face; this clip begins at exactly that moment and moves the action forward. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, late 1257, a Trần border watch post above the Thao river. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: wind on the ridge, a horse's bells, far birds, the bamboo creaking; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: Anh Tư sitting proudly on the motionless buffalo, stick raised, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
+Vertical 9:16, a frame from a handmade clay stop-motion animation film. A hand-built miniature set of a Trần border post high in the mountains: a bamboo watchtower on stilts, a small thatched hut, a muddy yard with a round puddle of glossy brown clay mud, paper-mache mountain ridges behind, cotton-wool mist, a painted sky backdrop of pale morning blue. Side-on view at puppet eye level, locked like a stage: on the left, the clay Anh Tư from the attached cast sheet stands holding his spear, looking at the camera; beside him on the right stands the big clay water buffalo from the cast sheet, chewing a tuft of straw, side-on. Matte plasticine with thumbprints, real contact shadows, shallow depth of field, muted earthy palette of mud brown, rice-straw yellow, indigo and moss green. NO smooth plastic, NO commercial 3D render, NO live action, no flags, no text, no watermark.
 ```
 
-## Clip 3 · cảnh BGT · Chòi canh biên giới, con trâu của đồn · nối liền clip trước
-File Muse đặt tên: `mc1258-n2-ky-binh-trau-3.mp4` · Ảnh khung đầu: **khung cuối của clip 2** `mc1258-n2-ky-binh-trau-2-cuoi.png` (KHÔNG dùng ảnh cảnh chung; tạo clip 2 xong mới cắt khung cuối rồi tạo clip này) (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
+## Clip 1 · Gieo: cả đồn một con trâu
 
-**Chỉ Anh Tư nói (0.4–9.2s):** "Hô một tiếng: xung phong! Trâu nhìn em, nhai cỏ, rồi nằm xuống giữa vũng bùn. Cả đồn vỗ tay."
+File Muse: `mc1258-n2-ky-binh-trau-1.mp4` · Ảnh khung đầu: `mc1258-n2-canh-dat-set.png` · Đính kèm: `anh_tu_dat_set.png` · **Chữ hậu kỳ:** mốc "Đồn biên giới · cuối thu 1257"; phe "Quân Trần" (chàm) 3.0–5.8s
 
-**Video (Muse)**
 ```
-HARD RULES, highest priority, never break any of them:
-- This clip is the DIRECT CONTINUATION of the previous clip, one unbroken moment: the attached image is the LAST FRAME of the previous clip. The video starts exactly on it: same place, same light, same camera position and distance, same people in the same positions, same props in the same hands, same walking direction; then the action simply carries on forward.
-- Never go back to the beginning of the scene, never re-establish the scene, never reset Anh Tư to where he started, never open with a new establishing shot.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
+Vertical 9:16 video, 10 seconds, a handmade clay stop-motion animation film, animated on twos at 12 frames per second with slight stop-motion jitter. The video starts exactly on image_1. One continuous locked shot, no cut.
 
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Hô một tiếng: xung phong! Trâu nhìn em, nhai cỏ, rồi nằm xuống giữa vũng bùn. Cả đồn vỗ tay." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: medium-wide shot, 35mm, locked camera: Anh Tư kicks his heels and points the stick forward; the buffalo turns its head, looks back at him, keeps chewing, walks two slow steps into the mud puddle and lies down in it with a big splash, Anh Tư still on its back, sinking to the waist; behind him the soldiers stop working and clap; on the last words a comic snap zoom onto Anh Tư's mud-splattered face; only Anh Tư speaks. Comic snap zoom: a fast optical punch-in on the face in under a second, then a hard hold; camera body does not travel. Locked-off shot, done right: the camera is perfectly still as if on a heavy tripod, no drift, no breathing, no zoom; only the people, the water and the light move. Setting, ALREADY ESTABLISHED in the previous clip, just keep going inside it (do not re-establish it, do not move anyone back to where the scene started): a Trần border watch post on a high ridge above the wide valley of the Thao river in late 1257, cold misty morning: a tall bamboo watchtower with a big war drum on its platform, a palisade of sharpened bamboo, a thatched hut, a narrow ridge trail; below, layers of mist in the valley and blue mountain ridges stretching north-west; a few Trần soldiers on guard; a local trader with a laden pack horse walks the trail; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet; Anh Tư walks along the ridge trail. A big sleepy grey water buffalo with a rope through its nose is tied to a post beside a wide mud puddle near the hut. The previous clip ended on: Anh Tư sitting proudly on the motionless buffalo, stick raised; this clip begins at exactly that moment and moves the action forward. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, late 1257, a Trần border watch post above the Thao river. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: wind on the ridge, a horse's bells, far birds, the bamboo creaking; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: Anh Tư in the mud on the lying buffalo, soldiers clapping, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
+The puppets are exactly as in image_2: the clay Anh Tư (lean, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown tunic, bare feet, clay spear) and the big grey-black clay water buffalo with wide curved horns and a sleepy face.
 
-## Clip 4 · cảnh BGT · Chòi canh biên giới, con trâu của đồn · nối liền clip trước
-File Muse đặt tên: `mc1258-n2-ky-binh-trau-4.mp4` · Ảnh khung đầu: **khung cuối của clip 3** `mc1258-n2-ky-binh-trau-3-cuoi.png` (KHÔNG dùng ảnh cảnh chung; tạo clip 3 xong mới cắt khung cuối rồi tạo clip này) (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
+RHYTHM: a deadpan comparison, punctuated by a buffalo's stare. If anything looks like smooth 3D or live action, it is wrong.
+CAMERA RULE - VERY IMPORTANT: locked side-on view like a stage, the camera never moves.
 
-**Chỉ Anh Tư nói (0.4–9.2s):** "Cai đội bảo: kỵ binh trâu chưa đánh được giặc… nhưng cày được ruộng. Từ mai mày đi cày."
+0-4s: the clay Anh Tư talks to the camera, holding up his free hand and spreading his fingers several times, as if counting many horses. Avoid: grinning; smooth motion.
+4-7s: he points his thumb sideways at the buffalo; the buffalo stops chewing. Avoid: the buffalo moving its legs.
+7-10s: the buffalo slowly turns its whole heavy head toward the camera and stares straight into the lens, chewing slowly, never blinking; Anh Tư glances at it, then back at the camera with a flat face. Avoid: any cut.
 
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- This clip is the DIRECT CONTINUATION of the previous clip, one unbroken moment: the attached image is the LAST FRAME of the previous clip. The video starts exactly on it: same place, same light, same camera position and distance, same people in the same positions, same props in the same hands, same walking direction; then the action simply carries on forward.
-- Never go back to the beginning of the scene, never re-establish the scene, never reset Anh Tư to where he started, never open with a new establishing shot.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Giặc mỗi người mấy con ngựa. Đồn mình cả chòi có đúng một con trâu, lại là trâu đi mượn." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, dry humor, never shouting. Nobody else speaks. Under it: mountain wind, a slow wet chewing sound, a small clunky woodblock-and-bamboo-flute comedy tune.
 
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Cai đội bảo: kỵ binh trâu chưa đánh được giặc, nhưng cày được ruộng. Từ mai mày đi cày." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: one continuous shot: medium, 50mm, the squad leader walks into frame and drops a wooden plough yoke onto Anh Tư's muddy shoulder without a word; Anh Tư, covered in mud, looks at the yoke, then at the camera, deadpan; then a slow crane up and backward, the bamboo watchtower as the foreground anchor, reveals the whole ridge, Anh Tư and the buffalo tiny in the mud, and the vast Thao river valley in layers of mist; only Anh Tư speaks. Crane move, done right: a real physical rise with a slight backward boom, one continuous slow ascent of about 6 seconds; keep one foreground anchor in frame at the start (a bamboo stake, the rampart edge, a shoulder) so the parallax proves the height; the main figure stays the same person and simply grows smaller; never fake it with a tilt-up, a zoom-out or a cut to a wide shot. This overrides any handheld note. Mist: light, two or three paler layers drifting slowly, the main figure always clear and readable; never a white wall that hides him. Setting, ALREADY ESTABLISHED in the previous clip, just keep going inside it (do not re-establish it, do not move anyone back to where the scene started): a Trần border watch post on a high ridge above the wide valley of the Thao river in late 1257, cold misty morning: a tall bamboo watchtower with a big war drum on its platform, a palisade of sharpened bamboo, a thatched hut, a narrow ridge trail; below, layers of mist in the valley and blue mountain ridges stretching north-west; a few Trần soldiers on guard; a local trader with a laden pack horse walks the trail; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet; Anh Tư walks along the ridge trail. A big sleepy grey water buffalo with a rope through its nose is tied to a post beside a wide mud puddle near the hut. The previous clip ended on: Anh Tư in the mud on the lying buffalo, soldiers clapping; this clip begins at exactly that moment and moves the action forward. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, late 1257, a Trần border watch post above the Thao river. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: wind on the ridge, a horse's bells, far birds, the bamboo creaking; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: the vast misty valley, Anh Tư and the buffalo tiny in the mud, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
+Style: handmade clay stop-motion animation: matte plasticine puppets with visible thumbprints and sculpting marks, simple sculpted faces, slightly exaggerated but not childish proportions, a hand-built miniature set (bamboo watchtower, thatched hut, paper-mache mountains, cotton-wool mist), real contact shadows, shallow depth of field, animated on twos with slight jitter, muted earthy palette of mud brown, rice-straw yellow, indigo and moss green. NO smooth plastic, NO commercial 3D render, NO cute baby faces, NO live action, no flags, no blood, no children, no text, no watermark.
 ```
 
-## Đăng TikTok
+## Clip 2 · Đẩy: lên lưng trâu
 
-**Hook** (chữ to ở giây đầu, dùng luôn làm chữ trên ảnh bìa):
-```
-Giặc có ngựa… / đồn mình có một con trâu
-```
+File Muse: `mc1258-n2-ky-binh-trau-2.mp4` · Ảnh khung đầu: `mc1258-n2-ky-binh-trau-1-cuoi.png` · Đính kèm: `anh_tu_dat_set.png`
 
-Hook dự phòng:
 ```
-Kỵ binh trâu / chưa đánh được giặc
-```
+Vertical 9:16 video, 10 seconds, a handmade clay stop-motion animation film, animated on twos at 12 frames per second with slight stop-motion jitter. The video starts exactly on image_1 and continues the same moment. One continuous locked shot, no cut.
 
-**Tiêu đề:**
-```
-Kỵ binh trâu | Mông Cổ 1258 tập nhỏ 2/10
-```
+The puppets are exactly as in image_2: the clay Anh Tư, the clay squad leader (stocky, around 45, deep frown lines, short greying beard, small topknot under a dark indigo headband, indigo tunic, rattan shield on his back) and the big clay water buffalo.
 
-**Mô tả và hashtag:**
-```
-Nghe đồn lính Mông Cổ mỗi người mấy con ngựa, còn đồn của Anh Tư có đúng một con trâu 🐃 Anh Tư quyết luyện thành kỵ binh: hô xung phong, trâu nhìn, nhai cỏ, rồi nằm xuống giữa vũng bùn. Cai đội bảo: kỵ binh trâu chưa đánh được giặc… nhưng cày được ruộng. Đây là tập nhỏ 2/10 của loạt Mông Cổ 1258. Bạn chọn cưỡi ngựa Mông Cổ hay trâu nhà mình? 👇
-#povlichsu #POV #lichsuvietnam #xuhuong #fyp #mongco1258 #khangchienchongmongco #anhtu #nhatran
+RHYTHM: a general mounts his steed, and the steed does nothing. If the buffalo walks or the squad leader smiles, it is wrong.
+ONE VOICE RULE - VERY IMPORTANT: only the squad leader's mouth moves; Anh Tư keeps his back or side to the camera and his mouth closed.
+
+0-3s: the clay squad leader walks stiffly into the set from the left, talking, and plants himself beside Anh Tư. Avoid: smooth motion.
+3-7s: he grabs Anh Tư by the belt and heaves him up onto the buffalo's back in three jerky stop-motion steps; Anh Tư lands sitting astride, back to the camera. Avoid: anyone falling.
+7-10s: Anh Tư straightens up proudly and raises his spear high like a general; the buffalo stands completely still like a statue, chewing; the squad leader folds his arms and nods once. Avoid: the buffalo moving; any cut.
+
+Audio: only the squad leader speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Không có ngựa thì cưỡi trâu. Trâu cũng bốn chân, chỉ là nó nghĩ lâu hơn ngựa." His voice: a gruff, gravelly male voice around 45, Northern accent, blunt and dry, not shouting. Nobody else speaks. Under it: clay footsteps, a grunt of effort without words, a heroic little drum roll that fizzles out, chewing.
+
+Style: handmade clay stop-motion animation: matte plasticine puppets with visible thumbprints and sculpting marks, simple sculpted faces, slightly exaggerated but not childish proportions, a hand-built miniature border-post set, real contact shadows, shallow depth of field, animated on twos with slight jitter, muted earthy palette of mud brown, rice-straw yellow, indigo and moss green. NO smooth plastic, NO commercial 3D render, NO cute baby faces, NO live action, no flags, no blood, no children, no text, no watermark.
 ```
 
-**Bình luận ghim:**
+## Clip 3 · Lật: xung phong… vào vũng bùn
+
+File Muse: `mc1258-n2-ky-binh-trau-3.mp4` · Ảnh khung đầu: `mc1258-n2-ky-binh-trau-2-cuoi.png` · Đính kèm: `anh_tu_dat_set.png`
+
 ```
-Tối nay 19h: tập 2 "Sửa khí giới cả nước" ⚒️
+Vertical 9:16 video, 10 seconds, a handmade clay stop-motion animation film, animated on twos at 12 frames per second with slight stop-motion jitter. The video starts exactly on image_1 and continues the same moment, then ONE snap push-in at 7.5s.
+
+The puppets are exactly as in image_2: the clay Anh Tư on the back of the big clay water buffalo; the squad leader stands aside and keeps his mouth closed.
+
+RHYTHM: a battle cry, a long chew, a slow collapse. If the buffalo charges or runs, it is wrong.
+CAMERA RULE - VERY IMPORTANT: locked side-on view until 7.5s, then one sudden snap push-in to Anh Tư's face.
+
+0-3s: Anh Tư thrusts his spear forward and turns to the camera as he speaks; the buffalo slowly turns its head back to look at him, chewing. Avoid: the buffalo moving its legs.
+3-7.5s: the buffalo finishes chewing, then slowly folds its front legs, then its back legs, and lies down heavily right in the middle of the glossy clay mud puddle; brown clay mud splashes up in thick blobs; Anh Tư sinks with it, still holding the spear up. Avoid: smooth motion; anyone hurt.
+7.5-10s, snap push-in: a close-up of the clay Anh Tư, blobs of mud on his cheek and headband, looking straight at the camera with a flat, resigned face. Avoid: grinning; tears.
+
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Em hô xung phong! Trâu nhìn em, nhai hết miếng cỏ, rồi từ từ nằm xuống giữa vũng bùn." The same warm, slightly husky Northern voice, starting brave, ending flat. Nobody else speaks. Under it: a tiny war-cry trumpet note, slow chewing, a long sinking squelch and a big wet splat at about 6s, a sad trombone-like slide on a bamboo flute.
+
+Style: handmade clay stop-motion animation: matte plasticine puppets with visible thumbprints and sculpting marks, glossy clay mud, simple sculpted faces, slightly exaggerated but not childish proportions, a hand-built miniature border-post set, real contact shadows, shallow depth of field, animated on twos with slight jitter, muted earthy palette of mud brown, rice-straw yellow, indigo and moss green. NO smooth plastic, NO commercial 3D render, NO cute baby faces, NO live action, no flags, no blood, no children, no text, no watermark.
 ```
 
-**Mẫu trả lời 60 phút đầu:**
-1. (Hỏi ngựa) "Kỵ binh Mông Cổ hay mang nhiều ngựa dự bị khi đi xa; quân Trần mạnh về bộ binh và thủy binh."
+## Clip 4 · Chốt: nằm rất đúng đội hình
 
-Khi đăng: bật nhãn "Nội dung do AI tạo".
+File Muse: `mc1258-n2-ky-binh-trau-4.mp4` · Ảnh khung đầu: `mc1258-n2-ky-binh-trau-3-cuoi.png` · Đính kèm: `anh_tu_dat_set.png`
 
-## Đăng YouTube Shorts
-
-**Tiêu đề:**
 ```
-Kỵ binh trâu | Mông Cổ 1258 tập nhỏ 2/10 #Shorts
+Vertical 9:16 video, 10 seconds, a handmade clay stop-motion animation film, animated on twos at 12 frames per second with slight stop-motion jitter. The video starts exactly on image_1 and continues the same moment. One shot that pulls back and cranes up over the miniature set, no cut.
+
+The puppets are exactly as in image_2: the clay Anh Tư sitting in the mud on the lying buffalo, the clay squad leader, and a few more clay Trần soldiers in brown and indigo tunics.
+
+RHYTHM: applause for the wrong hero, then the whole little world. If the camera reveals a real studio, hands or crew, it is wrong.
+ENDING RULE - VERY IMPORTANT: the clip ends high above the whole miniature set: paper-mache mountains, cotton-wool mist, the bamboo watchtower, and small in the middle the buffalo lying in the mud with Anh Tư on it.
+
+0-4s, close-up pulling back: Anh Tư, mud on his face, talks to the camera; around him a row of clay soldiers clap with stiff jerky arms, all looking at the buffalo, not at him. Avoid: grinning.
+4-10s, the camera rises up and back over the set: the buffalo, eyes half closed, settles its chin contentedly into the mud; the squad leader pats the buffalo's head approvingly; Anh Tư sits still with a flat face; the whole miniature border post spreads out below in cotton-wool mist, paper-mache ridges fading back. Avoid: any cut; flags.
+
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Cả đồn ra vỗ tay. Không phải khen em đâu, mà khen con trâu nằm… rất đúng đội hình." The same warm, slightly husky Northern voice, deadpan. Nobody else speaks. Under it: dry clay-hand clapping, a contented buffalo snort, the woodblock-and-flute comedy tune ending on one neat note.
+
+Style: handmade clay stop-motion animation: matte plasticine puppets with visible thumbprints and sculpting marks, glossy clay mud, simple sculpted faces, slightly exaggerated but not childish proportions, a hand-built miniature border-post set, real contact shadows, a miniature crane move with shallow depth of field, animated on twos with slight jitter, muted earthy palette of mud brown, rice-straw yellow, indigo and moss green. NO smooth plastic, NO commercial 3D render, NO cute baby faces, NO live action, no flags, no blood, no children, no text, no watermark.
 ```
+
+## Đăng
+
+**Tiêu đề:** `Kỵ binh trâu | Mông Cổ 1258 tập nhỏ 2/10`
 
 **Mô tả:**
 ```
-Nghe đồn lính Mông Cổ mỗi người mấy con ngựa, còn đồn của Anh Tư có đúng một con trâu 🐃 Anh Tư quyết luyện thành kỵ binh: hô xung phong, trâu nhìn, nhai cỏ, rồi nằm xuống giữa vũng bùn. Cai đội bảo: kỵ binh trâu chưa đánh được giặc… nhưng cày được ruộng. Tập nhỏ của loạt Mông Cổ 1258.
-
-Video do AI tạo, dựa trên sử liệu (Đại Việt sử ký toàn thư, Nguyên sử); nhân vật Anh Tư và lời thoại là hư cấu.
-
-#Shorts #povlichsu #lichsuvietnam #mongco1258 #anhtu #nhatran
+Giặc mỗi người mấy con ngựa, đồn của Anh Tư có đúng một con trâu, lại là trâu đi mượn 🐃 Cai đội bảo: không có ngựa thì cưỡi trâu… Tập nhỏ 2/10 loạt Mông Cổ 1258, bản đất sét. Tối nay 19h: "Sửa khí giới cả nước".
+Con trâu này nên đặt tên là gì? 👇
+#povlichsu #POV #lichsuvietnam #mongco1258 #anhtu #nhatran #datset #stopmotion
 ```
 
-**Thẻ:**
-```
-kỵ binh mông cổ, cưỡi trâu, lính nhà trần, nhà trần, kháng chiến chống mông cổ, đông bộ đầu, mông cổ 1258, trần thái tông, trần thủ độ, lịch sử việt nam, pov lịch sử, anh tư, đại việt, shorts
-```
+**YouTube Shorts:** tiêu đề `Kỵ binh trâu · Mông Cổ 1258 #Shorts`; mô tả như trên, thêm "Video do AI tạo; nhân vật và lời thoại hư cấu."
 
-Mục **"Sử dụng AI"** (AI use) trong phần Thuộc tính chọn **Có**.
+**Bình luận ghim:** `Tối nay 19h: "Sửa khí giới cả nước" ⚒️ Trâu vẫn ở đồn, Anh Tư thì lên chòi canh…`
 
-## Đăng Facebook
+Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
-**Caption:**
-```
-Cả nhà ơi, 12h trưa nay có tập nhỏ Mông Cổ 1258: kỵ binh trâu 🐃
+## Dựng
 
-Nghe đồn lính Mông Cổ mỗi người mấy con ngựa, còn đồn của Anh Tư có đúng một con trâu 🐃 Anh Tư quyết luyện thành kỵ binh: hô xung phong, trâu nhìn, nhai cỏ, rồi nằm xuống giữa vũng bùn. Cai đội bảo: kỵ binh trâu chưa đánh được giặc… nhưng cày được ruộng.
-
-Bạn chọn cưỡi ngựa Mông Cổ hay trâu nhà mình? 👇
-
-#MongCo1258 #KhangChienChongMongCo #POVMotNgayODaiViet #LichSuVietNam
-```
-
-Đăng dạng **Reel**, cùng một bản với TikTok và YouTube. Bật "Thông tin về AI".
-
-## Chữ trên video (mình chèn ở hậu kỳ)
-
-```
-# Dựng: python3 ../tools/tiktok.py mc1258-n2-ky-binh-trau.plan.txt mc1258-n2-ky-binh-trau.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: Giặc có ngựa… / đồn mình có một con trâu
-end: Tối nay 19h / Sửa khí giới cả nước →
-nhan: AI tái hiện · lời thoại hư cấu
-end_giay: 1.6
-chuyen: fade 0.3
-
-clip: mc1258-n2-ky-binh-trau-1.mp4 | Biên giới · cuối năm 1257
-clip: mc1258-n2-ky-binh-trau-2.mp4 |  | chuyen=cat
-clip: mc1258-n2-ky-binh-trau-3.mp4 |  | chuyen=cat
-clip: mc1258-n2-ky-binh-trau-4.mp4 |  | chuyen=fadeblack:0.4
-
-sub: 1 | 0.4-9.2 | Nghe đồn lính Mông Cổ / mỗi người mấy con ngựa. / Đồn mình / cả chòi / có đúng… một con trâu.
-sub: 2 | 0.4-9.2 | Em quyết / luyện thành kỵ binh. / Ngựa không có, / thì cưỡi trâu. / Trâu cũng bốn chân, / chỉ hơi… chậm.
-sub: 3 | 0.4-9.2 | Hô một tiếng: xung phong! / Trâu nhìn em, / nhai cỏ, / rồi nằm xuống / giữa vũng bùn. / Cả đồn vỗ tay.
-sub: 4 | 0.4-9.2 | Cai đội bảo: / kỵ binh trâu / chưa đánh được giặc… / nhưng cày được ruộng. / Từ mai / mày đi cày.
-
-chu: 1 | 0.6-4.0 | Đồn biên giới quân Trần | ly
-```
-
+`python3 ../tools/tiktok.py mc1258-n2-ky-binh-trau.plan.txt mc1258-n2-ky-binh-trau.mp4`

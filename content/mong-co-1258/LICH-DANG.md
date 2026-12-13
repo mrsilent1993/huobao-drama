@@ -28,8 +28,8 @@
 |---|---|---|---|---|---|
 | **Thứ Sáu 22/1** | 12h | Nhỏ 1 · Anh Tư lính nhà Trần (bản 2, vỉ đồ chơi) | Đổi triều rồi / em vẫn / đi lính | `mc1258-n1-anh-tu-linh-nha-tran.md` | ✅ |
 | | 19h | Chính 1 · Sứ giả không về (bản 2, 6 clip) | Giặc đòi hàng / vua giam luôn / người đưa thư | `mc1258-c1-su-gia-khong-ve.md` | ✅ |
-| **Thứ Bảy 23/1** | 12h | Nhỏ 2 · Kỵ binh trâu | Giặc có ngựa… / đồn mình có một con trâu | `mc1258-n2-ky-binh-trau.md` | ✅ |
-| | 19h | Chính 2 · Sửa khí giới cả nước | Cả nước / mài giáo một lúc | `mc1258-c2-sua-khi-gioi-ca-nuoc.md` | ✅ |
+| **Thứ Bảy 23/1** | 12h | Nhỏ 2 · Kỵ binh trâu (bản 2, đất sét) | Giặc có ngựa… / đồn mình / có con trâu | `mc1258-n2-ky-binh-trau.md` | ✅ |
+| | 19h | Chính 2 · Sửa khí giới cả nước (bản 2, 6 clip) | Cả nước / mài giáo / một lúc | `mc1258-c2-sua-khi-gioi-ca-nuoc.md` | ✅ |
 | **Chủ Nhật 24/1** | 12h | Nhỏ 3 · Xa nhà ba tuần | Xa nhà ba tuần / em khóc hai lần | `mc1258-n3-xa-nha-ba-tuan.md` | ✅ |
 | | 19h | Chính 3 · Từ thượng nguồn sông Thao | Họ không đến từ phía bắc / mà từ thượng nguồn | `mc1258-c3-tu-thuong-nguon-song-thao.md` | ✅ |
 | **Thứ Hai 25/1** | 12h | Nhỏ 4 · Voi chiến nhà Trần | Voi to hơn ngựa giặc / chỉ sợ… voi sợ | `mc1258-n4-voi-chien-nha-tran.md` | ✅ |
