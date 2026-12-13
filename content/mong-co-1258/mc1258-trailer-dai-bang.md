@@ -4,7 +4,7 @@
 
 **Ý tưởng (anh đặt):**
 - Một tướng Mông Cổ đứng trên đỉnh núi, con đại bàng đậu trên tay. Đại bàng cất cánh, lao xuống núi.
-- Nửa đầu là **tranh truyền thống Mông Cổ chuyển động** (bản 14/12, thay anime). Khi đại bàng lao qua biển mây thì hình **chuyển sang cảnh thật**.
+- Nửa đầu là **tranh truyền thống Mông Cổ chuyển động** (bản 13/12, thay anime). Khi đại bàng lao qua biển mây thì hình **chuyển sang cảnh thật**.
 - Đại bàng bay xuống Thăng Long thời Trần, toàn cảnh hoành tráng.
 - Kết: con đại bàng lượn trên kinh thành, Anh Tư đứng gác cổng nhỏ xíu ngẩng lên nhìn.
 
