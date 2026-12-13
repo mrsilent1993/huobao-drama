@@ -54,7 +54,9 @@ HARD = ("HARD RULES:\n"
         "- No readable text, letters, numbers, logos or brand names anywhere; labels and screens are blank or "
         "abstract.\n"
         "- No other people, no real faces, no injury; scary moments stay cartoon-funny.\n"
-        "- No music, no background singing; machine sounds only, quiet under his voice.")
+        "- No music, no background singing; machine sounds only, quiet under his voice.\n"
+        "- No face drift: the same face, goggles and costume colours as the reference in every frame; the "
+        "raincoat stays yellow, the scarf red, the boots green, the backpack blue.")
 
 
 def load(path):
@@ -103,6 +105,19 @@ def check(ep):
     return bad
 
 
+def timeline(c):
+    """Timed beats: each sentence gets a slice of the speech window by word count."""
+    sents = sentences(c["vo"])
+    total = sum(build.words(x) for x in sents)
+    t, rows = SPEAK_FROM, [f"TIMELINE: 0-{SPEAK_FROM}s: already in action, mouth closed."]
+    for x in sents:
+        end = t + (SPEAK_TO - SPEAK_FROM) * build.words(x) / total
+        rows.append(f"{t:.1f}-{end:.1f}s: says \"{x}\"")
+        t = end
+    rows.append(f"{SPEAK_TO}-{CLIP}s: holds the last expression, mouth closed.")
+    return " ".join(rows)
+
+
 def prompt(ep, c):
     speech = ("SPOKEN LANGUAGE: ENGLISH ONLY, clear natural pronunciation, never gibberish or invented words. "
               f"From {SPEAK_FROM}s to {SPEAK_TO}s ONLY THE TINY ENGINEER speaks, once, fast, straight to the "
@@ -111,6 +126,7 @@ def prompt(ep, c):
     return "\n".join([
         HARD,
         speech,
+        timeline(c),
         f"SETTING: inside {ep['object_en']}.",
         f"ACTION (one continuous 10-second take): {c['action']}",
         f"CAMERA: {c['camera']} {camera.rules(c['camera'])}".strip(),

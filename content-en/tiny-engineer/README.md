@@ -42,6 +42,7 @@ Khối mô tả tiếng Anh nằm trong `tools/build_explainer.py` (LOOK, STYLE)
    python3 content-en/tools/finish_explainer.py content-en/tiny-engineer/ep01-atm/ep.py --draft-voice
    ```
 3. Làm clip trên Muse: tải `tiny-engineer-ref.png` lên ô ảnh tham chiếu, dán `clip-N.txt`. Đặt tên `<slug>-1.mp4` … vào thư mục `clips/` của tập.
+   - Có clip rồi thì kiểm tra trước khi ghép: `python3 content-en/tools/check_clips.py content-en/tiny-engineer/<tập>/ep.py`. Lệnh in kích thước và độ dài từng clip, rồi tạo `<slug>-kiem-tra.jpg`: mỗi hàng một clip, cột đầu là ảnh nhân vật, sau đó là khung ở giây 1, 5, 9. Clip nào mặt hoặc màu áo lệch so với ảnh mẫu thì làm lại clip đó.
 4. Hậu kỳ:
    ```bash
    python3 content-en/tools/finish_explainer.py content-en/tiny-engineer/ep01-atm/ep.py
@@ -71,6 +72,10 @@ Khối mô tả tiếng Anh nằm trong `tools/build_explainer.py` (LOOK, STYLE)
 
 ## Ghi chú
 
+- Tham khảo bài @half_of_snow (13/12/2026, 8 repo skill cho Muse). Chỉ đọc chữ, không cài, không chạy:
+  - Lấy từ `masonmosen/muse-video-prompt-skill`: mốc thời gian cho từng câu thoại trong prompt (TIMELINE), luật "không trôi mặt" ghi rõ màu từng món đồ, kiểm tra khung hình sau mỗi clip (`check_clips.py` em tự viết).
+  - Lấy từ `peichh/motion-muse`, bảng kiểm "bớt vẻ AI rẻ tiền" trước khi đăng: không shot nào đứng im quá 1 giây (trừ 1,5 giây giữ mặt cuối); độ dài shot khác nhau; chữ đọc được trên điện thoại; xem lại một lượt đủ tiếng, chỗ nào thấy giống mẫu có sẵn thì sửa.
+  - Không cài `motion-muse`: nó chạy nhiều script, cài Node/Chrome và gọi dịch vụ ngoài. Các repo còn lại của tài khoản lạ: chưa đọc, không cài.
 - Áp dụng tài liệu tham khảo 12/12/2026 (`../tham-khao/`):
   - Phong cách: dòng STYLE viết lại theo cách tách 5 phần của HaileyAILabs (phong cách 01): chất liệu bột màu + chì màu, bảng màu khóa theo đồ của cậu kỹ sư, danh sách cấm. Tập 1–5 chưa làm clip nên đổi lúc này không lệch series.
   - Nhịp cắt 3–4 giây: giữ cú máy liền trong Muse (cậu nói liên tục, cắt cứng trong clip dễ hỏng khẩu hình), `finish_explainer.py` tự punch-in ở đầu mỗi câu, khoảng 2,5 giây một nhịp.
