@@ -1,17 +1,22 @@
 # Mông Cổ 1258, tập 10 (tập cuối): Đông Bộ Đầu
 
 **Đăng 19h ngày 31/1/2027 · 8 clip × 10 giây, khoảng 80 giây** · dọc 9:16.
-- YouTube và TikTok đăng bản đủ. Facebook đăng **bản 40 giây** (clip 1, 3, 7, 8).
-- Bản 40 giây giữ clip 3 (cú va chạm lớn nhất) và clip 7 (bà cụ trả nồi, cái kết của mạch cái nồi).
+- YouTube và TikTok đăng bản đủ. Facebook đăng **bản 40 giây** (clip 1, 4, 6, 8).
 
 **Bản 2 (13/12), làm lại theo ý anh: tập cuối phải hoành tráng, có cảnh giao tranh.**
 - Tập này bỏ luật "hai bên không chạm nhau" của loạt: có đổ bộ, mưa tên, kỵ binh xông vào bức tường khiên, đánh giáp lá cà.
 - **Vẫn giữ:** không máu, không vết thương, không ai chết hay nằm trên đất, không cờ, không số quân.
   - Vũ khí chỉ trúng khiên, cán giáo, mặt đất. Ngựa chồm lên rồi quay đầu, người bị xô lùi rồi đứng dậy.
   - Giữ vậy để video không bị nền tảng hạn chế, và Muse/Seedance không từ chối prompt.
-- **Quân Mông Cổ vẫn được nhìn bằng con mắt cảm thông:** clip 4, người lính trẻ của c8 chạm mắt Anh Tư qua mép khiên rồi bị dòng ngựa cuốn đi; clip 5, cậu ngoái lại.
-- **Vua Trần chỉ thấy rất xa, từ phía sau** (clip 3): một bóng người đứng ở mũi lâu thuyền giữa sông, không nói. Hà Bổng chỉ được nhắc tên.
+- **Quân Mông Cổ vẫn được nhìn bằng con mắt cảm thông:** clip 4, người lính trẻ của c8 chạm mắt Anh Tư qua mép khiên rồi bị dòng ngựa cuốn đi; clip 7, cậu ngoái lại khi rút.
+- **Vua Trần chỉ thấy rất xa, từ phía sau** (clip 5): một bóng người đứng ở mũi lâu thuyền giữa sông, không nói. Hà Bổng chỉ được nhắc tên.
 - Bỏ clip khói bếp khớp hình với c6 của bản 1. Thay vào đó, clip 8 cẩu lên thấy khói bếp bốc từ mọi mái nhà.
+
+**Bản 3 (13/12): dời đỉnh trận về 70–80% thời lượng.**
+- Cú va chạm lớn nhất giờ ở clip 6, quay chậm từ giây 4 đến 7, tức giây 54–57 trên khoảng 82 giây (gồm câu cuối màn hình), **khoảng 66–70%**. Cả hàng quân Trần đẩy lên ở giây 57–60 (**70–73%**).
+- Trước đó dồn dần: đổ bộ → mưa tên → đợt xông đầu (hàng khiên lùi một bước) → cai đội hét giữa trận → trống lâu thuyền, kỵ binh dồn lại, im lặng.
+- Sau đỉnh chỉ còn 2 clip: rút quân + Quy Hóa gộp thành một clip; bà cụ trả nồi gộp vào cảnh cẩu kết.
+- Bản 40 giây (1, 4, 6, 8): cú va ở giây 24–27 trên khoảng 42 giây, **khoảng 60–65%**.
 
 **Ngày đăng:** Tết Đinh Mùi rơi vào 6/2/2027, nên **24 tháng Chạp là Chủ Nhật 31/1/2027**, đúng ngày đăng (anh đối chiếu lịch vạn niên một lần).
 
@@ -21,47 +26,49 @@
 
 | Clip | Nhịp |
 |---|---|
-| 1 | Mở |
-| 2–3 | Đẩy, leo thang: mưa tên rồi va chạm |
-| 4 | Cận cảnh giữa trận, cai đội hét |
-| 5 | Quân Mông Cổ rút |
-| 6 | Quy Hóa |
-| 7 | Câu hài, trả mạch cái nồi |
-| 8 | Cẩu lên kết loạt |
+| 1 | Mở: đổ bộ |
+| 2 | Dồn 1: mưa tên |
+| 3 | Dồn 2: đợt xông đầu, lùi một bước |
+| 4 | Dồn 3: giữa trận, cai đội hét |
+| 5 | Dồn 4: trống lâu thuyền, kỵ binh dồn lại, im lặng |
+| 6 | **Cao trào (70%)**: va chạm, tường khiên giữ, quân Trần đẩy lên |
+| 7 | Rút quân + Quy Hóa |
+| 8 | Bà cụ trả nồi, cẩu lên chợ Tết |
 
 **Máy quay leo thang theo trận:**
 - clip 1: cẩu lên từ mũi thuyền;
-- clip 2: tracking thấp sát mặt đất chạy cùng hàng khiên;
-- clip 3: cẩu lên rất cao ngay lúc va chạm, quay chậm;
-- clip 4: cầm tay sát vai Anh Tư, ở trong hàng khiên;
-- clip 5–6: flycam xa;
-- clip 7: đi và nói;
-- clip 8: cẩu lên.
+- clip 2: tracking thấp chạy cùng hàng khiên;
+- clip 3: tracking ngang theo tốc độ ngựa phi;
+- clip 4: cầm tay sát vai Anh Tư, trong hàng khiên;
+- clip 5: ba shot cắt cứng (lâu thuyền, tele kỵ binh, hàng khiên), kết bằng im lặng;
+- clip 6: cẩu lên rất cao, quay chậm lúc va;
+- clip 7: flycam xa, hai shot;
+- clip 8: trung cảnh chuyển sang cẩu lên.
 
 **Trả hết các thứ quen thuộc của loạt:**
-- **Cái nồi:** bà cụ trả nồi ở clip 7, "chỉ mất cái vung". Clip 8 nói "mua cả cái vung".
+- **Cái nồi:** bà cụ trả nồi ở clip 8, "chỉ mất cái vung… mua cả cái vung".
 - **Bà cụ** (n6, n7): về thật.
 - **Cai đội:** hét câu duy nhất của tập ở clip 4, xưng "tao", gọi Anh Tư là "mày".
-- **Người lính trẻ Mông Cổ** (c8): clip 4, clip 5.
-- **Con ngựa có chuông** (n8, c8): ở lại một mình khi quân rút (clip 5), gài sang ngoại truyện "Con ngựa ở lại".
+- **Người lính trẻ Mông Cổ** (c8): clip 4, clip 7.
+- **Con ngựa có chuông** (n8, c8): ở lại một mình khi quân rút (clip 7), gài sang ngoại truyện "Con ngựa ở lại".
 
 **Người nói:** mỗi clip chỉ một người nói.
-- Dẫn chuyện: giọng Bắc trầm, clip 1, 2, 3, 5, 6.
+- Dẫn chuyện: giọng Bắc trầm, clip 1, 2, 3, 5, 6, 7.
 - Cai đội: clip 4.
-- Anh Tư: clip 7, 8.
+- Anh Tư: clip 8.
 
 ## Xem nhanh: lời
 
 | Clip | Nhịp | Máy | Người nói | Lời | Số chữ |
 |---|---|---|---|---|---|
 | 1 | Mở | Cẩu lên từ mũi thuyền, mặt trời mọc | Dẫn chuyện | Rạng sáng 24 tháng Chạp, thuyền quân Trần đổ vào bến Đông Bộ Đầu. Trống trận… nổi lên khắp bờ sông. | 21 |
-| 2 | Đẩy: mưa tên | Tracking thấp chạy cùng hàng khiên | Dẫn chuyện | Quân Mông Cổ dàn kỵ binh trên bãi sông. Tên bắn ra như mưa, quân Trần giương khiên… tiến lên. | 20 |
-| 3 | Đẩy: va chạm | Cẩu lên cao, quay chậm lúc va | Dẫn chuyện | Kỵ binh xông xuống, gặp ngay bức tường khiên. Vua Trần ngự thuyền đốc chiến, quân sĩ… không ai lùi. | 20 |
-| 4 | Giữa trận | Cầm tay, sát vai trong hàng khiên | Cai đội | Đứng sát vào tao! Giữ khiên, đừng lùi! Mày lùi một bước là cả hàng vỡ… đứng yên! | 18 |
-| 5 | Rút | Flycam cao, dòng ngựa rút | Dẫn chuyện | Quân Mông Cổ núng thế. Họ bỏ Thăng Long, lên ngựa, rút ngược về phía tây bắc… không quay lại. | 20 |
-| 6 | Quy Hóa | Flycam xa, núi rừng | Dẫn chuyện | Đến trại Quy Hóa, dân binh vùng núi do Hà Bổng chiêu tập chặn đường rút. Giặc về… không còn hàng ngũ. | 22 |
-| 7 | Câu hài, trả mạch | Đi và nói, phố cũ | Anh Tư | Bà cụ về thật. Bà nhặt được nồi của em ở bãi sông. Nồi còn nguyên… chỉ mất cái vung. | 20 |
-| 8 | Kết loạt | Cẩu lên qua mái ngói | Anh Tư | Đánh trận xong, về kịp ăn Tết. Cai đội bảo: sắp Tết rồi, ra chợ mua lá dong… mua cả cái vung. | 22 |
+| 2 | Dồn 1: mưa tên | Tracking thấp chạy cùng hàng khiên | Dẫn chuyện | Quân Mông Cổ dàn kỵ binh trên bãi sông. Tên bắn ra như mưa, quân Trần giương khiên… tiến lên. | 20 |
+| 3 | Dồn 2: đợt xông đầu | Tracking ngang theo ngựa | Dẫn chuyện | Kỵ binh Mông Cổ phi dọc trận, vừa phi vừa bắn. Hàng khiên quân Trần… lùi một bước, rồi đứng lại. | 21 |
+| 4 | Dồn 3: giữa trận | Cầm tay, sát vai | Cai đội | Đứng sát vào tao! Giữ khiên, đừng lùi! Mày lùi một bước là cả hàng vỡ… đứng yên! | 18 |
+| 5 | Dồn 4: im lặng trước bão | Ba shot cắt cứng | Dẫn chuyện | Vua Trần ngự thuyền đốc chiến. Trống lâu thuyền dồn lên, bên kia kỵ binh dồn lại… cho đợt xông cuối cùng. | 22 |
+| 6 | **Cao trào** | Cẩu lên cao, quay chậm lúc va | Dẫn chuyện | Kỵ binh xông xuống, đập vào bức tường khiên. Tường khiên không vỡ… rồi cả hàng quân Trần đẩy lên. | 20 |
+| 7 | Rút + Quy Hóa | Flycam xa, hai shot | Dẫn chuyện | Quân Mông Cổ núng thế, bỏ Thăng Long rút về tây bắc. Đến Quy Hóa… lại bị dân binh chặn đường. | 21 |
+| 8 | Kết loạt | Trung cảnh rồi cẩu lên | Anh Tư | Bà cụ trả em cái nồi, chỉ mất cái vung. Cai đội bảo: ra chợ mua lá dong… mua cả cái vung. | 21 |
 
 Lời nói từ giây 0.8 đến 9.2 (dẫn chuyện) hoặc 0.4 đến 9.2 (nhân vật), tốc độ 2,0–2,6 chữ/giây.
 
@@ -72,7 +79,7 @@ Lời nói từ giây 0.8 đến 9.2 (dẫn chuyện) hoặc 0.4 đến 9.2 (nh�
 **Chữ hậu kỳ:**
 - Clip 1: "Đông Bộ Đầu · 24 tháng Chạp 1257", 0.6–3.6s.
 - Clip 3: "Quân Trần" 0.6–3.4s, đặt bên trái, màu phe ly; "Quân Mông Cổ" 0.6–3.4s, đặt bên phải, màu phe tống.
-- Clip 6: "Quy Hóa", 0.6–3.0s.
+- Clip 7: "Quy Hóa", 5.4–8.0s.
 
 **Ảnh cần có:**
 - `mc1258-c10-canh.png` (prompt bên dưới).
@@ -126,22 +133,24 @@ Audio: SPOKEN LANGUAGE: VIETNAMESE ONLY. From 0.8s to 9.2s only the NARRATOR (of
 Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, natural highlight roll-off, low red-gold sunlight cutting through dust and river mist, slow-motion dust and mud spray, slightly desaturated palette of indigo, mud brown and misty blue-green. Trần soldiers in short brown or indigo jackets, topknots or cloth headbands, rattan shields, spears, no metal helmets; Mongol riders in fur-trimmed deel robes, fur hats or leather helmets, worn leather lamellar vests, small shaggy horses, short composite bows. No glossy CGI, no game render, no heavy HDR, NO Chinese Song, Ming or Qing armour, NO Japanese samurai armour, NO European knights, no flags or banners, no blood, no wounds, no gore, no bodies, no one dying, no fire, no children, no text, no watermark.
 ```
 
-## Clip 3 · Đẩy: kỵ binh xông vào bức tường khiên
+## Clip 3 · Đẩy: đợt xông đầu, hàng khiên lùi một bước
 
-File Muse: `mc1258-c10-dong-bo-dau-3.mp4` · **Chữ hậu kỳ:** "Quân Trần" (trái, phe ly) và "Quân Mông Cổ" (phải, phe tống), 0.6–3.4s
+File Muse: `mc1258-c10-dong-bo-dau-3.mp4` · Đính kèm: `anh_tu_ref.png` · **Chữ hậu kỳ:** "Quân Trần" (trái, phe ly) và "Quân Mông Cổ" (phải, phe tống), 0.6–3.4s
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the river flat at Đông Bộ Đầu below Thăng Long, winter 1257–1258, red-gold sunrise, dust and mist glowing. One continuous shot turning into a high crane-up, no cut.
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the river flat at Đông Bộ Đầu below Thăng Long, winter 1257–1258, low red-gold sunrise, dust and mist. One continuous shot, no cut.
 
-RHYTHM: the biggest moment of the series: the charge meets the shield wall. If anyone bleeds, dies or lies on the ground, it is wrong.
+Anh Tư is the same man as image_1: lean Vietnamese man around 30, small topknot under a faded brown headband, dark-brown cotton tunic, barefoot, a round rattan shield on his left arm and a spear in his right hand.
+
+RHYTHM: the first test, not the climax yet: riders gallop along the line shooting; the line gives one step, then plants. If the riders crash into the shields in this clip, it is wrong.
 BATTLE RULE - VERY IMPORTANT: a big, fierce, cinematic clash, but bloodless: weapons hit shields, spear shafts and the ground, never bodies; nobody bleeds, falls dead or lies on the ground; horses rear and wheel away, men are shoved back and get up again.
-CRANE RULE - VERY IMPORTANT: start low behind a row of rattan shields (foreground anchor), then rise very high and wide over the whole battle; the clash itself is in slow motion.
+CAMERA RULE - VERY IMPORTANT: a fast sideways tracking shot at the riders' speed, parallel to the Trần shield line, both sides in frame: shields on the left, galloping riders on the right.
 
-0-3s, low behind the Trần shield wall, the shields filling the bottom of frame, spears bristling forward over them: across the flat, the Mongol horsemen charge straight toward the camera, a thundering wall of small shaggy horses and fur hats in the golden dust. Avoid: flags; faces in close-up.
-3-6s, slow motion as the camera begins to rise: the charge slams into the shield wall; horses rear up high over the shields, hooves kicking at rattan; spear shafts bend and snap; the wall bends back but holds; dust and mud explode upward in the sunlight. Avoid: weapons striking bodies; anyone falling under hooves; blood.
-6-10s, the camera rises very high and wide at normal speed: the whole battlefield along the river: long lines of Trần shields pushing forward, clusters of riders wheeling back and charging again, dust rolling in the red-gold light; far out on the river behind the Trần lines, a large two-storey royal war boat, and on its prow one tiny distant figure in dark robes standing still, seen from behind, watching. Avoid: the royal figure close or facing camera; flags; fire; bodies.
+0-4s: Mongol horsemen gallop at full speed along the front of the Trần shield line, a few spear lengths away, loosing short arrows sideways as they ride; arrows thud into the rattan shields. Avoid: arrows hitting bodies; contact between horses and shields.
+4-7s: under the pressure the whole Trần line steps back one pace together, shields locked; Anh Tư in the front row, teeth clenched. Avoid: anyone falling.
+7-10s: the line stops, plants spear butts in the mud and leans forward again; the riders wheel away into the dust to regroup. Avoid: any cut.
 
-Audio: SPOKEN LANGUAGE: VIETNAMESE ONLY. From 0.8s to 9.2s only the NARRATOR (off-screen voice-over) speaks, once, exactly: "Kỵ binh xông xuống, gặp ngay bức tường khiên. Vua Trần ngự thuyền đốc chiến, quân sĩ… không ai lùi." The same deep Northern baritone narrator, powerful. Under it: thundering hooves growing louder, then at the impact a huge deep crash of horses against shields, slowed and muffled, wood cracking, horses screaming, then the full roar of battle and the war theme at full force with massive drums and đàn bầu.
+Audio: SPOKEN LANGUAGE: VIETNAMESE ONLY. From 0.8s to 9.2s only the NARRATOR (off-screen voice-over) speaks, once, exactly: "Kỵ binh Mông Cổ phi dọc trận, vừa phi vừa bắn. Hàng khiên quân Trần… lùi một bước, rồi đứng lại." The same deep Northern baritone narrator, tense. Under it: galloping hooves passing like thunder, a hail of arrow thuds on rattan, one deep collective shout as the line plants, drums building.
 
 Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, natural highlight roll-off, low red-gold sunlight cutting through dust and river mist, slow-motion dust and mud spray, slightly desaturated palette of indigo, mud brown and misty blue-green. Trần soldiers in short brown or indigo jackets, topknots or cloth headbands, rattan shields, spears, no metal helmets; Mongol riders in fur-trimmed deel robes, fur hats or leather helmets, worn leather lamellar vests, small shaggy horses, short composite bows. No glossy CGI, no game render, no heavy HDR, NO Chinese Song, Ming or Qing armour, NO Japanese samurai armour, NO European knights, no flags or banners, no blood, no wounds, no gore, no bodies, no one dying, no fire, no children, no text, no watermark.
 ```
@@ -168,84 +177,84 @@ Audio: only the SQUAD LEADER speaks, in Vietnamese, from 0.4s to 9.2s, exactly: 
 Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, natural highlight roll-off, low red-gold sunlight cutting through dust and river mist, slow-motion dust and mud spray, slightly desaturated palette of indigo, mud brown and misty blue-green. Trần soldiers in short brown or indigo jackets, topknots or cloth headbands, rattan shields, spears, no metal helmets; Mongol riders in fur-trimmed deel robes, fur hats or leather helmets, worn leather lamellar vests, small shaggy horses, short composite bows. No glossy CGI, no game render, no heavy HDR, NO Chinese Song, Ming or Qing armour, NO Japanese samurai armour, NO European knights, no flags or banners, no blood, no wounds, no gore, no bodies, no one dying, no fire, no children, no text, no watermark.
 ```
 
-## Clip 5 · Quân Mông Cổ núng thế, rút về tây bắc
+## Clip 5 · Dồn lên: trống lâu thuyền, kỵ binh dồn lại cho đợt cuối
 
-File Muse: `mc1258-c10-dong-bo-dau-5.mp4` · Đính kèm: `linh_mong_co_sheet.png` `ngua_mong_co_sheet.png`
+File Muse: `mc1258-c10-dong-bo-dau-5.mp4` · Đính kèm: `anh_tu_ref.png`
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the fields north-west of Thăng Long, winter 1257–1258, the sun now higher, golden haze and settling dust. One continuous aerial shot, no cut.
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the river and the river flat at Đông Bộ Đầu below Thăng Long, winter 1257–1258, the sun climbing, gold light through dust. Three shots with hard cuts at 3.5s and 7.0s.
 
-The young Mongol soldier is the same young man as image_1: around 20, wind-burned cheeks, narrow tired eyes, round fur hat with ear flaps, worn leather lamellar vest. The horse is the same horse as image_2: thin dun-brown Mongolian steppe horse, dark dorsal stripe, shaggy mane, worn bridle with a small bronze bell, no saddle, riderless.
+Anh Tư is the same man as image_1: lean Vietnamese man around 30, small topknot under a faded brown headband, dark-brown cotton tunic, barefoot, a round rattan shield on his left arm and a spear in his right hand.
 
-RHYTHM: the tide turns: a great army leaves, tired, without looking back, except one boy. If anyone is chased down, hit or falls, it is wrong.
-CAMERA RULE - VERY IMPORTANT: a high, smooth aerial drift following the retreat; people small; the only close detail is at the very end.
+RHYTHM: the calm before the biggest blow: both sides gather everything for one last clash. If the clash happens in this clip, it is wrong.
+REAL PERSON RULE - VERY IMPORTANT: the king is only a tiny distant figure seen from behind on the prow of the royal boat; he never faces the camera and never speaks.
 
-0-4s, high aerial over the city's north-west gate: a long river of Mongol riders streams out of the gate and across the harvested fields toward the misty hills, dust trailing in the golden light; behind them, the Trần shield lines stop at the edge of the fields and do not follow. Avoid: pursuit; fighting; flags.
-4-7s, the camera drops lower over the tail of the column: the young soldier, riding last, turns in the saddle and looks back once at the city, then rides on. Avoid: anger; weapons raised.
-7-10s, the camera stops above the empty gate road: the thin horse with the small bell stands alone in the gateway, left behind, watching the dust of the column disappear. Avoid: anyone near the horse; any cut.
+Shot 1, 0-3.5s, wide from the river: a large two-storey royal war boat, men with bare backs beating huge war drums on its deck; on the prow one tiny distant figure in dark robes stands still, seen from behind, facing the battlefield. Avoid: his face; flags.
+Shot 2, 3.5-7s, telephoto across the flat: on the far side the Mongol riders mass into one dense block, horses stamping and snorting, riders lowering spears, dust rising, all facing the camera. Avoid: contact; flags.
+Shot 3, 7-10s, low behind the Trần front row: the shields close up tight edge to edge; Anh Tư plants his shield, sets his spear over it, takes one long breath; the drums stop. Avoid: any movement forward yet.
 
-Audio: SPOKEN LANGUAGE: VIETNAMESE ONLY. From 0.8s to 9.2s only the NARRATOR (off-screen voice-over) speaks, exactly: "Quân Mông Cổ núng thế. Họ bỏ Thăng Long, lên ngựa, rút ngược về phía tây bắc… không quay lại." The same deep Northern baritone narrator, calmer now. Under it: thousands of hooves fading into the distance, wind, the drums stopping one by one, then a single small bell ringing clearly in the silence.
+Audio: SPOKEN LANGUAGE: VIETNAMESE ONLY. From 0.8s to 9.2s only the NARRATOR (off-screen voice-over) speaks, once, exactly: "Vua Trần ngự thuyền đốc chiến. Trống lâu thuyền dồn lên, bên kia kỵ binh dồn lại… cho đợt xông cuối cùng." The same deep Northern baritone narrator, low and urgent. Under it: war drums growing faster and faster, horses snorting, then at the last shot the drums stop dead into silence and wind.
 
 Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, natural highlight roll-off, low red-gold sunlight cutting through dust and river mist, slow-motion dust and mud spray, slightly desaturated palette of indigo, mud brown and misty blue-green. Trần soldiers in short brown or indigo jackets, topknots or cloth headbands, rattan shields, spears, no metal helmets; Mongol riders in fur-trimmed deel robes, fur hats or leather helmets, worn leather lamellar vests, small shaggy horses, short composite bows. No glossy CGI, no game render, no heavy HDR, NO Chinese Song, Ming or Qing armour, NO Japanese samurai armour, NO European knights, no flags or banners, no blood, no wounds, no gore, no bodies, no one dying, no fire, no children, no text, no watermark.
 ```
 
-## Clip 6 · Quy Hóa: dân binh chặn đường rút
+## Clip 6 · CAO TRÀO: kỵ binh đập vào bức tường khiên, quân Trần đẩy lên
 
-File Muse: `mc1258-c10-dong-bo-dau-6.mp4` · **Chữ hậu kỳ:** "Quy Hóa" 0.6–3.0s
-
-```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the mountain forests of Quy Hóa in the north-west of Đại Việt, winter 1257–1258, cold morning mist in the valleys. One continuous aerial shot, no cut.
-
-RHYTHM: the mountains themselves close the road. If anyone is hit, falls, bleeds or dies on screen, it is wrong.
-CAMERA RULE - VERY IMPORTANT: a high, distant aerial view the whole time; people are tiny; no close-ups.
-
-0-4s, high aerial over steep forested ridges: far below, a thin column of tiny riders winds slowly along a narrow valley road beside a river. Avoid: close-ups; flags.
-4-7s, the camera drifts toward the ridge line: along the crest, dozens of tiny silhouettes of hill people with crossbows and bamboo spears rise between the trees; a volley of crossbow bolts flies down into the trees and the road ahead of the column. Avoid: bolts hitting anyone; faces.
-7-10s, far ahead of the column, rocks and logs tumble down the slope and crash onto the empty road in a cloud of dust, blocking the way; the tiny column halts, scatters and turns aside into the forest in disorder. Avoid: rocks hitting anyone; anyone falling; any cut.
-
-Audio: SPOKEN LANGUAGE: VIETNAMESE ONLY. From 0.8s to 9.2s only the NARRATOR (off-screen voice-over) speaks, exactly: "Đến trại Quy Hóa, dân binh vùng núi do Hà Bổng chiêu tập chặn đường rút. Giặc về… không còn hàng ngũ." The same deep Northern baritone narrator. Under it: wind over the mountains, a buffalo-horn signal echoing, the snap of crossbows, a rumble of falling rocks far away, low drums.
-
-Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, perfectly smooth high aerial drift, natural highlight roll-off, cold morning mist, slightly desaturated palette of deep green, grey and misty blue. No glossy CGI, no game render, no heavy HDR, NO Chinese or Japanese costumes, no flags or banners, no blood, no bodies, no text, no watermark.
-```
-
-## Clip 7 · Bà cụ trả nồi: chỉ mất cái vung
-
-File Muse: `mc1258-c10-dong-bo-dau-7.mp4` · Đính kèm: `anh_tu_ref.png`
+File Muse: `mc1258-c10-dong-bo-dau-6.mp4`
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, a back lane of Thăng Long a few days before Tết, winter 1257–1258, soft warm morning light, people returning home with baskets. One continuous shot, no cut.
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the river flat at Đông Bộ Đầu below Thăng Long, winter 1257–1258, gold sunlight, dust and mist glowing. One continuous shot turning into a high crane-up, no cut.
 
-Anh Tư is the same man as image_1: lean Vietnamese man around 30, small topknot under a faded brown headband, thin mustache, blackened teeth, thin scar near his eyebrow, dark-brown cotton tunic, barefoot. The old woman: tiny Vietnamese woman around 70, slightly bent, black peaked headscarf, brown blouse, black trousers, barefoot, blackened teeth, chewing betel; she never speaks.
+RHYTHM: the biggest moment of the whole series: the final charge meets the shield wall, the wall holds, then surges forward. If anyone bleeds, dies or lies on the ground, it is wrong.
+BATTLE RULE - VERY IMPORTANT: a big, fierce, cinematic clash, but bloodless: weapons hit shields, spear shafts and the ground, never bodies; nobody bleeds, falls dead or lies on the ground; horses rear and wheel away, men are shoved back and get up again.
+CRANE RULE - VERY IMPORTANT: start low behind a row of rattan shields (foreground anchor); the impact is in slow motion from 4s to 7s; then rise very high and wide over the whole battle at normal speed.
 
-RHYTHM: the smallest happy ending of the war. If anyone grins widely or speaks besides Anh Tư, it is wrong.
-POT RULE - VERY IMPORTANT: the pot is a small dented bronze cooking pot with river mud on it and NO lid.
-CAMERA RULE - VERY IMPORTANT: Steadicam at a constant distance in front of Anh Tư, eye level, no zoom.
+0-4s, low behind the Trần shield wall, the shields filling the bottom of frame, spears bristling forward over them: the dense block of Mongol horsemen charges straight toward the camera across the flat, a thundering wall of small shaggy horses and fur hats in the golden dust, growing bigger and bigger. Avoid: flags; faces in close-up.
+4-7s, slow motion as the camera begins to rise: the charge slams into the shield wall; horses rear up high over the shields, hooves kicking at rattan; spear shafts bend and snap; the wall bends back but holds; dust and mud explode upward in the sunlight. Avoid: weapons striking bodies; anyone falling under hooves; blood.
+7-10s, normal speed, the camera rises very high and wide: the whole Trần line surges forward together with a roar, pushing the tangled riders back; all along the river the horsemen wheel round and break away; dust rolling in the golden light. Avoid: anyone falling; flags; fire; bodies.
 
-0-3s, medium shot: Anh Tư walks down the lane talking to the camera; behind him the old woman hurries up, taps his arm, and holds out the small dented bronze pot with both hands. Avoid: her speaking.
-3-7s, he takes the pot, turns it over, looks inside, looks around it for the lid, then looks at her; she shrugs and spreads her empty hands. Avoid: exaggerated comedy.
-7-10s, he hugs the lidless pot to his chest with a quiet, dry, satisfied face; she pats his arm and trots off; the lane fills with people carrying baskets home. Avoid: grinning; any cut.
+Audio: SPOKEN LANGUAGE: VIETNAMESE ONLY. From 0.8s to 9.2s only the NARRATOR (off-screen voice-over) speaks, once, exactly: "Kỵ binh xông xuống, đập vào bức tường khiên. Tường khiên không vỡ… rồi cả hàng quân Trần đẩy lên." The same deep Northern baritone narrator, at full power. Under it: thundering hooves growing louder, then at the impact a huge deep crash of horses against shields, slowed and muffled, wood cracking, horses screaming; then the full roar of the Trần line surging and the war theme at its peak with massive drums and đàn bầu.
 
-Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Bà cụ về thật. Bà nhặt được nồi của em ở bãi sông. Nồi còn nguyên… chỉ mất cái vung." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, relaxed, gentle dry humor, never shouting. Everyone else keeps their mouth closed. Under it: footsteps, a rooster, people chatting far off, the dull clank of the bronze pot, a light playful bamboo-flute tune.
-
-Style: shot on Arri Alexa 35 with a 35mm lens, fine 35mm film grain, slight natural Steadicam float, real skin texture, natural fabric wrinkles, warm morning light, slightly desaturated palette of indigo, mud brown and misty blue-green. Đại Việt townspeople: buns and cloth turbans, black peaked headscarves, brown and indigo cotton, bare feet, conical hats. Natural small reactions, no grinning, no winking. NO Chinese Song, Ming or Qing costumes, NO Japanese or Korean clothes, no flags, no blood, no children, no text, no watermark.
+Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, natural highlight roll-off, low red-gold sunlight cutting through dust and river mist, slow-motion dust and mud spray, slightly desaturated palette of indigo, mud brown and misty blue-green. Trần soldiers in short brown or indigo jackets, topknots or cloth headbands, rattan shields, spears, no metal helmets; Mongol riders in fur-trimmed deel robes, fur hats or leather helmets, worn leather lamellar vests, small shaggy horses, short composite bows. No glossy CGI, no game render, no heavy HDR, NO Chinese Song, Ming or Qing armour, NO Japanese samurai armour, NO European knights, no flags or banners, no blood, no wounds, no gore, no bodies, no one dying, no fire, no children, no text, no watermark.
 ```
 
-## Clip 8 · Kết loạt: kinh thành sống lại, Anh Tư ôm nồi
+## Clip 7 · Rút: quân Mông Cổ bỏ Thăng Long, Quy Hóa chặn đường
+
+File Muse: `mc1258-c10-dong-bo-dau-7.mp4` · Đính kèm: `linh_mong_co_sheet.png` `ngua_mong_co_sheet.png` · **Chữ hậu kỳ:** "Quy Hóa" 5.4–8.0s
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the north-west gate of Thăng Long and then the mountain forests of Quy Hóa, winter 1257–1258. Two aerial shots with ONE hard cut at 5.0s.
+
+The young Mongol soldier is the same young man as image_1: around 20, wind-burned cheeks, narrow tired eyes, round fur hat with ear flaps, worn leather lamellar vest. The horse is the same horse as image_2: thin dun-brown Mongolian steppe horse, dark dorsal stripe, shaggy mane, worn bridle with a small bronze bell, no saddle, riderless.
+
+RHYTHM: after the peak, the tide runs out. If anyone is chased down, hit or falls, it is wrong.
+CAMERA RULE - VERY IMPORTANT: high, smooth aerial views; people small; no close-ups except the brief look back.
+
+Shot 1, 0-5s, golden haze over the city's north-west gate: a long river of Mongol riders streams out of the gate toward the misty hills; the young soldier, riding last, turns in the saddle and looks back once; in the empty gateway the thin horse with the small bell stands alone, left behind. Avoid: pursuit; fighting; flags.
+Shot 2, 5-10s, hard cut, cold mist over steep forested mountains: far below, a thin column of tiny riders on a narrow valley road; on the ridge, tiny silhouettes of hill people with crossbows rise between the trees; rocks and logs tumble onto the empty road ahead of the column in a cloud of dust; the column halts and scatters into the forest. Avoid: rocks or bolts hitting anyone; faces; any further cut.
+
+Audio: SPOKEN LANGUAGE: VIETNAMESE ONLY. From 0.8s to 9.2s only the NARRATOR (off-screen voice-over) speaks, exactly: "Quân Mông Cổ núng thế, bỏ Thăng Long rút về tây bắc. Đến Quy Hóa… lại bị dân binh chặn đường." The same deep Northern baritone narrator, calmer now. Under it: hooves fading, a single small bell ringing in the silence; at the cut, mountain wind, a buffalo-horn signal echoing, a rumble of falling rocks far away.
+
+Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, natural highlight roll-off, low red-gold sunlight cutting through dust and river mist, slow-motion dust and mud spray, slightly desaturated palette of indigo, mud brown and misty blue-green. Trần soldiers in short brown or indigo jackets, topknots or cloth headbands, rattan shields, spears, no metal helmets; Mongol riders in fur-trimmed deel robes, fur hats or leather helmets, worn leather lamellar vests, small shaggy horses, short composite bows. No glossy CGI, no game render, no heavy HDR, NO Chinese Song, Ming or Qing armour, NO Japanese samurai armour, NO European knights, no flags or banners, no blood, no wounds, no gore, no bodies, no one dying, no fire, no children, no text, no watermark.
+```
+
+## Clip 8 · Kết loạt: bà cụ trả nồi, cẩu lên kinh thành ngày Tết
 
 File Muse: `mc1258-c10-dong-bo-dau-8.mp4` · Đính kèm: `anh_tu_ref.png`
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Thăng Long a few days before Tết, winter 1257–1258, warm golden morning with thin mist. One continuous crane-up, no cut.
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Thăng Long a few days before Tết, winter 1257–1258, warm golden morning with thin mist. One shot turning into a crane-up, no cut.
 
-Anh Tư is the same man as image_1: lean Vietnamese man around 30, small topknot under a faded brown headband, dark-brown cotton tunic, barefoot, hugging a small dented bronze pot with no lid.
+Anh Tư is the same man as image_1: lean Vietnamese man around 30, small topknot under a faded brown headband, thin mustache, blackened teeth, dark-brown cotton tunic, barefoot. The old woman: tiny Vietnamese woman around 70, slightly bent, black peaked headscarf, brown blouse, black trousers, barefoot, chewing betel; she never speaks.
+POT RULE - VERY IMPORTANT: the pot is a small dented bronze cooking pot with river mud on it and NO lid.
 
 RHYTHM: the war is over, the city is alive again, kitchen smoke rising from every roof, Tết is coming. If there is any fighting, fire or flag, it is wrong.
 ENDING RULE - VERY IMPORTANT: the clip ends very high above the whole living city in golden mist, dozens of columns of kitchen smoke, Anh Tư a tiny figure in the market street hugging his pot.
 
-0-3s, starting low behind the edge of a curved tiled roof (foreground anchor, a few moss-covered tiles): below in the market street, Anh Tư stands hugging his lidless pot, his back to the camera, looking at stalls piled with bundles of green dong leaves, sticky rice and peach-blossom branches. Avoid: his face toward the camera.
-3-10s, the camera rises up and back over the roof, higher and higher: the busy Tết market, people carrying dong leaves and pink peach branches, then the whole of Thăng Long: dozens of columns of kitchen smoke, the tall brick tower, the Red River with boats; Anh Tư becomes a tiny dot in the market crowd. Avoid: flags; any modern thing; any cut.
+0-4s, medium shot in the Tết market street: the old woman hurries up to Anh Tư and holds out the small dented lidless bronze pot with both hands; he takes it, looks inside, looks around for the lid; she shrugs; he hugs the pot to his chest with a dry, satisfied face. Avoid: her speaking; grinning.
+4-10s, the camera rises up and back over a curved tiled roof (foreground anchor, a few moss-covered tiles), higher and higher: the busy Tết market, people carrying dong leaves and pink peach branches, then the whole of Thăng Long: dozens of columns of kitchen smoke, the tall brick tower, the Red River with boats; Anh Tư becomes a tiny dot in the market crowd. Avoid: flags; any modern thing; any cut.
 
-Audio: only Anh Tư speaks, as a VOICE-OVER, in Vietnamese, from 0.4s to 9.2s, exactly: "Đánh trận xong, về kịp ăn Tết. Cai đội bảo: sắp Tết rồi, ra chợ mua lá dong… mua cả cái vung." The same warm, slightly husky Northern voice, happy and dry. Under it: the Tết market sounds, a temple bell, then the full theme of the series swelling into its grandest wide orchestral peak with đàn bầu and drums, and holding one long warm note to the end.
+Audio: only Anh Tư speaks, as a VOICE-OVER, in Vietnamese, from 0.4s to 9.2s, exactly: "Bà cụ trả em cái nồi, chỉ mất cái vung. Cai đội bảo: ra chợ mua lá dong… mua cả cái vung." The same warm, slightly husky Northern voice, happy and dry. Under it: the Tết market sounds, a temple bell, then the full theme of the series swelling into its grandest wide orchestral peak with đàn bầu and drums, and holding one long warm note to the end.
 
 Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, perfectly smooth crane-up, natural highlight roll-off, warm golden morning with thin mist, slightly desaturated palette of terracotta, indigo and misty blue-green with fresh green dong leaves and pink peach blossom. Đại Việt townspeople: buns and cloth turbans, black peaked headscarves, brown and indigo cotton, bare feet, conical hats. Đại Việt Lý–Trần architecture: red-brown curved tile roofs with upturned eave tips. No glossy CGI, no heavy HDR, NO Chinese Song, Ming or Qing costumes or architecture, NO Forbidden-City roofs, no flags or banners, no blood, no children, no text, no watermark.
 ```
@@ -293,4 +302,4 @@ Khi đăng: bật nhãn "Nội dung do AI tạo".
 
 **YouTube Shorts:** tiêu đề `Đông Bộ Đầu | Mông Cổ 1258 tập cuối #Shorts`; dùng mô tả TikTok, bỏ `#fyp #xuhuong`; bật "Thông tin về AI".
 
-**Facebook:** đăng bản 40 giây (clip 1, 3, 7, 8); dùng mô tả TikTok, đổi hashtag thành `#MongCo1258 #KhangChienChongMongCo #LichSuVietNam`; bật nhãn nội dung AI.
+**Facebook:** đăng bản 40 giây (clip 1, 4, 6, 8); dùng mô tả TikTok, đổi hashtag thành `#MongCo1258 #KhangChienChongMongCo #LichSuVietNam`; bật nhãn nội dung AI.
