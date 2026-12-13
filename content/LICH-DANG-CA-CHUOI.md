@@ -79,7 +79,7 @@ Anh duyệt ý nào thì em dựng và điền vào bảng này.
 
 ## 5. Mông Cổ 1258 (22/1 → 31/1/2027)
 
-> ⚠️ Tập cuối "Đông Bộ Đầu" nên rơi đúng 24 tháng Chạp âm lịch (khoảng 30 hoặc 31/1/2027). Anh tra lịch giúp; nếu là 30/1 thì bảng 4 và 5 lùi sớm 1 ngày.
+> ✅ Đã tính lịch âm: Tết Đinh Mùi là 6/2/2027, nên 24 tháng Chạp là **Chủ Nhật 31/1/2027**, khớp lịch, không cần lùi.
 
 | Ngày | 12h trưa · tập nhỏ | 19h tối · tập chính | |
 |---|---|---|---|
@@ -88,11 +88,11 @@ Anh duyệt ý nào thì em dựng và điền vào bảng này.
 | Chủ Nhật 24/1 | Nhỏ 3 · Xa nhà ba tuần | Chính 3 · Từ thượng nguồn sông Thao | ✅ |
 | Thứ Hai 25/1 | Nhỏ 4 · Voi chiến nhà Trần | Chính 4 · Bình Lệ Nguyên | ✅ |
 | Thứ Ba 26/1 | Nhỏ 5 · Lui về Phù Lỗ | Chính 5 · Lê Phụ Trần cứu vua | ✅ |
-| Thứ Tư 27/1 | Nhỏ 6 · Dân rời kinh thành | Chính 6 · Thăng Long bỏ trống | ⏳ |
-| Thứ Năm 28/1 | Nhỏ 7 · Ăn gì trên thuyền chạy giặc | Chính 7 · Hai câu trả lời | ⏳ |
-| Thứ Sáu 29/1 | Nhỏ 8 · Ngựa gầy | Chính 8 · Chín ngày trong thành trống | ⏳ |
-| Thứ Bảy 30/1 | Nhỏ 9 · Người đưa tin | Chính 9 · Đêm trước Đông Bộ Đầu | ⏳ |
-| Chủ Nhật 31/1 | Nhỏ 10 · "Giặc Phật" | Chính 10 · Đông Bộ Đầu (tập cuối) | ⏳ |
+| Thứ Tư 27/1 | Nhỏ 6 · Dân rời kinh thành | Chính 6 · Thăng Long bỏ trống |✅ |
+| Thứ Năm 28/1 | Nhỏ 7 · Ăn gì trên thuyền chạy giặc | Chính 7 · Hai câu trả lời |✅ |
+| Thứ Sáu 29/1 | Nhỏ 8 · Ngựa gầy | Chính 8 · Chín ngày trong thành trống |✅ |
+| Thứ Bảy 30/1 | Nhỏ 9 · Người đưa tin | Chính 9 · Đêm trước Đông Bộ Đầu |✅ |
+| Chủ Nhật 31/1 | Nhỏ 10 · "Giặc Phật" | Chính 10 · Đông Bộ Đầu (tập cuối) |✅ |
 
 **Tiến độ Mông Cổ:** xong 3 video giới thiệu và tập 1–5. Còn tập 6–10 (10 file), em làm từng ngày khi anh nhắn "tập 6", "tập 7"…
 
