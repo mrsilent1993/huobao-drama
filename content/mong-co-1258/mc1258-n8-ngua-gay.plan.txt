@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-n8-ngua-gay.plan.txt mc1258-n8-ngua-gay.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Ngựa giặc gầy / em cũng gầy
+end: Tối nay 19h / Chín ngày / thành trống →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: cat
+
+clip: mc1258-n8-ngua-gay-1.mp4 | Ngoài thành Thăng Long · tháng Chạp 1257
+clip: mc1258-n8-ngua-gay-2.mp4 | 
+clip: mc1258-n8-ngua-gay-3.mp4 | 
+clip: mc1258-n8-ngua-gay-4.mp4 | 
+
+sub: 1 | 0.4-9.2 | Cai đội sai em / ra đồng ngoài thành / cắt cỏ. / Bên kia lạch, / có con ngựa giặc… / cũng đang tìm cỏ.
+sub: 2 | 0.4-9.2 | Ruộng trơ gốc rạ, / cỏ cũng chẳng còn. / Nó nhìn bó cỏ của em… / như em nhìn nồi cơm / nhà hàng xóm.
+sub: 3 | 0.4-9.2 | Trên cương nó có / cái chuông nhỏ. / Ngựa giặc mà có / người buộc chuông… / chắc chủ nó / thương nó lắm.
+sub: 4 | 0.4-9.2 | Bên kia ngựa gầy, / bên này em gầy. / Em ném sang nắm cỏ… / cai đội biết / thì em gầy thêm.

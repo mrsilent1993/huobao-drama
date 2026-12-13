@@ -40,8 +40,8 @@
 | | 19h | Chính 6 · Thăng Long bỏ trống | Cả kinh thành / biến mất / trong một sáng | `mc1258-c6-thang-long-bo-trong.md` | ✅ |
 | **Thứ Năm 28/1** | 12h | Nhỏ 7 · Ăn gì trên thuyền chạy giặc | Chạy giặc / mà em / béo lên | `mc1258-n7-an-gi-tren-thuyen.md` | ✅ |
 | | 19h | Chính 7 · Hai câu trả lời | Một người bảo / sang Tống / một người bảo / đừng lo | `mc1258-c7-hai-cau-tra-loi.md` | ✅ |
-| **Thứ Sáu 29/1** | 12h | Nhỏ 8 · Ngựa gầy | (dự kiến) Bên kia ngựa gầy… / bên này em cũng gầy | | ⏳ |
-| | 19h | Chính 8 · Chín ngày trong thành trống | (sẽ viết hook mới, khác video giới thiệu 2) | | ⏳ |
+| **Thứ Sáu 29/1** | 12h | Nhỏ 8 · Ngựa gầy | Ngựa giặc gầy / em cũng gầy | `mc1258-n8-ngua-gay.md` | ✅ |
+| | 19h | Chính 8 · Chín ngày trong thành trống | Chiếm cả / kinh thành / mà đói | `mc1258-c8-chin-ngay-thanh-trong.md` | ✅ |
 | **Thứ Bảy 30/1** | 12h | Nhỏ 9 · Người đưa tin | (dự kiến) Một chiếc thuyền nhỏ / chèo trong đêm | | ⏳ |
 | | 19h | Chính 9 · Đêm trước Đông Bộ Đầu | (sẽ viết hook mới, khác video giới thiệu 3) | | ⏳ |
 | **Chủ Nhật 31/1** | 12h | Nhỏ 10 · "Giặc Phật" | (dự kiến) Giặc hiền… / mà em vẫn chạy nhanh | | ⏳ |

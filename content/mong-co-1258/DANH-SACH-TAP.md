@@ -27,7 +27,7 @@
 | Thứ Ba 26/1 | Nhỏ 5 · Lui về Phù Lỗ ✅ | Chính 5 · Lê Phụ Trần cứu vua ✅ |
 | Thứ Tư 27/1 | Nhỏ 6 · Dân rời kinh thành ✅ | Chính 6 · Thăng Long bỏ trống ✅ |
 | Thứ Năm 28/1 | Nhỏ 7 · Ăn gì trên thuyền chạy giặc ✅ | Chính 7 · Hai câu trả lời ✅ |
-| Thứ Sáu 29/1 | Nhỏ 8 · Ngựa gầy ⏳ | Chính 8 · Chín ngày trong thành trống ⏳ |
+| Thứ Sáu 29/1 | Nhỏ 8 · Ngựa gầy ✅ | Chính 8 · Chín ngày trong thành trống ✅ |
 | Thứ Bảy 30/1 | Nhỏ 9 · Người đưa tin ⏳ | Chính 9 · Đêm trước Đông Bộ Đầu ⏳ |
 | Chủ Nhật 31/1 | Nhỏ 10 · "Giặc Phật" ⏳ | Chính 10 · Đông Bộ Đầu (tập cuối) ⏳ |
 
@@ -52,7 +52,7 @@
 | N5 | 26/1 | Lui về Phù Lỗ | Cả đạo quân lui có trật tự qua cầu trong mưa… trừ Anh Tư quay lại lấy nồi | `mc1258-n5-lui-ve-phu-lo.md` |
 | N6 | 27/1 | Dân rời kinh thành | Anh Tư khuân đồ giúp một bà cụ, "bà mang nồi, em mang… cả cái chạn" | ✅ |
 | N7 | 28/1 | Ăn gì trên thuyền chạy giặc | Cơm nắm, cá khô, "chạy giặc mà em béo lên" | ✅ |
-| N8 | 29/1 | Ngựa gầy | Quân Mông Cổ trong thành trống thiếu cỏ, thiếu lương (dựng thông cảm); "bên kia ngựa gầy, bên này em cũng gầy" | ⏳ |
+| N8 | 29/1 | Ngựa gầy | Quân Mông Cổ trong thành trống thiếu cỏ, thiếu lương (dựng thông cảm); "bên kia ngựa gầy, bên này em cũng gầy" | ✅ |
 | N9 | 30/1 | Người đưa tin | Một người dân chèo thuyền đêm báo tin giặc đã mỏi (hư cấu, dựng trang trọng) | ⏳ |
 | N10 | 31/1 | "Giặc Phật" | Dân gọi quân Mông Cổ rút về là "giặc Phật" vì không cướp phá; "giặc hiền mà em vẫn chạy nhanh" | ⏳ |
 
@@ -67,7 +67,7 @@
 | C5 | 26/1 | Lê Phụ Trần cứu vua | Lê Phụ Trần một mình một ngựa ra vào trận giặc, khuyên vua lui, lấy ván thuyền che tên cho vua | `mc1258-c5-le-phu-tran-cuu-vua.md` |
 | C6 | 27/1 | Thăng Long bỏ trống | Triều đình và dân rời kinh, giặc vào kinh thành không gặp một ai | ✅ |
 | C7 | 28/1 | Hai câu trả lời | Trần Nhật Hiệu viết hai chữ "nhập Tống"; Trần Thủ Độ: "đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo" | ✅ |
-| C8 | 29/1 | Chín ngày trong thành trống | Quân Mông Cổ ở Thăng Long khoảng chín ngày, đói và mỏi | ⏳ |
+| C8 | 29/1 | Chín ngày trong thành trống | Quân Mông Cổ ở Thăng Long khoảng chín ngày, đói và mỏi | ✅ |
 | C9 | 30/1 | Đêm trước Đông Bộ Đầu | Thuyền quân Trần lặng lẽ ngược sông về kinh, vua và Thái tử cùng đi | ⏳ |
 | C10 | 31/1 | Đông Bộ Đầu (tập cuối) | Rạng sáng 24 tháng Chạp, quân Trần đánh vào Đông Bộ Đầu, quân Mông Cổ rút; dân binh chặn ở Quy Hóa | ⏳ |
 

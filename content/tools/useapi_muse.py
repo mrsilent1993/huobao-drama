@@ -44,7 +44,8 @@ BASE = "https://api.useapi.net/v1/muse"
 FF = os.environ.get("FFMPEG_BIN", "ffmpeg")
 CONTENT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEN_ANH = {"anh_tu_ref": "Anh Tư", "linh_tong_ref": "the Song crossbowman",
-           "cai_doi_sheet": "the squad leader", "anh_tu_sheet": "Anh Tư"}
+           "cai_doi_sheet": "the squad leader", "anh_tu_sheet": "Anh Tư",
+           "linh_mong_co_sheet": "the young Mongol soldier", "ngua_mong_co_sheet": "the thin Mongol horse"}
 
 
 class LoiDung(Exception):
@@ -102,6 +103,8 @@ def dung_prompt(c):
         if "-canh" in goc or goc.endswith(("-dong", "-trong")):
             # ảnh bối cảnh (vd khung "trống" của cú cắt khớp hình): không coi là ảnh người
             dong.append(f"image_{i} is a reference image of the setting ({ten}): match its camera position, framing and look exactly where the prompt names image_{i}.")
+        elif goc.startswith("ngua"):
+            dong.append(f"image_{i} is the reference photo of {ten}: keep that horse's coat, build and bridle identical.")
         else:
             dong.append(f"image_{i} is the reference photo of {ten}: keep that person's face, build and costume identical.")
         i += 1

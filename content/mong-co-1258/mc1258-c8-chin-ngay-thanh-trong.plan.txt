@@ -1,0 +1,25 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-c8-chin-ngay-thanh-trong.plan.txt mc1258-c8-chin-ngay-thanh-trong.mp4  (bản đủ: YouTube, TikTok)
+hook: Chiếm cả / kinh thành / mà đói
+end: Tập 9: / Đêm trước / Đông Bộ Đầu →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: cat
+
+clip: mc1258-c8-chin-ngay-thanh-trong-1.mp4 | Thăng Long · tháng Chạp 1257
+clip: mc1258-c8-chin-ngay-thanh-trong-2.mp4 | 
+clip: mc1258-c8-chin-ngay-thanh-trong-3.mp4 | 
+clip: mc1258-c8-chin-ngay-thanh-trong-4.mp4 | 
+clip: mc1258-c8-chin-ngay-thanh-trong-5.mp4 |  | chuyen=fadeblack:0.4
+clip: mc1258-c8-chin-ngay-thanh-trong-6.mp4 | 
+
+sub: 1 | 0.8-9.2 | Quân Mông Cổ / vào Thăng Long. / Không ai chống cự, / không ai đón. / Chỉ có tiếng gió… / và tiếng chuông ngựa.
+sub: 2 | 0.8-9.2 | Họ mở từng chum, / chum trống. / Lật từng nồi, nồi trống. / Cả kinh thành / không để lại… / một hạt gạo.
+sub: 3 | 0.8-9.2 | Ngày đầu, / khói bếp bốc khắp phố. / Ngày thứ năm, / thưa dần. / Đến ngày thứ chín… / chỉ còn vài sợi.
+sub: 4 | 0.8-9.2 | Trong ngục, / họ tìm thấy sứ giả / của mình / vẫn còn bị trói. / Người lính trẻ cởi dây… / rồi lặng đi.
+sub: 5 | 0.4-9.2 | Em đói thật. / Nhưng nhìn khói bên kia / thưa dần… / hóa ra trong thành, / người ta còn đói hơn em.
+sub: 6 | 0.4-9.2 | Giặc chiếm được / cả kinh thành, / mà không ăn được gì. / Còn thuyền mình… / đang lặng lẽ ngược sông.
+
+chu: 2 | 1.0-3.6 | Quân Mông Cổ | tong
+chu: 3 | 0.2-3.0 | Ngày 1 | tong
+chu: 3 | 3.5-6.3 | Ngày 5 | tong
+chu: 3 | 6.8-9.6 | Ngày 9 | tong
