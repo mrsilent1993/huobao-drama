@@ -1,0 +1,14 @@
+# Dựng: python3 ../tools/tiktok.py --chi tiktok nn1077-teaser-15s-mot-vong-thang-long.plan.txt nn1077-teaser-15s.mp4  (ra nn1077-teaser-15s-tiktok.mp4, dùng chung TikTok, YouTube, Facebook)
+hook: Kinh thành 1076 / trước trận / Như Nguyệt
+end: Một vòng / Thăng Long · 19h
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: cat
+
+clip: nn1077-teaser15-1.mp4 | Thăng Long · cuối năm 1076 | tiktok=0-5
+clip: nn1077-teaser15-2.mp4 |  | tiktok=0-5
+clip: nn1077-teaser15-3.mp4 | Sông Như Nguyệt | tiktok=0-5
+
+sub: 1 | 0.4-4.4 | Giặc sắp đến… / mà Thăng Long / vẫn họp chợ.
+sub: 2 | 0.4-4.4 | Tháp vẫn rung chuông, / học trò vẫn đọc sách.
+sub: 3 | 0.4-4.4 | Vì ngoài sông Như Nguyệt… / có người đứng giữ.

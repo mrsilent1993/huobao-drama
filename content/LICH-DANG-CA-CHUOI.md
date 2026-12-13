@@ -57,7 +57,7 @@ Các ngày còn lại chưa có lịch.
 
 17 ngày này chưa có video nào được duyệt. Các ý em đã đề xuất, **chưa duyệt**:
 
-- 29/12 · Ngoại truyện lớn Như Nguyệt · Một vòng Thăng Long năm 1076 (bay xuyên kinh thành ra sông Như Nguyệt, 6 clip, đã viết: `nhu-nguyet-1077/nn1077-ngoai-truyen-mot-vong-thang-long.md`)
+- 29/12 · Ngoại truyện lớn Như Nguyệt · Một vòng Thăng Long năm 1076 (bay xuyên kinh thành ra sông Như Nguyệt, 6 clip, đã viết: `nhu-nguyet-1077/nn1077-ngoai-truyen-mot-vong-thang-long.md`); 12h cùng ngày đăng teaser 15 giây (`nhu-nguyet-1077/nn1077-teaser-15s-mot-vong-thang-long.md`)
 - 30/12 · Trại Tống (time-lapse 30 giây)
 - 31/12 · Năm 2026 của Anh Tư (tổng kết năm)
 - 2/1 · Ấm chè chiều đông (link trà)
