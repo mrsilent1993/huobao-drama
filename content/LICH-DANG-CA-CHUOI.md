@@ -65,6 +65,7 @@ Các ngày còn lại chưa có lịch.
 - 6/1 · Khay mứt (link mứt)
 - 9/1 · Bánh chưng (link gạo nếp)
 - 12/1 · Ba châu phía nam (time-lapse 30 giây)
+- 12/1 · 19h · **Trailer Mông Cổ 1258 "Đại bàng từ phương bắc"** (anime chuyển sang cảnh thật, 4 clip, 40 giây, đã viết: `mong-co-1258/mc1258-trailer-dai-bang.md`); nếu duyệt thì thay ý "Ba châu phía nam"
 
 Anh duyệt ý nào thì em dựng và điền vào bảng này.
 

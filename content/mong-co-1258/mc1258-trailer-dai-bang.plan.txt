@@ -1,0 +1,15 @@
+# Dựng: python3 ../tools/tiktok.py --chi tiktok mc1258-trailer-dai-bang.plan.txt mc1258-trailer-dai-bang.mp4  (ra mc1258-trailer-dai-bang-tiktok.mp4, dùng chung TikTok, YouTube, Facebook)
+hook: Đại bàng / từ phương bắc
+end: 22/1 · 19h / Mông Cổ 1258
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.4
+
+clip: mc1258-trailer-dai-bang-1.mp4 | Biên giới phía bắc · mùa đông 1257
+clip: mc1258-trailer-dai-bang-2.mp4 |
+clip: mc1258-trailer-dai-bang-3.mp4 | Đại Việt
+clip: mc1258-trailer-dai-bang-4.mp4 | Thăng Long
+
+chu: 2 | 1.0-3.6 | Quân Mông Cổ | tong
+sub: 3 | 0.4-9.2 | Mùa đông năm 1257, / có tin từ biên giới. / Một đạo quân / đi đâu thắng đó… / đang nhìn về phía nam.
+sub: 4 | 0.4-9.2 | Kinh thành vẫn đông vui, / chưa ai biết gì. / Còn em đứng gác cổng… / thấy con chim ấy / lượn ba vòng.
