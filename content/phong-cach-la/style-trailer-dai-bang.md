@@ -32,6 +32,8 @@ Nửa sau trailer vẫn là cảnh thật như cũ. Đã bỏ: anime (gợi cả
 2. **02 Sơn mài Việt**, nếu anh muốn **độc và có chất Việt**. Quân Mông Cổ hiện lên trong nền đen dát vàng như một điềm dữ, rồi đất Đại Việt hiện ra bằng cảnh thật. Câu chuyện hình ảnh rất rõ.
 3. **03 Bóng đen ngược sáng** làm phương án dự phòng: dễ làm nhất, gần như chắc chắn ra đẹp.
 
+**Anh đã chọn (13/12): 01 Sơn dầu sử thi**, theo ảnh mẫu anh gửi. Trailer đã viết lại theo mã này.
+
 Anh xem ảnh mẫu rồi chọn mã nào, em viết lại clip 1, clip 2 và ảnh khung đầu theo mã đó. Clip 3–4 giữ nguyên.
 
 ## Prompt tạo ảnh mẫu (dán từng cái, ảnh dọc 9:16)
