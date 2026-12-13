@@ -1,201 +1,164 @@
-# Mông Cổ 1258, tập nhỏ 1: Anh Tư lính nhà Trần
+# Mông Cổ 1258, tập nhỏ 1: Anh Tư lính nhà Trần (bản 2, vỉ đồ chơi sưu tầm)
 
-**Loạt:** Mông Cổ 1258, tập nhỏ 1/10 · **4 clip, khoảng 0 phút 39 giây**, một bản dùng chung TikTok, YouTube, Facebook · **tập nhỏ, đăng 12h · 4 clip**
+**Đăng 12h trưa thứ Sáu 22/1/2027 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
+- Khung hài 4 nhịp (gieo / đẩy / lật / chốt), mỗi clip một cú hài bằng hình.
+- Mỗi clip một người nói.
 
-**File Muse đặt tên:** `mc1258-n1-anh-tu-linh-nha-tran-1..4.mp4` · **Người nói:** Anh Tư. Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc trầm. Anh Tư đi một mình, nói thẳng với người xem.
+**Phong cách của tập (C7, vỉ đồ chơi sưu tầm, theo `BANG-KE-LAM-LAI.md`):**
+- Clip 1 và 4 mở và đóng bằng **"Anh Tư bản nhà Trần"**, một hình nhân đồ chơi sưu tầm đóng trong vỉ nhựa trong, kèm phụ kiện: giáo, khiên mây, nón, và (ở clip 4) cái nồi.
+- Clip 2 và 3 là cảnh thật ở doanh trại, nơi "phụ kiện" được phát thật.
 
-## Mạch tập
+**Kỹ thuật quay:**
+- Quay cận đồ chơi như quảng cáo sản phẩm, đẩy máy nhanh vào vỉ.
+- **Cắt khớp tư thế:** từ hình nhân trong vỉ cắt thẳng sang Anh Tư thật đứng đúng tư thế ấy (clip 1), và ngược lại (clip 4).
+- Clip 2 → 3 → 4 nối khung cuối. Clip 1 đứng riêng. **Tạo lại clip 2 hoặc 3 thì phải tạo lại các clip sau nó.**
 
-- Tập nhỏ 12h ngày 22/1, mở loạt. Anh Tư đi dọc sân tập, nói liền mạch, kết bằng cẩu lên lộ cả doanh trại và mái nhà Thăng Long.
-- **Mạch:** đổi triều mà vẫn đi lính, áo đổi mà cai đội vẫn thế (gài: Anh Tư lính lâu năm nhất kênh) → nhuộm răng đen, cười một cái cả trại tưởng mất răng → nghe đồn ngựa Mông Cổ nhanh như gió → "em không nhanh bằng ngựa, nhưng chạy về nhà thì thuộc đường hơn", bị cai đội xoay vai lại.
+**Thứ quen thuộc của loạt:** cái nồi. Tập này là lúc Anh Tư **được phát** cái nồi. Nồi mất ở c5, bà cụ trả lại ở c10 nhưng mất vung.
+
+**Đối với tập lớn c1 lúc 19h:** trưa thì Anh Tư nhận đồ lính, tối thì sứ giả Mông Cổ đến và Anh Tư được giao canh ngục.
 
 **Lịch sử:**
-- **Đúng thời:** búi tóc, nhuộm răng đen là phong tục người Việt thời ấy; lính Trần phần nhiều không giáp, không mũ sắt.
-- **Hư cấu:** toàn bộ lời Anh Tư.
+- **Đúng thời:** năm 1225 nhà Trần thay nhà Lý; người Việt búi tóc, nhuộm răng đen; lính Trần phần nhiều mặc áo vải, đi chân đất, khiên mây, giáo.
+- **Hư cấu:** toàn bộ lời; cái vỉ đồ chơi là lối kể hài, không phải đồ vật thời ấy. Năm 1257 nhà Trần đã lên ngôi hơn ba mươi năm; câu "đổi triều rồi mà em vẫn đi lính" là lời đùa của nhân vật về chuyện đi lính lâu năm.
 
-## Xem nhanh: toàn bộ hội thoại
+## Xem nhanh: lời (khung hài 4 nhịp)
 
-| Clip | Cảnh | Người nói (duy nhất) | Câu |
-|---|---|---|---|
-| 1 | DTR · Doanh trại nhà Trần trong kinh thành, buổi sáng | Anh Tư | Đổi triều rồi mà em vẫn đi lính. Nhà Lý xong, giờ sang nhà Trần. Áo đổi, cai đội… vẫn thế. |
-| 2 | DTR · Doanh trại nhà Trần trong kinh thành, buổi sáng | Anh Tư | Lính nhà Trần búi tóc, nhuộm răng đen. Em nhuộm hôm qua, cười một cái… cả trại tưởng em mất răng. |
-| 3 | DTR · Doanh trại nhà Trần trong kinh thành, buổi sáng | Anh Tư | Nghe đồn giặc lần này là quân Mông Cổ, đánh đâu thắng đấy, ngựa chạy nhanh như gió. |
-| 4 | DTR · Doanh trại nhà Trần trong kinh thành, buổi sáng | Anh Tư | Ngựa họ chạy nhanh như gió. Em không nhanh bằng ngựa… nhưng chạy về nhà thì em thuộc đường hơn. |
+| Clip | Nhịp | Người nói | Câu | Cú hài bằng hình | Số chữ |
+|---|---|---|---|---|---|
+| 1 | Gieo | Anh Tư (lồng tiếng) | Đổi triều rồi mà em vẫn đi lính. Nhà Lý xong sang nhà Trần, áo mới, đai mới, người vẫn cũ. | Hai vỉ đồ chơi đứng cạnh nhau: "bản nhà Lý" khăn đỏ và "bản nhà Trần" khăn nâu, cùng một khuôn mặt. Cắt thẳng sang Anh Tư thật đứng y tư thế hình nhân | 21 |
+| 2 | Đẩy | Cai đội | Nhà Trần phát đủ giáo, khiên, nón. Mất cái nào thì trừ vào cơm Tết của mày, nghe chưa? | Cai đội dúi từng món vào tay Anh Tư như lắp phụ kiện, rồi giơ ngón tay đếm | 18 |
+| 3 | Lật | Anh Tư | Em hỏi lương có tăng không. Cai đội bảo: có chứ, tăng thêm một món phụ kiện… cái nồi. | Cai đội đặt cái nồi đồng lên đỉnh chồng đồ trên tay Anh Tư, chồng đồ chênh vênh | 19 |
+| 4 | Chốt | Anh Tư (lồng tiếng) | Thế là em thành bản đặc biệt: lính nhà Trần, kèm một cái nồi, không bán lẻ, không đổi trả. | Cắt thẳng về vỉ đồ chơi, giờ hình nhân ôm thêm cái nồi; nắp nhựa đóng "tách"; máy kéo ra thấy vỉ đứng cạnh vỉ "nhà Lý" | 20 |
 
-## Làm liên tục (đọc trước khi tạo)
+Lời nói từ giây 0.4 đến 9.2, tốc độ 2,0–2,4 chữ/giây.
 
-Các clip ghi **nối liền clip trước** phải tạo **lần lượt**: tạo xong clip trước, cắt **khung cuối** của nó làm ảnh khung đầu cho clip sau (không dùng lại ảnh cảnh chung, vì Muse sẽ quay lại từ đầu cảnh). Cắt khung cuối:
+**Hook:** `Đổi triều rồi / em vẫn / đi lính` · dự phòng: `Lính nhà Trần / bản đặc biệt / kèm nồi`
 
-```
-python3 ../tools/khung_cuoi.py mc1258-n1-anh-tu-linh-nha-tran-1.mp4 mc1258-n1-anh-tu-linh-nha-tran-2.mp4 mc1258-n1-anh-tu-linh-nha-tran-3.mp4
-```
+**Câu cuối trên màn hình:** `Tối nay 19h / Sứ giả / không về →`
 
-(ra `mc1258-n1-anh-tu-linh-nha-tran-1-cuoi.png`, `mc1258-n1-anh-tu-linh-nha-tran-2-cuoi.png`…; hoặc gửi clip cho em cắt hộ). Nếu Muse có chức năng "nối tiếp / extend từ khung cuối" thì dùng chức năng đó cũng được, vẫn dán prompt của clip sau.
+## Ảnh mẫu đồ chơi (làm một lần, dùng lại nếu sau này có tập đồ chơi): `anh_tu_do_choi.png`
 
-## Ảnh khung đầu từng cảnh (tạo một lần, dùng chung cho các clip cùng cảnh, kèm `anh_tu_ref.png`)
-
-**Cảnh DTR · Doanh trại nhà Trần trong kinh thành, buổi sáng** (clip 1): lưu thành `mc1258-n1-anh-tu-linh-nha-tran-canh-DTR.png`
-```
-Cinematic golden-morning shot of an army camp of long thatched barracks and a packed-earth training yard, soldiers practising with crossbows at straw targets and drilling with spears, weapon racks, thin mist, Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces, walking across the yard, Period costume, the same in every image of this series (1257-1258): Trần soldiers wear short brown or indigo cotton jackets, loose dark trousers, bare feet, topknots or cloth headbands, round rattan shields, spears, crossbows, NO metal helmets; Mongol riders wear long fur-trimmed deel robes in brown, grey or dark blue, fur hats or leather helmets, composite bows, small horses with thick manes; no flags or banners, no readable writing, realistic, vertical 9:16. Reference photo rule: use the attached photo of Anh Tư ONLY for his face, hair, headband and clothes. Do NOT copy its background (no riverbank, no reeds, no grey sky), do NOT copy its pose (he is not standing still holding a spear), do NOT copy its framing or light: place him inside THIS scene, doing what this prompt describes.
-```
-
-## Clip 1 · cảnh DTR · Doanh trại nhà Trần trong kinh thành, buổi sáng
-File Muse đặt tên: `mc1258-n1-anh-tu-linh-nha-tran-1.mp4` · Ảnh khung đầu: `mc1258-n1-anh-tu-linh-nha-tran-canh-DTR.png` (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
-
-**Chỉ Anh Tư nói (1.2–9.2s):** "Đổi triều rồi mà em vẫn đi lính. Nhà Lý xong, giờ sang nhà Trần. Áo đổi, cai đội… vẫn thế."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- Never show Anh Tư standing still full-body facing the camera holding a spear; never show a riverbank with reeds and a grey sky unless this scene is one.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 1.2s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Đổi triều rồi mà em vẫn đi lính. Nhà Lý xong, giờ sang nhà Trần. Áo đổi, cai đội, vẫn thế." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: medium shot, 50mm, the first second: the squad leader tosses a rolled brown jacket at Anh Tư's chest and walks off without a word; then walk-and-talk: Steadicam floating backward in front of Anh Tư at walking pace, 35mm, while he walks and talks to the camera like telling a friend; soft golden morning light through thin mist; in the background soldiers shoot crossbows at straw targets, a pair drill with spears, a man carries a water jar; Anh Tư pulls the jacket on as he walks, looks back at the squad leader and then at the camera, resigned; only Anh Tư speaks. Walk-and-talk, done right: Steadicam floating backward in front of him, the operator walking at a real human gait: smooth, no footfall shake, no handheld tremor, no weightless drift. Keep depth alive: the foreground, the midground and the background each have their own small action happening at the same time, never extras who only stand there. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. Mist: light, two or three paler layers drifting slowly, the main figure always clear and readable; never a white wall that hides him. SCENE DTR (keep IDENTICAL in every clip of this scene): a Trần army camp inside Thăng Long in autumn 1257, soft golden morning light through thin mist: long thatched barracks, a packed-earth training yard where soldiers practise with crossbows at straw targets and drill with spears, weapon racks, a stone water jar; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet at the start; Anh Tư walks across the yard. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, autumn 1257, a Trần army camp in Thăng Long. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: crossbow strings, wooden spears clacking, a drill chant, morning birds; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: Anh Tư in the new jacket, glancing back at the squad leader, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-**Chữ chú thích phe (hậu kỳ chèn, Muse không tạo chữ):** "Quân Trần · Thăng Long" (ô chàm, Trần) 1.4–5s
-
-
-## Clip 2 · cảnh DTR · Doanh trại nhà Trần trong kinh thành, buổi sáng · nối liền clip trước
-File Muse đặt tên: `mc1258-n1-anh-tu-linh-nha-tran-2.mp4` · Ảnh khung đầu: **khung cuối của clip 1** `mc1258-n1-anh-tu-linh-nha-tran-1-cuoi.png` (KHÔNG dùng ảnh cảnh chung; tạo clip 1 xong mới cắt khung cuối rồi tạo clip này) (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
-
-**Chỉ Anh Tư nói (0.4–9.2s):** "Lính nhà Trần búi tóc, nhuộm răng đen. Em nhuộm hôm qua, cười một cái… cả trại tưởng em mất răng."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- This clip is the DIRECT CONTINUATION of the previous clip, one unbroken moment: the attached image is the LAST FRAME of the previous clip. The video starts exactly on it: same place, same light, same camera position and distance, same people in the same positions, same props in the same hands, same walking direction; then the action simply carries on forward.
-- Never go back to the beginning of the scene, never re-establish the scene, never reset Anh Tư to where he started, never open with a new establishing shot.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Lính nhà Trần búi tóc, nhuộm răng đen. Em nhuộm hôm qua, cười một cái, cả trại tưởng em mất răng." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: walk-and-talk: Steadicam floating backward in front of Anh Tư at walking pace, 35mm, while he walks and talks to the camera like telling a friend; soft golden morning light through thin mist; in the background soldiers shoot crossbows at straw targets, a pair drill with spears, a man carries a water jar; he taps his topknot, then gives the camera a wide proud grin showing his freshly lacquered black teeth; two soldiers behind him stop and stare; only Anh Tư speaks. Walk-and-talk, done right: Steadicam floating backward in front of him, the operator walking at a real human gait: smooth, no footfall shake, no handheld tremor, no weightless drift. Keep depth alive: the foreground, the midground and the background each have their own small action happening at the same time, never extras who only stand there. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. Mist: light, two or three paler layers drifting slowly, the main figure always clear and readable; never a white wall that hides him. Setting, ALREADY ESTABLISHED in the previous clip, just keep going inside it (do not re-establish it, do not move anyone back to where the scene started): a Trần army camp inside Thăng Long in autumn 1257, soft golden morning light through thin mist: long thatched barracks, a packed-earth training yard where soldiers practise with crossbows at straw targets and drill with spears, weapon racks, a stone water jar; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet at the start; Anh Tư walks across the yard. The previous clip ended on: Anh Tư in the new jacket, glancing back at the squad leader; this clip begins at exactly that moment and moves the action forward. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, autumn 1257, a Trần army camp in Thăng Long. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: crossbow strings, wooden spears clacking, a drill chant, morning birds; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: Anh Tư grinning with black teeth, two soldiers staring, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-
-## Clip 3 · cảnh DTR · Doanh trại nhà Trần trong kinh thành, buổi sáng · nối liền clip trước
-File Muse đặt tên: `mc1258-n1-anh-tu-linh-nha-tran-3.mp4` · Ảnh khung đầu: **khung cuối của clip 2** `mc1258-n1-anh-tu-linh-nha-tran-2-cuoi.png` (KHÔNG dùng ảnh cảnh chung; tạo clip 2 xong mới cắt khung cuối rồi tạo clip này) (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
-
-**Chỉ Anh Tư nói (0.4–9.2s):** "Nghe đồn giặc lần này là quân Mông Cổ, đánh đâu thắng đấy, ngựa chạy nhanh như gió."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- This clip is the DIRECT CONTINUATION of the previous clip, one unbroken moment: the attached image is the LAST FRAME of the previous clip. The video starts exactly on it: same place, same light, same camera position and distance, same people in the same positions, same props in the same hands, same walking direction; then the action simply carries on forward.
-- Never go back to the beginning of the scene, never re-establish the scene, never reset Anh Tư to where he started, never open with a new establishing shot.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Nghe đồn giặc lần này là quân Mông Cổ, đánh đâu thắng đấy, ngựa chạy nhanh như gió." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: walk-and-talk: Steadicam floating backward in front of Anh Tư at walking pace, 35mm, while he walks and talks to the camera like telling a friend; soft golden morning light through thin mist; in the background soldiers shoot crossbows at straw targets, a pair drill with spears, a man carries a water jar; he lowers his voice like telling a secret, then gallops two fingers through the air fast like a horse; a gust of wind blows dust across the yard behind him; only Anh Tư speaks. Walk-and-talk, done right: Steadicam floating backward in front of him, the operator walking at a real human gait: smooth, no footfall shake, no handheld tremor, no weightless drift. Keep depth alive: the foreground, the midground and the background each have their own small action happening at the same time, never extras who only stand there. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. Mist: light, two or three paler layers drifting slowly, the main figure always clear and readable; never a white wall that hides him. Setting, ALREADY ESTABLISHED in the previous clip, just keep going inside it (do not re-establish it, do not move anyone back to where the scene started): a Trần army camp inside Thăng Long in autumn 1257, soft golden morning light through thin mist: long thatched barracks, a packed-earth training yard where soldiers practise with crossbows at straw targets and drill with spears, weapon racks, a stone water jar; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet at the start; Anh Tư walks across the yard. The previous clip ended on: Anh Tư grinning with black teeth, two soldiers staring; this clip begins at exactly that moment and moves the action forward. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, autumn 1257, a Trần army camp in Thăng Long. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: crossbow strings, wooden spears clacking, a drill chant, morning birds; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: Anh Tư's two fingers galloping in the air, dust blowing behind, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-
-## Clip 4 · cảnh DTR · Doanh trại nhà Trần trong kinh thành, buổi sáng · nối liền clip trước
-File Muse đặt tên: `mc1258-n1-anh-tu-linh-nha-tran-4.mp4` · Ảnh khung đầu: **khung cuối của clip 3** `mc1258-n1-anh-tu-linh-nha-tran-3-cuoi.png` (KHÔNG dùng ảnh cảnh chung; tạo clip 3 xong mới cắt khung cuối rồi tạo clip này) (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
-
-**Chỉ Anh Tư nói (0.4–9.2s):** "Ngựa họ chạy nhanh như gió. Em không nhanh bằng ngựa… nhưng chạy về nhà thì em thuộc đường hơn."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- This clip is the DIRECT CONTINUATION of the previous clip, one unbroken moment: the attached image is the LAST FRAME of the previous clip. The video starts exactly on it: same place, same light, same camera position and distance, same people in the same positions, same props in the same hands, same walking direction; then the action simply carries on forward.
-- Never go back to the beginning of the scene, never re-establish the scene, never reset Anh Tư to where he started, never open with a new establishing shot.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Ngựa họ chạy nhanh như gió. Em không nhanh bằng ngựa, nhưng chạy về nhà thì em thuộc đường hơn." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: walk-and-talk: Steadicam floating backward in front of Anh Tư at walking pace, 35mm, while he walks and talks to the camera like telling a friend; soft golden morning light through thin mist; in the background soldiers shoot crossbows at straw targets, a pair drill with spears, a man carries a water jar; he stops at the camp gate, looks out at the road toward the city with a sly confident smile, taps his temple, then the squad leader's hand lands on his shoulder and turns him back toward the yard; Anh Tư looks at the camera, caught; then the camera cranes up slowly over the gate to reveal the whole camp and the roofs of Thăng Long in the morning mist; only Anh Tư speaks. Walk-and-talk, done right: Steadicam floating backward in front of him, the operator walking at a real human gait: smooth, no footfall shake, no handheld tremor, no weightless drift. Keep depth alive: the foreground, the midground and the background each have their own small action happening at the same time, never extras who only stand there. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. Mist: light, two or three paler layers drifting slowly, the main figure always clear and readable; never a white wall that hides him. Setting, ALREADY ESTABLISHED in the previous clip, just keep going inside it (do not re-establish it, do not move anyone back to where the scene started): a Trần army camp inside Thăng Long in autumn 1257, soft golden morning light through thin mist: long thatched barracks, a packed-earth training yard where soldiers practise with crossbows at straw targets and drill with spears, weapon racks, a stone water jar; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet at the start; Anh Tư walks across the yard. The previous clip ended on: Anh Tư's two fingers galloping in the air, dust blowing behind; this clip begins at exactly that moment and moves the action forward. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, autumn 1257, a Trần army camp in Thăng Long. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: crossbow strings, wooden spears clacking, a drill chant, morning birds; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: the whole camp and the roofs of Thăng Long in the morning mist, Anh Tư tiny at the gate, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-
-## Đăng TikTok
-
-**Hook** (chữ to ở giây đầu, dùng luôn làm chữ trên ảnh bìa):
-```
-Đổi triều rồi / mà em vẫn đi lính
-```
-
-Hook dự phòng:
-```
-Áo đổi / cai đội vẫn thế
-```
-
-**Tiêu đề:**
-```
-Anh Tư lính nhà Trần | Mông Cổ 1258 tập nhỏ 1/10
-```
-
-**Mô tả và hashtag:**
-```
-Đổi triều rồi mà Anh Tư vẫn đi lính: nhà Lý xong, giờ sang nhà Trần 😅 Áo đổi, cai đội vẫn thế. Nghe đồn giặc lần này là quân Mông Cổ, ngựa chạy nhanh như gió… Anh Tư không nhanh bằng ngựa, nhưng chạy về nhà thì thuộc đường hơn. Đây là tập nhỏ 1/10 của loạt Mông Cổ 1258. Bạn có biết vì sao người Việt xưa nhuộm răng đen không? 👇
-#povlichsu #POV #lichsuvietnam #xuhuong #fyp #mongco1258 #khangchienchongmongco #anhtu #nhatran
-```
-
-**Bình luận ghim:**
-```
-Tối nay 19h: tập 1 "Sứ giả không về" 🐎
-```
-
-**Mẫu trả lời 60 phút đầu:**
-1. (Hỏi răng đen) "Nhuộm răng đen là phong tục lâu đời của người Việt, vừa làm đẹp vừa giữ răng theo quan niệm xưa."
-
-Khi đăng: bật nhãn "Nội dung do AI tạo".
-
-## Đăng YouTube Shorts
-
-**Tiêu đề:**
-```
-Anh Tư lính nhà Trần | Mông Cổ 1258 tập nhỏ 1/10 #Shorts
-```
-
-**Mô tả:**
-```
-Đổi triều rồi mà Anh Tư vẫn đi lính: nhà Lý xong, giờ sang nhà Trần 😅 Áo đổi, cai đội vẫn thế. Nghe đồn giặc lần này là quân Mông Cổ, ngựa chạy nhanh như gió… Anh Tư không nhanh bằng ngựa, nhưng chạy về nhà thì thuộc đường hơn. Tập nhỏ của loạt Mông Cổ 1258.
-
-Video do AI tạo, dựa trên sử liệu (Đại Việt sử ký toàn thư, Nguyên sử); nhân vật Anh Tư và lời thoại là hư cấu.
-
-#Shorts #povlichsu #lichsuvietnam #mongco1258 #anhtu #nhatran
-```
-
-**Thẻ:**
-```
-lính nhà trần, nhuộm răng đen, mông cổ 1258, nhà trần, kháng chiến chống mông cổ, đông bộ đầu, mông cổ 1258, trần thái tông, trần thủ độ, lịch sử việt nam, pov lịch sử, anh tư, đại việt, shorts
-```
-
-Mục **"Sử dụng AI"** (AI use) trong phần Thuộc tính chọn **Có**.
-
-## Đăng Facebook
-
-**Caption:**
-```
-Cả nhà ơi, 12h trưa nay có tập nhỏ Mông Cổ 1258: anh tư lính nhà trần 😅
-
-Đổi triều rồi mà Anh Tư vẫn đi lính: nhà Lý xong, giờ sang nhà Trần 😅 Áo đổi, cai đội vẫn thế. Nghe đồn giặc lần này là quân Mông Cổ, ngựa chạy nhanh như gió… Anh Tư không nhanh bằng ngựa, nhưng chạy về nhà thì thuộc đường hơn.
-
-Bạn có biết vì sao người Việt xưa nhuộm răng đen không? 👇
-
-#MongCo1258 #KhangChienChongMongCo #POVMotNgayODaiViet #LichSuVietNam
-```
-
-Đăng dạng **Reel**, cùng một bản với TikTok và YouTube. Bật "Thông tin về AI".
-
-## Chữ trên video (mình chèn ở hậu kỳ)
+Tạo bằng ảnh, **đính kèm `anh_tu_ref.png`** để hình nhân giống mặt Anh Tư.
 
 ```
-# Dựng: python3 ../tools/tiktok.py mc1258-n1-anh-tu-linh-nha-tran.plan.txt mc1258-n1-anh-tu-linh-nha-tran.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: Đổi triều rồi / mà em vẫn đi lính
-end: Tối nay 19h / Sứ giả không về →
-nhan: AI tái hiện · lời thoại hư cấu
-end_giay: 1.6
-chuyen: fade 0.3
-
-clip: mc1258-n1-anh-tu-linh-nha-tran-1.mp4 | Thăng Long · mùa thu năm 1257
-clip: mc1258-n1-anh-tu-linh-nha-tran-2.mp4 |  | chuyen=cat
-clip: mc1258-n1-anh-tu-linh-nha-tran-3.mp4 |  | chuyen=cat
-clip: mc1258-n1-anh-tu-linh-nha-tran-4.mp4 |  | chuyen=fadeblack:0.4
-
-sub: 1 | 1.2-9.2 | Đổi triều rồi / mà em vẫn đi lính. / Nhà Lý xong, / giờ sang nhà Trần. / Áo đổi, / cai đội… vẫn thế.
-sub: 2 | 0.4-9.2 | Lính nhà Trần / búi tóc, nhuộm răng đen. / Em nhuộm hôm qua, / cười một cái… / cả trại tưởng / em mất răng.
-sub: 3 | 0.4-9.2 | Nghe đồn / giặc lần này / là quân Mông Cổ, / đánh đâu thắng đấy, / ngựa chạy / nhanh như gió.
-sub: 4 | 0.4-9.2 | Ngựa họ / chạy nhanh như gió. / Em không nhanh bằng ngựa… / nhưng chạy về nhà / thì em / thuộc đường hơn.
-
-chu: 1 | 1.4-5.0 | Quân Trần · Thăng Long | ly
+Character reference sheet, 16:9, plain light grey background, four views (front, three-quarter, side, back) of a 1:12 scale collectible action figure of the man in the attached photo: the SAME face, scar across the left eyebrow, thin mustache, blackened teeth, small topknot under a faded brown cloth headband, dark-brown cotton tunic with a brown sash, loose black trousers, bare feet. The figure is made of matte painted vinyl with fine sculpted fabric folds, visible tiny joints at shoulders, elbows and knees, soft studio light. Next to it, its accessories laid out in a row: a tiny spear, a round rattan shield, a conical palm-leaf hat, a small dented bronze cooking pot with a lid. No text, no logo, no watermark.
 ```
 
+## Ảnh khung đầu clip 1: `mc1258-n1-canh-vi.png`
+
+Đính kèm `anh_tu_do_choi.png`.
+
+```
+Vertical 9:16, photorealistic macro product photograph, soft studio light, shallow depth of field. On a dark wooden table, two collectible action-figure blister packs stand side by side: each is a clear moulded plastic bubble on a cream card backing printed with a small painted illustration of an old Vietnamese city gate with a curved tile roof, no letters anywhere. Inside both bubbles is the same figure of the man in the attached reference sheet, the same face and pose, standing at attention with a tiny spear: in the LEFT pack he wears a RED cloth headband and a red sash (the older version); in the RIGHT pack, in front and in sharp focus, he wears the faded BROWN headband and brown sash, with a tiny rattan shield and a conical hat in small compartments beside him. Real plastic reflections, tiny dust specks. No text, no letters, no logo, no price tag, no watermark.
+```
+
+## Ảnh khung đầu clip 2: `mc1258-n1-canh-trai.png`
+
+Đính kèm `cai_doi_sheet.png`, `anh_tu_ref.png`.
+
+```
+Vertical 9:16, photorealistic cinematic historical film still, a Trần army camp inside Thăng Long, Đại Việt, autumn 1257, soft golden morning light with thin mist. Over-the-shoulder shot from behind Anh Tư (seen only from behind: small topknot under a faded brown headband, dark-brown cotton tunic, bare feet) toward the squad leader (the man in the first attached image: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic) who stands at a long bamboo rack of spears, rattan shields and conical hats, holding out a spear; behind them long thatched barracks and a packed-earth yard where soldiers drill with spears. Shot on Arri Alexa 35, 35mm lens, fine film grain, desaturated indigo, mud-brown and misty blue-green palette. NO Chinese Song, Ming or Qing costumes, NO Japanese or Korean clothes, no flags, no children, no text, no watermark.
+```
+
+## Clip 1 · Gieo: hai bản, một khuôn mặt
+
+File Muse: `mc1258-n1-anh-tu-linh-nha-tran-1.mp4` · Ảnh khung đầu: `mc1258-n1-canh-vi.png` · Đính kèm: `anh_tu_do_choi.png`, `anh_tu_ref.png` · **Chữ hậu kỳ:** mốc "Thăng Long · mùa thu 1257"
+
+```
+Vertical 9:16 video, 10 seconds. Two shots: a macro toy product shot, then ONE hard cut at 6s to photorealistic live-action film. The video starts exactly on image_1.
+
+The toy figure is exactly the figure in image_2: a collectible action figure of Anh Tư in matte painted vinyl. Anh Tư is the same man as image_3: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, loose black trousers, barefoot, a spear in his right hand.
+
+RHYTHM: a deadpan toy advert, then the same pose in real life. If the toy moves by itself or the plastic disappears in the first shot, it is wrong.
+MATCH CUT RULE - VERY IMPORTANT: the second shot starts with the real Anh Tư standing in EXACTLY the same pose, size and place in the frame as the toy figure in the brown-headband pack at the end of the first shot.
+
+Shot 1, 0-6s, macro product shot, 100mm macro lens, quick push-in: the camera starts on both blister packs side by side, then pushes in fast past the red-headband pack to the brown-headband pack, ending framed tight on the figure standing at attention behind the clear plastic, light gliding across the bubble. Avoid: the figures moving; any text or letters; hands touching the packs.
+Shot 2, 6-10s, hard cut, photorealistic live action, medium-full shot, 35mm, locked: the real Anh Tư stands at attention in the misty golden morning in a Trần army camp yard, exactly the pose of the toy; then he relaxes his shoulders, shifts the spear and gives the camera a small tired glance. Avoid: grinning; plastic or toy look in this shot.
+
+Audio: only Anh Tư speaks, as a voice-over, in Vietnamese, from 0.4s to 9.2s, exactly: "Đổi triều rồi mà em vẫn đi lính. Nhà Lý xong sang nhà Trần, áo mới, đai mới, người vẫn cũ." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, relaxed, gentle dry humor, never shouting. Nobody else speaks. Under it: in shot 1 a soft crinkle of plastic and a bright little toy-advert jingle on a bamboo flute; at the hard cut, real morning birds, distant drill shouts without words, the jingle continuing quietly.
+
+Style: shot 1 is a photorealistic macro product photograph in motion, soft studio light, razor-thin focus, real plastic reflections; shot 2 is shot on Arri Alexa 35 with a 35mm lens, fine 35mm film grain, real skin texture, natural fabric wrinkles, slightly desaturated palette of indigo, mud brown and misty blue-green. Natural small reactions, no grinning, no winking. NO text, NO letters, NO logo, NO price tags, NO Chinese Song, Ming or Qing costumes, NO Japanese or Korean clothes, no flags, no blood, no children, no watermark.
+```
+
+## Clip 2 · Đẩy: phát đồ như lắp phụ kiện
+
+File Muse: `mc1258-n1-anh-tu-linh-nha-tran-2.mp4` · Ảnh khung đầu: `mc1258-n1-canh-trai.png` · Đính kèm: `cai_doi_sheet.png`, `anh_tu_ref.png` · **Chữ phe:** "Quân Trần" (chàm) 0.6–3.4s
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, a Trần army camp inside Thăng Long, autumn 1257, soft golden morning light with thin mist. The video starts exactly on image_1. One continuous shot, no cut.
+
+The squad leader is the same man as image_2: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic. Anh Tư is the same man as image_3, seen ONLY from behind in this clip: small topknot under a faded brown headband, dark-brown cotton tunic, bare feet.
+
+RHYTHM: issuing kit like snapping accessories onto a toy, one item per beat. If Anh Tư's face is seen, or Anh Tư speaks, it is wrong.
+ONE VOICE RULE - VERY IMPORTANT: only the squad leader's mouth moves.
+
+0-3s, over-the-shoulder from behind Anh Tư, 50mm, locked: the squad leader takes a spear from the bamboo rack and pushes it into Anh Tư's right hand with one firm click-like motion. Avoid: anyone else in front.
+3-7s, same framing: he slaps a round rattan shield onto Anh Tư's left arm, then drops a conical palm-leaf hat on his head, each with a sharp neat motion, like fitting accessories. Avoid: throwing; slapstick falls.
+7-10s, the camera pushes in slowly on the squad leader: he raises one finger and counts the items at Anh Tư, spear, shield, hat, with a hard stare. Avoid: a smile; any cut.
+
+Audio: only the squad leader speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Nhà Trần phát đủ giáo, khiên, nón. Mất cái nào thì trừ vào cơm Tết của mày, nghe chưa?" His voice: a gruff, gravelly male voice around 45, Northern accent, blunt and dry, not shouting. Nobody else speaks. Under it: a wooden clack on each item, birds, soldiers drilling far off, a light plucked đàn nguyệt tune.
+
+Style: shot on Arri Alexa 35 with a 50mm lens, fine 35mm film grain, real skin texture, natural fabric wrinkles, soft golden morning light, slightly desaturated palette of indigo, mud brown and misty blue-green. Natural small reactions, no grinning. NO Chinese Song, Ming or Qing costumes, NO Japanese or Korean clothes, no flags, no blood, no children, no text, no watermark.
+```
+
+## Clip 3 · Lật: lương tăng thêm… cái nồi
+
+File Muse: `mc1258-n1-anh-tu-linh-nha-tran-3.mp4` · Ảnh khung đầu: `mc1258-n1-anh-tu-linh-nha-tran-2-cuoi.png` · Đính kèm: `cai_doi_sheet.png`, `anh_tu_ref.png`
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the same Trần army camp, autumn 1257, soft golden morning light with thin mist. The video starts exactly on image_1 and continues the same moment, then ONE hard cut at 3s to the reverse angle.
+
+The squad leader is the same man as image_2: stocky, around 45, short greying beard, dark indigo headband, indigo tunic. Anh Tư is the same man as image_3: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic, barefoot.
+
+RHYTHM: a raise that turns out to be a cooking pot. If the pot is anything but a small dented bronze cooking pot with a lid, it is wrong.
+ONE VOICE RULE - VERY IMPORTANT: only Anh Tư speaks; the squad leader's mouth stays closed.
+
+Shot 1, 0-3s, continuing from image_1: the squad leader turns to the rack and lifts down a small dented bronze cooking pot with a lid. Avoid: him speaking.
+Shot 2, 3-10s, hard cut, reverse angle, medium shot of Anh Tư facing the camera, 35mm, locked: his arms full of spear, rattan shield and hat; he talks to the camera; at 6.5s the squad leader's hands enter the frame and set the bronze pot on top of the pile; the pile wobbles; Anh Tư freezes, looks up at the pot, then back at the camera with a flat face. Avoid: grinning; the pile falling.
+
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Em hỏi lương có tăng không. Cai đội bảo: có chứ, tăng thêm một món phụ kiện… cái nồi." The same warm, slightly husky Northern voice of a man around 30, dry humor, quiet. Nobody else speaks. Under it: a hollow bronze clunk as the pot lands, a lid rattling, birds, the đàn nguyệt tune.
+
+Style: shot on Arri Alexa 35 with a 35mm lens, fine 35mm film grain, real skin texture, natural fabric wrinkles, soft golden morning light, slightly desaturated palette of indigo, mud brown and misty blue-green. Natural small reactions, no grinning, no winking. NO Chinese Song, Ming or Qing costumes, NO Japanese or Korean clothes, no flags, no blood, no children, no text, no watermark.
+```
+
+## Clip 4 · Chốt: bản đặc biệt, không đổi trả
+
+File Muse: `mc1258-n1-anh-tu-linh-nha-tran-4.mp4` · Ảnh khung đầu: `mc1258-n1-anh-tu-linh-nha-tran-3-cuoi.png` · Đính kèm: `anh_tu_ref.png`, `anh_tu_do_choi.png`
+
+```
+Vertical 9:16 video, 10 seconds. The video starts exactly on image_1 (live action), then ONE hard cut at 3s to a macro toy product shot that pulls back. 
+
+Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic, barefoot. The toy figure is exactly the figure in image_3, in matte painted vinyl.
+
+RHYTHM: the real soldier becomes the boxed collectible again, now with a pot. If the toy moves by itself, or there is any text, it is wrong.
+MATCH CUT RULE - VERY IMPORTANT: at 3s the toy figure appears in EXACTLY the same pose, size and place in the frame as the real Anh Tư at the end of the first shot: arms full of spear, shield and hat, the bronze pot on top.
+ENDING RULE - VERY IMPORTANT: the clip ends on a still wide macro shot of the two blister packs side by side on the dark wooden table, the brown-headband one now holding the pot.
+
+Shot 1, 0-3s, continuing from image_1, live action, locked medium shot: Anh Tư stands stiffly with the pile in his arms, the pot on top, and stops moving completely, like a figure. Avoid: the pile falling.
+Shot 2, 3-10s, hard cut, macro product shot, 100mm macro lens: the toy figure in the same pose, arms full of tiny spear, shield, hat and a tiny bronze pot, inside an open clear plastic bubble; at 4.5s the clear plastic lid presses shut over it with a neat click; then the camera pulls back slowly to reveal the pack standing beside the older red-headband pack on the dark wooden table, light gliding over both bubbles. Avoid: hands; text; letters; a price tag.
+
+Audio: only Anh Tư speaks, as a voice-over, in Vietnamese, from 0.4s to 9.2s, exactly: "Thế là em thành bản đặc biệt: lính nhà Trần, kèm một cái nồi, không bán lẻ, không đổi trả." The same warm, slightly husky Northern voice, deadpan. Nobody else speaks. Under it: a crisp plastic click at 4.5s, then the bright little toy-advert jingle on bamboo flute ending on one neat note.
+
+Style: shot 1 on Arri Alexa 35 with a 35mm lens, fine film grain, real skin texture, soft golden morning light, desaturated indigo, mud brown and misty blue-green; shot 2 a photorealistic macro product photograph in motion, soft studio light, razor-thin focus, real plastic reflections. Natural small reactions, no grinning. NO text, NO letters, NO logo, NO price tags, NO Chinese Song, Ming or Qing costumes, no flags, no blood, no children, no watermark.
+```
+
+## Đăng
+
+**Tiêu đề:** `Anh Tư lính nhà Trần | Mông Cổ 1258 tập nhỏ 1/10`
+
+**Mô tả (TikTok, Facebook):**
+```
+Đổi triều rồi mà Anh Tư vẫn đi lính 😅 Nhà Trần phát đủ giáo, khiên, nón… còn "tăng lương" thì thêm đúng một cái nồi. Bản đặc biệt: kèm nồi, không bán lẻ, không đổi trả. Tập nhỏ 1/10 loạt Mông Cổ 1258, tối nay 19h có tập 1 "Sứ giả không về".
+Lính nhà Trần ngày xưa được phát những gì, bạn đoán thử? 👇
+#povlichsu #POV #lichsuvietnam #mongco1258 #anhtu #nhatran #xuhuong
+```
+
+**YouTube Shorts:** tiêu đề `Anh Tư lính nhà Trần · Mông Cổ 1258 #Shorts`; mô tả như trên, thêm dòng "Video do AI tạo; nhân vật Anh Tư và lời thoại là hư cấu, cái vỉ đồ chơi là lối kể hài."
+
+**Bình luận ghim:** `Tối nay 19h: tập 1 "Sứ giả không về" 🐎 Cái nồi này sẽ còn theo Anh Tư cả loạt…`
+
+Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
+
+## Chữ trên video: `mc1258-n1-anh-tu-linh-nha-tran.plan.txt`
+
+Dựng: `python3 ../tools/tiktok.py mc1258-n1-anh-tu-linh-nha-tran.plan.txt mc1258-n1-anh-tu-linh-nha-tran.mp4`

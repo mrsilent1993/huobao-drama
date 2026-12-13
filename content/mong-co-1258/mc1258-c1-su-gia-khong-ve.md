@@ -1,296 +1,225 @@
-# Mông Cổ 1258, tập 1: Sứ giả không về
+# Mông Cổ 1258, tập 1: Sứ giả không về (bản 2)
 
-**Loạt:** Mông Cổ 1258, tập 1/10 · **8 clip, khoảng 1 phút 17 giây**, một bản dùng chung TikTok, YouTube, Facebook · **tập, đăng 19h · 8 clip**
+**Đăng 19h tối thứ Sáu 22/1/2027 · 6 clip × 10 giây, khoảng 1 phút** · dọc 9:16.
+- Bản đủ: TikTok và YouTube Shorts.
+- Bản 40 giây cho Facebook: clip 1, 4, 5, 6 (`-40s.plan.txt`).
 
-**File Muse đặt tên:** `mc1258-c1-su-gia-khong-ve-1..8.mp4` · **Người nói:** Anh Tư, Cai đội, Dẫn chuyện. Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc trầm. Anh Tư đi một mình, nói thẳng với người xem.
+**Đổi so với bản 1 (theo `BANG-KE-LAM-LAI.md`):**
+- Còn 6 clip, theo khung c6–c10.
+- **Bỏ time-lapse** cổng ngục. Thay bằng ba cú cắt cứng trên cùng một khung: sáng, chiều, đêm.
+- **Bỏ tên tướng Mông Cổ** trong lời (luật đối phương không nêu tên).
+- **Kỹ thuật chữ ký:**
+  - **A3 tọa độ:** chữ mốc 3 giây đầu là `21.03° N · 105.85° E / mùa thu 1257`.
+  - Trong ngục, đèn dầu hắt **sọc sáng qua song gỗ**.
+- **Cao trào** dời sang clip 5 (khoảng 67–80% thời lượng): trại Mông Cổ ở Vân Nam bắt đầu thắng yên ngựa, trống dồn.
+- **Lượt hài:** Anh Tư canh ngục "em cũng lạnh" (clip 4), cai đội chốt "mai ra biên giới canh tiếp" (clip 6).
 
-## Mạch tập
-
-- Tập chính 19h ngày 22/1, mở loạt. **Chuẩn hoành tráng:** clip 1 cẩu lên từ vó ngựa sứ qua cổng thành lộ cả kinh thành trong sương; clip 3 điện triều cân đối, tia nắng; clip 6 ⏱ time-lapse máy khóa cổng ngục; clip 7 bay cao trên trại Mông Cổ ở Vân Nam, tướng thành bóng đen; clip 8 cẩu lên lộ cả kinh thành lúc hoàng hôn.
-- **Mạch:** sứ Mông Cổ phi ngựa đến đòi thần phục → Anh Tư gác cổng: "mặt lạnh như tiền… em cũng lạnh" → điện triều: sứ đọc thư, cả điện im → vua không nhận lời, giam sứ, cả nước sửa khí giới → cai đội giao Anh Tư canh ngục → ⏱ canh ngày canh đêm, "không được về ăn cơm nhà" → ở Vân Nam tướng Mông Cổ đợi mãi không thấy sứ về → kết: "sứ không về thì giặc sẽ tự đến… mày canh ngục giỏi, mai ra biên giới canh tiếp".
+**Gài cho cả loạt:**
+- Cậu lính trẻ Mông Cổ và con ngựa đeo chuông xuất hiện lần đầu ở clip 5. Họ sẽ gặp lại ở n8 và c10.
+- Cái nồi Anh Tư vừa được phát trưa nay (n1) đặt cạnh chân anh lúc canh ngục.
 
 **Lịch sử:**
-- **Sử chép (A):** năm 1257 Ngột Lương Hợp Thai sai sứ sang đòi thần phục; vua Trần Thái Tông sai giam sứ, xuống chiếu cho cả nước sửa sang khí giới (*Toàn thư*).
-- **Không nói:** chuyện một sứ giả chết trong ngục (sử có chép), số quân.
-- **Hư cấu:** Anh Tư canh ngục, lời cai đội.
+- **Sử chép (A):** năm 1257 tướng Mông Cổ ở Vân Nam sai sứ sang đòi Đại Việt thần phục và mở đường; vua Trần Thái Tông sai giam sứ, xuống chiếu cho cả nước sửa sang khí giới (*Đại Việt sử ký toàn thư*, *Nguyên sử*).
+- **Không nói:** chuyện sứ giả chết trong ngục (sử có chép), số quân.
+- **Hư cấu:** Anh Tư canh ngục, lời cai đội, cậu lính trẻ và con ngựa đeo chuông.
+- Vua chỉ thấy từ xa, mờ, trên bệ; không nói.
 
-## Xem nhanh: toàn bộ hội thoại
+## Xem nhanh: lời
 
-| Clip | Cảnh | Người nói (duy nhất) | Câu |
-|---|---|---|---|
-| 1 | CT · Cổng thành Thăng Long rạng sáng | Dẫn chuyện | Năm 1257, sứ giả Mông Cổ phi ngựa đến Thăng Long, mang lời đòi vua Trần thần phục. |
-| 2 | CT · Cổng thành Thăng Long rạng sáng | Anh Tư | Đoàn sứ đi qua, ngựa thấp mà khỏe, người ngồi trên mặt lạnh như tiền. Em đứng gác… em cũng lạnh. |
-| 3 | DT · Điện triều Trần | Dẫn chuyện | Trong điện, sứ giả đọc thư: Đại Việt phải mở đường và quy phục. Cả điện im phăng phắc. |
-| 4 | DT · Điện triều Trần | Dẫn chuyện | Vua Trần không nhận lời. Sứ giả bị giam lại, còn cả nước được lệnh sửa sang khí giới. |
-| 5 | NG · Cổng ngục giam sứ | Cai đội | Thằng Tư! Từ hôm nay mày canh ngục sứ giả. Không cho ai vào, không cho ai ra! |
-| 6 | NG · Cổng ngục giam sứ | Anh Tư | Canh ngày, canh đêm. Sứ giả không trốn được… còn em thì không được về ăn cơm nhà. |
-| 7 | VN · Trại Mông Cổ ở thung lũng Vân Nam | Dẫn chuyện | Trong khi đó, ở Vân Nam, tướng Mông Cổ Ngột Lương Hợp Thai đợi mãi không thấy sứ về. |
-| 8 | TTL · Thành Thăng Long lúc hoàng hôn, trên mặt thành | Anh Tư | Sứ không về, thì giặc sẽ tự đến. Cai đội bảo: mày canh ngục giỏi… mai ra biên giới canh tiếp. |
+| Clip | Cảnh | Người nói | Câu | Số chữ |
+|---|---|---|---|---|
+| 1 | Cổng thành rạng sáng, cẩu lên | Dẫn chuyện | Năm 1257, sứ giả Mông Cổ phi ngựa đến Thăng Long, mang lời đòi vua Trần thần phục. | 18 |
+| 2 | Điện triều, đối xứng, tia nắng | Dẫn chuyện | Trong điện, sứ giả đọc thư: Đại Việt phải mở đường và quy phục. Cả điện im phăng phắc. | 18 |
+| 3 | Sứ bị dẫn đi → lò rèn → xưởng thuyền | Dẫn chuyện | Vua Trần không nhận lời. Sứ giả bị giam lại, còn cả nước được lệnh sửa sang khí giới. | 19 |
+| 4 | Ngục: sáng, chiều, đêm trên cùng một khung | Anh Tư | Em canh ngục sứ giả. Ông ấy mặt lạnh như tiền, ngồi im cả ngày… em cũng lạnh. | 18 |
+| 5 | **Cao trào:** trại Mông Cổ ở Vân Nam | Dẫn chuyện | Ở Vân Nam, tướng Mông Cổ đợi mãi không thấy sứ về. Ngựa trong trại bắt đầu được thắng yên. | 20 |
+| 6 | Mặt thành hoàng hôn, cẩu lên kết | Cai đội | Sứ không về thì giặc sẽ tự đến. Mày canh ngục giỏi, mai ra biên giới canh tiếp. | 18 |
 
-## Ảnh khung đầu từng cảnh (tạo một lần, dùng chung cho các clip cùng cảnh, kèm `anh_tu_ref.png`)
+Lời từ giây 0.8 (dẫn chuyện) hoặc 0.4 (nhân vật) đến 9.2, tốc độ 2,1–2,4 chữ/giây. Năm đọc thành chữ trong prompt.
 
-**Cảnh CT · Cổng thành Thăng Long rạng sáng** (clip 1, 2): lưu thành `mc1258-c1-su-gia-khong-ve-canh-CT.png`
+**Hook:** `Giặc đòi hàng / vua giam luôn / người đưa thư` · dự phòng: `Sứ giặc đến / không được về`
+
+**Câu cuối trên màn hình:** `Mai 19h / Sửa khí giới / cả nước →`
+
+**Ảnh mẫu cần có:** `anh_tu_ref.png`, `cai_doi_sheet.png`, `linh_mong_co_sheet.png`, `ngua_mong_co_sheet.png` (con ngựa đeo chuông đồng nhỏ ở dây cương).
+
+## Ảnh khung đầu clip 1: `mc1258-c1-canh-cong.png`
+
 ```
-Cinematic misty dawn shot of a great wooden gate tower with a curved tiled roof on a thick earth-and-brick citadel wall, a stone road leading in, guards with spears and rattan shields on both sides, a small group of envoys in fur-trimmed robes on small sturdy horses riding in, Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces, standing guard on the left of the gate, Period costume, the same in every image of this series (1257-1258): Trần soldiers wear short brown or indigo cotton jackets, loose dark trousers, bare feet, topknots or cloth headbands, round rattan shields, spears, crossbows, NO metal helmets; Mongol riders wear long fur-trimmed deel robes in brown, grey or dark blue, fur hats or leather helmets, composite bows, small horses with thick manes; no flags or banners, no readable writing, realistic, vertical 9:16. Reference photo rule: use the attached photo of Anh Tư ONLY for his face, hair, headband and clothes. Do NOT copy its background (no riverbank, no reeds, no grey sky), do NOT copy its pose (he is not standing still holding a spear), do NOT copy its framing or light: place him inside THIS scene, doing what this prompt describes.
-```
-
-**Cảnh DT · Điện triều Trần** (clip 3, 4): lưu thành `mc1258-c1-su-gia-khong-ve-canh-DT.png`
-```
-Cinematic wide shot of a great wooden royal hall with red-lacquered columns, golden shafts of morning light through high lattice windows with hanging dust, officials in dark robes kneeling in rows, a small blurred figure on a raised dais far away, an envoy in a fur-trimmed robe seen from behind in the middle of the hall, realistic, vertical 9:16.
-```
-
-**Cảnh NG · Cổng ngục giam sứ** (clip 5, 6): lưu thành `mc1258-c1-su-gia-khong-ve-canh-NG.png`
-```
-Cinematic shot of a small walled courtyard with a heavy barred wooden door, a thatched guard shelter, an old frangipani tree, a stone water jar, a gruff squad leader by the door, Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces, on guard with a spear, Period costume, the same in every image of this series (1257-1258): Trần soldiers wear short brown or indigo cotton jackets, loose dark trousers, bare feet, topknots or cloth headbands, round rattan shields, spears, crossbows, NO metal helmets; Mongol riders wear long fur-trimmed deel robes in brown, grey or dark blue, fur hats or leather helmets, composite bows, small horses with thick manes; no flags or banners, no readable writing, realistic, vertical 9:16. Reference photo rule: use the attached photo of Anh Tư ONLY for his face, hair, headband and clothes. Do NOT copy its background (no riverbank, no reeds, no grey sky), do NOT copy its pose (he is not standing still holding a spear), do NOT copy its framing or light: place him inside THIS scene, doing what this prompt describes.
+Vertical 9:16, photorealistic cinematic historical film still, Thăng Long, capital of Đại Việt under the Trần dynasty, autumn 1257, misty blue dawn turning gold. Low angle from just behind the upturned terracotta eave tip of a wooden gate-tower roof, the eave tip large and sharp in the foreground: below, a small group of Mongol envoys on small sturdy long-maned horses rides in through a great gate in a thick earthen rampart, along a stone road; they wear round fur-trimmed felt hats and long dark-blue robes with fur collars and leather belts; Trần guards with spears and rattan shields stand on both sides of the gate, small in frame. Shot on Arri Alexa 35, anamorphic 35mm, fine film grain, desaturated indigo, mud-brown and misty blue-green palette. Đại Việt Lý–Trần architecture: red-brown curved tile roofs, earthen ramparts. NO Forbidden-City roofs, NO Chinese Song, Ming or Qing architecture or costumes, no flags or banners, no children, no text, no watermark.
 ```
 
-**Cảnh VN · Trại Mông Cổ ở thung lũng Vân Nam** (clip 7): lưu thành `mc1258-c1-su-gia-khong-ve-canh-VN.png`
+## Clip 1 · Sứ giả đến
+
+File Muse: `mc1258-c1-su-gia-khong-ve-1.mp4` · Ảnh khung đầu: `mc1258-c1-canh-cong.png` · **Chữ hậu kỳ:** mốc `21.03° N · 105.85° E / mùa thu 1257` (3 giây đầu); phe "Sứ giả Mông Cổ" (đỏ) 3.0–6.0s
+
 ```
-Epic aerial dusk shot of a vast camp of round felt tents in a wide mountain valley, herds of small horses, cooking fires, riders in fur-trimmed robes, layered blue mountain ridges fading into haze, a lone commander far away on a rocky ridge seen from behind, Period costume, the same in every image of this series (1257-1258): Trần soldiers wear short brown or indigo cotton jackets, loose dark trousers, bare feet, topknots or cloth headbands, round rattan shields, spears, crossbows, NO metal helmets; Mongol riders wear long fur-trimmed deel robes in brown, grey or dark blue, fur hats or leather helmets, composite bows, small horses with thick manes; no flags or banners, no readable writing, realistic, vertical 9:16.
-```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Thăng Long, capital of Đại Việt under the Trần dynasty, autumn 1257, misty blue dawn turning gold. The video starts exactly on image_1. One continuous crane shot, no cut.
 
-**Cảnh TTL · Thành Thăng Long lúc hoàng hôn, trên mặt thành** (clip 8): lưu thành `mc1258-c1-su-gia-khong-ve-canh-TTL.png`
-```
-Cinematic golden dusk shot on top of an ancient earth-and-brick citadel wall with a low parapet and torches being lit, the tiled roofs of a capital and a wide glowing river below, Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces, standing on the wall with his spear, Period costume, the same in every image of this series (1257-1258): Trần soldiers wear short brown or indigo cotton jackets, loose dark trousers, bare feet, topknots or cloth headbands, round rattan shields, spears, crossbows, NO metal helmets; Mongol riders wear long fur-trimmed deel robes in brown, grey or dark blue, fur hats or leather helmets, composite bows, small horses with thick manes; no flags or banners, no readable writing, realistic, vertical 9:16. Reference photo rule: use the attached photo of Anh Tư ONLY for his face, hair, headband and clothes. Do NOT copy its background (no riverbank, no reeds, no grey sky), do NOT copy its pose (he is not standing still holding a spear), do NOT copy its framing or light: place him inside THIS scene, doing what this prompt describes.
-```
+The Mongol envoys: a small group of riders on small sturdy long-maned horses, round fur-trimmed felt hats, long dark-blue robes with fur collars and leather belts, calm and proud.
 
-## Clip 1 · cảnh CT · Cổng thành Thăng Long rạng sáng
-File Muse đặt tên: `mc1258-c1-su-gia-khong-ve-1.mp4` · Ảnh khung đầu: `mc1258-c1-su-gia-khong-ve-canh-CT.png` (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
+RHYTHM: hoofbeats arriving into a silent city, then the whole capital revealed. If there are flags, weapons raised or any fighting, it is wrong.
+CAMERA RULE - VERY IMPORTANT: crane up reveal over the foreground eave tip of the gate-tower roof: the camera rises smoothly from behind the eave tip as the riders pass under the gate, and keeps rising until the whole city is seen.
 
-**Chỉ Dẫn chuyện nói (0.8–9.2s):** "Năm 1257, sứ giả Mông Cổ phi ngựa đến Thăng Long, mang lời đòi vua Trần thần phục." · *Muse đọc:* "Năm một nghìn hai trăm năm mươi bảy, sứ giả Mông Cổ phi ngựa đến Thăng Long, mang lời đòi vua Trần thần phục."
+0-3s, starting on image_1: the envoys ride in through the gate at a steady trot, hooves loud on the stone road; the guards turn their heads to watch them pass. Avoid: guards blocking them; fighting.
+3-7s, the camera rises over the eave tip: the riders become small, riding up the long stone road into the city; mist lies over the roofs. Avoid: any cut.
+7-10s, the camera keeps rising: the whole of Thăng Long spreads out in the golden mist, red-brown curved tile roofs, canals, a tall slender brick tower, the walled royal citadel far ahead where the road leads. Avoid: the citadel close up; flags.
 
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- Never show Anh Tư standing still full-body facing the camera holding a spear; never show a riverbank with reeds and a grey sky unless this scene is one.
-- No flags or banners, no on-screen text, no blood.
+Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Năm một nghìn hai trăm năm mươi bảy, sứ giả Mông Cổ phi ngựa đến Thăng Long, mang lời đòi vua Trần thần phục." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone. Nobody on screen speaks. Under it: hooves on stone, harness jingling, a low wind, a single deep drum and a low bamboo flute.
 
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Năm một nghìn hai trăm năm mươi bảy, sứ giả Mông Cổ phi ngựa đến Thăng Long, mang lời đòi vua Trần thần phục." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: One continuous crane up, about 6 seconds, misty dawn: it starts low on the stone road just behind the hooves of the envoys' small horses as the foreground anchor, dust and mist kicked up; the riders pass under the great gate tower; the camera rises over the gate roof and eases backward to reveal the whole citadel and the curved roofs of Thăng Long in layers of pale mist, the Red River glowing beyond, the riders now tiny on the road inside. Crane move, done right: a real physical rise with a slight backward boom, one continuous slow ascent of about 6 seconds; keep one foreground anchor in frame at the start (a bamboo stake, the rampart edge, a shoulder) so the parallax proves the height; the main figure stays the same person and simply grows smaller; never fake it with a tilt-up, a zoom-out or a cut to a wide shot. This overrides any handheld note. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. Mist: light, two or three paler layers drifting slowly, the main figure always clear and readable; never a white wall that hides him. SCENE CT (keep IDENTICAL in every clip of this scene): the great wooden gate tower of the Thăng Long citadel at misty dawn in 1257, a curved tiled roof over a thick earth-and-brick wall, a stone-paved road leading in, Trần guards with spears and rattan shields on both sides; a small group of Mongol envoys on small sturdy horses rides in through the gate; Anh Tư stands guard on the left side of the gate. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, autumn 1257, before the Mongol invasion. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: hooves on stone, horses snorting, dawn birds, a low gong far inside; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: the whole capital in the dawn mist, the envoys tiny inside the gate, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-**Chữ chú thích phe (hậu kỳ chèn, Muse không tạo chữ):** "Sứ giả Mông Cổ" (ô đỏ, Mông Cổ) 2–5.6s
-
-
-## Clip 2 · cảnh CT · Cổng thành Thăng Long rạng sáng
-File Muse đặt tên: `mc1258-c1-su-gia-khong-ve-2.mp4` · Ảnh khung đầu: `mc1258-c1-su-gia-khong-ve-canh-CT.png` (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
-
-**Chỉ Anh Tư nói (0.4–9.2s):** "Đoàn sứ đi qua, ngựa thấp mà khỏe, người ngồi trên mặt lạnh như tiền. Em đứng gác… em cũng lạnh."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- Never show Anh Tư standing still full-body facing the camera holding a spear; never show a riverbank with reeds and a grey sky unless this scene is one.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Đoàn sứ đi qua, ngựa thấp mà khỏe, người ngồi trên mặt lạnh như tiền. Em đứng gác, em cũng lạnh." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: medium shot, 50mm, golden dawn light from the side, rack focus: the last envoy rides past in the soft foreground; focus pulls to Anh Tư standing guard at the gate, stiff as a post, spear upright; he lets out a breath when the riders have passed, shivers, and speaks to the camera; in the background guards close a side door, a dog trots past; only Anh Tư speaks. Rack focus, done right: locked camera, no zoom; focus pulls over about two seconds from one named plane to the other, one plane going soft as the other comes sharp; nothing morphs. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. SCENE CT (keep IDENTICAL in every clip of this scene): the great wooden gate tower of the Thăng Long citadel at misty dawn in 1257, a curved tiled roof over a thick earth-and-brick wall, a stone-paved road leading in, Trần guards with spears and rattan shields on both sides; a small group of Mongol envoys on small sturdy horses rides in through the gate; Anh Tư stands guard on the left side of the gate. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, autumn 1257, before the Mongol invasion. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: hooves on stone, horses snorting, dawn birds, a low gong far inside; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: Anh Tư shivering at his post after the riders pass, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
+Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, perfectly smooth crane-up with a foreground anchor, natural highlight roll-off, misty blue dawn turning gold, slightly desaturated palette of indigo, mud-brown and misty blue-green. Đại Việt Lý–Trần architecture: red-brown curved tile roofs with upturned eave tips, terracotta ridge ornaments, earthen ramparts. NO Forbidden-City roofs, NO Chinese Song, Ming or Qing architecture or costumes, NO Japanese or Korean clothes, no flags or banners, no blood, no children, no text, no watermark.
 ```
 
-## Clip 3 · cảnh DT · Điện triều Trần
-File Muse đặt tên: `mc1258-c1-su-gia-khong-ve-3.mp4` · Ảnh khung đầu: `mc1258-c1-su-gia-khong-ve-canh-DT.png`
+## Ảnh khung đầu clip 2: `mc1258-c1-canh-dien.png`
 
-**Chỉ Dẫn chuyện nói (0.8–9.2s):** "Trong điện, sứ giả đọc thư: Đại Việt phải mở đường và quy phục. Cả điện im phăng phắc."
-
-**Video (Muse)**
 ```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Trong điện, sứ giả đọc thư: Đại Việt phải mở đường và quy phục. Cả điện im phăng phắc." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: Static, perfectly symmetrical wide of the great hall, low-key with golden shafts of light through the high windows as the only source, dust hanging in the beams: the envoy, seen only from behind, holds the unrolled letter in the centre; the rows of kneeling officials do not move; the king far away on the dais, small and blurred; then a very slow push-in down the centre aisle toward the envoy's back. Push-in, done right: the camera physically moves closer, slow and steady over about 6 seconds, true parallax; not a zoom, no cut. Locked-off shot, done right: the camera is perfectly still as if on a heavy tripod, no drift, no breathing, no zoom; only the people, the water and the light move. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. SCENE DT (keep IDENTICAL in every clip of this scene): a great wooden hall of the Trần court in 1257, red-lacquered columns in two long rows, golden morning shafts of light through high lattice windows, dust hanging in them; officials in dark robes kneel in rows on both sides; far at the end on a raised dais the king sits, small and blurred; in the middle of the hall a Mongol envoy in a fur-trimmed robe stands seen only from behind, holding an unrolled letter with only blurred marks. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, autumn 1257, before the Mongol invasion. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: silence, robes rustling, a far gong, a low drone; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: the envoy from behind in the shaft of light, the silent hall, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-**Chữ chú thích phe (hậu kỳ chèn, Muse không tạo chữ):** "Triều đình nhà Trần" (ô chàm, Trần) 0.6–4.2s · "Sứ giả Mông Cổ" (ô đỏ, Mông Cổ) 4.6–8.4s
-
-
-## Clip 4 · cảnh DT · Điện triều Trần
-File Muse đặt tên: `mc1258-c1-su-gia-khong-ve-4.mp4` · Ảnh khung đầu: `mc1258-c1-su-gia-khong-ve-canh-DT.png`
-
-**Chỉ Dẫn chuyện nói (0.8–9.2s):** "Vua Trần không nhận lời. Sứ giả bị giam lại, còn cả nước được lệnh sửa sang khí giới."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Vua Trần không nhận lời. Sứ giả bị giam lại, còn cả nước được lệnh sửa sang khí giới." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: Low angle, 35mm, camera slightly below eye height, golden shafts of light: two Trần guards step in from both sides of the frame and stand beside the envoy, who is seen only from behind; he slowly rolls up his letter; the officials rise from their knees together in silhouette against the bright windows; the king remains far and blurred; nobody is touched roughly. Low angle, done right: camera only slightly below eye height, tilted up, sky in frame, the figure monumental; never a worm's-eye view of boots or nostrils. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. SCENE DT (keep IDENTICAL in every clip of this scene): a great wooden hall of the Trần court in 1257, red-lacquered columns in two long rows, golden morning shafts of light through high lattice windows, dust hanging in them; officials in dark robes kneel in rows on both sides; far at the end on a raised dais the king sits, small and blurred; in the middle of the hall a Mongol envoy in a fur-trimmed robe stands seen only from behind, holding an unrolled letter with only blurred marks. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, autumn 1257, before the Mongol invasion. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: silence, robes rustling, a far gong, a low drone; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: the officials rising in silhouette, the envoy between two guards, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
+Vertical 9:16, photorealistic cinematic historical film still, the great wooden throne hall of the Trần court in Thăng Long, autumn 1257, perfectly symmetrical composition down the central aisle: red-lacquered ironwood columns on stone lotus bases in two rows, golden shafts of morning light falling through high lattice windows with dust hanging in the air, court officials in dark indigo and brown robes with black caps kneeling in silent rows on both sides; far away at the end, on a raised dais, a small soft-focus seated figure, no face visible; in the middle of the aisle, seen from behind, a Mongol envoy in a round fur-trimmed felt hat and long dark-blue robe holding a rolled letter. Shot on Arri Alexa 35, anamorphic 35mm, fine film grain, desaturated palette. NO Forbidden-City interior, NO yellow dragon robes, NO Chinese Song, Ming or Qing costumes, no flags, no text, no watermark.
 ```
 
-## Clip 5 · cảnh NG · Cổng ngục giam sứ
-File Muse đặt tên: `mc1258-c1-su-gia-khong-ve-5.mp4` · Ảnh khung đầu: `mc1258-c1-su-gia-khong-ve-canh-NG.png` (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
+## Clip 2 · Thư đòi thần phục
 
-**Chỉ Cai đội nói (0.4–9.2s):** "Thằng Tư! Từ hôm nay mày canh ngục sứ giả. Không cho ai vào, không cho ai ra!"
+File Muse: `mc1258-c1-su-gia-khong-ve-2.mp4` · Ảnh khung đầu: `mc1258-c1-canh-dien.png` · **Chữ phe:** "Triều đình nhà Trần" (chàm) 0.6–3.4s; "Sứ giả Mông Cổ" (đỏ) 4.0–6.8s
 
-**Video (Muse)**
 ```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- Never show Anh Tư standing still full-body facing the camera holding a spear; never show a riverbank with reeds and a grey sky unless this scene is one.
-- No flags or banners, no on-screen text, no blood.
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the throne hall of the Trần court in Thăng Long, autumn 1257, golden shafts of morning light. The video starts exactly on image_1. Three shots with hard cuts.
 
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY THE SQUAD LEADER speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Thằng Tư! Từ hôm nay mày canh ngục sứ giả. Không cho ai vào, không cho ai ra!" Voice: a clipped, gruff male voice in his 40s, Northern Vietnamese accent, short commands, low and tense. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: medium shot, 50mm, dappled autumn light through the frangipani leaves: the squad leader slams the bar across the heavy door, turns and points two fingers at his own eyes and then at Anh Tư, stern; Anh Tư stays out of frame; only the squad leader speaks. Dappled light: sun through real leaves overhead, irregular leaf-shaped patches moving gently on faces and clothes. SCENE NG (keep IDENTICAL in every clip of this scene): a small walled courtyard inside the citadel in autumn 1257: a heavy wooden door with a bar, a thatched guard shelter, a big old frangipani tree, a stone water jar; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet stands by the door; Anh Tư on guard with a spear. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, autumn 1257, before the Mongol invasion. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: crickets, wind in the tree, a far gong, footsteps; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: the squad leader pointing, the barred door behind him, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
+The Mongol envoy: around 40, weathered face, thin moustache, round fur-trimmed felt hat, long dark-blue robe with a fur collar, leather belt. The figure on the dais stays tiny, far away and soft-focus the whole time; he never speaks and his face is never seen.
 
-## Clip 6 · cảnh NG · Cổng ngục giam sứ
-File Muse đặt tên: `mc1258-c1-su-gia-khong-ve-6.mp4` · Ảnh khung đầu: `mc1258-c1-su-gia-khong-ve-canh-NG.png` (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
+RHYTHM: a letter is unrolled and the whole hall holds its breath. If anyone on screen moves their lips, it is wrong.
+SYMMETRY RULE - VERY IMPORTANT: shots 1 and 3 are perfectly symmetrical down the central aisle.
 
-**Chỉ Anh Tư nói (0.8–9.2s):** "Canh ngày, canh đêm. Sứ giả không trốn được… còn em thì không được về ăn cơm nhà."
+Shot 1, 0-3s, symmetrical wide shot, 35mm, slow dolly forward down the aisle behind the envoy: he stops in the centre and lifts the rolled letter. Avoid: the dais figure close up.
+Shot 2, 3-6.5s, hard cut, close-up of the envoy's hands in profile, 85mm, locked: he unrolls a long paper letter; the writing is unreadable brush marks in soft focus; dust drifts through a shaft of light across the paper. Avoid: readable text.
+Shot 3, 6.5-10s, hard cut, symmetrical wide shot from high above the aisle, locked: the envoy stands alone in the centre; the rows of kneeling officials stay completely still; the light shafts do not move; total silence. Avoid: anyone moving; flags.
 
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- Never show Anh Tư standing still full-body facing the camera holding a spear; never show a riverbank with reeds and a grey sky unless this scene is one.
-- No flags or banners, no on-screen text, no blood.
+Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Trong điện, sứ giả đọc thư: Đại Việt phải mở đường và quy phục. Cả điện im phăng phắc." The same calm, deep Northern baritone narrator. Nobody on screen moves their lips. Under it: the dry rustle of the paper, footsteps on wooden floor, then near-silence with one low held cello note.
 
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Canh ngày, canh đêm. Sứ giả không trốn được, còn em thì không được về ăn cơm nhà." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: Camera LOCKED, medium-wide of the courtyard, time-lapse: days and nights flash by, the frangipani drops its leaves, rain comes and goes, the shadows swing across the yard; the barred door never opens; Anh Tư stands by the door, sits, dozes against the wall, is woken by the squad leader, stands again, over and over; Anh Tư's voice is heard as an off-screen voice-over, his lips do not need to move. Time-lapse, done right: the camera and the geography stay fixed, only light, cloud shadows and the flowing lines of tiny people move; no camera shake, no morphing buildings. This overrides any handheld note. Rain, done right: drops backlit so they read as silver streaks, ground wet and reflecting the light, drops the right size. SCENE NG (keep IDENTICAL in every clip of this scene): a small walled courtyard inside the citadel in autumn 1257: a heavy wooden door with a bar, a thatched guard shelter, a big old frangipani tree, a stone water jar; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet stands by the door; Anh Tư on guard with a spear. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, autumn 1257, before the Mongol invasion. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: crickets, wind in the tree, a far gong, footsteps; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: Anh Tư dozing against the wall at dusk, the door still barred, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
+Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, symmetrical formal framing, golden dust in light shafts, deep shadows, slightly desaturated palette of indigo, lacquer red-brown and warm gold. Đại Việt Lý–Trần court: red-lacquered ironwood columns on stone lotus bases, officials in dark indigo and brown robes with black caps. NO Forbidden-City interior, NO yellow dragon robes, NO Chinese Song, Ming or Qing costumes, NO Japanese or Korean clothes, no flags, no blood, no children, no text, no watermark.
 ```
 
-## Clip 7 · cảnh VN · Trại Mông Cổ ở thung lũng Vân Nam
-File Muse đặt tên: `mc1258-c1-su-gia-khong-ve-7.mp4` · Ảnh khung đầu: `mc1258-c1-su-gia-khong-ve-canh-VN.png`
+## Clip 3 · Không nhận lời, cả nước sửa khí giới
 
-**Chỉ Dẫn chuyện nói (0.8–9.2s):** "Trong khi đó, ở Vân Nam, tướng Mông Cổ Ngột Lương Hợp Thai đợi mãi không thấy sứ về."
+File Muse: `mc1258-c1-su-gia-khong-ve-3.mp4` · Không có ảnh khung đầu
 
-**Video (Muse)**
 ```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Thăng Long and the Đại Việt countryside, autumn 1257. Three shots with hard cuts, each cut landing on a hammer beat.
 
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.8s to 9.2s ONLY the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Trong khi đó, ở Vân Nam, tướng Mông Cổ Ngột Lương Hợp Thai đợi mãi không thấy sứ về." Voice: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary style, OFF-SCREEN voice-over; nobody on screen moves their lips. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: Aerial, very high, slow and level, golden dusk: the vast Mongol camp in the mountain valley reads like a map, rows of round felt tents, herds of horses moving like dark water, cooking smoke rising in many thin columns, layered blue ridges fading into haze to the south; at the end the camera drifts toward the lone commander far away on the rocky ridge, seen only from behind, a dark silhouette against the sunset, looking south. Aerial, done right: the camera stays high and flies slowly and level, horizon stable, the land reads like a map, people are only small specks, scale first; no snap zoom, never dive down into the scene. This overrides any handheld note. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. Smoke only from a visible source (fire, torch, kitchen, burning store), lit from the side or behind so the volume shows; faces stay clean; far crowds appear late and soft through it. SCENE VN (keep IDENTICAL in every clip of this scene): a Mongol camp in a wide mountain valley of Yunnan at dusk in 1257: round felt tents in long rows, herds of small horses, cooking fires, layered blue mountain ridges fading into haze; on a rocky ridge above the camp the Mongol commander stands far away, seen only from behind, looking south. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, autumn 1257, before the Mongol invasion. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: wind, horses, a far throat-song hum, an original epic orchestral score with thundering war drums, low male choir, low strings, horns and a bamboo flute motif low; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: the commander's silhouette on the ridge above the vast camp, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-**Chữ chú thích phe (hậu kỳ chèn, Muse không tạo chữ):** "Quân Mông Cổ ở Vân Nam" (ô đỏ, Mông Cổ) 0.8–4.6s
+The Mongol envoys: round fur-trimmed felt hats, long dark-blue robes with fur collars; dignified, walking upright, never bound, never pushed.
 
+RHYTHM: a refusal, then the whole country starts hammering. If anyone is struck, bound or hurt, it is wrong.
 
-## Clip 8 · cảnh TTL · Thành Thăng Long lúc hoàng hôn, trên mặt thành
-File Muse đặt tên: `mc1258-c1-su-gia-khong-ve-8.mp4` · Ảnh khung đầu: `mc1258-c1-su-gia-khong-ve-canh-TTL.png` (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
+Shot 1, 0-3.5s, high angle, 35mm, slow crane down: on the wide stone steps outside the throne hall, the envoys walk down slowly between two lines of Trần guards with spears held upright, escorted away, their backs straight. Avoid: chains; ropes; violence.
+Shot 2, 3.5-7s, hard cut on a hammer strike, close-up, 50mm, low angle: in a village forge, a smith in a brown cotton tunic hammers a glowing spearhead on an anvil, sparks bursting into the dark. Avoid: modern tools.
+Shot 3, 7-10s, hard cut on the next hammer strike, wide shot, 24mm, slow push-in: on a riverbank boatyard at golden hour, men in brown and indigo cotton plane long wooden planks and fit the ribs of a new war boat, a second boat behind. Avoid: flags; text.
 
-**Chỉ Anh Tư nói (0.4–9.2s):** "Sứ không về, thì giặc sẽ tự đến. Cai đội bảo: mày canh ngục giỏi… mai ra biên giới canh tiếp."
+Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Vua Trần không nhận lời. Sứ giả bị giam lại, còn cả nước được lệnh sửa sang khí giới." The same calm, deep Northern baritone narrator. Nobody on screen speaks. Under it: footsteps on stone, then hammer strikes on iron in rhythm, the hiss of quenching, adzes on wood, a rising drum pattern following the hammer.
 
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- Never show Anh Tư standing still full-body facing the camera holding a spear; never show a riverbank with reeds and a grey sky unless this scene is one.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Sứ không về, thì giặc sẽ tự đến. Cai đội bảo: mày canh ngục giỏi, mai ra biên giới canh tiếp." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: One continuous shot, golden dusk: medium, 50mm, Anh Tư stands on the citadel wall as torches are lit along the walkway; the squad leader walks past behind him and drops a travel bundle into his arms; Anh Tư looks at the bundle, then at the camera; then a slow crane up and backward, with the torch on the parapet as the foreground anchor, reveals the whole citadel, the roofs of Thăng Long and the glowing Red River, Anh Tư tiny on the wall; only Anh Tư speaks. Crane move, done right: a real physical rise with a slight backward boom, one continuous slow ascent of about 6 seconds; keep one foreground anchor in frame at the start (a bamboo stake, the rampart edge, a shoulder) so the parallax proves the height; the main figure stays the same person and simply grows smaller; never fake it with a tilt-up, a zoom-out or a cut to a wide shot. This overrides any handheld note. Golden hour: low sun, warm amber light raking sideways, long shadows, soft horizontal flare; never a high midday sun, never an orange-tinted noon. SCENE TTL (keep IDENTICAL in every clip of this scene): the top of the earth-and-brick citadel wall of Thăng Long at golden dusk in 1257, a walkway with a low parapet, torches being lit along it; below, the roofs of the capital and the wide Red River glowing; Anh Tư stands on the wall with his spear; the squad leader walks past behind him. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, autumn 1257, before the Mongol invasion. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: wind on the wall, torches catching, far bells, the bamboo flute motif; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: the whole capital at dusk with torches along the walls, Anh Tư tiny with his bundle, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
-**Chữ chú thích phe (hậu kỳ chèn, Muse không tạo chữ):** "Kinh thành Thăng Long" (ô chàm, Trần) 0.6–4s
-
-
-## Đăng TikTok
-
-**Hook** (chữ to ở giây đầu, dùng luôn làm chữ trên ảnh bìa):
-```
-Sứ giặc đến đòi hàng… / vua sai giam lại
+Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, natural highlight roll-off, firelight and golden-hour light, slightly desaturated palette of indigo, mud-brown and ember orange. Đại Việt villagers: topknots or cloth turbans, brown and indigo cotton, bare feet. NO Chinese Song, Ming or Qing costumes, NO Japanese or Korean clothes, no flags or banners, no blood, no children, no text, no watermark.
 ```
 
-Hook dự phòng:
+## Ảnh khung đầu clip 4: `mc1258-c1-canh-nguc.png`
+
+Đính kèm `anh_tu_ref.png`.
+
 ```
-Sứ không về / thì giặc tự đến
+Vertical 9:16, photorealistic cinematic historical film still, inside a guarded wooden jail house in Thăng Long, autumn 1257, warm morning light. Locked side-on medium-wide shot: on the right, behind a wall of thick vertical ironwood bars, a Mongol envoy (around 40, weathered face, thin moustache, round fur-trimmed felt hat, long dark-blue robe with a fur collar) sits cross-legged on a straw mat, upright and calm, eyes half closed; on the left, outside the bars, Anh Tư (the same man as the attached photo: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot) sits upright on a low wooden stool with a spear across his knees, a small dented bronze pot on the floor by his feet; sunlight through the bars throws long stripes of light and shadow across both men. Shot on Arri Alexa 35, 35mm lens, fine film grain, desaturated palette. NO Chinese Song, Ming or Qing costumes, no chains, no flags, no text, no watermark.
 ```
 
-**Tiêu đề:**
+## Clip 4 · Canh ngục: em cũng lạnh
+
+File Muse: `mc1258-c1-su-gia-khong-ve-4.mp4` · Ảnh khung đầu: `mc1258-c1-canh-nguc.png` · Đính kèm: `anh_tu_ref.png`
+
 ```
-Sứ giả không về | Mông Cổ 1258 tập 1/10
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, inside a guarded wooden jail house in Thăng Long, autumn 1257. The video starts exactly on image_1. Three shots on EXACTLY the same locked framing, joined by hard cuts: morning, late afternoon, night.
+
+Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The envoy: around 40, weathered face, thin moustache, round fur-trimmed felt hat, long dark-blue robe with a fur collar; dignified.
+
+RHYTHM: the envoy never changes; the guard slowly falls apart. If the camera moves or the framing changes between shots, it is wrong.
+LOCKED FRAME RULE - VERY IMPORTANT: the camera, the bars, the envoy's position and posture are identical in all three shots; only the light and Anh Tư change. Only Anh Tư's mouth moves.
+
+Shot 1, 0-3.5s, morning, warm sunlight striping through the bars: Anh Tư sits upright on his stool, spear across his knees, and turns his head to the camera to speak; the envoy sits motionless, eyes half closed. Avoid: grinning.
+Shot 2, 3.5-6.5s, hard cut, late afternoon, long orange light stripes: the envoy exactly the same; Anh Tư now slumped, chin on his fist, glancing sideways at the envoy, then at the camera. Avoid: the envoy moving.
+Shot 3, 6.5-10s, hard cut, night, one small oil lamp on the floor throwing flickering stripes of light through the bars: the envoy still exactly the same, calm; Anh Tư hunched with a straw mat wrapped round his shoulders, shivering, the bronze pot by his feet, giving the camera a flat look. Avoid: slapstick; grinning.
+
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Em canh ngục sứ giả. Ông ấy mặt lạnh như tiền, ngồi im cả ngày… em cũng lạnh." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, dry humor, quiet. Nobody else speaks. Under it: birds in the morning, cicadas in the afternoon, crickets and a cold wind whistling through the bars at night, a small sparse đàn bầu line.
+
+Style: shot on Arri Alexa 35 with a 35mm lens, fine 35mm film grain, locked tripod, hard stripes of light and shadow through wooden bars, real skin texture, natural fabric wrinkles, slightly desaturated palette of indigo, mud brown and lamp amber. Natural small reactions, no grinning, no winking. NO Chinese Song, Ming or Qing costumes, NO Japanese or Korean clothes, no chains, no flags, no blood, no children, no text, no watermark.
 ```
 
-**Mô tả và hashtag:**
+## Clip 5 · Cao trào: ở Vân Nam, ngựa được thắng yên
+
+File Muse: `mc1258-c1-su-gia-khong-ve-5.mp4` · Không có ảnh khung đầu · Đính kèm: `linh_mong_co_sheet.png`, `ngua_mong_co_sheet.png` · **Chữ phe:** "Quân Mông Cổ · Vân Nam" (đỏ) 0.6–3.6s
+
 ```
-Năm 1257, sứ giả Mông Cổ phi ngựa đến Thăng Long đòi vua Trần thần phục 🐎 Vua Trần không nhận lời: giam sứ lại, cả nước sửa sang khí giới. Ở Vân Nam, tướng Mông Cổ đợi mãi không thấy sứ về… Còn Anh Tư: canh ngục giỏi quá, được thưởng ra biên giới canh tiếp. Đây là tập 1/10 của loạt Mông Cổ 1258. Nếu là vua Trần, bạn có giam sứ giả không? 👇
-#povlichsu #POV #lichsuvietnam #xuhuong #fyp #mongco1258 #khangchienchongmongco #anhtu #nhatran
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, a Mongol army camp in a high mountain valley of Yunnan, late autumn 1257, cold steel-blue dusk with low cloud. Three shots with hard cuts, building in tension.
+
+The young Mongol soldier is the same young man as image_1: around 20, wind-burned cheeks, narrow tired eyes, thin, round fur hat with ear flaps, worn leather lamellar vest over a faded blue robe. His horse is the same horse as image_2: a small sturdy dun Mongol horse with a long shaggy mane and a small bronze bell tied to its bridle.
+
+RHYTHM: a long wait turning into movement; the drums decide. If there are flags, a battle, or a crowd counted in numbers, it is wrong.
+PEOPLE RULE - VERY IMPORTANT: the general is only a small dark silhouette seen from behind, far away; no face. Nobody on screen speaks.
+
+Shot 1, 0-3.5s, high aerial drone, slow forward drift: felt tents scattered along a misty valley floor, thin smoke from fires, herds of small horses grazing; the mountains closing in, cold. Avoid: flags; banners.
+Shot 2, 3.5-6s, hard cut, long lens 135mm, locked: on a rocky ridge above the camp, the small dark silhouette of a Mongol general seen from behind, cloak moving in the wind, looking south at the clouds; he does not move. Avoid: his face; other figures near him.
+Shot 3, 6-10s, hard cut, low tracking shot along a line of horses at knee height, 35mm, moving right: hands tighten saddle girths, breath steams from the horses' noses; the track ends on the young soldier fastening the saddle on his dun horse; the small bronze bell on the bridle trembles; he looks up toward the south, tired, unsure. Avoid: weapons raised; any cut after this.
+
+Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Ở Vân Nam, tướng Mông Cổ đợi mãi không thấy sứ về. Ngựa trong trại bắt đầu được thắng yên." The same calm, deep Northern baritone narrator, graver now. Nobody on screen speaks. Under it: cold wind, horses snorting, leather creaking, a Mongol throat-singing drone and horsehead fiddle building, war drums starting slow at 3.5s and doubling at 6s, one small bell ringing clearly at 8s.
+
+Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, natural highlight roll-off, cold steel-blue dusk, low cloud, slightly desaturated palette of steel blue, felt brown and dun. 13th-century Mongol dress: round fur hats, long robes with fur collars, leather lamellar vests. NO Japanese samurai armour, NO Chinese armour, no flags or banners, no blood, no children, no text, no watermark.
 ```
 
-**Bình luận ghim:**
+## Ảnh khung đầu clip 6: `mc1258-c1-canh-mat-thanh.png`
+
+Đính kèm `cai_doi_sheet.png`, `anh_tu_ref.png`.
+
 ```
-Tập 2: "Sửa khí giới cả nước" ⚔️
+Vertical 9:16, photorealistic cinematic historical film still, on top of the earthen rampart of Thăng Long at sunset, autumn 1257, warm golden light low from the left. Foreground, large and slightly out of focus: the back of Anh Tư's head and shoulder (small topknot under a faded brown headband, dark-brown cotton tunic, spear upright); in sharp focus facing him and the camera, the squad leader (the man in the first attached image: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic, rattan shield on his back); behind them the rampart walkway with a few distant guards, red-brown roofs of the city below, far to the north hazy blue mountains. Shot on Arri Alexa 35, anamorphic 35mm, fine film grain, golden palette. NO Forbidden-City roofs, NO Chinese Song, Ming or Qing costumes, no flags, no text, no watermark.
 ```
 
-**Mẫu trả lời 60 phút đầu:**
-1. (Hỏi giam sứ) "Toàn thư chép vua Trần Thái Tông sai giam sứ Mông Cổ năm 1257, rồi cho cả nước sửa sang khí giới."
-2. (Hỏi Ngột Lương Hợp Thai) "Tướng Mông Cổ chỉ huy cuộc tiến quân từ Vân Nam năm 1257–1258."
+## Clip 6 · Kết: mai ra biên giới canh tiếp
 
-Khi đăng: bật nhãn "Nội dung do AI tạo".
+File Muse: `mc1258-c1-su-gia-khong-ve-6.mp4` · Ảnh khung đầu: `mc1258-c1-canh-mat-thanh.png` · Đính kèm: `cai_doi_sheet.png`, `anh_tu_ref.png` · **Chữ phe:** "Kinh thành Thăng Long" (chàm) 0.6–3.4s
 
-## Đăng YouTube Shorts
-
-**Tiêu đề:**
 ```
-Sứ giả không về | Mông Cổ 1258 tập 1/10 #Shorts
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, on top of the earthen rampart of Thăng Long at sunset, autumn 1257, warm golden light. The video starts exactly on image_1. One shot turning into a grand crane-up, no cut.
+
+The squad leader is the same man as image_2: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic. Anh Tư is the same man as image_3, seen ONLY from behind: small topknot under a faded brown headband, dark-brown cotton tunic, spear.
+
+RHYTHM: a dry order, then the whole country waiting under the sunset. If Anh Tư's face is seen or he speaks, it is wrong.
+ONE VOICE RULE - VERY IMPORTANT: only the squad leader's mouth moves.
+ENDING RULE - VERY IMPORTANT: the clip ends high above the rampart: the whole city in golden haze, the Red River, the blue mountains far to the north, Anh Tư a tiny figure on the wall looking north.
+
+0-4s, over-the-shoulder from behind Anh Tư, locked: the squad leader speaks to him flatly, then points north with his chin; at "mai ra biên giới" Anh Tư's shoulders drop slowly. Avoid: Anh Tư turning to the camera; a smile.
+4-10s, crane up reveal over the foreground rampart edge: the camera rises up and back; the squad leader walks away along the wall; Anh Tư stays, turns to face north; the city opens out below in the sunset, the Red River with sails, rice fields, and far to the north the hazy blue mountains; Anh Tư becomes a tiny figure. Avoid: flags; any cut.
+
+Audio: only the squad leader speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Sứ không về thì giặc sẽ tự đến. Mày canh ngục giỏi, mai ra biên giới canh tiếp." His voice: a gruff, gravelly male voice around 45, Northern accent, blunt and dry, not shouting. Nobody else speaks. Under it: evening wind on the wall, swallows, a distant temple bell, the music swelling to a wide orchestral theme with đàn bầu and deep drums, holding one long note to the end.
+
+Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, perfectly smooth grand crane-up with a foreground anchor, natural highlight roll-off, warm golden sunset, slightly desaturated palette of terracotta red-brown, indigo and misty blue-green. Đại Việt Lý–Trần architecture: red-brown curved tile roofs with upturned eave tips, earthen ramparts. NO Forbidden-City roofs, NO Chinese Song, Ming or Qing architecture or costumes, NO Japanese pagodas, no flags or banners, no blood, no children, no text, no watermark.
 ```
+
+## Đăng
+
+**Tiêu đề:** `Sứ giả không về | Mông Cổ 1258 tập 1/10`
 
 **Mô tả:**
 ```
-Năm 1257, sứ giả Mông Cổ phi ngựa đến Thăng Long đòi vua Trần thần phục 🐎 Vua Trần không nhận lời: giam sứ lại, cả nước sửa sang khí giới. Ở Vân Nam, tướng Mông Cổ đợi mãi không thấy sứ về… Còn Anh Tư: canh ngục giỏi quá, được thưởng ra biên giới canh tiếp. Tập của loạt Mông Cổ 1258.
-
-Video do AI tạo, dựa trên sử liệu (Đại Việt sử ký toàn thư, Nguyên sử); nhân vật Anh Tư và lời thoại là hư cấu.
-
-#Shorts #povlichsu #lichsuvietnam #mongco1258 #anhtu #nhatran
+Năm 1257, sứ giả Mông Cổ đến Thăng Long đòi vua Trần thần phục và mở đường. Vua Trần không nhận lời, giam sứ lại, xuống chiếu cho cả nước sửa sang khí giới. Anh Tư được giao canh ngục… và từ đó không được về ăn cơm nhà 😅
+Theo bạn, giam sứ giặc là gan hay là liều? 👇
+#povlichsu #POV #lichsuvietnam #mongco1258 #khangchienchongmongco #nhatran #anhtu
 ```
 
-**Thẻ:**
-```
-sứ giả mông cổ, trần thái tông, ngột lương hợp thai, 1257, nhà trần, kháng chiến chống mông cổ, đông bộ đầu, mông cổ 1258, trần thái tông, trần thủ độ, lịch sử việt nam, pov lịch sử, anh tư, đại việt, shorts
-```
+**YouTube Shorts:** tiêu đề `Sứ giả không về · Mông Cổ 1258 tập 1 #Shorts`. Mô tả như trên, thêm: "Video do AI tạo, dựa trên Đại Việt sử ký toàn thư và Nguyên sử; Anh Tư và lời thoại là hư cấu."
 
-Mục **"Sử dụng AI"** (AI use) trong phần Thuộc tính chọn **Có**.
+**Bình luận ghim:** `Mai 12h: "Kỵ binh trâu" 🐃 · 19h: "Sửa khí giới cả nước". Cậu lính trẻ với con ngựa đeo chuông kia sẽ còn gặp lại…`
 
-## Đăng Facebook
+**Facebook:** đăng bản 40 giây (`mc1258-c1-su-gia-khong-ve-40s.plan.txt`, clip 1, 4, 5, 6), cuối caption ghi "Bản đầy đủ trên YouTube".
 
-**Caption:**
-```
-Cả nhà ơi, 19h tối nay có tập Mông Cổ 1258: sứ giả không về 🐎
+**Trả lời bình luận hay gặp:**
+- "Giam sứ là trái lệ?": "Sử chép vua Trần sai giam sứ (Đại Việt sử ký toàn thư). Thời ấy Mông Cổ đòi mở đường để đánh Tống; nhận lời là mất nước."
+- "Tướng Mông Cổ tên gì?": "Sử ghi là Ngột Lương Hợp Thai (Uriyangqadai). Kênh không nêu tên đối phương trong video, chỉ ghi ở đây cho bạn tra."
 
-Năm 1257, sứ giả Mông Cổ phi ngựa đến Thăng Long đòi vua Trần thần phục 🐎 Vua Trần không nhận lời: giam sứ lại, cả nước sửa sang khí giới. Ở Vân Nam, tướng Mông Cổ đợi mãi không thấy sứ về… Còn Anh Tư: canh ngục giỏi quá, được thưởng ra biên giới canh tiếp.
+Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
-Nếu là vua Trần, bạn có giam sứ giả không? 👇
+## Chữ trên video
 
-#MongCo1258 #KhangChienChongMongCo #POVMotNgayODaiViet #LichSuVietNam
-```
-
-Đăng dạng **Reel**, cùng một bản với TikTok và YouTube. Bật "Thông tin về AI".
-
-## Chữ trên video (mình chèn ở hậu kỳ)
-
-```
-# Dựng: python3 ../tools/tiktok.py mc1258-c1-su-gia-khong-ve.plan.txt mc1258-c1-su-gia-khong-ve.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: Sứ giặc đến đòi hàng… / vua sai giam lại
-end: Follow để xem / Sửa khí giới cả nước →
-nhan: AI tái hiện · lời thoại hư cấu
-end_giay: 1.6
-chuyen: fade 0.3
-
-clip: mc1258-c1-su-gia-khong-ve-1.mp4 | Thăng Long · năm 1257
-clip: mc1258-c1-su-gia-khong-ve-2.mp4 | 
-clip: mc1258-c1-su-gia-khong-ve-3.mp4 | Điện triều Trần
-clip: mc1258-c1-su-gia-khong-ve-4.mp4 | 
-clip: mc1258-c1-su-gia-khong-ve-5.mp4 | 
-clip: mc1258-c1-su-gia-khong-ve-6.mp4 | 
-clip: mc1258-c1-su-gia-khong-ve-7.mp4 | Vân Nam · cuối năm 1257
-clip: mc1258-c1-su-gia-khong-ve-8.mp4 |  | chuyen=fadeblack:0.5
-
-sub: 1 | 0.8-9.2 | Năm 1257, / sứ giả Mông Cổ / phi ngựa đến Thăng Long, / mang lời đòi / vua Trần thần phục.
-sub: 2 | 0.4-9.2 | Đoàn sứ đi qua, / ngựa thấp mà khỏe, / người ngồi trên / mặt lạnh như tiền. / Em đứng gác… / em cũng lạnh.
-sub: 3 | 0.8-9.2 | Trong điện, / sứ giả đọc thư: / Đại Việt phải mở đường / và quy phục. / Cả điện / im phăng phắc.
-sub: 4 | 0.8-9.2 | Vua Trần / không nhận lời. / Sứ giả bị giam lại, / còn cả nước / được lệnh / sửa sang khí giới.
-sub: 5 | 0.4-9.2 | Thằng Tư! / Từ hôm nay / mày canh ngục sứ giả. / Không cho ai vào, / không cho ai ra!
-sub: 6 | 0.8-9.2 | Canh ngày, / canh đêm. / Sứ giả không trốn được… / còn em / thì không được về / ăn cơm nhà.
-sub: 7 | 0.8-9.2 | Trong khi đó, / ở Vân Nam, / tướng Mông Cổ / Ngột Lương Hợp Thai / đợi mãi / không thấy sứ về.
-sub: 8 | 0.4-9.2 | Sứ không về, / thì giặc sẽ tự đến. / Cai đội bảo: / mày canh ngục giỏi… / mai ra biên giới / canh tiếp.
-
-chu: 1 | 2.0-5.6 | Sứ giả Mông Cổ | tong
-chu: 3 | 0.6-4.2 | Triều đình nhà Trần | ly
-chu: 3 | 4.6-8.4 | Sứ giả Mông Cổ | tong
-chu: 7 | 0.8-4.6 | Quân Mông Cổ ở Vân Nam | tong
-chu: 8 | 0.6-4.0 | Kinh thành Thăng Long | ly
-```
-
+- Bản đủ: `mc1258-c1-su-gia-khong-ve.plan.txt`
+- Bản 40 giây: `mc1258-c1-su-gia-khong-ve-40s.plan.txt`

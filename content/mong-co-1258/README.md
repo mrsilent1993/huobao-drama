@@ -6,7 +6,7 @@
 
 **Khác tập lẻ cũ** `tran-danh-noi-tieng/tap-1` (Anh Tư chèo thuyền đưa vua, nghe câu của Trần Thủ Độ): loạt mới không để Anh Tư chèo thuyền vua. Câu "đầu thần chưa rơi" đặt cạnh câu "nhập Tống" của Trần Nhật Hiệu, thành một cặp hai câu trả lời.
 
-**Đã dựng:** qb1, qb2, qb3 (video 30 giây quảng bá), n1, c1 (09/12); n2, c2 (09/12); n3, c3 (09/12); n4, c4 (09/12); n5, c5 (09/12); n6, c6 viết tay theo khung mới (12/12); n7–n10, c7–c10 viết tay (13/12): **xong cả loạt**. Bộ sinh `_mong_co.py` (`python3 _mong_co.py [qb1 c1 …]`), gói `../xuat/mong-co-1258.zip`. Kiểm tra phụ đề: `python3 ../tools/chk_tc.py`.
+**Đã dựng:** qb1, qb2, qb3 (video 30 giây quảng bá), n1, c1 (09/12); n2, c2 (09/12); n3, c3 (09/12); n4, c4 (09/12); n5, c5 (09/12); n6, c6 viết tay theo khung mới (12/12); n7–n10, c7–c10 viết tay (13/12): **xong cả loạt**. **Làm lại theo `BANG-KE-LAM-LAI.md` (13/12):** n1, c1 bản 2 viết tay. ⚠️ Đừng chạy `_mong_co.py n1 c1`, sẽ ghi đè bản 2 bằng bản cũ. Bộ sinh `_mong_co.py` (`python3 _mong_co.py [qb1 c1 …]`), gói `../xuat/mong-co-1258.zip`. Kiểm tra phụ đề: `python3 ../tools/chk_tc.py`.
 
 > **Cập nhật 12/12/2026:** áp dụng nghiên cứu kỹ thuật quay, xem `AP-DUNG-KY-THUAT-QUAY.md`.
 > - c6–c10 viết **6 clip**, có xương sống nghịch lý, **bỏ time-lapse**.
