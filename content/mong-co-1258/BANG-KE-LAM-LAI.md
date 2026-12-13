@@ -2,7 +2,7 @@
 
 Áp thư viện `../phong-cach-la/THU-VIEN-PHONG-CACH-KENH.md` vào cả loạt. Lịch đăng, nội dung sử và các luật cũ giữ nguyên. Khi anh duyệt bảng này, em mới viết prompt.
 
-> **Cập nhật 13/12:** từ tập 2 bỏ hết chữ chú thích chèn lên hình (ô phe, mốc thời gian, tọa độ). Các chỗ "A3 tọa độ" ở tập 2–10 đổi thành nói trong lời hoặc bỏ. Phụ đề, hook, câu cuối, nhãn AI vẫn giữ.
+> **Cập nhật 13/12:** từ tập 2 **bỏ phụ đề và câu cuối màn hình**. Giữ ô chú thích phe, chữ mốc thời gian, địa điểm, tọa độ (A3 dùng tiếp), hook và nhãn AI.
 
 ## Nguyên tắc chia phong cách
 

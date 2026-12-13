@@ -8,7 +8,7 @@ Tổng hợp mọi quy tắc anh đã đặt ra và chỉnh qua từng video, c�
 
 > **Chọn phong cách hình và kỹ thuật quay (anh dặn 13/12/2026, "có cái nào thì áp dụng"):** trước khi viết kịch bản mới, tra `phong-cach-la/THU-VIEN-PHONG-CACH-KENH.md` (bảng chọn nhanh theo loại nội dung, kỹ thuật A3/A4/A10/A12, bản Việt hóa). Chọn phong cách khác tập liền trước, rồi ghi vào bảng "Đã dùng ở đâu" của file đó. Kiểm soát mặt Anh Tư và "vẻ AI rẻ tiền" theo `SOAT-MAT-VA-VE-AI.md`.
 
-> **Không chèn chữ chú thích lên hình (anh dặn 13/12/2026, áp từ Mông Cổ tập 2 trở đi):** plan không còn dòng `chu:` (ô chú thích phe như "Quân Trần", "Sứ giả Mông Cổ") và không ghi mốc thời gian, địa điểm hay tọa độ ở cột thứ hai dòng `clip:` (để trống). Muốn người xem biết ở đâu, năm nào thì nói trong lời dẫn chuyện hoặc cho thấy bằng hình. **Vẫn giữ:** phụ đề lời nói, hook giây đầu, câu cuối màn hình, nhãn AI (bắt buộc).
+> **Chữ trên hình (anh dặn 13/12/2026, áp từ Mông Cổ tập 2 trở đi):** **bỏ phụ đề lời nói** (không còn dòng `sub:`) và **bỏ câu cuối màn hình** (không còn dòng `end:`). **Vẫn giữ:** ô chú thích phe (`chu:`, như "Quân Trần", "Sứ giả Mông Cổ"), chữ mốc thời gian, địa điểm, tọa độ ở đầu clip (cột thứ hai dòng `clip:`; kỹ thuật A3 tọa độ dùng tiếp), hook giây đầu, nhãn AI. Luật số chữ và tốc độ nói (16–22 chữ, 1,9–3,0 chữ/giây) vẫn giữ để lời vừa 10 giây; luật dòng phụ đề ≤25 ký tự không còn cần.
 
 ## 1. Công thức nội dung (video thắng)
 
