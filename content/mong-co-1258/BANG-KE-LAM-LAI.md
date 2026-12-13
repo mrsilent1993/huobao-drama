@@ -2,6 +2,8 @@
 
 Áp thư viện `../phong-cach-la/THU-VIEN-PHONG-CACH-KENH.md` vào cả loạt. Lịch đăng, nội dung sử và các luật cũ giữ nguyên. Khi anh duyệt bảng này, em mới viết prompt.
 
+> **Cập nhật 13/12:** từ tập 2 bỏ hết chữ chú thích chèn lên hình (ô phe, mốc thời gian, tọa độ). Các chỗ "A3 tọa độ" ở tập 2–10 đổi thành nói trong lời hoặc bỏ. Phụ đề, hook, câu cuối, nhãn AI vẫn giữ.
+
 ## Nguyên tắc chia phong cách
 
 1. **Tập nhỏ (12h, hài):** mỗi tập một phong cách hình riêng, không tập nào giống tập nào, và không lặp 8 phong cách nx1–nx8 đăng ngay trước (mực dó, phim tài liệu giả, rối bóng, macro, FPV, 3D phương Đông, sa bàn, Đông Hồ).

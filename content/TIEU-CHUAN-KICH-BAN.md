@@ -8,6 +8,8 @@ Tổng hợp mọi quy tắc anh đã đặt ra và chỉnh qua từng video, c�
 
 > **Chọn phong cách hình và kỹ thuật quay (anh dặn 13/12/2026, "có cái nào thì áp dụng"):** trước khi viết kịch bản mới, tra `phong-cach-la/THU-VIEN-PHONG-CACH-KENH.md` (bảng chọn nhanh theo loại nội dung, kỹ thuật A3/A4/A10/A12, bản Việt hóa). Chọn phong cách khác tập liền trước, rồi ghi vào bảng "Đã dùng ở đâu" của file đó. Kiểm soát mặt Anh Tư và "vẻ AI rẻ tiền" theo `SOAT-MAT-VA-VE-AI.md`.
 
+> **Không chèn chữ chú thích lên hình (anh dặn 13/12/2026, áp từ Mông Cổ tập 2 trở đi):** plan không còn dòng `chu:` (ô chú thích phe như "Quân Trần", "Sứ giả Mông Cổ") và không ghi mốc thời gian, địa điểm hay tọa độ ở cột thứ hai dòng `clip:` (để trống). Muốn người xem biết ở đâu, năm nào thì nói trong lời dẫn chuyện hoặc cho thấy bằng hình. **Vẫn giữ:** phụ đề lời nói, hook giây đầu, câu cuối màn hình, nhãn AI (bắt buộc).
+
 ## 1. Công thức nội dung (video thắng)
 
 Gốc từ video Bạch Đằng 938 "Cắm cọc cả buổi sáng" (1,7 triệu lượt xem, 43,6% xem hết, 14 nghìn lượt chia sẻ). Các video theo công thức này đạt tỷ lệ thích **4,7–5,1%**, gấp đôi video kể kiến thức thẳng (1,9–2,5%).
