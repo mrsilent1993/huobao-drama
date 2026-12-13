@@ -11,6 +11,11 @@ Với mỗi clip, báo cáo có:
   2. Lời nói: Gemini nghe và chép lại; so với câu trong kịch bản (% khớp chữ), số người nói, giọng vùng miền,
      tiếng có rõ không, có lẫn tiếng nước ngoài/âm vô nghĩa không, câu có bị cắt cuối không.
   3. Ảnh tờ khung hình (6 khung rải đều) lưu cạnh báo cáo để soát hình bằng mắt: mặt Anh Tư, cờ, chữ, cọc nhỏ…
+  4. (có --ref anh_tu_ref.png) Soát mặt trôi: ảnh mẫu đặt đầu tờ khung hình; Gemini so mặt trong 3 khung với ảnh mẫu,
+     chấm 1-5; dưới 4 thì báo lỗi. Thêm ảnh chỗ nối (khung cuối clip N | khung đầu clip N+1) để soát nhảy mặt, nhảy áo.
+     Clip không có Anh Tư (dẫn chuyện, cảnh xa) thì Gemini trả "không thấy Anh Tư", không tính lỗi.
+
+  python3 kiem_tra_clip.py <thư_mục_clip> <file.plan.txt> --ref ../mong-co-1258/anh_tu_ref.png
 """
 import base64
 import difflib
@@ -27,7 +32,7 @@ import urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from series import loi_muse  # noqa: E402
 
-MODELS = [m for m in os.environ.get("KT_MODEL", "gemini-3.5-flash,gemini-3-flash-preview,gemini-3.1-flash-lite").split(",") if m]
+MODELS = [m for m in os.environ.get("KT_MODEL", "gemini-3.5-flash,gemini-3-flash-preview,gemini-flash-latest,gemini-2.5-flash,gemini-3.1-flash-lite").split(",") if m]
 API = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 
 
@@ -50,14 +55,75 @@ def loudness(path):
     return float(m.group(1)) if m else None
 
 
-def contact_sheet(path, out_jpg, dur):
+def grab(path, t, out, width=270):
+    run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{max(t, 0):.2f}", "-i", path, "-frames:v", "1", "-vf",
+         f"scale={width}:-2", out])
+    return os.path.exists(out)
+
+
+def seam_sheet(prev_path, prev_dur, path, out_jpg):
+    """Chỗ nối: khung gần cuối clip trước | khung đầu clip này (soát nhảy mặt, nhảy áo, nhảy cảnh)."""
+    tmp = tempfile.mkdtemp()
+    a, b = os.path.join(tmp, "a.jpg"), os.path.join(tmp, "b.jpg")
+    if grab(prev_path, prev_dur - 0.15, a) and grab(path, 0.05, b):
+        run(["ffmpeg", "-loglevel", "error", "-y", "-i", a, "-i", b, "-filter_complex", "hstack=inputs=2", out_jpg])
+    for f in (a, b):
+        if os.path.exists(f):
+            os.remove(f)
+    os.rmdir(tmp)
+
+
+def gemini_face(path, dur, ref):
+    """So mặt Anh Tư trong 3 khung với ảnh mẫu. Trả JSON hoặc ném lỗi."""
+    tmp = tempfile.mkdtemp()
+    parts = [{"text": "ẢNH MẪU (Anh Tư):"},
+             {"inline_data": {"mime_type": "image/png" if ref.lower().endswith(".png") else "image/jpeg",
+                              "data": base64.b64encode(open(ref, "rb").read()).decode()}}]
+    for i in range(3):
+        f = os.path.join(tmp, f"k{i}.jpg")
+        if grab(path, dur * (i + 0.5) / 3, f, 540):
+            parts += [{"text": f"KHUNG {i + 1}:"},
+                      {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(open(f, "rb").read()).decode()}}]
+            os.remove(f)
+    os.rmdir(tmp)
+    parts.append({"text": (
+        "Bạn soát tính liên tục nhân vật cho phim. So người đàn ông trong ẢNH MẪU với người trong các KHUNG. "
+        "Trả về JSON đúng mẫu, không thêm chữ nào khác:\n"
+        '{"thay_anh_tu": true/false (có người giống vai Anh Tư trong khung nào không), '
+        '"giong_mau": điểm 1-5 (5 = cùng một người: khuôn mặt, mắt, lông mày, mũi, miệng, râu, vết sẹo, khăn và áo giống hệt), '
+        '"khung_lech": [số khung bị lệch nhiều nhất], '
+        '"khac": "liệt kê ngắn chỗ khác: mặt, tuổi, tóc, khăn, áo, răng đen, sẹo", '
+        '"mat_doi_giua_cac_khung": true/false (mặt người này có đổi giữa các khung không)}\n'
+        "Nếu trong các khung không có ai giống vai này (cảnh xa, cảnh khác người) thì thay_anh_tu = false.")})
+    body = {"contents": [{"parts": parts}], "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}
+    last = None
+    for model in MODELS:
+        for attempt in range(3):
+            try:
+                req = urllib.request.Request(API.format(model), data=json.dumps(body).encode(),
+                                             headers={"Content-Type": "application/json", "x-goog-api-key": "proxy"})
+                r = json.load(urllib.request.urlopen(req, timeout=180))
+                return json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
+            except Exception as e:  # noqa: BLE001
+                last = e
+                time.sleep(4 * (attempt + 1))
+    raise RuntimeError(f"Gemini không trả lời ({last})")
+
+
+def contact_sheet(path, out_jpg, dur, ref=None):
     tmp = tempfile.mkdtemp()
     frames = []
+    if ref:
+        f = os.path.join(tmp, "ref.jpg")
+        # ảnh mẫu co về cùng chiều cao với khung 9:16 rộng 270 (cao 480) để hstack được
+        run(["ffmpeg", "-loglevel", "error", "-y", "-i", ref, "-vf", "scale=-2:480", f])
+        if os.path.exists(f):
+            frames.append(f)
     for i in range(6):
         t = dur * (i + 0.5) / 6
         f = os.path.join(tmp, f"f{i}.jpg")
         run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{t:.2f}", "-i", path, "-frames:v", "1", "-vf",
-             "scale=270:-2", f])
+             "scale=270:480:force_original_aspect_ratio=decrease,pad=270:480:(ow-iw)/2:(oh-ih)/2", f])
         if os.path.exists(f):
             frames.append(f)
     if frames:
@@ -125,7 +191,12 @@ def main():
         sys.exit(1)
     folder, plan = sys.argv[1], sys.argv[2]
     out = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else os.path.join(folder, "bao-cao-kiem-tra.md")
+    ref = sys.argv[sys.argv.index("--ref") + 1] if "--ref" in sys.argv else None
+    if ref and not os.path.exists(ref):
+        print(f"Không thấy ảnh mẫu {ref}")
+        sys.exit(1)
     clips, subs = parse_plan(plan)
+    prev = None
     rep = [f"# Báo cáo kiểm tra clip · {os.path.basename(plan)}", ""]
     summary = []
     for i, name in enumerate(clips, 1):
@@ -170,9 +241,30 @@ def main():
             except Exception as e:  # noqa: BLE001
                 rep.append(f"- **Lời nói:** không kiểm được ({e})")
                 issues.append("CHƯA kiểm được lời nói")
-        sheet = os.path.join(os.path.dirname(out), f"khung-{os.path.splitext(name)[0]}.jpg")
-        contact_sheet(path, sheet, dur)
-        rep += [f"- **Tờ khung hình:** `{os.path.basename(sheet)}`", ""]
+        if ref:
+            try:
+                fc = gemini_face(path, dur, ref)
+                if fc.get("thay_anh_tu"):
+                    rep.append(f"- **Mặt so với ảnh mẫu:** {fc.get('giong_mau')}/5 · khung lệch: {fc.get('khung_lech')} · "
+                               f"mặt đổi giữa các khung: {'CÓ' if fc.get('mat_doi_giua_cac_khung') else 'không'} · {fc.get('khac', '')}")
+                    if (fc.get("giong_mau") or 5) < 4:
+                        issues.append(f"mặt Anh Tư lệch mẫu ({fc.get('giong_mau')}/5)")
+                    if fc.get("mat_doi_giua_cac_khung"):
+                        issues.append("mặt đổi giữa clip")
+                else:
+                    rep.append("- **Mặt so với ảnh mẫu:** không thấy Anh Tư trong clip (bỏ qua)")
+            except Exception as e:  # noqa: BLE001
+                rep.append(f"- **Mặt:** không kiểm được ({e})")
+        outdir = os.path.dirname(out) or "."
+        sheet = os.path.join(outdir, f"khung-{os.path.splitext(name)[0]}.jpg")
+        contact_sheet(path, sheet, dur, ref)
+        rep.append(f"- **Tờ khung hình:** `{os.path.basename(sheet)}`" + (" (ảnh đầu tiên là ảnh mẫu)" if ref else ""))
+        if prev:
+            seam = os.path.join(outdir, f"noi-{os.path.splitext(name)[0]}.jpg")
+            seam_sheet(prev[0], prev[1], path, seam)
+            rep.append(f"- **Chỗ nối với clip trước:** `{os.path.basename(seam)}` (trái: cuối clip trước · phải: đầu clip này)")
+        rep.append("")
+        prev = (path, dur)
         summary.append((i, "; ".join(issues) if issues else "ĐẠT (phần tự động)"))
     rep[2:2] = ["| Clip | Kết quả tự động |", "|---|---|"] + [f"| {i} | {s} |" for i, s in summary] + [""]
     with open(out, "w", encoding="utf-8") as fh:

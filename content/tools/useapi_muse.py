@@ -106,7 +106,9 @@ def dung_prompt(c):
         elif goc.startswith("ngua"):
             dong.append(f"image_{i} is the reference photo of {ten}: keep that horse's coat, build and bridle identical.")
         else:
-            dong.append(f"image_{i} is the reference photo of {ten}: keep that person's face, build and costume identical.")
+            dong.append(f"image_{i} is the reference photo of {ten}: it must be the SAME person, with face shape, eyes, "
+                        f"eyebrow spacing, nose-to-mouth proportions, jaw line, build and costume matching image_{i} "
+                        f"exactly, with no face drift at any moment of the video.")
         i += 1
     if not c["dau"]:
         dong.append("Output in exactly 9:16 vertical aspect ratio.")
