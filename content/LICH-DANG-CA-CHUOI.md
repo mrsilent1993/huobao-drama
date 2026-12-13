@@ -69,6 +69,25 @@ Các ngày còn lại chưa có lịch.
 
 Anh duyệt ý nào thì em dựng và điền vào bảng này.
 
+### 8 ngoại truyện nối tiếp Như Nguyệt (đã viết 13/12, mỗi tập 4 clip ≈ 40 giây, 19h, **chưa duyệt ngày**)
+
+Anh báo chuỗi Như Nguyệt xong 15/12. Lịch đề xuất lồng giữa 6 tập có link (17–28/12) và khoảng trống tháng 1:
+
+| Ngày | Tập | File |
+|---|---|---|
+| 16/12 | Một vòng Thăng Long (đã viết, dời từ 29/12) | `nhu-nguyet-1077/nn1077-ngoai-truyen-mot-vong-thang-long.md` |
+| 18/12 | nx1 · Khoa thi đầu tiên (1075) | `nhu-nguyet-1077/nn1077-nx1-khoa-thi-dau-tien.md` |
+| 20/12 | nx2 · Đánh thua về còn bị phạt | `nhu-nguyet-1077/nn1077-nx2-danh-thua-ve-con-bi-phat.md` |
+| 22/12 | nx3 · Bài thơ không ký tên | `nhu-nguyet-1077/nn1077-nx3-bai-tho-khong-ky-ten.md` |
+| 26/12 | nx4 · Bên kia sông cũng nhớ nhà | `nhu-nguyet-1077/nn1077-nx4-ben-kia-song-cung-nho-nha.md` |
+| 29/12 | Ung Châu lớn + nhỏ (đã viết) | `nhu-nguyet-1077/nn1077-ngoai-truyen-ung-chau-lon.md` |
+| 3/1 | nx5 · Phò mã giữ núi | `nhu-nguyet-1077/nn1077-nx5-pho-ma-giu-nui.md` |
+| 6/1 | nx6 · Đổi người lấy đất (1079) | `nhu-nguyet-1077/nn1077-nx6-doi-nguoi-lay-dat.md` |
+| 9/1 | nx7 · Đòi đất bằng ngòi bút (1084) | `nhu-nguyet-1077/nn1077-nx7-doi-dat-bang-ngoi-but.md` |
+| 14/1 | nx8 · Hết giặc về quê cấy lúa (nối sang Mông Cổ 15/1) | `nhu-nguyet-1077/nn1077-nx8-het-giac-ve-que-cay-lua.md` |
+
+Nếu duyệt lịch này thì bỏ các ý "Ung Châu (time-lapse)" 4/1 và "Khay mứt" 6/1 ở trên, hoặc dời sang 12h.
+
 ## 4. Video giới thiệu Mông Cổ 1258 (30 giây, 19h tối)
 
 | Ngày | Video | |

@@ -63,6 +63,21 @@ Lời và luật ở `NGOAI-TRUYEN-CO-LINK.md`; bộ sinh `_ngoai_truyen.py` (`p
 | 25/12 | nt5 · Giữ sông cả mùa, được cái chân gà | Chân gà Bà Tuyết |
 | 28/12 | nt6 · Kể chuyện bên bếp lửa | Sách Truyện kể Anh Hùng Lịch Sử Việt Nam |
 
+## Ngoại truyện nối tiếp (8 tập, không gắn link, 13/12)
+
+Bộ sinh `_ngoai_truyen_noi_tiep.py` (`python3 _ngoai_truyen_noi_tiep.py [nx1 …]`). Mỗi tập 4 clip ≈ 40 giây, lịch đề xuất ở `../LICH-DANG-CA-CHUOI.md` mục 3.
+
+| Tập | Tên | Năm | Mức sử |
+|---|---|---|---|
+| nx1 | Khoa thi đầu tiên | 1075 | A |
+| nx2 | Đánh thua về còn bị phạt | 1077 | A |
+| nx3 | Bài thơ không ký tên | 1077 | A/C (ghi rõ chỗ tranh luận) |
+| nx4 | Bên kia sông cũng nhớ nhà | 1077 | A/B |
+| nx5 | Phò mã giữ núi | 1076 | B |
+| nx6 | Đổi người lấy đất | 1079 | A/B |
+| nx7 | Đòi đất bằng ngòi bút | 1084 | A |
+| nx8 | Hết giặc về quê cấy lúa | 1077 | A/B, nối sang Mông Cổ 1258 |
+
 ## Nguồn và mức độ
 
 | Việc | Mức | Ghi chú |

@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-nx1-khoa-thi-dau-tien.plan.txt nn1077-nx1-khoa-thi-dau-tien.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Khoa thi / đầu tiên / của nước ta
+end: Tập sau: / Đánh thua / về còn bị phạt →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: cat
+
+clip: nn1077-nx1-khoa-thi-dau-tien-1.mp4 | Thăng Long · 1075
+clip: nn1077-nx1-khoa-thi-dau-tien-2.mp4 | 
+clip: nn1077-nx1-khoa-thi-dau-tien-3.mp4 | 
+clip: nn1077-nx1-khoa-thi-dau-tien-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Năm 1075, / trước khi có giặc, / triều đình mở / khoa thi đầu tiên. / Em được cắt / đứng gác trường thi.
+sub: 2 | 0.4-9.2 | Các thầy ngồi viết / từ sáng đến tối. / Em đứng gác / từ sáng đến tối… / mà không ai cho em / tờ giấy.
+sub: 3 | 0.4-9.2 | Em lén nhìn một bài. / Chữ đẹp như rồng bay… / em đọc được đúng một chữ: / chữ nhất.
+sub: 4 | 0.4-9.2 | Người đỗ đầu / tên Lê Văn Thịnh. / Chín năm sau / ông đi đòi đất… / còn em vẫn chỉ biết / chữ nhất.

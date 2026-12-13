@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-nx4-ben-kia-song-cung-nho-nha.plan.txt nn1077-nx4-ben-kia-song-cung-nho-nha.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Bên kia sông / cũng có người / nhớ nhà
+end: Tập sau: / Phò mã / giữ núi →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: cat
+
+clip: nn1077-nx4-ben-kia-song-cung-nho-nha-1.mp4 | Trại quân Tống · bờ bắc · 1077
+clip: nn1077-nx4-ben-kia-song-cung-nho-nha-2.mp4 | 
+clip: nn1077-nx4-ben-kia-song-cung-nho-nha-3.mp4 | 
+clip: nn1077-nx4-ben-kia-song-cung-nho-nha-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.8-9.2 | Bờ bắc sông Như Nguyệt, / mùa xuân năm 1077, / mưa phùn không dứt. / Một người lính Tống trẻ… / ngồi viết thư.
+sub: 2 | 0.8-9.2 | Thư viết: / nước ở đây độc, / nhiều anh em ốm, / lương cạn dần. / Bên kia sông… / họ không chịu lùi.
+sub: 3 | 0.8-9.2 | Đêm đêm, / anh nhìn sang bờ nam. / Bên ấy cũng có khói bếp… / cũng có người / đang nhớ nhà.
+sub: 4 | 0.8-9.2 | Mùa xuân năm ấy, / hai bên giảng hòa. / Bức thư ấy… / anh tự mang về nhà, / không cần gửi nữa.

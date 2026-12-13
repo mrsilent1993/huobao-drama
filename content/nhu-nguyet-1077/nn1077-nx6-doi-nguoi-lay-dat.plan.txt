@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-nx6-doi-nguoi-lay-dat.plan.txt nn1077-nx6-doi-nguoi-lay-dat.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Trả tù binh / lấy lại / một châu
+end: Tập sau: / Đòi đất / bằng ngòi bút →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: cat
+
+clip: nn1077-nx6-doi-nguoi-lay-dat-1.mp4 | Đường lên biên giới · 1079
+clip: nn1077-nx6-doi-nguoi-lay-dat-2.mp4 | 
+clip: nn1077-nx6-doi-nguoi-lay-dat-3.mp4 | 
+clip: nn1077-nx6-doi-nguoi-lay-dat-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.8-9.2 | Năm 1079, / triều Lý trả người Tống / bị bắt từ hồi / đánh Ung Châu. / Đổi lại, nhà Tống / trả châu Quảng Nguyên.
+sub: 2 | 0.4-9.2 | Em được sai / đưa đoàn người / về biên giới. / Đi cả tháng, / chẳng ai bỏ trốn… / vì đang được về nhà.
+sub: 3 | 0.4-9.2 | Có ông già dạy em / được ba câu tiếng Tống. / Em dạy lại ông / ba câu tiếng mình… / toàn câu mời cơm.
+sub: 4 | 0.4-9.2 | Đến cửa ải, / ông quay lại vẫy tay. / Đánh nhau mấy năm, / chia tay có một / buổi sáng… mà em nhớ mãi.

@@ -1,0 +1,125 @@
+# Như Nguyệt 1077 · Ngoại truyện nối tiếp 5/8: Phò mã giữ núi
+
+**Đề xuất đăng: Chủ Nhật 3/1/2027 · 19h** · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập hành động, dẫn chuyện và Anh Tư chốt.
+
+**Mạch:** Trong lúc Anh Tư giữ sông, ở vùng núi Lạng Châu phò mã Thân Cảnh Phúc cùng dân bản chặt cây lấp đường, phục kích đoàn lương rồi biến vào rừng. Câu chốt là chữ "đứng / ngã" của Anh Tư.
+
+**Máy quay của tập:** **Flycam và tele trong núi đá vôi**: người nhỏ xíu giữa vách núi, rừng che kín. Clip 4 về lại lửa trại sông Như Nguyệt, cảnh trung.
+
+**Luật giữ nguyên:** mỗi clip chỉ một người nói; không máu, không ai chết trên hình, không cờ, không số quân, không trẻ em; người thật chỉ thấy từ xa hoặc từ phía sau, không nói; đối phương không nêu tên và được nhìn bằng con mắt cảm thông.
+
+## Xem nhanh: lời
+
+| Clip | Nhịp | Người nói | Lời | Số chữ |
+|---|---|---|---|---|
+| 1 | Mở | Dẫn chuyện | Cuối năm 1076, quân Tống tràn vào vùng núi Lạng Châu. Ở đó, phò mã Thân Cảnh Phúc… đang đợi. | 20 |
+| 2 | Đẩy | Dẫn chuyện | Ông cùng dân bản không đánh trực diện. Họ chặt cây lấp đường, phục trong rừng, cướp lương… rồi biến mất. | 21 |
+| 3 | Đẩy | Dẫn chuyện | Quân Tống đi đến đâu, núi rừng im lặng đến đấy. Đêm xuống… lại nghe tù và khắp vách đá. | 20 |
+| 4 | Chốt | Anh Tư | Em ở sông nghe kể mà phục. Giặc vào núi, đến cái cây cũng đứng về phía mình… cây ngã chắn đường. | 22 |
+
+**Hook:** `Phò mã / giữ núi` · dự phòng: `Giặc vào núi / cây cũng / đánh giặc`
+
+**Câu cuối trên màn hình:** `Tập sau: / Đổi người / lấy đất →`
+
+**Chữ hậu kỳ clip 1:** "Vùng núi Lạng Châu · 1076", 0.6–3.6s.
+
+**Ảnh cần có:** `nn1077-nx5-pho-ma-giu-nui-canh.png` (prompt bên dưới), `anh_tu_ref.png`.
+
+## Ảnh khung đầu clip 1: lưu thành `nn1077-nx5-pho-ma-giu-nui-canh.png`
+
+```
+Vertical 9:16, photorealistic cinematic historical film still, the limestone mountains of Lạng Châu in the north of Đại Việt, winter 1076, cold mist. Very high wide view: a narrow valley road between towering karst cliffs covered in jungle; on a rock ledge in the foreground, seen from behind, a tall man in a dark indigo highland tunic with a crossbow on his back and a cloth turban looks down at the empty road; small silhouettes of highland men with crossbows hidden among the trees on the slopes. Shot on Arri Alexa 35, anamorphic 35mm, fine grain, cold misty greens and greys. No flags, no metal helmets, no children, no text, no watermark.
+```
+
+## Clip 1 · Mở
+
+File Muse: `nn1077-nx5-pho-ma-giu-nui-1.mp4` · Ảnh khung đầu: `nn1077-nx5-pho-ma-giu-nui-canh.png`
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the limestone mountains of Lạng Châu, winter 1076, cold mist. The video starts exactly on image_1. One continuous shot, no cut.
+
+RHYTHM: the mountains wait. If the man on the ledge shows his face, it is wrong.
+REAL PERSON RULE - VERY IMPORTANT: the man on the ledge is seen only from behind, never speaks, never faces the camera.
+
+0-4s: the man on the ledge, seen from behind, watches the empty valley road below. Avoid: his face.
+4-10s, slow aerial push past him over the valley: far below, a long column of tiny Song soldiers and pack horses winds into the gorge between the cliffs. Avoid: flags; close-ups; any cut.
+
+Audio: SPOKEN LANGUAGE: VIETNAMESE ONLY. From 0.8s to 9.2s only the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly: "Cuối năm một nghìn không trăm bảy mươi sáu, quân Tống tràn vào vùng núi Lạng Châu. Ở đó, phò mã Thân Cảnh Phúc… đang đợi." Voice: a calm, deep male baritone with a Northern Vietnamese accent, documentary style, warm. Under it: wind in the cliffs, a hawk, distant hooves, a low drum.
+
+Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, natural highlight roll-off, cold misty light, slightly desaturated palette of indigo, mud brown and misty blue-green. Đại Việt, Lý dynasty, 1070s-1080s: villagers and soldiers in brown and indigo cotton, short jackets, loose dark trousers, bare feet, topknots or cloth headbands, black-lacquered teeth; Lý soldiers with round rattan shields and long spears, NO metal helmets. Song soldiers in knee-length padded cloth coats in dull red-brown, brown or grey with a sash, soft cloth caps or wide-brimmed hats, a few in dark iron lamellar; Song officials in long dark robes with black gauze caps. Natural small reactions, no grinning, no winking. No glossy CGI, no game render, no heavy HDR, NO Chinese Ming or Qing costumes, NO Forbidden-City roofs, NO Japanese or Korean clothes, no flags or banners, no blood, no wounds, no dead bodies, no children, no readable text, no watermark.
+```
+
+## Clip 2 · Đẩy
+
+File Muse: `nn1077-nx5-pho-ma-giu-nui-2.mp4`
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, a jungle gorge in the mountains of Lạng Châu, winter 1076, misty light. Three shots with hard cuts at 3.5s and 7.0s.
+
+RHYTHM: hit and vanish. If anyone is hit by an arrow or falls, it is wrong.
+BATTLE RULE - VERY IMPORTANT: bloodless: falling trees block the road, pack horses bolt, rice sacks are carried off; no one is hurt on screen.
+
+Shot 1, 0-3.5s, telephoto: a huge tree crashes down across the narrow road in front of the Song column; horses rear. Avoid: anyone under the tree.
+Shot 2, 3.5-7s, low in the bushes: highland men in indigo dash out, grab rice sacks from the halted pack horses and run back into the jungle. Avoid: fighting.
+Shot 3, 7-10s, wide: the Song soldiers turn with raised spears toward the jungle, which is now completely still and empty. Avoid: any person visible in the trees.
+
+Audio: SPOKEN LANGUAGE: VIETNAMESE ONLY. From 0.8s to 9.2s only the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly: "Ông cùng dân bản không đánh trực diện. Họ chặt cây lấp đường, phục trong rừng, cướp lương… rồi biến mất." Voice: a calm, deep male baritone with a Northern Vietnamese accent, documentary style, warm. Under it: a tree cracking and crashing, horses neighing, rapid bare feet in leaves, then sudden silence and birds.
+
+Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, natural highlight roll-off, misty jungle light, slightly desaturated palette of indigo, mud brown and misty blue-green. Đại Việt, Lý dynasty, 1070s-1080s: villagers and soldiers in brown and indigo cotton, short jackets, loose dark trousers, bare feet, topknots or cloth headbands, black-lacquered teeth; Lý soldiers with round rattan shields and long spears, NO metal helmets. Song soldiers in knee-length padded cloth coats in dull red-brown, brown or grey with a sash, soft cloth caps or wide-brimmed hats, a few in dark iron lamellar; Song officials in long dark robes with black gauze caps. Natural small reactions, no grinning, no winking. No glossy CGI, no game render, no heavy HDR, NO Chinese Ming or Qing costumes, NO Forbidden-City roofs, NO Japanese or Korean clothes, no flags or banners, no blood, no wounds, no dead bodies, no children, no readable text, no watermark.
+```
+
+## Clip 3 · Đẩy
+
+File Muse: `nn1077-nx5-pho-ma-giu-nui-3.mp4`
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, a Song army camp in a valley of the Lạng Châu mountains, winter night 1076, moonlight on karst cliffs. One continuous slow aerial rise, no cut.
+
+RHYTHM: a whole mountain range against a camp. If any fighting is shown, it is wrong.
+CAMERA RULE - VERY IMPORTANT: starting low among the tents, rising slowly to show the cliffs all around.
+
+0-4s: Song soldiers sit around small fires in a valley camp, looking up nervously at the dark cliffs. Avoid: close-up faces.
+4-10s, the camera rises: all around the valley, on the moonlit cliff tops, tiny points of torchlight appear one after another, then go out. Avoid: flags; any cut.
+
+Audio: SPOKEN LANGUAGE: VIETNAMESE ONLY. From 0.8s to 9.2s only the NARRATOR (off-screen voice-over) speaks, once, at a calm natural pace, exactly: "Quân Tống đi đến đâu, núi rừng im lặng đến đấy. Đêm xuống… lại nghe tù và khắp vách đá." Voice: a calm, deep male baritone with a Northern Vietnamese accent, documentary style, warm. Under it: crackling fires, then buffalo horns echoing from cliff to cliff all around, the low drum.
+
+Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, natural highlight roll-off, cold moonlight and small warm fires, slightly desaturated palette of indigo, mud brown and misty blue-green. Đại Việt, Lý dynasty, 1070s-1080s: villagers and soldiers in brown and indigo cotton, short jackets, loose dark trousers, bare feet, topknots or cloth headbands, black-lacquered teeth; Lý soldiers with round rattan shields and long spears, NO metal helmets. Song soldiers in knee-length padded cloth coats in dull red-brown, brown or grey with a sash, soft cloth caps or wide-brimmed hats, a few in dark iron lamellar; Song officials in long dark robes with black gauze caps. Natural small reactions, no grinning, no winking. No glossy CGI, no game render, no heavy HDR, NO Chinese Ming or Qing costumes, NO Forbidden-City roofs, NO Japanese or Korean clothes, no flags or banners, no blood, no wounds, no dead bodies, no children, no readable text, no watermark.
+```
+
+## Clip 4 · Chốt
+
+File Muse: `nn1077-nx5-pho-ma-giu-nui-4.mp4` · Đính kèm: `anh_tu_ref.png`
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the Lý defence line on the south bank of the Như Nguyệt river, winter evening 1076, campfire light. One continuous shot, no cut.
+
+Anh Tư is the same man as image_1: lean Vietnamese man around 30, small topknot under a faded brown headband, thin mustache, blackened teeth, thin scar near his eyebrow, dark-brown cotton tunic with a brown sash, loose black trousers, barefoot.
+
+RHYTHM: the soldier on the river admires the men in the mountains. If anyone else speaks, it is wrong.
+CAMERA RULE - VERY IMPORTANT: a still medium shot by the campfire, eye level.
+
+0-4s: Anh Tư by the fire talks to the camera, a messenger in a highland indigo tunic beside him drinking from a bowl. Avoid: grinning.
+4-7s: Anh Tư stands a small stick upright in the earth, then knocks it over flat with one finger. Avoid: exaggerated comedy.
+7-10s: the messenger looks at the fallen stick, then at Anh Tư, and nods once, dead serious. Avoid: any cut.
+
+Audio: SPOKEN LANGUAGE: VIETNAMESE ONLY. From 0.4s to 9.2s only Anh Tư speaks, once, exactly: "Em ở sông nghe kể mà phục. Giặc vào núi, đến cái cây cũng đứng về phía mình… cây ngã chắn đường." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, relaxed, gentle dry humor, never shouting. Everyone else keeps their mouth closed. Under it: the fire, the river, a light dry flute phrase.
+
+Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, natural highlight roll-off, warm firelight at dusk, slightly desaturated palette of indigo, mud brown and misty blue-green. Đại Việt, Lý dynasty, 1070s-1080s: villagers and soldiers in brown and indigo cotton, short jackets, loose dark trousers, bare feet, topknots or cloth headbands, black-lacquered teeth; Lý soldiers with round rattan shields and long spears, NO metal helmets. Song soldiers in knee-length padded cloth coats in dull red-brown, brown or grey with a sash, soft cloth caps or wide-brimmed hats, a few in dark iron lamellar; Song officials in long dark robes with black gauze caps. Natural small reactions, no grinning, no winking. No glossy CGI, no game render, no heavy HDR, NO Chinese Ming or Qing costumes, NO Forbidden-City roofs, NO Japanese or Korean clothes, no flags or banners, no blood, no wounds, no dead bodies, no children, no readable text, no watermark.
+```
+
+## Lịch sử
+
+- **B:** Thân Cảnh Phúc, phò mã nhà Lý, giữ châu Lạng, cùng người địa phương đánh chặn quân Tống ở vùng núi phía bắc (sử Việt và sử Tống có nhắc; chi tiết trận còn ít).
+- **Mức dựng:** cách đánh chặt cây lấp đường, cướp lương, tù và báo hiệu là dựng hợp lý.
+- **Người thật:** Thân Cảnh Phúc chỉ thấy từ phía sau, rất xa, không nói.
+- **Tránh:** không có ai trúng tên, không ai ngã.
+
+## Đăng bài
+
+**Tiêu đề:** `Phò mã giữ núi | Như Nguyệt 1077 ngoại truyện`
+
+**Mô tả:** Trong lúc Anh Tư giữ sông, ở vùng núi Lạng Châu phò mã Thân Cảnh Phúc cùng dân bản chặt cây lấp đường, phục kích đoàn lương rồi biến vào rừng. Câu chốt là chữ "đứng / ngã" của Anh Tư. Bạn muốn Anh Tư kể tiếp chuyện nào? 👇
+
+**Hashtag:** `#povlichsu #POV #lichsuvietnam #nhunguyet1077 #lythuongkiet #anhtu #xuhuong #fyp` (YouTube bỏ `#fyp #xuhuong`; Facebook đổi thành `#NhuNguyet1077 #LichSuVietNam`).
+
+Khi đăng: bật nhãn "Nội dung do AI tạo" (TikTok), "Thông tin về AI" (YouTube), nhãn nội dung AI (Facebook).

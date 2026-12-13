@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-nx5-pho-ma-giu-nui.plan.txt nn1077-nx5-pho-ma-giu-nui.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Phò mã / giữ núi
+end: Tập sau: / Đổi người / lấy đất →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: cat
+
+clip: nn1077-nx5-pho-ma-giu-nui-1.mp4 | Vùng núi Lạng Châu · 1076
+clip: nn1077-nx5-pho-ma-giu-nui-2.mp4 | 
+clip: nn1077-nx5-pho-ma-giu-nui-3.mp4 | 
+clip: nn1077-nx5-pho-ma-giu-nui-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.8-9.2 | Cuối năm 1076, / quân Tống tràn vào / vùng núi Lạng Châu. / Ở đó, / phò mã Thân Cảnh Phúc… / đang đợi.
+sub: 2 | 0.8-9.2 | Ông cùng dân bản / không đánh trực diện. / Họ chặt cây lấp đường, / phục trong rừng, / cướp lương… / rồi biến mất.
+sub: 3 | 0.8-9.2 | Quân Tống đi đến đâu, / núi rừng im lặng đến đấy. / Đêm xuống… / lại nghe tù và / khắp vách đá.
+sub: 4 | 0.4-9.2 | Em ở sông / nghe kể mà phục. / Giặc vào núi, / đến cái cây cũng đứng / về phía mình… / cây ngã chắn đường.

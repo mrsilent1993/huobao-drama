@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-nx2-danh-thua-ve-con-bi-phat.plan.txt nn1077-nx2-danh-thua-ve-con-bi-phat.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Đánh thua / về còn / bị phạt
+end: Tập sau: / Bài thơ / không ký tên →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: cat
+
+clip: nn1077-nx2-danh-thua-ve-con-bi-phat-1.mp4 | Bờ bắc sông Như Nguyệt · 1077
+clip: nn1077-nx2-danh-thua-ve-con-bi-phat-2.mp4 | 
+clip: nn1077-nx2-danh-thua-ve-con-bi-phat-3.mp4 | 
+clip: nn1077-nx2-danh-thua-ve-con-bi-phat-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Quân Tống rút rồi, / em được sai sang bờ bắc / dọn trại cũ. / Nghe nói hai ông tướng / về triều… / bị phạt.
+sub: 2 | 0.4-9.2 | Ông chủ tướng / bị giáng chức, / ông phó tướng / cũng bị giáng. / Đánh thua đã buồn, / về nhà còn bị mắng.
+sub: 3 | 0.4-9.2 | Em thấy cũng tội. / Lính bên ấy ốm nhiều, / xa nhà cả năm, / mà có ai muốn / sang đây đâu.
+sub: 4 | 0.4-9.2 | Còn em thắng trận, / về được thưởng gì? / Cai đội bảo: / thưởng cho mày… / dọn nốt cái trại này.

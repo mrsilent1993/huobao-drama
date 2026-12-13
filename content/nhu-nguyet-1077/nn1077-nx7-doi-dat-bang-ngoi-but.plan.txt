@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-nx7-doi-dat-bang-ngoi-but.plan.txt nn1077-nx7-doi-dat-bang-ngoi-but.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Đòi đất / bằng / ngòi bút
+end: Tập sau: / Hết giặc / về quê cấy lúa →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: cat
+
+clip: nn1077-nx7-doi-dat-bang-ngoi-but-1.mp4 | Trại Vĩnh Bình · 1084
+clip: nn1077-nx7-doi-dat-bang-ngoi-but-2.mp4 | 
+clip: nn1077-nx7-doi-dat-bang-ngoi-but-3.mp4 | 
+clip: nn1077-nx7-doi-dat-bang-ngoi-but-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.8-9.2 | Năm 1084, / triều Lý cử Lê Văn Thịnh / lên trại Vĩnh Bình, / bàn với nhà Tống / chuyện biên giới.
+sub: 2 | 0.4-9.2 | Em theo đoàn / làm lính khiêng hòm. / Tưởng hòm vàng bạc, / mở ra… / toàn sách với giấy, / nặng gãy vai.
+sub: 3 | 0.4-9.2 | Ông ngồi bàn / với quan Tống / mấy ngày liền, / không to tiếng câu nào. / Em đứng ngoài nghe… / hiểu đúng chữ nhất.
+sub: 4 | 0.8-9.2 | Cuối cùng, / nhà Tống trả lại / sáu huyện, ba động. / Không một mũi tên, / đất mất… lại về.

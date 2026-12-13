@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py nn1077-nx3-bai-tho-khong-ky-ten.plan.txt nn1077-nx3-bai-tho-khong-ky-ten.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Bài thơ / không ký tên
+end: Tập sau: / Bên kia sông / cũng nhớ nhà →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: cat
+
+clip: nn1077-nx3-bai-tho-khong-ky-ten-1.mp4 | Sông Như Nguyệt · đêm 1077
+clip: nn1077-nx3-bai-tho-khong-ky-ten-2.mp4 | 
+clip: nn1077-nx3-bai-tho-khong-ky-ten-3.mp4 | 
+clip: nn1077-nx3-bai-tho-khong-ky-ten-4.mp4 |  | chuyen=fadeblack:0.4
+
+sub: 1 | 0.4-9.2 | Đêm ấy ở sông Như Nguyệt, / em nghe vang lên / một bài thơ. / Nam quốc sơn hà… / Nam đế cư.
+sub: 2 | 0.4-9.2 | Hỏi ai đọc, / cả đội mỗi người / nói một kiểu. / Người bảo Thái úy, / người bảo… / thần trong đền.
+sub: 3 | 0.8-9.2 | Sử sau này chép bài thơ / gắn với trận Như Nguyệt, / nhưng không ghi ai làm. / Đến nay… / vẫn còn tranh luận.
+sub: 4 | 0.4-9.2 | Ai viết thì em chịu. / Em chỉ biết đêm ấy / nghe xong, / cả đội ngồi thẳng lưng… / không ai buồn ngủ nữa.
