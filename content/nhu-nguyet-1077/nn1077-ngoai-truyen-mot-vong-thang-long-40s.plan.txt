@@ -1,0 +1,16 @@
+# Bản 40 giây cho Facebook. Dựng: python3 ../tools/tiktok.py nn1077-ngoai-truyen-mot-vong-thang-long-40s.plan.txt nn1077-nt-mot-vong-thang-long-40s.mp4
+hook: Giặc sắp đến / kinh thành / vẫn họp chợ
+end: Xem cả loạt → / Như Nguyệt 1077
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.4
+
+clip: nn1077-nt-tl-1.mp4 | Thăng Long · cuối năm 1076
+clip: nn1077-nt-tl-3.mp4 | Tháp Báo Thiên
+clip: nn1077-nt-tl-4.mp4 | Quốc Tử Giám · lập năm 1076
+clip: nn1077-nt-tl-6.mp4 | Sông Như Nguyệt
+
+sub: 1 | 0.4-9.2 | Cuối năm 1076, / giặc Tống sắp sang. / Trước khi ra / sông Như Nguyệt, / em xin… ngắm / kinh thành một vòng.
+sub: 2 | 0.4-9.2 | Tháp Báo Thiên / cao mười hai tầng, / ngẩng đâu cũng thấy. / Lạc đường thì / cứ nhìn tháp… / em lạc ba lần rồi.
+sub: 3 | 0.4-9.2 | Quốc Tử Giám / vừa mở năm nay, / người ta vào học chữ. / Còn em… / ra sông Như Nguyệt / học cắm tre.
+sub: 4 | 0.4-9.2 | Sau lưng em / là cả kinh thành. / Giặc muốn đến đó… / thì phải qua / con sông này trước đã.
