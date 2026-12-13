@@ -67,16 +67,16 @@ Lời và luật ở `NGOAI-TRUYEN-CO-LINK.md`; bộ sinh `_ngoai_truyen.py` (`p
 
 Bộ sinh `_ngoai_truyen_noi_tiep.py` (`python3 _ngoai_truyen_noi_tiep.py [nx1 …]`). Mỗi tập 4 clip ≈ 40 giây, lịch đề xuất ở `../LICH-DANG-CA-CHUOI.md` mục 3.
 
-| Tập | Tên | Năm | Mức sử |
-|---|---|---|---|
-| nx1 | Khoa thi đầu tiên | 1075 | A |
-| nx2 | Đánh thua về còn bị phạt | 1077 | A |
-| nx3 | Bài thơ không ký tên | 1077 | A/C (ghi rõ chỗ tranh luận) |
-| nx4 | Bên kia sông cũng nhớ nhà | 1077 | A/B |
-| nx5 | Phò mã giữ núi | 1076 | B |
-| nx6 | Đổi người lấy đất | 1079 | A/B |
-| nx7 | Đòi đất bằng ngòi bút | 1084 | A |
-| nx8 | Hết giặc về quê cấy lúa | 1077 | A/B, nối sang Mông Cổ 1258 |
+| Tập | Tên | Năm | Mức sử | Phong cách hình (chốt 13/12) |
+|---|---|---|---|---|
+| nx1 | Khoa thi đầu tiên | 1075 | A | Hoạt họa mực trên giấy dó, khung đối xứng |
+| nx2 | Đánh thua về còn bị phạt | 1077 | A | Cảnh thật, phim tài liệu giả, zoom giật |
+| nx3 | Bài thơ không ký tên | 1077 | A/C (ghi rõ chỗ tranh luận) | Rối bóng sau đèn dầu |
+| nx4 | Bên kia sông cũng nhớ nhà | 1077 | A/B | Cảnh thật phim nghệ thuật, macro tông lạnh |
+| nx5 | Phò mã giữ núi | 1076 | B | Cảnh thật hành động, flycam FPV |
+| nx6 | Đổi người lấy đất | 1079 | A/B | Hoạt hình 3D phương Đông |
+| nx7 | Đòi đất bằng ngòi bút | 1084 | A | Sa bàn, tượng gỗ, nhìn từ trên xuống |
+| nx8 | Hết giặc về quê cấy lúa | 1077 | A/B, nối sang Mông Cổ 1258 | Tranh Đông Hồ hóa cảnh thật |
 
 ## Nguồn và mức độ
 

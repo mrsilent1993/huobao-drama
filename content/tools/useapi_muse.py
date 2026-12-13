@@ -103,6 +103,10 @@ def dung_prompt(c):
         if "-canh" in goc or goc.endswith(("-dong", "-trong")):
             # ảnh bối cảnh (vd khung "trống" của cú cắt khớp hình): không coi là ảnh người
             dong.append(f"image_{i} is a reference image of the setting ({ten}): match its camera position, framing and look exactly where the prompt names image_{i}.")
+        elif goc.startswith("anh_tu_") and goc != "anh_tu_ref":
+            # ảnh mẫu nhân vật theo phong cách riêng của tập (mực, bóng, 3D, sa bàn, Đông Hồ)
+            dong.append(f"image_{i} is the character reference sheet of Anh Tư in this film's art style: keep exactly that design, "
+                        f"face, proportions, headband and costume in every shot, and keep the same art style; no face drift.")
         elif goc.startswith("ngua"):
             dong.append(f"image_{i} is the reference photo of {ten}: keep that horse's coat, build and bridle identical.")
         else:

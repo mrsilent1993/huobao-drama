@@ -516,7 +516,7 @@ TAP["nx8"] = dict(
               rule=("CAMERA", "starts low on Anh Tư, then rises a little to show his rows next to the neighbours' rows."),
               beats=["0-4s: Anh Tư plants seedlings with sharp, precise, soldier-like movements, talking to the camera. Avoid: grinning.",
                      "4-7s: the camera rises a little: his rows are perfectly ruler-straight and tightly spaced like a palisade, beside the neighbours' loose, natural rows. Avoid: exaggerated comedy.",
-                     "7-10s: behind his straight rows, the real old bamboo palisade on the riverbank lines up exactly with them. Avoid: any cut."],
+                     "7-10s: behind his straight rows, the old bamboo palisade on the riverbank lines up exactly with them. Avoid: any cut."],
               sfx="splashing, birds, the flute with a little comic phrase",
               light="soft golden morning")),
         ("Lật", "CD", "Mày cấy kiểu gì mà thẳng như đóng cọc thế? Lúa chứ có phải chặn giặc đâu… cấy lại!", None, ["CD", "AT"],
@@ -578,11 +578,189 @@ SUB = {
 }
 
 
-def chars_block(refs, start, age):
+# ---------------------------------------------------------------- phong cách từng tập (chốt 13/12)
+# Mỗi tập một phong cách hình và một kỹ thuật quay; lời, phụ đề, hook giữ nguyên.
+NOCN = ("NO Chinese Ming or Qing costumes, NO Forbidden-City roofs, NO Japanese or Korean clothes, no flags or banners, "
+        "no blood, no wounds, no dead bodies, no children, no readable text, no watermark.")
+VN = ("Đại Việt, Lý dynasty, 1070s-1080s: brown and indigo cotton clothes, short jackets, loose dark trousers, bare feet, "
+      "topknots or cloth headbands, black-lacquered teeth; Lý soldiers with round rattan shields and long spears, NO metal helmets.")
+
+PHONG = {
+ "nx1": dict(
+    ten="Hoạt họa mực trên giấy dó",
+    may="**Khung đối xứng tuyệt đối, máy đứng yên, hài mặt lạnh.** Chuyển cảnh bằng giọt mực loang trên giấy. Clip 4 cẩu thẳng lên nhưng vẫn giữ đối xứng.",
+    medium="Vietnamese ink-on-dó-paper 2D animation (hand-drawn brush-and-ink linework in black and dark brown, soft ink-wash shading, flat washes of earthy brown and indigo, rough handmade ivory dó paper with visible fibres in every frame, gentle hand-drawn line wobble)",
+    style=lambda light: ("Style: Vietnamese ink-on-dó-paper 2D animation, brush-and-ink linework, soft ink washes, only black, dark brown, "
+             f"earthy brown and indigo on rough ivory dó paper with fibres, {light}; transitions as ink drops spreading across the paper. "
+             + VN + " All writing on paper is abstract brush marks, never readable characters. NOT Chinese shan-shui ink painting, "
+             "NOT Japanese sumi-e, not anime, no seals or stamps, " + NOCN),
+    at=("Anh Tư is the same drawn character as image_{n} (ink-on-dó-paper style): a lean man around 30, small topknot under a wide "
+        "brown headband, thin mustache, a thin scar near his eyebrow, dark-brown tunic with a sash, loose black trousers, barefoot."),
+    ref="anh_tu_muc.png",
+    cam={1: ("CAMERA", "a perfectly symmetrical locked-off frame, one-point perspective with the rows of sheds meeting in the centre; Anh Tư exactly in the centre foreground; no camera movement; deadpan."),
+         3: ("CAMERA", "the same symmetrical locked-off frame; the joke happens inside the frame as Anh Tư leans over to the desk beside him and back; no camera movement.")},
+    rule4=("ENDING", "start in the symmetrical frame, then rise straight up and back keeping perfect symmetry until Anh Tư is a tiny dot at the centre of the gate; a single ink drop spreads at the end."),
+    canh=("Vertical 9:16 still in Vietnamese ink-on-dó-paper animation style: black and dark-brown brush linework, soft ink wash, flat earthy brown "
+          "and indigo washes, rough ivory dó paper texture with fibres. A perfectly symmetrical locked-off composition of a Lý-dynasty "
+          "examination ground in spring 1075: two long rows of open thatched sheds receding to a central vanishing point, adult scholars in "
+          "dark robes and cloth turbans kneeling at low desks writing with brushes (all brush strokes abstract and unreadable); in the exact "
+          "centre foreground Anh Tư (the same drawn character as the attached reference sheet) stands guard with a spear, facing the camera, "
+          "deadpan. Not Chinese shan-shui painting, no Forbidden-City roofs, no readable characters, no seals, no flags, no children, no text, no watermark.")),
+ "nx2": dict(
+    ten="Cảnh thật, phim tài liệu giả (mockumentary)",
+    may="**Máy cầm tay kiểu phóng sự.** Anh Tư thỉnh thoảng liếc nhìn máy; máy zoom giật vào mặt đúng lúc gag (hai cái ghế, cái chổi) rồi giữ yên. Clip 4 kết bằng flycam bay lên.",
+    medium="photorealistic mockumentary documentary film (handheld documentary camera, natural available light, 16mm-like grain, slightly off-centre framing as if caught by a documentary crew)",
+    style=None,
+    cam={1: ("CAMERA", "handheld documentary camera walking backward in front of Anh Tư; he glances into the lens now and then like someone being filmed for a documentary."),
+         2: ("CAMERA", "handheld documentary camera at waist height; at 7s one quick snap zoom straight into Anh Tư's face as he sits down, then hold still for the rest of the clip."),
+         3: ("CAMERA", "handheld documentary camera, quiet, drifting slowly closer to his hands; no zoom.")},
+    rule4=("ENDING", "handheld; at 4s one quick snap zoom into Anh Tư's flat face holding the broom, hold 2 seconds; then the shot lifts off like a drone, rising high over the whole empty camp, Anh Tư a tiny figure sweeping."),
+    light_extra="handheld documentary look with natural available light"),
+ "nx3": dict(
+    ten="Rối bóng, cắt giấy sau đèn dầu",
+    may="**Máy tĩnh trước màn giấy.** Gần xa và to nhỏ chỉ do con rối tiến lại hay lùi xa ngọn đèn (gần đèn thì bóng to và nhòe). Clip 3 trượt ngang dọc một màn dài; clip 4 lùi ra thấy cả màn dài với hàng chục bóng nhỏ, ánh đèn ngả xanh như rạng sáng.",
+    medium="shadow-puppet theatre film (crisp black cut-paper silhouettes with articulated joints on a glowing warm translucent paper screen lit from behind by a flickering oil lamp, grey half-shadow layers for distance, paper texture, soft vignette)",
+    style=lambda light: ("Style: shadow-puppet theatre film: crisp black cut-paper silhouettes with small articulated joints on a glowing "
+             f"translucent paper screen lit from behind by an oil lamp, {light}, layers of grey half-shadows for distance, visible paper "
+             "texture and lamp flicker; amber, brown and black only. Silhouettes of Lý-dynasty Vietnamese soldiers: topknots, cloth "
+             "headbands with hanging ends, short tunics, spears, round shields. No faces, no Chinese pi-ying ornate patterns, NO "
+             "Forbidden-City roofs, no readable writing, no flags, no blood, no children, no text, no watermark."),
+    at=("Anh Tư is the same shadow puppet as image_{n}: a silhouette with a small topknot, a wide headband whose ends hang at the back, "
+        "a short tunic with a sash, loose trousers, bare feet, a long spear; always slightly larger because he is closest to the lamp."),
+    ref="anh_tu_bong.png",
+    cam={1: ("CAMERA", "a locked-off camera facing the paper screen; the slow 'push-in' is made by the Anh Tư puppet moving closer to the lamp, growing bigger and softer."),
+         2: ("CAMERA", "a locked-off camera facing the screen; the whole group of puppets around the fire is in frame."),
+         3: ("CAMERA", "the camera slides slowly sideways along a very long paper screen: the river, the line of tiny fires, then the temple silhouette with one glowing lamp behind it.")},
+    shot={3: "One continuous slow sideways slide along the screen, no cut.", 4: "One continuous slow pull-back from the screen, no cut."},
+    beats={3: ["0-5s: on the long screen, the shadow of the dark river curving through layers of grey mist, a line of tiny fire-glows behind the silhouettes of bamboo stakes. Avoid: flags.",
+               "5-10s: the slide reaches the silhouette of the small temple on the dyke, its curved roof black against the glowing screen, one small lamp glowing warmly behind it. Avoid: Forbidden-City roofs; any cut."],
+           4: ["0-4s: the Anh Tư silhouette by the fire sits bolt upright, spear upright; around him every soldier silhouette sits bolt upright too. Avoid: faces.",
+               "4-10s: the camera pulls back: the screen turns out to be very long, with dozens of tiny upright soldier silhouettes and fire-glows along the dyke; the lamplight at the edges turns cool blue like dawn. Avoid: flags; any cut."]},
+    rule4=("ENDING", "the camera pulls slowly back from the screen to reveal one very long paper screen with dozens of tiny upright soldier silhouettes along the dyke; at the edges the warm lamplight turns cool blue like dawn; Anh Tư's silhouette tiny by his fire."),
+    canh=("Vertical 9:16 still of shadow-puppet theatre: crisp black cut-paper silhouettes on a glowing warm translucent paper screen lit from "
+          "behind by a flickering oil lamp, layers of grey half-shadows for distance, paper texture and a soft vignette. Night on the Như "
+          "Nguyệt river, 1077: in the background the silhouette of a small Vietnamese temple on a dyke with a curved roof, mist as soft grey "
+          "layers; along the bottom a palisade of sharpened bamboo stakes; in front, the silhouettes of five soldiers dozing around a small "
+          "fire with spears; one silhouette (Anh Tư, the same puppet as the attached reference sheet) in front, slightly larger, closest to "
+          "the lamp. Amber, brown and black only. No faces, no readable writing, no flags, no text, no watermark.")),
+ "nx4": dict(
+    ten="Cảnh thật kiểu phim nghệ thuật, ống macro tông lạnh",
+    may="**Ống macro, độ nét rất nông, máy trên chân máy nhỏ**: đầu bút, giọt mưa, ngón tay lạnh, đáy chum gạo; mặt người chỉ thấy mờ và một phần. Clip 3 tele nhìn qua sông; clip 4 macro lá thư rồi cẩu lên.",
+    medium="photorealistic art-house film shot mostly with a macro lens (very shallow depth of field, cold grey-blue palette, heavy fine film grain, slow and still)",
+    style=None,
+    cam={1: ("CAMERA", "macro lens on a small tripod, very shallow focus: the wet brush tip on the paper, cold red fingers, a raindrop falling from the thatch; his face only soft and partial at the edge of frame."),
+         2: ("CAMERA", "each shot a macro detail with very shallow focus: a shivering hand clutching a blanket and a bowl of water passed into it; the ladle scraping rice grains at the bottom of a jar; then a long lens from behind the soldier toward the far bank.")},
+    light_extra="cold grey-blue palette, heavy fine grain, macro shallow focus",
+    canh=("Vertical 9:16 photorealistic art-house film still, macro lens, very shallow depth of field, cold grey-blue palette, heavy fine film "
+          "grain. Extreme close-up inside a damp bamboo-and-thatch hut, Song army camp, early spring 1077: the tip of a wet ink brush touching "
+          "a small sheet of rough paper (the writing blurred and unreadable), a young soldier's cold red fingers holding it, the sleeve of a "
+          "red-brown padded coat, a single raindrop falling from the thatch caught in soft lamplight; background melting into grey drizzle. "
+          "No readable writing, no blood, no flags, no text, no watermark.")),
+ "nx5": dict(
+    ten="Cảnh thật kiểu phim hành động, flycam FPV",
+    may="**Flycam FPV bay nhanh, thấp, luồn lách**: lao khỏi mỏm đá xuống hẻm núi, bay sát mặt đường lúc cây đổ, luồn vào bụi theo dân bản, vọt thẳng lên vách đá. Clip 4 đứng yên tuyệt đối bên lửa trại, tương phản với ba clip tốc độ.",
+    medium="photorealistic action film shot with an FPV racing drone (fast, low, banking through gaps, motion blur on leaves, high contrast cold green and grey grade)",
+    style=None,
+    cam={1: ("CAMERA", "starts on image_1 behind the man on the ledge, then the FPV drone dives off the ledge past him, banks down the cliff face and races low into the gorge toward the column."),
+         2: ("CAMERA", "ONE continuous FPV drone shot, no cuts: flying fast and low along the road toward the column, the huge tree crashing down just ahead, the drone swerves into the bushes and races with the highland men carrying rice sacks, then pulls straight up out of the trees above the halted soldiers."),
+         3: ("CAMERA", "the FPV drone starts low among the tents, then rockets straight up the moonlit cliff face to the top as tiny torches appear all around the rim.")},
+    beats={2: ["0-3.5s: the drone races low along the narrow road; a huge tree crashes down across the road just ahead of the Song column; horses rear. Avoid: anyone under the tree.",
+               "3.5-7s: the drone swerves into the bushes beside highland men in indigo running with rice sacks taken from the halted pack horses. Avoid: fighting.",
+               "7-10s: the drone pulls straight up out of the trees: below, the Song soldiers turn with raised spears toward a jungle that is now completely still and empty. Avoid: any person visible in the trees; any cut."]},
+    rule4=("CAMERA", "after all the speed, a completely still medium shot by the campfire, eye level, locked-off."),
+    light_extra="high-contrast action grade, cold greens and greys, motion blur",
+    canh=("Vertical 9:16 photorealistic action-film still, FPV drone perspective just behind a tall man standing on a rock ledge high above a "
+          "narrow jungle gorge between towering limestone karst cliffs in the north of Đại Việt, winter 1076, cold mist, high contrast cold "
+          "green and grey grade. The man is seen from behind: dark indigo highland tunic, cloth turban, a crossbow on his back; far below, a "
+          "long column of tiny Song soldiers in red-brown padded coats with pack horses winds into the gorge. No flags, no metal helmets, no "
+          "children, no text, no watermark.")),
+ "nx6": dict(
+    ten="Hoạt hình 3D phương Đông trong trẻo",
+    may="**Tracking ngang dài theo đoàn người**, ánh vàng, sương trong thung lũng; clip 3 trung cảnh hai người bên suối; clip 4 cẩu lên ở cửa ải.",
+    medium="bright, clean East Asian 3D animated feature film (soft global illumination, gentle subsurface skin, painterly textures, crisp clean shapes, warm saturated but natural colors, appealing slightly stylized proportions, not chibi)",
+    style=lambda light: ("Style: bright, clean East Asian 3D animated feature film, soft global illumination, painterly textures, "
+             f"{light}, luminous mist, rich greens and golds, appealing slightly stylized proportions, expressive but natural acting. "
+             + VN + " Song civilians in faded grey and brown clothes. Not anime, not chibi, not Chinese xianxia costumes, no glossy "
+             "plastic toy look, " + NOCN),
+    at=("Anh Tư is the same 3D animated character as image_{n}: a lean man around 32 with warm tan skin, small topknot under a wide faded "
+        "brown headband, thin mustache, a thin scar near his eyebrow, dark-brown tunic with a sash, loose black trousers, bare feet."),
+    ref="anh_tu_3d.png",
+    canh=("Vertical 9:16 still from a bright, clean East Asian 3D animated feature film: soft global illumination, painterly textures, clear "
+          "golden morning light, luminous mist in the valleys, rich greens. A mountain path toward the northern border of Đại Việt in autumn "
+          "1079: a long line of Song civilians in faded grey and brown clothes with small bundles walks up a winding path between green "
+          "limestone hills; at the front an old man with a white wispy beard and a walking stick; beside the line walks Anh Tư (the same 3D "
+          "character as the attached reference sheet) with a spear on his shoulder. No chains, no ropes, no flags, no Chinese xianxia style, "
+          "no text, no watermark.")),
+ "nx7": dict(
+    ten="Sa bàn và tượng gỗ nhỏ, chụp macro từ trên xuống (phương án B; phương án A bản đồ cắt giấy để dự phòng)",
+    may="**Máy nhìn thẳng từ trên xuống bàn đàm phán** có sa bàn núi biên giới; ống macro tilt-shift, tượng gỗ cao khoảng 5 cm, chuyển động hơi giật kiểu stop-motion. Clip 4 máy bay thẳng lên khỏi sa bàn, núi mô hình hóa núi thật.",
+    medium="macro tilt-shift miniature film of a hand-made terrain model (sa bàn) and hand-painted wooden figurines about 5 cm tall (matte paint with tiny brush marks, real soft window light, real shadows, slight stop-motion stutter at 12 frames per second)",
+    style=lambda light: ("Style: macro tilt-shift miniature film: a hand-made terrain model of sculpted limestone peaks, moss-green "
+             f"valleys, a winding blue river and tiny rice terraces on a dark wooden table, hand-painted wooden figurines about 5 cm tall, "
+             f"{light}, real shadows, slight stop-motion stutter. Figurines in Lý-dynasty Vietnamese clothes (brown and indigo, topknots, "
+             "headbands) and Song officials in long dark robes with black gauze caps. No plastic toy look, no readable writing, NO "
+             "Forbidden-City roofs, no flags or banners, no blood, no children, no text, no watermark."),
+    at=("Anh Tư is the same painted wooden figurine as image_{n}: a lean man around 37 with a few grey hairs, small topknot under a brown "
+        "headband, thin mustache, dark-brown tunic with a sash, loose black trousers, bare feet."),
+    ref="anh_tu_sa_ban.png",
+    setting={1: "the negotiation table at the Vĩnh Bình border post, summer 1084, with a terrain model (sa bàn) of the northern border mountains on it",
+             2: "the corner of the same negotiation table, summer 1084",
+             3: "the same negotiation table with the terrain model, summer 1084, days passing"},
+    shot={3: "Two shots of the same overhead frame with ONE hard cut at 5.0s (daylight, then evening lamplight)."},
+    cam={1: ("CAMERA", "top-down overhead, looking straight down at the table; macro tilt-shift; the envoy figurine is seen only from above and behind."),
+         2: ("CAMERA", "top-down overhead at the corner of the table; the Anh Tư figurine and the tiny chest fill the frame."),
+         3: ("MATCH CUT", "both shots are the identical top-down overhead frame of the terrain model; only the light, the red thread and the piles of tiny papers change.")},
+    beats={1: ["0-5s, overhead: a slim figurine in a dark robe (the envoy, seen from above and behind) stands on one side of the terrain model, Song official figurines on the other; a hand in a long dark sleeve lays a fine red thread along the mountain ridges to mark the border. Avoid: the envoy's face; readable writing.",
+               "5-10s: at the edge of the table the Anh Tư figurine shifts a tiny heavy chest in his arms, peering at the model. Avoid: any cut."],
+           2: ["0-4s: the Anh Tư figurine sets the tiny chest down at the table corner. Avoid: grinning.",
+               "4-7s: its lid opens: nothing inside but stacks of tiny bound books and rolled paper. Avoid: readable writing; gold.",
+               "7-10s: the lid closes slowly; the figurine rubs its shoulder and looks up at the lens. Avoid: any cut."],
+           3: ["Shot 1, 0-5s, daylight overhead: the red thread lies along the southern ridges; small piles of tiny papers on both sides; the Anh Tư figurine stands at the table edge listening. Avoid: anyone shouting.",
+               "Shot 2, 5-10s, hard cut to evening lamplight, identical framing: the red thread has been moved further north, six small carved markers now stand south of it; the Anh Tư figurine squats at the edge drawing one single straight line in the dust of the table. Avoid: time-lapse; camera movement."]},
+    rule4=("ENDING", "start overhead on the terrain model, then rise straight up; as the camera climbs, the miniature mountains dissolve into real misty limestone mountains seen from far above, real villages and rice terraces; the tiny Anh Tư figurine becomes a tiny real man walking on the road."),
+    canh=("Vertical 9:16 top-down overhead photograph, macro and tilt-shift, of a hand-made terrain model (sa bàn) of the northern border "
+          "mountains of Đại Việt laid on a dark wooden negotiation table, summer 1084: sculpted limestone peaks in moss-green and grey, a "
+          "winding blue river, tiny rice terraces and villages; a fine red thread along the ridges marks the border; a slim painted wooden "
+          "figurine in a dark robe seen from above and behind on one side, Song official figurines in dark robes and black gauze caps on the "
+          "other; at the table edge the figurine of Anh Tư (the same as the attached reference sheet) holding a tiny wooden chest. Soft window "
+          "light, real shadows. No readable writing, no flags, no text, no watermark.")),
+ "nx8": dict(
+    ten="Tranh Đông Hồ sống động, clip cuối hóa cảnh thật",
+    may="**Lia ngang chậm như mở cuộn tranh**, nhân vật cử động kiểu hình cắt rời; clip 4 tranh bong ra như giấy ướt, hóa cảnh thật bên sông Như Nguyệt rồi cẩu lên, nối sang Mông Cổ (cảnh thật) hôm sau.",
+    medium="Vietnamese Đông Hồ folk woodblock print come to life (bold black woodblock outlines, flat natural colors of earth red, sophora yellow, indigo, leaf green and charcoal black, shimmering điệp seashell-powder paper texture, naive charming composition, figures animated gently like paper cut-outs)",
+    style=lambda light: ("Style: Vietnamese Đông Hồ folk woodblock print come to life: bold black woodblock outlines, flat natural colors "
+             f"(earth red, sophora yellow, indigo, leaf green, charcoal black), shimmering điệp seashell-powder paper texture with sparkle, "
+             f"{light}, naive charming composition, gentle cut-out animation. Vietnamese farmers in short brown tunics, trousers rolled up, "
+             "topknots and headbands, conical hats, buffaloes, egrets. No Chinese New Year print style, no readable writing, no seals, no "
+             "flags, no blood, no children, no text, no watermark."),
+    at=("Anh Tư is the same Đông Hồ print character as image_{n}: a farmer-soldier around 30, small topknot, brown headband, thin "
+        "mustache, short brown tunic with a sash, trousers rolled up to the knee, bare feet."),
+    cd=("The squad leader is drawn in the same Đông Hồ print style: a stocky man around 45, short greying beard, small topknot under a "
+        "dark indigo headband, indigo tunic, trousers rolled up, a hoe on his shoulder."),
+    ref="anh_tu_dong_ho.png", drop_cd_ref=True,
+    cam={1: ("CAMERA", "a slow horizontal pan from left to right across the print, like unrolling a scroll, following Anh Tư."),
+         2: ("CAMERA", "the same slow horizontal scroll-pan, then a slight rise to show his straight rows beside the neighbours' wavy rows."),
+         3: ("CAMERA", "a still frame on the print, the two figures side by side like a scene in a woodblock print.")},
+    rule4=("ENDING", "0-3s still a Đông Hồ print; from 3s the print peels and dissolves like wet paper into photorealistic live action of the same place, then a smooth crane rises very high above the real green fields and the winding Như Nguyệt river in golden haze, Anh Tư a tiny real figure in the paddy."),
+    style4=("Style: starts as a Vietnamese Đông Hồ woodblock print (bold black outlines, flat earth red, sophora yellow, indigo, leaf green, "
+            "shimmering điệp seashell-paper texture), then becomes photorealistic live action shot on Arri Alexa 35 with an anamorphic 35mm "
+            "lens, fine film grain, golden late-afternoon light, slightly desaturated palette of green, gold and misty blue. " + VN + " " + NOCN),
+    canh=("Vertical 9:16 Vietnamese Đông Hồ folk woodblock print: bold black outlines, flat earth red, sophora yellow, indigo and leaf green, "
+          "shimmering điệp seashell-powder paper texture, naive charming composition. A flooded rice field beside the Như Nguyệt river in "
+          "spring 1077: Anh Tư (the same Đông Hồ character as the attached reference sheet), knee-deep, bends planting rice seedlings, "
+          "half-turned to the viewer; villagers with hoes on the dyke, a water buffalo and white egrets; along the riverbank the old "
+          "palisade of bamboo stakes. No readable writing, no seals, no flags, no children, no text, no watermark.")),
+}
+
+
+def chars_block(refs, start, age, ph):
     lines = []
     for i, r in enumerate(refs):
         n = start + i
-        lines.append((AT.format(n=n, age=age) if r == "AT" else CD.format(n=n)))
+        if r == "AT":
+            lines.append(ph["at"].format(n=n) if ph.get("at") else AT.format(n=n, age=age))
+        else:
+            lines.append(CD.format(n=n))
     return "\n".join(lines)
 
 
@@ -603,9 +781,16 @@ def build(key):
     base = f"nn1077-{key}-{t['ten']}"
     age = t.get("age", "around 30")
     song = t.get("song", False)
+    ph = PHONG.get(key, {})
+    if ph.get("canh"):
+        t = dict(t, canh=ph["canh"])
+    if ph.get("may"):
+        t = dict(t, may=ph["may"])
+    ref_at = ph.get("ref", REF["AT"])
     md = [f"# Như Nguyệt 1077 · Ngoại truyện nối tiếp {key[2:]}/8: {t['tieu_de']}", "",
           f"**Đề xuất đăng: {t['ngay']}** · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · {t['loai']}.", "",
           f"**Mạch:** {t['mach']}", "",
+          f"**Phong cách hình:** {ph.get('ten', 'Cảnh thật')} (chốt 13/12, xem ảnh mẫu ở `../phong-cach-la/style-ngoai-truyen-nhu-nguyet.md`).", "",
           f"**Máy quay của tập:** {t['may']}", "",
           "**Luật giữ nguyên:** mỗi clip chỉ một người nói; không máu, không ai chết trên hình, không cờ, không số quân, không trẻ em; người thật chỉ thấy từ xa hoặc từ phía sau, không nói; đối phương không nêu tên và được nhìn bằng con mắt cảm thông.", "",
           "## Xem nhanh: lời", "", "| Clip | Nhịp | Người nói | Lời | Số chữ |", "|---|---|---|---|---|"]
@@ -626,25 +811,47 @@ def build(key):
     md += ["", f"**Hook:** `{t['hook']}` · dự phòng: `{t['hook2']}`", "",
            f"**Câu cuối trên màn hình:** `{t['end']}`", "",
            f"**Chữ hậu kỳ clip 1:** \"{t['nhan1']}\", 0.6–3.6s.", "",
-           "**Ảnh cần có:** `" + f"{base}-canh.png" + "` (prompt bên dưới), `anh_tu_ref.png`"
-           + (", `cai_doi_sheet.png` (chép từ thư mục mong-co-1258)" if any("CD" in c[4] for c in t["clips"]) else "") + ".", "",
-           f"## Ảnh khung đầu clip 1: lưu thành `{base}-canh.png`" + (" (kèm `anh_tu_ref.png`)" if "Anh Tư" in t["canh"] else ""), "",
+           "**Ảnh cần có:** `" + f"{base}-canh.png" + f"` (prompt bên dưới), `{ref_at}`"
+           + (" (tạo từ prompt ảnh mẫu nhân vật trong file phong cách)" if ref_at != REF["AT"] else "")
+           + (", `cai_doi_sheet.png` (chép từ thư mục mong-co-1258)" if any("CD" in c[4] for c in t["clips"]) and not ph.get("drop_cd_ref") else "") + ".", "",
+           f"## Ảnh khung đầu clip 1: lưu thành `{base}-canh.png`" + (f" (kèm `{ref_at}`)" if "Anh Tư" in t["canh"] else ""), "",
            "```", t["canh"], "```", ""]
     for i, (nhip, ai, cau, doc, refs, p) in enumerate(t["clips"], 1):
         first = (i == 1)
-        att = [REF[r] for r in refs]
+        refs = [r for r in refs if not (r == "CD" and ph.get("drop_cd_ref"))]
+        att = [ref_at if r == "AT" else REF[r] for r in refs]
+        p = dict(p)
+        for k2 in ("setting", "shot"):
+            if i in ph.get(k2, {}):
+                p[k2] = ph[k2][i]
+        if i in ph.get("cam", {}):
+            p["rule"] = ph["cam"][i]
+        if i == 4 and ph.get("rule4"):
+            p["rule"] = ph["rule4"]
+        if i in ph.get("beats", {}):
+            p["beats"] = ph["beats"][i]
         head = f"File Muse: `{base}-{i}.mp4`"
         if first:
             head += f" · Ảnh khung đầu: `{base}-canh.png`"
         if att:
             head += " · Đính kèm: " + " ".join(f"`{a}`" for a in att)
         md += [f"## Clip {i} · {nhip}", "", head, ""]
-        body = [f"Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, {p['setting']}. {p['shot']}", ""]
+        medium = ph.get("medium", "photorealistic cinematic AI historical film")
+        body = [f"Vertical 9:16 video, 10 seconds, {medium}, {p['setting']}. {p['shot']}", ""]
         if refs:
-            body += [chars_block(refs, 2 if first else 1, age), ""]
+            body += [chars_block(refs, 2 if first else 1, age, ph), ""]
+        if "CD" in [c for c in t["clips"][i - 1][4]] and ph.get("drop_cd_ref") and ph.get("cd"):
+            body += [ph["cd"], ""]
         body += [f"RHYTHM: {p['rhythm']}", f"{p['rule'][0]} RULE - VERY IMPORTANT: {p['rule'][1]}", ""]
         body += p["beats"] + [""]
-        body += [audio(ai, doc or cau) + f" Under it: {p['sfx']}.", "", style(p["light"], song)]
+        light = p["light"] + (", " + ph["light_extra"] if ph.get("light_extra") else "")
+        if i == 4 and ph.get("style4"):
+            sty = ph["style4"]
+        elif ph.get("style"):
+            sty = ph["style"](light)
+        else:
+            sty = style(light, song)
+        body += [audio(ai, doc or cau) + f" Under it: {p['sfx']}.", "", sty]
         md += ["```"] + body + ["```", ""]
     md += ["## Lịch sử", ""] + [f"- {s}" for s in t["su"]] + [""]
     md += ["## Đăng bài", "",
