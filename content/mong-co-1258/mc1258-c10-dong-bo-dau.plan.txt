@@ -1,0 +1,23 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-c10-dong-bo-dau.plan.txt mc1258-c10-dong-bo-dau.mp4  (bản đủ: YouTube, TikTok)
+hook: Đánh trận / mà về kịp / ăn Tết
+end: Hết loạt / Mông Cổ 1258
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 2.0
+chuyen: cat
+
+clip: mc1258-c10-dong-bo-dau-1.mp4 | Đông Bộ Đầu · 24 tháng Chạp 1257
+clip: mc1258-c10-dong-bo-dau-2.mp4 | 
+clip: mc1258-c10-dong-bo-dau-3.mp4 | Quy Hóa
+clip: mc1258-c10-dong-bo-dau-4.mp4 |  | chuyen=fadeblack:0.4
+clip: mc1258-c10-dong-bo-dau-5.mp4 | 
+clip: mc1258-c10-dong-bo-dau-6.mp4 |  | chuyen=fadewhite:0.3
+
+sub: 1 | 0.8-9.2 | Rạng sáng / 24 tháng Chạp, / thuyền quân Trần đổ vào / bến Đông Bộ Đầu. / Trống trận… / nổi lên khắp bờ sông.
+sub: 2 | 0.8-9.2 | Quân Trần / tràn lên bờ. / Quân Mông Cổ núng thế, / lên ngựa / rút ngược / về phía tây bắc.
+sub: 3 | 0.8-9.2 | Đến trại Quy Hóa, / dân binh vùng núi / do Hà Bổng chiêu tập / chặn đường rút. / Giặc về… / không còn hàng ngũ.
+sub: 4 | 0.4-9.2 | Bà cụ về thật. / Bà nhặt được nồi / của em ở bãi sông. / Nồi còn nguyên… / chỉ mất cái vung.
+sub: 5 | 0.8-9.2 | Chín ngày thành trống. / Rồi một sáng, / từng nhà nhóm lại bếp, / Thăng Long lại có… / khói bếp.
+sub: 6 | 0.4-9.2 | Đánh trận xong, / về kịp ăn Tết. / Cai đội bảo: / sắp Tết rồi, / ra chợ mua lá dong… / mua cả cái vung.
+
+chu: 2 | 0.6-3.0 | Quân Trần | ly
+chu: 2 | 5.4-8.0 | Quân Mông Cổ | tong

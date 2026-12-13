@@ -12,7 +12,7 @@
 - ✅ đã có kịch bản (file nằm trong thư mục này)
 - ⏳ chưa dựng
 
-> ⚠️ **Anh tra lịch giúp em:** tập cuối "Đông Bộ Đầu" (c10) nên đăng đúng ngày **24 tháng Chạp âm lịch**. Em tính ra khoảng 30 hoặc 31/1/2027. Nếu là 30/1 thì cả loạt lùi sớm 1 ngày, tức tập 1 đăng 21/1 và video giới thiệu 3 đăng 20/1.
+> ✅ **Đã tính lịch âm (13/12):** Tết Đinh Mùi là 6/2/2027, nên mùng 1 tháng Chạp là 8/1 và **24 tháng Chạp là Chủ Nhật 31/1/2027**, khớp lịch đăng, không cần lùi. Anh đối chiếu lịch vạn niên một lần cho chắc.
 
 ## Video giới thiệu (30 giây, time-lapse máy khóa)
 
@@ -44,8 +44,8 @@
 | | 19h | Chính 8 · Chín ngày trong thành trống | Chiếm cả / kinh thành / mà đói | `mc1258-c8-chin-ngay-thanh-trong.md` | ✅ |
 | **Thứ Bảy 30/1** | 12h | Nhỏ 9 · Người đưa tin | Chèo nhanh / bác chê ồn / chèo chậm / bác chê lâu | `mc1258-n9-nguoi-dua-tin.md` | ✅ |
 | | 19h | Chính 9 · Đêm trước Đông Bộ Đầu | Cả đoàn thuyền / không được / kêu một tiếng | `mc1258-c9-dem-truoc-dong-bo-dau.md` | ✅ |
-| **Chủ Nhật 31/1** | 12h | Nhỏ 10 · "Giặc Phật" | (dự kiến) Giặc hiền… / mà em vẫn chạy nhanh | | ⏳ |
-| | 19h | Chính 10 · Đông Bộ Đầu (tập cuối) | (dự kiến) Rạng sáng 24 tháng Chạp / kinh thành trở về | | ⏳ |
+| **Chủ Nhật 31/1** | 12h | Nhỏ 10 · "Giặc Phật" | Giặc hiền… / mà em vẫn / chạy nhanh | `mc1258-n10-giac-phat.md` | ✅ |
+| | 19h | Chính 10 · Đông Bộ Đầu (tập cuối) | Đánh trận / mà về kịp / ăn Tết | `mc1258-c10-dong-bo-dau.md` | ✅ |
 
 ## Tiến độ
 

@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-n10-giac-phat.plan.txt mc1258-n10-giac-phat.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Giặc hiền… / mà em vẫn / chạy nhanh
+end: Tối nay 19h / Tập cuối: / Đông Bộ Đầu →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.4
+
+clip: mc1258-n10-giac-phat-1.mp4 | Đường về tây bắc · tháng Chạp 1257
+clip: mc1258-n10-giac-phat-2.mp4 | 
+clip: mc1258-n10-giac-phat-3.mp4 | 
+clip: mc1258-n10-giac-phat-4.mp4 | 
+
+sub: 1 | 0.4-9.2 | Giặc rút rồi. / Em được sai / theo sau xem đường. / Dân bảo: / giặc này lạ lắm, / đi qua… không lấy gì.
+sub: 2 | 0.4-9.2 | Gà vẫn đủ, / trứng vẫn nguyên, / cái nồi treo bếp… / vẫn còn treo. / Người ta gọi là / giặc Phật.
+sub: 3 | 0.4-9.2 | Nhưng lúc sang / thì có hiền đâu. / Hôm Bình Lệ Nguyên… / em chạy nhanh nhất đội / đấy.
+sub: 4 | 0.4-9.2 | Giặc Phật về rồi, / em cũng về. / Mà về kinh… / em chẳng có cái nồi nào / để nấu Tết.

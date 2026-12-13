@@ -1,12 +1,12 @@
 # Mông Cổ lần 1 · 1258: khung 20 tập (anh duyệt 09/12/2026)
 
 **Lịch:** 22/1 → 31/1/2027, mỗi ngày 2 tập: tập nhỏ 12h (4 clip, khoảng 40 giây) và tập chính 19h (8 clip, khoảng 78 giây).
-- Tập cuối "Đông Bộ Đầu" đăng đúng ngày **24 tháng Chạp âm lịch**. Em tính ra khoảng 30 hoặc 31/1/2027, **anh tra lịch giúp trước khi chốt**; nếu là 30/1 thì cả loạt lùi sớm một ngày.
+- Tập cuối "Đông Bộ Đầu" đăng đúng ngày **24 tháng Chạp âm lịch**. Đã tính: Tết Đinh Mùi là 6/2/2027, nên **24 tháng Chạp là 31/1/2027**, khớp lịch (anh đối chiếu lịch vạn niên một lần).
 - **3 video 30 giây quảng bá** (time-lapse máy khóa, khuôn video đang thắng) đăng trước loạt: **15/1** "Thăng Long bỏ trống", **18/1** "Chín ngày trong thành trống", **21/1** "Đông Bộ Đầu rạng sáng".
 
 **Khác tập lẻ cũ** `tran-danh-noi-tieng/tap-1` (Anh Tư chèo thuyền đưa vua, nghe câu của Trần Thủ Độ): loạt mới không để Anh Tư chèo thuyền vua. Câu "đầu thần chưa rơi" đặt cạnh câu "nhập Tống" của Trần Nhật Hiệu, thành một cặp hai câu trả lời.
 
-**Đã dựng:** qb1, qb2, qb3 (video 30 giây quảng bá), n1, c1 (09/12); n2, c2 (09/12); n3, c3 (09/12); n4, c4 (09/12); n5, c5 (09/12); n6, c6 viết tay theo khung mới (12/12); n7–n9, c7–c9 viết tay (13/12). Bộ sinh `_mong_co.py` (`python3 _mong_co.py [qb1 c1 …]`), gói `../xuat/mong-co-1258.zip`. Kiểm tra phụ đề: `python3 ../tools/chk_tc.py`.
+**Đã dựng:** qb1, qb2, qb3 (video 30 giây quảng bá), n1, c1 (09/12); n2, c2 (09/12); n3, c3 (09/12); n4, c4 (09/12); n5, c5 (09/12); n6, c6 viết tay theo khung mới (12/12); n7–n10, c7–c10 viết tay (13/12): **xong cả loạt**. Bộ sinh `_mong_co.py` (`python3 _mong_co.py [qb1 c1 …]`), gói `../xuat/mong-co-1258.zip`. Kiểm tra phụ đề: `python3 ../tools/chk_tc.py`.
 
 > **Cập nhật 12/12/2026:** áp dụng nghiên cứu kỹ thuật quay, xem `AP-DUNG-KY-THUAT-QUAY.md`.
 > - c6–c10 viết **6 clip**, có xương sống nghịch lý, **bỏ time-lapse**.
@@ -75,7 +75,7 @@
 | 28/1 | **n7 · Ăn gì trên thuyền chạy giặc**: cơm nắm, cá khô, "chạy giặc mà em béo lên" | **c7 · Hai câu trả lời**: vua hỏi kế. Trần Nhật Hiệu chấm nước viết hai chữ "nhập Tống"; Trần Thủ Độ: "đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo" (mức A). Hook: `Một người bảo sang Tống / một người bảo đừng lo` | Bến Thiên Mạc: ngày đêm trôi, thuyền vua neo giữa dòng, thuyền các nơi tụ về |
 | 29/1 | **n8 · Ngựa gầy**: quân Mông Cổ trong thành trống thiếu cỏ, thiếu lương (dựng thông cảm); Anh Tư "bên kia ngựa gầy, bên này em cũng gầy" | **c8 · Chín ngày trong thành trống**: quân Mông Cổ ở Thăng Long khoảng chín ngày, thấy sứ giả bị trói (không nói chuyện sứ chết), đói, mỏi. Hook: `Chiếm được kinh thành… / mà không có gì ăn` | **Thành trống từ trên cao: khói bếp trại Mông Cổ thưa dần, ngựa đứng im, lá rụng** |
 | 30/1 | **n9 · Người đưa tin**: một người dân chèo thuyền đêm báo tin giặc mỏi (hư cấu, dựng trang trọng) | **c9 · Đêm trước Đông Bộ Đầu**: thuyền quân Trần lặng lẽ ngược sông về kinh, vua và Thái tử cùng đi (ở xa). Hook: `Đêm 23 tháng Chạp / thuyền đi không một tiếng` | Khúc sông Hồng: đêm tối → giờ xanh → rạng sáng, thuyền áp dần vào bến |
-| 31/1 | **n10 · "Giặc Phật"**: dân gọi quân Mông Cổ rút về là "giặc Phật" vì không cướp phá (mức A/B); Anh Tư "giặc hiền mà em vẫn chạy nhanh" | **c10 · Đông Bộ Đầu**: rạng sáng 24 tháng Chạp, thuyền Trần đánh vào Đông Bộ Đầu, quân Mông Cổ rút; ở Quy Hóa bị dân binh (Hà Bổng) chặn (mức A). Hook: `Rạng sáng 24 tháng Chạp / kinh thành trở về` | Cẩu lên từ mũi thuyền rồi khóa máy: nắng lên trên kinh thành, khói bếp nhà dân nhóm lại từng nhà (Trước–Sau với c6) |
+| 31/1 | **n10 · "Giặc Phật"**: dân gọi quân Mông Cổ rút về là "giặc Phật" vì không cướp phá (mức A/B); Anh Tư "giặc hiền mà em vẫn chạy nhanh" | **c10 · Đông Bộ Đầu**: rạng sáng 24 tháng Chạp, thuyền Trần đánh vào Đông Bộ Đầu, quân Mông Cổ rút; ở Quy Hóa bị dân binh (Hà Bổng) chặn (mức A). Hook: `Đánh trận / mà về kịp / ăn Tết` | Cẩu lên từ mũi thuyền rồi khóa máy: nắng lên trên kinh thành, khói bếp nhà dân nhóm lại từng nhà (Trước–Sau với c6) |
 
 **Mạch hài Anh Tư cả loạt:**
 - Gài ở n1: Anh Tư tự hào "em lính lâu năm nhất kênh".
@@ -97,6 +97,6 @@
 | Quân Mông Cổ ở Thăng Long khoảng chín ngày | A / B | Các sách ghi khác nhau |
 | Đông Bộ Đầu ngày 24 tháng Chạp năm Đinh Tỵ (đầu 1258), vua và Thái tử cùng đi | A | |
 | Hà Bổng chặn quân rút ở Quy Hóa; dân gọi "giặc Phật" | A / B | *Toàn thư* |
-| Quy đổi 24 tháng Chạp năm nay ≈ 30 hoặc 31/1/2027 | — | Tra lịch trước khi chốt |
+| Quy đổi 24 tháng Chạp năm nay = 31/1/2027 (Tết 6/2/2027) | — | ✅ Đã tính, đối chiếu lại một lần |
 
 **Không làm:** cái chết của sứ giả, số quân, số người chết, chuyện tàn sát (có sách chép quân Mông Cổ tàn phá kinh thành, nhưng loạt này không đưa lên hình).
