@@ -1,0 +1,16 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-n9-nguoi-dua-tin.plan.txt mc1258-n9-nguoi-dua-tin.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+hook: Chèo nhanh / bác chê ồn / chèo chậm / bác chê lâu
+end: Tối nay 19h / Đêm trước / Đông Bộ Đầu →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: fade 0.4
+
+clip: mc1258-n9-nguoi-dua-tin-1.mp4 | Sông Hồng · cuối tháng Chạp 1257
+clip: mc1258-n9-nguoi-dua-tin-2.mp4 | 
+clip: mc1258-n9-nguoi-dua-tin-3.mp4 | 
+clip: mc1258-n9-nguoi-dua-tin-4.mp4 | 
+
+sub: 1 | 0.4-9.2 | Em được giao / chèo thuyền đón / một bác chài / từ phía kinh thành về. / Bác chỉ bảo: có tin.
+sub: 2 | 0.4-9.2 | Em chèo nhanh, / bác chê ồn. / Em chèo chậm, / bác chê lâu. / Chèo vừa vừa… / thì bác ngủ luôn.
+sub: 3 | 0.4-9.2 | Bác nấp gần thành / ba ngày, / đếm khói bếp bên giặc. / Tay bác run… / không phải vì lạnh, / mà vì đói.
+sub: 4 | 0.4-9.2 | Tin bác mang về / chỉ có một câu: / giặc mỏi rồi. / Em chèo đến sáng… / mà không thấy mỏi.

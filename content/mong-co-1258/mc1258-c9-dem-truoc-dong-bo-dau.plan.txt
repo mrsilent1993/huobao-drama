@@ -1,0 +1,22 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-c9-dem-truoc-dong-bo-dau.plan.txt mc1258-c9-dem-truoc-dong-bo-dau.mp4  (bản đủ: YouTube, TikTok)
+hook: Cả đoàn thuyền / không được / kêu một tiếng
+end: Tập cuối: / Đông Bộ Đầu →
+nhan: AI tái hiện · lời thoại hư cấu
+end_giay: 1.6
+chuyen: cat
+
+clip: mc1258-c9-dem-truoc-dong-bo-dau-1.mp4 | Sông Hồng · đêm cuối tháng Chạp 1257
+clip: mc1258-c9-dem-truoc-dong-bo-dau-2.mp4 | 
+clip: mc1258-c9-dem-truoc-dong-bo-dau-3.mp4 | 
+clip: mc1258-c9-dem-truoc-dong-bo-dau-4.mp4 | 
+clip: mc1258-c9-dem-truoc-dong-bo-dau-5.mp4 |  | chuyen=fadeblack:0.4
+clip: mc1258-c9-dem-truoc-dong-bo-dau-6.mp4 |  | chuyen=fadewhite:0.3
+
+sub: 1 | 0.8-9.2 | Biết giặc đã mỏi, / vua Trần cho quân / ngược sông Hồng về kinh. / Thuyền đi trong đêm… / không một ngọn đèn.
+sub: 2 | 0.8-9.2 | Mái chèo nhấc lên, / hạ xuống, / không được để nước bắn. / Cả đoàn thuyền dài… / mà nghe được / tiếng giọt nước.
+sub: 3 | 0.4-9.2 | Thằng Tư! Nghe chưa? / Mái chèo mà kêu / một tiếng, / tao thả mày xuống sông / bơi về kinh!
+sub: 4 | 0.4-9.2 | Cả sông / không một tiếng động. / Chỉ có cái bụng đói / của em… / kêu to nhất đoàn.
+sub: 5 | 0.8-9.2 | Thuyền vua và Thái tử / cũng đi giữa đoàn. / Không cờ, không trống… / chỉ có sương / và mái chèo.
+sub: 6 | 0.4-9.2 | Rạng sáng, / bến Đông Bộ Đầu / hiện ra trong sương. / Em nắm chặt mái chèo… / lần này là về nhà.
+
+chu: 6 | 3.0-6.0 | Đông Bộ Đầu | ly
