@@ -1,6 +1,6 @@
 # Mông Cổ 1258 · Ngoại truyện nhỏ: Nuôi ngựa giặc (búp bê len chọc kim)
 
-**3 clip × 10 giây, khoảng 30 giây** · dọc 9:16 · đăng 12h, trước tập lớn "Con ngựa ở lại" lúc 19h cùng ngày (đề xuất 30/12/2026).
+**3 clip × 10 giây, khoảng 30 giây** · dọc 9:16 · đăng 12h, trước tập lớn "Con ngựa ở lại" lúc 19h cùng ngày (chờ xếp, từ 9/1/2027).
 
 **Phong cách:** búp bê len chọc kim stop-motion (phong cách 02), cùng ảnh mẫu với tập lớn.
 

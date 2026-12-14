@@ -1,4 +1,4 @@
-# Lịch đăng cả chuỗi · Như Nguyệt 1077 → Mông Cổ 1258 (lịch mới 14/12)
+# Lịch đăng cả chuỗi · Như Nguyệt 1077 → Mông Cổ 1258 → Lam Sơn (lịch mới 14/12)
 
 Kênh **POV – Một Ngày Ở Đại Việt**. Tất cả video đăng cùng giờ trên TikTok, YouTube Shorts và Facebook.
 
@@ -9,11 +9,12 @@ Kênh **POV – Một Ngày Ở Đại Việt**. Tất cả video đăng cùng g
 | 1. Như Nguyệt 1077 | 5/12 → 15/12/2026 | 1 trailer + 20 tập |
 | 2. Ngoại truyện Như Nguyệt | 16/12 → 19/12/2026 | 8 slot (12h, 19h) |
 | 3. Mông Cổ 1258 | 20/12 → 29/12/2026 | 20 tập |
-| 4. Sau Mông Cổ | từ 30/12/2026 | ngoại truyện con ngựa, các video còn chờ |
+| 4. Lam Sơn 1418–1428 | trailer 21h 29/12, 20 tập 30/12/2026 → 8/1/2027 | 1 trailer + 20 tập |
+| 5. Sau Lam Sơn | từ 9/1/2027 | các video còn chờ |
 
 **Ký hiệu:** ✅ đã có kịch bản · ⏳ chưa dựng
 
-> ✅ **Lịch anh chốt 14/12/2026:** Như Nguyệt hết 15/12; ngoại truyện Như Nguyệt 16–19/12; Mông Cổ bắt đầu 20/12.
+> ✅ **Lịch anh chốt 14/12/2026:** Như Nguyệt hết 15/12; ngoại truyện Như Nguyệt 16–19/12; Mông Cổ 20–29/12; Lam Sơn ngay sau đó, 30/12 → 8/1.
 
 ## 1. Như Nguyệt 1077 (5/12 → 15/12/2026)
 
@@ -65,10 +66,29 @@ File từng tập: `nhu-nguyet-1077/nn1077-nx<số>-*.md`.
 
 Cả 20 tập đã có kịch bản bản 2. Chi tiết hook và tên file: `mong-co-1258/LICH-DANG.md`. Tập cuối không còn trùng ngày 24 tháng Chạp như lịch cũ; nội dung không phải sửa.
 
-## 4. Các video chưa có chỗ trong lịch mới · chờ anh chốt
+## 4. Lam Sơn 1418–1428 (trailer 21h 29/12, 20 tập 30/12/2026 → 8/1/2027)
 
-- **6 ngoại truyện có gắn link** (`nhu-nguyet-1077/NGOAI-TRUYEN-CO-LINK.md`), lịch cũ 17–28/12 nay trùng Mông Cổ. Hai cách: đăng thêm khung 21h vào các ngày lẻ trong 20–29/12, hoặc dời sang sau 30/12. Riêng "Đêm dài nhất năm (Đông chí)" gắn với ngày Đông chí (khoảng 21–22/12), nếu dời thì phải đổi lời.
-- **3 video giới thiệu Mông Cổ** (qb1–qb3): lịch cũ 15, 18, 21/1 không còn dùng. Có thể đăng 9h sáng các ngày 16–19/12, hoặc bỏ vì đã có trailer.
-- **Một vòng Thăng Long** và **Ung Châu lớn + nhỏ** (đã viết): dời sang sau 30/12.
-- **Ngoại truyện con ngựa** (lớn + nhỏ): đề xuất thứ Tư 30/12/2026.
-- **Ngoại truyện Quang Trung "Tết năm ấy, em để phần vua"**: giữ 1/1/2027.
+| Ngày | 12h trưa · tập nhỏ | 19h tối · tập chính | |
+|---|---|---|---|
+| Thứ Ba 29/12 (21h) | | Trailer "Mười năm" | ⏳ |
+| Thứ Tư 30/12 | Nhỏ 1 · Mò ngọc trai cho giặc | Chính 1 · Mười tám người trong rừng | ⏳ |
+| Thứ Năm 31/12 | Nhỏ 2 · Ống cơm lam | Chính 2 · Linh Sơn lương hết | ⏳ |
+| Thứ Sáu 1/1 | Nhỏ 3 · Cởi áo cho người khác | Chính 3 · Người mặc áo vua | ⏳ |
+| Thứ Bảy 2/1 | Nhỏ 4 · Dân Nghệ gùi gạo | Chính 4 · Rẽ vào Nghệ An | ⏳ |
+| Chủ Nhật 3/1 | Nhỏ 5 · Đỉa | Chính 5 · Ruộng lầy Tốt Động | ⏳ |
+| Thứ Hai 4/1 | Nhỏ 6 · Thư bắn lạc | Chính 6 · Bắn thư vào thành | ⏳ |
+| Thứ Ba 5/1 | Nhỏ 7 · Voi Lam Sơn | Chính 7 · Ải Chi Lăng | ⏳ |
+| Thứ Tư 6/1 | Nhỏ 8 · Kiến biết chữ | Chính 8 · Xương Giang | ⏳ |
+| Thứ Năm 7/1 | Nhỏ 9 · Kéo lưới được lưỡi gươm | Chính 9 · Đóng thuyền tiễn giặc | ⏳ |
+| Thứ Sáu 8/1 | Nhỏ 10 · Trả gươm | Chính 10 · Như nước Đại Việt ta từ trước | ⏳ |
+
+Chi tiết, mốc sử và hạn viết: `lam-son/LICH-DANG.md`. Nội dung: `lam-son/BANG-KE-DE-XUAT.md`.
+
+## 5. Các video chưa có chỗ (từ 9/1/2027) · chờ anh xếp
+
+- **Ngoại truyện con ngựa** (lớn + nhỏ, nối Mông Cổ).
+- **Ngoại truyện Quang Trung "Tết năm ấy, em để phần vua"** (lịch cũ 1/1, nay 1/1 là ngày Lam Sơn).
+- **6 ngoại truyện có gắn link** (`nhu-nguyet-1077/NGOAI-TRUYEN-CO-LINK.md`). Tập "Đêm dài nhất năm" gắn với Đông chí 21/12; nếu không đăng đúng ngày thì phải đổi lời.
+- **Một vòng Thăng Long** và **Ung Châu lớn + nhỏ** (đã viết).
+- **3 video giới thiệu Mông Cổ** (qb1–qb3): em khuyên không đăng trước loạt vì trùng nội dung tập 6, 8, 9.
+- **7/2/2027 (mùng 2 Tết, ngày khởi nghĩa Lam Sơn):** video tổng kết "Lam Sơn trong 40 giây".

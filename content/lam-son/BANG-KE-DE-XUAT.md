@@ -4,7 +4,7 @@
 
 **Quy mô:** giống Mông Cổ 1258: 1 trailer, 10 tập lớn (19h), 10 tập nhỏ (12h), đăng 10 ngày.
 
-**Ngày đăng gợi ý (theo `BAN-GIAO-SESSION.md`):** khởi nghĩa Lam Sơn nổ ra ngày mùng 2 Tết Mậu Tuất (7/2/1418). Mùng 2 Tết Đinh Mùi cũng rơi vào **7/2/2027**, nên đăng tập 1 đúng ngày này. Năm 2027 còn tròn 600 năm chiến thắng (1427–2027). Trailer đăng khoảng 4–5/2. (Quy đổi âm lịch cần tra lại trước khi chốt.)
+**Ngày đăng (anh chốt 14/12):** vào thẳng sau Mông Cổ. Trailer 21h 29/12/2026, 20 tập từ 30/12/2026 đến 8/1/2027. Lịch từng ngày và thứ tự tập nhỏ mới: `LICH-DANG.md`. Ngày mùng 2 Tết (7/2/2027, ngày khởi nghĩa) dành cho một video tổng kết.
 
 ## Xương sống của loạt
 
@@ -112,4 +112,4 @@ Không có phong cách nào lặp với 10 tập nhỏ Mông Cổ (đồ chơi, 
 1. Duyệt quy mô 10 lớn + 10 nhỏ + trailer, hay rút xuống (ví dụ 6 lớn + 6 nhỏ, bỏ C3, C4, C8 và N5, N6, N9).
 2. Thứ quen thuộc là **ống cơm lam**: giữ hay đổi.
 3. Lê Lai (C3): giữ tập trầm này, hay bỏ cho nhẹ.
-4. Ngày bắt đầu đăng.
+4. ~~Ngày bắt đầu đăng~~: đã chốt 30/12/2026.
