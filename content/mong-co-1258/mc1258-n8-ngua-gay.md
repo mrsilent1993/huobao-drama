@@ -1,6 +1,6 @@
 # Mông Cổ 1258, tập nhỏ 8: Ngựa gầy (bản 2, len chọc)
 
-**Đăng 12h trưa thứ Sáu 29/1/2027 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
+**Đăng 12h trưa Chủ Nhật 27/12/2026 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
 - Khung hài 4 nhịp, mỗi clip một cú hài bằng hình, mỗi clip một người nói.
 
 **Phong cách (H02, len chọc):**

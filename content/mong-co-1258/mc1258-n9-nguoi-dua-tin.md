@@ -1,6 +1,6 @@
 # Mông Cổ 1258, tập nhỏ 9: Người đưa tin (bản 2, phim đen trắng)
 
-**Đăng 12h trưa thứ Bảy 30/1/2027 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
+**Đăng 12h trưa thứ Hai 28/12/2026 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
 - Khung hài 4 nhịp, mỗi clip một cú hài bằng hình, mỗi clip một người nói.
 
 **Phong cách (B18, phim đen trắng tương phản mạnh):**

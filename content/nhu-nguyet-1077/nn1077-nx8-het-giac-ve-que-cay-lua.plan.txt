@@ -1,6 +1,6 @@
 # Dựng: python3 ../tools/tiktok.py nn1077-nx8-het-giac-ve-que-cay-lua.plan.txt nn1077-nx8-het-giac-ve-que-cay-lua.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
 hook: Hết giặc / về quê / cấy lúa
-end: 15/1 · 19h / Mông Cổ 1258 →
+end: Mai 20/12 / Mông Cổ 1258 →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: cat

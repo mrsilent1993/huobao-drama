@@ -1,6 +1,6 @@
 # Như Nguyệt 1077 · Ngoại truyện nối tiếp 7/8: Đòi đất bằng ngòi bút
 
-**Đề xuất đăng: Thứ Bảy 9/1/2027 · 19h** · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập sử, có hài nhẹ.
+**Đăng: Thứ Bảy 19/12/2026 · 12h** (lịch anh chốt 14/12) · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập sử, có hài nhẹ.
 
 **Mạch:** Gài từ nx1: người đỗ đầu năm 1075 nay đi đòi đất. Anh Tư khiêng hòm, tưởng vàng bạc hóa ra toàn sách. Đứng ngoài nghe bàn mấy ngày mà vẫn chỉ hiểu chữ "nhất". Kết: 6 huyện 3 động trở về mà không một mũi tên.
 

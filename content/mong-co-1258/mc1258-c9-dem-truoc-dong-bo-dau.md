@@ -1,6 +1,6 @@
 # Mông Cổ 1258, tập 9: Đêm trước Đông Bộ Đầu (bản 2)
 
-**Đăng 19h ngày 30/1/2027 · 6 clip × 10 giây, khoảng 60 giây** · dọc 9:16.
+**Đăng 19h tối thứ Hai 28/12/2026 · 6 clip × 10 giây, khoảng 60 giây** · dọc 9:16.
 - YouTube và TikTok đăng bản đủ. Facebook đăng **bản 40 giây** (clip 1, 3, 4, 6).
 - Bản 40 giây lấy clip 3 và 4 liền nhau vì câu dọa của cai đội (clip 3) cần câu hài của Anh Tư (clip 4) đáp lại.
 

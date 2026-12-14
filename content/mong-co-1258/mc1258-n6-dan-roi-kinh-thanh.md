@@ -1,6 +1,6 @@
 # Mông Cổ 1258, tập nhỏ 6: Dân rời kinh thành (bản 2, tranh bột màu chuyển động)
 
-**Đăng 12h trưa thứ Tư 27/1/2027 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
+**Đăng 12h trưa thứ Sáu 25/12/2026 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
 - Khung hài 4 nhịp, mỗi clip một cú hài bằng hình, mỗi clip một người nói.
 
 **Phong cách (H01, tranh bột màu Việt):**

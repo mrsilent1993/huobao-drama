@@ -6,7 +6,7 @@
 
 ## Mạch tập
 
-- Video quảng bá 1/3 (đăng 15/1), khuôn time-lapse máy khóa của video 30 giây "Dựng phòng tuyến Như Nguyệt" đang thắng.
+- Video quảng bá 1/3 (ngày đăng chờ anh chốt), khuôn time-lapse máy khóa của video 30 giây "Dựng phòng tuyến Như Nguyệt" đang thắng.
 - **Cấu trúc:** Trước–Sau. Thành đông đúc → dân rời đi → giặc vào thành trống; câu cuối "Chín ngày sau…" để ngỏ, dẫn sang loạt.
 
 **Lịch sử:**
@@ -110,7 +110,7 @@ Cuối năm 1257, quân Mông Cổ từ Vân Nam tràn xuống. Triều Trần r
 
 **Bình luận ghim:**
 ```
-Loạt mới "Mông Cổ 1258" bắt đầu 22/1 🔥
+Loạt mới "Mông Cổ 1258" bắt đầu 20/12 🔥
 ```
 
 **Mẫu trả lời 60 phút đầu:**
@@ -161,7 +161,7 @@ Bạn có biết chín ngày sau chuyện gì xảy ra không? 👇
 ```
 # Dựng: python3 ../tools/tiktok.py mc1258-qb1-thang-long-bo-trong.plan.txt mc1258-qb1-thang-long-bo-trong.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
 hook: Giặc vào kinh thành / không gặp một ai
-end: Loạt mới / Mông Cổ 1258 · 22/1 →
+end: Loạt mới / Mông Cổ 1258 · 20/12 →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3

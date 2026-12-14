@@ -1,6 +1,6 @@
 # Mông Cổ 1258, tập nhỏ 10: "Giặc Phật" (bản 2, sách giấy dó)
 
-**Đăng 12h trưa Chủ nhật 31/1/2027 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
+**Đăng 12h trưa thứ Ba 29/12/2026 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
 - Khung hài 4 nhịp, mỗi clip một cú hài bằng hình, mỗi clip một người nói.
 
 **Phong cách (B4, sách giấy dó minh họa):**

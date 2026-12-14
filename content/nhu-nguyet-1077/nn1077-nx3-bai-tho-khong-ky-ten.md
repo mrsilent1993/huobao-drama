@@ -1,6 +1,6 @@
 # Như Nguyệt 1077 · Ngoại truyện nối tiếp 3/8: Bài thơ không ký tên
 
-**Đề xuất đăng: Thứ Ba 22/12/2026 · 19h** · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập đi và nói, có một clip dẫn chuyện.
+**Đăng: Thứ Năm 17/12/2026 · 12h** (lịch anh chốt 14/12) · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập đi và nói, có một clip dẫn chuyện.
 
 **Mạch:** Anh Tư kể đêm nghe bài "Nam quốc sơn hà" vang lên, rồi cả đội tranh cãi ai đọc. Dẫn chuyện nói rõ sử không ghi tác giả, đến nay còn tranh luận. Câu chốt nói về hiệu quả của bài thơ: cả đội ngồi thẳng lưng.
 

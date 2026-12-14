@@ -1,6 +1,6 @@
 # Mông Cổ 1258, tập 7: Hai câu trả lời (bản 2)
 
-**Đăng 19h ngày 28/1/2027 · 6 clip × 10 giây, khoảng 60 giây** · dọc 9:16.
+**Đăng 19h tối thứ Bảy 26/12/2026 · 6 clip × 10 giây, khoảng 60 giây** · dọc 9:16.
 - YouTube và TikTok đăng bản đủ. Facebook đăng **bản 40 giây** (clip 1, 2, 5, 6).
 - Bản 40 giây không lấy clip 1, 4, 5, 6 như khung chung, vì clip 6 cần đủ cả hai câu trả lời (clip 2 và 5).
 

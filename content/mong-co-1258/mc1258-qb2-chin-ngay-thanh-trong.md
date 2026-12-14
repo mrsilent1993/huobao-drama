@@ -6,7 +6,7 @@
 
 ## Mạch tập
 
-- Video quảng bá 2/3 (đăng 18/1). Cùng góc máy với qb1 (cùng ảnh cảnh TLC), nên ba video xem liền như một câu chuyện.
+- Video quảng bá 2/3 (ngày đăng chờ anh chốt). Cùng góc máy với qb1 (cùng ảnh cảnh TLC), nên ba video xem liền như một câu chuyện.
 
 **Lịch sử:**
 - **Sử chép (A/B):** quân Mông Cổ ở Thăng Long khoảng chín ngày (các sách ghi khác nhau), thiếu lương; rồi quân Trần phản công ở Đông Bộ Đầu.
@@ -109,7 +109,7 @@ Quân Mông Cổ chiếm được Thăng Long… nhưng kho không còn lương,
 
 **Bình luận ghim:**
 ```
-Loạt mới "Mông Cổ 1258" bắt đầu 22/1 🔥
+Loạt mới "Mông Cổ 1258" bắt đầu 20/12 🔥
 ```
 
 **Mẫu trả lời 60 phút đầu:**
@@ -160,7 +160,7 @@ Theo bạn, vì sao chiếm được kinh thành mà vẫn thua? 👇
 ```
 # Dựng: python3 ../tools/tiktok.py mc1258-qb2-chin-ngay-thanh-trong.plan.txt mc1258-qb2-chin-ngay-thanh-trong.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
 hook: Chiếm được kinh thành… / mà không có gì ăn
-end: Loạt mới / Mông Cổ 1258 · 22/1 →
+end: Loạt mới / Mông Cổ 1258 · 20/12 →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3

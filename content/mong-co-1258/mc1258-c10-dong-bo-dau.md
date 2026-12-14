@@ -1,6 +1,6 @@
 # Mông Cổ 1258, tập 10 (tập cuối): Đông Bộ Đầu
 
-**Đăng 19h ngày 31/1/2027 · 8 clip × 10 giây, khoảng 80 giây** · dọc 9:16.
+**Đăng 19h tối thứ Ba 29/12/2026 · 8 clip × 10 giây, khoảng 80 giây** · dọc 9:16.
 - YouTube và TikTok đăng bản đủ. Facebook đăng **bản 40 giây** (clip 1, 4, 6, 8).
 
 **Bản 2 (13/12), làm lại theo ý anh: tập cuối phải hoành tráng, có cảnh giao tranh.**
@@ -24,7 +24,7 @@
 - **Lượt hài với cai đội:** giữ câu hét giữa trận ở clip 4 và câu "mua cả cái vung" của Anh Tư ở clip 8.
 - **Luật vận kính** (`phong-cach-la/THU-VIEN-VAN-KINH.md`): vật mốc tiền cảnh ở clip 1, 6, 8 chiếm tối đa 1/3 khung, rời khung trong 0,8 giây; clip 3 tracking ngang trên bãi sông thoáng, nhìn ngang đúng 90 độ.
 
-**Ngày đăng:** Tết Đinh Mùi rơi vào 6/2/2027, nên **24 tháng Chạp là Chủ Nhật 31/1/2027**, đúng ngày đăng (anh đối chiếu lịch vạn niên một lần).
+**Ngày đăng:** thứ Ba 29/12/2026 (lịch mới anh chốt 14/12). Lịch cũ 31/1/2027 trùng đúng ngày 24 tháng Chạp; lịch mới không còn trùng. Lời trong tập chỉ kể sử, không nói "hôm nay", nên không phải sửa.
 
 **Xương sống nghịch lý:** đánh trận xong mà vẫn về kịp ăn Tết.
 

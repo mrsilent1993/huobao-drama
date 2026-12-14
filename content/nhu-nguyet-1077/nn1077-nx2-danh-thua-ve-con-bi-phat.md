@@ -1,6 +1,6 @@
 # Như Nguyệt 1077 · Ngoại truyện nối tiếp 2/8: Đánh thua về còn bị phạt
 
-**Đề xuất đăng: Chủ Nhật 20/12/2026 · 19h** · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập hài, khung hài 4 nhịp.
+**Đăng: Thứ Tư 16/12/2026 · 19h** (lịch anh chốt 14/12) · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập hài, khung hài 4 nhịp.
 
 **Mạch:** Quân Tống rút, Anh Tư sang bờ bắc dọn trại cũ và kể chuyện hai tướng Tống về triều bị giáng chức. Hai cái ghế quay lưng vào nhau nhắc lại n5 "Hai tướng Tống bất hòa". Câu lật cảm thông với lính Tống. Câu chốt: phần thưởng của Anh Tư là cái chổi.
 

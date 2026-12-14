@@ -1,7 +1,7 @@
 # Trước: dựng clip 5 (khung kết) bằng anh_thanh_clip.py, xem mục Dựng trong file md.
 # Dựng: python3 ../tools/tiktok.py --chi tiktok mc1258-trailer-dai-bang.plan.txt mc1258-trailer-dai-bang.mp4  (ra mc1258-trailer-dai-bang-tiktok.mp4, dùng chung TikTok, YouTube, Facebook)
 hook: Đại bàng / từ phương bắc
-end: 22/1 · 19h / Mông Cổ 1258
+end: 20/12 · 19h / Mông Cổ 1258
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 2.0
 chuyen: fade 0.4

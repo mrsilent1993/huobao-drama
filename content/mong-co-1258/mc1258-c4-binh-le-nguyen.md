@@ -1,6 +1,6 @@
 # Mông Cổ 1258, tập 4: Bình Lệ Nguyên (bản 2)
 
-**Đăng 19h tối thứ Hai 25/1/2027 · 6 clip × 10 giây, khoảng 1 phút** · dọc 9:16.
+**Đăng 19h tối thứ Tư 23/12/2026 · 6 clip × 10 giây, khoảng 1 phút** · dọc 9:16.
 - Bản đủ cho TikTok và YouTube Shorts.
 - Bản 40 giây cho Facebook: clip 1, 4, 5, 6 (`-40s.plan.txt`).
 

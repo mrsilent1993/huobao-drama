@@ -1,6 +1,6 @@
 # Như Nguyệt 1077 · Ngoại truyện nối tiếp 6/8: Đổi người lấy đất
 
-**Đề xuất đăng: Thứ Tư 6/1/2027 · 19h** · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập cảm động, có một chút hài.
+**Đăng: Thứ Sáu 18/12/2026 · 19h** (lịch anh chốt 14/12) · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập cảm động, có một chút hài.
 
 **Mạch:** Năm 1079, hai bên đổi người lấy đất. Anh Tư đưa đoàn người Tống về biên giới. Cả đoàn đi nhanh hơn lính áp giải vì đang được về nhà. Anh Tư và một ông già học tiếng của nhau. Cảnh chia tay ở cửa ải.
 

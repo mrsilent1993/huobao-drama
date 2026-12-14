@@ -21,7 +21,7 @@
 
 **Khung leo thang:** con ngựa chê rơm → chê bùn → nhìn về một hướng → được thả về. Sau đó lật cảm xúc bằng cái chuông.
 
-**Đăng:** đề xuất **1/2/2027**, ngay sau khi chuỗi Mông Cổ kết thúc ngày 31/1. Tập lớn 19h, tập nhỏ 12h cùng ngày.
+**Đăng:** đề xuất **thứ Tư 30/12/2026**, ngay sau khi chuỗi Mông Cổ kết thúc ngày 29/12. Tập lớn 19h, tập nhỏ 12h cùng ngày.
 
 **Nhãn:** "Hoạt hình AI · chuyện hư cấu".
 

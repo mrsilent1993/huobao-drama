@@ -1,6 +1,6 @@
 # Mông Cổ 1258, tập nhỏ 2: Kỵ binh trâu (bản 2, đất sét quay từng khung)
 
-**Đăng 12h trưa thứ Bảy 23/1/2027 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
+**Đăng 12h trưa thứ Hai 21/12/2026 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
 - Khung hài 4 nhịp (gieo / đẩy / lật / chốt), mỗi clip một cú hài bằng hình.
 - Mỗi clip một người nói.
 

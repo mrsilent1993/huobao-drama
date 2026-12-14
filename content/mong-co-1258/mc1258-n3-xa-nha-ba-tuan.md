@@ -1,6 +1,6 @@
 # Mông Cổ 1258, tập nhỏ 3: Xa nhà ba tuần (bản 2, hoạt hình 2D vẽ tay)
 
-**Đăng 12h trưa Chủ Nhật 24/1/2027 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
+**Đăng 12h trưa thứ Ba 22/12/2026 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
 - Khung hài 4 nhịp, mỗi clip một cú hài bằng hình, mỗi clip một người nói.
 
 **Phong cách (C2, hoạt hình 2D vẽ tay, nền màu nước):**

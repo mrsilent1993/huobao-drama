@@ -6,7 +6,7 @@
 
 ## Mạch tập
 
-- Video quảng bá 3/3 (đăng 21/1, hôm trước khi loạt bắt đầu). Một góc máy khóa trên sông, đêm → giờ xanh → rạng sáng.
+- Video quảng bá 3/3 (ngày đăng chờ anh chốt, nên là hôm trước khi loạt bắt đầu 20/12). Một góc máy khóa trên sông, đêm → giờ xanh → rạng sáng.
 
 **Lịch sử:**
 - **Sử chép (A):** ngày 24 tháng Chạp năm Đinh Tỵ, vua Trần Thái Tông và Thái tử ngự thuyền tiến đến Đông Bộ Đầu đánh, quân Mông Cổ thua chạy.
@@ -109,7 +109,7 @@ Cuối tháng Chạp, đoàn thuyền quân Trần ngược sông Hồng trong �
 
 **Bình luận ghim:**
 ```
-Loạt mới "Mông Cổ 1258" bắt đầu ngày mai, 22/1 🔥
+Loạt mới "Mông Cổ 1258" bắt đầu 20/12 🔥
 ```
 
 **Mẫu trả lời 60 phút đầu:**
@@ -160,7 +160,7 @@ Bạn đã nghe về trận Đông Bộ Đầu chưa? 👇
 ```
 # Dựng: python3 ../tools/tiktok.py mc1258-qb3-dong-bo-dau-rang-sang.plan.txt mc1258-qb3-dong-bo-dau-rang-sang.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
 hook: Đêm cuối tháng Chạp / thuyền đi không một tiếng
-end: Loạt mới / Mông Cổ 1258 · 22/1 →
+end: Loạt mới / Mông Cổ 1258 · 20/12 →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3

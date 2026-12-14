@@ -1,6 +1,6 @@
 # Dựng: python3 ../tools/tiktok.py mc1258-qb2-chin-ngay-thanh-trong.plan.txt mc1258-qb2-chin-ngay-thanh-trong.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
 hook: Chiếm được kinh thành… / mà không có gì ăn
-end: Loạt mới / Mông Cổ 1258 · 22/1 →
+end: Loạt mới / Mông Cổ 1258 · 20/12 →
 nhan: AI tái hiện · lời thoại hư cấu
 end_giay: 1.6
 chuyen: fade 0.3

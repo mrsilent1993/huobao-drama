@@ -1,6 +1,6 @@
 # Như Nguyệt 1077 · Trailer 8 ngoại truyện nối tiếp: "8 chuyện sau trận Như Nguyệt"
 
-**Đề xuất đăng: 12h trưa thứ Năm 17/12/2026** (tối 17/12 đã có ngoại truyện gắn link; nx1 đăng 19h ngày 18/12, đúng câu chốt "bắt đầu tối mai"). Ghim đầu trang đến khi xong nx8 (14/1).
+**Đăng: 21h thứ Ba 15/12/2026**, ngay sau tập cuối Như Nguyệt (lịch anh chốt 14/12). nx1 lên 12h trưa 16/12, đúng câu chốt "bắt đầu ngày mai". Ghim đầu trang đến khi xong nx8 (19/12).
 
 **4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
 
@@ -30,7 +30,7 @@
 | 1 | Trước trận, em gác khoa thi đầu tiên. Sau trận, em dọn trại giặc… tướng thua về còn bị phạt. | 20 |
 | 2 | Có đêm một bài thơ vang lên, đến nay còn bàn ai đọc. Bên kia sông, cũng có người nhớ nhà. | 21 |
 | 3 | Trên núi, phò mã cùng dân bản chặn đường giặc. Rồi đổi người lấy đất, họ về nhanh hơn em. | 20 |
-| 4 | Có người đòi đất bằng ngòi bút. Còn em, hết giặc thì về quê cấy lúa. Tám chuyện, bắt đầu tối mai. | 22 |
+| 4 | Có người đòi đất bằng ngòi bút. Còn em, hết giặc thì về quê cấy lúa. Tám chuyện, bắt đầu ngày mai. | 22 |
 
 Mỗi câu chia đôi theo hai nửa clip: nửa đầu nói về tập trước, nửa sau nói về tập sau, chỗ ngắt câu rơi đúng cú cắt.
 
@@ -113,7 +113,7 @@ ENDING RULE - VERY IMPORTANT: the clip ends as photorealistic live action, high 
 Shot 1, 0-4s, macro tilt-shift miniature, top-down, locked: on a hand-made terrain model of limestone peaks and a winding blue river on a dark wooden table, two small wooden figurines of officials face each other across a tiny low table piled with rolled documents; beside them the wooden Anh Tư figurine sets down a small chest whose lid falls open to show only books; slight stop-motion stutter. Avoid: readable writing; plastic look; flags.
 Shot 2, 4-10s, hard cut: a Vietnamese Đông Hồ woodblock print come to life on shimmering điệp paper: Anh Tư in a short brown tunic, trousers rolled up, planting rice seedlings in perfectly straight rows like a bamboo fence, egrets and a buffalo nearby; the camera glides sideways like unrolling a scroll; from 6.5s the bold black outlines and flat colours melt smoothly into real mud, real water and real sunlight, and the camera rises up and back into a grand crane over the real green fields. Avoid: Chinese New Year print style; any cut after 4s.
 
-Audio: only Anh Tư speaks, as a voice-over, in Vietnamese, from 0.4s to 9.2s, exactly: "Có người đòi đất bằng ngòi bút. Còn em, hết giặc thì về quê cấy lúa. Tám chuyện, bắt đầu tối mai." The same warm, slightly husky Northern voice, warm and content. Nobody else speaks. Under it: in shot 1 a wooden clack and pages rustling; at the cut, water splashing, egrets, a gentle folk melody on đàn bầu swelling into a wide warm ending note.
+Audio: only Anh Tư speaks, as a voice-over, in Vietnamese, from 0.4s to 9.2s, exactly: "Có người đòi đất bằng ngòi bút. Còn em, hết giặc thì về quê cấy lúa. Tám chuyện, bắt đầu ngày mai." The same warm, slightly husky Northern voice, warm and content. Nobody else speaks. Under it: in shot 1 a wooden clack and pages rustling; at the cut, water splashing, egrets, a gentle folk melody on đàn bầu swelling into a wide warm ending note.
 
 Style: shot 1 macro tilt-shift miniature film: a hand-made terrain model, hand-painted wooden figurines about 5 cm tall, soft green-grey mountain light, real shadows, slight stop-motion stutter; shot 2 begins as a Vietnamese Đông Hồ folk woodblock print come to life (bold black woodblock outlines, flat natural colors of earth red, sophora yellow, indigo, leaf green and charcoal black, shimmering điệp seashell-powder paper with sparkle, gentle cut-out animation) and ends as live action shot on Arri Alexa 35, anamorphic 35mm, fine film grain, golden morning light. Vietnamese farmers in short brown tunics, topknots and headbands, conical hats. No Chinese New Year print style, no readable writing, no seals, NO Forbidden-City roofs, no flags, no blood, no children, no text, no watermark.
 ```
@@ -125,13 +125,13 @@ Style: shot 1 macro tilt-shift miniature film: a hand-made terrain model, hand-p
 **Mô tả:**
 ```
 Trận Như Nguyệt khép lại, nhưng chuyện của Anh Tư thì chưa 😄 8 ngoại truyện, 8 phong cách: tranh mực, phim tài liệu, rối bóng, phim nghệ thuật, flycam, hoạt hình 3D, sa bàn và tranh Đông Hồ. Từ khoa thi đầu tiên năm 1075 đến ngày đòi đất bằng ngòi bút năm 1084.
-Tập 1 "Khoa thi đầu tiên": 19h ngày 18/12. Bạn mong tập nào nhất? 👇
+Tập 1 "Khoa thi đầu tiên": 12h trưa 16/12. Bạn mong tập nào nhất? 👇
 #povlichsu #POV #lichsuvietnam #nhunguyet1077 #lythuongkiet #anhtu #ngoaitruyen
 ```
 
 **Bình luận ghim (lịch 8 tập):**
 ```
-📅 18/12 Khoa thi đầu tiên · 20/12 Đánh thua về còn bị phạt · 22/12 Bài thơ không ký tên · 26/12 Bên kia sông cũng nhớ nhà · 3/1 Phò mã giữ núi · 6/1 Đổi người lấy đất · 9/1 Đòi đất bằng ngòi bút · 14/1 Hết giặc về quê cấy lúa. Tất cả 19h.
+📅 16/12 Khoa thi đầu tiên, Đánh thua về còn bị phạt · 17/12 Bài thơ không ký tên, Bên kia sông cũng nhớ nhà · 18/12 Phò mã giữ núi, Đổi người lấy đất · 19/12 Đòi đất bằng ngòi bút, Hết giặc về quê cấy lúa
 ```
 
 **YouTube Shorts:** tiêu đề `8 chuyện sau trận Như Nguyệt · Trailer #Shorts`; thêm "Video do AI tạo; Anh Tư và lời thoại là hư cấu."

@@ -1,6 +1,6 @@
 # Mông Cổ 1258, tập 6: Thăng Long bỏ trống (bản 2)
 
-**Đăng 19h ngày 27/1/2027 · 6 clip × 10 giây, khoảng 60 giây** · dọc 9:16.
+**Đăng 19h tối thứ Sáu 25/12/2026 · 6 clip × 10 giây, khoảng 60 giây** · dọc 9:16.
 - YouTube và TikTok đăng bản đủ. Facebook đăng **bản 40 giây** (clip 1, 4, 5, 6).
 
 **Bản 2 (14/12, theo `BANG-KE-LAM-LAI.md`):** giữ khung 6 clip đông rồi trống (A4 khung trống, máy khóa, cắt cứng). Đổi ba chỗ:

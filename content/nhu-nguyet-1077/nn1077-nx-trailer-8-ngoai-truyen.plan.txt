@@ -8,11 +8,11 @@ clip: nn1077-nx-trailer-2.mp4 |
 clip: nn1077-nx-trailer-3.mp4 |
 clip: nn1077-nx-trailer-4.mp4 |
 
-chu: 1 | 2.7-4.9 | 18/12 · Khoa thi đầu tiên | ly
-chu: 1 | 5.2-8.4 | 20/12 · Đánh thua về còn bị phạt | ly
-chu: 2 | 0.4-4.6 | 22/12 · Bài thơ không ký tên | ly
-chu: 2 | 5.2-8.4 | 26/12 · Bên kia sông cũng nhớ nhà | ly
-chu: 3 | 0.4-4.6 | 3/1 · Phò mã giữ núi | ly
-chu: 3 | 5.2-8.4 | 6/1 · Đổi người lấy đất | ly
-chu: 4 | 0.4-3.8 | 9/1 · Đòi đất bằng ngòi bút | ly
-chu: 4 | 4.4-7.6 | 14/1 · Hết giặc về quê cấy lúa | ly
+chu: 1 | 2.7-4.9 | 16/12 · Khoa thi đầu tiên | ly
+chu: 1 | 5.2-8.4 | 16/12 · Đánh thua về còn bị phạt | ly
+chu: 2 | 0.4-4.6 | 17/12 · Bài thơ không ký tên | ly
+chu: 2 | 5.2-8.4 | 17/12 · Bên kia sông cũng nhớ nhà | ly
+chu: 3 | 0.4-4.6 | 18/12 · Phò mã giữ núi | ly
+chu: 3 | 5.2-8.4 | 18/12 · Đổi người lấy đất | ly
+chu: 4 | 0.4-3.8 | 19/12 · Đòi đất bằng ngòi bút | ly
+chu: 4 | 4.4-7.6 | 19/12 · Hết giặc về quê cấy lúa | ly

@@ -1,6 +1,6 @@
 # Mông Cổ 1258, tập 8: Chín ngày trong thành trống (bản 2)
 
-**Đăng 19h ngày 29/1/2027 · 6 clip × 10 giây, khoảng 60 giây** · dọc 9:16.
+**Đăng 19h tối Chủ Nhật 27/12/2026 · 6 clip × 10 giây, khoảng 60 giây** · dọc 9:16.
 - YouTube và TikTok đăng bản đủ. Facebook đăng **bản 40 giây** (clip 1, 3, 5, 6).
 - Bản 40 giây lấy clip 3 thay clip 4: ba ngày khói bếp thưa dần là hình của nghịch lý "chiếm cả kinh thành mà đói".
 

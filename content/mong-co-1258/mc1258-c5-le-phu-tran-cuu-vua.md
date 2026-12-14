@@ -1,6 +1,6 @@
 # Mông Cổ 1258, tập 5: Lê Phụ Trần cứu vua (bản 2)
 
-**Đăng 19h tối thứ Ba 26/1/2027 · 6 clip × 10 giây, khoảng 1 phút** · dọc 9:16.
+**Đăng 19h tối thứ Năm 24/12/2026 · 6 clip × 10 giây, khoảng 1 phút** · dọc 9:16.
 - Bản đủ cho TikTok và YouTube Shorts.
 - Bản 40 giây cho Facebook: clip 1, 4, 5, 6 (`-40s.plan.txt`).
 

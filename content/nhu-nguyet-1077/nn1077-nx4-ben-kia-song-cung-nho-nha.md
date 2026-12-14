@@ -1,6 +1,6 @@
 # Như Nguyệt 1077 · Ngoại truyện nối tiếp 4/8: Bên kia sông cũng nhớ nhà
 
-**Đề xuất đăng: Thứ Bảy 26/12/2026 · 19h** · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập nghiêm túc, từ phía bên kia, chỉ dẫn chuyện.
+**Đăng: Thứ Năm 17/12/2026 · 19h** (lịch anh chốt 14/12) · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập nghiêm túc, từ phía bên kia, chỉ dẫn chuyện.
 
 **Mạch:** Một lính Tống trẻ, không tên, viết thư về nhà giữa mưa phùn và ốm đau. Đêm đêm anh nhìn sang bờ nam, thấy khói bếp (nhìn ngược lại n9 "Khói bếp bên kia sông"). Giảng hòa xong, lá thư không cần gửi nữa vì anh tự mang về nhà.
 

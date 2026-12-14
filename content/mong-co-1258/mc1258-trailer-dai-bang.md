@@ -35,8 +35,8 @@ Nhân vật chuyển động mượt nhưng vẫn giữ nét cọ như tranh.
 
 **Ảnh khung đầu:** dùng luôn ảnh mẫu anh gửi, lưu thành `mc1258-trailer-dai-bang-k1.png`. Bên dưới vẫn có prompt nếu anh muốn tạo lại.
 
-**Đăng:** đề xuất **19h, thứ Ba 12/1/2027**, làm trailer chính, ghim đầu trang. Sau đó là 3 video giới thiệu (15, 18, 21/1), rồi loạt bắt đầu 22/1.
-- Ngày 12/1 trong lịch đang trống.
+**Đăng:** đề xuất **21h thứ Bảy 19/12/2026**, sau nx8 (chờ anh chốt; lịch cũ 12/1/2027 không còn dùng). Làm trailer chính, ghim đầu trang.
+- Tập 1 lên lúc 12h trưa Chủ Nhật 20/12/2026.
 - Ngày này em đã ghi vào `../LICH-DANG-CA-CHUOI.md` dưới dạng đề xuất, chưa duyệt.
 
 **Người thật:** vị tướng **không tên**, chỉ thấy từ phía sau hoặc bóng nghiêng, không thấy rõ mặt. Vị tướng thật của trận này là Ngột Lương Hợp Thai, nhưng trailer không gọi tên. Không cờ, không quân đông, không vũ khí giơ lên, không trẻ em.
@@ -79,7 +79,7 @@ Hai clip tranh không có lời, để hình và nhạc tự nói. Lời chỉ b
 
 **Hook:** `Đại bàng / từ phương bắc`
 
-**Câu cuối màn hình:** `22/1 · 19h / Mông Cổ 1258`, hiện 2 giây trên khung kết phơi sáng kép.
+**Câu cuối màn hình:** `20/12 · 19h / Mông Cổ 1258`, hiện 2 giây trên khung kết phơi sáng kép.
 
 ## Ảnh khung đầu clip 1: `mc1258-trailer-dai-bang-k1.png` (dùng ảnh mẫu anh gửi; prompt để tạo lại nếu cần)
 
@@ -181,7 +181,7 @@ Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain,
 
 ## Khung kết · phơi sáng kép (kỹ thuật B7): `mc1258-trailer-dai-bang-ket.png`
 
-Ảnh tĩnh, tạo bằng ảnh (không tốn lượt video). Dựng thành clip 5 dài 2,4 giây bằng `anh_thanh_clip.py tinh` (xem mục Dựng ở đầu file). Dòng chữ kết `22/1 · 19h / Mông Cổ 1258` hiện ở giữa, nên giữa ảnh để thoáng.
+Ảnh tĩnh, tạo bằng ảnh (không tốn lượt video). Dựng thành clip 5 dài 2,4 giây bằng `anh_thanh_clip.py tinh` (xem mục Dựng ở đầu file). Dòng chữ kết `20/12 · 19h / Mông Cổ 1258` hiện ở giữa, nên giữa ảnh để thoáng.
 
 ```
 Vertical 9:16, double exposure artwork. The silhouette of a golden eagle with wings spread wide, seen from below, fills the upper two thirds of the frame; INSIDE the silhouette, a photorealistic view of Thăng Long, capital of Đại Việt in 1257, at golden sunset: red-brown curved tile roofs with upturned eave tips, a tall slender twelve-storey brick tower, the Red River with many sails, mist over rice fields, warm amber light. OUTSIDE the silhouette, a plain warm cream background painted with thick oil-paint brushstrokes and faint canvas texture, like the sky of a classical history painting, golden-ochre near the wingtips. The edges of the wings dissolve softly into brushstrokes. The middle band of the image, across the eagle's chest, is calm and low in detail. NO Forbidden-City roofs, NO Chinese or Japanese architecture, no flags or banners, no people visible, no text, no watermark.
@@ -251,10 +251,10 @@ Style: begins as the oil painting described above and ends as live-action film s
 
 **Mô tả:**
 ```
-Mùa đông năm 1257, trên núi phía bắc có một con đại bàng cất cánh 🦅 Kinh thành Thăng Long vẫn đông vui, chưa ai biết gì… Mông Cổ 1258, loạt mới của Anh Tư, bắt đầu 19h ngày 22/1.
+Mùa đông năm 1257, trên núi phía bắc có một con đại bàng cất cánh 🦅 Kinh thành Thăng Long vẫn đông vui, chưa ai biết gì… Mông Cổ 1258, loạt mới của Anh Tư, bắt đầu 19h ngày 20/12.
 #povlichsu #POV #lichsuvietnam #mongco1258 #thanglong #nhatran #anhtu #trailer
 ```
 
-**Bình luận ghim:** `22/1 · 19h: Mông Cổ 1258 tập 1. Con đại bàng ấy báo tin gì? 🦅`
+**Bình luận ghim:** `20/12 · 19h: Mông Cổ 1258 tập 1. Con đại bàng ấy báo tin gì? 🦅`
 
 Khi đăng: bật nhãn nội dung AI (TikTok "Nội dung do AI tạo", YouTube "Thông tin về AI", Facebook nhãn AI). Tiêu đề Shorts: `Đại bàng từ phương bắc · Mông Cổ 1258 #Shorts`.

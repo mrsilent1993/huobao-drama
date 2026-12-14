@@ -1,6 +1,6 @@
 # Như Nguyệt 1077 · Ngoại truyện nối tiếp 5/8: Phò mã giữ núi
 
-**Đề xuất đăng: Chủ Nhật 3/1/2027 · 19h** · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập hành động, dẫn chuyện và Anh Tư chốt.
+**Đăng: Thứ Sáu 18/12/2026 · 12h** (lịch anh chốt 14/12) · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập hành động, dẫn chuyện và Anh Tư chốt.
 
 **Mạch:** Trong lúc Anh Tư giữ sông, ở vùng núi Lạng Châu phò mã Thân Cảnh Phúc cùng dân bản chặt cây lấp đường, phục kích đoàn lương rồi biến vào rừng. Câu chốt là chữ "đứng / ngã" của Anh Tư.
 

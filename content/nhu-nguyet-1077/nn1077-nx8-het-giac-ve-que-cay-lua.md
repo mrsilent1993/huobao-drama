@@ -1,6 +1,6 @@
 # Như Nguyệt 1077 · Ngoại truyện nối tiếp 8/8: Hết giặc về quê cấy lúa
 
-**Đề xuất đăng: Thứ Năm 14/1/2027 · 19h** · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập kết chuỗi ngoại truyện, hài nhẹ.
+**Đăng: Thứ Bảy 19/12/2026 · 19h** (lịch anh chốt 14/12) · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập kết chuỗi ngoại truyện, hài nhẹ.
 
 **Mạch:** Giảng hòa xong, đội giải tán. Anh Tư cấy lúa cạnh bãi lũy cũ, cấy thẳng tắp như hàng rào tre. Cai đội, giờ là hàng xóm, quát bắt cấy lại. Câu chốt nối sang Mông Cổ 1258: phải gần hai trăm năm sau mới lại có giặc lớn.
 
@@ -21,7 +21,7 @@
 
 **Hook:** `Hết giặc / về quê / cấy lúa` · dự phòng: `Cắm tre / cả mùa đông / giờ cắm mạ`
 
-**Câu cuối trên màn hình:** `15/1 · 19h / Mông Cổ 1258 →`
+**Câu cuối trên màn hình:** `Mai 20/12 / Mông Cổ 1258 →`
 
 **Chữ hậu kỳ clip 1:** "Ruộng bên sông Như Nguyệt · xuân 1077", 0.6–3.6s.
 

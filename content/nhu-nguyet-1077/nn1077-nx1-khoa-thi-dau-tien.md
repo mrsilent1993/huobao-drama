@@ -1,6 +1,6 @@
 # Như Nguyệt 1077 · Ngoại truyện nối tiếp 1/8: Khoa thi đầu tiên
 
-**Đề xuất đăng: Thứ Sáu 18/12/2026 · 19h** · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập hài, khung hài 4 nhịp.
+**Đăng: Thứ Tư 16/12/2026 · 12h** (lịch anh chốt 14/12) · 4 clip × 10 giây, khoảng 40 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook · Tập hài, khung hài 4 nhịp.
 
 **Mạch:** Tiền truyện, hai năm trước chiến tranh. Anh Tư gác trường thi khoa Minh kinh bác học đầu tiên. Ở cả tập, chữ "nhất" (một nét ngang) được nhắc lại, gài sang nx7 (1084), khi người đỗ đầu là Lê Văn Thịnh đi đòi đất.
 

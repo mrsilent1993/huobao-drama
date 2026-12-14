@@ -1,6 +1,6 @@
 # Mông Cổ 1258, tập nhỏ 1: Anh Tư lính nhà Trần (bản 2, vỉ đồ chơi sưu tầm)
 
-**Đăng 12h trưa thứ Sáu 22/1/2027 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
+**Đăng 12h trưa Chủ Nhật 20/12/2026 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
 - Khung hài 4 nhịp (gieo / đẩy / lật / chốt), mỗi clip một cú hài bằng hình.
 - Mỗi clip một người nói.
 
