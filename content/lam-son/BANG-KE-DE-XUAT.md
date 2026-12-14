@@ -56,6 +56,7 @@
 - **Lê Lợi, Nguyễn Trãi, Lê Lai, các tướng:** chỉ thấy từ xa hoặc từ phía sau, **không nói**. Lời các ông do dẫn chuyện thuật lại.
 - **Quân Minh:** không tên, nhìn bằng con mắt cảm thông (lính trẻ nhớ nhà, tù binh được cho ăn).
 - **Thứ quen thuộc:** **ống cơm lam** đeo bên hông Anh Tư suốt loạt. Rỗng lúc hết lương, đầy lúc giữ ải, dúi cho tù binh lúc tiễn giặc.
+- **Mô-típ hài thứ hai:** Anh Tư "thử việc mười năm", chưa thấy lương (từ bản hội thoại ngáo của anh, xem mục 5b).
 - Câu nối từ Mông Cổ: "Lần trước đánh Mông Cổ, em mất cái nồi. Lần này em đeo sẵn ống cơm lam… cho chắc."
 
 ---
@@ -310,6 +311,107 @@ Ký hiệu: **AT** Anh Tư, **CĐ** cai đội, **DC** dẫn chuyện. 😄 = c�
 
 ---
 
+## 5b. Kho thoại hỏi–đáp của Anh Tư (bổ sung từ bản "hội thoại ngáo" của anh)
+
+**Cách đưa vào clip:** mỗi clip vẫn một người nói, 16–22 chữ.
+- **Kiểu 1 (mặc định):** Anh Tư tự nhắc câu hỏi rồi tự đáp tỉnh bơ ("Hỏi bao nhiêu à? …"), cú lật ở cuối câu. Không tốn thêm clip, không cần thêm nhân vật.
+- **Kiểu 2:** người hỏi nói ở clip trước, Anh Tư đáp ở clip sau. Mỗi cặp ăn hai clip. Chỉ dùng ở tập chính, khi cai đội đặt miếng.
+- **Bạn lính** trong file của anh: em đề xuất **dùng cai đội** làm người hỏi, đỡ phải làm thêm ảnh mẫu nhân vật mới. Nếu anh muốn giữ bạn lính, em làm sheet riêng, quay từ phía sau hoặc nửa người.
+- **Mô-típ mới chạy suốt loạt:** Anh Tư **"thử việc mười năm"**, chưa thấy lương. Gài ở ngày 2, nhắc ở ngày 5 và ngày 9.
+- ⇄ nghĩa là em đề xuất câu này **thay** câu đang có ở clip đó. Số trong ngoặc là số chữ.
+
+**Trailer**
+- ⇄ clip 2: "Mười năm nữa mới thắng à? Thế em xin nghỉ mười năm, thắng rồi em quay lại… được không ạ?" (20)
+- Dự phòng: "Mười chín người thề đánh cả đế quốc. Em hỏi: thế em nấu thêm cơm… hay nấu thêm người?" (19)
+
+**Ngày 1**
+- Nhỏ 1, ⇄ clip 2: "Bạn em bảo tóc lệch một sợi. Lệch một sợi thôi, mà quan nhìn em như em giấu giặc trong đầu." (21)
+- Nhỏ 1, ⇄ clip 3: "Em soi gương nước, hỏi: em có đẹp trai không? Cá lặn mất rồi. Cá không muốn trả lời." (19)
+- Nhỏ 1, ⇄ clip 4: "Đầu em bị quản, bụng em tự do. Tự do quá nên nó kêu to nhất đồn, quan cũng phải ngoảnh lại." (22)
+- Chính 1, ⇄ clip 3 (gag đếm bằng ngón chân): "Mười chín bát thôi mà. Em đếm kỹ lắm, thiếu một bát là có một bác phải… thề chay." (19)
+- Chính 1, dự phòng: "Các bác thề đánh đế quốc. Em nấu cơm. Các bác đánh giặc, em đánh nồi, chia việc thế là công bằng." (22)
+- Chính 1, ⇄ clip 6: "Mai này sử ghi tên các bác. Em không dám xin gì… chỉ xin ghi tên em vào cái nồi cơm." (21)
+
+**Ngày 2**
+- Nhỏ 2, ⇄ clip 1: "Tết này em cũng được lì xì. Hỏi bao nhiêu à? Một cục đá mài giáo, mài tới Tết năm sau." (21)
+- Nhỏ 2, ⇄ clip 3: "Bánh chưng của em đầu hàng rồi. Chưa gặp giặc đâu, bị cây giáo đè ba ngày, bánh không chịu nổi." (21)
+- Nhỏ 2, ⇄ clip 4: "Em ăn Tết bằng mũi. Hỏi no chưa à? Mũi thì no rồi, còn bụng… đang ngồi viết đơn kiện." (20)
+- Chính 2, ⇄ clip 2: "Người ta bảo dựng cờ khởi nghĩa. Em cứ tưởng hội làng năm nay… chơi lớn hơn mọi năm." (19)
+- Chính 2, dự phòng: "Chủ tướng xưng Bình Định Vương. Thế em chức gì? Bình Định mài giáo, mài từ Tết này sang Tết khác." (21)
+- Chính 2, ⇄ clip 6 (gài mô-típ thử việc): "Các bác bảo mười năm nữa mới thắng. Thế em thử việc mười năm à? Lương thử việc… để đâu ạ?" (21)
+
+**Ngày 3**
+- Nhỏ 3, ⇄ clip 1: "Bạn hỏi em đào được kho báu chưa. Được củ mài. Kho báu này cắn vào… răng xin nghỉ việc." (20)
+- Nhỏ 3, ⇄ clip 3: "Củ này ăn được không à? Ăn được chứ. Còn nhai được hay không… là việc riêng của cái răng." (20)
+- Nhỏ 3, dự phòng (trùng ý "viết đơn kiện" với Nhỏ 2, chỉ chọn một): "Bụng em no rồi. Còn cái miệng thì đang ngồi viết đơn kiện củ, kiện ba trang chưa xong." (19)
+- Chính 3, ⇄ clip 2: "Giặc đông lắm. Đông thì em chạy. Em đếm bằng chân, chân em đếm nhanh hơn tay nhiều." (18)
+- Chính 3, ⇄ clip 3 (gag ôm ống cơm chạy): "Chạy còn ôm ống cơm làm gì à? Mất ống là mai cả đội ăn lá. Anh ăn lá trước nhé." (21)
+- Chính 3, ⇄ clip 6 (nghiêm): "Cai đội bảo em: thua một trận chưa phải thua cả đời. Còn người… là còn đường về núi." (19)
+
+**Ngày 4**
+- Chính 4, ⇄ clip 1: "Giặt áo bào em nâng như nâng trứng. Trứng vỡ còn rán được. Áo mà rách… là em ăn đòn." (20)
+- Chính 4, dự phòng (em khuyên không dùng, để tập Lê Lai chỉ hài ở clip 1): "Cai đội bảo đêm nay núi im quá. Núi im thật. Chỉ có bụng em không im… bụng đang họp đòi cơm." (22)
+- Nhỏ 4 "Ống cơm lam": file của anh chưa có câu cho tập này, em giữ câu đang có.
+
+**Ngày 5**
+- Nhỏ 5, ⇄ clip 2: "Mạ nghiêng kìa. Em dựng lại từng cây. Cây nào cũng ngả như lính ngủ gật lúc gác đêm." (19)
+- Nhỏ 5, ⇄ clip 4: "Hỏi sao lo mùa gặt sớm thế à? Em chỉ lo tới bữa cơm thôi. Xa hơn nữa… đói không nghĩ nổi." (22)
+- Chính 5, ⇄ clip 1 (đổi muối thành trâu): "Xin hòa rồi. Hòa mà có giống, có trâu, được ngủ ngon. Em tưởng mình vừa thắng giải gì to lắm." (21)
+- Chính 5, ⇄ clip 3: "Đi vào Nghệ An à? Đánh giặc mà đi ngược, em quay đầu ba lần, tưởng các bác quên đường." (20)
+- Chính 5, ⇄ clip 4: "Đất rộng, người đông, nhiều cơm. Nghe tới chữ cơm là em hiểu kế rồi. Kế này… bụng em duyệt." (20)
+- Chính 5, ⇄ clip 6 (nhắc mô-típ thử việc): "Hỏi cơm vùng giải phóng ngon không à? Ngon lắm. Bụng em vừa được lên chức… sau bao năm thử việc." (21)
+- Chính 5, dự phòng: "Đi nửa nước rồi. Dép em mòn hết. Chân em giờ là cái bản đồ sống, chỗ nào cũng có vết." (21)
+- Chính 5, dự phòng: "Ăn no cũng là chiến lược. Bụng em vừa ký duyệt kế hoạch hòa hoãn, đóng dấu bằng một tiếng ợ." (21)
+- Chính 5, dự phòng: "Em đếm bữa cơm no thay đếm thành. Đếm tới mười… là muốn khóc vì mừng." (16)
+
+**Ngày 6**
+- Nhỏ 6, ⇄ clip 1 (gag chỉ thấy cái gùi tự đi): "Cai đội hỏi Anh Tư đâu. Em đây, em là cái chân của gùi. Gùi đi đâu em đi đó." (20)
+- Nhỏ 6, ⇄ clip 3: "Em bảo trâu: mày chở nửa nhé. Trâu quay đi ăn cỏ. Trâu từ chối em… mà không cần nói câu nào." (22)
+- Nhỏ 6, ⇄ clip 4: "Chân em đòi nghỉ. Em bảo cứ cho nó ăn cơm trước đã, no rồi nó mới chịu đi tiếp." (20)
+- Chính 6, ⇄ clip 3: "Nằm im nhé. Em im được. Chỉ có cái bụng kêu như trống trận, bụng em không nghe lệnh ai." (20)
+- Chính 6, ⇄ clip 6: "Hỏi sao em dậy nhanh thế à? Người em dậy rồi đấy. Còn hai đầu gối… vẫn đang họp." (19)
+
+**Ngày 7**
+- Nhỏ 7, ⇄ clip 2: "Hỏi chữ em viết đọc được không à? Em đọc còn phải đoán. Giặc đọc chắc xin hàng… vì mệt." (20)
+- Nhỏ 7, ⇄ clip 3: "Sai ba lần rồi. Thầy đồ nhìn em như nhìn một kiếp nạn… mà kiếp nạn này lại biết đi." (20)
+- Nhỏ 7, ⇄ clip 4: "Tay dính mực kìa. Đấy là dấu của người có học. Học thì chưa tới, mà dấu tới trước rồi." (20)
+- Chính 7, ⇄ clip 2: "Bắn thư thay tên. Thư thì em hứa không bay ngược lại. Còn tên của em… em không dám hứa." (20)
+- Chính 7, ⇄ clip 6: "Giặc trong thành đọc thư. Em ngoài thành đọc bụng. Bụng bảo sắp có cơm. Bụng chưa lừa em bao giờ." (21)
+- Chính 7, dự phòng: "Người ta bảo chữ nặng hơn lương. May mà chữ không phải vác bằng lưng. Lưng em xin cảm ơn." (20)
+
+**Ngày 8**
+- Nhỏ 8, ⇄ clip 2 (gag gãi khắp người dưới hố): "Phục binh giặc à? Muỗi phục binh em trước rồi. Em gãi còn không kịp, lấy đâu tay mà đánh trả." (21)
+- Nhỏ 8, ⇄ clip 3: "Hố sâu thế này em suýt rơi xuống ngủ. Giặc có đến… nhớ gọi em dậy với nhé." (18)
+- Nhỏ 8, ⇄ clip 4: "Em chờ giặc. Bụng em chờ cơm. Chờ tới trưa thì bụng thua trước, giặc vẫn chưa thấy đâu." (19)
+- Chính 8, ⇄ clip 6: "Đèo này hẹp quá. Bụng em qua trước, người em qua sau, hai đứa hẹn nhau ở bên kia." (19)
+
+**Ngày 9**
+- Nhỏ 9, ⇄ clip 1: "Hỏi đếm thuyền xong chưa à? Sai một chiếc rồi. Đêm nay em đếm tiếp… ở trong giấc mơ." (19)
+- Nhỏ 9, ⇄ clip 3 (gag vẫy tay chào gói lương): "Phát lương cho giặc à? Tay em phát, mắt em tiễn từng gói lương khô… như tiễn người thân." (19)
+- Nhỏ 9, ⇄ clip 4: "Tiễn giặc về quê. Hôm qua họ đuổi em khắp núi. Hôm nay em tiễn họ… như tiễn khách quý." (20)
+- Chính 9, dự phòng (khép mô-típ thử việc): "Thắng rồi, phát lương cho giặc về nước. Lương mười năm của em đâu? Sao giặc lại có trước em?" (20)
+- Chính 9, ⇄ clip 6 (nghiêm): "Giờ em hiểu rồi. Thắng lớn nhất… là thắng mà không cần đuổi đến tận cùng." (16)
+
+**Ngày 10**
+- Nhỏ 10, ⇄ clip 2 (gag voi phun bay khăn): "Hỏi voi tắm xong chưa à? Voi tắm em xong rồi. Khăn của em bay sang tận trại bên kia." (20)
+- Nhỏ 10, ⇄ clip 3: "Voi sợ tiếng nồi rơi. Em sợ voi. Cái nồi thì sợ em. Ba đứa sợ nhau cho vui." (19)
+- Nhỏ 10, ⇄ clip 4: "Chăn voi sướng không à? Sướng lắm. Ngày tắm ba lần, quần áo không kịp khô mà mặc." (18)
+- Chính 10, ⇄ clip 6: "Cai đội hỏi sao em ăn chậm thế. Mười năm chờ bữa này. Ăn nhanh… là phí cả thanh xuân." (20)
+
+**Ngoại truyện**
+- NT1: "Lá có chữ kìa. Kiến viết đẹp hơn em. Em thua cả con kiến… buồn thật sự." (17)
+- NT1: "Kiến ăn mật thành chữ. Kiến nhà em ăn cơm thừa thì thành kiến no. Nhà nào cũng có tài riêng." (21)
+- NT2: "Trả gươm rồi. Em còn mỗi cây giáo cùn. Giáo thì cùn… nhưng tình cảm vẫn sắc lắm." (18)
+- NT2: "Rùa nhận gươm kìa. Em ôm ống cơm lùi ra. Ống theo em mười năm, rùa đừng nhận nốt cái ống." (21)
+
+**Câu trong file của anh em không đưa vào**
+- "Lúa xanh, em bạc tóc": nhân vật không già.
+- "Thua Gia Cát Lượng mỗi cái quạt": nhắc nhân vật Trung Hoa.
+- "Em liếm một hạt muối…" và 3 câu của "Chở muối sông Lam": chuyện muối chưa có nguồn chắc, để dự phòng cùng tập ấy.
+- "Bụng tự do mà kêu to thế?": câu chốt nằm ở miệng người khác. Em đổi để Anh Tư tự chốt (Nhỏ 1, clip 4).
+
+---
+
 ## 6. Bảng tóm tắt phong cách và kỹ thuật
 
 | Ngày | Tập nhỏ · phong cách | Tập chính · kỹ thuật | Cảnh hài tập chính |
@@ -352,3 +454,5 @@ Nhãn "AI tái hiện · theo truyền thuyết".
 2. Hook ngày 4 "1 tấm áo bào / đổi 1 mạng người": giữ, hay đổi câu nhẹ hơn như `1 tấm áo bào / giữ 1 cuộc khởi nghĩa`?
 3. "Không nhạc nền": áp dụng riêng cho Lam Sơn, hay cho cả kênh từ nay?
 4. Hai ngoại truyện truyền thuyết: đăng ngay sau 8/1, hay để dành?
+5. Kho thoại hỏi–đáp (mục 5b): lấy hết các câu đánh dấu ⇄ như em đề xuất, hay anh chọn lại?
+6. Người hỏi là cai đội như em đề xuất, hay thêm nhân vật bạn lính?
