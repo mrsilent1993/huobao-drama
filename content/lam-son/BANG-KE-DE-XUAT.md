@@ -2,7 +2,9 @@
 
 **Ngày soạn:** 14/12/2026. Khi anh duyệt bảng này, em mới viết prompt.
 
-**Quy mô:** giống Mông Cổ 1258: 1 trailer, 10 tập lớn (19h), 10 tập nhỏ (12h), đăng 10 ngày. Gợi ý đăng sau Tết Đinh Mùi (6/2/2027) và sau 3 phần Tết Kỷ Dậu 1789.
+**Quy mô:** giống Mông Cổ 1258: 1 trailer, 10 tập lớn (19h), 10 tập nhỏ (12h), đăng 10 ngày.
+
+**Ngày đăng gợi ý (theo `BAN-GIAO-SESSION.md`):** khởi nghĩa Lam Sơn nổ ra ngày mùng 2 Tết Mậu Tuất (7/2/1418). Mùng 2 Tết Đinh Mùi cũng rơi vào **7/2/2027**, nên đăng tập 1 đúng ngày này. Năm 2027 còn tròn 600 năm chiến thắng (1427–2027). Trailer đăng khoảng 4–5/2. (Quy đổi âm lịch cần tra lại trước khi chốt.)
 
 ## Xương sống của loạt
 
@@ -56,7 +58,7 @@ Giữ khung đã duyệt ở Mông Cổ:
 
 | # | Tập | Mốc | Nội dung | Kỹ thuật riêng | Lượt hài (Anh Tư / cai đội) | Mức sử |
 |---|---|---|---|---|---|---|
-| C1 | **Mười tám người trong rừng** | 1416–1418 | Hội thề Lũng Nhai, rồi Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn đầu năm 1418. Anh Tư đang đốn củi thì bị kéo vào hàng. Kết: cẩu từ ngọn lửa nhỏ lên cả dãy núi | **Cẩu từ ngọn lửa** (tiền cảnh), ánh lửa đêm | AT: "Em vào rừng đốn củi. Ra khỏi rừng… thành nghĩa quân lúc nào không biết." / CĐ: "Rìu thì mày cầm quen rồi. Giờ tập cầm giáo, chém nhầm cây tao không cứu." | A: Hội thề Lũng Nhai (1416), khởi nghĩa ngày 7 tháng Giêng Mậu Tuất (1418) |
+| C1 | **Mười tám người trong rừng** | 1416–1418 | Hội thề Lũng Nhai, rồi Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn đầu năm 1418. Anh Tư đang đốn củi thì bị kéo vào hàng. Kết: cẩu từ ngọn lửa nhỏ lên cả dãy núi | **Cẩu từ ngọn lửa** (tiền cảnh), ánh lửa đêm | AT: "Em vào rừng đốn củi. Ra khỏi rừng… thành nghĩa quân lúc nào không biết." / CĐ: "Rìu thì mày cầm quen rồi. Giờ tập cầm giáo, chém nhầm cây tao không cứu." | A: Hội thề Lũng Nhai (1416), khởi nghĩa ngày mùng 2 tháng Giêng Mậu Tuất (7/2/1418) |
 | C2 | **Linh Sơn lương hết** | 1418–1423 | Ba lần lui lên núi Chí Linh. Hết lương, nghĩa quân đào măng, hái rau rừng. Ống cơm lam rỗng | **Ánh sáng nguội dần** qua 3 lần lui quân. Cận tay đào măng | AT: "Ống cơm của em rỗng ba tuần. Em lắc thử… nó kêu to hơn cả bụng." / CĐ: "Lắc nữa thì giặc nghe thấy. Rỗng thì đổ măng vào, ăn đỡ." | A: câu "Linh Sơn lương hết mấy tuần" trong *Bình Ngô đại cáo* |
 | C3 | **Người mặc áo vua** | khoảng 1419 | Giặc vây gắt. Một người tướng xin mặc áo bào của Lê Lợi, cưỡi ngựa phá vây cho chủ tướng thoát. Chỉ thấy từ phía sau, khuất vào sương | **Tele từ xa, lấy nét chậm**, không cận | AT: "Áo vua em chỉ thấy một lần. Ông ấy mặc vào… rồi không quay lại nữa." (đổi cho tập trầm, lượt hài dời sang clip 3, chuyện Anh Tư bị bắt cởi áo nâu cho người khác giả làm lính) | A: Lê Lai liều mình cứu chúa. **Chỉ nhắc bằng lời**, không dựng cảnh tử trận. Câu dân gian "Hai mốt Lê Lai, hai hai Lê Lợi" dùng cho lời dẫn |
 | C4 | **Rẽ vào Nghệ An** | 1424–1425 | Theo kế của Nguyễn Chích, nghĩa quân bỏ đánh thẳng ra Bắc, rẽ vào Nghệ An lập căn cứ. Dân Nghệ gùi gạo ra giúp. Thắng ở Bồ Đằng, rồi giải phóng Tân Bình, Thuận Hóa | **Flycam dọc dãy Trường Sơn**, bản đồ phù điêu cho clip 2 | AT: "Đánh mãi không ra được Bắc thì đi vào Nam. Em đi… mòn hết ba đôi dép cỏ." / CĐ: "Dép mòn thì đi chân đất. Đi đâu tướng bảo, đừng hỏi đi để làm gì." | A: kế của Nguyễn Chích; trận Bồ Đằng 1424 |
