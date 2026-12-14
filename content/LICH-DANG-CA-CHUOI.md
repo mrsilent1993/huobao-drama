@@ -70,22 +70,23 @@ Cả 20 tập đã có kịch bản bản 2. Chi tiết hook và tên file: `mon
 
 | Ngày | 12h trưa · tập nhỏ | 19h tối · tập chính | |
 |---|---|---|---|
-| Thứ Ba 29/12 (21h) | | Trailer "Mười năm" | ⏳ |
-| Thứ Tư 30/12 | Nhỏ 1 · Mò ngọc trai cho giặc | Chính 1 · Mười tám người trong rừng | ⏳ |
-| Thứ Năm 31/12 | Nhỏ 2 · Ống cơm lam | Chính 2 · Linh Sơn lương hết | ⏳ |
-| Thứ Sáu 1/1 | Nhỏ 3 · Cởi áo cho người khác | Chính 3 · Người mặc áo vua | ⏳ |
-| Thứ Bảy 2/1 | Nhỏ 4 · Dân Nghệ gùi gạo | Chính 4 · Rẽ vào Nghệ An | ⏳ |
-| Chủ Nhật 3/1 | Nhỏ 5 · Đỉa | Chính 5 · Ruộng lầy Tốt Động | ⏳ |
-| Thứ Hai 4/1 | Nhỏ 6 · Thư bắn lạc | Chính 6 · Bắn thư vào thành | ⏳ |
-| Thứ Ba 5/1 | Nhỏ 7 · Voi Lam Sơn | Chính 7 · Ải Chi Lăng | ⏳ |
-| Thứ Tư 6/1 | Nhỏ 8 · Kiến biết chữ | Chính 8 · Xương Giang | ⏳ |
-| Thứ Năm 7/1 | Nhỏ 9 · Kéo lưới được lưỡi gươm | Chính 9 · Đóng thuyền tiễn giặc | ⏳ |
-| Thứ Sáu 8/1 | Nhỏ 10 · Trả gươm | Chính 10 · Như nước Đại Việt ta từ trước | ⏳ |
+| Thứ Ba 29/12 (21h) | | Trailer "Mười chín người" | ⏳ |
+| Thứ Tư 30/12 | Nhỏ 1 · Tóc em cũng bị quản | Chính 1 · Mười chín bát cơm | ⏳ |
+| Thứ Năm 31/12 | Nhỏ 2 · Mùng hai Tết đi lính | Chính 2 · Mùng hai Tết ở Lam Sơn | ⏳ |
+| Thứ Sáu 1/1 | Nhỏ 3 · Đào củ trên Chí Linh | Chính 3 · Lương hết trên núi Chí Linh | ⏳ |
+| Thứ Bảy 2/1 | Nhỏ 4 · Ống cơm lam | Chính 4 · Người mặc áo bào | ⏳ |
+| Chủ Nhật 3/1 | Nhỏ 5 · Trồng lúa mùa hòa | Chính 5 · Đi ngược vào Nghệ An | ⏳ |
+| Thứ Hai 4/1 | Nhỏ 6 · Vác lương qua đèo | Chính 6 · Ruộng lầy Tốt Động | ⏳ |
+| Thứ Ba 5/1 | Nhỏ 7 · Chữ em xấu lắm | Chính 7 · Bắn thư thay tên | ⏳ |
+| Thứ Tư 6/1 | Nhỏ 8 · Đào hố chờ giặc | Chính 8 · Ải Chi Lăng | ⏳ |
+| Thứ Năm 7/1 | Nhỏ 9 · Đếm thuyền cho giặc về | Chính 9 · Đóng thuyền tiễn giặc | ⏳ |
+| Thứ Sáu 8/1 | Nhỏ 10 · Tắm voi trước ngày vui | Chính 10 · Như nước Đại Việt ta từ trước | ⏳ |
 
 Chi tiết, mốc sử và hạn viết: `lam-son/LICH-DANG.md`. Nội dung: `lam-son/BANG-KE-DE-XUAT.md`.
 
 ## 5. Các video chưa có chỗ (từ 9/1/2027) · chờ anh xếp
 
+- **2 ngoại truyện truyền thuyết Lam Sơn**: "Lá cây có chữ", "Trả gươm" (`lam-son/BANG-KE-DE-XUAT.md` mục 7).
 - **Ngoại truyện con ngựa** (lớn + nhỏ, nối Mông Cổ).
 - **Ngoại truyện Quang Trung "Tết năm ấy, em để phần vua"** (lịch cũ 1/1, nay 1/1 là ngày Lam Sơn).
 - **6 ngoại truyện có gắn link** (`nhu-nguyet-1077/NGOAI-TRUYEN-CO-LINK.md`). Tập "Đêm dài nhất năm" gắn với Đông chí 21/12; nếu không đăng đúng ngày thì phải đổi lời.
