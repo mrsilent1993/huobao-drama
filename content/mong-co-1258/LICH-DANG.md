@@ -4,7 +4,7 @@
 **Thời gian:** 3 video giới thiệu (15, 18, 21/1/2027), rồi 20 tập từ 22/1 đến 31/1/2027.
 **Mỗi ngày đăng 2 tập:**
 - 12h trưa: tập nhỏ (4 clip, khoảng 40 giây)
-- 19h tối: tập chính. c1–c5 có 8 clip, khoảng 78 giây; từ c6 có 6 clip, khoảng 60 giây. Facebook đăng bản 40 giây (xem `AP-DUNG-KY-THUAT-QUAY.md`)
+- 19h tối: tập chính. Bản 2 (c1–c6) và c7–c10 có 6 clip, khoảng 60 giây. Facebook đăng bản 40 giây (xem `AP-DUNG-KY-THUAT-QUAY.md`)
 
 **Đăng ở đâu:** TikTok, YouTube Shorts và Facebook cùng giờ. Hook, tiêu đề, mô tả, hashtag và bình luận ghim của mỗi nền tảng có sẵn trong file md của từng tập.
 
@@ -30,14 +30,14 @@
 | | 19h | Chính 1 · Sứ giả không về (bản 2, 6 clip) | Giặc đòi hàng / vua giam luôn / người đưa thư | `mc1258-c1-su-gia-khong-ve.md` | ✅ |
 | **Thứ Bảy 23/1** | 12h | Nhỏ 2 · Kỵ binh trâu (bản 2, đất sét) | Giặc có ngựa… / đồn mình / có con trâu | `mc1258-n2-ky-binh-trau.md` | ✅ |
 | | 19h | Chính 2 · Sửa khí giới cả nước (bản 2, 6 clip) | Cả nước / mài giáo / một lúc | `mc1258-c2-sua-khi-gioi-ca-nuoc.md` | ✅ |
-| **Chủ Nhật 24/1** | 12h | Nhỏ 3 · Xa nhà ba tuần | Xa nhà ba tuần / em khóc hai lần | `mc1258-n3-xa-nha-ba-tuan.md` | ✅ |
-| | 19h | Chính 3 · Từ thượng nguồn sông Thao | Họ không đến từ phía bắc / mà từ thượng nguồn | `mc1258-c3-tu-thuong-nguon-song-thao.md` | ✅ |
-| **Thứ Hai 25/1** | 12h | Nhỏ 4 · Voi chiến nhà Trần | Voi to hơn ngựa giặc / chỉ sợ… voi sợ | `mc1258-n4-voi-chien-nha-tran.md` | ✅ |
-| | 19h | Chính 4 · Bình Lệ Nguyên | Vua đích thân ra trận / và… voi quay đầu | `mc1258-c4-binh-le-nguyen.md` | ✅ |
-| **Thứ Ba 26/1** | 12h | Nhỏ 5 · Lui về Phù Lỗ | Lui có trật tự… / trừ em | `mc1258-n5-lui-ve-phu-lo.md` | ✅ |
-| | 19h | Chính 5 · Lê Phụ Trần cứu vua | Tên bay như mưa / một người lấy ván che vua | `mc1258-c5-le-phu-tran-cuu-vua.md` | ✅ |
-| **Thứ Tư 27/1** | 12h | Nhỏ 6 · Dân rời kinh thành | Dời cả / kinh thành / em cõng cái chạn | `mc1258-n6-dan-roi-kinh-thanh.md` | ✅ |
-| | 19h | Chính 6 · Thăng Long bỏ trống | Cả kinh thành / biến mất / trong một sáng | `mc1258-c6-thang-long-bo-trong.md` | ✅ |
+| **Chủ Nhật 24/1** | 12h | Nhỏ 3 · Xa nhà ba tuần (bản 2, 2D vẽ tay) | Xa nhà ba tuần / em khóc / hai lần | `mc1258-n3-xa-nha-ba-tuan.md` | ✅ |
+| | 19h | Chính 3 · Từ thượng nguồn sông Thao (bản 2, 6 clip) | Giặc không đến / từ phía bắc | `mc1258-c3-tu-thuong-nguon-song-thao.md` | ✅ |
+| **Thứ Hai 25/1** | 12h | Nhỏ 4 · Voi chiến nhà Trần (bản 2, cel cổ điển) | Voi chẳng sợ gì / chỉ sợ / cái nồi | `mc1258-n4-voi-chien-nha-tran.md` | ✅ |
+| | 19h | Chính 4 · Bình Lệ Nguyên (bản 2, 6 clip) | Vua ra trận / và… / voi quay đầu | `mc1258-c4-binh-le-nguyen.md` | ✅ |
+| **Thứ Ba 26/1** | 12h | Nhỏ 5 · Lui về Phù Lỗ (bản 2, nghiêng-dịch từ trên cao) | Cả nước lui / mình em / tiến | `mc1258-n5-lui-ve-phu-lo.md` | ✅ |
+| | 19h | Chính 5 · Lê Phụ Trần cứu vua (bản 2, 6 clip) | Tên như mưa / một tấm ván / che vua | `mc1258-c5-le-phu-tran-cuu-vua.md` | ✅ |
+| **Thứ Tư 27/1** | 12h | Nhỏ 6 · Dân rời kinh thành (bản 2, bột màu) | Cả phố đi xuôi / mình em / đi ngang | `mc1258-n6-dan-roi-kinh-thanh.md` | ✅ |
+| | 19h | Chính 6 · Thăng Long bỏ trống (bản 2) | Cả kinh thành / biến mất / trong một sáng | `mc1258-c6-thang-long-bo-trong.md` | ✅ |
 | **Thứ Năm 28/1** | 12h | Nhỏ 7 · Ăn gì trên thuyền chạy giặc | Chạy giặc / mà em / béo lên | `mc1258-n7-an-gi-tren-thuyen.md` | ✅ |
 | | 19h | Chính 7 · Hai câu trả lời | Một người bảo / sang Tống / một người bảo / đừng lo | `mc1258-c7-hai-cau-tra-loi.md` | ✅ |
 | **Thứ Sáu 29/1** | 12h | Nhỏ 8 · Ngựa gầy | Ngựa giặc gầy / em cũng gầy | `mc1258-n8-ngua-gay.md` | ✅ |

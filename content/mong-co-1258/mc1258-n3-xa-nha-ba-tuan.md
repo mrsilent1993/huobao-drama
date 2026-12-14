@@ -1,201 +1,147 @@
-# Mông Cổ 1258, tập nhỏ 3: Xa nhà ba tuần
+# Mông Cổ 1258, tập nhỏ 3: Xa nhà ba tuần (bản 2, hoạt hình 2D vẽ tay)
 
-**Loạt:** Mông Cổ 1258, tập nhỏ 3/10 · **4 clip, khoảng 0 phút 39 giây**, một bản dùng chung TikTok, YouTube, Facebook · **tập nhỏ, đăng 12h · 4 clip**
+**Đăng 12h trưa Chủ Nhật 24/1/2027 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
+- Khung hài 4 nhịp, mỗi clip một cú hài bằng hình, mỗi clip một người nói.
 
-**File Muse đặt tên:** `mc1258-n3-xa-nha-ba-tuan-1..4.mp4` · **Người nói:** Anh Tư. Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc trầm. Anh Tư đi một mình, nói thẳng với người xem.
+**Phong cách (C2, hoạt hình 2D vẽ tay, nền màu nước):**
+- Nét vẽ tay mềm, màu phẳng ấm, nền núi rừng vẽ màu nước, gió nhẹ thổi cỏ.
+- Ấm và hơi buồn, hợp chuyện nhớ nhà.
 
-## Mạch tập
+**Kỹ thuật quay:**
+- **B7 phơi sáng kép nhẹ:** khi Anh Tư nhớ nhà, hình bếp nhà và nồi cơm của mẹ hiện mờ chồng lên mặt núi (clip 1); hình cậu lính Mông Cổ bên đống lửa xa hiện mờ chồng lên mây (clip 3).
+- Máy chủ yếu đứng yên như khung tranh, đẩy chậm; clip 4 cẩu lên.
+- Clip 1 → 2 → 3 → 4 nối khung cuối. **Tạo lại clip N thì phải tạo lại mọi clip sau nó.**
 
-- Tập nhỏ 12h ngày 24/1. Đi và nói, khung hài 4 nhịp:
-- 1. Gieo: lên biên giới ba tuần, khóc hai lần: "một lần nhớ mẹ, một lần nhớ… nồi cơm".
-- 2. Đẩy: lính Mông Cổ đi từ thảo nguyên đến đây mất mấy năm trời (Anh Tư đếm hết ngón tay).
-- 3. Lật: "em mới ba tuần đã khóc hai lần, họ mà như em thì thảo nguyên ngập nước mắt rồi" (lính đưa giẻ lau mắt rồi lấy lại lau vung nồi).
-- 4. Chốt: cai đội: "nhớ nhà thì giữ nhà cho chặt", rồi giao gác thêm hai đêm; cẩu lên lộ thung lũng.
-- Lính Mông Cổ chỉ được nhắc tới, dựng thông cảm (người lính xa nhà); cái cười nhắm vào Anh Tư.
+**Chữ trên hình (luật 13/12):** không phụ đề, không câu cuối màn hình. Giữ hook, chữ mốc, ô chú thích phe.
+
+**Nối tập:** hôm qua C2 Anh Tư thấy bụi giặc. Trưa nay quay lại mấy tuần canh chòi trước đó; tối nay C3 giặc tràn xuống.
 
 **Lịch sử:**
-- **Sử chép (A/B):** đạo quân Ngột Lương Hợp Thai đánh Đại Lý (Vân Nam) từ năm 1253 rồi mới xuống Đại Việt cuối năm 1257, nên lính đã xa thảo nguyên nhiều năm.
-- **Hư cấu:** toàn bộ lời Anh Tư.
+- **Sử chép (A/B):** đạo quân Mông Cổ ở Vân Nam đánh nước Đại Lý từ năm 1253, cuối năm 1257 mới xuống Đại Việt, nên lính đã xa thảo nguyên nhiều năm.
+- **Hư cấu:** toàn bộ lời; hình cậu lính Mông Cổ là tưởng tượng của Anh Tư.
 
-## Xem nhanh: toàn bộ hội thoại
+## Xem nhanh: lời (khung hài 4 nhịp)
 
-| Clip | Cảnh | Người nói (duy nhất) | Câu |
-|---|---|---|---|
-| 1 | BGT · Chòi canh biên giới, con trâu của đồn | Anh Tư | Lên biên giới được ba tuần, em nhớ nhà khóc hai lần. Một lần nhớ mẹ, một lần nhớ… nồi cơm. |
-| 2 | BGT · Chòi canh biên giới, con trâu của đồn | Anh Tư | Nghe người buôn kể: lính Mông Cổ đi từ thảo nguyên đến đây mất mấy năm trời. |
-| 3 | BGT · Chòi canh biên giới, con trâu của đồn | Anh Tư | Mấy năm… em mới ba tuần đã khóc hai lần. Họ mà như em thì thảo nguyên ngập nước mắt rồi. |
-| 4 | BGT · Chòi canh biên giới, con trâu của đồn | Anh Tư | Cai đội bảo: nhớ nhà là tốt, nhớ nhà thì giữ nhà cho chặt. Rồi giao em gác thêm hai đêm. |
+| Clip | Nhịp | Người nói | Câu | Cú hài bằng hình | Số chữ |
+|---|---|---|---|---|---|
+| 1 | Gieo | Anh Tư | Lên biên giới ba tuần, em khóc hai lần. Một lần nhớ mẹ, một lần nhớ… nồi cơm của mẹ. | Hình mẹ hiện mờ trên núi, rồi mẹ tan, chỉ còn cái nồi cơm bốc khói to dần | 20 |
+| 2 | Đẩy | Cai đội | Khóc thì khóc nhỏ thôi. Giặc nghe thấy lại tưởng đồn mình nuôi cả một đàn trâu. | Anh Tư sụt sịt một tiếng, vang dội khắp núi, cả đàn chim bay vụt khỏi rừng | 17 |
+| 3 | Lật | Anh Tư | Em hỏi giặc có nhớ nhà không. Cai đội bảo: chúng nó đi xa mấy năm rồi, mày im đi. | Trên mây hiện mờ một cậu lính Mông Cổ bên đống lửa, cũng đang nhìn về phía nhà | 20 |
+| 4 | Chốt | Anh Tư | Em mới ba tuần đã khóc hai lần. Họ mà như em thì thảo nguyên ngập nước mắt rồi. | Cai đội lặng lẽ dúi cho Anh Tư nắm cơm; cẩu lên thấy hai đốm lửa xa nhau trên núi | 19 |
 
-## Làm liên tục (đọc trước khi tạo)
+**Hook:** `Xa nhà ba tuần / em khóc / hai lần` · dự phòng: `Một lần nhớ mẹ / một lần / nhớ nồi cơm`
 
-Các clip ghi **nối liền clip trước** phải tạo **lần lượt**: tạo xong clip trước, cắt **khung cuối** của nó làm ảnh khung đầu cho clip sau (không dùng lại ảnh cảnh chung, vì Muse sẽ quay lại từ đầu cảnh). Cắt khung cuối:
+## Ảnh mẫu 2D (làm một lần): `anh_tu_2d.png`
+
+Tạo bằng ảnh, đính kèm `anh_tu_ref.png`, `cai_doi_sheet.png`, `linh_mong_co_sheet.png`.
 
 ```
-python3 ../tools/khung_cuoi.py mc1258-n3-xa-nha-ba-tuan-1.mp4 mc1258-n3-xa-nha-ba-tuan-2.mp4 mc1258-n3-xa-nha-ba-tuan-3.mp4
+Cast reference sheet, 16:9, plain cream paper background, hand-drawn 2D animation character designs with soft pencil-like linework and flat warm colours, each character shown front, three-quarter and side. LEFT: Anh Tư, the man in the first attached photo: lean, deeply tanned, small topknot under a faded brown cloth headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown tunic with a brown sash, loose black trousers, bare feet, spear. MIDDLE: the squad leader, the man in the second attached image: stocky, around 45, deep frown lines, short greying beard, small topknot under a dark indigo headband, indigo tunic, rattan shield. RIGHT: a young Mongol soldier, the young man in the third attached image: around 20, wind-burned cheeks, narrow tired eyes, round fur hat with ear flaps, worn leather lamellar vest over a faded blue robe. Natural adult proportions, gentle expressive faces. NO anime big eyes, NO chibi, NO 3D, no text, no watermark.
 ```
 
-(ra `mc1258-n3-xa-nha-ba-tuan-1-cuoi.png`, `mc1258-n3-xa-nha-ba-tuan-2-cuoi.png`…; hoặc gửi clip cho em cắt hộ). Nếu Muse có chức năng "nối tiếp / extend từ khung cuối" thì dùng chức năng đó cũng được, vẫn dán prompt của clip sau.
+## Ảnh khung đầu clip 1: `mc1258-n3-canh-2d.png`
 
-## Ảnh khung đầu từng cảnh (tạo một lần, dùng chung cho các clip cùng cảnh, kèm `anh_tu_ref.png`)
+Đính kèm `anh_tu_2d.png`.
 
-**Cảnh BGT · Chòi canh biên giới, con trâu của đồn** (clip 1): lưu thành `mc1258-n3-xa-nha-ba-tuan-canh-BGT.png`
 ```
-Cinematic misty-morning shot of a border watch post on a high ridge above a wide river valley, a tall bamboo watchtower with a big war drum, a sharpened bamboo palisade, a thatched hut, layers of mist in the valley and blue mountain ridges, a few soldiers on guard, a trader with a laden pack horse on the trail, a big sleepy grey water buffalo tied to a post beside a wide mud puddle, Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces, walking along the ridge trail, Period costume, the same in every image of this series (1257-1258): Trần soldiers wear short brown or indigo cotton jackets, loose dark trousers, bare feet, topknots or cloth headbands, round rattan shields, spears, crossbows, NO metal helmets; Mongol riders wear long fur-trimmed deel robes in brown, grey or dark blue, fur hats or leather helmets, composite bows, small horses with thick manes; no flags or banners, no readable writing, realistic, vertical 9:16. Reference photo rule: use the attached photo of Anh Tư ONLY for his face, hair, headband and clothes. Do NOT copy its background (no riverbank, no reeds, no grey sky), do NOT copy its pose (he is not standing still holding a spear), do NOT copy its framing or light: place him inside THIS scene, doing what this prompt describes.
-```
-
-## Clip 1 · cảnh BGT · Chòi canh biên giới, con trâu của đồn
-File Muse đặt tên: `mc1258-n3-xa-nha-ba-tuan-1.mp4` · Ảnh khung đầu: `mc1258-n3-xa-nha-ba-tuan-canh-BGT.png` (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
-
-**Chỉ Anh Tư nói (0.4–9.2s):** "Lên biên giới được ba tuần, em nhớ nhà khóc hai lần. Một lần nhớ mẹ, một lần nhớ… nồi cơm."
-
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- Never show Anh Tư standing still full-body facing the camera holding a spear; never show a riverbank with reeds and a grey sky unless this scene is one.
-- No flags or banners, no on-screen text, no blood.
-
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Lên biên giới được ba tuần, em nhớ nhà khóc hai lần. Một lần nhớ mẹ, một lần nhớ, nồi cơm." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: medium shot, 50mm; walk-and-talk: Steadicam floating backward in front of Anh Tư at walking pace, 35mm, while he walks and talks to the camera like telling a friend; grey misty afternoon on the ridge; in the background the buffalo chews by its post, a soldier mends a sandal, another stirs a rice pot over a small fire; he holds up two fingers, then looks longingly at the rice pot bubbling on the fire as he passes and swallows; only Anh Tư speaks. Walk-and-talk, done right: Steadicam floating backward in front of him, the operator walking at a real human gait: smooth, no footfall shake, no handheld tremor, no weightless drift. Keep depth alive: the foreground, the midground and the background each have their own small action happening at the same time, never extras who only stand there. Eating beat, done right: the bite is the punchline, the food clearly nameable in the last frame, the chewing natural, no morphing food, no food appearing from nowhere. Mist: light, two or three paler layers drifting slowly, the main figure always clear and readable; never a white wall that hides him. SCENE BGT (keep IDENTICAL in every clip of this scene): a Trần border watch post on a high ridge above the wide valley of the Thao river in late 1257, cold misty morning: a tall bamboo watchtower with a big war drum on its platform, a palisade of sharpened bamboo, a thatched hut, a narrow ridge trail; below, layers of mist in the valley and blue mountain ridges stretching north-west; a few Trần soldiers on guard; a local trader with a laden pack horse walks the trail; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet; Anh Tư walks along the ridge trail. A big sleepy grey water buffalo with a rope through its nose is tied to a post beside a wide mud puddle near the hut. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, the last lunar month of 1257, a Trần border watch post above the Thao river. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: wind on the ridge, a horse's bells, far birds, the bamboo creaking; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: Anh Tư gazing longingly at the rice pot, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
+Vertical 9:16, a frame from a hand-drawn 2D animated film with hand-painted watercolour backgrounds. A Trần border post on a mountain ridge at dusk in the last weeks of autumn 1257: a bamboo watchtower on stilts, a small thatched hut, a little campfire; Anh Tư from the attached sheet sits on a log by the fire facing the camera, hugging his knees, his spear leaning beside him; behind him, layer after layer of blue-green watercolour mountains fading into a warm peach sky, tall grass moving in the wind. Soft pencil-like linework, flat warm colours, paper texture. NO anime big eyes, NO 3D, no flags, no text, no watermark.
 ```
 
-## Clip 2 · cảnh BGT · Chòi canh biên giới, con trâu của đồn · nối liền clip trước
-File Muse đặt tên: `mc1258-n3-xa-nha-ba-tuan-2.mp4` · Ảnh khung đầu: **khung cuối của clip 1** `mc1258-n3-xa-nha-ba-tuan-1-cuoi.png` (KHÔNG dùng ảnh cảnh chung; tạo clip 1 xong mới cắt khung cuối rồi tạo clip này) (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
+## Clip 1 · Gieo: nhớ mẹ, nhớ nồi cơm
 
-**Chỉ Anh Tư nói (0.4–9.2s):** "Nghe người buôn kể: lính Mông Cổ đi từ thảo nguyên đến đây mất mấy năm trời."
+File Muse: `mc1258-n3-xa-nha-ba-tuan-1.mp4` · Ảnh khung đầu: `mc1258-n3-canh-2d.png` · Đính kèm: `anh_tu_2d.png` · **Chữ hậu kỳ:** mốc "Đồn biên giới · cuối thu 1257"; phe "Quân Trần" (chàm) 3.0–5.8s
 
-**Video (Muse)**
 ```
-HARD RULES, highest priority, never break any of them:
-- This clip is the DIRECT CONTINUATION of the previous clip, one unbroken moment: the attached image is the LAST FRAME of the previous clip. The video starts exactly on it: same place, same light, same camera position and distance, same people in the same positions, same props in the same hands, same walking direction; then the action simply carries on forward.
-- Never go back to the beginning of the scene, never re-establish the scene, never reset Anh Tư to where he started, never open with a new establishing shot.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
+Vertical 9:16 video, 10 seconds, a hand-drawn 2D animated film with hand-painted watercolour backgrounds, gentle wind in the grass. The video starts exactly on image_1. One continuous shot, no cut.
 
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Nghe người buôn kể: lính Mông Cổ đi từ thảo nguyên đến đây mất mấy năm trời." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: walk-and-talk: Steadicam floating backward in front of Anh Tư at walking pace, 35mm, while he walks and talks to the camera like telling a friend; grey misty afternoon on the ridge; in the background the buffalo chews by its post, a soldier mends a sandal, another stirs a rice pot over a small fire; he stops, turns to look north-west at the endless blue ridges, and counts on his fingers, then runs out of fingers and stares at his hands; only Anh Tư speaks. Walk-and-talk, done right: Steadicam floating backward in front of him, the operator walking at a real human gait: smooth, no footfall shake, no handheld tremor, no weightless drift. Keep depth alive: the foreground, the midground and the background each have their own small action happening at the same time, never extras who only stand there. Eating beat, done right: the bite is the punchline, the food clearly nameable in the last frame, the chewing natural, no morphing food, no food appearing from nowhere. Mist: light, two or three paler layers drifting slowly, the main figure always clear and readable; never a white wall that hides him. Setting, ALREADY ESTABLISHED in the previous clip, just keep going inside it (do not re-establish it, do not move anyone back to where the scene started): a Trần border watch post on a high ridge above the wide valley of the Thao river in late 1257, cold misty morning: a tall bamboo watchtower with a big war drum on its platform, a palisade of sharpened bamboo, a thatched hut, a narrow ridge trail; below, layers of mist in the valley and blue mountain ridges stretching north-west; a few Trần soldiers on guard; a local trader with a laden pack horse walks the trail; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet; Anh Tư walks along the ridge trail. A big sleepy grey water buffalo with a rope through its nose is tied to a post beside a wide mud puddle near the hut. The previous clip ended on: Anh Tư gazing longingly at the rice pot; this clip begins at exactly that moment and moves the action forward. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, the last lunar month of 1257, a Trần border watch post above the Thao river. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: wind on the ridge, a horse's bells, far birds, the bamboo creaking; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: Anh Tư staring at his hands, out of fingers, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
+Anh Tư is exactly the hand-drawn character in image_2: lean, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown tunic, bare feet.
 
-## Clip 3 · cảnh BGT · Chòi canh biên giới, con trâu của đồn · nối liền clip trước
-File Muse đặt tên: `mc1258-n3-xa-nha-ba-tuan-3.mp4` · Ảnh khung đầu: **khung cuối của clip 2** `mc1258-n3-xa-nha-ba-tuan-2-cuoi.png` (KHÔNG dùng ảnh cảnh chung; tạo clip 2 xong mới cắt khung cuối rồi tạo clip này) (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
+RHYTHM: a soldier's homesickness drifts across the mountains, and lands on a rice pot. If the style turns 3D or anime, it is wrong.
+DOUBLE EXPOSURE RULE - VERY IMPORTANT: the memories appear as soft, semi-transparent watercolour images laid over the mountains behind him, never as solid objects in the scene.
 
-**Chỉ Anh Tư nói (0.4–9.2s):** "Mấy năm… em mới ba tuần đã khóc hai lần. Họ mà như em thì thảo nguyên ngập nước mắt rồi."
+0-3s, locked medium shot: Anh Tư by the fire talks to the camera, sniffing once. Avoid: big cartoon tears.
+3-7s, slow push-in: over the mountains behind him a soft, translucent watercolour image of a smiling old mother in a brown headscarf at a village kitchen fades in; at 6s she gently fades away, leaving only her round clay rice pot with steam rising. Avoid: the image becoming solid.
+7-10s, the translucent rice pot grows a little larger over the mountains, steam curling like clouds; Anh Tư looks up at it with a long, longing face, then back at the camera, flat. Avoid: grinning; any cut.
 
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- This clip is the DIRECT CONTINUATION of the previous clip, one unbroken moment: the attached image is the LAST FRAME of the previous clip. The video starts exactly on it: same place, same light, same camera position and distance, same people in the same positions, same props in the same hands, same walking direction; then the action simply carries on forward.
-- Never go back to the beginning of the scene, never re-establish the scene, never reset Anh Tư to where he started, never open with a new establishing shot.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Lên biên giới ba tuần, em khóc hai lần. Một lần nhớ mẹ, một lần nhớ… nồi cơm của mẹ." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, gentle dry humor, a little wistful. Nobody else speaks. Under it: crackling fire, wind in the grass, a soft đàn bầu lullaby melody.
 
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Mấy năm, em mới ba tuần đã khóc hai lần. Họ mà như em thì thảo nguyên ngập nước mắt rồi." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: walk-and-talk: Steadicam floating backward in front of Anh Tư at walking pace, 35mm, while he walks and talks to the camera like telling a friend; grey misty afternoon on the ridge; in the background the buffalo chews by its post, a soldier mends a sandal, another stirs a rice pot over a small fire; his lip trembles, he wipes his eyes dramatically with his sleeve; a soldier behind him silently hands him a rag, then takes it back to wipe the rice pot lid; only Anh Tư speaks. Walk-and-talk, done right: Steadicam floating backward in front of him, the operator walking at a real human gait: smooth, no footfall shake, no handheld tremor, no weightless drift. Keep depth alive: the foreground, the midground and the background each have their own small action happening at the same time, never extras who only stand there. Eating beat, done right: the bite is the punchline, the food clearly nameable in the last frame, the chewing natural, no morphing food, no food appearing from nowhere. Mist: light, two or three paler layers drifting slowly, the main figure always clear and readable; never a white wall that hides him. Setting, ALREADY ESTABLISHED in the previous clip, just keep going inside it (do not re-establish it, do not move anyone back to where the scene started): a Trần border watch post on a high ridge above the wide valley of the Thao river in late 1257, cold misty morning: a tall bamboo watchtower with a big war drum on its platform, a palisade of sharpened bamboo, a thatched hut, a narrow ridge trail; below, layers of mist in the valley and blue mountain ridges stretching north-west; a few Trần soldiers on guard; a local trader with a laden pack horse walks the trail; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet; Anh Tư walks along the ridge trail. A big sleepy grey water buffalo with a rope through its nose is tied to a post beside a wide mud puddle near the hut. The previous clip ended on: Anh Tư staring at his hands, out of fingers; this clip begins at exactly that moment and moves the action forward. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, the last lunar month of 1257, a Trần border watch post above the Thao river. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: wind on the ridge, a horse's bells, far birds, the bamboo creaking; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: Anh Tư wiping his eyes, a soldier taking the rag back, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
+Style: hand-drawn 2D animation with soft pencil-like linework and flat warm colours, hand-painted watercolour backgrounds of layered blue-green mountains and a peach dusk sky, visible paper texture, gentle wind animation, natural adult proportions. Đại Việt, Trần dynasty: brown and indigo cotton, topknots and headbands, black-lacquered teeth, bare feet. NO anime big eyes, NO chibi, NO 3D render, NO live action, no flags, no blood, no children, no text, no watermark.
 ```
 
-## Clip 4 · cảnh BGT · Chòi canh biên giới, con trâu của đồn · nối liền clip trước
-File Muse đặt tên: `mc1258-n3-xa-nha-ba-tuan-4.mp4` · Ảnh khung đầu: **khung cuối của clip 3** `mc1258-n3-xa-nha-ba-tuan-3-cuoi.png` (KHÔNG dùng ảnh cảnh chung; tạo clip 3 xong mới cắt khung cuối rồi tạo clip này) (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
+## Clip 2 · Đẩy: khóc nhỏ thôi
 
-**Chỉ Anh Tư nói (0.4–9.2s):** "Cai đội bảo: nhớ nhà là tốt, nhớ nhà thì giữ nhà cho chặt. Rồi giao em gác thêm hai đêm."
+File Muse: `mc1258-n3-xa-nha-ba-tuan-2.mp4` · Ảnh khung đầu: `mc1258-n3-xa-nha-ba-tuan-1-cuoi.png` · Đính kèm: `anh_tu_2d.png`
 
-**Video (Muse)**
 ```
-HARD RULES, highest priority, never break any of them:
-- This clip is the DIRECT CONTINUATION of the previous clip, one unbroken moment: the attached image is the LAST FRAME of the previous clip. The video starts exactly on it: same place, same light, same camera position and distance, same people in the same positions, same props in the same hands, same walking direction; then the action simply carries on forward.
-- Never go back to the beginning of the scene, never re-establish the scene, never reset Anh Tư to where he started, never open with a new establishing shot.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
+Vertical 9:16 video, 10 seconds, a hand-drawn 2D animated film with hand-painted watercolour backgrounds. The video starts exactly on image_1 and continues the same moment, then ONE cut at 4s to a wide shot.
 
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Cai đội bảo: nhớ nhà là tốt, nhớ nhà thì giữ nhà cho chặt. Rồi giao em gác thêm hai đêm." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: one continuous shot: medium, 50mm, the squad leader pats Anh Tư's shoulder kindly, then hands him the spear and points at the watchtower; Anh Tư's face falls and he looks at the camera; then a slow crane up and backward, the watchtower as the foreground anchor, reveals the whole ridge and the vast valley of the Thao river in grey mist, Anh Tư climbing the tower ladder, tiny; only Anh Tư speaks. Crane move, done right: a real physical rise with a slight backward boom, one continuous slow ascent of about 6 seconds; keep one foreground anchor in frame at the start (a bamboo stake, the rampart edge, a shoulder) so the parallax proves the height; the main figure stays the same person and simply grows smaller; never fake it with a tilt-up, a zoom-out or a cut to a wide shot. This overrides any handheld note. Mist: light, two or three paler layers drifting slowly, the main figure always clear and readable; never a white wall that hides him. Setting, ALREADY ESTABLISHED in the previous clip, just keep going inside it (do not re-establish it, do not move anyone back to where the scene started): a Trần border watch post on a high ridge above the wide valley of the Thao river in late 1257, cold misty morning: a tall bamboo watchtower with a big war drum on its platform, a palisade of sharpened bamboo, a thatched hut, a narrow ridge trail; below, layers of mist in the valley and blue mountain ridges stretching north-west; a few Trần soldiers on guard; a local trader with a laden pack horse walks the trail; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet; Anh Tư walks along the ridge trail. A big sleepy grey water buffalo with a rope through its nose is tied to a post beside a wide mud puddle near the hut. The previous clip ended on: Anh Tư wiping his eyes, a soldier taking the rag back; this clip begins at exactly that moment and moves the action forward. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, the last lunar month of 1257, a Trần border watch post above the Thao river. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: wind on the ridge, a horse's bells, far birds, the bamboo creaking; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: the vast misty valley, Anh Tư tiny climbing the watchtower, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
+The characters are exactly as in image_2: Anh Tư, and the squad leader (stocky, around 45, deep frown lines, short greying beard, dark indigo headband, indigo tunic).
 
-## Đăng TikTok
+RHYTHM: one sniff, echoed by a whole mountain range. If Anh Tư speaks or faces the camera, it is wrong.
+ONE VOICE RULE - VERY IMPORTANT: only the squad leader's mouth moves; Anh Tư is seen from behind or in profile.
 
-**Hook** (chữ to ở giây đầu, dùng luôn làm chữ trên ảnh bìa):
-```
-Xa nhà ba tuần / em khóc hai lần
+0-4s, medium shot: the squad leader sits down heavily on the log next to Anh Tư, warming his hands at the fire, and speaks without looking at him. Avoid: a smile.
+4-10s, cut to a wide shot of the whole watercolour mountainside at dusk: Anh Tư gives one loud sniff; it echoes across the valley; a whole flock of birds bursts out of the forest on the next ridge and flies off; far away a small deer lifts its head; the squad leader slowly turns to stare at Anh Tư. Avoid: anything violent; any second cut.
+
+Audio: only the squad leader speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Khóc thì khóc nhỏ thôi. Giặc nghe thấy lại tưởng đồn mình nuôi cả một đàn trâu." His voice: a gruff, gravelly male voice around 45, Northern accent, blunt and dry, not shouting. Nobody else speaks. Under it: the fire, one big sniff with a long valley echo at about 5s, a flutter of many wings, the soft đàn bầu melody.
+
+Style: hand-drawn 2D animation with soft pencil-like linework and flat warm colours, hand-painted watercolour backgrounds, visible paper texture, gentle wind animation, natural adult proportions. NO anime big eyes, NO chibi, NO 3D render, NO live action, no flags, no blood, no children, no text, no watermark.
 ```
 
-Hook dự phòng:
+## Clip 3 · Lật: bên kia cũng nhớ nhà
+
+File Muse: `mc1258-n3-xa-nha-ba-tuan-3.mp4` · Ảnh khung đầu: `mc1258-n3-xa-nha-ba-tuan-2-cuoi.png` · Đính kèm: `anh_tu_2d.png`
+
 ```
-Một lần nhớ mẹ / một lần nhớ nồi cơm
+Vertical 9:16 video, 10 seconds, a hand-drawn 2D animated film with hand-painted watercolour backgrounds, night falling. The video starts exactly on image_1 and continues the same moment. One continuous shot, slow push-in, no cut.
+
+The characters are exactly as in image_2: Anh Tư, the squad leader, and the young Mongol soldier (around 20, wind-burned cheeks, narrow tired eyes, round fur hat with ear flaps, leather vest over a faded blue robe), who appears ONLY as a translucent imagined image over the clouds.
+
+RHYTHM: a question to a grumpy man, answered by the sky. If the young Mongol soldier appears as a solid figure in the scene, it is wrong.
+ONE VOICE RULE - VERY IMPORTANT: only Anh Tư speaks; the squad leader's mouth stays closed.
+
+0-3s: Anh Tư turns to the camera and speaks; beside him the squad leader grunts silently and waves a hand at him to be quiet. Avoid: grinning.
+3-7s: Anh Tư looks north over the dark ridges; above the far clouds a soft, translucent watercolour image fades in: the young Mongol soldier sitting by a small fire in the rain, hugging his knees exactly like Anh Tư did, looking toward his own home. Avoid: weapons; the image becoming solid.
+7-10s: the image slowly fades; Anh Tư and the squad leader both sit silent, looking north, the fire between them. Avoid: any cut.
+
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Em hỏi giặc có nhớ nhà không. Cai đội bảo: chúng nó đi xa mấy năm rồi, mày im đi." The same warm, slightly husky Northern voice, quieter. Nobody else speaks. Under it: night wind, fire, a distant soft rain, a horsehead-fiddle line joining the đàn bầu for a moment.
+
+Style: hand-drawn 2D animation with soft pencil-like linework and flat warm colours, hand-painted watercolour backgrounds turning to deep blue night, visible paper texture, natural adult proportions. NO anime big eyes, NO chibi, NO 3D render, NO live action, no flags, no blood, no children, no text, no watermark.
 ```
 
-**Tiêu đề:**
+## Clip 4 · Chốt: thảo nguyên ngập nước mắt
+
+File Muse: `mc1258-n3-xa-nha-ba-tuan-4.mp4` · Ảnh khung đầu: `mc1258-n3-xa-nha-ba-tuan-3-cuoi.png` · Đính kèm: `anh_tu_2d.png`
+
 ```
-Xa nhà ba tuần | Mông Cổ 1258 tập nhỏ 3/10
+Vertical 9:16 video, 10 seconds, a hand-drawn 2D animated film with hand-painted watercolour backgrounds, night. The video starts exactly on image_1 and continues the same moment. One shot turning into a crane-up, no cut.
+
+The characters are exactly as in image_2: Anh Tư and the squad leader.
+
+RHYTHM: a small joke, a small kindness, then two lonely fires in one big night. If there is any fighting, it is wrong.
+ENDING RULE - VERY IMPORTANT: the clip ends high above the ridges at night: the small fire of the Trần post in the foreground, and very far away to the north, across many dark watercolour ridges, a second tiny fire glowing.
+
+0-4s, medium shot: Anh Tư talks to the camera; the squad leader, without a word and without looking, pushes a rice ball wrapped in a leaf into his hands; Anh Tư looks at it, then at the camera with a flat face. Avoid: hugging; big smiles.
+4-10s, the camera rises up and back: the two men small by their fire, the watchtower, then ridge after ridge of deep blue watercolour mountains under stars; far to the north a second tiny fire glows on another mountain. Avoid: any cut; flags.
+
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Em mới ba tuần đã khóc hai lần. Họ mà như em thì thảo nguyên ngập nước mắt rồi." The same warm, slightly husky Northern voice, dry humor. Nobody else speaks. Under it: fire, night insects, the đàn bầu melody ending on one long note.
+
+Style: hand-drawn 2D animation with soft pencil-like linework and flat warm colours, hand-painted watercolour night backgrounds with stars, visible paper texture, a gentle crane-up through painted layers, natural adult proportions. NO anime big eyes, NO chibi, NO 3D render, NO live action, no flags, no blood, no children, no text, no watermark.
 ```
 
-**Mô tả và hashtag:**
-```
-Lên biên giới ba tuần, Anh Tư nhớ nhà khóc hai lần: một lần nhớ mẹ, một lần nhớ… nồi cơm 🍚 Nghe kể lính Mông Cổ đi từ thảo nguyên đến đây mất mấy năm trời. Họ mà như Anh Tư thì thảo nguyên ngập nước mắt rồi. Cai đội bảo: nhớ nhà thì giữ nhà cho chặt… rồi giao gác thêm hai đêm. Đây là tập nhỏ 3/10 của loạt Mông Cổ 1258. Bạn xa nhà lâu nhất bao lâu? 👇
-#povlichsu #POV #lichsuvietnam #xuhuong #fyp #mongco1258 #khangchienchongmongco #anhtu #nhatran
-```
+## Đăng
 
-**Bình luận ghim:**
-```
-Tối nay 19h: tập 3 "Từ thượng nguồn sông Thao" 🐎
-```
-
-**Mẫu trả lời 60 phút đầu:**
-1. (Hỏi mấy năm) "Đạo quân này đánh Đại Lý từ năm 1253, cuối năm 1257 mới xuống Đại Việt."
-
-Khi đăng: bật nhãn "Nội dung do AI tạo".
-
-## Đăng YouTube Shorts
-
-**Tiêu đề:**
-```
-Xa nhà ba tuần | Mông Cổ 1258 tập nhỏ 3/10 #Shorts
-```
+**Tiêu đề:** `Xa nhà ba tuần | Mông Cổ 1258 tập nhỏ 3/10`
 
 **Mô tả:**
 ```
-Lên biên giới ba tuần, Anh Tư nhớ nhà khóc hai lần: một lần nhớ mẹ, một lần nhớ… nồi cơm 🍚 Nghe kể lính Mông Cổ đi từ thảo nguyên đến đây mất mấy năm trời. Họ mà như Anh Tư thì thảo nguyên ngập nước mắt rồi. Cai đội bảo: nhớ nhà thì giữ nhà cho chặt… rồi giao gác thêm hai đêm. Tập nhỏ của loạt Mông Cổ 1258.
-
-Video do AI tạo, dựa trên sử liệu (Đại Việt sử ký toàn thư, Nguyên sử); nhân vật Anh Tư và lời thoại là hư cấu.
-
-#Shorts #povlichsu #lichsuvietnam #mongco1258 #anhtu #nhatran
+Lên biên giới ba tuần, Anh Tư khóc hai lần: một lần nhớ mẹ, một lần nhớ… nồi cơm của mẹ 🍚 Còn lính bên kia đã xa nhà mấy năm rồi. Tập nhỏ 3/10 loạt Mông Cổ 1258, bản hoạt hình vẽ tay. Tối nay 19h: "Từ thượng nguồn sông Thao".
+Đi xa nhà, bạn nhớ món gì nhất? 👇
+#povlichsu #POV #lichsuvietnam #mongco1258 #anhtu #nhatran #hoathinh
 ```
 
-**Thẻ:**
-```
-lính mông cổ, xa nhà, lính nhà trần, nhà trần, kháng chiến chống mông cổ, đông bộ đầu, mông cổ 1258, trần thái tông, trần thủ độ, lịch sử việt nam, pov lịch sử, anh tư, đại việt, shorts
-```
+**YouTube Shorts:** `Xa nhà ba tuần · Mông Cổ 1258 #Shorts`; thêm "Video do AI tạo; nhân vật và lời thoại hư cấu."
 
-Mục **"Sử dụng AI"** (AI use) trong phần Thuộc tính chọn **Có**.
+**Bình luận ghim:** `Tối nay 19h: "Từ thượng nguồn sông Thao" 🔥 Cậu lính trên mây kia sẽ xuất hiện thật…`
 
-## Đăng Facebook
-
-**Caption:**
-```
-Cả nhà ơi, 12h trưa nay có tập nhỏ Mông Cổ 1258: xa nhà ba tuần 🍚
-
-Lên biên giới ba tuần, Anh Tư nhớ nhà khóc hai lần: một lần nhớ mẹ, một lần nhớ… nồi cơm 🍚 Nghe kể lính Mông Cổ đi từ thảo nguyên đến đây mất mấy năm trời. Họ mà như Anh Tư thì thảo nguyên ngập nước mắt rồi. Cai đội bảo: nhớ nhà thì giữ nhà cho chặt… rồi giao gác thêm hai đêm.
-
-Bạn xa nhà lâu nhất bao lâu? 👇
-
-#MongCo1258 #KhangChienChongMongCo #POVMotNgayODaiViet #LichSuVietNam
-```
-
-Đăng dạng **Reel**, cùng một bản với TikTok và YouTube. Bật "Thông tin về AI".
-
-## Chữ trên video (mình chèn ở hậu kỳ)
-
-```
-# Dựng: python3 ../tools/tiktok.py mc1258-n3-xa-nha-ba-tuan.plan.txt mc1258-n3-xa-nha-ba-tuan.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: Xa nhà ba tuần / em khóc hai lần
-end: Tối nay 19h / Từ thượng nguồn →
-nhan: AI tái hiện · lời thoại hư cấu
-end_giay: 1.6
-chuyen: fade 0.3
-
-clip: mc1258-n3-xa-nha-ba-tuan-1.mp4 | Biên giới · tháng Chạp 1257
-clip: mc1258-n3-xa-nha-ba-tuan-2.mp4 |  | chuyen=cat
-clip: mc1258-n3-xa-nha-ba-tuan-3.mp4 |  | chuyen=cat
-clip: mc1258-n3-xa-nha-ba-tuan-4.mp4 |  | chuyen=fadeblack:0.4
-
-sub: 1 | 0.4-9.2 | Lên biên giới / được ba tuần, / em nhớ nhà / khóc hai lần. / Một lần nhớ mẹ, / một lần nhớ… nồi cơm.
-sub: 2 | 0.4-9.2 | Nghe người buôn kể: / lính Mông Cổ / đi từ thảo nguyên / đến đây / mất mấy năm trời.
-sub: 3 | 0.4-9.2 | Mấy năm… / em mới ba tuần / đã khóc hai lần. / Họ mà như em / thì thảo nguyên / ngập nước mắt rồi.
-sub: 4 | 0.4-9.2 | Cai đội bảo: / nhớ nhà là tốt, / nhớ nhà thì / giữ nhà cho chặt. / Rồi giao em / gác thêm hai đêm.
-```
-
+Khi đăng: bật nhãn nội dung AI.

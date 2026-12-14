@@ -1,201 +1,148 @@
-# Mông Cổ 1258, tập nhỏ 5: Lui về Phù Lỗ
+# Mông Cổ 1258, tập nhỏ 5: Lui về Phù Lỗ (bản 2, quay thật nhìn thẳng từ trên xuống, ống kính nghiêng-dịch)
 
-**Loạt:** Mông Cổ 1258, tập nhỏ 5/10 · **4 clip, khoảng 0 phút 39 giây**, một bản dùng chung TikTok, YouTube, Facebook · **tập nhỏ, đăng 12h · 4 clip**
+**Đăng 12h trưa thứ Ba 26/1/2027 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
+- Khung hài 4 nhịp, mỗi clip một cú hài bằng hình, mỗi clip một người nói.
 
-**File Muse đặt tên:** `mc1258-n5-lui-ve-phu-lo-1..4.mp4` · **Người nói:** Anh Tư. Anh Tư giọng Bắc (một giọng cố định); dẫn chuyện giọng Bắc trầm. Anh Tư đi một mình, nói thẳng với người xem.
+**Phong cách:**
+- Quay thật, nhìn thẳng từ trên cao xuống, ống kính nghiêng-dịch (tilt-shift): trên dưới nhòe mạnh, giữa nét, cảnh như mô hình tí hon.
+- Mưa phùn đêm chuyển sáng. Hàng trăm chiếc nón lá đi một chiều qua cầu gỗ như đàn kiến.
+- **Anh Tư là cái đầu trần duy nhất** (không đội nón, khăn nâu búi tóc) giữa biển nón lá, nên nhìn từ trên vẫn nhận ra.
 
-## Mạch tập
+**Kỹ thuật quay:**
+- **Cắt cứng trên một khung khóa (clip 3):** máy đứng yên trên cầu. Ba cú cắt cứng, mỗi cú cái chấm Anh Tư lại tiến ngược thêm một đoạn, dòng nón lá dạt ra hai bên. Không time-lapse.
+- Clip 1 và clip 4 cắt xuống mặt đất cho cai đội nói.
+- Clip 2 → 3 → 4 nối khung cuối.
 
-- Tập nhỏ 12h ngày 26/1. Đi và nói, khung hài 4 nhịp:
-- 1. Gieo: cai đội dặn lui quân phải có trật tự: không chạy, không chen, không ai được quay lại.
-- 2. Đẩy: cả đạo quân qua cầu Phù Lỗ im lặng, đều bước trong mưa, "ai cũng làm đúng".
-- 3. Lật: "Trừ em": đến giữa cầu quay ngược lại vì để quên cái nồi ở bờ bên kia (chen ngược cả đạo quân).
-- 4. Chốt: cai đội: "cả nước lui, mình mày tiến. Gan thế sao không ở lại chặn giặc luôn?"; cẩu lên lộ đoàn quân trong mưa.
-- Gọi lại cái nồi của tập nhỏ 4 và tập chính 4.
+**Chữ trên hình (luật 13/12):** không phụ đề, không câu cuối màn hình. Giữ hook, chữ mốc, ô chú thích phe.
+
+**Nối tập:**
+- Hôm qua C4: thua ở Bình Lệ Nguyên, lui quân có trật tự.
+- Tối nay C5: Lê Phụ Trần cứu vua; Anh Tư mất cái nồi trên sông.
+- Trưa nay nồi tìm lại được, tối nay mất thật.
 
 **Lịch sử:**
 - **Sử chép (A):** sau trận Bình Lệ Nguyên, quân Trần lui về giữ Phù Lỗ (*Toàn thư*).
-- **Hư cấu:** cây cầu, đêm mưa, toàn bộ lời Anh Tư.
+- **Dựng hình:** cây cầu gỗ, mưa, nón lá, áo tơi.
+- **Hư cấu:** toàn bộ lời, cái nồi.
 
-## Xem nhanh: toàn bộ hội thoại
+## Xem nhanh: lời (khung hài 4 nhịp)
 
-| Clip | Cảnh | Người nói (duy nhất) | Câu |
-|---|---|---|---|
-| 1 | PL · Cầu gỗ Phù Lỗ trong đêm mưa | Anh Tư | Lui quân phải có trật tự. Cai đội dặn: không chạy, không chen, không ai được quay lại. |
-| 2 | PL · Cầu gỗ Phù Lỗ trong đêm mưa | Anh Tư | Cả đạo quân qua cầu Phù Lỗ im lặng, đều bước trong mưa. Ai cũng làm đúng. |
-| 3 | PL · Cầu gỗ Phù Lỗ trong đêm mưa | Anh Tư | Trừ em. Đi đến giữa cầu, em quay ngược lại… vì để quên cái nồi ở bờ bên kia. |
-| 4 | PL · Cầu gỗ Phù Lỗ trong đêm mưa | Anh Tư | Cai đội bảo: cả nước lui, mình mày tiến. Gan thế sao không ở lại chặn giặc luôn? |
+| Clip | Nhịp | Người nói | Câu | Cú hài bằng hình | Số chữ |
+|---|---|---|---|---|---|
+| 1 | Gieo | Cai đội | Lui quân phải có trật tự. Không chạy, không chen, không đứa nào được quay lại, nghe chưa? | Từ trên cao: dòng nón lá đều tăm tắp; cắt xuống: cai đội quát, nước mưa nhỏ từ vành nón | 18 |
+| 2 | Đẩy | Anh Tư (lồng tiếng) | Cả đạo quân đi một chiều, đều như đàn kiến. Riêng em… nhớ ra cái nồi để quên ở bờ sông. | Giữa cầu, một cái đầu trần khựng lại, rồi xoay ngược | 21 |
+| 3 | Lật | Anh Tư (lồng tiếng) | Em lách ngược qua cầu. Ai cũng dạt sang nhường, tưởng em được lệnh đi chặn giặc. | Khung khóa, 3 cú cắt: chấm đầu trần tiến ngược, nón lá rẽ đôi như nước | 17 |
+| 4 | Chốt | Cai đội | Cả nước lui, mình mày tiến. Gan thế sao không ở lại chặn giặc luôn cho tao đỡ lo? | Anh Tư ôm nồi về, cai đội đứng chắn đầu cầu; cẩu lên, lại một chấm đầu trần trong dòng nón | 19 |
 
-## Làm liên tục (đọc trước khi tạo)
+**Hook:** `Cả nước lui / mình em / tiến` · dự phòng: `Một cái nồi / chặn cả / đạo quân`
 
-Các clip ghi **nối liền clip trước** phải tạo **lần lượt**: tạo xong clip trước, cắt **khung cuối** của nó làm ảnh khung đầu cho clip sau (không dùng lại ảnh cảnh chung, vì Muse sẽ quay lại từ đầu cảnh). Cắt khung cuối:
+**Ảnh mẫu cần có:** `anh_tu_ref.png`, `cai_doi_sheet.png`.
+
+## Ảnh khung đầu (dùng cho clip 1 và clip 2): `mc1258-n5-canh-cau.png`
 
 ```
-python3 ../tools/khung_cuoi.py mc1258-n5-lui-ve-phu-lo-1.mp4 mc1258-n5-lui-ve-phu-lo-2.mp4 mc1258-n5-lui-ve-phu-lo-3.mp4
+Vertical 9:16, real photograph taken straight down from high above with a tilt-shift lens: strong blur at the top and bottom, a sharp band in the middle, so the scene looks like a tiny model. A long narrow wooden plank bridge on wooden piles crosses a muddy brown river diagonally in the sharp middle band, at night just before dawn, in fine steady rain, lit by a few small torches under palm-leaf shelters at each end. Hundreds of Trần soldiers seen from directly above walk across the bridge in a neat single direction from the upper-left bank to the lower-right bank: every one of them wears a pale conical leaf hat and a shaggy brown palm-leaf raincoat, spears on their shoulders, so from above they are a long orderly stream of round pale hats. Wet rice fields and bamboo clumps on both banks. Shot on Arri Alexa 35 with a tilt-shift lens, fine film grain, wet blue-grey palette with small warm torch points. No flags, no text, no watermark.
 ```
 
-(ra `mc1258-n5-lui-ve-phu-lo-1-cuoi.png`, `mc1258-n5-lui-ve-phu-lo-2-cuoi.png`…; hoặc gửi clip cho em cắt hộ). Nếu Muse có chức năng "nối tiếp / extend từ khung cuối" thì dùng chức năng đó cũng được, vẫn dán prompt của clip sau.
+## Clip 1 · Gieo: không đứa nào được quay lại
 
-## Ảnh khung đầu từng cảnh (tạo một lần, dùng chung cho các clip cùng cảnh, kèm `anh_tu_ref.png`)
+File Muse: `mc1258-n5-lui-ve-phu-lo-1.mp4` · Ảnh khung đầu: `mc1258-n5-canh-cau.png` · Đính kèm: `cai_doi_sheet.png` · **Chữ hậu kỳ:** mốc "Cầu Phù Lỗ · sau trận Bình Lệ Nguyên"; phe "Quân Trần lui" (chàm) 1.0–4.0s
 
-**Cảnh PL · Cầu gỗ Phù Lỗ trong đêm mưa** (clip 1): lưu thành `mc1258-n5-lui-ve-phu-lo-canh-PL.png`
 ```
-Cinematic night shot in steady rain of a long wooden plank bridge on bamboo piles over a dark river, a long silent column of soldiers crossing with round rattan shields held over their heads, a few sheltered torches hissing on the bridge posts, a war elephant wading the shallows beside it, Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces, walking in the column, Period costume, the same in every image of this series (1257-1258): Trần soldiers wear short brown or indigo cotton jackets, loose dark trousers, bare feet, topknots or cloth headbands, round rattan shields, spears, crossbows, NO metal helmets; Mongol riders wear long fur-trimmed deel robes in brown, grey or dark blue, fur hats or leather helmets, composite bows, small horses with thick manes; no flags or banners, no readable writing, realistic, vertical 9:16. Reference photo rule: use the attached photo of Anh Tư ONLY for his face, hair, headband and clothes. Do NOT copy its background (no riverbank, no reeds, no grey sky), do NOT copy its pose (he is not standing still holding a spear), do NOT copy its framing or light: place him inside THIS scene, doing what this prompt describes.
-```
+Vertical 9:16 video, 10 seconds, real cinematic footage. The video starts exactly on image_1. Two shots joined by one hard cut at 4.5s.
 
-## Clip 1 · cảnh PL · Cầu gỗ Phù Lỗ trong đêm mưa
-File Muse đặt tên: `mc1258-n5-lui-ve-phu-lo-1.mp4` · Ảnh khung đầu: `mc1258-n5-lui-ve-phu-lo-canh-PL.png` (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
+The squad leader is the same man as image_2: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic; here he wears a conical leaf hat and a palm-leaf raincoat.
 
-**Chỉ Anh Tư nói (0.4–9.2s):** "Lui quân phải có trật tự. Cai đội dặn: không chạy, không chen, không ai được quay lại."
+RHYTHM: an army that looks like a toy, then a voice that is not a toy. If anyone runs or pushes, it is wrong.
+ONE VOICE RULE - VERY IMPORTANT: only the squad leader speaks.
 
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- The video starts exactly on the attached first-frame image and stays inside this one scene for all 10 seconds; at every cut the next shot continues in the same place, same light, same action.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- Never show Anh Tư standing still full-body facing the camera holding a spear; never show a riverbank with reeds and a grey sky unless this scene is one.
-- No flags or banners, no on-screen text, no blood.
+Shot 1, 0-4.5s, starting on image_1, locked straight-down tilt-shift view: the stream of pale leaf hats moves steadily across the bridge in fine rain, every hat at the same pace, like a line of ants. The squad leader's voice begins off screen. Avoid: the camera moving; anyone turning.
+Shot 2, 4.5-10s, hard cut to ground level at the end of the bridge, medium close-up, 50mm: the squad leader stands at the bridge end in the rain, water dripping steadily from the rim of his leaf hat onto his nose, speaking to the soldiers filing past him, then glaring along the line. Avoid: a smile; shouting.
 
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Lui quân phải có trật tự. Cai đội dặn: không chạy, không chen, không ai được quay lại." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: medium shot, 50mm; walk-and-talk: Steadicam floating backward in front of Anh Tư at walking pace, 35mm, while he walks and talks to the camera like telling a friend; night, steady rain on the bridge; in the background soldiers walk in silence with shields over their heads, rain streams off the shield rims, the elephant wades below; he holds his shield over his head like everyone, counts the three rules on his fingers seriously, nodding to the camera; the squad leader passes in the background; only Anh Tư speaks. Walk-and-talk, done right: Steadicam floating backward in front of him, the operator walking at a real human gait: smooth, no footfall shake, no handheld tremor, no weightless drift. Keep depth alive: the foreground, the midground and the background each have their own small action happening at the same time, never extras who only stand there. Rain, done right: drops backlit so they read as silver streaks, ground wet and reflecting the light, drops the right size. SCENE PL (keep IDENTICAL in every clip of this scene): a long wooden plank bridge on bamboo piles over a dark river at Phù Lỗ, night, steady cold rain in the last lunar month of 1257: the Trần army crosses in a long silent orderly column, soldiers holding round rattan shields over their heads against the rain, a few sheltered torches on the bridge posts hissing in the rain; a war elephant wades the shallows beside the bridge; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet; Anh Tư in the column. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, the last lunar month of 1257, the Trần army withdraws over the bridge at Phù Lỗ. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: steady rain, footsteps on wet planks, torches hissing, the river rushing below; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: Anh Tư counting the rules on three fingers under his shield, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
+Audio: only the squad leader speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Lui quân phải có trật tự. Không chạy, không chen, không đứa nào được quay lại, nghe chưa?" His voice: a gruff, gravelly male voice around 45, Northern accent, stern and low, not shouting. Nobody else speaks. Under it: steady rain on leaf hats, hundreds of bare feet on wet planks, the river, a soft muted drum keeping step.
+
+Style: real cinematic footage shot on Arri Alexa 35; shot 1 straight down with a tilt-shift lens for a strong miniature look, shot 2 with a 50mm lens; fine film grain, wet blue-grey night turning to dawn, small warm torch points, slightly desaturated palette of indigo, mud-brown and misty blue-green. Đại Việt soldiers: conical leaf hats, shaggy palm-leaf raincoats, brown and indigo cotton, bare feet, spears. NO Chinese Song, Ming or Qing costumes, NO Japanese straw raincoats, no flags or banners, no blood, no children, no text, no watermark.
 ```
 
-## Clip 2 · cảnh PL · Cầu gỗ Phù Lỗ trong đêm mưa · nối liền clip trước
-File Muse đặt tên: `mc1258-n5-lui-ve-phu-lo-2.mp4` · Ảnh khung đầu: **khung cuối của clip 1** `mc1258-n5-lui-ve-phu-lo-1-cuoi.png` (KHÔNG dùng ảnh cảnh chung; tạo clip 1 xong mới cắt khung cuối rồi tạo clip này) (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
+## Clip 2 · Đẩy: một cái đầu trần khựng lại
 
-**Chỉ Anh Tư nói (0.4–9.2s):** "Cả đạo quân qua cầu Phù Lỗ im lặng, đều bước trong mưa. Ai cũng làm đúng."
+File Muse: `mc1258-n5-lui-ve-phu-lo-2.mp4` · Ảnh khung đầu: `mc1258-n5-canh-cau.png` · Đính kèm: `anh_tu_ref.png`
 
-**Video (Muse)**
 ```
-HARD RULES, highest priority, never break any of them:
-- This clip is the DIRECT CONTINUATION of the previous clip, one unbroken moment: the attached image is the LAST FRAME of the previous clip. The video starts exactly on it: same place, same light, same camera position and distance, same people in the same positions, same props in the same hands, same walking direction; then the action simply carries on forward.
-- Never go back to the beginning of the scene, never re-establish the scene, never reset Anh Tư to where he started, never open with a new establishing shot.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
+Vertical 9:16 video, 10 seconds, real cinematic footage, a straight-down tilt-shift view of the wooden bridge in rain at dawn. The video starts exactly on image_1. One continuous locked shot, no cut.
 
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Cả đạo quân qua cầu Phù Lỗ im lặng, đều bước trong mưa. Ai cũng làm đúng." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: walk-and-talk: Steadicam floating backward in front of Anh Tư at walking pace, 35mm, while he walks and talks to the camera like telling a friend; night, steady rain on the bridge; in the background soldiers walk in silence with shields over their heads, rain streams off the shield rims, the elephant wades below; he marches in perfect step with the column, proud, glancing approvingly at the neat lines of shields in front and behind; only Anh Tư speaks. Walk-and-talk, done right: Steadicam floating backward in front of him, the operator walking at a real human gait: smooth, no footfall shake, no handheld tremor, no weightless drift. Keep depth alive: the foreground, the midground and the background each have their own small action happening at the same time, never extras who only stand there. Rain, done right: drops backlit so they read as silver streaks, ground wet and reflecting the light, drops the right size. Setting, ALREADY ESTABLISHED in the previous clip, just keep going inside it (do not re-establish it, do not move anyone back to where the scene started): a long wooden plank bridge on bamboo piles over a dark river at Phù Lỗ, night, steady cold rain in the last lunar month of 1257: the Trần army crosses in a long silent orderly column, soldiers holding round rattan shields over their heads against the rain, a few sheltered torches on the bridge posts hissing in the rain; a war elephant wades the shallows beside the bridge; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet; Anh Tư in the column. The previous clip ended on: Anh Tư counting the rules on three fingers under his shield; this clip begins at exactly that moment and moves the action forward. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, the last lunar month of 1257, the Trần army withdraws over the bridge at Phù Lỗ. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: steady rain, footsteps on wet planks, torches hissing, the river rushing below; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: Anh Tư marching proudly in step on the wet planks, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
+Anh Tư is the same man as image_2: lean Vietnamese man around 30, small topknot under a faded brown headband, dark-brown cotton tunic; he is the ONLY soldier with no leaf hat, so from above he is one small dark bare head with a brown headband among hundreds of pale round hats.
 
-## Clip 3 · cảnh PL · Cầu gỗ Phù Lỗ trong đêm mưa · nối liền clip trước
-File Muse đặt tên: `mc1258-n5-lui-ve-phu-lo-3.mp4` · Ảnh khung đầu: **khung cuối của clip 2** `mc1258-n5-lui-ve-phu-lo-2-cuoi.png` (KHÔNG dùng ảnh cảnh chung; tạo clip 2 xong mới cắt khung cuối rồi tạo clip này) (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
+RHYTHM: an army moving as one, and one dot that remembers something. If the camera moves or other soldiers turn back, it is wrong.
+DOT RULE - VERY IMPORTANT: Anh Tư is tiny, seen only from directly above; his voice is an off-screen voice-over.
 
-**Chỉ Anh Tư nói (0.4–9.2s):** "Trừ em. Đi đến giữa cầu, em quay ngược lại… vì để quên cái nồi ở bờ bên kia."
+0-4s, locked: the stream of pale leaf hats crosses the bridge steadily from upper left to lower right; in the middle of the stream, one bare dark head with a brown headband walks along with the others. Avoid: close-ups.
+4-7s: in the middle of the bridge, the bare head suddenly stops; the hats behind it bunch up a little and flow around it. Avoid: anyone falling.
+7-10s: the bare head slowly turns around and faces the other way, against the whole stream, and stays there for a beat. Avoid: any cut.
 
-**Video (Muse)**
-```
-HARD RULES, highest priority, never break any of them:
-- This clip is the DIRECT CONTINUATION of the previous clip, one unbroken moment: the attached image is the LAST FRAME of the previous clip. The video starts exactly on it: same place, same light, same camera position and distance, same people in the same positions, same props in the same hands, same walking direction; then the action simply carries on forward.
-- Never go back to the beginning of the scene, never re-establish the scene, never reset Anh Tư to where he started, never open with a new establishing shot.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
+Audio: only Anh Tư speaks, off screen, in Vietnamese, from 0.4s to 9.2s, exactly: "Cả đạo quân đi một chiều, đều như đàn kiến. Riêng em… nhớ ra cái nồi để quên ở bờ sông." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, dry humor. Nobody else speaks. Under it: rain on leaf hats, feet on wet planks, the river, one plucked đàn nguyệt note when he stops.
 
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Trừ em. Đi đến giữa cầu, em quay ngược lại, vì để quên cái nồi ở bờ bên kia." Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: walk-and-talk: Steadicam floating backward in front of Anh Tư at walking pace, 35mm, while he walks and talks to the camera like telling a friend; night, steady rain on the bridge; in the background soldiers walk in silence with shields over their heads, rain streams off the shield rims, the elephant wades below; in the middle of the bridge he suddenly stops, pats his empty back, his face drops; he turns round and squeezes back against the whole column, apologising, shields bumping gently over his head; the soldiers stare at him; only Anh Tư speaks. Walk-and-talk, done right: Steadicam floating backward in front of him, the operator walking at a real human gait: smooth, no footfall shake, no handheld tremor, no weightless drift. Keep depth alive: the foreground, the midground and the background each have their own small action happening at the same time, never extras who only stand there. Rain, done right: drops backlit so they read as silver streaks, ground wet and reflecting the light, drops the right size. Setting, ALREADY ESTABLISHED in the previous clip, just keep going inside it (do not re-establish it, do not move anyone back to where the scene started): a long wooden plank bridge on bamboo piles over a dark river at Phù Lỗ, night, steady cold rain in the last lunar month of 1257: the Trần army crosses in a long silent orderly column, soldiers holding round rattan shields over their heads against the rain, a few sheltered torches on the bridge posts hissing in the rain; a war elephant wades the shallows beside the bridge; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet; Anh Tư in the column. The previous clip ended on: Anh Tư marching proudly in step on the wet planks; this clip begins at exactly that moment and moves the action forward. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, the last lunar month of 1257, the Trần army withdraws over the bridge at Phù Lỗ. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: steady rain, footsteps on wet planks, torches hissing, the river rushing below; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: Anh Tư squeezing back against the column on the bridge, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
+Style: real cinematic footage shot straight down with a tilt-shift lens on an Arri Alexa 35, strong blur at top and bottom, miniature look, fine film grain, wet blue-grey dawn with small warm torch points, slightly desaturated palette. NO Chinese Song, Ming or Qing costumes, no flags or banners, no blood, no children, no text, no watermark.
 ```
 
-## Clip 4 · cảnh PL · Cầu gỗ Phù Lỗ trong đêm mưa · nối liền clip trước
-File Muse đặt tên: `mc1258-n5-lui-ve-phu-lo-4.mp4` · Ảnh khung đầu: **khung cuối của clip 3** `mc1258-n5-lui-ve-phu-lo-3-cuoi.png` (KHÔNG dùng ảnh cảnh chung; tạo clip 3 xong mới cắt khung cuối rồi tạo clip này) (tạo video: **không** đính kèm ảnh mẫu Anh Tư)
+## Clip 3 · Lật: lách ngược qua cầu
 
-**Chỉ Anh Tư nói (0.4–9.2s):** "Cai đội bảo: cả nước lui, mình mày tiến. Gan thế sao không ở lại chặn giặc luôn?"
+File Muse: `mc1258-n5-lui-ve-phu-lo-3.mp4` · Ảnh khung đầu: `mc1258-n5-lui-ve-phu-lo-2-cuoi.png` · Đính kèm: `anh_tu_ref.png`
 
-**Video (Muse)**
 ```
-HARD RULES, highest priority, never break any of them:
-- This clip is the DIRECT CONTINUATION of the previous clip, one unbroken moment: the attached image is the LAST FRAME of the previous clip. The video starts exactly on it: same place, same light, same camera position and distance, same people in the same positions, same props in the same hands, same walking direction; then the action simply carries on forward.
-- Never go back to the beginning of the scene, never re-establish the scene, never reset Anh Tư to where he started, never open with a new establishing shot.
-- Never insert a still photo, a posed portrait or a frozen frame; never cut or fade to another place.
-- No flags or banners, no on-screen text, no blood.
+Vertical 9:16 video, 10 seconds, real cinematic footage, the same straight-down tilt-shift view of the wooden bridge in rain at dawn. The video starts exactly on image_1. The camera NEVER moves: three hard cuts on the same locked frame, each one jumping the bare head further along the bridge.
 
-SPOKEN LANGUAGE: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and tone pronounced clearly and naturally, never English, never Chinese, never gibberish or invented words. From 0.4s to 9.2s ONLY ANH TƯ speaks, once, at a calm natural pace, exactly these Vietnamese words and nothing else: "Cai đội bảo: cả nước lui, mình mày tiến. Gan thế sao không ở lại chặn giặc luôn?" Voice: Anh Tư = Anh Tư's voice, IDENTICAL in every clip of every episode: the same warm, slightly husky male voice of a man around 30, medium-low pitch, a natural Northern Vietnamese (Hà Nội) accent, relaxed conversational pace, clear diction, gentle dry humor; never shouting, never high-pitched, never whispery, never a different accent, never a different man's voice. Nobody else speaks; everyone else keeps their mouth closed. One continuous 10-second shot, no cut. Camera: one continuous shot: medium, 50mm, Anh Tư comes back across the bridge last of all, hugging the bronze pot, soaked; the squad leader waits at the end with his arms crossed; Anh Tư grins weakly at the camera; then a slow crane up and backward, the wet bridge post with its hissing torch as the foreground anchor, reveals the long column with shields winding away in the steady rain along the dark river and the empty bank behind; Anh Tư tiny at the end; only Anh Tư speaks. Crane move, done right: a real physical rise with a slight backward boom, one continuous slow ascent of about 6 seconds; keep one foreground anchor in frame at the start (a bamboo stake, the rampart edge, a shoulder) so the parallax proves the height; the main figure stays the same person and simply grows smaller; never fake it with a tilt-up, a zoom-out or a cut to a wide shot. This overrides any handheld note. Rain, done right: drops backlit so they read as silver streaks, ground wet and reflecting the light, drops the right size. Setting, ALREADY ESTABLISHED in the previous clip, just keep going inside it (do not re-establish it, do not move anyone back to where the scene started): a long wooden plank bridge on bamboo piles over a dark river at Phù Lỗ, night, steady cold rain in the last lunar month of 1257: the Trần army crosses in a long silent orderly column, soldiers holding round rattan shields over their heads against the rain, a few sheltered torches on the bridge posts hissing in the rain; a war elephant wades the shallows beside the bridge; the squad leader, a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, loose trousers, barefoot, with a sabre and a rattan shield, no helmet; Anh Tư in the column. The previous clip ended on: Anh Tư squeezing back against the column on the bridge; this clip begins at exactly that moment and moves the action forward. Anh Tư: if a reference photo of Anh Tư is attached, he is the SAME man as in it (same face, same age, same scar, same teeth, same hair, same clothes); if no photo is attached, follow this description exactly: a lean Vietnamese man around 30 with deeply tanned skin, hair in a small topknot above a wide faded brown cloth headband wrapped across his forehead, a thin mustache and short stubble, black-lacquered teeth, a thin scar near his eyebrow, a coarse dark-brown long-sleeved cotton tunic tied with a brown cloth sash, loose black trousers, barefoot; he acts naturally like a real person, relaxed and good-humored, with small natural reactions (a glance, a sigh, a raised eyebrow, a faint smile); no grinning, no winking, no exaggerated faces. Epic cinematic historical film, live-action, photorealistic, vertical 9:16. Đại Việt, Trần dynasty, the last lunar month of 1257, the Trần army withdraws over the bridge at Phù Lỗ. TRẦN ARMY 1257-1258: topknots, black-lacquered teeth, bare feet, short brown and indigo cotton jackets, loose dark trousers; mostly NO armor (a few officers: dark leather lamellar vest); long spears, single-edged sabres, crossbows, round rattan shields; NO metal helmets. MONGOL ARMY 1257-1258: long wrap-over deel robes in brown, grey and dark blue with fur trim, fur-trimmed hats or simple leather helmets, a few in leather lamellar armor, composite bows and quivers, small sturdy horses with thick manes; NO plate armor, NO writing on clothes. The Trần king is always only far away and out of focus, a small blurred figure, he never speaks; every real general and official (Trần Thủ Độ, Lê Phụ Trần, the Mongol commander) is seen ONLY from behind or far away. Mongol soldiers are shown as tired human beings far from home, never as a joke. No text, no subtitles, no readable writing anywhere (papers show only blurred ink marks), NO FLAGS, BANNERS OR PENNANTS anywhere, no blood, no gore, no wounds, no dead bodies, nobody killed on screen, no children. Audio: steady rain, footsteps on wet planks, torches hissing, the river rushing below; any music stays far UNDER the voice, so every Vietnamese word is perfectly clear. Final frame: the long column with shields in the rainy dark, Anh Tư tiny at the end, stable and clean. All numbers and years in the dialogue are written out in Vietnamese words: read them EXACTLY as written, word by word, never as digits, never shortened, never in another language.
-```
+Anh Tư is the same man as image_2, seen only from directly above: the one bare dark head with a brown headband, no leaf hat.
 
-## Đăng TikTok
+RHYTHM: one dot swimming upstream through a river of hats, and the river making way. If it looks like a time-lapse, or the camera moves, it is wrong.
+LOCKED FRAME RULE - VERY IMPORTANT: the bridge, the river and the banks stay exactly the same in every shot; only the people change position at each hard cut.
 
-**Hook** (chữ to ở giây đầu, dùng luôn làm chữ trên ảnh bìa):
-```
-Lui có trật tự… / trừ em
+Shot 1, 0-3s: the bare head pushes against the stream; the pale hats around it lean aside and part, leaving a small gap in front of it. Avoid: pushing or falling.
+Shot 2, 3-6s, hard cut on the same frame: the bare head is now a third of the way back across the bridge; the hats ahead part neatly to both sides like water around a stone; some hats tilt up, as if their owners are watching him go. Avoid: any camera move.
+Shot 3, 6-10s, hard cut on the same frame: the bare head is almost at the upper-left bank; behind it the stream of hats has closed again; a few hats near the end of the bridge bow slightly toward him as he passes, as if saluting. Avoid: any camera move.
+
+Audio: only Anh Tư speaks, off screen, in Vietnamese, from 0.4s to 9.2s, exactly: "Em lách ngược qua cầu. Ai cũng dạt sang nhường, tưởng em được lệnh đi chặn giặc." The same warm, slightly husky Northern voice, dry humor. Nobody else speaks. Under it: rain, feet on planks, a soft whoosh at each hard cut, a quiet heroic drum roll that is a little too grand.
+
+Style: real cinematic footage shot straight down with a tilt-shift lens on an Arri Alexa 35, strong blur at top and bottom, miniature look, fine film grain, wet blue-grey dawn, slightly desaturated palette. NO Chinese Song, Ming or Qing costumes, no flags or banners, no blood, no children, no text, no watermark.
 ```
 
-Hook dự phòng:
+## Clip 4 · Chốt: gan thế sao không ở lại chặn giặc
+
+File Muse: `mc1258-n5-lui-ve-phu-lo-4.mp4` · Ảnh khung đầu: `mc1258-n5-lui-ve-phu-lo-3-cuoi.png` · Đính kèm: `cai_doi_sheet.png`, `anh_tu_ref.png`
+
 ```
-Cả nước lui / mình mày tiến
+Vertical 9:16 video, 10 seconds, real cinematic footage, the wooden bridge in rain at dawn. The video starts exactly on image_1, the straight-down tilt-shift view. Two shots joined by one hard cut at 2.5s; the second shot ends in a crane-up.
+
+The squad leader is the same man as image_2: stocky Vietnamese man around 45, deep frown lines, short greying beard, dark indigo headband under a conical leaf hat, palm-leaf raincoat. Anh Tư is the same man as image_3: lean Vietnamese man around 30, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic, barefoot, soaking wet, no hat.
+
+RHYTHM: the hero returns from his mission with a cooking pot. If Anh Tư speaks, it is wrong.
+ONE VOICE RULE - VERY IMPORTANT: only the squad leader speaks; Anh Tư's mouth stays closed.
+ENDING RULE - VERY IMPORTANT: the clip ends high above the bridge, straight down, tilt-shift: the stream of pale hats, and one bare head with a small bronze glint in its arms walking in the right direction among them.
+
+Shot 1, 0-2.5s, locked straight-down: on the upper-left bank, the bare head bends down by the water and comes up holding a small round bronze glint. Avoid: camera move.
+Shot 2, 2.5-10s, hard cut to ground level at the lower-right end of the bridge, medium two-shot, 50mm: soaking Anh Tư arrives hugging a round bronze rice pot with a lid; the squad leader blocks his way, rain dripping from his hat, and speaks into his face; Anh Tư looks at the camera with a flat face; then the camera rises straight up and up, the two men shrinking, until it is again the straight-down tilt-shift view of the whole bridge and the stream of hats. Avoid: a smile; any further cut.
+
+Audio: only the squad leader speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Cả nước lui, mình mày tiến. Gan thế sao không ở lại chặn giặc luôn cho tao đỡ lo?" His voice: a gruff, gravelly male voice around 45, Northern accent, dry and tired, not shouting. Nobody else speaks. Under it: rain, feet on planks, the river, the đàn nguyệt tune returning and ending on one plucked note.
+
+Style: real cinematic footage shot on Arri Alexa 35; the opening and the final crane-up straight down with a tilt-shift lens for a miniature look, the two-shot with a 50mm lens; fine film grain, wet blue-grey dawn, slightly desaturated palette of indigo, mud-brown and misty blue-green. NO Chinese Song, Ming or Qing costumes, NO Japanese straw raincoats, no flags or banners, no blood, no children, no text, no watermark.
 ```
 
-**Tiêu đề:**
-```
-Lui về Phù Lỗ | Mông Cổ 1258 tập nhỏ 5/10
-```
+## Đăng
 
-**Mô tả và hashtag:**
-```
-Lui quân phải có trật tự: không chạy, không chen, không ai được quay lại. Cả đạo quân qua cầu Phù Lỗ đều bước trong mưa… trừ Anh Tư, quay ngược lại giữa cầu vì quên cái nồi 🍲 Cai đội bảo: gan thế sao không ở lại chặn giặc luôn? Đây là tập nhỏ 5/10 của loạt Mông Cổ 1258. Bạn từng quay lại lấy món gì lúc đang vội? 👇
-#povlichsu #POV #lichsuvietnam #xuhuong #fyp #mongco1258 #khangchienchongmongco #anhtu #nhatran
-```
-
-**Bình luận ghim:**
-```
-Tối nay 19h: tập 5 "Lê Phụ Trần cứu vua" 🛡️
-```
-
-**Mẫu trả lời 60 phút đầu:**
-1. (Hỏi Phù Lỗ ở đâu) "Phù Lỗ nay thuộc vùng Sóc Sơn, Hà Nội, bên sông Cà Lồ."
-
-Khi đăng: bật nhãn "Nội dung do AI tạo".
-
-## Đăng YouTube Shorts
-
-**Tiêu đề:**
-```
-Lui về Phù Lỗ | Mông Cổ 1258 tập nhỏ 5/10 #Shorts
-```
+**Tiêu đề:** `Lui về Phù Lỗ | Mông Cổ 1258 tập nhỏ 5/10`
 
 **Mô tả:**
 ```
-Lui quân phải có trật tự: không chạy, không chen, không ai được quay lại. Cả đạo quân qua cầu Phù Lỗ đều bước trong mưa… trừ Anh Tư, quay ngược lại giữa cầu vì quên cái nồi 🍲 Cai đội bảo: gan thế sao không ở lại chặn giặc luôn? Tập nhỏ của loạt Mông Cổ 1258.
-
-Video do AI tạo, dựa trên sử liệu (Đại Việt sử ký toàn thư, Nguyên sử); nhân vật Anh Tư và lời thoại là hư cấu.
-
-#Shorts #povlichsu #lichsuvietnam #mongco1258 #anhtu #nhatran
+Lui quân phải có trật tự: không chạy, không chen, không ai được quay lại. Cả đạo quân đi một chiều như đàn kiến… trừ một người 🐜🍲 Tập nhỏ 5/10 loạt Mông Cổ 1258. Tối nay 19h: "Lê Phụ Trần cứu vua".
+Bạn đã bao giờ quay lại chỉ vì để quên một món đồ chưa? 👇
+#povlichsu #POV #lichsuvietnam #mongco1258 #anhtu #nhatran #phulo
 ```
 
-**Thẻ:**
-```
-phù lỗ, lui quân, nhà trần, nhà trần, kháng chiến chống mông cổ, đông bộ đầu, mông cổ 1258, trần thái tông, trần thủ độ, lịch sử việt nam, pov lịch sử, anh tư, đại việt, shorts
-```
+**YouTube Shorts:** `Lui về Phù Lỗ · Mông Cổ 1258 #Shorts`; thêm "Video do AI tạo; nhân vật và lời thoại hư cấu."
 
-Mục **"Sử dụng AI"** (AI use) trong phần Thuộc tính chọn **Có**.
+**Bình luận ghim:** `Tối nay 19h: "Lê Phụ Trần cứu vua" 🛶 Và cái nồi này… sắp mất thật.`
 
-## Đăng Facebook
+**Trả lời bình luận hay gặp:**
+- "Phù Lỗ ở đâu?": "Phù Lỗ thường được xác định ở vùng Sóc Sơn (Hà Nội) ngày nay, bên sông Cà Lồ. Sau Bình Lệ Nguyên, quân Trần lui về giữ Phù Lỗ (Toàn thư)."
 
-**Caption:**
-```
-Cả nhà ơi, 12h trưa nay có tập nhỏ Mông Cổ 1258: lui về phù lỗ 🍲
-
-Lui quân phải có trật tự: không chạy, không chen, không ai được quay lại. Cả đạo quân qua cầu Phù Lỗ đều bước trong mưa… trừ Anh Tư, quay ngược lại giữa cầu vì quên cái nồi 🍲 Cai đội bảo: gan thế sao không ở lại chặn giặc luôn?
-
-Bạn từng quay lại lấy món gì lúc đang vội? 👇
-
-#MongCo1258 #KhangChienChongMongCo #POVMotNgayODaiViet #LichSuVietNam
-```
-
-Đăng dạng **Reel**, cùng một bản với TikTok và YouTube. Bật "Thông tin về AI".
-
-## Chữ trên video (mình chèn ở hậu kỳ)
-
-```
-# Dựng: python3 ../tools/tiktok.py mc1258-n5-lui-ve-phu-lo.plan.txt mc1258-n5-lui-ve-phu-lo.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: Lui có trật tự… / trừ em
-end: Tối nay 19h / Lê Phụ Trần cứu vua →
-nhan: AI tái hiện · lời thoại hư cấu
-end_giay: 1.6
-chuyen: fade 0.3
-
-clip: mc1258-n5-lui-ve-phu-lo-1.mp4 | Cầu Phù Lỗ · tháng Chạp 1257
-clip: mc1258-n5-lui-ve-phu-lo-2.mp4 |  | chuyen=cat
-clip: mc1258-n5-lui-ve-phu-lo-3.mp4 |  | chuyen=cat
-clip: mc1258-n5-lui-ve-phu-lo-4.mp4 |  | chuyen=fadeblack:0.4
-
-sub: 1 | 0.4-9.2 | Lui quân / phải có trật tự. / Cai đội dặn: / không chạy, / không chen, / không ai được quay lại.
-sub: 2 | 0.4-9.2 | Cả đạo quân / qua cầu Phù Lỗ / im lặng, / đều bước / trong mưa. / Ai cũng làm đúng.
-sub: 3 | 0.4-9.2 | Trừ em. / Đi đến giữa cầu, / em quay ngược lại… / vì để quên cái nồi / ở bờ bên kia.
-sub: 4 | 0.4-9.2 | Cai đội bảo: / cả nước lui, / mình mày tiến. / Gan thế / sao không ở lại / chặn giặc luôn?
-```
-
+Khi đăng: bật nhãn nội dung AI.

@@ -1,134 +1,151 @@
-# Mông Cổ 1258, tập nhỏ 4: Voi chiến nhà Trần
+# Mông Cổ 1258, tập nhỏ 4: Voi chiến nhà Trần (bản 2, hoạt hình cel cổ điển)
 
-**Đăng 12h trưa ngày 25/1/2027 · 4 clip × 10 giây, khoảng 39 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook. Đi và nói, khung hài 4 nhịp; chỉ Anh Tư nói, nói thẳng với người xem.
+**Đăng 12h trưa thứ Hai 25/1/2027 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
+- Khung hài 4 nhịp, mỗi clip một cú hài bằng hình, mỗi clip một người nói.
 
-**Viết lại 09/12 theo dạng 2 prompt mẫu anh gửi**, giống tập lớn 4:
-- Mỗi clip 3 nhịp 0–3s / 3–7s / 7–10s, có dòng Audio và dòng Style.
-- Bối cảnh trại voi bên suối, nắng vàng xiên qua sương sớm và bụi đỏ, mồ hôi và bùn đất trên da.
-- Mỗi clip một gag hình.
-- Kết bằng cẩu lên lộ cả trại và cánh đồng Bình Lệ Nguyên.
+**Phong cách (H13, hoạt hình cel cổ điển):**
+- Như phim hoạt hình vẽ tay trên giấy bóng kính thời xưa: nét mực đen đều, màu phẳng tô tay, nền vẽ bột màu.
+- Khung hình hơi rung vì chồng lớp, có hạt phim. Màu ấm, hơi phai.
+- Việt hóa: trại voi bên suối trung du, đồi đất đỏ, bụi tre. Áo nâu chàm, búi tóc, răng đen, chân đất.
 
-**Làm liên tục:** tạo lần lượt.
-- Clip 1 dùng ảnh khung đầu bên dưới.
-- Clip 2, 3, 4 lấy **khung cuối clip trước** làm ảnh khung đầu: `python3 ../tools/khung_cuoi.py mc1258-n4-voi-chien-nha-tran-1.mp4 mc1258-n4-voi-chien-nha-tran-2.mp4 mc1258-n4-voi-chien-nha-tran-3.mp4`. Lệnh này ra các file `…-1-cuoi.png`, `…-2-cuoi.png`, `…-3-cuoi.png`.
-- Mọi clip đính kèm `anh_tu_ref.png`.
+**Kỹ thuật quay:**
+- **Cắt phăng đúng tiếng "choang" (clip 3):** nồi chạm đất là cắt ngay sang voi rống, rung khung. Sau đó lia vụt sang cái chòi bị voi ngồi bẹp.
+- Clip 1 → 2 → 3 → 4 nối khung cuối. **Tạo lại clip N thì phải tạo lại mọi clip sau nó.**
 
-**Gài cho tập lớn 4:** voi giật mình vì một tiếng động lớn; tối nay voi quay đầu giữa trận.
+**Chữ trên hình (luật 13/12):** không phụ đề, không câu cuối màn hình. Giữ hook, chữ mốc, ô chú thích phe.
+
+**Nối tập:**
+- Hôm qua C3: đại quân lên Bình Lệ Nguyên.
+- Gài cho C4 tối nay: voi sợ tiếng động lạ; giữa trận voi quay đầu.
+
+**Lịch sử:**
+- **Sử chép (A/B):** quân Trần có dùng voi chiến ở Bình Lệ Nguyên. *Nguyên sử* chép quân Mông Cổ được lệnh bắn tên vào voi, voi quay đầu giẫm lên hàng quân Trần.
+- **Hư cấu:** cái nồi, cái chòi, toàn bộ lời.
 
 ## Xem nhanh: lời (khung hài 4 nhịp)
 
-| Clip | Nhịp | Câu của Anh Tư | Gag hình |
-|---|---|---|---|
-| 1 | Gieo | Về đại quân, em được giao tắm cho voi chiến. Voi to bằng cái chòi canh, em to bằng… cái chân voi. | Ướm mình vào chân voi, chỉ tới gối; voi phun nước lên đầu |
-| 2 | Đẩy | Ngựa giặc thấp, bờm dày. Đứng cạnh voi chỉ cao bằng cái bụng voi. Em thấy mình thắng chắc. | Giơ tay ướm cao ngựa rồi lên bụng voi, ưỡn ngực |
-| 3 | Lật | Rồi em đánh rơi cái nồi đồng. Choang một tiếng, voi rống lên, lùi ba bước, ngồi đè lên chòi. | Nồi rơi, voi lùi và ngồi bẹp cái chòi cỏ trống; Anh Tư đứng đơ cầm vung |
-| 4 | Chốt | Cai đội bảo: voi to hơn ngựa giặc, chẳng sợ gì… chỉ sợ voi sợ. Từ mai mày cấm cầm nồi. | Cai đội lặng lẽ lấy nồi đi; cẩu lên, Anh Tư nhỏ xíu |
+| Clip | Nhịp | Người nói | Câu | Cú hài bằng hình | Số chữ |
+|---|---|---|---|---|---|
+| 1 | Gieo | Anh Tư | Ngựa giặc thấp, đứng cạnh voi chỉ cao bằng cái bụng voi. Em thấy mình thắng chắc. | Anh Tư giơ tay ướm "ngựa giặc" chỉ tới bụng voi, ưỡn ngực; voi phun nước trúng đầu | 17 |
+| 2 | Đẩy | Cai đội | Voi không sợ giáo, không sợ tên. Nó chỉ sợ tiếng động lạ, nên mày cấm làm rơi cái gì. | Cai đội nói đến đâu, Anh Tư ôm chặt nồi đến đó; quai nồi lỏng dần | 20 |
+| 3 | Lật | Anh Tư | Rồi em đánh rơi cái nồi đồng. Choang một tiếng, voi rống lên, lùi ba bước, ngồi đè lên chòi. | Cắt phăng đúng tiếng choang; rung khung; lia vụt: voi ngồi bẹp cái chòi | 20 |
+| 4 | Chốt | Anh Tư | Giờ em biết rồi: voi chẳng sợ gì cả. Voi chỉ sợ… em cầm nồi đứng sau đuôi. | Cả đàn voi thấy Anh Tư cầm nồi là lùi xa; cẩu lên, Anh Tư nhỏ xíu giữa vòng tròn trống | 18 |
 
-Lời giữ nguyên bản đã qua kiểm tra phụ đề (16–22 chữ mỗi câu, đọc 0,4–9,2 giây; mỗi dòng phụ đề tối đa 25 ký tự).
+**Hook:** `Voi chẳng sợ gì / chỉ sợ / cái nồi` · dự phòng: `Một tiếng choang / cả trại voi / bỏ chạy`
 
-**Hook** (chữ to ở giây đầu, dùng luôn làm chữ trên ảnh bìa): `Voi to hơn ngựa giặc / chỉ sợ… voi sợ` · Hook dự phòng: `Voi chẳng sợ gì / chỉ sợ voi sợ`
+## Ảnh mẫu cel (làm một lần): `anh_tu_cel.png`
 
-**Câu cuối trên màn hình:** `Tối nay 19h / Bình Lệ Nguyên →`
-
-## Ảnh khung đầu clip 1: lưu thành `mc1258-n4-canh.png` (kèm `anh_tu_ref.png`)
+Tạo bằng ảnh, đính kèm `anh_tu_ref.png`, `cai_doi_sheet.png`.
 
 ```
-Vertical 9:16, photorealistic cinematic historical film still, Đại Việt in the last lunar month of 1257, the war-elephant lines of the Trần army in a camp by a shallow stream near Bình Lệ Nguyên, early morning: low golden sunlight slanting through thin mist and red dust over the water. Four huge grey war elephants with long white tusks stand in a row knee-deep in the stream, shirtless mahouts on their necks pouring water over them; on the bank a thatched feed shed piled with banana trunks and sugar cane (empty of people), a small cooking fire with a big bronze rice pot; Trần soldiers carrying water in wooden buckets on shoulder poles; red-dirt banks, bamboo clumps, low midland hills in the haze. In the foreground Anh Tư (the same man as the attached reference photo: a lean Vietnamese man around 30, deeply tanned, small topknot above a faded brown cloth headband, thin mustache, black-lacquered teeth, thin scar near his eyebrow, coarse dark-brown long-sleeved cotton tunic with a brown sash, loose black trousers rolled up to the knee, barefoot) stands knee-deep in the water with a big coconut-husk brush, scrubbing the huge grey leg of the nearest elephant. Trần soldiers: topknots, bare feet, short brown and indigo jackets, no metal helmets. No flags or banners, no text, no children, no modern objects, no watermark.
+Model sheet, 16:9, plain off-white paper, classic hand-painted cel animation character designs with clean even black ink outlines and flat hand-painted colours, slightly faded like an old animated film, each character shown front, three-quarter and side. LEFT: Anh Tư, the man in the first attached photo: lean, deeply tanned, small topknot under a faded brown cloth headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown tunic with a brown sash, loose black trousers rolled to the knee, bare feet, holding a round bronze cooking pot with a lid. MIDDLE: the squad leader, the man in the second attached image: stocky, around 45, deep frown lines, short greying beard, small topknot under a dark indigo headband, indigo tunic. RIGHT: a huge grey Asian war elephant with long white tusks and small kind eyes, a plain woven mat on its back. Natural adult proportions. NO anime big eyes, NO chibi, NO 3D, no text, no watermark.
 ```
 
-## Clip 1 · Gieo: tắm cho voi
+## Ảnh khung đầu clip 1: `mc1258-n4-canh-cel.png`
 
-File Muse: `mc1258-n4-voi-chien-nha-tran-1.mp4` · Ảnh khung đầu: `mc1258-n4-canh.png` · **Chữ hậu kỳ:** "Bình Lệ Nguyên · tháng Chạp 1257" 0.6–3.6s
-
-```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Đại Việt 1257, the war-elephant camp of the Trần army by a shallow stream near Bình Lệ Nguyên, early morning, low golden sunlight through thin mist and red dust, water sparkling. The video starts exactly on the attached first-frame image; one continuous shot, no cut.
-
-Anh Tư (same man as the attached reference photo): a lean Vietnamese man around 30, small topknot above a faded brown cloth headband, black-lacquered teeth, thin scar near his eyebrow, dark-brown cotton tunic, trousers rolled to the knee, barefoot, holding a coconut-husk brush.
-
-0-3s: Medium shot, 50mm, Steadicam floating backward in front of him: Anh Tư scrubs the huge grey leg of the elephant, then turns to the camera and starts talking like telling a friend.
-3-7s: He stands straight beside the leg and measures himself against it with a flat hand: he only reaches the elephant's knee; he looks up at the giant body towering over him, the mahout on its neck far above.
-7-10s: The elephant lifts its trunk lazily and lets a stream of water fall onto his head; he stands still, dripping, and keeps looking at the camera with a flat face; behind him the other elephants splash and spray their own backs.
-
-Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Về đại quân, em được giao tắm cho voi chiến. Voi to bằng cái chòi canh, em to bằng… cái chân voi." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, relaxed, gentle dry humor, never shouting. Everyone else keeps their mouth closed. Under it: water splashing, elephants rumbling and flapping their ears, birds, a light playful bamboo-flute tune, always under the voice.
-
-Style: photorealistic historical film, warm golden morning light, real water, mud and sweat on skin, natural small reactions (a glance, a sigh, a faint smile), no grinning, no winking. Trần soldiers: topknots, bare feet, brown and indigo jackets, no metal helmets. No flags or banners, no text, no blood, no children, no modern objects, no watermark.
-```
-
-## Clip 2 · Đẩy: thắng chắc
-
-File Muse: `mc1258-n4-voi-chien-nha-tran-2.mp4` · Ảnh khung đầu: `mc1258-n4-voi-chien-nha-tran-1-cuoi.png`
+Đính kèm `anh_tu_cel.png`.
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Đại Việt 1257, the same war-elephant camp by the stream near Bình Lệ Nguyên, low golden morning light through mist and red dust. The video starts exactly on the attached first-frame image and continues the same moment; one continuous shot, no cut.
-
-Anh Tư (same man as the attached reference photo, wet hair, same clothes, holding the brush).
-
-0-3s: Steadicam floating backward in front of him as he wades out of the stream toward the bank, wiping his face, talking to the camera.
-3-7s: He holds his hand flat at the height of a small horse, about his own chest, then raises it high toward the elephant's huge belly behind him, comparing, his eyebrows rising.
-7-10s: He puffs out his chest and nods proudly to the camera, very sure of himself; behind him a mahout guides an elephant up the bank, its feet sinking in the red mud.
-
-Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Ngựa giặc thấp, bờm dày. Đứng cạnh voi chỉ cao bằng cái bụng voi. Em thấy mình thắng chắc." The same warm, slightly husky Northern (Hà Nội) voice, confident and dry. Everyone else keeps their mouth closed. Under it: water, elephants' heavy steps in mud, birds, the light bamboo-flute tune.
-
-Style: photorealistic historical film, warm golden morning light, real water, mud and sweat on skin, natural small reactions, no grinning, no winking. No flags or banners, no text, no blood, no children, no modern objects, no watermark.
+Vertical 9:16, a frame from a classic hand-painted cel animated film, clean black ink outlines, flat colours, hand-painted gouache background, slightly faded, light film grain. The war-elephant lines of the Trần army by a shallow stream near Bình Lệ Nguyên, Đại Việt, early morning in the last month of 1257: red-earth banks, bamboo clumps, low midland hills in a golden haze. A huge grey war elephant stands knee-deep in the stream on the right; a small thatched hut on stilts on the bank behind it; a cooking fire. Anh Tư from the attached sheet stands knee-deep in the water at the left, a round bronze pot with a lid tucked under one arm, looking up at the elephant. NO anime big eyes, NO 3D, no flags, no text, no watermark.
 ```
 
-## Clip 3 · Lật: tiếng choang
+## Clip 1 · Gieo: thắng chắc
 
-File Muse: `mc1258-n4-voi-chien-nha-tran-3.mp4` · Ảnh khung đầu: `mc1258-n4-voi-chien-nha-tran-2-cuoi.png`
-
-```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Đại Việt 1257, the same war-elephant camp by the stream near Bình Lệ Nguyên, golden morning light, red dust. The video starts exactly on the attached first-frame image and continues the same moment; one continuous shot, no cut.
-
-Anh Tư (same man as the attached reference photo).
-
-0-3s: Steadicam backward in front of him as he walks to the small cooking fire on the bank and picks up the big bronze rice pot by its rim, still talking to the camera.
-3-7s: The pot slips from his wet hands and falls onto a flat stone with a loud metallic clang; the nearest elephant trumpets, throws up its trunk and takes three heavy steps backward, then slowly sits down on the empty thatched feed shed, which sags flat under it like a cushion, banana trunks rolling out; nobody is near the shed, nobody is hurt.
-7-10s: Anh Tư freezes, holding only the pot lid in mid-air, eyes wide, and turns his head slowly toward the camera; behind him the elephant sits calmly on the flattened shed, chewing a banana trunk, and the mahouts stare at Anh Tư.
-
-Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Rồi em đánh rơi cái nồi đồng. Choang một tiếng, voi rống lên, lùi ba bước, ngồi đè lên chòi." The same warm, slightly husky Northern (Hà Nội) voice, getting smaller and guiltier. Everyone else keeps their mouth closed. Under it: one loud bronze clang, an elephant trumpeting, the thatch crunching softly, then silence and birds.
-
-Style: photorealistic historical film, warm golden morning light, real dust rising from the flattened thatch, physical comedy played completely straight, the elephant moving like a real heavy animal. No flags or banners, no text, no blood, no children, no modern objects, no watermark.
-```
-
-## Clip 4 · Chốt: cấm cầm nồi (kết)
-
-File Muse: `mc1258-n4-voi-chien-nha-tran-4.mp4` · Ảnh khung đầu: `mc1258-n4-voi-chien-nha-tran-3-cuoi.png` · **Chữ cuối:** "Tối nay 19h / Bình Lệ Nguyên →"
+File Muse: `mc1258-n4-voi-chien-nha-tran-1.mp4` · Ảnh khung đầu: `mc1258-n4-canh-cel.png` · Đính kèm: `anh_tu_cel.png` · **Chữ hậu kỳ:** mốc "Trại voi · Bình Lệ Nguyên"; phe "Voi chiến quân Trần" (chàm) 1.0–4.0s
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Đại Việt 1257, the war-elephant camp by the stream near Bình Lệ Nguyên, golden morning light through thin mist and red dust. The video starts exactly on the attached first-frame image and continues the same moment; one continuous shot, no cut.
+Vertical 9:16 video, 10 seconds, a classic hand-painted cel animated film: clean black ink outlines, flat hand-painted colours, gouache backgrounds, a slight frame-to-frame wobble of the cel layers, light film grain, slightly faded warm colours. The video starts exactly on image_1. One continuous shot, no cut.
 
-Anh Tư (same man as the attached reference photo). The squad leader: a gruff Trần soldier in his 40s with a topknot, a short indigo cotton jacket under a dark leather lamellar vest, barefoot, with a sabre and a round rattan shield, no helmet; he never speaks.
+The characters are exactly as in image_2: Anh Tư (lean, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown tunic, bare feet) and the huge grey war elephant.
 
-0-3s: Medium shot, 50mm: the squad leader walks up, silently takes the bronze pot and the lid out of Anh Tư's hands without a word and walks away with them; Anh Tư looks at his empty hands, then at the camera.
-3-7s: A slow crane up and backward begins, the huge flapping grey ear of the nearest elephant sliding through the foreground as the anchor.
-7-10s: The crane keeps rising to reveal the whole camp by the stream, the line of elephants in the shining water, and beyond the bamboo the wide red-dust plain of Bình Lệ Nguyên in the golden haze with the far dark dust of the enemy on the horizon; Anh Tư tiny by the elephants.
+RHYTHM: a small man very proud of a very big animal. If the style turns 3D, anime or live action, it is wrong.
 
-Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Cai đội bảo: voi to hơn ngựa giặc, chẳng sợ gì… chỉ sợ voi sợ. Từ mai mày cấm cầm nồi." The same warm, slightly husky Northern (Hà Nội) voice, resigned and dry. The squad leader and everyone else keep their mouths closed. Under it: water, elephants, wind rising, far war drums, an epic orchestral swell under the voice.
+0-3s, medium-wide, locked: Anh Tư talks to the camera, the bronze pot under one arm, patting the elephant's huge leg. Avoid: big cartoon eyes.
+3-7s: he holds his free hand flat at the height of the elephant's belly to show how small an enemy horse is, then puffs out his chest proudly. Avoid: any cut.
+7-10s: behind him the elephant quietly fills its trunk from the stream and sprays a big splash of water right onto his head; Anh Tư stands dripping, chest still puffed, and looks at the camera with a flat face. Avoid: grinning.
 
-Style: photorealistic historical epic film, warm golden dust light, three layers of depth, real water and mud. No flags or banners, no text, no blood, no children, no modern objects, no watermark.
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Ngựa giặc thấp, đứng cạnh voi chỉ cao bằng cái bụng voi. Em thấy mình thắng chắc." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, proud dry humor. Nobody else speaks. Under it: the stream, birds, the elephant's low rumble, a big water splash at 8s, a light bouncy đàn nguyệt tune with a little wood block.
+
+Style: classic hand-painted cel animation, clean even black ink outlines, flat hand-painted colours, gouache-painted backgrounds of red-earth banks, bamboo and misty midland hills, slight cel wobble and light film grain, warm slightly faded palette. Đại Việt, Trần dynasty: brown and indigo cotton, topknots and headbands, black-lacquered teeth, bare feet. NO anime big eyes, NO chibi, NO 3D render, NO live action, NO Chinese Song, Ming or Qing costumes, no flags, no blood, no children, no text, no watermark.
 ```
 
-## Lịch sử
+## Clip 2 · Đẩy: cấm làm rơi cái gì
 
-- **Sử chép (A):** quân Trần có voi chiến; ở Bình Lệ Nguyên vua Trần Thái Tông dàn quân có voi.
-- **Hư cấu:** toàn bộ lời Anh Tư, chuyện cái nồi.
+File Muse: `mc1258-n4-voi-chien-nha-tran-2.mp4` · Ảnh khung đầu: `mc1258-n4-voi-chien-nha-tran-1-cuoi.png` · Đính kèm: `anh_tu_cel.png`
 
-## Đăng TikTok
-
-**Tiêu đề:** Voi chiến nhà Trần | Mông Cổ 1258 tập nhỏ 4/10
-
-**Mô tả và hashtag:**
 ```
-Anh Tư được giao tắm cho voi chiến: voi to bằng cái chòi canh, Anh Tư to bằng cái chân voi 🐘 Ngựa giặc đứng cạnh chỉ cao bằng bụng voi, thắng chắc rồi… cho đến khi Anh Tư đánh rơi cái nồi đồng. Cai đội bảo: voi chẳng sợ gì, chỉ sợ voi sợ. Đây là tập nhỏ 4/10 của loạt Mông Cổ 1258. Voi chiến hay kỵ binh, bạn chọn bên nào? 👇
-#povlichsu #POV #lichsuvietnam #xuhuong #fyp #mongco1258 #khangchienchongmongco #anhtu #nhatran
+Vertical 9:16 video, 10 seconds, a classic hand-painted cel animated film, clean black ink outlines, flat colours, gouache backgrounds, slight cel wobble, light film grain. The video starts exactly on image_1 and continues the same moment, then ONE cut at 3s to a two-shot.
+
+The characters are exactly as in image_2: Anh Tư, the squad leader (stocky, around 45, deep frown lines, short greying beard, dark indigo headband, indigo tunic), and the war elephant.
+
+RHYTHM: the more serious the warning, the tighter the grip, the looser the handle. If Anh Tư speaks, it is wrong.
+ONE VOICE RULE - VERY IMPORTANT: only the squad leader's mouth moves.
+
+0-3s: Anh Tư still dripping; the squad leader walks in from the side along the bank. Avoid: a smile.
+3-10s, cut to a two-shot on the bank: the squad leader lectures with one finger raised, pointing at the elephant, then at the pot; with every sentence Anh Tư hugs the bronze pot tighter against his chest; a close detail shows the pot's loose handle wobbling and one rivet slowly popping halfway out. Avoid: the pot falling yet; slapstick.
+
+Audio: only the squad leader speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Voi không sợ giáo, không sợ tên. Nó chỉ sợ tiếng động lạ, nên mày cấm làm rơi cái gì." His voice: a gruff, gravelly male voice around 45, Northern accent, slow and stern, not shouting. Nobody else speaks. Under it: the stream, a tiny creak of the pot handle on each squeeze, a tense plucked đàn nguyệt.
+
+Style: classic hand-painted cel animation, clean even black ink outlines, flat hand-painted colours, gouache-painted backgrounds, slight cel wobble and light film grain, warm slightly faded palette. NO anime big eyes, NO chibi, NO 3D render, NO live action, no flags, no blood, no children, no text, no watermark.
 ```
 
-**Bình luận ghim:** `Tối nay 19h: tập 4 "Bình Lệ Nguyên" ⚔️`
+## Clip 3 · Lật: choang
 
-**Mẫu trả lời 60 phút đầu:** (Hỏi voi sợ tiếng động) "Voi chiến được luyện nhiều năm, nhưng tiếng động lạ và tên bắn vẫn làm voi hoảng; tối nay xem chuyện ở Bình Lệ Nguyên."
+File Muse: `mc1258-n4-voi-chien-nha-tran-3.mp4` · Ảnh khung đầu: `mc1258-n4-voi-chien-nha-tran-2-cuoi.png` · Đính kèm: `anh_tu_cel.png`
 
-Khi đăng: bật nhãn "Nội dung do AI tạo".
+```
+Vertical 9:16 video, 10 seconds, a classic hand-painted cel animated film, clean black ink outlines, flat colours, gouache backgrounds, slight cel wobble, light film grain. The video starts exactly on image_1. Three shots: a smash cut exactly on the crash, then a whip pan.
 
-**YouTube Shorts:** tiêu đề `Voi chiến nhà Trần | Mông Cổ 1258 tập nhỏ 4/10 #Shorts`; dùng mô tả TikTok, bỏ `#fyp #xuhuong`; bật "Thông tin về AI".
+The characters are exactly as in image_2: Anh Tư and the war elephant.
 
-**Facebook:** dùng mô tả TikTok, đổi hashtag thành `#MongCo1258 #KhangChienChongMongCo #LichSuVietNam`; bật nhãn nội dung AI.
+RHYTHM: silence, one crash, and the biggest animal in the camp sits down. If the elephant hurts anyone, or anyone is under the hut, it is wrong.
+SMASH CUT RULE - VERY IMPORTANT: the cut to the elephant happens exactly on the "choang" of the pot hitting the stones, with a strong shake of the whole frame.
+
+Shot 1, 0-3s, close-up of the pot: the handle snaps; the bronze pot drops in slow motion toward the stones; Anh Tư's hands grab at the air. Avoid: any cut before the pot lands.
+Shot 2, 3-6s, smash cut on the crash, low angle on the elephant, the frame shaking hard: the elephant throws up its trunk and trumpets, ears flared, and steps back three heavy steps. Avoid: anyone hurt.
+Shot 3, 6-10s, fast whip pan to the bank, wide: the elephant sits down squarely on the small empty thatched hut, which folds flat under it with a puff of straw; Anh Tư stands frozen in the stream holding only the pot lid, then looks at the camera. Avoid: people inside the hut; grinning.
+
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Rồi em đánh rơi cái nồi đồng. Choang một tiếng, voi rống lên, lùi ba bước, ngồi đè lên chòi." The same warm, slightly husky Northern voice, flat and unbelieving. Nobody else speaks. Under it: a sudden silence, a huge metallic CLANG at 3s, an elephant trumpet, three heavy thuds, a whoosh for the whip pan, the crunch of a straw hut, then one small bird.
+
+Style: classic hand-painted cel animation, clean even black ink outlines, flat hand-painted colours, gouache-painted backgrounds, slight cel wobble and light film grain, warm slightly faded palette, cartoon frame shake. NO anime big eyes, NO chibi, NO 3D render, NO live action, no flags, no blood, no children, no text, no watermark.
+```
+
+## Clip 4 · Chốt: em cầm nồi đứng sau đuôi
+
+File Muse: `mc1258-n4-voi-chien-nha-tran-4.mp4` · Ảnh khung đầu: `mc1258-n4-voi-chien-nha-tran-3-cuoi.png` · Đính kèm: `anh_tu_cel.png`
+
+```
+Vertical 9:16 video, 10 seconds, a classic hand-painted cel animated film, clean black ink outlines, flat colours, gouache backgrounds, slight cel wobble, light film grain. The video starts exactly on image_1 and continues, then turns into a crane-up. No cut.
+
+The characters are exactly as in image_2: Anh Tư and the war elephants.
+
+RHYTHM: the smallest man in camp, the most feared. If an elephant charges or hurts anyone, it is wrong.
+ENDING RULE - VERY IMPORTANT: the clip ends high above the stream: a wide empty circle of water around tiny Anh Tư with his pot, and all the elephants standing far away at the edges, looking at him.
+
+0-4s, medium shot: Anh Tư picks up the dented pot and puts the lid on, talking to the camera; behind him the elephant gets up from the flattened hut and edges away. Avoid: grinning.
+4-10s, the camera rises up and back: every time Anh Tư lifts the pot a little, all the elephants along the stream take a careful step back, until he stands alone in a wide empty circle of water; beyond, the camp, red hills and the plain of Bình Lệ Nguyên in the gold haze. Avoid: flags; any cut.
+
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Giờ em biết rồi: voi chẳng sợ gì cả. Voi chỉ sợ… em cầm nồi đứng sau đuôi." The same warm, slightly husky Northern voice, dry humor. Nobody else speaks. Under it: the stream, heavy careful elephant steps, the bouncy đàn nguyệt tune returning and ending on one plucked note.
+
+Style: classic hand-painted cel animation, clean even black ink outlines, flat hand-painted colours, gouache-painted backgrounds, slight cel wobble and light film grain, warm slightly faded palette, a smooth crane-up through painted layers. NO anime big eyes, NO chibi, NO 3D render, NO live action, no flags, no blood, no children, no text, no watermark.
+```
+
+## Đăng
+
+**Tiêu đề:** `Voi chiến nhà Trần | Mông Cổ 1258 tập nhỏ 4/10`
+
+**Mô tả:**
+```
+Voi chiến nhà Trần không sợ giáo, không sợ tên… Chỉ sợ một thứ: tiếng choang từ cái nồi của Anh Tư 🐘🍲 Tập nhỏ 4/10 loạt Mông Cổ 1258, bản hoạt hình cel cổ điển. Tối nay 19h: "Bình Lệ Nguyên".
+Bạn đoán xem tối nay voi sẽ ra sao? 👇
+#povlichsu #POV #lichsuvietnam #mongco1258 #anhtu #nhatran #voichien #hoathinh
+```
+
+**YouTube Shorts:** `Voi chiến nhà Trần · Mông Cổ 1258 #Shorts`; thêm "Video do AI tạo; nhân vật và lời thoại hư cấu."
+
+**Bình luận ghim:** `Tối nay 19h: "Bình Lệ Nguyên" ⚔️ Voi sợ tiếng động lạ… và giặc biết điều đó.`
+
+**Trả lời bình luận hay gặp:**
+- "Voi sợ tiếng động thật à?": "Voi rất nhạy với tiếng động lạ và có thể hoảng loạn. Sử chép giặc bắn tên vào voi khiến voi quay đầu."
+
+Khi đăng: bật nhãn nội dung AI.

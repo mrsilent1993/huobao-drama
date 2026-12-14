@@ -1,16 +1,11 @@
-# Dựng: python3 ../tools/tiktok.py mc1258-n6-dan-roi-kinh-thanh.plan.txt mc1258-n6-dan-roi-kinh-thanh.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
-hook: Dời cả / kinh thành / em cõng cái chạn
-end: Tối nay 19h / Thăng Long bỏ trống →
+# Dựng: python3 ../tools/tiktok.py mc1258-n6-dan-roi-kinh-thanh.plan.txt mc1258-n6-dan-roi-kinh-thanh.mp4  (bản 2, tranh bột màu; không phụ đề, không câu cuối theo luật 13/12)
+hook: Cả phố đi xuôi / mình em / đi ngang
 nhan: AI tái hiện · lời thoại hư cấu
-end_giay: 1.6
-chuyen: fade 0.4
+chuyen: fade 0.3
 
 clip: mc1258-n6-dan-roi-kinh-thanh-1.mp4 | Thăng Long · tháng Chạp 1257
-clip: mc1258-n6-dan-roi-kinh-thanh-2.mp4 | 
-clip: mc1258-n6-dan-roi-kinh-thanh-3.mp4 | 
-clip: mc1258-n6-dan-roi-kinh-thanh-4.mp4 | 
+clip: mc1258-n6-dan-roi-kinh-thanh-2.mp4 |
+clip: mc1258-n6-dan-roi-kinh-thanh-3.mp4 |
+clip: mc1258-n6-dan-roi-kinh-thanh-4.mp4 |
 
-sub: 1 | 0.4-9.2 | Lệnh dời cả kinh thành. / Em được giao / khuân đồ giúp dân. / Bà cụ mang nồi, / em mang… / cả cái chạn.
-sub: 2 | 0.4-9.2 | Ngõ thì hẹp, / chạn thì to. / Em đi ngang / như con cua. / Cả phố đi xuôi, / mình em… đi ngang.
-sub: 3 | 0.4-9.2 | Em tưởng bà đi chậm. / Ra đến phố, / bà bỏ em một quãng xa, / còn quay lại giục: / nhanh lên cháu!
-sub: 4 | 0.4-9.2 | Chạn lên thuyền, / thuyền lún một gang. / Bà dặn: / giữ cẩn thận nhé, / ra Tết bà về lấy.
+chu: 1 | 1.0-4.0 | Dân kinh thành | ly

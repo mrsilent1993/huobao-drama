@@ -1,0 +1,11 @@
+# Dựng: python3 ../tools/tiktok.py mc1258-n4-voi-chien-nha-tran.plan.txt mc1258-n4-voi-chien-nha-tran.mp4  (bản 2, hoạt hình cel cổ điển; không phụ đề, không câu cuối theo luật 13/12)
+hook: Voi chẳng sợ gì / chỉ sợ / cái nồi
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: fade 0.3
+
+clip: mc1258-n4-voi-chien-nha-tran-1.mp4 | Trại voi · Bình Lệ Nguyên
+clip: mc1258-n4-voi-chien-nha-tran-2.mp4 |
+clip: mc1258-n4-voi-chien-nha-tran-3.mp4 |
+clip: mc1258-n4-voi-chien-nha-tran-4.mp4 |
+
+chu: 1 | 1.0-4.0 | Voi chiến quân Trần | ly

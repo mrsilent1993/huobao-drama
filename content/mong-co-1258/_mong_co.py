@@ -1071,5 +1071,7 @@ phe(EPS["c5"], {2: [(2.0, 5.6, "Lê Phụ Trần", "ly")],
 
 if __name__ == "__main__":
     # viet_tay: file md viết tay theo prompt mẫu anh gửi (c4, 09/12); chỉ dựng lại khi gọi đích danh.
-    for k in sys.argv[1:] or [k for k in EPS if not EPS[k].get("viet_tay")]:
+    # BAN_2: các tập đã làm lại bản 2 viết tay (BANG-KE-LAM-LAI.md); chạy không tham số sẽ bỏ qua để không ghi đè.
+    BAN_2 = {"n1", "c1", "n2", "c2", "n3", "c3", "n4", "c4", "n5", "c5", "n6", "c6"}
+    for k in sys.argv[1:] or [k for k in EPS if not EPS[k].get("viet_tay") and k not in BAN_2]:
         build(EPS[k])
