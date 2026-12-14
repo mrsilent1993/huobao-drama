@@ -1,11 +1,9 @@
 # Dựng: python3 ../tools/tiktok.py mc1258-c10-dong-bo-dau.plan.txt mc1258-c10-dong-bo-dau.mp4  (bản đủ: YouTube, TikTok)
 hook: Đánh trận / mà về kịp / ăn Tết
-end: Hết loạt / Mông Cổ 1258
 nhan: AI tái hiện · lời thoại hư cấu
-end_giay: 2.0
 chuyen: cat
 
-clip: mc1258-c10-dong-bo-dau-1.mp4 | Đông Bộ Đầu · 24 tháng Chạp 1257
+clip: mc1258-c10-dong-bo-dau-1.mp4 | Đông Bộ Đầu · rạng sáng 24 tháng Chạp
 clip: mc1258-c10-dong-bo-dau-2.mp4 | 
 clip: mc1258-c10-dong-bo-dau-3.mp4 | 
 clip: mc1258-c10-dong-bo-dau-4.mp4 | 
@@ -14,14 +12,6 @@ clip: mc1258-c10-dong-bo-dau-6.mp4 |
 clip: mc1258-c10-dong-bo-dau-7.mp4 | 
 clip: mc1258-c10-dong-bo-dau-8.mp4 |  | chuyen=fadeblack:0.4
 
-sub: 1 | 0.8-9.2 | Rạng sáng / 24 tháng Chạp, / thuyền quân Trần đổ vào / bến Đông Bộ Đầu. / Trống trận… / nổi lên khắp bờ sông.
-sub: 2 | 0.8-9.2 | Quân Mông Cổ dàn / kỵ binh trên bãi sông. / Tên bắn ra như mưa, / quân Trần giương khiên… / tiến lên.
-sub: 3 | 0.8-9.2 | Kỵ binh Mông Cổ / phi dọc trận, / vừa phi vừa bắn. / Hàng khiên quân Trần… / lùi một bước, / rồi đứng lại.
-sub: 4 | 0.4-9.2 | Đứng sát vào tao! / Giữ khiên, đừng lùi! / Mày lùi một bước / là cả hàng vỡ… / đứng yên!
-sub: 5 | 0.8-9.2 | Vua Trần / ngự thuyền đốc chiến. / Trống lâu thuyền dồn lên, / bên kia / kỵ binh dồn lại… / cho đợt xông cuối cùng.
-sub: 6 | 0.8-9.2 | Kỵ binh xông xuống, / đập vào bức tường khiên. / Tường khiên không vỡ… / rồi cả hàng quân Trần / đẩy lên.
-sub: 7 | 0.8-9.2 | Quân Mông Cổ núng thế, / bỏ Thăng Long / rút về tây bắc. / Đến Quy Hóa… / lại bị dân binh / chặn đường.
-sub: 8 | 0.4-9.2 | Bà cụ trả em cái nồi, / chỉ mất cái vung. / Cai đội bảo: / ra chợ mua lá dong… / mua cả cái vung.
-
 chu: 3 | 0.6-3.4 | Quân Trần | ly
 chu: 3 | 0.6-3.4 | Quân Mông Cổ | tong
+chu: 7 | 5.4-8.0 | Quy Hóa | ly

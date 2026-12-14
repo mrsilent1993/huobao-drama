@@ -18,6 +18,12 @@
 - Sau đỉnh chỉ còn 2 clip: rút quân + Quy Hóa gộp thành một clip; bà cụ trả nồi gộp vào cảnh cẩu kết.
 - Bản 40 giây (1, 4, 6, 8): cú va ở giây 24–27 trên khoảng 42 giây, **khoảng 60–65%**.
 
+**Bản 4 (14/12, theo `BANG-KE-LAM-LAI.md`): giữ nguyên bản 3, chỉ chỉnh chữ và máy.**
+- **Chữ trên hình (luật 13/12):** bỏ phụ đề và câu cuối màn hình "Hết loạt". Giữ hook, chữ mốc, ô chú thích phe.
+- **Chữ mốc mở tập (A3):** `Đông Bộ Đầu · rạng sáng 24 tháng Chạp`, hiện trong 1,5 giây đầu.
+- **Lượt hài với cai đội:** giữ câu hét giữa trận ở clip 4 và câu "mua cả cái vung" của Anh Tư ở clip 8.
+- **Luật vận kính** (`phong-cach-la/THU-VIEN-VAN-KINH.md`): vật mốc tiền cảnh ở clip 1, 6, 8 chiếm tối đa 1/3 khung, rời khung trong 0,8 giây; clip 3 tracking ngang trên bãi sông thoáng, nhìn ngang đúng 90 độ.
+
 **Ngày đăng:** Tết Đinh Mùi rơi vào 6/2/2027, nên **24 tháng Chạp là Chủ Nhật 31/1/2027**, đúng ngày đăng (anh đối chiếu lịch vạn niên một lần).
 
 **Xương sống nghịch lý:** đánh trận xong mà vẫn về kịp ăn Tết.
@@ -74,10 +80,8 @@ Lời nói từ giây 0.8 đến 9.2 (dẫn chuyện) hoặc 0.4 đến 9.2 (nh�
 
 **Hook:** `Đánh trận / mà về kịp / ăn Tết`
 
-**Câu cuối trên màn hình:** `Hết loạt / Mông Cổ 1258`
-
 **Chữ hậu kỳ:**
-- Clip 1: "Đông Bộ Đầu · 24 tháng Chạp 1257", 0.6–3.6s.
+- Clip 1: chữ mốc "Đông Bộ Đầu · rạng sáng 24 tháng Chạp", 1,5 giây đầu.
 - Clip 3: "Quân Trần" 0.6–3.4s, đặt bên trái, màu phe ly; "Quân Mông Cổ" 0.6–3.4s, đặt bên phải, màu phe tống.
 - Clip 7: "Quy Hóa", 5.4–8.0s.
 
@@ -93,7 +97,7 @@ Vertical 9:16, photorealistic cinematic historical film still, the Red River lan
 
 ## Clip 1 · Mở: thuyền đổ vào bến Đông Bộ Đầu
 
-File Muse: `mc1258-c10-dong-bo-dau-1.mp4` · Ảnh khung đầu: `mc1258-c10-canh.png` · Đính kèm: `anh_tu_ref.png` · **Chữ hậu kỳ:** "Đông Bộ Đầu · 24 tháng Chạp 1257" 0.6–3.6s
+File Muse: `mc1258-c10-dong-bo-dau-1.mp4` · Ảnh khung đầu: `mc1258-c10-canh.png` · Đính kèm: `anh_tu_ref.png` · **Chữ hậu kỳ:** mốc "Đông Bộ Đầu · rạng sáng 24 tháng Chạp" 0–1.5s
 
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the Red River landing of Đông Bộ Đầu below Thăng Long, winter 1257–1258, red-gold sunrise through river mist. The video starts exactly on image_1. One continuous shot turning into a crane-up, no cut.
@@ -101,7 +105,7 @@ Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, th
 Anh Tư is the same man as image_2: lean Vietnamese man around 30, small topknot under a faded brown headband, dark-brown cotton tunic, barefoot, spear in hand.
 
 RHYTHM: the landing just before the clash: boats hit the bank, men pour up the slope, drums everywhere. If any wound, blood or death appears, it is wrong.
-CRANE RULE - VERY IMPORTANT: start low behind the prow, then rise smoothly to a high wide view of the whole landing at sunrise.
+CRANE RULE - VERY IMPORTANT: start low behind the prow (foreground anchor, filling only the bottom third of the frame and clearing within 0.8 seconds, zero blackout), then rise smoothly to a high wide view of the whole landing at sunrise.
 
 0-3s, starting on image_1 behind the prow: the boat drives into the bank; Anh Tư leaps off onto the landing steps and runs up the bank out of frame with other soldiers; spray and mud. Avoid: his face to the camera; anyone falling.
 3-10s, the camera rises up and back over the prow: dozens of boats grinding into the long bank in the red-gold sunrise, hundreds of small figures running up the slope toward the city wall and disappearing over the top; dust and mist glowing; huge war drums beating on the boats. Avoid: clashes; flags; fire; bodies.
@@ -144,7 +148,7 @@ Anh Tư is the same man as image_1: lean Vietnamese man around 30, small topknot
 
 RHYTHM: the first test, not the climax yet: riders gallop along the line shooting; the line gives one step, then plants. If the riders crash into the shields in this clip, it is wrong.
 BATTLE RULE - VERY IMPORTANT: a big, fierce, cinematic clash, but bloodless: weapons hit shields, spear shafts and the ground, never bodies; nobody bleeds, falls dead or lies on the ground; horses rear and wheel away, men are shoved back and get up again.
-CAMERA RULE - VERY IMPORTANT: a fast sideways tracking shot at the riders' speed, parallel to the Trần shield line, both sides in frame: shields on the left, galloping riders on the right.
+CAMERA RULE - VERY IMPORTANT: strict 90-degree side profile parallel tracking at the riders' speed across the open riverbank flat, never drifting behind the riders, parallel to the Trần shield line, both sides in frame: shields on the left, galloping riders on the right.
 
 0-4s: Mongol horsemen gallop at full speed along the front of the Trần shield line, a few spear lengths away, loosing short arrows sideways as they ride; arrows thud into the rattan shields. Avoid: arrows hitting bodies; contact between horses and shields.
 4-7s: under the pressure the whole Trần line steps back one pace together, shields locked; Anh Tư in the front row, teeth clenched. Avoid: anyone falling.
@@ -207,7 +211,7 @@ Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, th
 
 RHYTHM: the biggest moment of the whole series: the final charge meets the shield wall, the wall holds, then surges forward. If anyone bleeds, dies or lies on the ground, it is wrong.
 BATTLE RULE - VERY IMPORTANT: a big, fierce, cinematic clash, but bloodless: weapons hit shields, spear shafts and the ground, never bodies; nobody bleeds, falls dead or lies on the ground; horses rear and wheel away, men are shoved back and get up again.
-CRANE RULE - VERY IMPORTANT: start low behind a row of rattan shields (foreground anchor); the impact is in slow motion from 4s to 7s; then rise very high and wide over the whole battle at normal speed.
+CRANE RULE - VERY IMPORTANT: start low behind a row of rattan shields (foreground anchor, filling only the bottom third of the frame); the impact is in slow motion from 4s to 7s; then rise very high and wide over the whole battle at normal speed.
 
 0-4s, low behind the Trần shield wall, the shields filling the bottom of frame, spears bristling forward over them: the dense block of Mongol horsemen charges straight toward the camera across the flat, a thundering wall of small shaggy horses and fur hats in the golden dust, growing bigger and bigger. Avoid: flags; faces in close-up.
 4-7s, slow motion as the camera begins to rise: the charge slams into the shield wall; horses rear up high over the shields, hooves kicking at rattan; spear shafts bend and snap; the wall bends back but holds; dust and mud explode upward in the sunlight. Avoid: weapons striking bodies; anyone falling under hooves; blood.
@@ -252,7 +256,7 @@ RHYTHM: the war is over, the city is alive again, kitchen smoke rising from ever
 ENDING RULE - VERY IMPORTANT: the clip ends very high above the whole living city in golden mist, dozens of columns of kitchen smoke, Anh Tư a tiny figure in the market street hugging his pot.
 
 0-4s, medium shot in the Tết market street: the old woman hurries up to Anh Tư and holds out the small dented lidless bronze pot with both hands; he takes it, looks inside, looks around for the lid; she shrugs; he hugs the pot to his chest with a dry, satisfied face. Avoid: her speaking; grinning.
-4-10s, the camera rises up and back over a curved tiled roof (foreground anchor, a few moss-covered tiles), higher and higher: the busy Tết market, people carrying dong leaves and pink peach branches, then the whole of Thăng Long: dozens of columns of kitchen smoke, the tall brick tower, the Red River with boats; Anh Tư becomes a tiny dot in the market crowd. Avoid: flags; any modern thing; any cut.
+4-10s, the camera rises up and back over a curved tiled roof (foreground anchor, a few moss-covered tiles filling only the bottom third of the frame and clearing within 0.8 seconds), higher and higher: the busy Tết market, people carrying dong leaves and pink peach branches, then the whole of Thăng Long: dozens of columns of kitchen smoke, the tall brick tower, the Red River with boats; Anh Tư becomes a tiny dot in the market crowd. Avoid: flags; any modern thing; any cut.
 
 Audio: only Anh Tư speaks, as a VOICE-OVER, in Vietnamese, from 0.4s to 9.2s, exactly: "Bà cụ trả em cái nồi, chỉ mất cái vung. Cai đội bảo: ra chợ mua lá dong… mua cả cái vung." The same warm, slightly husky Northern voice, happy and dry. Under it: the Tết market sounds, a temple bell, then the full theme of the series swelling into its grandest wide orchestral peak with đàn bầu and drums, and holding one long warm note to the end.
 

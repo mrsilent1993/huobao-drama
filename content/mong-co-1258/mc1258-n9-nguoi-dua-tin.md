@@ -1,134 +1,139 @@
-# Mông Cổ 1258, tập nhỏ 9: Người đưa tin
+# Mông Cổ 1258, tập nhỏ 9: Người đưa tin (bản 2, phim đen trắng)
 
-**Đăng 12h trưa ngày 30/1/2027 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
-- Khung hài 4 nhịp, mỗi clip một gag hình.
-- Chỉ Anh Tư nói, nói thẳng với người xem.
-- Nhịp 3 trầm xuống để giữ chất trang trọng của người đưa tin (theo dàn ý "hư cấu, dựng trang trọng").
+**Đăng 12h trưa thứ Bảy 30/1/2027 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube, Facebook.
+- Khung hài 4 nhịp, mỗi clip một cú hài bằng hình, mỗi clip một người nói.
 
-**Thứ quen thuộc của tập:** mái chèo.
+**Phong cách (B18, phim đen trắng tương phản mạnh):**
+- Đêm trên sông, đen sâu, trắng bạc. Ánh trăng lọt qua mui tre đan, kẻ sọc sáng tối lên hai người trên thuyền.
+- Không khí bí ẩn như phim trinh thám cũ, đặt cạnh lời thoại hài: chính chỗ lệch ấy làm người xem cười.
+- Clip 4 trời rạng, **màu chảy dần vào hình**: đen trắng ở giây 0, đủ màu dịu ở giây 8.
+- Việt hóa: thuyền nan mui tre, áo nâu, khăn nâu, răng đen, lũy tre bờ sông.
 
-**Kỹ thuật riêng của tập: máy gắn ở mũi thuyền, quay ngược vào trong.**
-- Máy như được buộc chặt vào mũi chiếc thuyền con, nhìn về phía đuôi: thấy bác chài ngồi giữa, Anh Tư chèo ở đuôi.
-- Thuyền đi thì khung hình đi theo, chỉ mặt sông và bờ trôi phía sau.
-- Khung giữ nguyên ở clip 1–3, đổi hẳn so với n6, n7 (Steadicam) và n8 (tele).
-- Clip 4 rời mũi thuyền, cẩu lên.
-- Clip 1–4 nối khung cuối. **Tạo lại clip N thì phải tạo lại mọi clip sau nó.** Chỗ nối dùng chuyển mờ 0,4 giây.
+**Kỹ thuật quay:**
+- Máy khóa, **nhìn ngang đúng 90 độ** vào mạn thuyền, đi theo thuyền như đặt trên một chiếc thuyền chạy song song. Sông rộng, chỗ thoáng, đúng điều kiện dùng tracking ngang (`phong-cach-la/THU-VIEN-VAN-KINH.md`).
+- **Cắt cứng giữa các nhịp chèo:** clip 1–3 mỗi clip 3 đoạn, cắt đúng lúc mái chèo chạm nước.
+- Clip 1 → 2 → 3 → 4 nối khung cuối. **Tạo lại clip N thì phải tạo lại mọi clip sau nó.**
+- Clip 4 rời mạn thuyền, cẩu lên thấy cả đoàn thuyền lúc rạng đông.
 
-**Người đưa tin** (hư cấu, chỉ tả bằng lời): bác chài người Việt khoảng 60 tuổi, gầy, da sạm, râu lún phún bạc, khăn vải nâu quấn đầu, áo nâu vá, chân đất, ngồi xổm giữa thuyền. Bác chỉ ra hiệu, **không nói thành lời trên hình**.
+**Chữ trên hình (luật 13/12):** không phụ đề, không câu cuối màn hình. Giữ hook, chữ mốc, ô chú thích phe.
 
-**Đối với tập lớn c9 lúc 19h:** trưa thì một người chèo về báo tin, tối thì cả đoàn thuyền ngược sông.
+**Người đưa tin** (hư cấu): bác chài người Việt khoảng 60 tuổi, gầy, da sạm, râu lún phún bạc, khăn vải nâu quấn đầu, áo nâu vá, chân đất. Bản 2 cho bác nói một câu (clip 2).
+
+**Người nói:** Anh Tư (clip 1, 3), bác chài (clip 2), cai đội (clip 4). Mỗi clip một người.
+
+**Nối tập:** trưa thì một chiếc thuyền con đưa tin về, tối (c9) thì cả đoàn thuyền ngược sông trong im lặng. Tin "ngựa gầy rồi" nối với n8.
+
+**Lịch sử:**
+- **Sử chép (A):** quân Mông Cổ ở Thăng Long thiếu lương, mỏi mệt. Cuối tháng Chạp, quân Trần tiến về Đông Bộ Đầu (*Đại Việt sử ký toàn thư*).
+- **Mức B:** nhà Trần có người dò tin quân giặc trước khi phản công. Việc này hợp lý, nhưng sử không chép tên ai, việc gì.
+- **Hư cấu:** bác chài, chuyến chèo thuyền đêm, toàn bộ lời.
+- **Tránh:** bác chài không vào thành, không có lính Mông Cổ trên hình; không đuốc, không đèn lồng, không cờ.
 
 ## Xem nhanh: lời (khung hài 4 nhịp)
 
-| Clip | Nhịp | Ánh sáng | Câu của Anh Tư | Gag hình | Số chữ |
+| Clip | Nhịp | Người nói | Câu | Cú hài bằng hình | Số chữ |
 |---|---|---|---|---|---|
-| 1 | Gieo | Chiều muộn | Em được giao chèo thuyền đón một bác chài từ phía kinh thành về. Bác chỉ bảo: có tin. | Bác ngồi xổm, khoanh tay, hất hàm ra hiệu "chèo đi"; Anh Tư chèo hết sức | 18 |
-| 2 | Đẩy | Hoàng hôn | Em chèo nhanh, bác chê ồn. Em chèo chậm, bác chê lâu. Chèo vừa vừa… thì bác ngủ luôn. | Bác nhăn mặt vì tiếng nước bắn, rồi giục nhanh, rồi gật gù ngủ gục vào mạn thuyền | 19 |
-| 3 | Lật | Chập tối | Bác nấp gần thành ba ngày, đếm khói bếp bên giặc. Tay bác run… không phải vì lạnh, mà vì đói. | Anh Tư khẽ đánh thức bác, đưa nửa nắm cơm (từ n7, n8); tay bác run khi cầm | 20 |
-| 4 | Chốt | Giờ xanh | Tin bác mang về chỉ có một câu: giặc mỏi rồi. Em chèo đến sáng… mà không thấy mỏi. | Thuyền cập đoàn thuyền lớn, bác trèo lên báo tin; cẩu lên thấy cả đoàn thuyền đang chuẩn bị | 19 |
+| 1 | Gieo | Anh Tư | Em được giao chèo thuyền đêm đón một bác chài từ phía kinh thành về. Bác chỉ bảo: có tin. | Bác ngồi khoanh tay giữa thuyền, hất hàm ra hiệu "chèo đi"; mỗi cú cắt Anh Tư lại chèo mạnh hơn | 20 |
+| 2 | Đẩy | Bác chài | Cậu chèo nhanh thì ồn, chèo chậm thì lâu. Chèo kiểu này ếch hai bờ nó cũng cười. | Bác chê; cắt cứng sang một con ếch trên lá sen ven bờ đang nhìn thuyền | 18 |
+| 3 | Lật | Anh Tư | Em chèo nhanh, bác chê ồn. Em chèo chậm, bác chê lâu. Chèo vừa vừa… thì bác ngủ luôn. | Ba đoạn cắt: nhanh, chậm, vừa; đoạn cuối bác gục đầu ngủ vào mạn thuyền | 19 |
+| 4 | Chốt | Cai đội | Bác bảo trong thành giặc đói rồi, ngựa gầy rồi. Tin ấy đáng một đêm mày mất ngủ. | Màu chảy vào hình lúc rạng đông; cai đội vỗ vai Anh Tư đang ngáp; cẩu lên thấy cả đoàn thuyền | 18 |
 
-Lời nói từ giây 0.4 đến 9.2, tốc độ 2,0–2,3 chữ/giây.
+**Hook:** `Chèo nhanh / bác chê ồn / chèo chậm / bác chê lâu` · dự phòng: `Một câu tin / đổi cả / trận đánh`
 
-**Hook:** `Chèo nhanh / bác chê ồn / chèo chậm / bác chê lâu`
+## Ảnh khung đầu clip 1: `mc1258-n9-canh-dem.png`
 
-**Câu cuối trên màn hình:** `Tối nay 19h / Đêm trước / Đông Bộ Đầu →`
-
-## Ảnh khung đầu clip 1: lưu thành `mc1258-n9-canh.png` (kèm `anh_tu_ref.png`)
+Đính kèm `anh_tu_ref.png`.
 
 ```
-Vertical 9:16, photorealistic cinematic historical film still, a small wooden fishing boat on a wide brown river in Đại Việt, winter 1257–1258, late afternoon, soft low light with haze. Camera fixed at the bow looking back toward the stern, low, as if strapped to the boat: in the middle of the boat an old Vietnamese fisherman around 60 squats with arms folded (thin, sun-darkened, sparse grey stubble, a brown cloth wrapped round his head, a patched brown tunic, barefoot), staring at the rower; at the stern Anh Tư (the same man as the attached reference photo: lean Vietnamese man around 30, small topknot under a faded brown headband, thin mustache, blackened teeth, thin scar near his eyebrow, dark-brown cotton tunic with a brown sash, barefoot) rows with a long wooden oar; behind them, the river and a far riverbank with bamboo in haze. Shot on Arri Alexa 35, 24mm lens, fine film grain, desaturated indigo, mud-brown and misty blue-green palette. NO Chinese Song, Ming or Qing costumes, NO Japanese or Korean clothes, no flags, no children, no text, no watermark.
+Vertical 9:16, a still from a high-contrast black-and-white film, deep inky blacks and silver whites, heavy fine grain. A small Vietnamese wooden boat with a low arched canopy of woven bamboo, seen exactly side-on (strict 90-degree side profile) at night on a wide still river, winter 1257–1258. Moonlight falls through the gaps in the woven canopy, laying stripes of light and shadow across two men: in the middle of the boat, under the canopy, an old Vietnamese fisherman around 60 squats with arms folded (thin, sun-darkened, sparse grey stubble, a cloth wrapped round his head, a patched tunic, barefoot); at the stern, outside the canopy, Anh Tư, the man in the attached photo (lean Vietnamese man around 30, small topknot under a headband, scar across the left eyebrow, thin mustache, blackened teeth, cotton tunic with a sash, barefoot), stands rowing with one long oar. The silver river fills the bottom of the frame; a black line of bamboo on the far bank. Shot on Arri Alexa 35 with a 35mm lens. NO Chinese Song, Ming or Qing costumes, NO Chinese junk or dragon boat, no lanterns, no torches, no flags, no text, no watermark.
 ```
 
 ## Clip 1 · Gieo: "có tin"
 
-File Muse: `mc1258-n9-nguoi-dua-tin-1.mp4` · Ảnh khung đầu: `mc1258-n9-canh.png` · Đính kèm: `anh_tu_ref.png` · **Chữ hậu kỳ:** "Sông Hồng · cuối tháng Chạp 1257" 0.6–3.6s
+File Muse: `mc1258-n9-nguoi-dua-tin-1.mp4` · Ảnh khung đầu: `mc1258-n9-canh-dem.png` · Đính kèm: `anh_tu_ref.png` · **Chữ hậu kỳ:** mốc "Sông Hồng · đêm cuối tháng Chạp 1257"
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, a small wooden fishing boat on a wide brown river in Đại Việt, winter 1257–1258, late afternoon haze. The video starts exactly on image_1. One continuous shot, no cut.
+Vertical 9:16 video, 10 seconds, a high-contrast black-and-white film, deep inky blacks, silver moonlight, heavy fine grain, a small Vietnamese boat with a woven bamboo canopy on a wide river at night, winter 1257–1258. The video starts exactly on image_1. Three shots joined by hard cuts at 3.3s and 6.6s, the framing identical in all three.
 
-Anh Tư is the same man as image_2: lean Vietnamese man around 30, small topknot under a faded brown headband, thin mustache, blackened teeth, thin scar near his eyebrow, dark-brown cotton tunic, barefoot, rowing at the stern. The old fisherman: around 60, thin, sun-darkened, sparse grey stubble, brown cloth wrapped round his head, patched brown tunic, barefoot; he never speaks.
+Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot, standing at the stern with one long oar. The old fisherman: around 60, thin, sun-darkened, sparse grey stubble, cloth wrapped round his head, patched tunic, barefoot, squatting under the canopy; he does not speak in this clip.
 
-RHYTHM: one silent old man who is clearly in charge. If the scene changes place or the old man speaks, it is wrong.
-CAMERA RULE - VERY IMPORTANT: the camera is rigidly fixed to the bow looking back at the stern, moving with the boat; only the river and the bank behind them slide past.
+RHYTHM: a silent old man who is clearly in charge, and three cuts that each land on an oar stroke. If the framing changes between shots, it is wrong.
+CAMERA RULE - VERY IMPORTANT: strict 90-degree side profile parallel tracking at the boat's speed, locked, as if from a second boat alongside; the boat stays in the same place in the frame, only the water and the far bank slide past; never drifting behind the boat.
+ONE VOICE RULE - VERY IMPORTANT: only Anh Tư's mouth moves.
 
-0-4s: Anh Tư rows and talks to the camera over the old man's head; the old man squats with arms folded, staring at him. Avoid: the camera moving inside the boat.
-4-7s: the old man lifts his chin sharply, a silent "row!"; Anh Tư rows harder, the boat speeds up, the bank slides past faster. Avoid: splashing water onto the lens.
-7-10s: the old man nods once, satisfied, and looks ahead past the camera toward where they are going. Avoid: any cut.
+Shot 1, 0-3.3s: stripes of moonlight through the canopy; Anh Tư rows and talks toward the camera; the old man squats with arms folded, staring at him. Avoid: any lantern or torch.
+Shot 2, 3.3-6.6s, hard cut on the oar hitting the water: the old man lifts his chin sharply, a silent "row!"; Anh Tư rows harder. Avoid: changing the camera angle.
+Shot 3, 6.6-10s, hard cut on the next oar stroke: Anh Tư rows harder still, the far bank sliding past faster; the old man nods once, satisfied, and looks ahead. Avoid: water splashing the lens.
 
-Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Em được giao chèo thuyền đón một bác chài từ phía kinh thành về. Bác chỉ bảo: có tin." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, relaxed, gentle dry humor, never shouting. Everyone else keeps their mouth closed. Under it: oar strokes, water along the hull, a light playful bamboo-flute tune.
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Em được giao chèo thuyền đêm đón một bác chài từ phía kinh thành về. Bác chỉ bảo: có tin." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, relaxed, gentle dry humor, a little hushed. Nobody else speaks. Under it: oar strokes, water along the hull, crickets on the bank, a low mysterious plucked đàn nguyệt tune.
 
-Style: shot on Arri Alexa 35 with a 24mm lens, fine 35mm film grain, boat-mounted camera with natural gentle rocking, real skin texture, natural fabric wrinkles, slightly desaturated palette of indigo, mud brown and misty blue-green. Natural small reactions, no grinning, no winking. NO Chinese Song, Ming or Qing costumes, NO Japanese or Korean clothes, no flags, no blood, no children, no text, no watermark.
+Style: high-contrast black-and-white film, shot on Arri Alexa 35 with a 35mm lens, deep blacks and silver highlights, heavy fine grain, hard moonlight through the woven canopy making stripes of light and shadow, real skin texture. Natural small reactions, no grinning, no winking. NO colour, NO Chinese Song, Ming or Qing costumes, NO Chinese junk or dragon boat, no lanterns, no torches, no flags, no blood, no children, no text, no watermark.
 ```
 
-## Clip 2 · Đẩy: nhanh cũng chê, chậm cũng chê
+## Clip 2 · Đẩy: ếch hai bờ nó cũng cười
 
 File Muse: `mc1258-n9-nguoi-dua-tin-2.mp4` · Ảnh khung đầu: `mc1258-n9-nguoi-dua-tin-1-cuoi.png` · Đính kèm: `anh_tu_ref.png`
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the same small fishing boat on the wide river, winter 1257–1258, sunset glow on the water. The video starts exactly on image_1 and continues the same journey. One continuous shot, no cut.
+Vertical 9:16 video, 10 seconds, a high-contrast black-and-white film, deep inky blacks, silver moonlight, heavy fine grain, the same small boat with a woven bamboo canopy on the wide river at night, winter 1257–1258. The video starts exactly on image_1 and continues the same journey. Three shots joined by hard cuts at 4s and 7s.
 
-Anh Tư is the same man as image_2. The old fisherman is the same as before; he never speaks.
+Anh Tư is the same man as image_2. The old fisherman is the same as before: around 60, thin, sparse grey stubble, cloth wrapped round his head, patched tunic, barefoot.
 
-RHYTHM: three tries, three complaints, then he falls asleep. If the old man speaks, it is wrong.
-CAMERA RULE - VERY IMPORTANT: the same bow-mounted camera looking back at the stern, moving with the boat.
+RHYTHM: an old man grumbles, and the riverbank agrees with him. If Anh Tư speaks, it is wrong.
+CAMERA RULE - VERY IMPORTANT: shots 1 and 3 are the same strict 90-degree side profile parallel tracking of the boat as before, never drifting behind it; shot 2 is a locked close-up on the bank.
+ONE VOICE RULE - VERY IMPORTANT: only the old fisherman's mouth moves.
 
-0-3s: Anh Tư rows fast, splashing; the old man winces and holds up a hand: too loud. Avoid: water hitting the lens.
-3-6s: Anh Tư rows very slowly and quietly; the old man rolls his eyes and flicks his fingers: too slow, faster. Avoid: exaggerated cartoon acting.
-6-10s: Anh Tư finds a middle rhythm; the old man's eyes slowly close, his head drops, and he dozes off leaning against the side of the boat; Anh Tư looks at the camera with a dry flat face. Avoid: any cut.
+Shot 1, 0-4s: the old man turns his head toward Anh Tư and grumbles, waving one hand: fast, then slow; Anh Tư freezes mid-stroke, oar in the air. Avoid: grinning.
+Shot 2, 4-7s, hard cut to a locked close-up at the water's edge: a small frog sits on a lotus leaf in the moonlight, throat pulsing, watching the boat glide past in the soft background. Avoid: cartoon eyes; the frog moving its mouth like speech.
+Shot 3, 7-10s, hard cut back to the side view: the old man finishes and folds his arms again; Anh Tư slowly lowers the oar into the water without a sound and looks at the camera with a dry flat face. Avoid: any lantern.
 
-Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Em chèo nhanh, bác chê ồn. Em chèo chậm, bác chê lâu. Chèo vừa vừa… thì bác ngủ luôn." The same warm, slightly husky Northern voice, amused. Under it: splashing, then quiet strokes, then a soft snore, the playful flute tune.
+Audio: only the old fisherman speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Cậu chèo nhanh thì ồn, chèo chậm thì lâu. Chèo kiểu này ếch hai bờ nó cũng cười." His voice: a thin, raspy old male voice around 60, Northern countryside accent, dry and grumpy, unhurried. Nobody else speaks. Under it: water dripping from the raised oar, one frog croak at 6s, crickets, the plucked đàn nguyệt tune.
 
-Style: shot on Arri Alexa 35 with a 24mm lens, fine 35mm film grain, boat-mounted camera with gentle rocking, warm sunset light, real skin texture, natural fabric wrinkles, slightly desaturated palette of indigo, mud brown and misty blue-green warming to amber. Natural small reactions, no grinning, no winking. NO Chinese Song, Ming or Qing costumes, no flags, no blood, no children, no text, no watermark.
+Style: high-contrast black-and-white film, shot on Arri Alexa 35 with a 35mm lens, deep blacks and silver highlights, heavy fine grain, hard moonlight through the woven canopy making stripes of light and shadow, real skin texture. Natural small reactions, no grinning, no winking. NO colour, NO Chinese Song, Ming or Qing costumes, NO Chinese junk or dragon boat, no lanterns, no torches, no flags, no blood, no children, no text, no watermark.
 ```
 
-## Clip 3 · Lật: tay bác run
+## Clip 3 · Lật: chèo vừa vừa thì bác ngủ
 
 File Muse: `mc1258-n9-nguoi-dua-tin-3.mp4` · Ảnh khung đầu: `mc1258-n9-nguoi-dua-tin-2-cuoi.png` · Đính kèm: `anh_tu_ref.png`
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the same small fishing boat on the river at dusk, winter 1257–1258, the last blue light of evening. The video starts exactly on image_1 and continues the same journey. One continuous shot, no cut.
+Vertical 9:16 video, 10 seconds, a high-contrast black-and-white film, deep inky blacks, silver moonlight, heavy fine grain, the same small boat with a woven bamboo canopy on the wide river, late at night, winter 1257–1258. The video starts exactly on image_1 and continues the same journey. Three shots joined by hard cuts at 3.3s and 6.6s, the framing identical in all three.
 
-Anh Tư is the same man as image_2. The old fisherman is the same as before; he never speaks.
+Anh Tư is the same man as image_2. The old fisherman is the same as before; he does not speak in this clip.
 
-RHYTHM: the joke stops; a tired old man who has done something brave. If anyone grins or the old man speaks, it is wrong.
-CAMERA RULE - VERY IMPORTANT: the same bow-mounted camera looking back, moving with the boat, the light fading.
+RHYTHM: fast, slow, just right, and just right puts him to sleep. If the framing changes between shots, it is wrong.
+CAMERA RULE - VERY IMPORTANT: the same strict 90-degree side profile parallel tracking of the boat, locked, never drifting behind it.
+ONE VOICE RULE - VERY IMPORTANT: only Anh Tư's mouth moves.
 
-0-3s: Anh Tư ships his oar, leans forward and gently touches the sleeping old man's shoulder; the old man wakes with a start. Avoid: shaking him roughly.
-3-7s: Anh Tư takes half a leaf-wrapped rice ball from his tunic and holds it out; the old man takes it with both hands; his thin hands are trembling. Avoid: tears; exaggerated acting.
-7-10s: the old man eats slowly, eyes down; Anh Tư picks up the oar again and rows on quietly, watching him. Avoid: any cut.
+Shot 1, 0-3.3s: Anh Tư rows fast, water splashing silver; the old man winces and holds up a hand. Avoid: water hitting the lens.
+Shot 2, 3.3-6.6s, hard cut on an oar stroke: Anh Tư rows very slowly; the old man rolls his eyes and flicks his fingers: faster. Avoid: cartoon acting.
+Shot 3, 6.6-10s, hard cut on an oar stroke: Anh Tư finds a middle rhythm; the old man's eyes close, his head drops slowly and he dozes against the side of the boat, a stripe of moonlight across his face; Anh Tư looks at the camera with a dry flat face. Avoid: grinning.
 
-Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Bác nấp gần thành ba ngày, đếm khói bếp bên giặc. Tay bác run… không phải vì lạnh, mà vì đói." The same warm, slightly husky Northern voice, quiet, the humor gone. Under it: water along the hull, the rustle of a banana leaf, the flute tune stopping, one soft đàn bầu note.
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Em chèo nhanh, bác chê ồn. Em chèo chậm, bác chê lâu. Chèo vừa vừa… thì bác ngủ luôn." The same warm, slightly husky Northern voice, amused, hushed. Nobody else speaks. Under it: splashing, then quiet strokes, then a soft snore, the plucked đàn nguyệt tune.
 
-Style: shot on Arri Alexa 35 with a 24mm lens, fine 35mm film grain, boat-mounted camera with gentle rocking, fading blue dusk light, real skin texture, natural fabric wrinkles, slightly desaturated palette of indigo, mud brown and misty blue-green. Natural small reactions, no grinning, no winking. NO Chinese Song, Ming or Qing costumes, no flags, no blood, no children, no text, no watermark.
+Style: high-contrast black-and-white film, shot on Arri Alexa 35 with a 35mm lens, deep blacks and silver highlights, heavy fine grain, hard moonlight through the woven canopy making stripes of light and shadow, real skin texture. Natural small reactions, no grinning, no winking. NO colour, NO Chinese Song, Ming or Qing costumes, NO Chinese junk or dragon boat, no lanterns, no torches, no flags, no blood, no children, no text, no watermark.
 ```
 
-## Clip 4 · Chốt: "giặc mỏi rồi"
+## Clip 4 · Chốt: tin ấy đáng một đêm mất ngủ
 
-File Muse: `mc1258-n9-nguoi-dua-tin-4.mp4` · Ảnh khung đầu: `mc1258-n9-nguoi-dua-tin-3-cuoi.png` · Đính kèm: `anh_tu_ref.png`
+File Muse: `mc1258-n9-nguoi-dua-tin-4.mp4` · Ảnh khung đầu: `mc1258-n9-nguoi-dua-tin-3-cuoi.png` · Đính kèm: `anh_tu_ref.png`, `cai_doi_sheet.png` · **Chữ hậu kỳ:** phe "Đoàn thuyền quân Trần" (xanh chàm) 6.0–9.0s
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the river at blue hour, winter 1257–1258, the small fishing boat reaching a great gathering of war boats. The video starts exactly on image_1 and continues the same journey. One continuous shot turning into a crane-up, no cut.
+Vertical 9:16 video, 10 seconds, starting as a high-contrast black-and-white film and slowly turning into soft natural colour as dawn breaks, the small boat with a woven bamboo canopy coming alongside a large dark wooden war boat on the wide river, winter 1257–1258. The video starts exactly on image_1 and continues the same journey. One continuous shot turning into a crane-up, no cut.
 
-Anh Tư is the same man as image_2. The old fisherman is the same as before; he never speaks on screen.
+Anh Tư is the same man as image_2. The squad leader is the same man as image_3: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic. The old fisherman is the same as before.
 
-RHYTHM: one small boat delivers one sentence to a whole army. If there is any fighting, torch or flag, it is wrong.
-ENDING RULE - VERY IMPORTANT: the clip ends high above the river at blue hour: dozens of dark war boats gathered, men getting ready, the small fishing boat alongside one of them, Anh Tư a tiny figure holding his oar.
+RHYTHM: one small boat brings one sentence, and the colour comes back into the world. If there is any fighting, torch or flag, it is wrong.
+COLOUR RULE - VERY IMPORTANT: at 0s the image is fully black-and-white; the colour seeps in smoothly and evenly with the dawn light, and by 8s it is soft full colour: pale gold sky, indigo and brown clothes, dark wood.
+ENDING RULE - VERY IMPORTANT: the clip ends high above the river at dawn: dozens of dark war boats gathered, the small boat alongside one of them, Anh Tư a tiny figure holding his oar.
 
-0-3s, bow-mounted camera looking back: behind the old man, the dark side of a large war boat looms up as they come alongside; Anh Tư steadies the boat with his oar. Avoid: lamps or torches.
-3-5s: the old man climbs up onto the large boat; hands reach down to help him; he bends to speak to officers seen only from behind. Avoid: faces of officers; anyone shouting.
-5-10s, the camera detaches and rises up and back: dozens of dark boats gathered in the blue dusk, men quietly passing oars and checking ropes, the news spreading from boat to boat by gestures; the small fishing boat below, Anh Tư a tiny figure. Avoid: flags; torches; any cut.
+0-4s, side view as before: the small boat bumps gently against the dark hull of a large war boat; the old man climbs up; the squad leader leans down over the gunwale, claps a hand on the shoulder of Anh Tư, who is yawning, and speaks to him. Avoid: torches; officers' faces.
+4-10s, the camera rises up and back, smoothly: the colour keeps returning; dozens of dark boats gathered in the dawn mist, men quietly passing oars and checking ropes; the old man whispering to men on the big boat; the small boat below, Anh Tư a tiny figure. Avoid: flags; anyone shouting; any cut.
 
-Audio: only Anh Tư speaks, as a VOICE-OVER, in Vietnamese, from 0.4s to 9.2s, exactly: "Tin bác mang về chỉ có một câu: giặc mỏi rồi. Em chèo đến sáng… mà không thấy mỏi." The same warm, slightly husky Northern voice, quietly proud. Under it: hulls knocking, low murmurs, oars being passed, the flute tune returning and widening into strings.
+Audio: only the squad leader speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Bác bảo trong thành giặc đói rồi, ngựa gầy rồi. Tin ấy đáng một đêm mày mất ngủ." His voice: a gruff, low male voice around 45, rough Northern Vietnamese accent, short and dry, with a hidden warmth. Nobody else speaks. Under it: hulls knocking, low murmurs, oars passed hand to hand, the đàn nguyệt tune opening into strings, the first birds of dawn.
 
-Style: shot on Arri Alexa 35 with a 24mm lens turning into a smooth crane-up, fine 35mm film grain, natural blue-hour exposure, slightly desaturated palette of deep blue, indigo and wet dark wood. Trần soldiers in short brown or indigo jackets, topknots or cloth headbands, no metal helmets. NO lanterns, NO torches, NO Chinese dragon boats, NO Chinese Song, Ming or Qing costumes, no flags, no blood, no children, no text, no watermark.
+Style: shot on Arri Alexa 35 with a 35mm lens turning into a smooth crane-up, heavy fine grain, a slow transition from high-contrast black-and-white to soft desaturated dawn colour of pale gold, indigo, mud brown and wet dark wood. Trần soldiers in short brown or indigo jackets, topknots or cloth headbands, no metal helmets. NO lanterns, NO torches, NO Chinese dragon boats or junks, NO Chinese Song, Ming or Qing costumes, no flags, no blood, no children, no text, no watermark.
 ```
-
-## Lịch sử
-
-- **Sử chép (A):** quân Mông Cổ ở Thăng Long thiếu lương, mỏi mệt. Cuối tháng Chạp, quân Trần tiến về Đông Bộ Đầu (*Đại Việt sử ký toàn thư*).
-- **Mức B:** nhà Trần có người dò tin quân giặc trước khi phản công. Đây là việc hợp lý nhưng sử không chép tên ai, việc gì.
-- **Hư cấu:** bác chài, chuyến chèo thuyền, lời Anh Tư.
-- **Tránh:** bác chài không vào thành, không gặp lính Mông Cổ trên hình (hai bên không chạm nhau).
 
 ## Đăng TikTok
 
@@ -149,7 +154,7 @@ Người đưa tin | Mông Cổ 1258 tập nhỏ 9
 
 **Mô tả và hashtag:**
 ```
-Anh Tư được giao chèo thuyền đón một bác chài từ phía kinh thành về. Chèo nhanh bác chê ồn, chèo chậm bác chê lâu… Rồi Anh Tư thấy tay bác run, vì ba ngày nấp gần thành đếm khói bếp giặc 🛶 Tin bác mang về chỉ một câu: giặc mỏi rồi. Tối nay 19h tập 9 "Đêm trước Đông Bộ Đầu". Nhà bạn có ông bà nào kiệm lời mà làm việc lớn không? 👇
+Anh Tư được giao chèo thuyền đêm đón một bác chài từ phía kinh thành về. Chèo nhanh bác chê ồn, chèo chậm bác chê lâu, chèo vừa thì… bác ngủ 🛶 Tin bác mang về: trong thành giặc đói rồi, ngựa gầy rồi. Tối nay 19h tập 9 "Đêm trước Đông Bộ Đầu". Nhà bạn có ông bà nào khó tính mà làm việc lớn không? 👇
 #povlichsu #POV #lichsuvietnam #xuhuong #fyp #mongco1258 #khangchienchongmongco #anhtu
 ```
 

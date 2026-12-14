@@ -1,17 +1,10 @@
-# Bản 40 giây cho Facebook. Dựng: python3 ../tools/tiktok.py mc1258-c10-dong-bo-dau-40s.plan.txt mc1258-c10-dong-bo-dau-40s.mp4
+# Bản 40 giây cho Facebook (clip 1, 4, 6, 8). Dựng: python3 ../tools/tiktok.py mc1258-c10-dong-bo-dau-40s.plan.txt mc1258-c10-dong-bo-dau-40s.mp4
 hook: Đánh trận / mà về kịp / ăn Tết
-end: Hết loạt / Mông Cổ 1258
 nhan: AI tái hiện · lời thoại hư cấu
-end_giay: 2.0
 chuyen: cat
 
-clip: mc1258-c10-dong-bo-dau-1.mp4 | Đông Bộ Đầu · 24 tháng Chạp 1257
+clip: mc1258-c10-dong-bo-dau-1.mp4 | Đông Bộ Đầu · rạng sáng 24 tháng Chạp
 clip: mc1258-c10-dong-bo-dau-4.mp4 | 
 clip: mc1258-c10-dong-bo-dau-6.mp4 | 
 clip: mc1258-c10-dong-bo-dau-8.mp4 |  | chuyen=fadeblack:0.4
-
-sub: 1 | 0.8-9.2 | Rạng sáng / 24 tháng Chạp, / thuyền quân Trần đổ vào / bến Đông Bộ Đầu. / Trống trận… / nổi lên khắp bờ sông.
-sub: 2 | 0.4-9.2 | Đứng sát vào tao! / Giữ khiên, đừng lùi! / Mày lùi một bước / là cả hàng vỡ… / đứng yên!
-sub: 3 | 0.8-9.2 | Kỵ binh xông xuống, / đập vào bức tường khiên. / Tường khiên không vỡ… / rồi cả hàng quân Trần / đẩy lên.
-sub: 4 | 0.4-9.2 | Bà cụ trả em cái nồi, / chỉ mất cái vung. / Cai đội bảo: / ra chợ mua lá dong… / mua cả cái vung.
 

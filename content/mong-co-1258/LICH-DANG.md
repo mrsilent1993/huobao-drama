@@ -42,10 +42,10 @@
 | | 19h | Chính 7 · Hai câu trả lời (bản 2) | Một người bảo / sang Tống / một người bảo / đừng lo | `mc1258-c7-hai-cau-tra-loi.md` | ✅ |
 | **Thứ Sáu 29/1** | 12h | Nhỏ 8 · Ngựa gầy (bản 2) | Ngựa giặc gầy / em cũng gầy | `mc1258-n8-ngua-gay.md` | ✅ |
 | | 19h | Chính 8 · Chín ngày trong thành trống (bản 2) | Chiếm cả / kinh thành / mà đói | `mc1258-c8-chin-ngay-thanh-trong.md` | ✅ |
-| **Thứ Bảy 30/1** | 12h | Nhỏ 9 · Người đưa tin | Chèo nhanh / bác chê ồn / chèo chậm / bác chê lâu | `mc1258-n9-nguoi-dua-tin.md` | ✅ |
-| | 19h | Chính 9 · Đêm trước Đông Bộ Đầu | Cả đoàn thuyền / không được / kêu một tiếng | `mc1258-c9-dem-truoc-dong-bo-dau.md` | ✅ |
-| **Chủ Nhật 31/1** | 12h | Nhỏ 10 · "Giặc Phật" | Giặc hiền… / mà em vẫn / chạy nhanh | `mc1258-n10-giac-phat.md` | ✅ |
-| | 19h | Chính 10 · Đông Bộ Đầu (tập cuối) | Đánh trận / mà về kịp / ăn Tết | `mc1258-c10-dong-bo-dau.md` | ✅ |
+| **Thứ Bảy 30/1** | 12h | Nhỏ 9 · Người đưa tin (bản 2) | Chèo nhanh / bác chê ồn / chèo chậm / bác chê lâu | `mc1258-n9-nguoi-dua-tin.md` | ✅ |
+| | 19h | Chính 9 · Đêm trước Đông Bộ Đầu (bản 2) | Cả đoàn thuyền / không được / kêu một tiếng | `mc1258-c9-dem-truoc-dong-bo-dau.md` | ✅ |
+| **Chủ Nhật 31/1** | 12h | Nhỏ 10 · "Giặc Phật" (bản 2) | Giặc hiền… / mà em vẫn / chạy nhanh | `mc1258-n10-giac-phat.md` | ✅ |
+| | 19h | Chính 10 · Đông Bộ Đầu (tập cuối, bản 4) | Đánh trận / mà về kịp / ăn Tết | `mc1258-c10-dong-bo-dau.md` | ✅ |
 
 ## Tiến độ
 
