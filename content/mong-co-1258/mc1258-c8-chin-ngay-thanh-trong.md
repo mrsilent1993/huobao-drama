@@ -1,8 +1,14 @@
-# Mông Cổ 1258, tập 8: Chín ngày trong thành trống
+# Mông Cổ 1258, tập 8: Chín ngày trong thành trống (bản 2)
 
 **Đăng 19h ngày 29/1/2027 · 6 clip × 10 giây, khoảng 60 giây** · dọc 9:16.
 - YouTube và TikTok đăng bản đủ. Facebook đăng **bản 40 giây** (clip 1, 3, 5, 6).
+- Bản 40 giây lấy clip 3 thay clip 4: ba ngày khói bếp thưa dần là hình của nghịch lý "chiếm cả kinh thành mà đói".
 
+**Bản 2 (14/12, theo `BANG-KE-LAM-LAI.md`):**
+- **Chữ trên hình (luật 13/12):** bỏ phụ đề và câu cuối màn hình. Giữ hook, chữ mốc, ô chú thích phe, chữ "Ngày 1/5/9".
+- **Thêm lượt hài với cai đội (clip 5):** Anh Tư trèo lên cây gạo trụi lá trên đê nhìn vào thành, cai đội đứng dưới gốc gọi xuống.
+- **Clip 3, ánh sáng nguội dần:** ngày 1 nắng vàng ấm, ngày 5 xám, ngày 9 lạnh xanh. Khung máy vẫn khóa y nguyên.
+- **Clip 6:** cẩu lên từ khóm tre qua cây gạo, Anh Tư tí hon ngồi trên cành. Vật làm mốc tiền cảnh chiếm tối đa 1/3 khung, rời khung trong 0,8 giây (`phong-cach-la/THU-VIEN-VAN-KINH.md`).
 **Khung mới**, theo `AP-DUNG-KY-THUAT-QUAY.md`: 6 clip, xương sống nghịch lý, không time-lapse, không sa bàn, dòng Style mới, có RHYTHM và chữ "Avoid" sau từng shot.
 
 **Xương sống nghịch lý:** chiếm được cả kinh thành mà không có gì ăn.
@@ -10,7 +16,7 @@
 **Kể từ phía bên kia, bằng cảm thông:**
 - Clip 1–4 ở trong thành, theo chân một lính Mông Cổ trẻ không tên và con ngựa gầy của đạo quân.
 - Họ không phải ác nhân. Họ là những người đói, mỏi, xa nhà.
-- Clip 5–6 về phía Anh Tư ở ngoài thành.
+- Clip 5–6 về phía Anh Tư và cai đội ở ngoài thành.
 - **Hai bên không gặp nhau:** chỉ nhìn thấy khói của nhau.
 
 **Kỹ thuật riêng của tập: cắt cứng cùng khung để đếm ngày** (thay cho time-lapse, theo luật không time-lapse).
@@ -19,11 +25,12 @@
 
 **Thứ quen thuộc:**
 - **Con ngựa gầy có cái chuông nhỏ trên cương.** Đây chính là con ngựa của ngoại truyện "Con ngựa ở lại" (1/2). Ở n8 trưa cùng ngày, Anh Tư cũng gặp nó.
-- **Nắm cơm** (từ n7): Anh Tư cầm nửa nắm cơm ở clip 5.
+- **Nắm cơm** (từ n7): Anh Tư cầm nửa nắm cơm trên cây ở clip 5.
 
 **Người nói:**
 - Dẫn chuyện: giọng Bắc trầm, nói ngoài khung, clip 1–4.
-- Anh Tư: giọng Bắc cố định, xưng "em", clip 5–6.
+- Cai đội: giọng Bắc khàn, xưng "tao", gọi "mày", clip 5.
+- Anh Tư: giọng Bắc cố định, xưng "em", clip 6.
 - Lính Mông Cổ không nói. Mỗi clip chỉ một người nói.
 
 ## Xem nhanh: lời
@@ -34,14 +41,14 @@
 | 2 | Đẩy | Cận, cắt cứng 3–4 giây một | Dẫn chuyện | Họ mở từng chum, chum trống. Lật từng nồi, nồi trống. Cả kinh thành không để lại… một hạt gạo. | 20 |
 | 3 | Đẩy | Khung khóa rộng, 2 lần cắt cứng | Dẫn chuyện | Ngày đầu, khói bếp bốc khắp phố. Ngày thứ năm, thưa dần. Đến ngày thứ chín… chỉ còn vài sợi. | 20 |
 | 4 | Lặng | Qua vai lính Mông Cổ, ngục tối | Dẫn chuyện | Trong ngục, họ tìm thấy sứ giả của mình vẫn còn bị trói. Người lính trẻ cởi dây… rồi lặng đi. | 21 |
-| 5 | Câu hài | Đi và nói trên đê ngoài thành | Anh Tư | Em đói thật. Nhưng nhìn khói bên kia thưa dần… hóa ra trong thành, người ta còn đói hơn em. | 20 |
-| 6 | Kết | Cẩu lên từ ngọn tre trên đê, hoàng hôn | Anh Tư | Giặc chiếm được cả kinh thành, mà không ăn được gì. Còn thuyền mình… đang lặng lẽ ngược sông. | 19 |
+| 5 | Câu hài | Góc thấp từ gốc cây gạo nhìn lên | Cai đội | Thằng Tư! Đói thì xuống ăn cơm nắm. Mày ngồi trên ấy, giặc nhìn lên lại tưởng quả gì to. | 19 |
+| 6 | Kết | Cẩu lên từ khóm tre qua cây gạo, hoàng hôn | Anh Tư | Giặc chiếm được cả kinh thành, mà không ăn được gì. Còn thuyền mình… đang lặng lẽ ngược sông. | 19 |
 
-Lời nói từ giây 0.8 đến 9.2 (dẫn chuyện) hoặc 0.4 đến 9.2 (Anh Tư), tốc độ 2,2–2,5 chữ/giây.
+Lời nói từ giây 0.8 đến 9.2 (dẫn chuyện) hoặc 0.4 đến 9.2 (Anh Tư, cai đội), tốc độ 2,2–2,5 chữ/giây.
 
 **Hook:** `Chiếm cả / kinh thành / mà đói`. Hook này khác hook video giới thiệu qb2.
 
-**Câu cuối trên màn hình:** `Tập 9: / Đêm trước / Đông Bộ Đầu →`
+**Câu hài của tập** (clip 5): Anh Tư ngồi vắt vẻo trên cây gạo trụi lá nhìn khói trong thành, cai đội dưới gốc bảo giặc nhìn lên tưởng "quả gì to".
 
 **Chữ hậu kỳ:**
 - Clip 1: "Thăng Long · tháng Chạp 1257", 0.6–3.6s.
@@ -104,14 +111,14 @@ Style: shot on Arri Alexa 35 with a 35mm lens, fine 35mm film grain, slight hand
 File Muse: `mc1258-c8-chin-ngay-thanh-trong-3.mp4` · **Chữ hậu kỳ:** "Ngày 1" 0.2–3.0s · "Ngày 5" 3.5–6.3s · "Ngày 9" 6.8–9.6s, phe tống
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Thăng Long seen from a high point inside the walls, winter 1257–1258, the same overcast late-afternoon light in all three shots. Three shots with hard cuts at 3.3s and 6.6s.
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, Thăng Long seen from a high point inside the walls, winter 1257–1258, late afternoon; the light cools from shot to shot: warm gold on day one, flat grey on day five, cold blue-grey on day nine. Three shots with hard cuts at 3.3s and 6.6s.
 
 RHYTHM: the same view three times; only the number of smoke columns changes. If the camera position or framing changes between the shots, it is wrong.
 LOCKED FRAME RULE - VERY IMPORTANT: all three shots are the exact same locked-off wide camera position, lens and framing: rows of curved tiled roofs and empty lanes, a cluster of round felt tents and tethered horses in an open square in the middle ground, the city wall and misty fields beyond.
 
-Shot 1, 0-3.3s (day one): many thick columns of cooking smoke rise from the tents and from courtyards across the city; small figures in fur hats move between the tents; horses mill about. Avoid: fire on roofs; any burning building.
-Shot 2, 3.3-6.6s, hard cut to the identical framing (day five): only a few thin smoke columns; fewer figures, sitting; the horses stand with heads low. Avoid: any change of camera angle.
-Shot 3, 6.6-10s, hard cut to the identical framing (day nine): just two or three faint threads of smoke; one figure walks slowly between the tents leading a thin horse; the wind lifts dust in the square. Avoid: any change of camera angle; fighting.
+Shot 1, 0-3.3s (day one, warm golden low sun on the roofs): many thick columns of cooking smoke rise from the tents and from courtyards across the city; small figures in fur hats move between the tents; horses mill about. Avoid: fire on roofs; any burning building.
+Shot 2, 3.3-6.6s, hard cut to the identical framing (day five, flat grey overcast light): only a few thin smoke columns; fewer figures, sitting; the horses stand with heads low. Avoid: any change of camera angle.
+Shot 3, 6.6-10s, hard cut to the identical framing (day nine, cold blue-grey dusk light): just two or three faint threads of smoke; one figure walks slowly between the tents leading a thin horse; the wind lifts dust in the square. Avoid: any change of camera angle; fighting.
 
 Audio: SPOKEN LANGUAGE: VIETNAMESE ONLY. From 0.8s to 9.2s only the NARRATOR (off-screen voice-over) speaks, exactly: "Ngày đầu, khói bếp bốc khắp phố. Ngày thứ năm, thưa dần. Đến ngày thứ chín… chỉ còn vài sợi." The same calm, deep Northern baritone narrator. Under it: shot 1 faint camp noise and horses; at each cut the sound grows thinner; shot 3 only wind and one horse snorting.
 
@@ -139,25 +146,26 @@ Audio: SPOKEN LANGUAGE: VIETNAMESE ONLY. From 0.8s to 9.2s only the NARRATOR (of
 Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, slow steady push-in, natural highlight roll-off, low-key light with one soft shaft of daylight, slightly desaturated palette of brown wood, straw and grey-blue. No glossy CGI, no heavy HDR, NO Chinese Song, Ming or Qing costumes or architecture, no flags, no blood, no wounds, no text, no watermark.
 ```
 
-## Clip 5 · Anh Tư trên đê ngoài thành
+## Clip 5 · Câu hài: Anh Tư trên cây gạo
 
-File Muse: `mc1258-c8-chin-ngay-thanh-trong-5.mp4` · Đính kèm: `anh_tu_ref.png`
+File Muse: `mc1258-c8-chin-ngay-thanh-trong-5.mp4` · Đính kèm: `cai_doi_sheet.png`, `anh_tu_ref.png`
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, an earthen river dyke outside the walls of Thăng Long, winter 1257–1258, late afternoon, the grey city wall far behind across bare fields with a few thin threads of smoke rising above it. One continuous shot, no cut.
+Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, an earthen river dyke outside the walls of Thăng Long, winter 1257–1258, late afternoon, a big old bare kapok tree (cây gạo, leafless grey branches) on the dyke, the grey city wall far behind across bare fields with a few thin threads of smoke rising above it. One continuous shot, no cut.
 
-Anh Tư is the same man as image_1: lean Vietnamese man around 30, small topknot under a faded brown headband, thin mustache, blackened teeth, thin scar near his eyebrow, dark-brown cotton tunic with a brown sash, barefoot, a spear lying beside him.
+The squad leader is the same man as image_1: stocky Vietnamese man around 45, weathered dark-tanned face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, coarse indigo cotton tunic with a brown sash, barefoot. Anh Tư is the same man as image_2: lean Vietnamese man around 30, small topknot under a faded brown headband, thin mustache, blackened teeth, thin scar near his eyebrow, dark-brown cotton tunic with a brown sash, barefoot.
 
-RHYTHM: a hungry man looks at people hungrier than him. If he grins, or anyone from the city comes near, it is wrong.
-CAMERA RULE - VERY IMPORTANT: Steadicam at a constant distance in front of him as he walks a few steps along the dyke, then stops; eye level, no zoom.
+RHYTHM: a hungry man in a bare tree, staring at people hungrier than him, scolded from below. If Anh Tư speaks, or anyone from the city comes near, it is wrong.
+ONE VOICE RULE - VERY IMPORTANT: only the squad leader's mouth moves; Anh Tư's mouth stays closed except for chewing.
+CAMERA RULE - VERY IMPORTANT: a low angle from just behind the squad leader at the foot of the tree, looking up past his shoulder into the branches; a slow tilt up, no zoom, no orbit.
 
-0-3s, medium shot: Anh Tư walks along the top of the dyke holding half a leaf-wrapped rice ball, talking to the camera. Avoid: grinning.
-3-7s, he stops and turns to look at the far city wall; the thin threads of smoke above it; he slowly lowers the rice ball, looking at it, then at the smoke. Avoid: the city close up; enemy soldiers.
-7-10s, he sighs, turns back to the camera and, after a beat, takes a small bite anyway, chewing slowly with a dry flat face. Avoid: exaggerated comedy; any cut.
+0-3s, the squad leader stands at the foot of the kapok tree, hands on hips, looking up; high in the bare branches Anh Tư sits astride a thick bough, half a leaf-wrapped rice ball in his hand, staring toward the far city. Avoid: the squad leader's face to the lens; leaves or red flowers on the tree.
+3-7s, the camera tilts up slowly past the squad leader's shoulder toward Anh Tư; the squad leader points at the rice ball, then at the ground, scolding upward. Anh Tư looks down at him, then back at the thin smoke over the city. Avoid: grinning; falling.
+7-10s, Anh Tư, without moving from the bough, takes a slow bite of the rice ball and chews with a dry flat face, still looking at the city; below, the squad leader shakes his head. Avoid: exaggerated comedy; any cut.
 
-Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Em đói thật. Nhưng nhìn khói bên kia thưa dần… hóa ra trong thành, người ta còn đói hơn em." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, quiet, gentle dry humor. Everyone else keeps their mouth closed. Under it: wind over bare fields, crows far away, a thin bamboo-flute line.
+Audio: only the squad leader speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Thằng Tư! Đói thì xuống ăn cơm nắm. Mày ngồi trên ấy, giặc nhìn lên lại tưởng quả gì to." His voice: a gruff, low male voice around 45, rough Northern Vietnamese accent, short and dry, with a hidden warmth. Nobody else speaks. Under it: wind through bare branches, a crow far off, the creak of the bough.
 
-Style: shot on Arri Alexa 35 with a 35mm lens, fine 35mm film grain, slight natural Steadicam float, real skin texture, natural fabric wrinkles, slightly desaturated palette of indigo, mud brown and misty blue-green. Natural small reactions, no grinning, no winking. NO Chinese Song, Ming or Qing costumes or architecture, NO Japanese or Korean clothes, no flags, no blood, no children, no text, no watermark.
+Style: shot on Arri Alexa 35 with a 35mm lens, fine 35mm film grain, a slow steady tilt, real skin texture, natural fabric wrinkles, slightly desaturated palette of indigo, mud brown and misty blue-green. Natural small reactions, no grinning, no winking. NO Chinese Song, Ming or Qing costumes or architecture, NO Japanese or Korean clothes, no flags, no blood, no children, no text, no watermark.
 ```
 
 ## Clip 6 · Kết: thành trống lúc hoàng hôn, thuyền ngược sông
@@ -170,12 +178,12 @@ Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, ou
 Anh Tư is the same man as image_1: lean Vietnamese man around 30, small topknot under a faded brown headband, dark-brown cotton tunic, barefoot, spear in hand.
 
 RHYTHM: a silent city and a silent river; the turn of the war is coming. If there is any fighting, fire or flag, it is wrong.
-ENDING RULE - VERY IMPORTANT: the clip ends very high: the walled city small and grey with a few faint threads of smoke, the wide river shining, a long line of small boats moving upstream far away, Anh Tư a tiny figure on the dyke.
+ENDING RULE - VERY IMPORTANT: the clip ends very high: the walled city small and grey with a few faint threads of smoke, the wide river shining, a long line of small boats moving upstream far away, Anh Tư a tiny figure sitting high in the bare kapok tree on the dyke.
 
-0-3s, starting low behind a clump of bamboo on the dyke (foreground anchor, leaves moving): Anh Tư stands on the dyke looking toward the city, his back to the camera. Avoid: his face toward the camera.
-3-10s, the camera rises up through the bamboo and keeps rising: the whole walled city in the golden haze, only two or three thin threads of smoke above its roofs; the wide river beside it; far away on the river, a long line of small boats without lamps moving upstream in silence; Anh Tư becomes a tiny figure on the dyke. Avoid: the city burning; flags; boats close up.
+0-3s, starting low behind a clump of bamboo on the dyke (foreground anchor, filling only the left third of the frame and clearing within 0.8 seconds, zero blackout): Anh Tư sits astride a bough of the bare kapok tree, his back to the camera, looking toward the city. Avoid: his face toward the camera; leaves or flowers on the kapok tree.
+3-10s, the camera rises past the kapok branches and keeps rising: the whole walled city in the golden haze, only two or three thin threads of smoke above its roofs; the wide river beside it; far away on the river, a long line of small boats without lamps moving upstream in silence; Anh Tư becomes a tiny figure in the bare tree. Avoid: the city burning; flags; boats close up.
 
-Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Giặc chiếm được cả kinh thành, mà không ăn được gì. Còn thuyền mình… đang lặng lẽ ngược sông." The same warm, slightly husky Northern voice, low and steady, voice-over. Nobody else speaks. Under it: wind through bamboo, far-off water, the theme rising slowly with đàn bầu and deep drums, holding one long note.
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Giặc chiếm được cả kinh thành, mà không ăn được gì. Còn thuyền mình… đang lặng lẽ ngược sông." The same warm, slightly husky Northern voice, low and steady, voice-over. Nobody else speaks. Under it: wind through bamboo and bare branches, far-off water, the theme rising slowly with đàn bầu and deep drums, holding one long note.
 
 Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, perfectly smooth crane-up, natural highlight roll-off, warm low sunset through haze, slightly desaturated palette of indigo, mud brown and misty blue-green warming to amber. No glossy CGI, no heavy HDR, NO Chinese Song, Ming or Qing architecture, NO Forbidden-City roofs, no flags or banners, no blood, no children, no text, no watermark.
 ```
@@ -186,7 +194,7 @@ Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain,
   - Quân Mông Cổ vào Thăng Long, thấy sứ giả của họ bị trói trong ngục (*Đại Việt sử ký toàn thư*, *Nguyên sử*).
   - Quân Mông Cổ ở lại kinh thành khoảng chín ngày rồi rút. *Nguyên sử* ghi lý do là khí hậu oi bức. Các sách ghi số ngày không hoàn toàn giống nhau.
 - **Mức B:** thiếu lương vì dân đã mang hết thóc gạo đi; khói bếp thưa dần là hình ảnh dựng để kể chuyện.
-- **Hư cấu:** người lính trẻ, con ngựa có chuông, lời Anh Tư.
+- **Hư cấu:** người lính trẻ, con ngựa có chuông, cây gạo trên đê, lời Anh Tư và cai đội.
 - **Tránh:**
   - Không nói chuyện sứ giả chết khi cởi trói (sử có chép), chỉ dừng ở "lặng đi".
   - Không cảnh đốt phá, không nêu số quân.
@@ -211,7 +219,7 @@ Chín ngày trong thành trống | Mông Cổ 1258 tập 8/10
 
 **Mô tả và hashtag:**
 ```
-Quân Mông Cổ vào Thăng Long: không ai chống cự, không ai đón, chum trống, nồi trống. Ngày đầu khói bếp bốc khắp phố, đến ngày thứ chín chỉ còn vài sợi 🏯 Ngoài thành, Anh Tư cầm nửa nắm cơm nhìn khói bên kia… Còn thuyền quân Trần đang lặng lẽ ngược sông. Đây là tập 8/10 của loạt Mông Cổ 1258. Bạn có thấy thương người lính trẻ ấy không? 👇
+Quân Mông Cổ vào Thăng Long: không ai chống cự, không ai đón, chum trống, nồi trống. Ngày đầu khói bếp bốc khắp phố, đến ngày thứ chín chỉ còn vài sợi 🏯 Ngoài thành, Anh Tư trèo cây gạo, cầm nửa nắm cơm nhìn khói bên kia… Còn thuyền quân Trần đang lặng lẽ ngược sông. Đây là tập 8/10 của loạt Mông Cổ 1258. Bạn có thấy thương người lính trẻ ấy không? 👇
 #povlichsu #POV #lichsuvietnam #xuhuong #fyp #mongco1258 #khangchienchongmongco #anhtu #thanglong
 ```
 

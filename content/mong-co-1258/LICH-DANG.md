@@ -38,10 +38,10 @@
 | | 19h | Chính 5 · Lê Phụ Trần cứu vua (bản 2, 6 clip) | Tên như mưa / một tấm ván / che vua | `mc1258-c5-le-phu-tran-cuu-vua.md` | ✅ |
 | **Thứ Tư 27/1** | 12h | Nhỏ 6 · Dân rời kinh thành (bản 2, bột màu) | Cả phố đi xuôi / mình em / đi ngang | `mc1258-n6-dan-roi-kinh-thanh.md` | ✅ |
 | | 19h | Chính 6 · Thăng Long bỏ trống (bản 2) | Cả kinh thành / biến mất / trong một sáng | `mc1258-c6-thang-long-bo-trong.md` | ✅ |
-| **Thứ Năm 28/1** | 12h | Nhỏ 7 · Ăn gì trên thuyền chạy giặc | Chạy giặc / mà em / béo lên | `mc1258-n7-an-gi-tren-thuyen.md` | ✅ |
-| | 19h | Chính 7 · Hai câu trả lời | Một người bảo / sang Tống / một người bảo / đừng lo | `mc1258-c7-hai-cau-tra-loi.md` | ✅ |
-| **Thứ Sáu 29/1** | 12h | Nhỏ 8 · Ngựa gầy | Ngựa giặc gầy / em cũng gầy | `mc1258-n8-ngua-gay.md` | ✅ |
-| | 19h | Chính 8 · Chín ngày trong thành trống | Chiếm cả / kinh thành / mà đói | `mc1258-c8-chin-ngay-thanh-trong.md` | ✅ |
+| **Thứ Năm 28/1** | 12h | Nhỏ 7 · Ăn gì trên thuyền chạy giặc (bản 2) | Chạy giặc / mà em / béo lên | `mc1258-n7-an-gi-tren-thuyen.md` | ✅ |
+| | 19h | Chính 7 · Hai câu trả lời (bản 2) | Một người bảo / sang Tống / một người bảo / đừng lo | `mc1258-c7-hai-cau-tra-loi.md` | ✅ |
+| **Thứ Sáu 29/1** | 12h | Nhỏ 8 · Ngựa gầy (bản 2) | Ngựa giặc gầy / em cũng gầy | `mc1258-n8-ngua-gay.md` | ✅ |
+| | 19h | Chính 8 · Chín ngày trong thành trống (bản 2) | Chiếm cả / kinh thành / mà đói | `mc1258-c8-chin-ngay-thanh-trong.md` | ✅ |
 | **Thứ Bảy 30/1** | 12h | Nhỏ 9 · Người đưa tin | Chèo nhanh / bác chê ồn / chèo chậm / bác chê lâu | `mc1258-n9-nguoi-dua-tin.md` | ✅ |
 | | 19h | Chính 9 · Đêm trước Đông Bộ Đầu | Cả đoàn thuyền / không được / kêu một tiếng | `mc1258-c9-dem-truoc-dong-bo-dau.md` | ✅ |
 | **Chủ Nhật 31/1** | 12h | Nhỏ 10 · "Giặc Phật" | Giặc hiền… / mà em vẫn / chạy nhanh | `mc1258-n10-giac-phat.md` | ✅ |

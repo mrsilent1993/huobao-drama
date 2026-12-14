@@ -1,8 +1,6 @@
 # Dựng: python3 ../tools/tiktok.py mc1258-c7-hai-cau-tra-loi.plan.txt mc1258-c7-hai-cau-tra-loi.mp4  (bản đủ: YouTube, TikTok)
 hook: Một người bảo / sang Tống / một người bảo / đừng lo
-end: Tập 8: / Chín ngày / thành trống →
 nhan: AI tái hiện · lời thoại hư cấu
-end_giay: 1.6
 chuyen: cat
 
 clip: mc1258-c7-hai-cau-tra-loi-1.mp4 | Sông Thiên Mạc · tháng Chạp 1257
@@ -12,12 +10,5 @@ clip: mc1258-c7-hai-cau-tra-loi-4.mp4 |
 clip: mc1258-c7-hai-cau-tra-loi-5.mp4 | 
 clip: mc1258-c7-hai-cau-tra-loi-6.mp4 |  | chuyen=fadewhite:0.3
 
-sub: 1 | 0.8-9.2 | Bỏ kinh thành, / vua lui về / sông Thiên Mạc. / Thuyền tụ về kín bến, / ai cũng chờ… / một câu trả lời.
-sub: 2 | 0.8-9.2 | Vua hỏi Thái úy / Trần Nhật Hiệu. / Ông không đáp, / lấy sào chấm nước / viết lên mạn thuyền: / nhập Tống.
-sub: 3 | 0.4-9.2 | Em không biết chữ. / Người ta bảo nhập Tống / là sang Tống. / Chữ khô dần… / em biết là không hay.
-sub: 4 | 0.8-9.2 | Vua sang hỏi / Thái sư Trần Thủ Độ. / Ông đáp: / Đầu thần chưa rơi / xuống đất, / xin bệ hạ đừng lo.
-sub: 5 | 0.4-9.2 | Thằng Tư! Nghe chưa? / Đầu còn là còn đánh. / Mày còn đầu / thì cầm chèo mà chèo, / đừng ngồi đọc chữ!
-sub: 6 | 0.4-9.2 | Hai câu trả lời, / cả bến nghe theo / câu thứ hai. / Em chèo mỏi tay… / mà lòng thấy nhẹ hẳn.
-
 chu: 2 | 1.0-4.0 | Thái úy Trần Nhật Hiệu | ly
-chu: 4 | 1.0-4.0 | Thái sư Trần Thủ Độ | ly
+chu: 5 | 1.0-4.0 | Thái sư Trần Thủ Độ | ly

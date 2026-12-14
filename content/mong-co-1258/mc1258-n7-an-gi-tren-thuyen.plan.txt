@@ -1,16 +1,11 @@
-# Dựng: python3 ../tools/tiktok.py mc1258-n7-an-gi-tren-thuyen.plan.txt mc1258-n7-an-gi-tren-thuyen.mp4  (một bản dùng chung TikTok, YouTube, Facebook)
+# Dựng: python3 ../tools/tiktok.py mc1258-n7-an-gi-tren-thuyen.plan.txt mc1258-n7-an-gi-tren-thuyen.mp4  (bản 2, cận món ăn kiểu ASMR; không phụ đề, không câu cuối theo luật 13/12)
 hook: Chạy giặc / mà em / béo lên
-end: Tối nay 19h / Hai câu / trả lời →
 nhan: AI tái hiện · lời thoại hư cấu
-end_giay: 1.6
-chuyen: fade 0.4
+chuyen: cat
 
 clip: mc1258-n7-an-gi-tren-thuyen-1.mp4 | Sông Thiên Mạc · tháng Chạp 1257
-clip: mc1258-n7-an-gi-tren-thuyen-2.mp4 | 
-clip: mc1258-n7-an-gi-tren-thuyen-3.mp4 | 
-clip: mc1258-n7-an-gi-tren-thuyen-4.mp4 | 
+clip: mc1258-n7-an-gi-tren-thuyen-2.mp4 |
+clip: mc1258-n7-an-gi-tren-thuyen-3.mp4 |
+clip: mc1258-n7-an-gi-tren-thuyen-4.mp4 |  | chuyen=fade:0.4
 
-sub: 1 | 0.4-9.2 | Bỏ kinh thành, / em tưởng phải nhịn đói. / Ai ngờ xuống thuyền, / bà con dúi cho em… / một nắm cơm.
-sub: 2 | 0.4-9.2 | Sang thuyền bên, / lại một nắm. / Thuyền nào cũng có bà cụ, / bà nào cũng bảo: / lính phải ăn no / mới đánh.
-sub: 3 | 0.4-9.2 | Rồi em thấy bà cụ ấy… / chỉ ăn cháo loãng. / Hóa ra / cơm nắm của em / là phần của bà.
-sub: 4 | 0.4-9.2 | Em trả lại bà nắm cơm. / Bà không lấy, / còn dúi thêm quả trứng. / Đúng là chạy giặc / mà em béo lên.
+chu: 1 | 5.0-8.0 | Dân chạy giặc | ly
