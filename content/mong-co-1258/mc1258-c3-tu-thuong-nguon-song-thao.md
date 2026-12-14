@@ -73,7 +73,7 @@ Style: macro lens on dó paper with fine fibres, warm oil-lamp light, turning in
 Đính kèm `linh_mong_co_sheet.png`, `ngua_mong_co_sheet.png`.
 
 ```
-Vertical 9:16, photorealistic cinematic historical film still, a Mongol army camp at night in a narrow wet mountain valley in north-western Đại Việt, last month of 1257, steady cold rain. Foreground, large and out of focus on the left: the wet shaggy neck and mane of a small dun Mongol horse with a small bronze bell on its bridle (the horse in the second attached image). Midground: a young Mongol soldier (the young man in the first attached image: around 20, wind-burned cheeks, narrow tired eyes, thin, round fur hat with ear flaps, worn leather lamellar vest over a faded blue robe) sits hunched under a small leather awning beside a weak smoky fire, hugging his knees. Background: dark dripping jungle, steep black slopes, a few more small fires in the rain. Shot on Arri Alexa 35, anamorphic 35mm, fine film grain, cold blue-green palette with a small warm fire. No flags, no weapons raised, no text, no watermark.
+Vertical 9:16, photorealistic cinematic historical film still, a Mongol army camp at night in a narrow wet mountain valley in north-western Đại Việt, last month of 1257, steady cold rain. Foreground, out of focus, filling only the left third of the frame: the wet shaggy neck and mane of a small dun Mongol horse with a small bronze bell on its bridle (the horse in the second attached image). Midground: a young Mongol soldier (the young man in the first attached image: around 20, wind-burned cheeks, narrow tired eyes, thin, round fur hat with ear flaps, worn leather lamellar vest over a faded blue robe) sits hunched under a small leather awning beside a weak smoky fire, hugging his knees. Background: dark dripping jungle, steep black slopes, a few more small fires in the rain. Shot on Arri Alexa 35, anamorphic 35mm, fine film grain, cold blue-green palette with a small warm fire. No flags, no weapons raised, no text, no watermark.
 ```
 
 ## Clip 2 · Bên kia: cỏ mọc đến chân trời
@@ -86,7 +86,7 @@ Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, a 
 The young Mongol soldier is the same young man as image_2: around 20, wind-burned cheeks, narrow tired eyes, thin, round fur hat with ear flaps, worn leather lamellar vest over a faded blue robe. The horse is the same horse as image_3: small sturdy dun Mongol horse with a long shaggy mane and a small bronze bell on its bridle.
 
 RHYTHM: a homesick boy far from his grass, shown with sympathy. If he looks cruel, holds a weapon up, or there is any fighting, it is wrong.
-CAMERA RULE - VERY IMPORTANT: slow push-in past the foreground horse's wet mane toward the young soldier, the bell swaying in the foreground.
+CAMERA RULE - VERY IMPORTANT: slow push-in past the foreground horse's wet mane toward the young soldier, the bell swaying in the foreground. The foreground anchor never fills more than one third of the frame and clears within 0.8 seconds, zero blackout.
 
 0-3s, starting on image_1: rain drips off the horse's mane; the bell gives one small ring; the young soldier looks up from the fire. Avoid: any cut.
 3-7s, the camera drifts past the horse to a medium close-up of the young soldier; he speaks quietly, looking into the dark trees, rain dripping from the brim of his fur hat. Avoid: tears; weapons.
@@ -100,7 +100,7 @@ Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain,
 ## Ảnh khung đầu clip 3: `mc1258-c3-canh-lua-hieu.png`
 
 ```
-Vertical 9:16, photorealistic cinematic historical film still, a cold blue dusk over the mountains of north-western Đại Việt, last month of 1257. Foreground, large on the right: a tall signal fire roaring on a clay platform beside a bamboo watchtower on a ridge, orange sparks flying. Beyond it: ridge after ridge of dark blue mountains fading toward the south-east, the next peak about a kilometre away still dark. Shot on Arri Alexa 35, anamorphic 35mm, fine film grain, steel blue and ember orange. No people close, no flags, no text, no watermark.
+Vertical 9:16, photorealistic cinematic historical film still, a cold blue dusk over the mountains of north-western Đại Việt, last month of 1257. Foreground, filling only the right third of the frame: a tall signal fire roaring on a clay platform beside a bamboo watchtower on a ridge, orange sparks flying. Beyond it: ridge after ridge of dark blue mountains fading toward the south-east, the next peak about a kilometre away still dark. Shot on Arri Alexa 35, anamorphic 35mm, fine film grain, steel blue and ember orange. No people close, no flags, no text, no watermark.
 ```
 
 ## Clip 3 · Chữ ký: lửa hiệu chạy về kinh
@@ -114,7 +114,7 @@ RHYTHM: fire passing news from peak to peak, faster than any horse. If the fires
 CHAIN RULE - VERY IMPORTANT: each next peak lights its fire only as the camera approaches it, one after another, in a line toward the south-east and the flat delta.
 
 0-2s, starting on image_1: the camera lifts off past the roaring fire and flies forward over the dark valley toward the next peak. Avoid: any cut.
-2-6s, a tiny figure on the next peak thrusts a torch into a brushwood stack and it bursts into flame as the camera passes overhead; ahead, a third peak catches, then a fourth, each a little smaller and farther, a line of orange points across the blue ranges. Avoid: people seen close; flags.
+2-6s, dark ridge-top treetops blur rapidly past the bottom of the frame to show the speed; a tiny figure on the next peak thrusts a torch into a brushwood stack and it bursts into flame as the camera passes overhead; ahead, a third peak catches, then a fourth, each a little smaller and farther, a line of orange points across the blue ranges. Avoid: people seen close; flags.
 6-10s, the camera rises higher: the chain of fires runs from the mountains down to where the ranges end and a flat delta begins, and at the very end of the line, on the horizon, the faint warm lights of a large city by a wide river. Avoid: modern lights; any cut.
 
 Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Lửa hiệu truyền từ núi này sang núi khác. Chỉ vài ngày, tin giặc đã về đến kinh thành." The same calm, deep Northern narrator. Nobody on screen speaks. Under it: rushing wind, the whoomp of each fire catching, a single far drum on each peak, strings and drums building.
@@ -153,7 +153,7 @@ Style: shot on Arri Alexa 35 with a 35mm lens, fine 35mm film grain, real skin t
 ## Ảnh khung đầu clip 5: `mc1258-c3-canh-dai-quan.png`
 
 ```
-Vertical 9:16, photorealistic cinematic historical film still, the wide plain of Bình Lệ Nguyên in early-morning mist, last month of 1257. Foreground, large and dark at the bottom of the frame: the top of a low earth bank with tall grass and the backs of a few Trần spearmen's heads and spear shafts, seen from behind. Beyond: a long, wide column of the Trần army marching across the misty plain toward the hills, thousands of spear points catching the first light, round rattan shields, war elephants in a line, and far in the middle of the column one elephant with a small roofed howdah, seen only from far behind. Shot on Arri Alexa 35, anamorphic 35mm, fine film grain, pale gold and misty blue-green. No flags or banners, no faces, no text, no watermark.
+Vertical 9:16, photorealistic cinematic historical film still, the wide plain of Bình Lệ Nguyên in early-morning mist, last month of 1257. Foreground, dark, filling only the bottom third of the frame: the top of a low earth bank with tall grass and the backs of a few Trần spearmen's heads and spear shafts, seen from behind. Beyond: a long, wide column of the Trần army marching across the misty plain toward the hills, thousands of spear points catching the first light, round rattan shields, war elephants in a line, and far in the middle of the column one elephant with a small roofed howdah, seen only from far behind. Shot on Arri Alexa 35, anamorphic 35mm, fine film grain, pale gold and misty blue-green. No flags or banners, no faces, no text, no watermark.
 ```
 
 ## Clip 5 · Cao trào: vua thân chinh
@@ -165,7 +165,7 @@ Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, th
 
 RHYTHM: a whole kingdom walking out to meet the enemy. If the king's face is seen, there are flags, or any fighting, it is wrong.
 KING RULE - VERY IMPORTANT: the king is only a tiny figure in a roofed howdah on an elephant far away, seen from behind; never close, never speaking.
-CAMERA RULE - VERY IMPORTANT: crane up reveal over the foreground earth bank and spearmen, rising slowly and steadily the whole time.
+CAMERA RULE - VERY IMPORTANT: crane up reveal over the foreground earth bank and spearmen, rising slowly and steadily the whole time. The foreground anchor never fills more than one third of the frame and clears within 0.8 seconds, zero blackout.
 
 0-3s, starting on image_1: the spear shafts in the foreground sway as the men breathe; mist drifts. Avoid: faces; any cut.
 3-7s, the camera rises over the bank: the army column grows longer and wider, filling the plain, spear points glittering as the sun breaks through, the war elephants walking heavily in a line. Avoid: flags; counting soldiers.
@@ -181,7 +181,7 @@ Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain,
 Đính kèm `anh_tu_ref.png`.
 
 ```
-Vertical 9:16, photorealistic cinematic historical film still, a bend of the mountain path above the plain of Bình Lệ Nguyên at golden sunset, last month of 1257. Foreground, large in the bottom left: a wooden roadside post with a frayed rope hanging from it. Midground: Anh Tư (the man in the attached photo: small topknot under a faded brown headband, dark-brown cotton tunic, spear on his shoulder) stands seen from behind, watching a big grey water buffalo walk away from him alone up the path, back toward the mountains and the villages. Behind and below them, the misty plain with the Trần army camp. Shot on Arri Alexa 35, anamorphic 35mm, fine film grain, warm gold and misty blue-green. No flags, no text, no watermark.
+Vertical 9:16, photorealistic cinematic historical film still, a bend of the mountain path above the plain of Bình Lệ Nguyên at golden sunset, last month of 1257. Foreground, filling only the bottom-left third of the frame: a wooden roadside post with a frayed rope hanging from it. Midground: Anh Tư (the man in the attached photo: small topknot under a faded brown headband, dark-brown cotton tunic, spear on his shoulder) stands seen from behind, watching a big grey water buffalo walk away from him alone up the path, back toward the mountains and the villages. Behind and below them, the misty plain with the Trần army camp. Shot on Arri Alexa 35, anamorphic 35mm, fine film grain, warm gold and misty blue-green. No flags, no text, no watermark.
 ```
 
 ## Clip 6 · Kết: đứa nhớ nhà nhất đồn
@@ -197,7 +197,7 @@ RHYTHM: a buffalo that knows exactly where home is, and a man who has to stay. I
 ENDING RULE - VERY IMPORTANT: the clip ends high above the path: the buffalo a small grey dot climbing toward the mountains, Anh Tư a tiny figure at the bend, the Trần army camp on the plain below, and on the far hills a long brown haze of dust in the sunset.
 
 0-4s, medium shot from the side: Anh Tư watches the buffalo plod away steadily up the path without once looking back; he turns his head to the camera and speaks. Avoid: crying; grinning.
-4-10s, the camera rises up and back over the roadside post: the buffalo grows small on the path toward the mountains; Anh Tư stays at the bend; below, the plain and the army camp's smoke; on the far hills, the brown dust of the enemy glows in the low sun. Avoid: flags; any cut.
+4-10s, the camera rises up and back over the roadside post, which clears the frame within 0.8 seconds: the buffalo grows small on the path toward the mountains; Anh Tư stays at the bend; below, the plain and the army camp's smoke; on the far hills, the brown dust of the enemy glows in the low sun. Avoid: flags; any cut.
 
 Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Em thả trâu về. Nó đi một mạch, không ngoái lại. Hóa ra nó mới là đứa nhớ nhà nhất đồn." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, dry humor with a little ache. Nobody else speaks. Under it: the buffalo's steady steps and a far moo, evening wind, a wide orchestral swell with đàn bầu holding one long note, a far drum.
 

@@ -53,7 +53,7 @@ Vertical 9:16 video, 10 seconds, real cinematic footage. The video starts exactl
 
 The squad leader is the same man as image_2: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic; here he wears a conical leaf hat and a palm-leaf raincoat.
 
-RHYTHM: an army that looks like a toy, then a voice that is not a toy. If anyone runs or pushes, it is wrong.
+RHYTHM: an army that looks like a toy, then a voice that is not a toy. All left/right directions are from the viewer's perspective. If anyone runs or pushes, it is wrong.
 ONE VOICE RULE - VERY IMPORTANT: only the squad leader speaks.
 
 Shot 1, 0-4.5s, starting on image_1, locked straight-down tilt-shift view: the stream of pale leaf hats moves steadily across the bridge in fine rain, every hat at the same pace, like a line of ants. The squad leader's voice begins off screen. Avoid: the camera moving; anyone turning.
@@ -73,7 +73,7 @@ Vertical 9:16 video, 10 seconds, real cinematic footage, a straight-down tilt-sh
 
 Anh Tư is the same man as image_2: lean Vietnamese man around 30, small topknot under a faded brown headband, dark-brown cotton tunic; he is the ONLY soldier with no leaf hat, so from above he is one small dark bare head with a brown headband among hundreds of pale round hats.
 
-RHYTHM: an army moving as one, and one dot that remembers something. If the camera moves or other soldiers turn back, it is wrong.
+RHYTHM: an army moving as one, and one dot that remembers something. All left/right directions are from the viewer's perspective. If the camera moves or other soldiers turn back, it is wrong.
 DOT RULE - VERY IMPORTANT: Anh Tư is tiny, seen only from directly above; his voice is an off-screen voice-over.
 
 0-4s, locked: the stream of pale leaf hats crosses the bridge steadily from upper left to lower right; in the middle of the stream, one bare dark head with a brown headband walks along with the others. Avoid: close-ups.
@@ -94,7 +94,7 @@ Vertical 9:16 video, 10 seconds, real cinematic footage, the same straight-down 
 
 Anh Tư is the same man as image_2, seen only from directly above: the one bare dark head with a brown headband, no leaf hat.
 
-RHYTHM: one dot swimming upstream through a river of hats, and the river making way. If it looks like a time-lapse, or the camera moves, it is wrong.
+RHYTHM: one dot swimming upstream through a river of hats, and the river making way. All left/right directions are from the viewer's perspective. If it looks like a time-lapse, or the camera moves, it is wrong.
 LOCKED FRAME RULE - VERY IMPORTANT: the bridge, the river and the banks stay exactly the same in every shot; only the people change position at each hard cut.
 
 Shot 1, 0-3s: the bare head pushes against the stream; the pale hats around it lean aside and part, leaving a small gap in front of it. Avoid: pushing or falling.

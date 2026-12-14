@@ -100,7 +100,7 @@ Style: shot on Arri Alexa 35 with a 135mm telephoto lens, compressed depth, rack
 ## Ảnh khung đầu clip 3: `mc1258-c5-canh-ben.png`
 
 ```
-Vertical 9:16, photorealistic cinematic historical film still, a muddy river landing at golden dusk, last month of 1257. Foreground, large at the bottom left: a thick wooden mooring post with a wet rope. Beyond: slim wooden boats tied along the bank, one larger boat with a plain cloth canopy at the end of the landing; a line of Trần soldiers along the bank holding round rattan shields up; across the harvested fields behind, a brown haze of dust coming closer. A wide brown river on the right. Shot on Arri Alexa 35, anamorphic 35mm, fine film grain, gold and mud-brown. No faces close, no flags, no text, no watermark.
+Vertical 9:16, photorealistic cinematic historical film still, a muddy river landing at golden dusk, last month of 1257. Foreground, filling only the bottom-left third of the frame: a thick wooden mooring post with a wet rope. Beyond: slim wooden boats tied along the bank, one larger boat with a plain cloth canopy at the end of the landing; a line of Trần soldiers along the bank holding round rattan shields up; across the harvested fields behind, a brown haze of dust coming closer. A wide brown river on the right. Shot on Arri Alexa 35, anamorphic 35mm, fine film grain, gold and mud-brown. No faces close, no flags, no text, no watermark.
 ```
 
 ## Clip 3 · Vua xuống thuyền
@@ -111,7 +111,7 @@ File Muse: `mc1258-c5-le-phu-tran-cuu-vua-3.mp4` · Ảnh khung đầu: `mc1258-
 Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, a muddy river landing at golden dusk, last month of 1257. The video starts exactly on image_1. One continuous crane-up, no cut.
 
 RHYTHM: a boat that must leave now, and dust that will not wait. If the king's face is seen, any fighting is shown, or there are flags, it is wrong.
-CAMERA RULE - VERY IMPORTANT: crane up reveal over the foreground mooring post, rising slowly and steadily the whole time.
+CAMERA RULE - VERY IMPORTANT: crane up reveal over the foreground mooring post, rising slowly and steadily the whole time. The foreground anchor never fills more than one third of the frame and clears within 0.8 seconds, zero blackout.
 
 0-3s, starting on image_1: the rope on the mooring post is pulled tight; soldiers hurry along the landing. Avoid: any cut.
 3-7s, rising: far along the landing, a small blurred figure, seen from behind, is helped into the canopied boat; a man in a dark lamellar vest steps in after him; rowers take their places. Avoid: faces.

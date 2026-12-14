@@ -193,7 +193,7 @@ Anh Tư is the same man as image_1: lean Vietnamese man around 30, small topknot
 
 RHYTHM: one slow rise from one man to a whole silent capital. If the camera cuts, shakes or the city shows any smoke or people, it is wrong.
 
-0-3s, crane up reveal over a foreground boat prow: low behind the carved wooden prow of a small boat drifting downstream, Anh Tư sits at the stern with an oar across his knees, looking back over his shoulder at the city. Avoid: his face turned to the camera; him rowing hard.
+0-3s, crane up reveal over a foreground boat prow that fills only the bottom third of the frame and clears within 0.8 seconds: low behind the carved wooden prow of a small boat drifting downstream, Anh Tư sits at the stern with an oar across his knees, looking back over his shoulder at the city. Avoid: his face turned to the camera; him rowing hard.
 3-10s, the same continuous move keeps rising and drawing back, smooth as a drone: the whole of Thăng Long appears on the river bank, curved tiled roofs and lanes in golden haze, not one column of smoke, not one person, the city gate open; on the wide river a long thin line of tiny boats of townspeople drifts downstream into the mist; Anh Tư's boat becomes a tiny dot among them. Avoid: any fire or destruction; any soldiers; the camera cutting.
 
 Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Giặc vào kinh thành mà không gặp một ai. Em ngoái lại… lần đầu thấy Thăng Long im như thế." The same warm, slightly husky Northern voice, quiet and serious, no humor, voice-over. Nobody else speaks. Under it: water against the boat, oars far away, wind, a single đàn bầu line rising into a slow, wide orchestral swell to the end.

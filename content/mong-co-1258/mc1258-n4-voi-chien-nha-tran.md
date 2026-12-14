@@ -103,7 +103,7 @@ SMASH CUT RULE - VERY IMPORTANT: the cut to the elephant happens exactly on the 
 
 Shot 1, 0-3s, close-up of the pot: the handle snaps; the bronze pot drops in slow motion toward the stones; Anh Tư's hands grab at the air. Avoid: any cut before the pot lands.
 Shot 2, 3-6s, smash cut on the crash, low angle on the elephant, the frame shaking hard: the elephant throws up its trunk and trumpets, ears flared, and steps back three heavy steps. Avoid: anyone hurt.
-Shot 3, 6-10s, fast whip pan to the bank, wide: the elephant sits down squarely on the small empty thatched hut, which folds flat under it with a puff of straw; Anh Tư stands frozen in the stream holding only the pot lid, then looks at the camera. Avoid: people inside the hut; grinning.
+Shot 3, 6-10s, ONE single unidirectional whip pan to the right toward the bank, in the same daylight, with 0.6 s of continuous horizontal motion blur, never whipping back, settling on a wide shot: the elephant sits down squarely on the small empty thatched hut, which folds flat under it with a puff of straw; Anh Tư stands frozen in the stream holding only the pot lid, then looks at the camera. Avoid: people inside the hut; grinning.
 
 Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Rồi em đánh rơi cái nồi đồng. Choang một tiếng, voi rống lên, lùi ba bước, ngồi đè lên chòi." The same warm, slightly husky Northern voice, flat and unbelieving. Nobody else speaks. Under it: a sudden silence, a huge metallic CLANG at 3s, an elephant trumpet, three heavy thuds, a whoosh for the whip pan, the crunch of a straw hut, then one small bird.
 

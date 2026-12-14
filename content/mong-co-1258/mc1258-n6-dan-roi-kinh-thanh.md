@@ -63,7 +63,7 @@ Vertical 9:16 video, 10 seconds, a Vietnamese gouache painting brought to life: 
 The characters are exactly as in image_2: Anh Tư (lean, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown tunic, bare feet) and the tiny old woman (around 70, black peaked headscarf, brown blouse, blackened teeth, chewing betel, very small bronze pot).
 
 RHYTHM: a volunteer, very proud, about to meet a cupboard. If the style turns into Chinese ink scrolls, anime or 3D, it is wrong.
-SCROLL RULE - VERY IMPORTANT: the camera always moves sideways, parallel to the street, slowly from right to left, like unrolling a long painting; it never turns.
+SCROLL RULE - VERY IMPORTANT: the camera always moves sideways, parallel to the street, slowly from right to left, like unrolling a long painting; it never turns. Strict 90-degree side profile parallel tracking, never drifting behind the characters. All left/right directions are from the viewer's perspective.
 
 0-3s, side-on: townspeople stream along the lane from right to left; Anh Tư faces the viewer at the old woman's gate, rolls up his sleeves and talks to the camera, proud. Avoid: big cartoon eyes.
 3-7s, he turns to the old woman with both arms open, ready to carry anything; she lifts her very small bronze pot. Avoid: her speaking.
@@ -85,7 +85,7 @@ The characters are exactly as in image_2: the tiny old woman and Anh Tư.
 
 RHYTHM: the smallest pot for her, the biggest furniture for him. If Anh Tư speaks, it is wrong.
 ONE VOICE RULE - VERY IMPORTANT: only the old woman's mouth moves; Anh Tư's mouth stays closed.
-SCROLL RULE - VERY IMPORTANT: the camera stays side-on and drifts slowly sideways from right to left; it never turns.
+SCROLL RULE - VERY IMPORTANT: the camera stays side-on and drifts slowly sideways from right to left; it never turns. Strict 90-degree side profile parallel tracking, never drifting behind the characters. All left/right directions are from the viewer's perspective.
 
 0-3s, side-on medium shot: the old woman speaks briskly, holding up her very small bronze pot in one hand and patting the tall cupboard with the other. Avoid: anger.
 3-7s, Anh Tư crouches, she helps him tie the cupboard onto his back with rope straps, still talking, wagging one finger at a corner of the cupboard as she says not to scratch it. Avoid: the cupboard breaking.
@@ -107,11 +107,13 @@ The characters are exactly as in image_2: Anh Tư carrying the tall wooden cupbo
 
 RHYTHM: a whole street walking forward, one man walking sideways. If Anh Tư walks forward like everyone else, it is wrong.
 CRAB RULE - VERY IMPORTANT: Anh Tư moves sideways along the lane, his face and chest always toward the camera, the cupboard on his back brushing the eaves.
-SCROLL RULE - VERY IMPORTANT: the camera tracks sideways from right to left at his pace, parallel to the street; it never turns.
+SCROLL RULE - VERY IMPORTANT: the camera tracks sideways from right to left at his pace, parallel to the street; it never turns. Strict 90-degree side profile parallel tracking, never drifting behind the characters. All left/right directions are from the viewer's perspective.
 
-0-3s, side-on: everyone in the narrow lane walks left with baskets and poles; Anh Tư steps out of the gate, the cupboard's top corners catch between two low eaves; he turns and starts to shuffle sideways, talking to the camera. Avoid: roofs breaking.
+SETTING RULE - VERY IMPORTANT: the lane is a narrow path along the edge of a wide village pond: a row of houses with low tiled eaves on the far side, open pond water on the near side; the camera tracks along the open pond side, never inside the lane.
+
+0-3s, side-on across the pond edge: everyone on the narrow lane walks left with baskets and poles; Anh Tư steps out of the gate, the cupboard's top corners catch under the low eaves; he turns and starts to shuffle sideways, talking to the camera. Avoid: roofs breaking.
 3-7s, the camera tracks with him: he crab-walks steadily sideways, the cupboard scraping gently along the eaves of house after house; a man with a shoulder pole behind him patiently turns sideways too, then another, then a woman with a basket, a small line of people crab-walking behind him. Avoid: pushing; anger.
-7-10s, the lane widens; the people behind him straighten up and walk on normally past him; only Anh Tư keeps shuffling sideways, flat-faced, eyes on the camera. Avoid: grinning; any cut.
+7-10s, the path opens onto the main street; the people behind him straighten up and walk on normally past him; only Anh Tư keeps shuffling sideways, flat-faced, eyes on the camera. Avoid: grinning; any cut.
 
 Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Ngõ thì hẹp, chạn thì to. Cả phố đi xuôi, mình em… đi ngang như con cua." The same warm, slightly husky Northern voice, dry humor. Nobody else speaks. Under it: wood scraping softly on tiles in rhythm, bowls clinking with each sideways step, shuffling feet, the playful flute with a little bouncing drum.
 
@@ -129,6 +131,7 @@ The characters are exactly as in image_2: Anh Tư with the cupboard, and the tin
 
 RHYTHM: the slowest-looking person in the city is the fastest. If the old woman runs unnaturally or speaks, it is wrong.
 ONE VOICE RULE - VERY IMPORTANT: only Anh Tư speaks; the old woman only waves.
+SCROLL RULE - VERY IMPORTANT: until 7s the camera tracks sideways from right to left in strict 90-degree side profile parallel tracking, never drifting behind the characters. All left/right directions are from the viewer's perspective.
 ENDING RULE - VERY IMPORTANT: the clip ends high above: the whole main street of Thăng Long as one long gouache painting, everyone flowing toward the river and the boats, the tiny old woman already near the landing, and Anh Tư a tiny figure far behind, still sideways under his cupboard.
 
 0-4s, side-on: Anh Tư comes out onto the main street, sweating, talking to the camera; the tiny old woman trots past him with quick little steps, chewing betel, her small pot under her arm, and pulls ahead through the crowd. Avoid: her face in close-up.
