@@ -14,15 +14,15 @@
 - Câu chốt cả loạt (Anh Tư, tập 9): "Mười năm em cầm giáo. Đến ngày thắng… em lại cầm cái đục, đóng thuyền cho giặc về."
 
 **Khác Mông Cổ ở chỗ nào:**
-- Mông Cổ là **một mùa đông**: dồn nhanh, rút lui rồi phản công. Lam Sơn là **mười năm**: thua nhiều trước khi thắng. Ở đây, Anh Tư già đi qua từng tập (tóc điểm bạc ở tập 10).
+- Mông Cổ là **một mùa đông**: dồn nhanh, rút lui rồi phản công. Lam Sơn là **mười năm**: thua nhiều trước khi thắng. Anh Tư và cai đội **vẫn y nguyên** (hai nhân vật xuyên không của kênh, không già đi).
 - **Vũ khí mới: chữ.** Nguyễn Trãi viết thư gọi hàng các thành, rồi viết Bình Ngô đại cáo. Anh Tư không biết chữ (đã gài từ Mông Cổ C7) mà cả loạt thắng bằng chữ. Đây là dòng hài chạy suốt.
 
 ## Nhân vật
 
-- **Anh Tư:** cùng gương mặt như loạt Mông Cổ (theo lệ cũ của kênh: mỗi loạt là một đời con cháu). Lúc đầu là người đốn củi ở Lam Sơn, theo nghĩa quân từ ngày đầu.
+- **Anh Tư:** nhân vật xuyên không của kênh, vẫn là Anh Tư của loạt Mông Cổ, **không già đi, không đổi tính**. Ở loạt này anh rơi vào Lam Sơn đúng lúc đang đốn củi và theo nghĩa quân từ ngày đầu.
   - Dùng mô tả mới: sẹo lông mày trái, ria mỏng, răng đen, mặt tỉnh. **Bỏ mô tả cũ** "răng cửa mẻ, cười toe" trong các tập Lam Sơn cũ.
-  - Câu nối loạt: "Ông cố em kể ngày xưa đánh Mông Cổ mất cái nồi. Đời em… mất luôn cả cái làng."
-- **Cai đội:** cùng gương mặt, xưng "tao", gọi "mày". Ở loạt này ông là thợ rèn trong làng trước khi thành cai đội.
+  - Câu nối loạt: "Lần trước đánh Mông Cổ, em mất cái nồi. Lần này em đeo sẵn ống cơm lam… cho chắc."
+- **Cai đội:** nhân vật xuyên không như Anh Tư, vẫn y nguyên như loạt Mông Cổ, xưng "tao", gọi "mày".
 - **Lê Lợi, Nguyễn Trãi, các tướng (Lê Lai, Nguyễn Chích, Trần Nguyên Hãn…):** người thật. Chỉ thấy xa hoặc từ phía sau, **không nói**. Lời của các ông do dẫn chuyện thuật lại.
 - **Quân Minh:** không tên, nhìn bằng con mắt cảm thông (lính trẻ nhớ nhà, tù binh được cho ăn). Tướng Minh chỉ nhắc khi cần, không đặt tên trên hình.
 
@@ -47,7 +47,7 @@ Giữ khung đã duyệt ở Mông Cổ:
 | Clip | Hình | Lời |
 |---|---|---|
 | 1 | Rừng Lam Sơn rạng sáng, mười mấy bóng người đứng quanh đống lửa nhỏ, nhìn từ xa | Dẫn chuyện: "Năm một nghìn bốn trăm mười tám, ở núi rừng Lam Sơn, mười mấy người thề đánh đuổi giặc Minh." |
-| 2 | Phơi sáng kép: bóng Anh Tư trẻ, bên trong là mười năm trận mạc, cắt dần sang Anh Tư tóc điểm bạc | Anh Tư: "Mười năm. Em đi từ cái rìu đốn củi… đến cái đục đóng thuyền." |
+| 2 | Phơi sáng kép: bóng Anh Tư, bên trong là mười năm trận mạc nối nhau (rừng, ruộng lầy, ải núi, bến thuyền) | Anh Tư: "Mười năm. Em đi từ cái rìu đốn củi… đến cái đục đóng thuyền." |
 | 3 | Bến sông, hàng trăm chiếc thuyền mới đóng, quân Minh lên thuyền về nước | Dẫn chuyện: "Và trận cuối cùng… kết thúc bằng một lễ thề, và năm trăm chiếc thuyền." |
 
 **Hook:** `Thắng giặc / rồi đóng thuyền / tiễn giặc về`
@@ -67,7 +67,7 @@ Giữ khung đã duyệt ở Mông Cổ:
 | C7 | **Ải Chi Lăng** | tháng 10/1427 | Viện binh nhà Minh từ Quảng Tây kéo sang. Nghĩa quân giả thua, nhử vào ải hẹp, phục voi và quân hai bên núi. **Đỉnh trận của loạt** | **Cẩu rất cao lộ thế ải**, quay chậm lúc phục binh đứng dậy | AT: "Em được giao chạy thua. Chạy thì em giỏi, khó nhất là… phải chạy cho giống thật." / CĐ: "Chạy chậm thôi! Mày chạy nhanh quá, giặc không theo kịp thì hỏng cả kế." | A: trận Chi Lăng. Tướng Minh tử trận **chỉ nhắc bằng lời**. Ý lấy từ tập cũ `pov-nguoi-binh-thuong/tap-4`, `tran-danh-noi-tieng/tap-5` |
 | C8 | **Xương Giang** | tháng 10–11/1427 | Phần viện binh còn lại bị chặn ở Xương Giang. Đạo viện binh thứ hai nghe tin cũng rút. Tù binh Minh ngồi chờ, Anh Tư chia ống cơm lam | **Tracking ngang** trên cánh đồng rộng, kết bằng cận tay đưa ống cơm | AT: "Tù binh này trẻ hơn em. Nó nhìn ống cơm của em… như em nhìn nhà người ta hồi đói." / CĐ: "Cho thì cho, đừng cho cả ống. Mai mày ăn bằng gì?" | A: trận Xương Giang |
 | C9 | **Đóng thuyền tiễn giặc** | tháng 12/1427 | Hội thề Đông Quan. Lê Lợi cho quân Minh về nước, cấp thuyền, ngựa, lương. Anh Tư đóng thuyền suốt đêm. Cao trào: sáng ra bến sông đầy thuyền mới, quân Minh lên thuyền | **Cắt khớp tiếng đục** (mỗi nhát đục là một cú cắt sang chiếc thuyền khác), kết cẩu lên cả bến | AT: "Mười năm em cầm giáo. Đến ngày thắng… em lại cầm cái đục, đóng thuyền cho giặc về." / CĐ: "Đóng cho chắc vào. Thuyền mà thủng giữa sông, nó lại bơi ngược về đây thì khổ." | A: Hội thề Đông Quan, cấp thuyền và lương cho quân Minh rút về (*Toàn thư*). Ý lấy từ tập cũ `pov-nguoi-binh-thuong/tap-6` |
-| C10 | **Như nước Đại Việt ta từ trước** | đầu 1428 | Bình Ngô đại cáo được đem đi đọc khắp các làng. Lê Lợi lên ngôi ở Đông Kinh. Kết: Anh Tư tóc điểm bạc đứng bên hồ, cầm ống cơm không, cẩu lên cả kinh thành | **Phơi sáng kép** ở clip kết (bóng Anh Tư, bên trong là mười năm), là clip cách điệu duy nhất | AT: "Em đi đọc rao khắp các làng. Đọc đến chữ Đại Việt… em không cần nhìn giấy nữa." / CĐ: "Mày có biết chữ đâu mà nhìn giấy. Thuộc lòng thì đọc to lên." | A: *Bình Ngô đại cáo*, Lê Lợi lên ngôi năm 1428 |
+| C10 | **Như nước Đại Việt ta từ trước** | đầu 1428 | Bình Ngô đại cáo được đem đi đọc khắp các làng. Lê Lợi lên ngôi ở Đông Kinh. Kết: Anh Tư đứng bên hồ, cầm ống cơm không, cẩu lên cả kinh thành | **Phơi sáng kép** ở clip kết (bóng Anh Tư, bên trong là mười năm), là clip cách điệu duy nhất | AT: "Em đi đọc rao khắp các làng. Đọc đến chữ Đại Việt… em không cần nhìn giấy nữa." / CĐ: "Mày có biết chữ đâu mà nhìn giấy. Thuộc lòng thì đọc to lên." | A: *Bình Ngô đại cáo*, Lê Lợi lên ngôi năm 1428 |
 
 **Bản 40 giây Facebook:** clip 1, 4, 5, 6 như khung chung. Riêng C3 (tập trầm) dùng 1, 2, 5, 6.
 

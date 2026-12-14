@@ -26,7 +26,7 @@ Gốc từ video Bạch Đằng 938 "Cắm cọc cả buổi sáng" (1,7 triệu
    - **Để Muse nói đúng tiếng Việt (từ 27/11/2026):** câu nói đặt **ngay đầu** prompt video bằng `tieng_viet()` (lệnh chỉ nói tiếng Việt, phát âm rõ thanh điệu, đọc đúng từng chữ); lời gửi Muse làm sạch bằng `loi_muse()` (bỏ "…", số thành chữ); không chen chữ tiếng Anh vào lời thoại; prompt gọn (khoảng 350–500 từ, mô tả mặt Anh Tư chỉ khi Anh Tư có mặt); nhạc để rất nhỏ dưới lời. Phụ đề vẫn giữ "…".
    - **Kiểm tra clip Muse (từ 28/11/2026):** anh bỏ clip lẻ (mỗi file dưới 10 MB, đặt tên đúng như plan) vào thư mục Google Drive của tập; em tải về và chạy `tools/kiem_tra_clip.py <thư mục> <tập>.plan.txt`: kiểm độ dài, khung 9:16, có tiếng; Gemini nghe và chép lại lời, so với kịch bản (% khớp chữ, số người nói, giọng, độ rõ, tiếng lạ, cắt cuối câu); xuất tờ 6 khung hình để soát mặt Anh Tư, cờ, chữ, cọc. Clip lỗi thì sửa prompt đúng chỗ (theo các quy định ở file này) và báo anh tạo lại.
    - **Giao file Word có ảnh Anh Tư (từ 26/11/2026):** mỗi tập xuất thêm `content/xuat/word/<tên tập>.docx` bằng `tools/xuat_word.py` (các `_tapN.py` tự gọi), đầu file có ảnh mẫu `content/nhan-vat/anh_tu_ref.png` và ảnh mặt `anh_tu_mat.png`, rồi đủ prompt từng clip. Mô tả gương mặt trong prompt (FACE) khớp với ảnh mẫu này.
-   - Mỗi tập là một đời con cháu, hoặc cùng một người ở cùng thời.
+   - **Anh Tư và cai đội là hai nhân vật xuyên không (anh chốt 14/12/2026):** cùng hai người đi qua mọi chuỗi, mọi thời, để giữ chất hài. **Không già đi, không đổi tính, không đổi gương mặt** giữa các chuỗi; không dùng lệ cũ "mỗi tập là một đời con cháu".
 3. **Mỗi clip đúng một câu chốt ngắn**, đủ để người xem gửi cho bạn bè.
 4. **Vỡ lẽ ở clip cuối:**
    - Cảnh lớn kèm lời người dẫn chuyện nêu sự kiện thật.
