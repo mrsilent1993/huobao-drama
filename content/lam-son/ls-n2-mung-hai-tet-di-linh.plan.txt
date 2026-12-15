@@ -1,0 +1,9 @@
+# Dựng: python3 ../tools/tiktok.py ls-n2-mung-hai-tet-di-linh.plan.txt ls-n2-mung-hai-tet-di-linh.mp4  (giấy cuộn; không phụ đề, không câu cuối; không nhạc nền)
+hook: Lì xì Tết / 1 cục đá mài
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: cat
+
+clip: ls-n2-mung-hai-tet-di-linh-1.mp4 | Lam Sơn · mùng 2 Tết Mậu Tuất 1418
+clip: ls-n2-mung-hai-tet-di-linh-2.mp4 |
+clip: ls-n2-mung-hai-tet-di-linh-3.mp4 |
+clip: ls-n2-mung-hai-tet-di-linh-4.mp4 |

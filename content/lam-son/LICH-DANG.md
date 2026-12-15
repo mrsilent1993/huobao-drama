@@ -36,8 +36,8 @@ Câu cuối của tập 10 Mông Cổ (19h cùng ngày) nối sang: Anh Tư ôm 
 |---|---|---|---|---|---|
 | **Thứ Tư 30/12** | 12h | Nhỏ 1 · Tóc em cũng bị quản | góc nhìn thứ nhất | thời thuộc Minh | ✅ `ls-n1-toc-em-cung-bi-quan.md` |
 | | 19h | Chính 1 · Mười chín bát cơm | chuyển nét, ánh lửa | Hội thề Lũng Nhai 1416 | ✅ `ls-c1-muoi-chin-bat-com.md` |
-| **Thứ Năm 31/12** | 12h | Nhỏ 2 · Mùng hai Tết đi lính | giấy cuộn | 1418 | ⏳ |
-| | 19h | Chính 2 · Mùng hai Tết ở Lam Sơn | khói lướt xóa cảnh | mùng 2 Tết Mậu Tuất (7/2/1418) | ⏳ |
+| **Thứ Năm 31/12** | 12h | Nhỏ 2 · Mùng hai Tết đi lính | giấy cuộn | 1418 | ✅ `ls-n2-mung-hai-tet-di-linh.md` |
+| | 19h | Chính 2 · Mùng hai Tết ở Lam Sơn | khói lướt xóa cảnh | mùng 2 Tết Mậu Tuất (7/2/1418) | ✅ `ls-c2-mung-hai-tet-o-lam-son.md` |
 | **Thứ Sáu 1/1/2027** | 12h | Nhỏ 3 · Đào củ trên Chí Linh | cắt giấy nhiều lớp | 1418–1423 | ⏳ |
 | | 19h | Chính 3 · Lương hết trên núi Chí Linh | bóng đen ngược sáng | 1418–1423 | ⏳ |
 | **Thứ Bảy 2/1** | 12h | Nhỏ 4 · Ống cơm lam | sơn mài | 1418–1419 | ⏳ |
