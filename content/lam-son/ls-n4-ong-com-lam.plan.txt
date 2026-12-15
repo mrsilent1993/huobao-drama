@@ -1,0 +1,9 @@
+# Dựng: python3 ../tools/tiktok.py ls-n4-ong-com-lam.plan.txt ls-n4-ong-com-lam.mp4  (sơn mài; không phụ đề, không câu cuối; không nhạc nền)
+hook: Cơm dính vỏ / em ăn luôn ống
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: cat
+
+clip: ls-n4-ong-com-lam-1.mp4 | Lam Sơn · năm 1418
+clip: ls-n4-ong-com-lam-2.mp4 |
+clip: ls-n4-ong-com-lam-3.mp4 |
+clip: ls-n4-ong-com-lam-4.mp4 |

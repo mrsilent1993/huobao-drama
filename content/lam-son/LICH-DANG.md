@@ -40,8 +40,8 @@ Câu cuối của tập 10 Mông Cổ (19h cùng ngày) nối sang: Anh Tư ôm 
 | | 19h | Chính 2 · Mùng hai Tết ở Lam Sơn | khói lướt xóa cảnh | mùng 2 Tết Mậu Tuất (7/2/1418) | ✅ `ls-c2-mung-hai-tet-o-lam-son.md` |
 | **Thứ Sáu 1/1/2027** | 12h | Nhỏ 3 · Đào củ trên Chí Linh | cắt giấy nhiều lớp | 1418–1423 | ✅ |
 | | 19h | Chính 3 · Lương hết trên núi Chí Linh | bóng đen ngược sáng | 1418–1423 | ✅ |
-| **Thứ Bảy 2/1** | 12h | Nhỏ 4 · Ống cơm lam | sơn mài | 1418–1419 | ⏳ |
-| | 19h | Chính 4 · Người mặc áo bào | tele xa, nhòe sang nét | Lê Lai cứu chúa, 1418 hoặc 1419 | ⏳ |
+| **Thứ Bảy 2/1** | 12h | Nhỏ 4 · Ống cơm lam | sơn mài | 1418–1419 | ✅ |
+| | 19h | Chính 4 · Người mặc áo bào | tele xa, nhòe sang nét | Lê Lai cứu chúa, 1418 hoặc 1419 | ✅ |
 | **Chủ Nhật 3/1** | 12h | Nhỏ 5 · Trồng lúa mùa hòa | rối nước | tạm hòa 1423 | ⏳ |
 | | 19h | Chính 5 · Đi ngược vào Nghệ An | bản đồ đồng mức + flycam | 1423–1425 | ⏳ |
 | **Thứ Hai 4/1** | 12h | Nhỏ 6 · Vác lương qua đèo | mô hình giấy đồng mức | tháng 9/1426 | ⏳ |

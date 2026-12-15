@@ -1,0 +1,14 @@
+# Dựng: python3 ../tools/tiktok.py ls-c4-nguoi-mac-ao-bao.plan.txt ls-c4-nguoi-mac-ao-bao.mp4  (6 clip; không phụ đề, không câu cuối; không nhạc nền)
+hook: 1 tấm áo bào / đổi 1 mạng người
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: fade 0.4
+
+clip: ls-c4-nguoi-mac-ao-bao-1.mp4 | Núi Chí Linh · khoảng 1418–1419
+clip: ls-c4-nguoi-mac-ao-bao-2.mp4 |
+clip: ls-c4-nguoi-mac-ao-bao-3.mp4 |
+clip: ls-c4-nguoi-mac-ao-bao-4.mp4 |
+clip: ls-c4-nguoi-mac-ao-bao-5.mp4 |
+clip: ls-c4-nguoi-mac-ao-bao-6.mp4 |  | chuyen=fadeblack:0.6
+
+chu: 3 | 2.0-5.0 | Quân Minh vây núi | tong
+chu: 5 | 1.0-4.0 | Cánh quân của Lê Lai | ly
