@@ -1,0 +1,9 @@
+# Dựng: python3 ../tools/tiktok.py ls-n5-canh-hai-dau.plan.txt ls-n5-canh-hai-dau.mp4  (tranh cát; không phụ đề, không câu cuối; không nhạc nền)
+hook: Canh 2 phía / có 1 cái cổ
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: cat
+
+clip: ls-n5-canh-hai-dau-1.mp4 | Khôi Huyện · năm 1422
+clip: ls-n5-canh-hai-dau-2.mp4 |
+clip: ls-n5-canh-hai-dau-3.mp4 |
+clip: ls-n5-canh-hai-dau-4.mp4 |

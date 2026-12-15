@@ -1,4 +1,4 @@
-# Lam Sơn 1416–1428 · bản 12 lớn + 12 nhỏ (đề xuất 15/12/2026, chờ anh duyệt)
+# Lam Sơn 1416–1428 · bản 12 lớn + 12 nhỏ (áp dụng từ tập 5, 15/12/2026)
 
 **So với bản 10 + 10:** thêm 2 ngày, lịch chạy **30/12/2026 → 10/1/2027**.
 - Thêm tập chính **"Kẹp giữa hai đầu"** (Khôi Huyện 1422) và **"Thành Xương Giang"** (tháng 4/1427).
@@ -65,7 +65,7 @@
 ## Ngày 5 · Chủ Nhật 3/1 · năm 1422 · MỚI
 
 **Nhỏ 5 · Canh hai đầu** · **tranh cát** trên bàn kính sáng, quét cát đổi cảnh · hook `Canh 2 phía / có 1 cái cổ`
-- "Cai đội giao em canh phía trước. Năm phút sau giao thêm phía sau. Cổ em giờ quay như con cú." (21)
+- "Cai đội giao em canh phía trước. Một lát sau giao thêm phía sau. Cổ em giờ quay như con cú." (21)
 - "Hỏi phía nào nguy hiểm hơn à? Phía nào em vừa quay lưng lại… phía ấy nguy hiểm hơn." (19)
 - "Em xin thêm một đôi mắt sau gáy. Cai đội bảo: mắt thì không có, có cái nón đội ngược." (20)
 - Chốt: "Đêm ấy em ngủ ngồi, quay lưng vào lưng thằng bạn. Hai đứa thành một người… có hai mặt." (19)

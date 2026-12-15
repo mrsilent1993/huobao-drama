@@ -2,12 +2,12 @@
 
 **Anh chốt 14/12/2026:** Mông Cổ xong là vào thẳng Lam Sơn, không chen video khác.
 
-**Thời gian:** trailer 21h thứ Ba 29/12/2026, rồi 20 tập từ thứ Tư 30/12/2026 đến thứ Sáu 8/1/2027.
+**Thời gian:** trailer 21h thứ Ba 29/12/2026, rồi 24 tập từ thứ Tư 30/12/2026 đến Chủ Nhật 10/1/2027 (bản 12 lớn + 12 nhỏ, áp dụng từ tập 5).
 - 12h trưa: tập nhỏ (4 clip, khoảng 40 giây).
 - 19h tối: tập chính (6 clip, khoảng 60 giây; Facebook đăng bản 40 giây).
 - Đăng cùng giờ trên TikTok, YouTube Shorts, Facebook.
 
-**Nội dung từng tập:** `BANG-KE-DE-XUAT.md` (bản gộp 14/12, chờ anh duyệt 4 câu hỏi cuối file). Lịch này tính theo quy mô 10 lớn + 10 nhỏ + trailer.
+**Nội dung từng tập:** `BANG-KE-DE-XUAT.md` (bản gộp 14/12, chờ anh duyệt 4 câu hỏi cuối file). Lịch này tính theo bản 12 lớn + 12 nhỏ + trailer (`DANH-SACH-12-TAP.md`).
 
 ## Dòng thời gian cả kênh
 
@@ -19,8 +19,8 @@
 | 19/12, 21h | Trailer Mông Cổ "Đại bàng từ phương bắc" |
 | 20/12 → 29/12 | Mông Cổ 1258, 20 tập |
 | **29/12, 21h** | **Trailer Lam Sơn "Mười chín người"** (sau tập cuối Mông Cổ) |
-| **30/12 → 8/1/2027** | **Lam Sơn 1418–1428, 20 tập** |
-| từ 9/1/2027 | Các video còn chờ (xem cuối file) |
+| **30/12 → 10/1/2027** | **Lam Sơn 1416–1428, 24 tập** |
+| từ 11/1/2027 | Các video còn chờ (xem cuối file) |
 
 ## Trailer
 
@@ -30,7 +30,7 @@
 
 Câu cuối của tập 10 Mông Cổ (19h cùng ngày) nối sang: Anh Tư ôm cái nồi, cẩu lên chợ Tết. Hai tiếng sau là trailer Lam Sơn; tập nhỏ 4 "Ống cơm lam" nhắc lại: "Nồi của em bị mất ở trận trước. Giờ em nấu bằng cái ống".
 
-## 20 tập (bản gộp 14/12: tập nhỏ hài hoàn toàn, tập chính 1–2 cảnh hài)
+## 24 tập (bản 12 + 12: tập nhỏ hài hoàn toàn, tập chính 1–2 cảnh hài)
 
 | Ngày | Giờ | Tập | Phong cách / kỹ thuật | Mốc sử | Kịch bản |
 |---|---|---|---|---|---|
@@ -42,20 +42,24 @@ Câu cuối của tập 10 Mông Cổ (19h cùng ngày) nối sang: Anh Tư ôm 
 | | 19h | Chính 3 · Lương hết trên núi Chí Linh | bóng đen ngược sáng | 1418–1423 | ✅ |
 | **Thứ Bảy 2/1** | 12h | Nhỏ 4 · Ống cơm lam | sơn mài | 1418–1419 | ✅ |
 | | 19h | Chính 4 · Người mặc áo bào | tele xa, nhòe sang nét | Lê Lai cứu chúa, 1418 hoặc 1419 | ✅ |
-| **Chủ Nhật 3/1** | 12h | Nhỏ 5 · Trồng lúa mùa hòa | rối nước | tạm hòa 1423 | ⏳ |
-| | 19h | Chính 5 · Đi ngược vào Nghệ An | bản đồ đồng mức + flycam | 1423–1425 | ⏳ |
-| **Thứ Hai 4/1** | 12h | Nhỏ 6 · Vác lương qua đèo | mô hình giấy đồng mức | tháng 9/1426 | ⏳ |
-| | 19h | Chính 6 · Ruộng lầy Tốt Động | từ sát bùn lên chân trời | tháng 11/1426 | ⏳ |
-| **Thứ Ba 5/1** | 12h | Nhỏ 7 · Chữ em xấu lắm | stop-motion giấy vò | 1427 | ⏳ |
-| | 19h | Chính 7 · Bắn thư thay tên | bay theo mũi tên | 1427, vây Đông Quan | ⏳ |
-| **Thứ Tư 6/1** | 12h | Nhỏ 8 · Đào hố chờ giặc | gạch đồ chơi | tháng 10/1427 | ⏳ |
-| | 19h | Chính 8 · Ải Chi Lăng (đỉnh trận) | ống dài nén cảnh, máy thấp | tháng 10/1427 | ⏳ |
-| **Thứ Năm 7/1** | 12h | Nhỏ 9 · Đếm thuyền cho giặc về | đồ chơi gỗ | tháng 12/1427 | ⏳ |
-| | 19h | Chính 9 · Đóng thuyền tiễn giặc | cắt khớp tiếng đục | Hội thề Đông Quan, 12/1427 | ⏳ |
-| **Thứ Sáu 8/1** | 12h | Nhỏ 10 · Tắm voi trước ngày vui | tranh thêu | đầu 1428 | ⏳ |
-| | 19h | Chính 10 · Như nước Đại Việt ta từ trước (tập cuối) | một cú máy liền + phơi sáng kép | Bình Ngô đại cáo, 1428 | ⏳ |
+| **Chủ Nhật 3/1** | 12h | Nhỏ 5 · Canh hai đầu | tranh cát | Khôi Huyện 1422 | ✅ `ls-n5-canh-hai-dau.md` |
+| | 19h | Chính 5 · Kẹp giữa hai đầu | máy buộc trước ngực | Khôi Huyện 1422 | ✅ `ls-c5-kep-giua-hai-dau.md` |
+| **Thứ Hai 4/1** | 12h | Nhỏ 6 · Trồng lúa mùa hòa | rối nước | tạm hòa 1423 | ⏳ |
+| | 19h | Chính 6 · Đi ngược vào Nghệ An | bản đồ đồng mức + flycam | 1423–1425 | ⏳ |
+| **Thứ Ba 5/1** | 12h | Nhỏ 7 · Vác lương qua đèo | mô hình giấy đồng mức | tháng 9/1426 | ⏳ |
+| | 19h | Chính 7 · Ruộng lầy Tốt Động | từ sát bùn lên chân trời | tháng 11/1426 | ⏳ |
+| **Thứ Tư 6/1** | 12h | Nhỏ 8 · Chữ em xấu lắm | stop-motion giấy vò | 1427 | ⏳ |
+| | 19h | Chính 8 · Bắn thư thay tên | bay theo mũi tên | 1427, vây Đông Quan | ⏳ |
+| **Thứ Năm 7/1** | 12h | Nhỏ 9 · Gác thành Xương Giang | bút chì lật trang | tháng 4/1427 | ⏳ |
+| | 19h | Chính 9 · Thành Xương Giang | cẩu vượt tường thành | tháng 4/1427 | ⏳ |
+| **Thứ Sáu 8/1** | 12h | Nhỏ 10 · Đào hố chờ giặc | gạch đồ chơi | tháng 10/1427 | ⏳ |
+| | 19h | Chính 10 · Ải Chi Lăng (đỉnh trận) | ống dài nén cảnh, máy thấp | tháng 10/1427 | ⏳ |
+| **Thứ Bảy 9/1** | 12h | Nhỏ 11 · Đếm thuyền cho giặc về | đồ chơi gỗ | tháng 12/1427 | ⏳ |
+| | 19h | Chính 11 · Đóng thuyền tiễn giặc | cắt khớp tiếng đục | Hội thề Đông Quan, 12/1427 | ⏳ |
+| **Chủ Nhật 10/1** | 12h | Nhỏ 12 · Tắm voi trước ngày vui | tranh thêu | đầu 1428 | ⏳ |
+| | 19h | Chính 12 · Như nước Đại Việt ta từ trước (tập cuối) | một cú máy liền + phơi sáng kép | Bình Ngô đại cáo, 1428 | ⏳ |
 
-Mỗi tập nhỏ trưa mở đường cho tập chính tối cùng ngày. Hai truyền thuyết (lá cây có chữ, trả gươm) tách thành ngoại truyện, chờ xếp từ 9/1/2027.
+Mỗi tập nhỏ trưa mở đường cho tập chính tối cùng ngày. Hai truyền thuyết (lá cây có chữ, trả gươm) tách thành ngoại truyện, chờ xếp từ 11/1/2027.
 
 ## Hạn viết và dựng
 
@@ -72,9 +76,9 @@ Lịch dựng chồng lên 10 ngày đăng Mông Cổ (20–29/12), nên anh ph�
 
 ## Ngày mùng 2 Tết (7/2/2027)
 
-Lam Sơn khởi nghĩa mùng 2 Tết Mậu Tuất. Mùng 2 Tết Đinh Mùi là 7/2/2027 (quy đổi cần tra lại). Loạt chính đã xong từ 8/1. Ngày này em đề xuất một video riêng "Lam Sơn trong 40 giây" (tổng kết cả loạt), ghim đầu trang.
+Lam Sơn khởi nghĩa mùng 2 Tết Mậu Tuất. Mùng 2 Tết Đinh Mùi là 7/2/2027 (quy đổi cần tra lại). Loạt chính đã xong từ 10/1. Ngày này em đề xuất một video riêng "Lam Sơn trong 40 giây" (tổng kết cả loạt), ghim đầu trang.
 
-## Các video còn chờ (từ 9/1/2027, chờ anh xếp)
+## Các video còn chờ (từ 11/1/2027, chờ anh xếp)
 
 - **2 ngoại truyện truyền thuyết Lam Sơn**: "Lá cây có chữ", "Trả gươm" (`lam-son/BANG-KE-DE-XUAT.md` mục 7).
 - **Ngoại truyện con ngựa** (lớn + nhỏ, nối Mông Cổ).
