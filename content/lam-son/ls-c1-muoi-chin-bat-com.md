@@ -8,8 +8,9 @@
 - Cảnh thật điện ảnh, đêm rừng Lũng Nhai, **ánh lửa là nguồn sáng duy nhất**.
 - **Kỹ thuật chủ đạo:** chuyển nét (#64) từ bát cơm sang các bóng người ngồi quanh lửa ở xa (clip 4). Mở tập cẩu từ nồi cơm trên bếp lửa (vật mốc tiền cảnh); kết tập cẩu lên (#33) từ đống lửa lên cả cánh rừng, Anh Tư tí hon.
 - **Cao trào** ở clip 5: lời thề, mười chín bóng người từ phía sau trước ngọn lửa.
-- **Cảnh hài (2):** clip 2–3 (cai đội dặn đủ mười chín bát, Anh Tư đếm bằng ngón tay rồi ngón chân) và clip 6 (xin ghi tên vào nồi cơm). Clip 1, 4, 5 nghiêm.
+- **Cảnh hài (2):** clip 2–3 (cai đội dặn đủ mười chín bát, Anh Tư gõ muôi đếm từng bát, đếm lạc phải đếm lại) và clip 6 (xin ghi tên vào nồi cơm). Clip 1, 4, 5 nghiêm.
 - **Không nhạc nền** (luật riêng loạt Lam Sơn); chỉ tiếng lửa, tiếng rừng, tiếng người.
+- **Luật đếm:** cảnh đếm chỉ gõ muôi vào từng bát, hàng bát dài tràn ra ngoài khung, không bao giờ đếm bằng ngón tay, ngón chân, không hiện con số chính xác (AI hay vẽ sai số ngón, số vật).
 - Không cờ, không máu, không giết trâu trên hình, không đuốc rước. Lê Lợi và các tướng **chỉ thấy từ phía sau hoặc rất xa, không nói, không lộ mặt**.
 
 **Chữ trên hình:** không phụ đề, không câu cuối màn hình. Giữ hook, chữ mốc, ô chú thích phe.
@@ -29,7 +30,7 @@
 |---|---|---|---|---|
 | 1 | Cẩu từ nồi cơm trên bếp lửa lên tán rừng đêm; bóng người lần lượt tới | Dẫn chuyện | Năm một nghìn bốn trăm mười sáu, giữa rừng Lũng Nhai, có những người lặng lẽ tìm đến gặp nhau trong đêm. | 22 |
 | 2 | 😄 Bếp lửa, hàng bát trên lá chuối, cai đội ngồi xổm dặn | Cai đội | Thằng Tư! Nấu đủ mười chín bát. Thiếu một bát là thiếu một người, tao không đứng ra nhận đâu. | 20 |
-| 3 | 😄 Anh Tư đếm bát bằng ngón tay, hết ngón tay chuyển sang ngón chân | Anh Tư | Mười chín bát thôi mà. Em đếm kỹ lắm, thiếu một bát là có một bác phải… thề chay. | 19 |
+| 3 | 😄 Anh Tư gõ muôi đếm từng bát; tia lửa nổ làm đếm lạc, quay muôi về bát đầu đếm lại | Anh Tư | Mười chín bát thôi mà. Em đếm kỹ lắm, thiếu một bát là có một bác phải… thề chay. | 19 |
 | 4 | Anh Tư bưng cơm; chuyển nét từ bát cơm sang vòng người quanh lửa | Anh Tư | Em bưng cơm ra, không dám nhìn mặt ai. Các bác ngồi quanh lửa, nói nhỏ như sợ rừng nghe thấy. | 21 |
 | 5 | **Cao trào:** mười chín bóng người từ phía sau đứng dậy trước ngọn lửa, cùng thề | Dẫn chuyện | Mười chín người cùng thề: sống chết có nhau, đồng lòng đánh đuổi giặc Minh, cứu nước cứu dân. | 19 |
 | 6 | 😄 Anh Tư cạo nồi cháy; cẩu lên cả cánh rừng | Anh Tư | Mai này sử ghi tên các bác. Em không dám xin gì… chỉ xin ghi tên em vào cái nồi cơm. | 21 |
@@ -86,15 +87,15 @@ RHYTHM: a gruff man who treats a row of rice bowls like a roll call. If anyone g
 ONE VOICE RULE - VERY IMPORTANT: only the squad leader's mouth moves; Anh Tư's mouth stays closed.
 
 0-4s: the squad leader taps the ladle along the row of bowls one by one and speaks low and hard to Anh Tư, keeping his voice down. Avoid: shouting.
-4-7s: he holds up one finger in front of Anh Tư's nose, a warning; Anh Tư nods fast, hugging the clay pot. Avoid: slapstick.
-7-10s: the squad leader glances back at the ring of figures around the big fire, out of focus, then back at Anh Tư, who stares at the bowls, lips moving silently as he starts counting. Avoid: faces of the seated men.
+4-7s: he raps the ladle once, hard, on the rim of the clay pot in Anh Tư's arms, a warning; Anh Tư nods fast, hugging the pot. Avoid: slapstick; raised fingers.
+7-10s: the squad leader glances back at the ring of figures around the big fire, out of focus, then back at Anh Tư, who stares at the long row of bowls running out of the frame, lips moving silently. Avoid: faces of the seated men; counting on fingers.
 
 Audio: only the squad leader speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Thằng Tư! Nấu đủ mười chín bát. Thiếu một bát là thiếu một người, tao không đứng ra nhận đâu." His voice: a gruff, gravelly male voice around 45, Northern accent, low and stern, half whisper. Nobody else speaks. Under it: crackling fire, the ladle tapping clay bowls, crickets, low murmurs far behind. No music.
 
 Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, slow push-in, fine 35mm film grain, real skin with sweat and soot, firelight as the only light source, warm amber against deep forest green and black. Natural small reactions, no grinning. NO metal helmets, NO Chinese Song, Ming or Qing costumes, no flags, no torches, no blood, no children, no text, no watermark.
 ```
 
-## Clip 3 · Đếm bằng ngón chân
+## Clip 3 · Gõ muôi đếm bát, đếm lạc
 
 File Muse: `ls-c1-muoi-chin-bat-com-3.mp4` · Ảnh khung đầu: `ls-c1-muoi-chin-bat-com-2-cuoi.png` · Đính kèm: `anh_tu_ref.png`
 
@@ -103,14 +104,15 @@ Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, th
 
 Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot.
 
-RHYTHM: ten fingers are not enough for nineteen bowls. If he grins, winks, or anyone else speaks, it is wrong.
+RHYTHM: a man who counts very carefully, loses count, and starts again. If he grins, winks, or anyone else speaks, it is wrong.
+COUNTING RULE - VERY IMPORTANT: he counts ONLY by tapping the bowls one by one with the wooden ladle; he never counts on his fingers or toes and never holds up fingers; the row of identical bowls is too long to be seen whole and runs out of the frame, so no exact number of bowls is ever shown.
 ONE VOICE RULE - VERY IMPORTANT: only Anh Tư's mouth moves.
 
-Shot 1, 0-3.5s, medium shot: Anh Tư squats over the row of bowls, touching each with a fingertip, counting on his fingers, talking to the camera in a whisper. Avoid: grinning.
-Shot 2, 3.5-6.5s, hard cut, close-up low on the ground: his fingers run out; he sits down, pulls one bare foot forward and keeps counting on his toes, touching each toe, the bowls steaming beside it. Avoid: cartoon exaggeration.
-Shot 3, 6.5-10s, hard cut, medium shot: he finishes, looks up at the camera with a dead-serious, flat face, holding up one finger and one bare foot. Avoid: grinning; the squad leader in frame.
+Shot 1, 0-3.5s, low side shot along the row: Anh Tư moves along the long row of steaming bowls on the banana leaf, tapping each bowl once with the ladle, lips moving, whispering to the camera. Avoid: grinning; fingers raised.
+Shot 2, 3.5-6.5s, hard cut, close-up on the ladle over the bowls: a spark pops loudly from the fire; the ladle freezes in mid-air above one bowl; it hovers, unsure, then slowly travels all the way back to the first bowl of the row. Avoid: cartoon exaggeration.
+Shot 3, 6.5-10s, hard cut, medium shot: he starts tapping again from the beginning, faster now, then stops and looks up at the camera with a dead-serious, flat face, the ladle still raised. Avoid: grinning; the squad leader in frame.
 
-Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Mười chín bát thôi mà. Em đếm kỹ lắm, thiếu một bát là có một bác phải… thề chay." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, hushed, deadpan. Nobody else speaks. Under it: fire crackling, a fingertip tapping clay, crickets. No music.
+Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Mười chín bát thôi mà. Em đếm kỹ lắm, thiếu một bát là có một bác phải… thề chay." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, hushed, deadpan. Nobody else speaks. Under it: fire crackling, the soft tock of the wooden ladle on clay, one loud spark pop at 3.5s, crickets. No music.
 
 Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, real skin with sweat and soot, firelight as the only light source, warm amber against deep forest green and black. Natural small reactions, no grinning, no winking. NO Chinese Song, Ming or Qing costumes, no flags, no torches, no blood, no children, no text, no watermark.
 ```
@@ -143,13 +145,13 @@ File Muse: `ls-c1-muoi-chin-bat-com-5.mp4` · Đính kèm: `ls-c1-canh-rung.png`
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic AI historical film, the forest clearing in Lũng Nhai, night, 1416. The clearing is exactly the clearing in image_1. Two shots joined by one hard cut at 5s.
 
-RHYTHM: nineteen quiet people become one decision. If any face is seen clearly, there is blood, an animal sacrifice, a flag or a torch procession, it is wrong.
+RHYTHM: a ring of quiet people becomes one decision. If any face is seen clearly, there is blood, an animal sacrifice, a flag or a torch procession, it is wrong.
 LEADER RULE - VERY IMPORTANT: the leader in the middle is seen only from behind, a dark silhouette against the fire; no one is ever seen from the front.
 
-Shot 1, 0-5s, low wide shot from behind the ring, the big fire in the centre: the figures rise to their feet together, one by one around the circle, until nineteen dark silhouettes stand shoulder to shoulder around the fire; the leader in the middle raises one hand in front of him. Avoid: faces; weapons.
+Shot 1, 0-5s, low wide shot from behind the ring, the big fire in the centre: the figures rise to their feet together, one by one around the circle, until a full ring of dark silhouettes stands shoulder to shoulder around the fire, too many to count; the leader in the middle raises one hand in front of him. Avoid: faces; weapons.
 Shot 2, 5-10s, hard cut, slow push-in from directly behind the leader, very low: past his dark shoulder, the ring of silhouettes all raise one hand together toward the fire; sparks rise into the black canopy; the fire flares. Avoid: the leader's face; shouting mouths.
 
-Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Mười chín người cùng thề: sống chết có nhau, đồng lòng đánh đuổi giặc Minh, cứu nước cứu dân." The same calm, deep Northern narrator, slower and solemn. Nobody on screen speaks. Under it: the fire roaring up, the rustle of many people standing, nineteen hands lifting together, the wind rising in the canopy. No music.
+Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Mười chín người cùng thề: sống chết có nhau, đồng lòng đánh đuổi giặc Minh, cứu nước cứu dân." The same calm, deep Northern narrator, slower and solemn. Nobody on screen speaks. Under it: the fire roaring up, the rustle of many people standing, many hands lifting together, the wind rising in the canopy. No music.
 
 Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, fine 35mm film grain, strong backlight from the fire turning everyone into silhouettes with glowing rims, sparks in the air, warm amber against deep forest green and black. Lam Sơn people: topknots under cloth headbands, brown and indigo cotton, bare feet, NO metal helmets, NO Chinese Song, Ming or Qing costumes. No flags or banners, no torches, no blood, no animals, no children, no text, no watermark.
 ```
@@ -189,7 +191,7 @@ Style: shot on Arri Alexa 35 with an anamorphic 35mm lens, perfectly smooth gran
 
 **Mô tả:**
 ```
-Năm 1416, giữa rừng Lũng Nhai, mười chín người lặng lẽ tìm đến nhau trong đêm và cùng thề đánh đuổi giặc Minh 🔥 Anh Tư chỉ được giao nấu cơm… đếm mười chín bát mà hết ngón tay phải đếm sang ngón chân. Nếu đêm ấy bạn ngồi trong vòng lửa, bạn có dám thề không? 👇
+Năm 1416, giữa rừng Lũng Nhai, mười chín người lặng lẽ tìm đến nhau trong đêm và cùng thề đánh đuổi giặc Minh 🔥 Anh Tư chỉ được giao nấu cơm… đếm mười chín bát mà đếm đi đếm lại ba lần. Nếu đêm ấy bạn ngồi trong vòng lửa, bạn có dám thề không? 👇
 #povlichsu #POV #lichsuvietnam #lamson #khoinghialamson #hoitheLungNhai #leloi #anhtu
 ```
 

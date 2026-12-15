@@ -6,6 +6,8 @@
 - Trận phục kích thắng ở **Lạc Thủy 1418** đưa vào clip 1 tập Chí Linh.
 - Trận diệt viện binh ở Xương Giang (11/1427) kể ở clip 1 tập Hội thề.
 
+**Luật đếm (anh chốt 15/12):** mọi cảnh đếm chỉ đếm bằng vật (gõ muôi, gõ que, vạch than), hàng vật tràn ra ngoài khung; không đếm bằng ngón tay, ngón chân, không giơ ngón tay ra hiệu số.
+
 **Thoại:** mỗi câu một người nói, 16–22 chữ (số trong ngoặc). Câu hài theo kiểu hỏi–đáp ngáo ngơ: Anh Tư tự nhắc câu hỏi rồi đáp tỉnh bơ. Tập nhỏ hài toàn bộ; tập chính chỉ ghi các clip có cảnh hài, các clip còn lại nghiêm.
 
 **Trailer · 21h thứ Ba 29/12 · "Mười chín người"** · hook `Mười chín người / mười năm / đuổi giặc Minh`
@@ -22,7 +24,7 @@
 
 **Chính 1 · Mười chín bát cơm** (Hội thề Lũng Nhai) · chuyển nét từ bát cơm, ánh lửa · hook `19 bát cơm / cho 19 người / thề đánh giặc`
 - Clip 2, cai đội: "Thằng Tư! Nấu đủ mười chín bát. Thiếu một bát là thiếu một người, tao không đứng ra nhận đâu." (20)
-- Clip 3, Anh Tư (gag đếm bằng ngón chân): "Mười chín bát thôi mà. Em đếm kỹ lắm, thiếu một bát là có một bác phải… thề chay." (19)
+- Clip 3, Anh Tư (gag gõ muôi đếm bát, đếm lạc phải đếm lại): "Mười chín bát thôi mà. Em đếm kỹ lắm, thiếu một bát là có một bác phải… thề chay." (19)
 - Clip 6, Anh Tư: "Mai này sử ghi tên các bác. Em không dám xin gì… chỉ xin ghi tên em vào cái nồi cơm." (21)
 
 ## Ngày 2 · Thứ Năm 31/12 · năm 1418
@@ -122,6 +124,7 @@
 - "Em đếm gạch thay đếm ngày. Đếm đến gạch thứ hai trăm, em quên mất mình đếm để làm gì." (20)
 - Chốt: "Ngày thành mở cổng, em nhìn cái cột đầy gạch. Lần đầu tiên em thấy mình… làm được việc to." (20)
 - Món: áo mưa (trong cảnh là áo tơi lá).
+- Luật đếm: cột tre chi chít vạch than, cột cao tràn ra ngoài khung; không hiện đủ con số, không đếm bằng ngón tay.
 
 **Chính 9 · Thành Xương Giang** · **cẩu vượt tường thành** (#37) · hook `Vây 1 thành / chặn 1 con đường`
 - Clip 1, dẫn chuyện: "Năm một nghìn bốn trăm hai mươi bảy, nghĩa quân vây thành Xương Giang, chốt chặn đường viện binh phương Bắc." (21)
@@ -147,6 +150,7 @@
 ## Ngày 11 · Thứ Bảy 9/1 · tháng 11–12/1427
 
 **Nhỏ 11 · Đếm thuyền cho giặc về** · đồ chơi gỗ · hook `Đếm 500 thuyền / sai ở chiếc 499`
+- Luật đếm: Anh Tư gõ que tre vào mũi từng chiếc thuyền gỗ, hàng thuyền tràn ra ngoài khung; không giơ ngón tay, không hiện đủ số thuyền.
 - "Hỏi đếm thuyền xong chưa à? Sai một chiếc rồi. Đêm nay em đếm tiếp… ở trong giấc mơ." (19)
 - "Phát lương cho giặc à? Tay em phát, mắt em tiễn từng gói lương khô… như tiễn người thân." (19)
 - "Tiễn giặc về quê. Hôm qua họ đuổi em khắp núi. Hôm nay em tiễn họ… như tiễn khách quý." (20)

@@ -28,7 +28,7 @@
    - Lia nhanh: "single unidirectional whip pan … never whipping back".
 6. **Người phải đi liên tục:** nếu cần người vừa đi vừa nói, viết "walk briskly forward without stopping from 0 s to 10 s". Nếu không, model cho đứng lại nói chuyện.
 
-## 2. Năm lỗi phải tránh (từ 50% lên 92% đạt) và cách kênh áp dụng
+## 2. Sáu lỗi phải tránh (từ 50% lên 92% đạt) và cách kênh áp dụng
 
 | # | Lỗi | Câu phải ghi vào prompt | Kênh áp thế nào |
 |---|---|---|---|
@@ -37,6 +37,7 @@
 | 3 | **Quay vòng lớn với hai người thì áo đổi màu, vũ khí trôi** | Chỉ một nhân vật ở giữa, quay một chiều; có người cố định thì đính kèm ảnh mẫu | Không quay vòng quanh cảnh hai người giao chiến. Quay vòng chỉ dùng cho một người (Anh Tư) và luôn đính kèm `anh_tu_ref.png`. |
 | 4 | **Lia nhanh qua lại, qua hai vùng sáng, thì thành cú cắt cứng** | "ONE single unidirectional whip pan … same light … 0.6 s continuous motion blur, never whipping back" | Mỗi clip lia nhanh tối đa một lần, một chiều, trong cùng một vùng sáng. |
 | 5 | **Quay song song ngang người trong ngõ hẹp thì bị hút thành quay từ sau lưng** | Cho máy chạy dọc phố rộng, bờ ao, bãi sông hay tường dài; ghi "strict 90-degree side profile parallel tracking, never drifting behind" | Kiểu "cuộn ngang theo người" (N6) phải đặt máy ở phía thoáng: bờ ao, bãi sông, phố rộng. |
+| 6 | **Cảnh đếm: ngón tay, ngón chân sai số, số vật lệch với lời** (anh phát hiện 15/12/2026) | "he counts ONLY by tapping the objects one by one with a tool; never counts on fingers or toes, never holds up fingers; the row is too long to be seen whole, so no exact number is ever shown" | Đếm bằng vật: gõ muôi, gõ que, vạch than, xếp sỏi. Hàng vật tràn ra ngoài khung. Không viết "nineteen bowls", "five fingers" trong prompt hình; số chỉ nằm trong lời thoại và hook. Không cho nhân vật giơ ngón tay ra hiệu số. Hài nằm ở chỗ đếm lạc, đếm lại, không ở con số đúng |
 
 ## 3. Cú máy hợp kênh (chọn nhanh)
 

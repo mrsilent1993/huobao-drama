@@ -328,7 +328,7 @@ Ký hiệu: **AT** Anh Tư, **CĐ** cai đội, **DC** dẫn chuyện. 😄 = c�
 - Nhỏ 1, ⇄ clip 2: "Bạn em bảo tóc lệch một sợi. Lệch một sợi thôi, mà quan nhìn em như em giấu giặc trong đầu." (21)
 - Nhỏ 1, ⇄ clip 3: "Em soi gương nước, hỏi: em có đẹp trai không? Cá lặn mất rồi. Cá không muốn trả lời." (19)
 - Nhỏ 1, ⇄ clip 4: "Đầu em bị quản, bụng em tự do. Tự do quá nên nó kêu to nhất đồn, quan cũng phải ngoảnh lại." (22)
-- Chính 1, ⇄ clip 3 (gag đếm bằng ngón chân): "Mười chín bát thôi mà. Em đếm kỹ lắm, thiếu một bát là có một bác phải… thề chay." (19)
+- Chính 1, ⇄ clip 3 (gag gõ muôi đếm bát, đếm lạc phải đếm lại): "Mười chín bát thôi mà. Em đếm kỹ lắm, thiếu một bát là có một bác phải… thề chay." (19)
 - Chính 1, dự phòng: "Các bác thề đánh đế quốc. Em nấu cơm. Các bác đánh giặc, em đánh nồi, chia việc thế là công bằng." (22)
 - Chính 1, ⇄ clip 6: "Mai này sử ghi tên các bác. Em không dám xin gì… chỉ xin ghi tên em vào cái nồi cơm." (21)
 
