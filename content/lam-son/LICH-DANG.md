@@ -7,6 +7,8 @@
 - 19h tối: tập chính (6 clip, khoảng 60 giây; Facebook đăng bản 40 giây).
 - Đăng cùng giờ trên TikTok, YouTube Shorts, Facebook.
 
+**Bản 2 (15/12, anh không duyệt tập 1–5 bản 1):** kế hoạch mới `KE-HOACH-12-TAP-BAN-2.md`, 8 tập chính là trận lớn; tập 1–5 làm lại sau khi anh duyệt.
+
 **Nội dung từng tập:** `BANG-KE-DE-XUAT.md` (bản gộp 14/12, chờ anh duyệt 4 câu hỏi cuối file). Lịch này tính theo bản 12 lớn + 12 nhỏ + trailer (`DANH-SACH-12-TAP.md`).
 
 ## Dòng thời gian cả kênh
@@ -34,16 +36,16 @@ Câu cuối của tập 10 Mông Cổ (19h cùng ngày) nối sang: Anh Tư ôm 
 
 | Ngày | Giờ | Tập | Phong cách / kỹ thuật | Mốc sử | Kịch bản |
 |---|---|---|---|---|---|
-| **Thứ Tư 30/12** | 12h | Nhỏ 1 · Tóc em cũng bị quản | góc nhìn thứ nhất | thời thuộc Minh | ✅ `ls-n1-toc-em-cung-bi-quan.md` |
-| | 19h | Chính 1 · Mười chín bát cơm | chuyển nét, ánh lửa | Hội thề Lũng Nhai 1416 | ✅ `ls-c1-muoi-chin-bat-com.md` |
-| **Thứ Năm 31/12** | 12h | Nhỏ 2 · Mùng hai Tết đi lính | giấy cuộn | 1418 | ✅ `ls-n2-mung-hai-tet-di-linh.md` |
-| | 19h | Chính 2 · Mùng hai Tết ở Lam Sơn | khói lướt xóa cảnh | mùng 2 Tết Mậu Tuất (7/2/1418) | ✅ `ls-c2-mung-hai-tet-o-lam-son.md` |
-| **Thứ Sáu 1/1/2027** | 12h | Nhỏ 3 · Đào củ trên Chí Linh | cắt giấy nhiều lớp | 1418–1423 | ✅ |
-| | 19h | Chính 3 · Lương hết trên núi Chí Linh | bóng đen ngược sáng | 1418–1423 | ✅ |
-| **Thứ Bảy 2/1** | 12h | Nhỏ 4 · Ống cơm lam | sơn mài | 1418–1419 | ✅ |
-| | 19h | Chính 4 · Người mặc áo bào | tele xa, nhòe sang nét | Lê Lai cứu chúa, 1418 hoặc 1419 | ✅ |
-| **Chủ Nhật 3/1** | 12h | Nhỏ 5 · Canh hai đầu | tranh cát | Khôi Huyện 1422 | ✅ `ls-n5-canh-hai-dau.md` |
-| | 19h | Chính 5 · Kẹp giữa hai đầu | máy buộc trước ngực | Khôi Huyện 1422 | ✅ `ls-c5-kep-giua-hai-dau.md` |
+| **Thứ Tư 30/12** | 12h | Nhỏ 1 · Tóc em cũng bị quản | góc nhìn thứ nhất | thời thuộc Minh | 🔁 làm lại theo `KE-HOACH-12-TAP-BAN-2.md` |
+| | 19h | Chính 1 · Mười chín bát cơm | chuyển nét, ánh lửa | Hội thề Lũng Nhai 1416 | 🔁 làm lại theo `KE-HOACH-12-TAP-BAN-2.md` |
+| **Thứ Năm 31/12** | 12h | Nhỏ 2 · Mùng hai Tết đi lính | giấy cuộn | 1418 | 🔁 làm lại theo `KE-HOACH-12-TAP-BAN-2.md` |
+| | 19h | Chính 2 · Mùng hai Tết ở Lam Sơn | khói lướt xóa cảnh | mùng 2 Tết Mậu Tuất (7/2/1418) | 🔁 làm lại theo `KE-HOACH-12-TAP-BAN-2.md` |
+| **Thứ Sáu 1/1/2027** | 12h | Nhỏ 3 · Đào củ trên Chí Linh | cắt giấy nhiều lớp | 1418–1423 | 🔁 làm lại theo `KE-HOACH-12-TAP-BAN-2.md` |
+| | 19h | Chính 3 · Lương hết trên núi Chí Linh | bóng đen ngược sáng | 1418–1423 | 🔁 làm lại theo `KE-HOACH-12-TAP-BAN-2.md` |
+| **Thứ Bảy 2/1** | 12h | Nhỏ 4 · Ống cơm lam | sơn mài | 1418–1419 | 🔁 làm lại theo `KE-HOACH-12-TAP-BAN-2.md` |
+| | 19h | Chính 4 · Người mặc áo bào | tele xa, nhòe sang nét | Lê Lai cứu chúa, 1418 hoặc 1419 | 🔁 làm lại theo `KE-HOACH-12-TAP-BAN-2.md` |
+| **Chủ Nhật 3/1** | 12h | Nhỏ 5 · Canh hai đầu | tranh cát | Khôi Huyện 1422 | 🔁 làm lại theo `KE-HOACH-12-TAP-BAN-2.md` |
+| | 19h | Chính 5 · Kẹp giữa hai đầu | máy buộc trước ngực | Khôi Huyện 1422 | 🔁 làm lại theo `KE-HOACH-12-TAP-BAN-2.md` |
 | **Thứ Hai 4/1** | 12h | Nhỏ 6 · Trồng lúa mùa hòa | rối nước | tạm hòa 1423 | ⏳ |
 | | 19h | Chính 6 · Đi ngược vào Nghệ An | bản đồ đồng mức + flycam | 1423–1425 | ⏳ |
 | **Thứ Ba 5/1** | 12h | Nhỏ 7 · Vác lương qua đèo | mô hình giấy đồng mức | tháng 9/1426 | ⏳ |
