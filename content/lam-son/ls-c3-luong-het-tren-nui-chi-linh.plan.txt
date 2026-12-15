@@ -1,0 +1,13 @@
+# Dựng: python3 ../tools/tiktok.py ls-c3-luong-het-tren-nui-chi-linh.plan.txt ls-c3-luong-het-tren-nui-chi-linh.mp4  (6 clip; không phụ đề, không câu cuối; không nhạc nền)
+hook: Ống cơm rỗng / ba tuần liền
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: fade 0.4
+
+clip: ls-c3-luong-het-tren-nui-chi-linh-1.mp4 | Núi Chí Linh · năm 1418
+clip: ls-c3-luong-het-tren-nui-chi-linh-2.mp4 |  | chuyen=cat
+clip: ls-c3-luong-het-tren-nui-chi-linh-3.mp4 |  | chuyen=cat
+clip: ls-c3-luong-het-tren-nui-chi-linh-4.mp4 |
+clip: ls-c3-luong-het-tren-nui-chi-linh-5.mp4 | Bình Ngô đại cáo | chuyen=cat
+clip: ls-c3-luong-het-tren-nui-chi-linh-6.mp4 |  | chuyen=fadeblack:0.4
+
+chu: 2 | 0.6-3.4 | Nghĩa quân lui quân | ly

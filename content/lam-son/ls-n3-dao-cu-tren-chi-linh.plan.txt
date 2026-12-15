@@ -1,0 +1,9 @@
+# Dựng: python3 ../tools/tiktok.py ls-n3-dao-cu-tren-chi-linh.plan.txt ls-n3-dao-cu-tren-chi-linh.mp4  (cắt giấy nhiều lớp; không phụ đề, không câu cuối; không nhạc nền)
+hook: Kho lương 0 hạt / em đào… củ
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: cat
+
+clip: ls-n3-dao-cu-tren-chi-linh-1.mp4 | Núi Chí Linh · năm 1418
+clip: ls-n3-dao-cu-tren-chi-linh-2.mp4 |
+clip: ls-n3-dao-cu-tren-chi-linh-3.mp4 |
+clip: ls-n3-dao-cu-tren-chi-linh-4.mp4 |
