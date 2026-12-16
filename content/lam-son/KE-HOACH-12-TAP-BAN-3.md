@@ -13,7 +13,7 @@
 | Prompt 3.000–5.000 ký tự | **Prompt khoảng 1.500–1.900 ký tự**, một khối khóa phong cách ngắn dán y nguyên |
 | Cả tập một kiểu ảnh thật | **Mỗi tập chính một "cảnh đinh" phong cách riêng** lấy từ thư viện 224 phong cách (mã PC), phần còn lại là phim thật kiểu concept art điện ảnh |
 | Không có dấu nhận diện chung | **Chữ ký của chuỗi:** clip 1 mở trên một trang tranh mực giấy dó, máy xuyên qua mặt giấy vào cảnh thật (PC224); clip 6 kết bằng cảnh thật khô lại thành trang tranh. **Mỗi tập một vật màu son** đi suốt tập |
-| Phong cách tập nhỏ có tập yếu (góc nhìn thứ nhất, giấy cuộn) | Đổi sang **rối bóng đèn dầu** (N1) và **tranh Đông Hồ** (N2, đúng dịp Tết); giữ 10 phong cách còn lại |
+| Tập nhỏ mỗi tập một chất liệu thủ công, nhân vật không diễn được nét mặt | **Tập nhỏ quay cảnh thật cùng nền hình tập lớn**, mỗi tập một kỹ thuật quay hài riêng (xem mục 1b) |
 
 **Nền hình ảnh tập chính:** **PC123 concept art điện ảnh** (★★★★★ trong thư viện: gần như thật nhưng còn nét cọ, tia nắng xuyên mây, quy mô sử thi, ít lộ lỗi AI) + **PC120 khử vẻ AI** (motion blur khi đánh, khung cầm tay hơi lệch, hạt phim).
 
@@ -23,22 +23,26 @@
 
 **Luật giữ nguyên:** mỗi clip một người nói, 16–22 chữ, năm đọc thành chữ; không máu, không cảnh chết; không số quân; không trẻ em; không cờ (chờ anh); vua tướng thật chỉ thấy xa hoặc sau lưng, không nói; giặc không nêu tên, có cảnh nhìn họ bằng con mắt cảm thông; không tua nhanh; không đếm bằng ngón tay. Không nhạc nền; trận dùng trống, tù và, tiếng hô làm âm thanh hiện trường (chờ anh duyệt).
 
+## 1b. Cập nhật 16/12: tập nhỏ dùng cùng phong cách tập lớn
+
+Anh chưa ưng các phong cách thủ công của tập nhỏ. Từ nay **tập nhỏ quay cảnh thật cùng nền hình với tập lớn** (EPIC LOCK, PC123 + PC120), cùng tông màu với tập lớn cùng ngày, dùng ảnh mẫu `anh_tu_ref.png`. Tập nhỏ **không** mở và kết bằng trang tranh mực (để nhẹ, khác tập lớn). Mỗi tập nhỏ khác nhau ở **một kỹ thuật quay hài riêng** (phóng sự cầm tay, tilt-shift, macro, đối xứng, bóng ngược sáng, quay chậm kiểu phim thiên nhiên…). Prompt hình thử: `PROMPT-HINH-TAP-NHO-BAN-3.md`.
+
 ## 2. Bảng tổng 24 tập
 
-| Ngày | Tập nhỏ 12h (phong cách) | Tập chính 19h | Vật son | Cảnh đinh (phong cách) |
+| Ngày | Tập nhỏ 12h (kỹ thuật quay hài) | Tập chính 19h | Vật son | Cảnh đinh (phong cách) |
 |---|---|---|---|---|
-| 1 · 30/12 | Tóc em cũng bị quản (rối bóng đèn dầu PC101) | Mười chín bát cơm | bát sơn son | 19 bóng người nâng bát trước đống lửa khổng lồ (bóng ngược sáng PC203) |
-| 2 · 31/12 | Mùng hai Tết đi lính (tranh Đông Hồ PC046) | ⚔ Trận đầu Lạc Thủy | mũ dạ đỏ giặc bỏ lại | flycam lao theo tảng đá xuống khe núi (FPV PC126) |
-| 3 · 1/1 | Đào củ trên Chí Linh (cắt giấy xếp lớp PC088) | Lương hết trên núi Chí Linh | hòn than hồng | đêm đói đen trắng, chỉ than hồng màu đỏ (PC204) |
-| 4 · 2/1 | Ống cơm lam (sơn mài PC040) | ⚔ Người mặc áo bào | áo bào | trận vẽ bằng mực, áo bào son bị biển mực nuốt (PC224) · **đang làm thử** |
-| 5 · 3/1 | Canh hai đầu (tranh cát) | ⚔ Kẹp giữa hai đầu | dải vải buộc dép | máy buộc ngực Anh Tư phá vây giữa hai gọng kìm bụi vàng |
-| 6 · 4/1 | Trồng lúa mùa hòa (rối nước) | ⚔ Lửa trại bỏ không | lửa trại | bản đồ đồng mức hóa núi thật (PC136); bờ sông Lam đầy lửa trại trống |
-| 7 · 5/1 | Vác lương qua đèo (sa bàn đồng mức PC089 + PC136) | ⚔ Ruộng lầy Tốt Động | khăn đỏ cột tay phục binh | cả cánh đồng bùn "đứng dậy" thành phục binh |
-| 8 · 6/1 | Chữ em xấu lắm (giấy dó vò stop-motion) | Bắn thư thay tên | mũi tên buộc thư | bay theo mũi tên thư qua tường thành Đông Quan; chữ thư tan thành mực (PC044) |
-| 9 · 7/1 | Gác thành Xương Giang (bút chì lật trang PC042) | ⚔ Thành Xương Giang | thang tre buộc vải đỏ | cẩu theo thang tre vượt đỉnh tường thành |
-| 10 · 8/1 | Đào hố chờ giặc (gạch đồ chơi PC079) | ⚔ Ải Chi Lăng | chiếc nón đội ngược | máy thấp giữa hai vách đá vôi, núi "mở mắt" phục binh |
-| 11 · 9/1 | Đếm thuyền cho giặc về (đồ chơi gỗ) | ⚔ Voi trận Xương Giang | lục lạc đồng đeo voi | máy đặt sát đất dưới bụng voi xung trận |
-| 12 · 10/1 | Tắm voi trước ngày vui (tranh thêu PC097) | Như nước Đại Việt ta từ trước | cái bát son của tập 1 | cùng một chỗ hai thời (PC208), kết bằng cả chuỗi khép lại thành trang tranh (PC224) |
+| 1 · 30/12 | Tóc em cũng bị quản (phóng sự cầm tay) | Mười chín bát cơm | bát sơn son | 19 bóng người nâng bát trước đống lửa khổng lồ (bóng ngược sáng PC203) |
+| 2 · 31/12 | Mùng hai Tết đi lính (cận đồ vật, đẩy vào mặt) | ⚔ Trận đầu Lạc Thủy | mũ dạ đỏ giặc bỏ lại | flycam lao theo tảng đá xuống khe núi (FPV PC126) |
+| 3 · 1/1 | Đào củ trên Chí Linh (máy từ trong hố nhìn lên) | Lương hết trên núi Chí Linh | hòn than hồng | đêm đói đen trắng, chỉ than hồng màu đỏ (PC204) |
+| 4 · 2/1 | Ống cơm lam (quay chậm khói, cận mặt) | ⚔ Người mặc áo bào | áo bào | trận vẽ bằng mực, áo bào son bị biển mực nuốt (PC224) · **đang làm thử** |
+| 5 · 3/1 | Canh hai đầu (khung cố định, một cú lia) | ⚔ Kẹp giữa hai đầu | dải vải buộc dép | máy buộc ngực Anh Tư phá vây giữa hai gọng kìm bụi vàng |
+| 6 · 4/1 | Trồng lúa mùa hòa (tracking ngang ruộng mạ) | ⚔ Lửa trại bỏ không | lửa trại | bản đồ đồng mức hóa núi thật (PC136); bờ sông Lam đầy lửa trại trống |
+| 7 · 5/1 | Vác lương qua đèo (tilt-shift PC077) | ⚔ Ruộng lầy Tốt Động | khăn đỏ cột tay phục binh | cả cánh đồng bùn "đứng dậy" thành phục binh |
+| 8 · 6/1 | Chữ em xấu lắm (cận chèn tờ giấy) | Bắn thư thay tên | mũi tên buộc thư | bay theo mũi tên thư qua tường thành Đông Quan; chữ thư tan thành mực (PC044) |
+| 9 · 7/1 | Gác thành Xương Giang (đối xứng PC199) | ⚔ Thành Xương Giang | thang tre buộc vải đỏ | cẩu theo thang tre vượt đỉnh tường thành |
+| 10 · 8/1 | Đào hố chờ giặc (macro theo muỗi PC117) | ⚔ Ải Chi Lăng | chiếc nón đội ngược | máy thấp giữa hai vách đá vôi, núi "mở mắt" phục binh |
+| 11 · 9/1 | Đếm thuyền cho giặc về (bóng ngược sáng PC203) | ⚔ Voi trận Xương Giang | lục lạc đồng đeo voi | máy đặt sát đất dưới bụng voi xung trận |
+| 12 · 10/1 | Tắm voi trước ngày vui (quay chậm phim thiên nhiên) | Như nước Đại Việt ta từ trước | cái bát son của tập 1 | cùng một chỗ hai thời (PC208), kết bằng cả chuỗi khép lại thành trang tranh (PC224) |
 
 **Vật son nối đầu cuối:** cái bát son ở tập 1 trở lại ở tập 12, Anh Tư ăn bữa cơm mừng bằng chính cái bát ấy.
 
@@ -50,11 +54,11 @@ Số trong ngoặc là số chữ. 😄 = câu hài. Tập chính: clip 1 mở b
 
 ### Ngày 1 · Thứ Tư 30/12 · năm 1416
 
-**Nhỏ 1 · Tóc em cũng bị quản** · **phong cách:** rối bóng cắt giấy sau màn giấy đèn dầu (PC101): bóng đen sắc, màn giấy hổ phách, bóng to nhỏ theo khoảng cách tới đèn · **kỹ thuật:** máy đứng trước màn; bóng đổi cỡ để tạo nhịp hài (cái đầu phình to khi bị quan nhìn) · hook `Chải lệch 1 sợi / cả đồn nhìn em`
-- 😄 "Năm ấy giặc Minh quản cả nước. Quản đất, quản thuế… quản luôn cái đầu tóc của em." (18) · bóng Anh Tư chải tóc, bóng cái lược to dần như cái cày.
-- 😄 "Em soi gương nước, hỏi: em có đẹp trai không? Cá lặn mất rồi. Cá không muốn trả lời." (19) · bóng con cá nhảy lên nhìn rồi lặn ùm.
-- 😄 "Bạn em bảo tóc lệch một sợi. Lệch một sợi thôi, mà quan nhìn em như em giấu giặc trong đầu." (21) · bóng quan to dần choán cả màn.
-- 😄 "Đầu em bị quản, bụng em tự do. Tự do quá nên nó kêu to nhất đồn, quan cũng phải ngoảnh lại." (22) · màn giấy rung theo tiếng bụng.
+**Nhỏ 1 · Tóc em cũng bị quản** · **phong cách:** cảnh thật như tập lớn, máy cầm tay kiểu phóng sự · **kỹ thuật:** máy như đoàn quay phim tình cờ bắt gặp; zoom giật vào mặt Anh Tư mỗi câu chốt · hook `Chải lệch 1 sợi / cả đồn nhìn em`
+- 😄 "Năm ấy giặc Minh quản cả nước. Quản đất, quản thuế… quản luôn cái đầu tóc của em." (18) · Anh Tư chải tóc bên ao, cái lược gỗ to như cái bừa.
+- 😄 "Em soi gương nước, hỏi: em có đẹp trai không? Cá lặn mất rồi. Cá không muốn trả lời." (19) · con cá chép ngoi lên nhìn rồi lặn ùm.
+- 😄 "Bạn em bảo tóc lệch một sợi. Lệch một sợi thôi, mà quan nhìn em như em giấu giặc trong đầu." (21) · viên quan đứng sau lưng, máy zoom giật vào mặt Anh Tư.
+- 😄 "Đầu em bị quản, bụng em tự do. Tự do quá nên nó kêu to nhất đồn, quan cũng phải ngoảnh lại." (22) · cả đồn quay lại nhìn cái bụng.
 
 **Chính 1 · Mười chín bát cơm** (Hội thề Lũng Nhai) · hook `19 bát cơm / cho 19 người / thề đánh giặc` · **vật son:** bát sơn son
 - **Toàn cảnh hoành tráng:** flycam bay rất cao qua cả vùng Thanh Hóa bị chiếm: đồng lúa đến chân trời, đồn giặc trên các đồi, dòng người gánh thuế nối dài tràn khung; rồi lao xuống rừng Lũng Nhai đêm.
@@ -75,11 +79,11 @@ Số trong ngoặc là số chữ. 😄 = câu hài. Tập chính: clip 1 mở b
 
 ### Ngày 2 · Thứ Năm 31/12 · năm 1418
 
-**Nhỏ 2 · Mùng hai Tết đi lính** · **phong cách:** tranh Đông Hồ sống dậy (PC046): viền khắc gỗ đen, màu tự nhiên đỏ đất, vàng hoa hòe, chàm, xanh lá trên giấy điệp óng · **kỹ thuật:** lia ngang như mở tờ tranh Tết; clip 4 tranh tan thành cảnh thật · hook `Lì xì Tết / 1 cục đá mài`
+**Nhỏ 2 · Mùng hai Tết đi lính** · **phong cách:** cảnh thật như tập lớn, nắng xuân, khói bếp Tết · **kỹ thuật:** cận cảnh đồ vật rồi đẩy máy vào mặt Anh Tư; cái bánh chưng dẹt lép là cú chốt · hook `Lì xì Tết / 1 cục đá mài`
 - 😄 "Tết này em cũng được lì xì. Hỏi bao nhiêu à? Một cục đá mài giáo, mài tới Tết năm sau." (21)
 - 😄 "Em gói một cái bánh chưng mang theo. Gói chặt lắm, buộc ba vòng lạt, để đi đánh giặc… cho có Tết." (22)
-- 😄 "Bánh chưng của em đầu hàng rồi. Chưa gặp giặc đâu, bị cây giáo đè ba ngày, bánh không chịu nổi." (21) · cái bánh trong tranh dẹt lép như tờ giấy.
-- 😄 "Em ăn Tết bằng mũi. Hỏi no chưa à? Mũi thì no rồi, còn bụng… đang ngồi viết đơn kiện." (20) · tranh tan thành cảnh thật: Anh Tư hít mùi bánh từ nồi nhà ai.
+- 😄 "Bánh chưng của em đầu hàng rồi. Chưa gặp giặc đâu, bị cây giáo đè ba ngày, bánh không chịu nổi." (21) · cái bánh chưng dẹt lép như tờ giấy.
+- 😄 "Em ăn Tết bằng mũi. Hỏi no chưa à? Mũi thì no rồi, còn bụng… đang ngồi viết đơn kiện." (20) · Anh Tư đứng ngoài hàng rào nhà ai, nhắm mắt hít mùi nồi bánh.
 
 **Chính 2 · Trận đầu Lạc Thủy** ⚔ (khởi nghĩa mùng 2 Tết + phục kích Lạc Thủy) · hook `Ăn Tết xong / đi đánh trận đầu` · **vật son:** cái mũ dạ đỏ
 - **Toàn cảnh hoành tráng:** flycam sáng mùng 2 Tết: từ mọi lối mòn giữa núi, dòng người cầm giáo, gùi gạo, voi đổ về thung lũng Lam Sơn như suối đổ về hồ, khói hương Tết vắt ngang.
@@ -100,7 +104,7 @@ Số trong ngoặc là số chữ. 😄 = câu hài. Tập chính: clip 1 mở b
 
 ### Ngày 3 · Thứ Sáu 1/1/2027 · 1418
 
-**Nhỏ 3 · Đào củ trên Chí Linh** · **phong cách:** cắt giấy xếp lớp (PC088), mặt cắt lòng đất như sa bàn · **kỹ thuật:** máy trượt dọc mặt cắt, theo đường đào đi xuống từng lớp đất giấy · hook `Kho lương 0 hạt / em đào… củ`
+**Nhỏ 3 · Đào củ trên Chí Linh** · **phong cách:** cảnh thật như tập lớn, rừng núi Chí Linh · **kỹ thuật:** máy đặt sát đất, nhìn từ trong hố đào lên; con giun thật ở tiền cảnh · hook `Kho lương 0 hạt / em đào… củ`
 - 😄 "Kho lương của em nằm dưới đất. Đào được củ nào… là kho mở cửa củ ấy." (17)
 - 😄 "Em đào qua rễ cây, qua hòn đá, qua cả nhà một con giun. Giun nhìn em như nhìn kẻ trộm." (21)
 - 😄 "Bạn hỏi em đào được kho báu chưa. Được củ mài. Kho báu này cắn vào… răng xin nghỉ việc." (20)
@@ -125,7 +129,7 @@ Số trong ngoặc là số chữ. 😄 = câu hài. Tập chính: clip 1 mở b
 
 ### Ngày 4 · Thứ Bảy 2/1 · 1418 hoặc 1419
 
-**Nhỏ 4 · Ống cơm lam** · **phong cách:** sơn mài sống dậy (PC040): nền đen bóng, vàng bạc dát, đỏ son, vỏ trứng khảm · **kỹ thuật:** máy trôi rất chậm ngang mặt tranh (sơn mài dễ nhòe vỏ trứng khi chuyển động nhanh); khói vỏ trứng lướt làm chuyển cảnh · hook `Cơm dính vỏ / em ăn luôn ống`
+**Nhỏ 4 · Ống cơm lam** · **phong cách:** cảnh thật như tập lớn, lửa trại hoàng hôn · **kỹ thuật:** quay chậm khói cơm lam, cận mặt phồng má lúc cắn cả nửa ống · hook `Cơm dính vỏ / em ăn luôn ống`
 - 😄 "Nồi của em bị mất ở trận trước. Giờ em nấu bằng cái ống… không ai lấy được." (18)
 - 😄 "Cơm lam chín lâu lắm. Ống nứa khói bốc như sắp bay lên trời, còn cơm bên trong… vẫn ngủ." (20)
 - 😄 "Cơm lam ngon nhất là phần dính vỏ. Nên em ăn luôn… cả nửa cái ống." (16)
@@ -149,7 +153,7 @@ Số trong ngoặc là số chữ. 😄 = câu hài. Tập chính: clip 1 mở b
 
 ### Ngày 5 · Chủ Nhật 3/1 · năm 1422
 
-**Nhỏ 5 · Canh hai đầu** · **phong cách:** tranh cát trên bàn kính sáng (không thấy bàn tay) · **kỹ thuật:** khung cố định từ trên xuống, cát tự quét đổi cảnh · hook `Canh 2 phía / có 1 cái cổ`
+**Nhỏ 5 · Canh hai đầu** · **phong cách:** cảnh thật như tập lớn, đồi bụi vàng ban đêm · **kỹ thuật:** khung cố định; một cú lia nhanh duy nhất từ trước ra sau lưng; hai người ngồi tựa lưng nhau · hook `Canh 2 phía / có 1 cái cổ`
 - 😄 "Cai đội giao em canh phía trước. Một lát sau giao thêm phía sau. Cổ em giờ quay như con cú." (21)
 - 😄 "Hỏi phía nào nguy hiểm hơn à? Phía nào em vừa quay lưng lại… phía ấy nguy hiểm hơn." (19)
 - 😄 "Em xin thêm một đôi mắt sau gáy. Cai đội bảo: mắt thì không có, có cái nón đội ngược." (20)
@@ -173,7 +177,7 @@ Số trong ngoặc là số chữ. 😄 = câu hài. Tập chính: clip 1 mở b
 
 ### Ngày 6 · Thứ Hai 4/1 · 1423–1425
 
-**Nhỏ 6 · Trồng lúa mùa hòa** · **phong cách:** rối nước (con rối gỗ sơn trên mặt ao, thủy đình) · **kỹ thuật:** máy ngang sát mặt nước, nước bắn lên làm chuyển cảnh · hook `Hòa 1 năm / em cấy 1 vụ` · *(đã viết xong: `ls-n6-trong-lua-mua-hoa.md`)*
+**Nhỏ 6 · Trồng lúa mùa hòa** · **phong cách:** cảnh thật như tập lớn, ruộng nước xứ Nghệ · **kỹ thuật:** tracking ngang 90 độ theo Anh Tư dọc bờ ruộng mạ ngả · hook `Hòa 1 năm / em cấy 1 vụ` · *(bản rối nước `ls-n6-trong-lua-mua-hoa.md` sẽ viết lại theo cảnh thật)*
 - 😄 "Hai bên tạm nghỉ đánh nhau. Em tranh thủ cấy lúa, cấy cho thẳng như hàng quân." (17)
 - 😄 "Mạ nghiêng kìa. Em dựng lại từng cây. Cây nào cũng ngả như lính ngủ gật lúc gác đêm." (19)
 - 😄 "Hỏi sao lo mùa gặt sớm thế à? Em chỉ lo tới bữa cơm thôi. Xa hơn nữa… đói không nghĩ nổi." (22)
@@ -197,7 +201,7 @@ Số trong ngoặc là số chữ. 😄 = câu hài. Tập chính: clip 1 mở b
 
 ### Ngày 7 · Thứ Ba 5/1 · tháng 9–11/1426
 
-**Nhỏ 7 · Vác lương qua đèo** · **phong cách:** sa bàn núi làm từ bìa cắt theo đường đồng mức (PC089 + PC136), người tí hon gỗ sơn tay · **kỹ thuật:** macro tilt-shift bám theo người tí hon leo từng bậc bìa · hook `Em vác gùi / hay gùi vác em?`
+**Nhỏ 7 · Vác lương qua đèo** · **phong cách:** cảnh thật như tập lớn, đèo núi xứ Thanh · **kỹ thuật:** tilt-shift nhìn từ trên cao (PC077): người thật trông như mô hình tí hon; con trâu từ chối · hook `Em vác gùi / hay gùi vác em?`
 - 😄 "Cai đội hỏi Anh Tư đâu. Em đây, em là cái chân của gùi. Gùi đi đâu em đi đó." (20)
 - 😄 "Em bảo trâu: mày chở nửa nhé. Trâu quay đi ăn cỏ. Trâu từ chối em… mà không cần nói câu nào." (22)
 - 😄 "Chân em đòi nghỉ. Em bảo cứ cho nó ăn cơm trước đã, no rồi nó mới chịu đi tiếp." (20)
@@ -221,7 +225,7 @@ Số trong ngoặc là số chữ. 😄 = câu hài. Tập chính: clip 1 mở b
 
 ### Ngày 8 · Thứ Tư 6/1 · năm 1427
 
-**Nhỏ 8 · Chữ em xấu lắm** · **phong cách:** stop-motion giấy dó vò (người và cảnh làm từ giấy vò nhàu) · **kỹ thuật:** máy đứng, giấy vò bung ra thành cảnh mới · hook `Chép 3 lần / sai cả 3`
+**Nhỏ 8 · Chữ em xấu lắm** · **phong cách:** cảnh thật như tập lớn, lều đèn dầu · **kỹ thuật:** cận chèn tờ giấy chữ nguệch ngoạc rồi cắt sang mặt thầy đồ · hook `Chép 3 lần / sai cả 3`
 - 😄 "Hỏi chữ em viết đọc được không à? Em đọc còn phải đoán. Giặc đọc chắc xin hàng… vì mệt." (20)
 - 😄 "Sai ba lần rồi. Thầy đồ nhìn em như nhìn một kiếp nạn… mà kiếp nạn này lại biết đi." (20)
 - 😄 "Tay dính mực kìa. Đấy là dấu của người có học. Học thì chưa tới, mà dấu tới trước rồi." (20)
@@ -245,7 +249,7 @@ Số trong ngoặc là số chữ. 😄 = câu hài. Tập chính: clip 1 mở b
 
 ### Ngày 9 · Thứ Năm 7/1 · tháng 4/1427
 
-**Nhỏ 9 · Gác thành Xương Giang** · **phong cách:** hoạt hình bút chì lật trang trên giấy dó (PC042) · **kỹ thuật:** mỗi trang lật là một nhịp thời gian; vạch gạch trên cột dày dần · hook `Gác 1 thành / vạch kín 1 cột`
+**Nhỏ 9 · Gác thành Xương Giang** · **phong cách:** cảnh thật như tập lớn, trời xám thép · **kỹ thuật:** bố cục đối xứng tỉnh bơ (PC199): hai lính hai bên tường thành làm y hệt nhau · hook `Gác 1 thành / vạch kín 1 cột`
 - 😄 "Vây thành Xương Giang, em được giao gác. Ngày nào em cũng vạch một gạch lên cột. Cột hết chỗ rồi." (21)
 - 😄 "Hỏi trong thành giặc làm gì à? Giặc cũng ngồi vạch gạch. Hai bên thi xem ai hết cột trước." (20)
 - 😄 "Em đếm gạch thay đếm ngày. Đếm đến gạch thứ hai trăm, em quên mất mình đếm để làm gì." (20)
@@ -269,7 +273,7 @@ Số trong ngoặc là số chữ. 😄 = câu hài. Tập chính: clip 1 mở b
 
 ### Ngày 10 · Thứ Sáu 8/1 · mùa thu 1427
 
-**Nhỏ 10 · Đào hố chờ giặc** · **phong cách:** gạch đồ chơi lắp ghép (PC079, loại chung, không logo, không mặt in kiểu minifigure) · **kỹ thuật:** gạch tự lắp thành cảnh, máy dựng hình từng khung · hook `Đào hố 1 đêm / muỗi tới trước`
+**Nhỏ 10 · Đào hố chờ giặc** · **phong cách:** cảnh thật như tập lớn, bình minh trong rừng · **kỹ thuật:** macro bay theo con muỗi (PC117), Anh Tư mờ phía sau · hook `Đào hố 1 đêm / muỗi tới trước`
 - 😄 "Phục binh giặc à? Muỗi phục binh em trước rồi. Em gãi còn không kịp, lấy đâu tay mà đánh trả." (21)
 - 😄 "Hố sâu thế này em suýt rơi xuống ngủ. Giặc có đến… nhớ gọi em dậy với nhé." (18)
 - 😄 "Em chờ giặc. Bụng em chờ cơm. Chờ tới trưa thì bụng thua trước, giặc vẫn chưa thấy đâu." (19)
@@ -295,7 +299,7 @@ Số trong ngoặc là số chữ. 😄 = câu hài. Tập chính: clip 1 mở b
 
 ### Ngày 11 · Thứ Bảy 9/1 · tháng 11–12/1427
 
-**Nhỏ 11 · Đếm thuyền cho giặc về** · **phong cách:** đồ chơi gỗ tiện sơn mộc (thuyền, người, voi) · **kỹ thuật:** macro trượt ngang hàng thuyền tràn khung; đếm bằng que tre gõ vào mũi thuyền · hook `Đếm thuyền / sai chiếc cuối`
+**Nhỏ 11 · Đếm thuyền cho giặc về** · **phong cách:** cảnh thật như tập lớn, hoàng hôn sông · **kỹ thuật:** bóng đen ngược sáng (PC203): hàng thuyền tràn khung, con cò đậu xuống · hook `Đếm thuyền / sai chiếc cuối`
 - 😄 "Hỏi đếm thuyền xong chưa à? Sai một chiếc rồi. Đêm nay em đếm tiếp… ở trong giấc mơ." (19)
 - 😄 "Em gõ que vào từng mũi thuyền. Đếm đến giữa thì con cò đậu xuống… em đếm luôn cả cò." (20)
 - 😄 "Phát lương cho giặc à? Tay em phát, mắt em tiễn từng gói lương khô… như tiễn người thân." (19)
@@ -319,7 +323,7 @@ Số trong ngoặc là số chữ. 😄 = câu hài. Tập chính: clip 1 mở b
 
 ### Ngày 12 · Chủ Nhật 10/1 · năm 1428
 
-**Nhỏ 12 · Tắm voi trước ngày vui** · **phong cách:** tranh thêu (PC097): chỉ tơ nổi trên nền lụa, khung thêu tròn · **kỹ thuật:** máy trượt qua mặt thêu, mũi chỉ tự chạy thành hình mới · hook `Tắm 1 con voi / ướt 1 đội`
+**Nhỏ 12 · Tắm voi trước ngày vui** · **phong cách:** cảnh thật như tập lớn, sông sáng sớm · **kỹ thuật:** quay chậm kiểu phim thiên nhiên: voi phun nước vào mặt Anh Tư · hook `Tắm 1 con voi / ướt 1 đội`
 - 😄 "Hỏi voi tắm xong chưa à? Voi tắm em xong rồi. Khăn của em bay sang tận trại bên kia." (20)
 - 😄 "Voi sợ tiếng nồi rơi. Em sợ voi. Cái nồi thì sợ em. Ba đứa sợ nhau cho vui." (19)
 - 😄 "Chăn voi sướng không à? Sướng lắm. Ngày tắm ba lần, quần áo không kịp khô mà mặc." (18)
