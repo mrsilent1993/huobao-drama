@@ -168,7 +168,7 @@ Số trong ngoặc là số chữ. Mỗi câu một người nói. 😄 = câu h
 - Clip 3 😄 (Anh Tư): "Đất rộng, người đông, nhiều cơm. Nghe tới chữ cơm là em hiểu kế rồi. Kế này… bụng em duyệt." (20)
 - Clip 4 ⚔ (dẫn chuyện): "Bên sông Lam, nghĩa quân giả rút lui, để lửa trại cháy không. Giặc đuổi theo, lọt thẳng vào trận phục kích." (22)
 - Clip 5 ⚔ cao trào (dẫn chuyện): "Từ Bồ Ải đến Trà Lân, giặc thua liền mấy trận. Đất Nghệ An dần về tay nghĩa quân." (19)
-- Clip 6 😄 (Anh Tư, nhắc mô-típ thử việc): "Hỏi cơm vùng giải phóng ngon không à? Ngon lắm. Bụng em vừa được lên chức… sau bao năm thử việc." (21)
+- Clip 6 😄 (Anh Tư, nhắc mô-típ thử việc): "Hỏi cơm đất Nghệ ngon không à? Ngon lắm. Bụng em vừa được lên chức… sau bao năm thử việc." (20)
 
 ---
 

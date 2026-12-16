@@ -1,0 +1,9 @@
+# Dựng: python3 ../tools/tiktok.py ls-n6-trong-lua-mua-hoa.plan.txt ls-n6-trong-lua-mua-hoa.mp4  (rối nước; không phụ đề, không câu cuối; không nhạc nền)
+hook: Hòa 1 năm / em cấy 1 vụ
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: cat
+
+clip: ls-n6-trong-lua-mua-hoa-1.mp4 | Tạm hòa · năm 1423
+clip: ls-n6-trong-lua-mua-hoa-2.mp4 |
+clip: ls-n6-trong-lua-mua-hoa-3.mp4 |
+clip: ls-n6-trong-lua-mua-hoa-4.mp4 |

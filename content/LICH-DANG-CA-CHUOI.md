@@ -76,7 +76,7 @@ Cả 20 tập đã có kịch bản bản 2. Chi tiết hook và tên file: `mon
 | Thứ Sáu 1/1 | Nhỏ 3 · Đào củ trên Chí Linh | Chính 3 · Lương hết trên núi Chí Linh | Chính ✅ bản 2 · Nhỏ 🔁 |
 | Thứ Bảy 2/1 | Nhỏ 4 · Ống cơm lam | Chính 4 · Người mặc áo bào | Chính ✅ bản 2 · Nhỏ 🔁 |
 | Chủ Nhật 3/1 | Nhỏ 5 · Canh hai đầu | Chính 5 · Kẹp giữa hai đầu (Khôi Huyện 1422) | Chính ✅ bản 2 · Nhỏ 🔁 |
-| Thứ Hai 4/1 | Nhỏ 6 · Trồng lúa mùa hòa | Chính 6 · Đi ngược vào Nghệ An | ⏳ |
+| Thứ Hai 4/1 | Nhỏ 6 · Trồng lúa mùa hòa | Chính 6 · Lửa trại bỏ không | ✅ bản 2 |
 | Thứ Ba 5/1 | Nhỏ 7 · Vác lương qua đèo | Chính 7 · Ruộng lầy Tốt Động | ⏳ |
 | Thứ Tư 6/1 | Nhỏ 8 · Chữ em xấu lắm | Chính 8 · Bắn thư thay tên | ⏳ |
 | Thứ Năm 7/1 | Nhỏ 9 · Gác thành Xương Giang | Chính 9 · Thành Xương Giang | ⏳ |

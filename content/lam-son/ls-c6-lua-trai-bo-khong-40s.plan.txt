@@ -1,0 +1,13 @@
+# Bản 40 giây cho Facebook (clip 1, 4, 5, 6). Dựng: python3 ../tools/tiktok.py ls-c6-lua-trai-bo-khong-40s.plan.txt ls-c6-lua-trai-bo-khong-40s.mp4
+hook: Lửa vẫn cháy / người đi phục
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: fade 0.4
+
+clip: ls-c6-lua-trai-bo-khong-1.mp4 | Thanh Hóa → Nghệ An · năm 1424
+clip: ls-c6-lua-trai-bo-khong-4.mp4 |  | chuyen=cat
+clip: ls-c6-lua-trai-bo-khong-5.mp4 |  | chuyen=cat
+clip: ls-c6-lua-trai-bo-khong-6.mp4 |  | chuyen=fadeblack:0.4
+
+chu: 1 | 6.4-8.8 | Nghĩa quân Lam Sơn | ly
+chu: 2 | 3.0-5.0 | Quân Minh | tong
+chu: 3 | 2.6-4.8 | Nghĩa quân phục kích | ly

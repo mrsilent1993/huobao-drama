@@ -46,8 +46,8 @@ Câu cuối của tập 10 Mông Cổ (19h cùng ngày) nối sang: Anh Tư ôm 
 | | 19h | Chính 4 · Người mặc áo bào | ⚔ xung trận từ sau lưng, quay chậm áo bào | Lê Lai cứu chúa, 1418 hoặc 1419 | ✅ bản 2 (16/12) |
 | **Chủ Nhật 3/1** | 12h | Nhỏ 5 · Canh hai đầu | tranh cát | Khôi Huyện 1422 | 🔁 làm lại theo `KE-HOACH-12-TAP-BAN-2.md` |
 | | 19h | Chính 5 · Kẹp giữa hai đầu | ⚔ máy buộc ngực, quay chậm vỡ tường khiên | Khôi Huyện 1422 | ✅ bản 2 (16/12) |
-| **Thứ Hai 4/1** | 12h | Nhỏ 6 · Trồng lúa mùa hòa | rối nước | tạm hòa 1423 | ⏳ |
-| | 19h | Chính 6 · Đi ngược vào Nghệ An | bản đồ đồng mức + flycam | 1423–1425 | ⏳ |
+| **Thứ Hai 4/1** | 12h | Nhỏ 6 · Trồng lúa mùa hòa | rối nước | tạm hòa 1423 | ✅ bản 2 (16/12) |
+| | 19h | Chính 6 · Lửa trại bỏ không | ⚔ bản đồ đồng mức hóa núi, quay chậm tên lửa qua sông | Nghệ An 1424–1425 | ✅ bản 2 (16/12) |
 | **Thứ Ba 5/1** | 12h | Nhỏ 7 · Vác lương qua đèo | mô hình giấy đồng mức | tháng 9/1426 | ⏳ |
 | | 19h | Chính 7 · Ruộng lầy Tốt Động | từ sát bùn lên chân trời | tháng 11/1426 | ⏳ |
 | **Thứ Tư 6/1** | 12h | Nhỏ 8 · Chữ em xấu lắm | stop-motion giấy vò | 1427 | ⏳ |
