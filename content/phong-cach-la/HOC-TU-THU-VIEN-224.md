@@ -63,7 +63,7 @@ Theo cột "Kênh hợp": 58 mã gắn Đại Việt, 32 làng quê, 4 Đại Vi
 ## 5. Việc em đề xuất (chờ anh duyệt, chưa sửa vào kịch bản)
 
 1. Thêm câu khử vẻ AI (PC120) vào khối MASTER STYLE của 12 tập chính.
-2. Làm trailer Lam Sơn theo PC224 (Anh Tư bằng mực bước ra khỏi giấy dó, vào bờ sông Lam thật).
+2. ✅ Đã làm (16/12): trailer Lam Sơn theo PC224, `lam-son/ls-trailer-muoi-chin-nguoi.md`, theo mẫu anh gửi `mong-co-1258/TRAILER-DAI-BANG-PC224.md`.
 3. Nếu làm lại tập nhỏ 1–5: cân nhắc thay một hai phong cách bằng Đông Hồ (PC046) hoặc rối bóng đèn dầu (PC101), vì hai phong cách này mang chất Việt rõ nhất.
 4. Đưa rối nước (tập nhỏ 6) và tranh cát (tập nhỏ 5) vào thư viện thành mã mới.
 

@@ -28,7 +28,7 @@
 
 | Ngày | Giờ | Video | Hook |
 |---|---|---|---|
-| Thứ Ba 29/12 | 21h | Trailer "Mười chín người" (3 clip, 30 giây, trống trận) | Mười chín người / mười năm / đuổi giặc Minh |
+| Thứ Ba 29/12 | 21h | Trailer "Mười chín người" (PC224 thủy mặc vào đời thật, 4 clip × 8 giây, khoảng 32 giây; `ls-trailer-muoi-chin-nguoi.md`) ✅ | Mười chín người / mười năm / đuổi giặc Minh |
 
 Câu cuối của tập 10 Mông Cổ (19h cùng ngày) nối sang: Anh Tư ôm cái nồi, cẩu lên chợ Tết. Hai tiếng sau là trailer Lam Sơn; tập nhỏ 4 "Ống cơm lam" nhắc lại: "Nồi của em bị mất ở trận trước. Giờ em nấu bằng cái ống".
 
