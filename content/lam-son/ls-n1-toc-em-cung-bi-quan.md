@@ -1,7 +1,9 @@
-# Lam Sơn, tập nhỏ 1: Tóc em cũng bị quản (bản 3, cảnh thật)
+# Lam Sơn, tập nhỏ 1: Tóc em cũng bị quản (bản 4, cảnh thật)
 
 **Đăng 12h trưa thứ Tư 30/12/2026 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 - Tập nhỏ hài hoàn toàn, khung 4 nhịp gieo, đẩy, lật, chốt. Anh Tư kể cả 4 clip.
+
+**Bản 4 (16/12/2026):** sửa từ bản 3: clip 4 chỉ bụng bằng cả bàn tay (tránh lỗi ngón tay), thêm nhãn AI cho TikTok, Facebook, bổ sung kiểm tra, ghi chú năm lệ đầu tóc. Thoại giữ nguyên.
 
 **Bản 3 (16/12/2026):** tập nhỏ quay **cảnh thật cùng nền hình tập lớn** (khối `LOOK`), dùng ảnh mẫu `anh_tu_ref.png`. Thoại hài theo bản anh gửi 16/12. Bản 1 (góc nhìn thứ nhất) xem trong lịch sử git.
 
@@ -14,7 +16,7 @@
 **Nối tập:** tối nay 19h (C1) Anh Tư nấu cơm cho buổi hội thề ở rừng Lũng Nhai.
 
 **Lịch sử:**
-- **Mức B:** thời thuộc Minh (1407–1427), nhà Minh đặt lệ cai trị chặt, bắt dân đổi phong tục, có lệ về đầu tóc, áo quần (*Đại Việt sử ký toàn thư* chép khoảng năm 1414–1415; em tra lại năm chính xác trước khi đăng).
+- **Mức B:** thời thuộc Minh (1407–1427), nhà Minh đặt lệ cai trị chặt, bắt dân đổi phong tục, có lệ về đầu tóc, áo quần (*Đại Việt sử ký toàn thư* chép khoảng năm 1414–1417; em tra lại năm chính xác trước khi đăng. Nếu lệ ban ra sau 1416 thì đổi chữ mốc clip 1 theo năm đó).
 - **Hư cấu, phóng đại để hài:** quan nhìn tóc, con cá, cái bụng, toàn bộ lời.
 - **Tránh:** không đánh đập, không bắt bớ; quan và lính Minh chỉ ngơ ngác, không bị làm trò cười.
 
@@ -124,7 +126,7 @@ RHYTHM: his stomach sounds like an alarm and the whole outpost reacts. If anyone
 INNER VOICE RULE - VERY IMPORTANT: Anh Tư's lips never move; his words are an inner voice-over. Nobody on screen speaks.
 
 0-3s: a loud growl rolls out of Anh Tư's stomach; the official spins round, alarmed, looking left and right; the tired soldiers at the gate turn their heads too.
-3-7s: everyone searches the road and the fields for the source; Anh Tư, poker-faced, slowly lifts one finger and points down at his own stomach.
+3-7s: everyone searches the road and the fields for the source; Anh Tư, poker-faced, slowly lays his whole open hand flat on his own stomach and pats it once. Avoid: pointing fingers.
 7-10s: snap zoom onto his stomach, which growls again; then a quick tilt up to his deadpan face. Avoid: a cut.
 
 Audio: Anh Tư's inner voice in Vietnamese, from 0.4s to 9.2s, exactly: "Bụng em kêu một tiếng, quan quay lại hỏi ai vừa báo động. Em chỉ bụng: thằng này chưa được ăn sáng." His voice: a warm, slightly husky male voice around 30, natural Northern (Hà Nội) accent, dry deadpan. Under it: a long loud stomach growl at 0.5s and a second one at 7.5s, a dog barking far away, birds. No music.
@@ -138,6 +140,8 @@ LOOK: Cinematic historical film in the look of film concept art: realistic but s
 - Không ai giơ ngón tay đếm; không đánh, không bắt; quan và lính chỉ ngơ ngác.
 - Clip 3–4 môi Anh Tư không động. Clip 2 cá là cá thật, không có mặt.
 - Lính Minh đúng ảnh mẫu (áo bông đỏ, nón lông đỏ), không đuôi sam.
+- Clip 4: Anh Tư đặt cả bàn tay lên bụng, không chỉ bằng một ngón.
+- Cá ở clip 2 không bắn nước đến mức thành hiệu ứng hoạt hình; răng đen giữ đúng.
 
 ## Đăng
 
@@ -146,6 +150,7 @@ LOOK: Cinematic historical film in the look of film concept art: realistic but s
 **Mô tả:**
 ```
 Thời thuộc Minh, giặc quản đất, quản thuế… quản luôn cả cái đầu tóc của Anh Tư 😅 Tối nay 19h: Mười chín bát cơm, hội thề Lũng Nhai năm 1416.
+Video do AI tạo; Anh Tư và lời thoại là hư cấu, phóng đại để hài.
 #povlichsu #POV #lichsuvietnam #lamson #anhtu #haihuoc
 ```
 

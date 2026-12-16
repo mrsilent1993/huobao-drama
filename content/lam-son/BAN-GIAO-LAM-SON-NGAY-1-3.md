@@ -9,8 +9,8 @@ Tất cả nằm trong thư mục `content/lam-son/`, nhánh `claude/focused-hyp
 | Ngày đăng | Giờ | Tập | File kịch bản | Tình trạng |
 |---|---|---|---|---|
 | Thứ Ba 29/12 | 21h | Trailer "Mười chín người" | `ls-trailer-muoi-chin-nguoi.md` | ✅ viết xong (phong cách PC224), chờ tạo |
-| Thứ Tư 30/12 | 12h | Nhỏ 1 · Tóc em cũng bị quản | `ls-n1-toc-em-cung-bi-quan.md` | ✅ bản 3, chờ ảnh |
-| | 19h | Chính 1 · Mười chín bát cơm | `ls-c1-muoi-chin-bat-com.md` | ✅ bản 3, chờ ảnh |
+| Thứ Tư 30/12 | 12h | Nhỏ 1 · Tóc em cũng bị quản | `ls-n1-toc-em-cung-bi-quan.md` | ✅ bản 4, chờ ảnh |
+| | 19h | Chính 1 · Mười chín bát cơm | `ls-c1-muoi-chin-bat-com.md` | ✅ bản 4, chờ ảnh |
 | Thứ Năm 31/12 | 12h | Nhỏ 2 · Mùng hai Tết đi lính | `ls-n2-mung-hai-tet-di-linh.md` | ✅ bản 3, chờ ảnh |
 | | 19h | Chính 2 · Trận đầu Lạc Thủy | `ls-c2-tran-dau-lac-thuy.md` | ✅ bản 3, chờ ảnh; chờ duyệt tiếng trống |
 | Thứ Sáu 1/1 | 12h | Nhỏ 3 · Đào củ trên Chí Linh | `ls-n3-dao-cu-tren-chi-linh.md` | ✅ bản 4, chờ ảnh |
