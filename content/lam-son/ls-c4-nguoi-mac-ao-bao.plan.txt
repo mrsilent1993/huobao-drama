@@ -4,11 +4,11 @@ nhan: AI tái hiện · lời thoại hư cấu
 chuyen: fade 0.4
 
 clip: ls-c4-nguoi-mac-ao-bao-1.mp4 | Núi Chí Linh · khoảng 1418–1419
-clip: ls-c4-nguoi-mac-ao-bao-2.mp4 |
-clip: ls-c4-nguoi-mac-ao-bao-3.mp4 |
-clip: ls-c4-nguoi-mac-ao-bao-4.mp4 |
-clip: ls-c4-nguoi-mac-ao-bao-5.mp4 |
-clip: ls-c4-nguoi-mac-ao-bao-6.mp4 |  | chuyen=fadeblack:0.6
+clip: ls-c4-nguoi-mac-ao-bao-2.mp4 |  | chuyen=cat
+clip: ls-c4-nguoi-mac-ao-bao-3.mp4 |  | chuyen=cat
+clip: ls-c4-nguoi-mac-ao-bao-4.mp4 |  | chuyen=cat
+clip: ls-c4-nguoi-mac-ao-bao-5.mp4 |  | chuyen=cat
+clip: ls-c4-nguoi-mac-ao-bao-6.mp4 |  | chuyen=fadeblack:0.4
 
-chu: 3 | 2.0-5.0 | Quân Minh vây núi | tong
-chu: 5 | 1.0-4.0 | Cánh quân của Lê Lai | ly
+chu: 2 | 2.6-4.8 | Quân Minh vây núi | tong
+chu: 4 | 0.6-2.4 | Cánh quân cảm tử | ly

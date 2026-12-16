@@ -45,7 +45,9 @@ FF = os.environ.get("FFMPEG_BIN", "ffmpeg")
 CONTENT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEN_ANH = {"anh_tu_ref": "Anh Tư", "linh_tong_ref": "the Song crossbowman",
            "cai_doi_sheet": "the squad leader", "anh_tu_sheet": "Anh Tư",
-           "linh_mong_co_sheet": "the young Mongol soldier", "ngua_mong_co_sheet": "the thin Mongol horse"}
+           "linh_mong_co_sheet": "the young Mongol soldier", "ngua_mong_co_sheet": "the thin Mongol horse",
+           "lam_son_quan_sheet": "the Lam Sơn army (Vietnamese soldiers)", "minh_quan_sheet": "the Ming army (enemy soldiers)",
+           "voi_chien_sheet": "the Lam Sơn war elephants"}
 
 
 class LoiDung(Exception):
@@ -107,6 +109,12 @@ def dung_prompt(c):
             # ảnh mẫu nhân vật theo phong cách riêng của tập (mực, bóng, 3D, sa bàn, Đông Hồ)
             dong.append(f"image_{i} is the character reference sheet of Anh Tư in this film's art style: keep exactly that design, "
                         f"face, proportions, headband and costume in every shot, and keep the same art style; no face drift.")
+        elif goc.endswith("_quan_sheet"):
+            # ảnh mẫu trang phục cả một đạo quân (Lam Sơn, Minh): không phải mặt một người cụ thể
+            dong.append(f"image_{i} is the costume reference sheet of {ten}: dress every soldier of that army exactly like the figures in image_{i} "
+                        f"(clothes, headgear, hair, weapons, shields, colours); it shows no main character, so do not copy its faces onto Anh Tư or the squad leader.")
+        elif goc.startswith("voi_") and goc.endswith("_sheet"):
+            dong.append(f"image_{i} is the equipment reference sheet of {ten}: every war elephant has exactly that howdah, rope harness and mahout; no other decoration.")
         elif goc.startswith("ngua"):
             dong.append(f"image_{i} is the reference photo of {ten}: keep that horse's coat, build and bridle identical.")
         else:

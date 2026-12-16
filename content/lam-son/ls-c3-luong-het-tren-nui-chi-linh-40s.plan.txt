@@ -7,3 +7,6 @@ clip: ls-c3-luong-het-tren-nui-chi-linh-1.mp4 | Núi Chí Linh · năm 1418
 clip: ls-c3-luong-het-tren-nui-chi-linh-3.mp4 |  | chuyen=cat
 clip: ls-c3-luong-het-tren-nui-chi-linh-5.mp4 | Bình Ngô đại cáo | chuyen=cat
 clip: ls-c3-luong-het-tren-nui-chi-linh-6.mp4 |  | chuyen=fadeblack:0.4
+
+chu: 1 | 2.0-4.5 | Nghĩa quân lui quân | ly
+chu: 1 | 5.2-7.4 | Đại quân Minh | tong

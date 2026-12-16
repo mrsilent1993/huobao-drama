@@ -146,7 +146,7 @@ Style: paper quilling stop-motion, macro lens, shallow depth of field, warm glow
 
 **Mô tả:**
 ```
-Mùng 2 Tết năm 1418, Anh Tư được lì xì… một cục đá mài giáo 🧧 Gói theo cái bánh chưng cho có Tết, ba ngày sau bánh dẹt như tấm chiếu. Tối nay 19h: "Mùng hai Tết ở Lam Sơn", ngày khởi nghĩa. Tết nhà bạn có món quà nào "kỳ lạ" nhất? 👇
+Mùng 2 Tết năm 1418, Anh Tư được lì xì… một cục đá mài giáo 🧧 Gói theo cái bánh chưng cho có Tết, ba ngày sau bánh dẹt như tấm chiếu. Tối nay 19h: "Trận đầu Lạc Thủy", ngày khởi nghĩa. Tết nhà bạn có món quà nào "kỳ lạ" nhất? 👇
 #povlichsu #POV #lichsuvietnam #xuhuong #fyp #lamson #khoinghialamson #anhtu
 ```
 

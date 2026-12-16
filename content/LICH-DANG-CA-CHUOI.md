@@ -71,11 +71,11 @@ Cả 20 tập đã có kịch bản bản 2. Chi tiết hook và tên file: `mon
 | Ngày | 12h trưa · tập nhỏ | 19h tối · tập chính | |
 |---|---|---|---|
 | Thứ Ba 29/12 (21h) | | Trailer "Mười chín người" | ⏳ |
-| Thứ Tư 30/12 | Nhỏ 1 · Tóc em cũng bị quản | Chính 1 · Mười chín bát cơm | ✅ |
-| Thứ Năm 31/12 | Nhỏ 2 · Mùng hai Tết đi lính | Chính 2 · Mùng hai Tết ở Lam Sơn | ✅ |
-| Thứ Sáu 1/1 | Nhỏ 3 · Đào củ trên Chí Linh | Chính 3 · Lương hết trên núi Chí Linh | ✅ |
-| Thứ Bảy 2/1 | Nhỏ 4 · Ống cơm lam | Chính 4 · Người mặc áo bào | ✅ |
-| Chủ Nhật 3/1 | Nhỏ 5 · Canh hai đầu | Chính 5 · Kẹp giữa hai đầu (Khôi Huyện 1422) | ✅ |
+| Thứ Tư 30/12 | Nhỏ 1 · Tóc em cũng bị quản | Chính 1 · Mười chín bát cơm | Chính ✅ bản 2 · Nhỏ 🔁 |
+| Thứ Năm 31/12 | Nhỏ 2 · Mùng hai Tết đi lính | Chính 2 · Trận đầu Lạc Thủy | Chính ✅ bản 2 · Nhỏ 🔁 |
+| Thứ Sáu 1/1 | Nhỏ 3 · Đào củ trên Chí Linh | Chính 3 · Lương hết trên núi Chí Linh | Chính ✅ bản 2 · Nhỏ 🔁 |
+| Thứ Bảy 2/1 | Nhỏ 4 · Ống cơm lam | Chính 4 · Người mặc áo bào | Chính ✅ bản 2 · Nhỏ 🔁 |
+| Chủ Nhật 3/1 | Nhỏ 5 · Canh hai đầu | Chính 5 · Kẹp giữa hai đầu (Khôi Huyện 1422) | Chính ✅ bản 2 · Nhỏ 🔁 |
 | Thứ Hai 4/1 | Nhỏ 6 · Trồng lúa mùa hòa | Chính 6 · Đi ngược vào Nghệ An | ⏳ |
 | Thứ Ba 5/1 | Nhỏ 7 · Vác lương qua đèo | Chính 7 · Ruộng lầy Tốt Động | ⏳ |
 | Thứ Tư 6/1 | Nhỏ 8 · Chữ em xấu lắm | Chính 8 · Bắn thư thay tên | ⏳ |
