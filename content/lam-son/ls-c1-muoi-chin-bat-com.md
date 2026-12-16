@@ -1,191 +1,165 @@
-# Lam Sơn, tập 1: Mười chín bát cơm (bản 2, hoành tráng)
+# Lam Sơn, tập 1: Mười chín bát cơm (bản 3)
 
-**Đăng 19h tối thứ Tư 30/12/2026 · 6 clip × 10 giây, khoảng 1 phút** · dọc 9:16.
-- **Một bản duy nhất (~60 giây)** dùng chung TikTok, YouTube Shorts, Facebook; không làm bản cắt 40 giây.
+**Đăng 19h tối thứ Tư 30/12/2026 · 6 clip × 10 giây, khoảng 60 giây** · dọc 9:16 · một bản duy nhất dùng chung TikTok, YouTube Shorts, Facebook.
 
-**Bản 2 (16/12/2026, anh yêu cầu làm lại cho hoành tráng):**
-- Tập này không có trận chính diện; độ hoành tráng nằm ở **quy mô**: clip 1 bay qua cả vùng đất bị chiếm (đồn giặc trên đồi, dòng người gánh thuế dài đến chân trời); clip 4–5 là khoảng rừng đại thụ khổng lồ, vòng người thề nhỏ bé giữa ánh lửa.
-- **Khung La Mã:** clip 1 và 5 cắt cứng 3–4 cảnh; các clip có nhân vật nói giữ 1–2 cảnh cho khớp khẩu hình.
-- **Khóa trang phục:** khối mô tả cố định (`TRANG-PHUC-2-BEN.md`) dán y hệt vào mọi clip có quân hai bên; đính kèm ảnh mẫu trang phục `lam_son_quan_sheet.png`, `minh_quan_sheet.png`.
-- **Âm thanh:** không nhạc nền; chỉ tiếng hiện trường.
+**Bản 3 (16/12/2026):** theo `KE-HOACH-12-TAP-BAN-3.md`, thoại hài theo bản anh gửi 16/12. Bản 2 xem trong lịch sử git.
+- **Mỗi clip một cú máy liền**, không cắt cứng; prompt ngắn, khối khóa dán y nguyên (`EPIC LOCK`, `INK LOCK`).
+- **Chữ ký chuỗi:** clip 1 mở trên trang tranh mực giấy dó, máy xuyên qua mặt giấy vào cảnh thật; clip 6 kết bằng cảnh thật khô lại thành tranh mực trên bàn gỗ.
+- **Vật son: cái bát sơn son.** Hàng bát cơm đều là bát đất nung sẫm; chỉ một bát sơn son đặt ở đầu hàng, dâng người đứng đầu hội thề. Clip 6 Anh Tư ôm cái bát ấy; tập 12 Anh Tư ăn bữa cơm mừng bằng chính cái bát này.
+- **Cảnh đinh (bóng ngược sáng, PC203):** clip 5, vòng người quỳ thành bóng đen trước đống lửa lớn, cùng nâng bát, quay chậm; chỉ cái bát son bắt ánh lửa.
+- **Toàn cảnh hoành tráng:** clip 1 flycam rất cao qua cả vùng Thanh Hóa bị chiếm (đồng lúa đến chân trời, đồn giặc trên đồi, dòng người gánh thuế dài tràn khung) rồi lao xuống bìa rừng Lũng Nhai lúc chạng vạng.
 
-**Kỹ thuật:** cẩu từ vật mốc tiền cảnh rồi bay cao (clip 1); chuyển nét từ hàng bát cơm sang vòng người quanh lửa (clip 4); cẩu xuống xuyên tán đại thụ, quay chậm một nhịp khi hàng bát nâng lên (clip 5); cẩu lên kết (clip 6). **Cao trào** clip 5.
-**GRADE:** ban ngày bụi vàng nhợt (clip 1); đêm rừng xanh đen, ánh lửa hổ phách (clip 2–6).
+**GRADE:** chiều bụi vàng nhợt (clip 1); đêm rừng xanh đen, lửa hổ phách (clip 2–6).
 
 **Chữ trên hình:** không phụ đề, không câu cuối màn hình. Giữ hook, chữ mốc, ô chú thích phe.
 
-**Người nói:** dẫn chuyện (clip 1, 5), cai đội (clip 2), Anh Tư (clip 3, 4, 6). Mỗi clip một người. Lê Lợi và các người thề chỉ thấy từ xa hoặc sau lưng, không nói.
+**Người nói:** dẫn chuyện (clip 1, 5), cai đội (clip 2), Anh Tư (clip 3, 4, 6). Mỗi clip một người. Lê Lợi và những người thề chỉ thấy từ sau lưng hoặc thành bóng đen, không nói.
 
 **Luật đếm:** Anh Tư đếm bằng cách gõ muôi vào từng bát; hàng bát tràn ra ngoài khung; không giơ ngón tay; prompt không ghi con số.
 
+**Âm thanh:** không nhạc nền; chỉ tiếng hiện trường.
+
+**Nối tập:** trưa nay (N1) giặc quản cả tóc Anh Tư. Mai (31/12) mùng 2 Tết dấy binh, trận đầu Lạc Thủy.
+
 **Lịch sử:**
 - **Mức A–B:** năm 1416, Lê Lợi cùng những người đồng chí hướng hội thề ở Lũng Nhai (*Lam Sơn thực lục*). Sách chép mười chín người; em tra lại danh sách trước ngày đăng.
-- **Hư cấu:** Anh Tư nấu cơm, cai đội, lời thoại. **Không dựng** cảnh cắt máu ăn thề; chỉ nâng bát.
+- **Hư cấu:** Anh Tư nấu cơm, cai đội, cái bát son, toàn bộ lời. **Không dựng** cảnh cắt máu ăn thề; chỉ nâng bát.
 
 ## Xem nhanh: lời
 
-| Clip | Cảnh | Người nói | Câu | Số chữ |
-|---|---|---|---|---|
-| 1 | Bay qua vùng đất bị chiếm: đồn giặc, dòng người gánh thuế; chiều, vài bóng người rẽ vào rừng | Dẫn chuyện | Năm một nghìn bốn trăm mười sáu, giữa rừng Lũng Nhai, có những người lặng lẽ tìm đến gặp nhau trong đêm. | 22 |
-| 2 | 😄 Bếp rừng, nồi cơm to, cai đội gõ giáo vào miệng nồi | Cai đội | Thằng Tư! Nấu đủ mười chín bát. Thiếu một bát là thiếu một người, tao không đứng ra nhận đâu. | 20 |
-| 3 | 😄 Gõ muôi đếm bát, tàn lửa nổ, đếm lạc, quay về bát đầu | Anh Tư | Mười chín bát thôi mà. Em đếm kỹ lắm, thiếu một bát là có một bác phải… thề chay. | 19 |
-| 4 | Chuyển nét từ hàng bát sang vòng người dưới đại thụ | Anh Tư (giọng trong đầu) | Em bưng cơm ra, không dám nhìn mặt ai. Các bác ngồi quanh lửa, nói nhỏ như sợ rừng nghe thấy. | 21 |
-| 5 | **Cao trào:** cẩu xuống xuyên tán đại thụ, cả vòng người nâng bát, quay chậm | Dẫn chuyện | Mười chín người cùng thề: sống chết có nhau, đồng lòng đánh đuổi giặc Minh, cứu nước cứu dân. | 19 |
-| 6 | Anh Tư ngồi bên nồi cơm, cẩu lên thấy cả rừng đêm | Anh Tư | Mai này sử ghi tên các bác. Em không dám xin gì… chỉ xin ghi tên em vào cái nồi cơm. | 21 |
+| Clip | Chất liệu | Cảnh | Người nói | Câu | Số chữ |
+|---|---|---|---|---|---|
+| 1 | Mực → thật | Xuyên trang tranh; flycam cả vùng đất bị chiếm; chạng vạng lao xuống bìa rừng, vài bóng người rẽ vào rừng | Dẫn chuyện | Năm một nghìn bốn trăm mười sáu, giữa rừng Lũng Nhai, có những người lặng lẽ tìm đến gặp nhau trong đêm. | 22 |
+| 2 | Thật | 😄 Bếp rừng, nồi cơm to; cai đội gõ cán giáo vào miệng nồi, chỉ chỗ trống bên lửa | Cai đội | Thằng Tư! Mười chín bát, thiếu một bát là mày ngồi vào chỗ đó thề thay, cấm ăn cơm trước. | 20 |
+| 3 | Thật | 😄 Gõ muôi đếm hàng bát tràn khung, tàn lửa nổ làm lạc, bụng kêu | Anh Tư | Em đếm mười chín bát ba lần rồi, lần nào cũng thừa một cái bụng đói. Bụng đó là của em. | 21 |
+| 4 | Thật | Bưng mâm cơm đi giữa rễ đại thụ vào khoảng rừng; vòng người quanh lửa, nhìn từ sau lưng | Anh Tư (giọng trong đầu) | Em bưng cơm ra, không dám nhìn mặt ai. Các bác ngồi quanh lửa, nói nhỏ như sợ rừng nghe thấy. | 21 |
+| 5 | Thật (bóng) | **Cao trào:** cẩu xuống xuyên tán đại thụ; vòng bóng đen nâng bát trước đống lửa, quay chậm | Dẫn chuyện | Mười chín người cùng thề: sống chết có nhau, đồng lòng đánh đuổi giặc Minh, cứu nước cứu dân. | 19 |
+| 6 | Thật → mực | 😄 Anh Tư ôm cái bát son bên nồi cơm; cẩu lên, rừng khô thành tranh | Anh Tư | Sử ghi tên các bác, em không tranh. Ghi em vào nồi cơm thôi, nồi còn nhớ em hơn sử. | 20 |
 
 Lời từ giây 0.8 (dẫn chuyện) hoặc 0.4 (nhân vật) đến 9.2.
 
-**Hook:** `19 bát cơm / cho 19 người / thề đánh giặc` · dự phòng: `Thiếu 1 bát / là 1 bác / thề chay`
+**Hook:** `19 bát cơm / cho 19 người / thề đánh giặc` · dự phòng: `Thiếu 1 bát / là mày / thề thay`
 
-**Ảnh mẫu cần có (thư mục `lam-son/`):** `anh_tu_ref.png`, `cai_doi_sheet.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`.
+**Ảnh mẫu cần có (thư mục `lam-son/`):** `anh_tu_ref.png`, `cai_doi_sheet.png`, `minh_quan_sheet.png`.
 
-## Ảnh khung đầu clip 1: `ls-c1-canh-dong-thue.png`
-
-Đính kèm `lam_son_quan_sheet.png`, `minh_quan_sheet.png`.
+## Ảnh khung đầu clip 1: `ls-c1-canh-tranh-vung-dat.png`
 
 ```
-Vertical 9:16, photorealistic epic historical film still, Thanh Hóa under Ming occupation, hazy afternoon, 1416. Foreground, filling only the bottom-left third of the frame: a woven bamboo basket of rice on a carrying pole resting on the dusty road, a worn rope over it. Beyond: a long line of thin Vietnamese villagers in brown and undyed cotton, topknots under headbands, carrying baskets on shoulder poles, winding along a dusty road between rice fields toward a wooden Ming outpost with a watchtower and palisade on a low hill, the line running out of the frame toward the horizon; a few Ming soldiers in red quilted coats and red felt brimmed hats at the outpost gate. Dressed exactly like the attached costume sheets (villagers like the first, soldiers like the second; villagers carry no weapons). Pale dusty gold light, shot on Arri Alexa 65, anamorphic, fine film grain. No flags, no writing, no text, no watermark.
+Vertical 9:16, a traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, filling the whole frame: a wide valley of rice fields seen from high above, low hills with tiny dry-brush wooden watchtowers, a long thin line of tiny carrying figures winding along a road, and at the edge of the painting a dark mass of giant forest trees in deep black ink; mist and sky as blank paper. No colour at all. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no flags, no text, no watermark.
 ```
 
-## Clip 1 · Vùng đất bị chiếm (4 cảnh)
+## Clip 1 · Trang sử mở ra: vùng đất bị chiếm
 
-File Muse: `ls-c1-muoi-chin-bat-com-1.mp4` · Ảnh khung đầu: `ls-c1-canh-dong-thue.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Thanh Hóa · năm 1416" · **Chữ phe:** "Đồn quân Minh" (đỏ sẫm) 3.0–5.0s
+File Muse: `ls-c1-muoi-chin-bat-com-1.mp4` · Ảnh khung đầu: `ls-c1-canh-tranh-vung-dat.png` · Đính kèm: `minh_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Thanh Hóa · năm 1416" · **Chữ phe:** "Đồn quân Minh" (đỏ sẫm) 3.0–5.0s
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic epic historical film, Thanh Hóa under Ming occupation, 1416. The video starts exactly on image_1. Four shots joined by hard cuts.
+Vertical 9:16 video, 10 seconds. The video starts exactly on image_1, an ink-wash painting on dó paper. One continuous camera move, no cut.
 
-The Vietnamese villagers are dressed like the figures in image_2, but carry baskets, not weapons. The Ming soldiers are dressed exactly like the soldiers in image_3.
+The Ming soldiers at the outposts are dressed exactly like the soldiers in image_2. The villagers are thin Vietnamese peasants in brown and undyed cotton, topknots under headbands, carrying baskets on shoulder poles, no weapons.
 
-RHYTHM: a whole land carrying its rice to someone else, then a few men slipping away into the forest. If there is any fighting, beating or cruelty shown, it is wrong.
-ANCHOR RULE - VERY IMPORTANT: the rice basket fills at most the bottom-left third of the frame and leaves the frame within 0.8 seconds as the camera rises.
+RHYTHM: a page of history opens onto a whole land carrying its rice to someone else; at dusk a few men slip into the forest. If there is fighting, beating or cruelty, it is wrong.
+TRANSITION RULE - VERY IMPORTANT: in the first 2 seconds the camera pushes straight through the paper surface; the ink valley becomes the real valley. From 2s everything is photorealistic.
 
-Shot 1, 0-3s, starting on image_1: the camera rises past the basket and keeps rising into a high aerial: the line of villagers with shoulder poles winds across the whole valley toward the outpost on the hill, running out of the frame. Avoid: counting; faces close.
-Shot 2, 3-5s, hard cut, telephoto at the outpost gate: a young, tired Ming soldier in a red quilted coat and red felt hat lifts the lid of a basket, looks inside, waves the old villager through without looking at him. Avoid: anyone struck.
-Shot 3, 5-7.5s, hard cut, dusk, side view on the road: at the edge of the forest, a lone villager sets down his empty pole, glances back, and steps off the road into the dark trees; further along, another does the same. Avoid: running.
-Shot 4, 7.5-10s, hard cut, high aerial at night: an endless dark forest of giant trees; deep inside it, one tiny warm point of firelight. Avoid: any other light.
+0-2s: the push through the painting into the real sky over the valley. Avoid: a cut.
+2-7s: flycam very high over Thanh Hóa: rice fields to the horizon, wooden Ming outposts with watchtowers on the low hills, an endless line of villagers carrying baskets along a dusty road toward an outpost gate, the line running out of the frame. Avoid: counting.
+7-10s: the light sinks to dusk; the camera dives toward the dark edge of a giant forest, where a few men with bundles leave the road and slip silently between enormous trunks. Avoid: faces.
 
-Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Năm một nghìn bốn trăm mười sáu, giữa rừng Lũng Nhai, có những người lặng lẽ tìm đến gặp nhau trong đêm." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone. Nobody on screen speaks. Under it: wind over the valley, shoulder poles creaking, the dull thump of baskets set down, a gate bar sliding, then deep forest night insects. No music.
+Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Năm một nghìn bốn trăm mười sáu, giữa rừng Lũng Nhai, có những người lặng lẽ tìm đến gặp nhau trong đêm." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone. Under it: paper rustle, high wind over the fields, the far creak of shoulder poles, then crickets at dusk. No music.
 
-MASTER STYLE: photorealistic epic historical war film, Vietnam 15th century, shot on Arri Alexa 65 with anamorphic lenses, 2.39 feel reframed to vertical 9:16, deep layered depth (foreground dust, midground soldiers, background mountains), volumetric light through smoke and mist, fine 35mm film grain, natural skin with sweat, mud and scratches, practical-effects look (real mud, real smoke, real elephants and horses), restrained heroic tone like a serious war epic, no glossy video-game look.
-GRADE: pale dusty gold daylight in shots 1-2, blue dusk in shot 3, blue-black night with one amber point in shot 4.
-LAM SƠN ARMY: Vietnamese peasants and hill people of Thanh Hóa, 1416–1428, NO uniform, every man dressed slightly differently: long hair tied in a small topknot wrapped in a cloth headband (brown, indigo or undyed), blackened teeth, lean sun-darkened bodies; short cotton or hemp jackets in brown, indigo or undyed grey, many wearing only a loincloth with an open jacket or a bare chest; bare feet, a few straw sandals; weapons: bamboo and wooden spears with small iron heads, long single-edged machete blades, field knives, wooden crossbows with bamboo quivers of bolts, round woven rattan shields; NO metal helmets, NO matching uniforms, NO armour except a few leaders in simple dark lamellar seen only far away.
 MING ARMY: early 15th-century Ming soldiers far from home, many young and tired: knee-length thick quilted cotton coats dyed red, many wearing brigandine on top (dark cloth-covered armour coats with rows of round brass rivet heads); on the head either a red felt round-brimmed hat with a red tassel or a bowl-shaped iron helmet with a short spike and neck flaps; hair in a topknot under a black net cap, NEVER a queue; black cloth boots or straw sandals with leg wraps; weapons: long spears, single-edged sabres at the hip, bows, crossbows, and small bronze hand cannons on wooden poles with smoking fuses; cavalry in brigandine on tall horses with plain saddles; officers only far away in lamellar armour with a dark cloak.
-AVOID: flags, banners, written characters on anything, blood, wounds, corpses, severed body parts, gore, children, modern objects, Japanese samurai armour, Korean armour, Qing queue hairstyles, Song or Qing costumes on the Vietnamese side, fantasy armour, glowing magic, time-lapse, speed ramps except the single planned slow-motion beat, text, subtitles, watermark, logos.
+EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain, slight motion blur on fast action, imperfect handheld framing in battle; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark. GRADE: pale dusty gold afternoon, then blue dusk.
+INK LOCK: Traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, five ink tones from pale grey wash to deep black, dry-brush strokes, wet ink bleeding like roots, large blank paper areas; no colour at all. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no text, no watermark. (first 2 seconds only)
 COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean armour, Mongol armour, Tang or Song robes and helmets, wuxia fantasy armour, Roman or European armour, metal helmets or uniforms on the Vietnamese side, gold dragon robes, banners, written characters on clothes, shields or hats.
 ```
 
-## Ảnh khung đầu clip 2: `ls-c1-canh-bep.png`
+## Clip 2 · Thiếu một bát là mày thề thay
 
-Đính kèm `anh_tu_ref.png`, `cai_doi_sheet.png`.
-
-```
-Vertical 9:16, photorealistic epic historical film still, a hidden forest kitchen at night in Lũng Nhai, 1416, under enormous ancient trees. Foreground, filling only the bottom-right third: a huge blackened clay rice pot steaming on a fire of three stones. Midground: Anh Tư (the first attached photo: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot) stirs the pot with a long wooden ladle; beside him the squad leader (the second attached image: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, dark indigo headband, indigo tunic) taps the rim of the pot with the butt of his spear. Behind them, a long row of empty clay bowls on a fallen log, running out of the frame. Amber firelight, blue-black forest, rising steam and sparks, Arri Alexa 65, anamorphic, fine film grain. No flags, no text, no watermark.
-```
-
-## Clip 2 · Nấu đủ mười chín bát
-
-File Muse: `ls-c1-muoi-chin-bat-com-2.mp4` · Ảnh khung đầu: `ls-c1-canh-bep.png` · Đính kèm: `anh_tu_ref.png`, `cai_doi_sheet.png`
+File Muse: `ls-c1-muoi-chin-bat-com-2.mp4` · Đính kèm: `anh_tu_ref.png`, `cai_doi_sheet.png`
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic epic historical film, a hidden forest kitchen at night in Lũng Nhai, 1416. The video starts exactly on image_1. One continuous medium shot with a slow push-in on the squad leader, no cut.
+Vertical 9:16 video, 10 seconds, a hidden cooking fire between the giant roots of the Lũng Nhai forest at night, 1416. One continuous shot, slow push-in.
 
-Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The squad leader is the same man as image_3: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic.
+Anh Tư is the same man as image_1: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The squad leader is the same man as image_2: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic.
 
-RHYTHM: a serious order about rice on the most serious night. If anyone grins, or anyone holds up fingers, it is wrong.
-ONE VOICE RULE - VERY IMPORTANT: only the squad leader's mouth moves; Anh Tư stays silent.
+RHYTHM: a gruff order that sounds like a joke and is not one. If anyone laughs out loud or is hit, it is wrong.
+ONE VOICE RULE - VERY IMPORTANT: only the squad leader speaks.
 
-0-4s: the squad leader raps the butt of his spear twice on the rim of the steaming pot, then points it along the long row of empty bowls on the log. Avoid: raised fingers.
-4-10s: he leans close to Anh Tư and speaks low and stern; Anh Tư freezes mid-stir, ladle in the air, eyes sliding along the row of bowls that runs out of the frame, swallowing. Avoid: slapstick.
+0-4s: a huge blackened pot of rice steams over a small fire; Anh Tư stirs it with a big wooden paddle. The squad leader steps in and raps the pot rim with the butt of his spear.
+4-8s: the squad leader leans close, points at an empty spot on the ground by the fire, then at Anh Tư, then wags a finger at the pot; Anh Tư freezes, paddle in the air.
+8-10s: Anh Tư slowly lowers the paddle and steps back from the pot as if it were burning coals. Avoid: a cut.
 
-Audio: only the squad leader speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Thằng Tư! Nấu đủ mười chín bát. Thiếu một bát là thiếu một người, tao không đứng ra nhận đâu." His voice: a rough, deep male voice around 45, gruff Northern (Hà Nội) accent, low and stern. Nobody else speaks. Under it: bubbling rice, crackling fire, two hard wooden knocks on clay, night insects. No music.
+Audio: the squad leader speaks in Vietnamese, from 0.4s to 9.2s, exactly: "Thằng Tư! Mười chín bát, thiếu một bát là mày ngồi vào chỗ đó thề thay, cấm ăn cơm trước." His voice: a rough, deep male voice around 45, gruff Northern (Hà Nội) accent. Stern, with a hidden smile. Under it: a wooden rap on the pot, bubbling rice, crackling fire, crickets, an owl. No music.
 
-MASTER STYLE: photorealistic epic historical war film, Vietnam 15th century, shot on Arri Alexa 65 with anamorphic lenses, 2.39 feel reframed to vertical 9:16, deep layered depth (foreground dust, midground soldiers, background mountains), volumetric light through smoke and mist, fine 35mm film grain, natural skin with sweat, mud and scratches, practical-effects look (real mud, real smoke, real elephants and horses), restrained heroic tone like a serious war epic, no glossy video-game look.
-GRADE: blue-black forest night, warm amber firelight, rising steam and sparks.
-AVOID: flags, banners, written characters on anything, blood, wounds, corpses, severed body parts, gore, children, modern objects, Japanese samurai armour, Korean armour, Qing queue hairstyles, Song or Qing costumes on the Vietnamese side, fantasy armour, glowing magic, time-lapse, speed ramps except the single planned slow-motion beat, text, subtitles, watermark, logos.
-COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean armour, Mongol armour, Tang or Song robes and helmets, wuxia fantasy armour, Roman or European armour, metal helmets or uniforms on the Vietnamese side, gold dragon robes, banners, written characters on clothes, shields or hats.
+EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain, slight motion blur on fast action, imperfect handheld framing in battle; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark. GRADE: night forest blue-black, amber firelight.
 ```
 
 ## Clip 3 · Gõ muôi đếm bát
 
-File Muse: `ls-c1-muoi-chin-bat-com-3.mp4` · Ảnh khung đầu: `ls-c1-muoi-chin-bat-com-2-cuoi.png` · Đính kèm: `anh_tu_ref.png`
+File Muse: `ls-c1-muoi-chin-bat-com-3.mp4` · Đính kèm: `anh_tu_ref.png`
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic epic historical film, the same forest kitchen at night, 1416. The video starts exactly on image_1 and continues. One continuous side tracking shot along the row of bowls, no cut.
+Vertical 9:16 video, 10 seconds, the same hidden forest fire at night. One continuous slow sideways track along a row of bowls.
+
+Anh Tư is the same man as image_1: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot.
+
+RHYTHM: the most careful count in the forest, ruined by his own stomach. If he counts on his fingers, it is wrong.
+COUNTING RULE - VERY IMPORTANT: he counts only by tapping each bowl with a wooden ladle; no fingers raised; the row of bowls runs out of the frame and is never fully seen.
+ONE VOICE RULE - VERY IMPORTANT: only Anh Tư speaks.
+
+0-4s: a long row of plain dark earthenware bowls of steaming rice on banana leaves on the ground, running out of the frame; at the head of the row one bowl is lacquered deep vermilion. Anh Tư crouches and taps the ladle on each bowl in turn, talking to the camera as it tracks with him.
+4-7s: an ember pops from the fire; he loses his place, looks back along the row, sighs and walks back to the vermilion bowl to start again.
+7-10s: his stomach growls loudly; he stops, looks down at it, then up into the lens, deadpan. Avoid: a cut.
+
+Audio: Anh Tư speaks in Vietnamese, from 0.4s to 9.2s, exactly: "Em đếm mười chín bát ba lần rồi, lần nào cũng thừa một cái bụng đói. Bụng đó là của em." His voice: a warm, slightly husky male voice around 30, natural Northern (Hà Nội) accent, dry deadpan. Under it: clinks of the ladle on clay, an ember pop at 4s, a loud stomach growl at about 7s, crickets. No music.
+
+EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain, slight motion blur on fast action, imperfect handheld framing in battle; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark. GRADE: night forest blue-black, amber firelight; the vermilion bowl is the only red.
+```
+
+## Clip 4 · Bưng cơm ra vòng người
+
+File Muse: `ls-c1-muoi-chin-bat-com-4.mp4` · Ảnh khung đầu: `ls-c1-muoi-chin-bat-com-3-cuoi.png` · Đính kèm: `anh_tu_ref.png`
+
+```
+Vertical 9:16 video, 10 seconds, the Lũng Nhai forest at night. The video starts exactly on image_1 and continues. One continuous move following Anh Tư, no cut.
 
 Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot.
 
-RHYTHM: a careful man loses count and starts again, deadly serious. If he grins, or anyone else speaks, it is wrong.
-COUNTING RULE - VERY IMPORTANT: he counts ONLY by tapping each bowl once with the wooden ladle; he never counts on fingers or toes and never holds up fingers; the row of bowls is too long to be seen whole, so no exact number is ever shown.
-ONE VOICE RULE - VERY IMPORTANT: only Anh Tư's mouth moves.
+RHYTHM: a cook walks into history without daring to look up. If any face in the circle is seen clearly, it is wrong.
+INNER VOICE RULE - VERY IMPORTANT: Anh Tư's lips never move; his words are an inner voice-over. The men in the circle murmur, no words heard.
 
-0-5s: Anh Tư walks slowly along the row of bowls on the log, tapping each bowl once with the ladle, lips moving silently, the camera tracking beside him. Avoid: fingers.
-5-7s: a spark pops loudly from the fire; he flinches and looks at it; he looks back at the bowls, lost. Avoid: comedy face.
-7-10s: he sighs, walks all the way back to the first bowl and starts tapping again, now speaking to the camera, very earnest. Avoid: grinning.
+0-4s: Anh Tư lifts a wooden tray of steaming bowls, the vermilion bowl in the middle, and carries it through the dark between giant roots, eyes lowered; the camera follows over his shoulder.
+4-7s: he steps into a clearing under an enormous ancient tree: men sit in a wide circle around a big fire, seen from behind and half in silhouette, heads close together, speaking softly.
+7-10s: he kneels and sets the bowls down before them, not looking up; the vermilion bowl he places before a man seen only from behind at the head of the circle. Avoid: faces.
 
-Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Mười chín bát thôi mà. Em đếm kỹ lắm, thiếu một bát là có một bác phải… thề chay." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, earnest, deadpan. Nobody else speaks. Under it: a soft "tok" of wood on clay for each tap, a loud spark pop at 5s, the fire, insects. No music.
+Audio: Anh Tư's inner voice in Vietnamese, from 0.4s to 9.2s, exactly: "Em bưng cơm ra, không dám nhìn mặt ai. Các bác ngồi quanh lửa, nói nhỏ như sợ rừng nghe thấy." His voice: a warm, slightly husky male voice around 30, natural Northern (Hà Nội) accent, dry deadpan. Hushed. Under it: soft footsteps on leaves, low indistinct murmuring, a big fire crackling, the forest at night. No music.
 
-MASTER STYLE: photorealistic epic historical war film, Vietnam 15th century, shot on Arri Alexa 65 with anamorphic lenses, 2.39 feel reframed to vertical 9:16, deep layered depth (foreground dust, midground soldiers, background mountains), volumetric light through smoke and mist, fine 35mm film grain, natural skin with sweat, mud and scratches, practical-effects look (real mud, real smoke, real elephants and horses), restrained heroic tone like a serious war epic, no glossy video-game look.
-GRADE: blue-black forest night, warm amber firelight, rising steam and sparks.
-AVOID: flags, banners, written characters on anything, blood, wounds, corpses, severed body parts, gore, children, modern objects, Japanese samurai armour, Korean armour, Qing queue hairstyles, Song or Qing costumes on the Vietnamese side, fantasy armour, glowing magic, time-lapse, speed ramps except the single planned slow-motion beat, text, subtitles, watermark, logos.
-COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean armour, Mongol armour, Tang or Song robes and helmets, wuxia fantasy armour, Roman or European armour, metal helmets or uniforms on the Vietnamese side, gold dragon robes, banners, written characters on clothes, shields or hats.
+EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain, slight motion blur on fast action, imperfect handheld framing in battle; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark. GRADE: night forest blue-black, amber firelight; the vermilion bowl is the only red.
 ```
 
-## Tấm nền khoảng rừng hội thề (tạo trước): `ls-c1-canh-rung.png`
+## Ảnh khung đầu clip 5: `ls-c1-canh-bong-nguoi.png`
 
 ```
-Vertical 9:16, photorealistic epic historical film still, an EMPTY clearing deep in the forest of Lũng Nhai at night, 1416: colossal ancient trees with buttress roots and hanging vines rise far above the frame like cathedral pillars, a small ring of flat stones around a low campfire in the centre of the clearing, a fallen log at one side; no people. Shot from a low position at the edge of the clearing. Warm amber firelight on the roots, blue-black night above, slow smoke drifting up through a single gap in the canopy where a few stars show. Arri Alexa 65, anamorphic, fine film grain. No people, no flags, no text, no watermark.
+Vertical 9:16, cinematic historical film still, pure silhouette image: deep in a giant forest at night, a great bonfire under an enormous ancient tree whose black canopy fills the top of the frame; around the fire a wide circle of kneeling men, all pure black silhouettes with topknots against the blazing orange fire, each holding a bowl in both hands at chest height, the circle running out of the frame on both sides; at the head of the circle, one man seen from behind holds a bowl lacquered deep vermilion that catches the firelight, the only colour on the figures. Sparks rising, smoke in god rays. No faces visible, no flags, no blood, no text, no watermark.
 ```
 
-## Clip 4 · Vòng người quanh lửa
+## Clip 5 · Cao trào: vòng bóng đen nâng bát (1 nhịp quay chậm)
 
-File Muse: `ls-c1-muoi-chin-bat-com-4.mp4` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `ls-c1-canh-rung.png`
-
-```
-Vertical 9:16 video, 10 seconds, photorealistic epic historical film, the clearing in the forest of Lũng Nhai at night, 1416. The clearing, trees and fire are exactly the clearing in image_3. Two shots joined by one hard cut at 4s.
-
-Anh Tư is the same man as image_1: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The men around the fire are dressed like the figures in image_2.
-
-RHYTHM: a cook who must not look at anyone, and a forest that must not hear. If any face around the fire is seen clearly, or anyone stands up to speak, it is wrong.
-LEADER RULE - VERY IMPORTANT: the men around the fire are seen only from behind or as dark silhouettes against the fire; nobody's face is seen; nobody's mouth moves.
-ONE VOICE RULE - VERY IMPORTANT: only Anh Tư speaks, as an inner voice-over; his mouth stays closed.
-
-Shot 1, 0-4s, close: Anh Tư carries a wooden tray of steaming bowls, eyes down; the lens focuses on the bowls, sharp, the fire and figures behind a warm blur. Avoid: him looking up.
-Shot 2, 4-10s, hard cut, extreme wide from the edge of the clearing, very low: the colossal trees tower over everything; a small ring of seated figures around the little fire, tiny beneath the giant roots; Anh Tư, small, sets bowls down beside them and backs away; the focus pulls from a bowl in the foreground to the ring of figures. Avoid: faces; any cut after this.
-
-Audio: only Anh Tư's voice, as an inner voice-over, in Vietnamese, from 0.4s to 9.2s, exactly: "Em bưng cơm ra, không dám nhìn mặt ai. Các bác ngồi quanh lửa, nói nhỏ như sợ rừng nghe thấy." The same warm, slightly husky Northern voice, quiet and awed. Nobody on screen speaks aloud. Under it: whispered voices too low to understand, the fire, a night bird, the huge silence of the forest. No music.
-
-MASTER STYLE: photorealistic epic historical war film, Vietnam 15th century, shot on Arri Alexa 65 with anamorphic lenses, 2.39 feel reframed to vertical 9:16, deep layered depth (foreground dust, midground soldiers, background mountains), volumetric light through smoke and mist, fine 35mm film grain, natural skin with sweat, mud and scratches, practical-effects look (real mud, real smoke, real elephants and horses), restrained heroic tone like a serious war epic, no glossy video-game look.
-GRADE: blue-black forest night, warm amber firelight, rising steam and sparks.
-LAM SƠN ARMY: Vietnamese peasants and hill people of Thanh Hóa, 1416–1428, NO uniform, every man dressed slightly differently: long hair tied in a small topknot wrapped in a cloth headband (brown, indigo or undyed), blackened teeth, lean sun-darkened bodies; short cotton or hemp jackets in brown, indigo or undyed grey, many wearing only a loincloth with an open jacket or a bare chest; bare feet, a few straw sandals; weapons: bamboo and wooden spears with small iron heads, long single-edged machete blades, field knives, wooden crossbows with bamboo quivers of bolts, round woven rattan shields; NO metal helmets, NO matching uniforms, NO armour except a few leaders in simple dark lamellar seen only far away.
-AVOID: flags, banners, written characters on anything, blood, wounds, corpses, severed body parts, gore, children, modern objects, Japanese samurai armour, Korean armour, Qing queue hairstyles, Song or Qing costumes on the Vietnamese side, fantasy armour, glowing magic, time-lapse, speed ramps except the single planned slow-motion beat, text, subtitles, watermark, logos.
-COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean armour, Mongol armour, Tang or Song robes and helmets, wuxia fantasy armour, Roman or European armour, metal helmets or uniforms on the Vietnamese side, gold dragon robes, banners, written characters on clothes, shields or hats.
-```
-
-## Clip 5 · Cao trào: lời thề (4 cảnh)
-
-File Muse: `ls-c1-muoi-chin-bat-com-5.mp4` · Ảnh khung đầu: `ls-c1-muoi-chin-bat-com-4-cuoi.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Hội thề Lũng Nhai" · **Chữ phe:** "Nghĩa sĩ Lam Sơn" (chàm) 1.0–3.5s
+File Muse: `ls-c1-muoi-chin-bat-com-5.mp4` · Ảnh khung đầu: `ls-c1-canh-bong-nguoi.png`
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic epic historical film, the clearing in the forest of Lũng Nhai at night, 1416. The video starts exactly on image_1 and continues. Four shots joined by hard cuts.
+Vertical 9:16 video, 10 seconds. The video starts exactly on image_1. One continuous crane move down through the canopy toward the fire, no cut.
 
-The men around the fire are dressed like the figures in image_2.
+RHYTHM: the moment an uprising is born: dark figures raise their bowls before a great fire. If any face is seen, or there is blood, a knife or a cut finger, it is wrong.
+SILHOUETTE RULE - VERY IMPORTANT: every man stays a pure black silhouette against the fire; only the vermilion bowl catches the light.
+SLOW MOTION RULE - VERY IMPORTANT: only 3-7s is in slow motion.
 
-RHYTHM: a handful of men under giant trees make a promise bigger than the forest. If any face is seen clearly, if there is blood, a knife cut or a flag, it is wrong.
-LEADER RULE - VERY IMPORTANT: everyone is seen only from behind or in silhouette against the fire; the figure standing at the head of the ring is seen only from behind and never speaks.
-SLOW MOTION RULE - VERY IMPORTANT: only shot 3 is in slow motion; all other shots are real time.
+0-3s: the camera cranes down from high in the black canopy, through leaves and drifting smoke, toward the circle and the fire.
+3-7s, slow motion: the whole circle raises their bowls together above their heads; sparks rise in a column; at the head of the circle the vermilion bowl glows red-gold. Avoid: speaking mouths.
+7-10s, real speed: they drink together and lower the bowls; the camera settles low behind the circle, the fire filling the frame. Avoid: a cut.
 
-Shot 1, 0-3s, a crane coming DOWN from high in the canopy, through hanging vines and drifting sparks, toward the small ring of firelight far below. Avoid: a cut inside this shot.
-Shot 2, 3-5s, hard cut, low behind the ring: a full ring of silhouettes, too many to count, all rise to their feet together; one figure at the head of the ring, seen from behind, stands a little taller. Avoid: faces.
-Shot 3, 5-8s, hard cut, slow motion, close from behind the shoulders: a ring of hands lifts clay bowls toward the fire at the same moment, sparks swirling up between them. Avoid: blood; knives.
-Shot 4, 8-10s, hard cut, extreme wide, very low: the tiny ring of raised bowls under the colossal trees, the fire flaring once. Avoid: any light other than the fire.
+Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Mười chín người cùng thề: sống chết có nhau, đồng lòng đánh đuổi giặc Minh, cứu nước cứu dân." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone. Slow and solemn. Under it: a roaring bonfire, wind in the high leaves, in slow motion only one deep collective breath and rising sparks. No music.
 
-Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Mười chín người cùng thề: sống chết có nhau, đồng lòng đánh đuổi giặc Minh, cứu nước cứu dân." The same calm, deep Northern narrator, slower, solemn. Nobody on screen speaks. Under it: the fire roaring up, the rustle of many people standing, clay bowls touching, then deep silence. No music.
-
-MASTER STYLE: photorealistic epic historical war film, Vietnam 15th century, shot on Arri Alexa 65 with anamorphic lenses, 2.39 feel reframed to vertical 9:16, deep layered depth (foreground dust, midground soldiers, background mountains), volumetric light through smoke and mist, fine 35mm film grain, natural skin with sweat, mud and scratches, practical-effects look (real mud, real smoke, real elephants and horses), restrained heroic tone like a serious war epic, no glossy video-game look.
-GRADE: blue-black forest night, warm amber firelight, rising steam and sparks.
-LAM SƠN ARMY: Vietnamese peasants and hill people of Thanh Hóa, 1416–1428, NO uniform, every man dressed slightly differently: long hair tied in a small topknot wrapped in a cloth headband (brown, indigo or undyed), blackened teeth, lean sun-darkened bodies; short cotton or hemp jackets in brown, indigo or undyed grey, many wearing only a loincloth with an open jacket or a bare chest; bare feet, a few straw sandals; weapons: bamboo and wooden spears with small iron heads, long single-edged machete blades, field knives, wooden crossbows with bamboo quivers of bolts, round woven rattan shields; NO metal helmets, NO matching uniforms, NO armour except a few leaders in simple dark lamellar seen only far away.
-AVOID: flags, banners, written characters on anything, blood, wounds, corpses, severed body parts, gore, children, modern objects, Japanese samurai armour, Korean armour, Qing queue hairstyles, Song or Qing costumes on the Vietnamese side, fantasy armour, glowing magic, time-lapse, speed ramps except the single planned slow-motion beat, text, subtitles, watermark, logos.
-COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean armour, Mongol armour, Tang or Song robes and helmets, wuxia fantasy armour, Roman or European armour, metal helmets or uniforms on the Vietnamese side, gold dragon robes, banners, written characters on clothes, shields or hats.
+EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain, slight motion blur on fast action, imperfect handheld framing in battle; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark. GRADE: black silhouettes, blazing amber fire, blue-black forest; the vermilion bowl is the only red.
 ```
 
 ## Ảnh khung đầu clip 6: `ls-c1-canh-ket.png`
@@ -193,33 +167,37 @@ COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean 
 Đính kèm `anh_tu_ref.png`.
 
 ```
-Vertical 9:16, photorealistic epic historical film still, the hidden forest kitchen at night in Lũng Nhai, 1416, late. Foreground, filling only the bottom-right third of the frame: the huge blackened clay rice pot, empty, a wooden ladle resting across it. Midground: Anh Tư (the attached photo: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot) sits on a root beside the dying fire, hugging his knees, looking toward the distant glow of the clearing between colossal trees. Embers, blue-black night, Arri Alexa 65, anamorphic, fine film grain. No flags, no text, no watermark.
+Vertical 9:16, cinematic historical film still in the look of film concept art, the Lũng Nhai forest late at night, 1416. Foreground, filling only the bottom-left third of the frame: the rim of a huge blackened rice pot with a wooden paddle leaning in it, over glowing embers. Midground: Anh Tư (the attached photo: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot) sits on a giant root beside the pot, hugging an empty bowl lacquered deep vermilion to his chest with both arms, looking into the camera with a small sheepish smile. Far behind, out of focus between enormous trunks, the bonfire and the circle of men in silhouette. Blue-black night, amber ember light, fine film grain. No flags, no text, no watermark.
 ```
 
-## Clip 6 · Kết: tên em vào cái nồi cơm
+## Clip 6 · Kết: ghi em vào nồi cơm
 
 File Muse: `ls-c1-muoi-chin-bat-com-6.mp4` · Ảnh khung đầu: `ls-c1-canh-ket.png` · Đính kèm: `anh_tu_ref.png`
 
 ```
-Vertical 9:16 video, 10 seconds, photorealistic epic historical film, the hidden forest kitchen at night in Lũng Nhai, 1416. The video starts exactly on image_1. One shot turning into a grand crane-up, no cut.
+Vertical 9:16 video, 10 seconds. The video starts exactly on image_1. One continuous crane-up, no cut, ending as an ink painting.
 
 Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot.
 
-RHYTHM: a small man next to a big night, half joking, half proud. If he grins broadly, it is wrong.
-ONE VOICE RULE - VERY IMPORTANT: only Anh Tư's mouth moves.
-ANCHOR RULE - VERY IMPORTANT: the empty pot fills at most the bottom-right third of the frame and leaves the frame within 0.8 seconds once the camera starts rising.
-ENDING RULE - VERY IMPORTANT: the clip ends high above the canopy: an endless dark forest under the stars, two tiny warm glows deep inside it, the kitchen fire and the fire of the clearing, Anh Tư too small to see.
+RHYTHM: the cook asks history for nothing but the rice pot; the night becomes a page of history. If he looks sad or speaks to anyone but the camera, it is wrong.
+ANCHOR RULE - VERY IMPORTANT: the rim of the pot fills at most the bottom-left third of the frame and leaves the frame within 0.8 seconds as the camera rises.
+ENDING RULE - VERY IMPORTANT: from 7s the real forest slowly dries into a traditional ink-wash painting on warm ivory dó paper lying on a dark wooden table; Anh Tư becomes a tiny ink figure by a tiny pot; one tiny vermilion bowl in his arms is the only colour. Hold still for the last second.
 
-0-4s, medium shot: Anh Tư speaks quietly to the camera, half smiling, then taps the side of the empty pot with one knuckle. Avoid: grinning.
-4-10s: the camera rises up and back over the pot, which leaves the frame within 0.8 seconds: the kitchen, the giant trees, then high above the whole canopy under the stars. Avoid: any cut.
+0-4s: Anh Tư hugs the vermilion bowl, glances toward the far circle, then talks to the camera with a sheepish half-smile.
+4-7s: the camera rises up and back over the pot: Anh Tư grows tiny beside the embers; the giant forest, the distant fire, the circle of men. His voice continues.
+7-10s: the whole view dries into the ink painting on the wooden table. Avoid: any cut.
 
-Audio: only Anh Tư speaks, in Vietnamese, from 0.4s to 9.2s, exactly: "Mai này sử ghi tên các bác. Em không dám xin gì… chỉ xin ghi tên em vào cái nồi cơm." The same warm, slightly husky Northern voice, quiet, wry. Nobody else speaks. Under it: a soft hollow knock on clay, embers, night insects, wind over the canopy. No music.
+Audio: Anh Tư speaks in Vietnamese, from 0.4s to 9.2s, exactly: "Sử ghi tên các bác, em không tranh. Ghi em vào nồi cơm thôi, nồi còn nhớ em hơn sử." His voice: a warm, slightly husky male voice around 30, natural Northern (Hà Nội) accent, dry deadpan. Soft. Under it: embers ticking, crickets, the far fire, then a soft paper rustle and silence. No music.
 
-MASTER STYLE: photorealistic epic historical war film, Vietnam 15th century, shot on Arri Alexa 65 with anamorphic lenses, 2.39 feel reframed to vertical 9:16, deep layered depth (foreground dust, midground soldiers, background mountains), volumetric light through smoke and mist, fine 35mm film grain, natural skin with sweat, mud and scratches, practical-effects look (real mud, real smoke, real elephants and horses), restrained heroic tone like a serious war epic, no glossy video-game look.
-GRADE: blue-black forest night, warm amber firelight, rising steam and sparks.
-AVOID: flags, banners, written characters on anything, blood, wounds, corpses, severed body parts, gore, children, modern objects, Japanese samurai armour, Korean armour, Qing queue hairstyles, Song or Qing costumes on the Vietnamese side, fantasy armour, glowing magic, time-lapse, speed ramps except the single planned slow-motion beat, text, subtitles, watermark, logos.
-COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean armour, Mongol armour, Tang or Song robes and helmets, wuxia fantasy armour, Roman or European armour, metal helmets or uniforms on the Vietnamese side, gold dragon robes, banners, written characters on clothes, shields or hats.
+EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain, slight motion blur on fast action, imperfect handheld framing in battle; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark. until 7s, then INK LOCK: Traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, five ink tones from pale grey wash to deep black, dry-brush strokes, wet ink bleeding like roots, large blank paper areas; one vermilion accent only: the bowl. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no text, no watermark.
 ```
+
+## Kiểm tra sau khi tạo
+
+- Không cờ, không chữ, không máu, không cắt tay ăn thề; người thề không lộ mặt.
+- Đếm bát bằng gõ muôi, không giơ ngón tay; hàng bát tràn khung.
+- Chỉ một bát sơn son; các bát khác là bát đất sẫm.
+- Clip 1 và 6: chỗ xuyên giấy, chỗ khô thành tranh liền một cú máy; nếu Muse cắt cứng thì nối mờ 0,4 giây khi dựng.
 
 ## Đăng
 
@@ -227,18 +205,16 @@ COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean 
 
 **Mô tả:**
 ```
-Năm 1416, giữa rừng Lũng Nhai, có những người lặng lẽ tìm đến nhau trong đêm để thề đánh giặc Minh. Anh Tư chỉ được giao một việc: nấu đủ cơm. Thiếu một bát là có một bác phải… thề chay 🍚 Bạn đã biết về Hội thề Lũng Nhai chưa? 👇
-#povlichsu #POV #lichsuvietnam #lamson #khoinghialamson #leloi #anhtu
+Năm 1416, giữa rừng Lũng Nhai, có những người lặng lẽ tìm đến gặp nhau trong đêm. Anh Tư chỉ được giao một việc: nấu đủ mười chín bát cơm. 🍚 Mười năm sau, cả nước nhớ đêm ấy. Bạn biết tên mấy người trong hội thề Lũng Nhai? 👇
+#povlichsu #POV #lichsuvietnam #lamson #khoinghialamson #hoitheLungNhai #leloi #anhtu
 ```
 
-**YouTube Shorts:** tiêu đề `Mười chín bát cơm · Hội thề Lũng Nhai · Lam Sơn tập 1 #Shorts`. Thêm: "Video do AI tạo, dựa trên Lam Sơn thực lục; Anh Tư, cai đội và lời thoại là hư cấu."
+**YouTube Shorts:** tiêu đề `Mười chín bát cơm · Hội thề Lũng Nhai 1416 · Lam Sơn tập 1 #Shorts`. Thêm: "Video do AI tạo, dựa trên Lam Sơn thực lục; Anh Tư, cai đội và lời thoại là hư cấu."
 
-**Bình luận ghim:** `Mai 12h: "Mùng hai Tết đi lính" 🧧 · 19h: "Trận đầu Lạc Thủy" ⚔`
-
-**Facebook:** đăng cùng bản 60 giây như TikTok và YouTube.
+**Bình luận ghim:** `Hội thề Lũng Nhai năm 1416 là mở đầu của mười năm kháng chiến chống Minh 🔥`
 
 Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-- `python3 ../tools/tiktok.py ls-c1-muoi-chin-bat-com.plan.txt ls-c1-muoi-chin-bat-com.mp4`
+`python3 ../tools/tiktok.py ls-c1-muoi-chin-bat-com.plan.txt ls-c1-muoi-chin-bat-com.mp4`

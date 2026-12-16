@@ -21,14 +21,14 @@ Vertical 9:16. Cinematic historical film still in the look of film concept art: 
 
 ## Nhỏ 2 · Mùng hai Tết đi lính · cận đồ vật, đẩy vào mặt
 Cùng ngày: Chính 2 (rừng xanh ngọc, sương sớm, nắng xiên).
-File: `ls-n2-k1.png`
+File: `ls-n2-canh-banh-bep.png`
 ```text
 Vertical 9:16. Cinematic historical film still in the look of film concept art: realistic but slightly painterly, volumetric light through mist or smoke, layered depth, fine film grain, natural skin texture, imperfect handheld framing. Close shot on Tết morning in a camp at the foot of jade-green mountains, slanting sun through morning mist and kitchen smoke. A lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot; same face as the reference image. He sits on a straw mat holding up a square bánh chưng in green dong leaves and bamboo strings that has been squashed flat as a pancake; a spear lies across the mat where it crushed it. He stares at the cake in betrayed disbelief. A small branch of wild apricot blossom behind him. Vietnam, early 15th century; Vietnamese, not Chinese or Japanese, clothing and architecture. No text, no letters, no signs, no flags, no logos, no watermark, no modern objects, no glossy video-game look.
 ```
 
 ## Nhỏ 3 · Đào củ trên Chí Linh · máy từ trong hố nhìn lên
 Cùng ngày: Chính 3 (vàng bình minh, xám trưa).
-File: `ls-n3-k1.png`
+File: `ls-n3-canh-trong-ho.png`
 ```text
 Vertical 9:16. Cinematic historical film still in the look of film concept art: realistic but slightly painterly, volumetric light through mist or smoke, layered depth, fine film grain, natural skin texture, imperfect handheld framing. Low-angle shot from inside a freshly dug hole on a forested mountain slope, looking up past crumbling brown soil and roots. A real pink earthworm in sharp focus in the foreground, raised up as if staring. Above, framed by the rim of the hole and grey midday sky through tall trees: a lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash; same face as the reference image. He peers down holding a wooden digging stick and a knobbly wild yam root, face guilty like a caught thief. Vietnam, early 15th century; Vietnamese, not Chinese or Japanese, clothing and architecture. No text, no letters, no signs, no flags, no logos, no watermark, no modern objects, no glossy video-game look.
 ```
