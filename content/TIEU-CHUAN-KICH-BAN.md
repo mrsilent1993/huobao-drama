@@ -66,6 +66,8 @@ Gốc từ video Bạch Đằng 938 "Cắm cọc cả buổi sáng" (1,7 triệu
 
 ## 2. Định dạng và độ dài
 
+> **Thư viện phong cách (anh gửi 16/12/2026):** chọn phong cách và kỹ thuật thì tra `phong-cach-la/TAT-CA-PHONG-CACH-VIDEO.md` (224 mã PC) và bản tóm tắt `phong-cach-la/HOC-TU-THU-VIEN-224.md`; phong cách gốc Trung, Nhật phải Việt hóa (giấy dó, điệp, sơn mài, chàm; không chữ đọc được, không mái cong Tử Cấm Thành).
+
 > **Độ dài cố định (anh dặn 16/12/2026, áp từ Lam Sơn trở đi, ưu tiên hơn mọi quy định độ dài bên dưới):** **tập lớn 50–60 giây** (6 clip × 10 giây), **tập nhỏ 30–40 giây** (3–4 clip × 10 giây). **Mỗi tập chỉ MỘT kịch bản, MỘT bản dựng** dùng chung TikTok, YouTube Shorts, Facebook. **Không** làm thêm bản cắt 40 giây cho Facebook, không có file `-40s.plan.txt`, không tách bản TikTok/YouTube.
 
 > **Từ 25/11/2026 (anh duyệt, thay quy định 19/11): không cố định độ dài nữa.** Mỗi tập **dưới 2 phút**, miễn **đủ hội thoại** của câu chuyện; một bản dùng chung TikTok, YouTube, Facebook. Mỗi clip 10 giây chỉ một người nói; hai người đối đáp thì mỗi người một clip liền nhau, chuyển cảnh nhẹ (hòa hình 0,3 giây). **Khóa bối cảnh theo cảnh:** các clip cùng cảnh dùng y nguyên đoạn mô tả `SCENE …` (nơi, giờ, ánh sáng, đồ vật, trang phục, vị trí người) và chung một ảnh khung đầu; đổi cảnh thì tối dần 0,6 giây. Mẫu: `bach-dang-1288/_tap3.py`. Bảng dưới đây áp dụng cho các tập làm trước ngày này.

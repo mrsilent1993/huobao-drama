@@ -1,5 +1,7 @@
 # Thư viện phong cách của kênh Anh Tư (bản gộp 13/12/2026)
 
+**Cập nhật 16/12/2026:** thư viện lớn 224 phong cách (mã PC001–PC224) lưu tại `phong-cach-la/TAT-CA-PHONG-CACH-VIDEO.md`; bản tóm tắt và đối chiếu với Lam Sơn ở `phong-cach-la/HOC-TU-THU-VIEN-224.md`. Tra hai file này trước khi chọn phong cách mới.
+
 **Mục đích:** trước khi viết bất kỳ kịch bản nào, tra file này để chọn phong cách và kỹ thuật hợp nhất. Mỗi tập (hoặc mỗi tập ngoại truyện) nên khác tập liền trước. Đã gộp từ:
 - `nghien-cuu/thu-vien-13-phong-cach-ai-video.md`: 13 phong cách, mã **H01–H13**.
 - `phong-cach-la/style-trailer-dai-bang.md`: 11 phong cách, mã **T01–T11**.
