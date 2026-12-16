@@ -2,7 +2,7 @@
 
 **Bản 3 (16/12/2026):** giữ cốt truyện bản 2 (`mc1258-trailer-dai-bang.md`: tướng trên núi, đại bàng bay xuống Đại Việt, cắt khớp con mắt sang Anh Tư gác cổng Thăng Long), đổi phong cách sang **PC224** theo prompt mẫu anh gửi (`TRAILER-DAI-BANG-PC224.md`).
 - **4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
-- Mẫu của anh để 8 giây/clip; em để 10 giây vì hai câu lồng tiếng của Anh Tư (21 chữ) cần đủ 10 giây. Muốn 8 giây thì em rút mỗi câu còn khoảng 16 chữ.
+- Mẫu của anh để 8 giây/clip; em để 10 giây vì hai câu lồng tiếng của Anh Tư (21–22 chữ) cần đủ 10 giây. Muốn 8 giây thì em rút mỗi câu còn khoảng 16 chữ.
 
 **Phong cách PC224:**
 - **Clip 1–2: thủy mặc trên giấy dó ngà**, mực năm sắc độ, nét cọ khô xước, mực loang như rễ cây, khoảng giấy trống lớn. **Một màu nhấn duy nhất: vầng mặt trời đỏ son** trên bức tranh.
@@ -15,7 +15,7 @@
 - Bỏ tranh sơn dầu, thay bằng thủy mặc giấy dó.
 - Bỏ khung kết phơi sáng kép; kết bằng kinh thành hóa tranh mực.
 - **Bỏ nhạc** (mẫu PC224 của anh: "no music"): chỉ gió, tiếng giấy, tiếng cánh, tiếng đại bàng, tiếng phố.
-- Giữ nguyên hai câu lồng tiếng của Anh Tư và cú cắt khớp con mắt.
+- Giữ cú cắt khớp con mắt và câu lồng tiếng clip 4. Câu clip 2 rút gọn: bản 2 tính 21 chữ khi năm còn là chữ số, đọc thành chữ thì thành 27, quá dài cho 10 giây; bản 3 còn 22 chữ.
 
 **Người thật:** vị tướng không tên, chỉ thấy từ phía sau, và chỉ ở trong tranh. Không cờ, không quân đông, không vũ khí giơ lên, không máu, không trẻ em. Không chữ, không thư pháp, không triện.
 
@@ -26,7 +26,7 @@
 | Clip | Chất liệu | Ai nói | Lời | Số chữ |
 |---|---|---|---|---|
 | 1 | Mực, giấy dó → bàn gỗ | Không ai nói (gió, tiếng giấy) | — | — |
-| 2 | Mực → cảnh thật | Anh Tư (lồng tiếng) | Mùa đông năm 1257, có tin từ biên giới. Một đạo quân đi đâu thắng đó… đang nhìn về phía nam. | 21 |
+| 2 | Mực → cảnh thật | Anh Tư (lồng tiếng) | Mùa đông năm 1257, tin biên giới báo: đạo quân bất bại… đang nhìn về nam. | 22 (năm đọc thành chữ) |
 | 3 | Cảnh thật | Không ai nói (gió, cánh, tiếng kêu) | — | — |
 | 4 | Cảnh thật → mực | Anh Tư (lồng tiếng) | Kinh thành vẫn đông vui, chưa ai biết gì. Còn em đứng gác cổng… thấy con chim ấy lượn ba vòng. | 21 |
 
@@ -78,7 +78,7 @@ TRANSITION RULE - VERY IMPORTANT: the camera follows the eagle THROUGH the paper
 3-6s: the camera follows it through the paper surface; the ink mountains swell and dissolve into real limestone mountains of northern Đại Việt at dawn, mist in the valleys, a wide brown river winding south. Avoid: steppe; a Chinese landscape.
 6-10s: mid-flight, the eagle's ink strokes turn into real golden-brown feathers; a real golden eagle glides south over the real valley, the vermilion line becoming the real sunrise. Avoid: the eagle changing size or species.
 
-Audio: only Anh Tư speaks, as a voice-over, in Vietnamese, from 0.4s to 9.2s, exactly: "Mùa đông năm một nghìn hai trăm năm mươi bảy, có tin từ biên giới. Một đạo quân đi đâu thắng đó… đang nhìn về phía nam." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, quiet and serious. Nobody else speaks. Under it: paper tearing softly, a whoosh through the paper, then wind and wing beats. No music.
+Audio: only Anh Tư speaks, as a voice-over, in Vietnamese, from 0.4s to 9.2s, exactly: "Mùa đông năm một nghìn hai trăm năm mươi bảy, tin biên giới báo: đạo quân bất bại… đang nhìn về nam." His voice: a warm, slightly husky male voice around 30, medium-low pitch, natural Northern (Hà Nội) accent, quiet and serious. Nobody else speaks. Under it: paper tearing softly, a whoosh through the paper, then wind and wing beats. No music.
 
 No text, no calligraphy, no seals, no flags, no soldiers, no watermark.
 ```
