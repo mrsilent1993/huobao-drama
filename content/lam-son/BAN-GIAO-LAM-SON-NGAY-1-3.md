@@ -13,7 +13,7 @@ Tất cả nằm trong thư mục `content/lam-son/`, nhánh `claude/focused-hyp
 | | 19h | Chính 1 · Mười chín bát cơm | `ls-c1-muoi-chin-bat-com.md` | ✅ bản 3, chờ ảnh |
 | Thứ Năm 31/12 | 12h | Nhỏ 2 · Mùng hai Tết đi lính | `ls-n2-mung-hai-tet-di-linh.md` | ✅ bản 3, chờ ảnh |
 | | 19h | Chính 2 · Trận đầu Lạc Thủy | `ls-c2-tran-dau-lac-thuy.md` | ✅ bản 3, chờ ảnh; chờ duyệt tiếng trống |
-| Thứ Sáu 1/1 | 12h | Nhỏ 3 · Đào củ trên Chí Linh | `ls-n3-dao-cu-tren-chi-linh.md` | ✅ bản 3, chờ ảnh |
+| Thứ Sáu 1/1 | 12h | Nhỏ 3 · Đào củ trên Chí Linh | `ls-n3-dao-cu-tren-chi-linh.md` | ✅ bản 4, chờ ảnh |
 | | 19h | Chính 3 · Lương hết trên núi Chí Linh | `ls-c3-luong-het-tren-nui-chi-linh.md` | ✅ bản 3, chờ ảnh |
 | Thứ Bảy 2/1 | 19h | Chính 4 · Người mặc áo bào | `ls-c4-nguoi-mac-ao-bao.md` | 🧪 tập thử PC224, chờ anh xem kết quả |
 
