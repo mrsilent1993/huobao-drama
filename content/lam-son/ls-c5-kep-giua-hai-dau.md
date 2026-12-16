@@ -1,8 +1,7 @@
 # Lam Sơn, tập 5: Kẹp giữa hai đầu (bản 2, trận lớn)
 
 **Đăng 19h tối Chủ nhật 3/1/2027 · 6 clip × 10 giây, khoảng 1 phút** · dọc 9:16.
-- Bản đủ cho TikTok và YouTube Shorts.
-- Bản 40 giây cho Facebook: **clip 1, 3, 5, 6** (giữ cảnh hài ở clip 3), file `-40s.plan.txt`.
+- **Một bản duy nhất (~60 giây)** dùng chung TikTok, YouTube Shorts, Facebook; không làm bản cắt 40 giây.
 
 **Bản 2 (16/12/2026):** dựng **trận phá vây Khôi Huyện** ngay trên hình.
 - **Khung "Trận lớn":** clip 1, 4, 5 cắt cứng mỗi 2,5 giây.
@@ -234,7 +233,7 @@ Năm 1422 ở Khôi Huyện: trước mặt có giặc, sau lưng cũng có gi�
 
 **Bình luận ghim:** `Sau Khôi Huyện, nghĩa quân về Chí Linh rồi tạm hòa với quân Minh năm 1423. Tập sau: lửa trại bỏ không 🔥`
 
-**Facebook:** đăng bản 40 giây (`-40s.plan.txt`, clip 1, 3, 5, 6), cuối caption ghi "Bản đầy đủ trên YouTube".
+**Facebook:** đăng cùng bản 60 giây như TikTok và YouTube.
 
 **Trả lời bình luận hay gặp:**
 - "Quân phía sau là ai?": "Sử chép có một cánh quân phối hợp với quân Minh đánh mặt sau; video chỉ dựng là bụi và giáo để tập trung vào nghĩa quân."
@@ -244,5 +243,4 @@ Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-- Bản đủ: `python3 ../tools/tiktok.py ls-c5-kep-giua-hai-dau.plan.txt ls-c5-kep-giua-hai-dau.mp4`
-- Bản 40 giây: `python3 ../tools/tiktok.py ls-c5-kep-giua-hai-dau-40s.plan.txt ls-c5-kep-giua-hai-dau-40s.mp4`
+- `python3 ../tools/tiktok.py ls-c5-kep-giua-hai-dau.plan.txt ls-c5-kep-giua-hai-dau.mp4`

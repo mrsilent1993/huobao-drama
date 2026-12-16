@@ -1,8 +1,7 @@
 # Lam Sơn, tập 2: Trận đầu Lạc Thủy (bản 2, trận lớn)
 
 **Đăng 19h tối thứ Năm 31/12/2026 · 6 clip × 10 giây, khoảng 1 phút** · dọc 9:16.
-- Bản đủ cho TikTok và YouTube Shorts.
-- Bản 40 giây cho Facebook: **clip 1, 4, 5, 6** (trận + cảnh hài kết), file `-40s.plan.txt`.
+- **Một bản duy nhất (~60 giây)** dùng chung TikTok, YouTube Shorts, Facebook; không làm bản cắt 40 giây.
 
 **Bản 2 (16/12/2026, thay tập "Mùng hai Tết ở Lam Sơn"):** gộp ngày khởi nghĩa (clip 1–2) với **trận phục kích Lạc Thủy** (clip 3–6), dựng trận ngay trên hình.
 - **Khung "Trận lớn":** clip 4 và 5 cắt cứng mỗi 2,5 giây, 4 cảnh mỗi clip, rơi đúng nhịp trống.
@@ -233,11 +232,10 @@ Mùng 2 Tết Mậu Tuất 1418, cả vùng Lam Sơn bỏ dở mâm cỗ để �
 
 **Bình luận ghim:** `Mai 12h: "Đào củ trên Chí Linh" 🥔 · 19h: "Lương hết trên núi Chí Linh" 🏔`
 
-**Facebook:** đăng bản 40 giây (`-40s.plan.txt`, clip 1, 4, 5, 6), cuối caption ghi "Bản đầy đủ trên YouTube".
+**Facebook:** đăng cùng bản 60 giây như TikTok và YouTube.
 
 Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-- Bản đủ: `python3 ../tools/tiktok.py ls-c2-tran-dau-lac-thuy.plan.txt ls-c2-tran-dau-lac-thuy.mp4`
-- Bản 40 giây: `python3 ../tools/tiktok.py ls-c2-tran-dau-lac-thuy-40s.plan.txt ls-c2-tran-dau-lac-thuy-40s.mp4`
+- `python3 ../tools/tiktok.py ls-c2-tran-dau-lac-thuy.plan.txt ls-c2-tran-dau-lac-thuy.mp4`

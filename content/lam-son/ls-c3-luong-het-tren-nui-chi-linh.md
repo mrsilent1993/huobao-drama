@@ -1,8 +1,7 @@
 # Lam Sơn, tập 3: Lương hết trên núi Chí Linh (bản 2, hoành tráng)
 
 **Đăng 19h tối thứ Sáu 1/1/2027 · 6 clip × 10 giây, khoảng 1 phút** · dọc 9:16.
-- Bản đủ cho TikTok và YouTube Shorts.
-- Bản 40 giây cho Facebook: **clip 1, 3, 5, 6** (giữ cảnh hài clip 3), file `-40s.plan.txt`.
+- **Một bản duy nhất (~60 giây)** dùng chung TikTok, YouTube Shorts, Facebook; không làm bản cắt 40 giây.
 
 **Bản 2 (16/12/2026):** tập không có trận chính diện; độ hoành tráng nằm ở **cuộc rút quân bị truy đuổi** và **vòng vây quanh núi**.
 - **Clip 1 (4 cảnh):** đoàn bóng đen dài vô tận (người, ngựa, voi) chạy ngang sống núi trên nền trời bình minh; phía sau, đám bụi khổng lồ của đại quân Minh truy đuổi cuộn lên như bão.
@@ -224,7 +223,7 @@ Thắng trận đầu ở Lạc Thủy, nhưng đại quân Minh kéo đến nh�
 
 **Bình luận ghim:** `Mai 12h: "Ống cơm lam" 🎋 · 19h: "Người mặc áo bào"`
 
-**Facebook:** đăng bản 40 giây (`-40s.plan.txt`, clip 1, 3, 5, 6), cuối caption ghi "Bản đầy đủ trên YouTube".
+**Facebook:** đăng cùng bản 60 giây như TikTok và YouTube.
 
 **Trả lời bình luận hay gặp:**
 - "Linh Sơn là đâu?": "Là núi Chí Linh, vùng núi Thanh Hóa, nơi nghĩa quân nhiều lần lui về."
@@ -234,5 +233,4 @@ Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-- Bản đủ: `python3 ../tools/tiktok.py ls-c3-luong-het-tren-nui-chi-linh.plan.txt ls-c3-luong-het-tren-nui-chi-linh.mp4`
-- Bản 40 giây: `python3 ../tools/tiktok.py ls-c3-luong-het-tren-nui-chi-linh-40s.plan.txt ls-c3-luong-het-tren-nui-chi-linh-40s.mp4`
+- `python3 ../tools/tiktok.py ls-c3-luong-het-tren-nui-chi-linh.plan.txt ls-c3-luong-het-tren-nui-chi-linh.mp4`

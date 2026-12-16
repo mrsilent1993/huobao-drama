@@ -1,8 +1,7 @@
 # Lam Sơn, tập 1: Mười chín bát cơm (bản 2, hoành tráng)
 
 **Đăng 19h tối thứ Tư 30/12/2026 · 6 clip × 10 giây, khoảng 1 phút** · dọc 9:16.
-- Bản đủ cho TikTok và YouTube Shorts.
-- Bản 40 giây cho Facebook: **clip 1, 3, 5, 6** (giữ cảnh hài clip 3), file `-40s.plan.txt`.
+- **Một bản duy nhất (~60 giây)** dùng chung TikTok, YouTube Shorts, Facebook; không làm bản cắt 40 giây.
 
 **Bản 2 (16/12/2026, anh yêu cầu làm lại cho hoành tráng):**
 - Tập này không có trận chính diện; độ hoành tráng nằm ở **quy mô**: clip 1 bay qua cả vùng đất bị chiếm (đồn giặc trên đồi, dòng người gánh thuế dài đến chân trời); clip 4–5 là khoảng rừng đại thụ khổng lồ, vòng người thề nhỏ bé giữa ánh lửa.
@@ -236,11 +235,10 @@ Năm 1416, giữa rừng Lũng Nhai, có những người lặng lẽ tìm đế
 
 **Bình luận ghim:** `Mai 12h: "Mùng hai Tết đi lính" 🧧 · 19h: "Trận đầu Lạc Thủy" ⚔`
 
-**Facebook:** đăng bản 40 giây (`-40s.plan.txt`, clip 1, 3, 5, 6), cuối caption ghi "Bản đầy đủ trên YouTube".
+**Facebook:** đăng cùng bản 60 giây như TikTok và YouTube.
 
 Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-- Bản đủ: `python3 ../tools/tiktok.py ls-c1-muoi-chin-bat-com.plan.txt ls-c1-muoi-chin-bat-com.mp4`
-- Bản 40 giây: `python3 ../tools/tiktok.py ls-c1-muoi-chin-bat-com-40s.plan.txt ls-c1-muoi-chin-bat-com-40s.mp4`
+- `python3 ../tools/tiktok.py ls-c1-muoi-chin-bat-com.plan.txt ls-c1-muoi-chin-bat-com.mp4`

@@ -1,8 +1,7 @@
 # Lam Sơn, tập 6: Lửa trại bỏ không (bản 2, trận lớn)
 
 **Đăng 19h tối thứ Hai 4/1/2027 · 6 clip × 10 giây, khoảng 1 phút** · dọc 9:16.
-- Bản đủ cho TikTok và YouTube Shorts.
-- Bản 40 giây cho Facebook: **clip 1, 4, 5, 6** (trận + cảnh hài kết), file `-40s.plan.txt`.
+- **Một bản duy nhất (~60 giây)** dùng chung TikTok, YouTube Shorts, Facebook; không làm bản cắt 40 giây.
 
 **Tên mới** (thay "Đi ngược vào Nghệ An", câu hỏi số 2 trong kế hoạch bản 2, chờ anh duyệt).
 - **Khung "Trận lớn":** clip 4 và 5 cắt cứng mỗi 2,5 giây, 4 cảnh mỗi clip, rơi đúng nhịp trống.
@@ -235,7 +234,7 @@ Năm 1424, nghe kế Nguyễn Chích, nghĩa quân bỏ núi Thanh Hóa đánh v
 
 **Bình luận ghim:** `Kế đốt lửa giả rút bên sông Lam: giặc vượt sông đuổi theo thì trúng phục binh 🔥`
 
-**Facebook:** đăng bản 40 giây (`-40s.plan.txt`, clip 1, 4, 5, 6), cuối caption ghi "Bản đầy đủ trên YouTube".
+**Facebook:** đăng cùng bản 60 giây như TikTok và YouTube.
 
 **Trả lời bình luận hay gặp:**
 - "Sao lại vào Nghệ An?": "Kế của Nguyễn Chích: Nghệ An đất rộng, người đông, xa quân Minh ở Đông Quan; lấy làm chỗ đứng chân rồi mới đánh ra Bắc."
@@ -245,5 +244,4 @@ Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-- Bản đủ: `python3 ../tools/tiktok.py ls-c6-lua-trai-bo-khong.plan.txt ls-c6-lua-trai-bo-khong.mp4`
-- Bản 40 giây: `python3 ../tools/tiktok.py ls-c6-lua-trai-bo-khong-40s.plan.txt ls-c6-lua-trai-bo-khong-40s.mp4`
+- `python3 ../tools/tiktok.py ls-c6-lua-trai-bo-khong.plan.txt ls-c6-lua-trai-bo-khong.mp4`

@@ -1,8 +1,7 @@
 # Lam Sơn, tập 4: Người mặc áo bào (bản 2, trận lớn)
 
 **Đăng 19h tối thứ Bảy 2/1/2027 · 6 clip × 10 giây, khoảng 1 phút** · dọc 9:16.
-- Bản đủ cho TikTok và YouTube Shorts.
-- Bản 40 giây cho Facebook: **clip 1, 4, 5, 6** (giữ cảnh hài duy nhất ở clip 1), file `-40s.plan.txt`.
+- **Một bản duy nhất (~60 giây)** dùng chung TikTok, YouTube Shorts, Facebook; không làm bản cắt 40 giây.
 
 **Bản 2 (16/12/2026):** dựng **cú xung trận của Lê Lai** ngay trên hình.
 - **Khung "Trận lớn":** clip 2, 4, 5 cắt cứng mỗi 2,5 giây.
@@ -239,7 +238,7 @@ Sáng hôm ấy Anh Tư còn giặt tấm áo bào như nâng trứng. Rồi gi�
 
 **Bình luận ghim:** `"Hai mốt Lê Lai, hai hai Lê Lợi": giỗ Lê Lai làm trước giỗ Lê Lợi một ngày 🕯`
 
-**Facebook:** đăng bản 40 giây (`-40s.plan.txt`, clip 1, 4, 5, 6), cuối caption ghi "Bản đầy đủ trên YouTube".
+**Facebook:** đăng cùng bản 60 giây như TikTok và YouTube.
 
 **Trả lời bình luận hay gặp:**
 - "Năm nào?": "Sách chép khác nhau, năm 1418 hoặc 1419, đều ở vùng núi Chí Linh."
@@ -249,5 +248,4 @@ Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-- Bản đủ: `python3 ../tools/tiktok.py ls-c4-nguoi-mac-ao-bao.plan.txt ls-c4-nguoi-mac-ao-bao.mp4`
-- Bản 40 giây: `python3 ../tools/tiktok.py ls-c4-nguoi-mac-ao-bao-40s.plan.txt ls-c4-nguoi-mac-ao-bao-40s.mp4`
+- `python3 ../tools/tiktok.py ls-c4-nguoi-mac-ao-bao.plan.txt ls-c4-nguoi-mac-ao-bao.mp4`

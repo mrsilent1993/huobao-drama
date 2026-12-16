@@ -3,8 +3,8 @@
 **Anh chốt 14/12/2026:** Mông Cổ xong là vào thẳng Lam Sơn, không chen video khác.
 
 **Thời gian:** trailer 21h thứ Ba 29/12/2026, rồi 24 tập từ thứ Tư 30/12/2026 đến Chủ Nhật 10/1/2027 (bản 12 lớn + 12 nhỏ, áp dụng từ tập 5).
-- 12h trưa: tập nhỏ (4 clip, khoảng 40 giây).
-- 19h tối: tập chính (6 clip, khoảng 60 giây; Facebook đăng bản 40 giây).
+- 12h trưa: tập nhỏ (4 clip, 30–40 giây, một bản duy nhất).
+- 19h tối: tập chính (6 clip, 50–60 giây, một bản duy nhất dùng chung cả ba nền tảng; không làm bản 40 giây).
 - Đăng cùng giờ trên TikTok, YouTube Shorts, Facebook.
 
 **Bản 2 (15/12, anh không duyệt tập 1–5 bản 1):** kế hoạch mới `KE-HOACH-12-TAP-BAN-2.md`, 8 tập chính là trận lớn; tập 1–5 làm lại sau khi anh duyệt.
