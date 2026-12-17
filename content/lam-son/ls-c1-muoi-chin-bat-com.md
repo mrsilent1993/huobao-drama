@@ -1,6 +1,8 @@
-# Lam Sơn, tập 1: Mười chín bát cơm (bản 3)
+# Lam Sơn, tập 1: Mười chín bát cơm (bản 4)
 
 **Đăng 19h tối thứ Tư 30/12/2026 · 6 clip × 10 giây, khoảng 60 giây** · dọc 9:16 · một bản duy nhất dùng chung TikTok, YouTube Shorts, Facebook.
+
+**Bản 4 (16/12/2026):** sửa từ bản 3: clip 5 bỏ cảnh uống (bát là bát cơm), chỉ nâng bát rồi cúi đầu; clip 6 ghi rõ giây máy bắt đầu cẩu và tách hai khối khóa; thêm nhãn AI cho TikTok, Facebook; bổ sung kiểm tra. Thoại giữ nguyên.
 
 **Bản 3 (16/12/2026):** theo `KE-HOACH-12-TAP-BAN-3.md`, thoại hài theo bản anh gửi 16/12. Bản 2 xem trong lịch sử git.
 - **Mỗi clip một cú máy liền**, không cắt cứng; prompt ngắn, khối khóa dán y nguyên (`EPIC LOCK`, `INK LOCK`).
@@ -155,7 +157,7 @@ SLOW MOTION RULE - VERY IMPORTANT: only 3-7s is in slow motion.
 
 0-3s: the camera cranes down from high in the black canopy, through leaves and drifting smoke, toward the circle and the fire.
 3-7s, slow motion: the whole circle raises their bowls together above their heads; sparks rise in a column; at the head of the circle the vermilion bowl glows red-gold. Avoid: speaking mouths.
-7-10s, real speed: they drink together and lower the bowls; the camera settles low behind the circle, the fire filling the frame. Avoid: a cut.
+7-10s, real speed: they lower the bowls together and bow their heads; the camera settles low behind the circle, the fire filling the frame. Avoid: drinking, a cut.
 
 Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Mười chín người cùng thề: sống chết có nhau, đồng lòng đánh đuổi giặc Minh, cứu nước cứu dân." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone. Slow and solemn. Under it: a roaring bonfire, wind in the high leaves, in slow motion only one deep collective breath and rising sparks. No music.
 
@@ -180,7 +182,7 @@ Vertical 9:16 video, 10 seconds. The video starts exactly on image_1. One contin
 Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot.
 
 RHYTHM: the cook asks history for nothing but the rice pot; the night becomes a page of history. If he looks sad or speaks to anyone but the camera, it is wrong.
-ANCHOR RULE - VERY IMPORTANT: the rim of the pot fills at most the bottom-left third of the frame and leaves the frame within 0.8 seconds as the camera rises.
+ANCHOR RULE - VERY IMPORTANT: the rim of the pot fills at most the bottom-left third of the frame; the camera stays still until 4s, then rises and the rim leaves the frame within 0.8 seconds.
 ENDING RULE - VERY IMPORTANT: from 7s the real forest slowly dries into a traditional ink-wash painting on warm ivory dó paper lying on a dark wooden table; Anh Tư becomes a tiny ink figure by a tiny pot; one tiny vermilion bowl in his arms is the only colour. Hold still for the last second.
 
 0-4s: Anh Tư hugs the vermilion bowl, glances toward the far circle, then talks to the camera with a sheepish half-smile.
@@ -189,7 +191,8 @@ ENDING RULE - VERY IMPORTANT: from 7s the real forest slowly dries into a tradit
 
 Audio: Anh Tư speaks in Vietnamese, from 0.4s to 9.2s, exactly: "Sử ghi tên các bác, em không tranh. Ghi em vào nồi cơm thôi, nồi còn nhớ em hơn sử." His voice: a warm, slightly husky male voice around 30, natural Northern (Hà Nội) accent, dry deadpan. Soft. Under it: embers ticking, crickets, the far fire, then a soft paper rustle and silence. No music.
 
-EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain, slight motion blur on fast action, imperfect handheld framing in battle; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark. until 7s, then INK LOCK: Traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, five ink tones from pale grey wash to deep black, dry-brush strokes, wet ink bleeding like roots, large blank paper areas; one vermilion accent only: the bowl. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no text, no watermark.
+EPIC LOCK (0-7s): Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain, slight motion blur on fast action, imperfect handheld framing in battle; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark.
+INK LOCK (7-10s): Traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, five ink tones from pale grey wash to deep black, dry-brush strokes, wet ink bleeding like roots, large blank paper areas; one vermilion accent only: the bowl. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no text, no watermark.
 ```
 
 ## Kiểm tra sau khi tạo
@@ -197,6 +200,9 @@ EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly 
 - Không cờ, không chữ, không máu, không cắt tay ăn thề; người thề không lộ mặt.
 - Đếm bát bằng gõ muôi, không giơ ngón tay; hàng bát tràn khung.
 - Chỉ một bát sơn son; các bát khác là bát đất sẫm.
+- Clip 5: không ai uống, không thấy miệng nói; chỉ nâng bát rồi cúi đầu.
+- Clip 2: chỉ cai đội nói; clip 4 môi Anh Tư không động.
+- Răng đen giữ đúng ở Anh Tư và cai đội.
 - Clip 1 và 6: chỗ xuyên giấy, chỗ khô thành tranh liền một cú máy; nếu Muse cắt cứng thì nối mờ 0,4 giây khi dựng.
 
 ## Đăng
@@ -206,6 +212,7 @@ EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly 
 **Mô tả:**
 ```
 Năm 1416, giữa rừng Lũng Nhai, có những người lặng lẽ tìm đến gặp nhau trong đêm. Anh Tư chỉ được giao một việc: nấu đủ mười chín bát cơm. 🍚 Mười năm sau, cả nước nhớ đêm ấy. Bạn biết tên mấy người trong hội thề Lũng Nhai? 👇
+Video do AI tạo; Anh Tư, cai đội và lời thoại là hư cấu.
 #povlichsu #POV #lichsuvietnam #lamson #khoinghialamson #hoitheLungNhai #leloi #anhtu
 ```
 
