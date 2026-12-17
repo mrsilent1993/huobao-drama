@@ -35,7 +35,7 @@ Vertical 9:16. Cinematic historical film still in the look of film concept art: 
 
 ## Nhỏ 4 · Ống cơm lam · quay chậm khói, cận mặt
 Cùng ngày: Chính 4 (cảnh thật bờ suối; trận vẽ mực).
-File: `ls-n4-k1.png`
+File: `ls-n4-canh-can-ong.png` (khung đầu clip 3)
 ```text
 Vertical 9:16. Cinematic historical film still in the look of film concept art: realistic but slightly painterly, volumetric light through mist or smoke, layered depth, fine film grain, natural skin texture, imperfect handheld framing. Dusk by a campfire near a forest stream, smoke drifting in orange light. Close-up: a lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash; same face as the reference image. He bites into a long charred bamboo tube of sticky rice, cheeks puffed full, eyes wide; half of the bamboo tube is visibly bitten off. Steam curls from the tube. Two more bamboo tubes roast in the fire behind him. Vietnam, early 15th century; Vietnamese, not Chinese or Japanese, clothing and architecture. No text, no letters, no signs, no flags, no logos, no watermark, no modern objects, no glossy video-game look.
 ```

@@ -74,7 +74,7 @@ Cả 20 tập đã có kịch bản bản 2. Chi tiết hook và tên file: `mon
 | Thứ Tư 30/12 | Nhỏ 1 · Tóc em cũng bị quản | Chính 1 · Mười chín bát cơm | ✅ bản 3 (cả nhỏ và lớn) |
 | Thứ Năm 31/12 | Nhỏ 2 · Mùng hai Tết đi lính | Chính 2 · Trận đầu Lạc Thủy | ✅ bản 3 (cả nhỏ và lớn) |
 | Thứ Sáu 1/1 | Nhỏ 3 · Đào củ trên Chí Linh | Chính 3 · Lương hết trên núi Chí Linh | ✅ bản 3 (cả nhỏ và lớn) |
-| Thứ Bảy 2/1 | Nhỏ 4 · Ống cơm lam | Chính 4 · Người mặc áo bào | Chính ✅ bản 2 · Nhỏ 🔁 |
+| Thứ Bảy 2/1 | Nhỏ 4 · Ống cơm lam | Chính 4 · Người mặc áo bào | Nhỏ ✅ bản 3 · Chính 🧪 bản 3 thử PC224 (lời clip 1 mới) |
 | Chủ Nhật 3/1 | Nhỏ 5 · Canh hai đầu | Chính 5 · Kẹp giữa hai đầu (Khôi Huyện 1422) | Chính ✅ bản 2 · Nhỏ 🔁 |
 | Thứ Hai 4/1 | Nhỏ 6 · Trồng lúa mùa hòa | Chính 6 · Lửa trại bỏ không | ✅ bản 2 |
 | Thứ Ba 5/1 | Nhỏ 7 · Vác lương qua đèo | Chính 7 · Ruộng lầy Tốt Động | ⏳ |

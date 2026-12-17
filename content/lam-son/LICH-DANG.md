@@ -42,7 +42,7 @@ Câu cuối của tập 10 Mông Cổ (19h cùng ngày) nối sang: Anh Tư ôm 
 | | 19h | Chính 2 · Trận đầu Lạc Thủy | ⚔ mực mở/kết, FPV theo tảng đá | mùng 2 Tết Mậu Tuất (7/2/1418) | ✅ bản 3 (16/12) |
 | **Thứ Sáu 1/1/2027** | 12h | Nhỏ 3 · Đào củ trên Chí Linh | cảnh thật, máy từ trong hố | 1418–1423 | ✅ bản 3 (16/12) |
 | | 19h | Chính 3 · Lương hết trên núi Chí Linh | mực mở/kết, bóng ngược sáng, đêm đen trắng điểm đỏ | 1418–1423 | ✅ bản 3 (16/12) |
-| **Thứ Bảy 2/1** | 12h | Nhỏ 4 · Ống cơm lam | sơn mài | 1418–1419 | 🔁 làm lại theo `KE-HOACH-12-TAP-BAN-2.md` |
+| **Thứ Bảy 2/1** | 12h | Nhỏ 4 · Ống cơm lam | cảnh thật, quay chậm khói, cận mặt phồng má | 1418–1419 | ✅ bản 3 (17/12) |
 | | 19h | Chính 4 · Người mặc áo bào | ⚔ tập thử PC224: cảnh người quay thật, trận vẽ thủy mặc, áo bào son duy nhất | Lê Lai cứu chúa, 1418 hoặc 1419 | 🧪 bản 3 thử PC224 (16/12) |
 | **Chủ Nhật 3/1** | 12h | Nhỏ 5 · Canh hai đầu | tranh cát | Khôi Huyện 1422 | 🔁 làm lại theo `KE-HOACH-12-TAP-BAN-2.md` |
 | | 19h | Chính 5 · Kẹp giữa hai đầu | ⚔ máy buộc ngực, quay chậm vỡ tường khiên | Khôi Huyện 1422 | ✅ bản 2 (16/12) |

@@ -12,7 +12,7 @@
 - **Mở và kết bằng trang sử.** Clip 1 mở trên bức tranh mực, máy đẩy xuyên qua mặt giấy vào cảnh thật. Clip 6 kết bằng cảnh thật khô lại thành tranh mực trên bàn gỗ; trên tranh còn một vệt son mờ nơi tấm áo bào đã ở đó.
 - **Mỗi clip một cú máy liền** (clip 3 hai cảnh), prompt khoảng 1.600–1.900 ký tự (bản 2: 3.100–4.900), kèm một khối khóa phong cách ngắn dán y nguyên.
 
-**Giữ nguyên từ bản 2:** toàn bộ lời (6 câu, đã đếm chữ), hook, người nói, cảnh hài ở clip 1.
+**Giữ từ bản 2:** hook, người nói, cảnh hài ở clip 1, lời clip 2–6. **Lời clip 1 theo bản anh gửi 16/12** (cập nhật 17/12/2026).
 
 **Luật giữ:**
 - Lê Lai và Lê Lợi chỉ là hình mực nhỏ, thấy từ sau lưng hoặc rất xa; không nói.
@@ -35,7 +35,7 @@
 
 | Clip | Chất liệu | Cảnh | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
-| 1 | Mực → thật | 😄 Máy xuyên qua bức tranh vào bờ suối thật; Anh Tư giặt áo bào như nâng trứng | Anh Tư | Giặt áo bào em nâng như nâng trứng. Trứng vỡ còn rán được. Áo mà rách… là em ăn đòn. | 20 |
+| 1 | Mực → thật | 😄 Máy xuyên qua bức tranh vào bờ suối thật; Anh Tư giặt áo bào như nâng trứng | Anh Tư | Giặt áo bào em nâng như trứng, tay run như trộm. Áo rách một đường, lưng em ăn mười roi. | 20 |
 | 2 | Mực | Núi Chí Linh bằng mực; quanh chân núi, lửa giặc là những chấm giấy trắng không tô, vòng vây khép dần | Dẫn chuyện | Quân Minh vây kín núi Chí Linh. Nghĩa quân bị dồn vào thế hiểm, không còn đường thoát ra. | 19 |
 | 3 | Thật | Đêm trên núi; cai đội gọi Anh Tư; Anh Tư gấp tấm áo son | Cai đội | Thằng Tư, mang áo bào ra đây. Có người xin mặc nó… mày gấp cho thẳng vào. | 17 |
 | 4 | Mực | ⚔ Một nét cọ đen dài đổ xuống sườn núi, mũi nét là chấm son áo bào; rừng giáo xám; va chạm là mực bắn tung | Dẫn chuyện | Tướng Lê Lai mặc áo bào, dẫn quân cảm tử xông thẳng vào trận giặc, tự xưng là Lê Lợi. | 20 |
@@ -69,9 +69,9 @@ ONE VOICE RULE - VERY IMPORTANT: only Anh Tư speaks.
 
 0-2s: the push through the painting into the real stream. Avoid: a cut.
 2-6s: Anh Tư crouches in the shallow water, lifting the wet vermilion robe on both flat palms like a tray of eggs, speaking to the camera, serious.
-6-10s: a drop falls from the hem; he freezes, catches it, then lays the robe over the bamboo pole as gently as a sleeping baby, holding his breath. Avoid: slapstick.
+6-10s: his hands tremble like a nervous thief's; a drop falls from the hem; he freezes, catches it, then lays the robe over the bamboo pole as gently as a sleeping baby, holding his breath. Avoid: slapstick, any beating.
 
-Audio: Anh Tư speaks in Vietnamese, from 0.4s to 9.2s, exactly: "Giặt áo bào em nâng như nâng trứng. Trứng vỡ còn rán được. Áo mà rách… là em ăn đòn." His voice: a warm, slightly husky male voice around 30, natural Northern (Hà Nội) accent, dry deadpan. Under it: soft paper rustle, then stream water, birds, drips. No music.
+Audio: Anh Tư speaks in Vietnamese, from 0.4s to 9.2s, exactly: "Giặt áo bào em nâng như trứng, tay run như trộm. Áo rách một đường, lưng em ăn mười roi." His voice: a warm, slightly husky male voice around 30, natural Northern (Hà Nội) accent, dry deadpan. Under it: soft paper rustle, then stream water, birds, drips. No music.
 
 REAL LOCK: Photorealistic historical film, Vietnam 1418, Arri Alexa 65, fine film grain, cold blue-grey mountain mist, soft diffused light; the robe is plain deep vermilion silk, no dragons, no embroidery, no gold, no yellow. No flags, no text, no watermark.
 ```
