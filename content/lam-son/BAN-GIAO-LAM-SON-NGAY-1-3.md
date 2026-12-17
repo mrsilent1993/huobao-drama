@@ -11,8 +11,8 @@ Tất cả nằm trong thư mục `content/lam-son/`, nhánh `claude/focused-hyp
 | Thứ Ba 29/12 | 21h | Trailer "Mười chín người" | `ls-trailer-muoi-chin-nguoi.md` | ✅ viết xong (phong cách PC224), chờ tạo |
 | Thứ Tư 30/12 | 12h | Nhỏ 1 · Tóc em cũng bị quản | `ls-n1-toc-em-cung-bi-quan.md` | ✅ bản 4, chờ ảnh |
 | | 19h | Chính 1 · Mười chín bát cơm | `ls-c1-muoi-chin-bat-com.md` | ✅ bản 4, chờ ảnh |
-| Thứ Năm 31/12 | 12h | Nhỏ 2 · Mùng hai Tết đi lính | `ls-n2-mung-hai-tet-di-linh.md` | ✅ bản 3, chờ ảnh |
-| | 19h | Chính 2 · Trận đầu Lạc Thủy | `ls-c2-tran-dau-lac-thuy.md` | ✅ bản 3, chờ ảnh; chờ duyệt tiếng trống |
+| Thứ Năm 31/12 | 12h | Nhỏ 2 · Mùng hai Tết đi lính | `ls-n2-mung-hai-tet-di-linh.md` | ✅ bản 4, chờ ảnh |
+| | 19h | Chính 2 · Trận đầu Lạc Thủy | `ls-c2-tran-dau-lac-thuy.md` | ✅ bản 4 (clip 6 thoại cái mũ), chờ ảnh; chờ duyệt tiếng trống |
 | Thứ Sáu 1/1 | 12h | Nhỏ 3 · Đào củ trên Chí Linh | `ls-n3-dao-cu-tren-chi-linh.md` | ✅ bản 4, chờ ảnh |
 | | 19h | Chính 3 · Lương hết trên núi Chí Linh | `ls-c3-luong-het-tren-nui-chi-linh.md` | ✅ bản 3, chờ ảnh |
 | Thứ Bảy 2/1 | 19h | Chính 4 · Người mặc áo bào | `ls-c4-nguoi-mac-ao-bao.md` | 🧪 tập thử PC224, chờ anh xem kết quả |
@@ -116,7 +116,7 @@ Chạy trong thư mục `content/lam-son/`.
 3. Cờ: giữ luật không cờ?
 4. Hook tập 4 `1 tấm áo bào / đổi 1 mạng người` có nặng quá không.
 5. Tên tập: Chính 2 "Trận đầu Lạc Thủy", Chính 6 "Lửa trại bỏ không", Chính 11 "Voi trận Xương Giang".
-6. Hai câu em sửa trong thoại mới: Chính 2 clip 6 (bỏ "tóc em bạc" vì luật không già đi) và Chính 6 clip 6 ("Sáu năm thử việc" thay "Mười năm").
+6. Hai câu em sửa trong thoại mới: Chính 2 clip 6 (bản 4 dùng câu cái mũ che mắt, chờ anh duyệt) và Chính 6 clip 6 ("Sáu năm thử việc" thay "Mười năm").
 
 ## 7. Sử cần tra trước ngày đăng
 

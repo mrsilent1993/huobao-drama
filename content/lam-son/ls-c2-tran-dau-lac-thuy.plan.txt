@@ -1,4 +1,4 @@
-# Dựng: python3 ../tools/tiktok.py ls-c2-tran-dau-lac-thuy.plan.txt ls-c2-tran-dau-lac-thuy.mp4  (bản 3: mực mở/kết, FPV tảng đá; không phụ đề, không câu cuối; không nhạc nền)
+# Dựng: python3 ../tools/tiktok.py ls-c2-tran-dau-lac-thuy.plan.txt ls-c2-tran-dau-lac-thuy.mp4  (bản 4: mực mở/kết, FPV tảng đá; không phụ đề, không câu cuối; không nhạc nền)
 hook: Ăn Tết xong / đi đánh trận đầu
 nhan: AI tái hiện · lời thoại hư cấu
 chuyen: fade 0.4
