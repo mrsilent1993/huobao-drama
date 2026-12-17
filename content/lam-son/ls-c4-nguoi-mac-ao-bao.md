@@ -202,6 +202,7 @@ REAL LOCK until 7s, then INK LOCK: Traditional Vietnamese ink-wash painting on w
 - Màu son không chảy, không giọt, không loang như máu. Nếu clip 5 ra giống máu: tạo lại, hoặc đổi câu RED RULE thành "the vermilion point is hidden by a rising wall of grey mist".
 - Clip 1 và 6: chỗ xuyên giấy, chỗ khô thành tranh là liền một cú máy; nếu Muse cắt cứng thì vẫn dùng được (nối mờ 0,4 giây khi dựng).
 - Tay đủ ngón; mặt Anh Tư và cai đội đúng ảnh mẫu; không cờ, không chữ, không triện.
+- Clip 1: tay Anh Tư run nhưng không thấy cảnh đánh roi; răng đen giữ đúng.
 
 ## Đăng
 
@@ -210,6 +211,7 @@ REAL LOCK until 7s, then INK LOCK: Traditional Vietnamese ink-wash painting on w
 **Mô tả:**
 ```
 Sáng hôm ấy Anh Tư còn giặt tấm áo bào như nâng trứng. Rồi giặc vây kín núi Chí Linh, và tướng Lê Lai mặc tấm áo ấy, dẫn quân cảm tử xông thẳng vào trận, tự xưng là Lê Lợi. "Hai mốt Lê Lai, hai hai Lê Lợi." 🕯 Sử chép việc này năm 1418 hoặc 1419. Quê bạn có đền thờ Lê Lai không? 👇
+Video do AI tạo; Anh Tư, cai đội và lời thoại là hư cấu.
 #povlichsu #POV #lichsuvietnam #lamson #khoinghialamson #lelai #leloi #anhtu #thuymac
 ```
 

@@ -3,7 +3,7 @@
 **Đăng 12h trưa thứ Bảy 2/1/2027 · 4 clip × 10 giây, khoảng 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 - Tập nhỏ hài hoàn toàn, khung 4 nhịp gieo, đẩy, lật, chốt. Anh Tư kể cả 4 clip.
 
-**Bản 3 (17/12/2026):** cảnh thật cùng nền hình tập lớn (khối `LOOK`), ảnh mẫu `anh_tu_ref.png`, thoại hài theo bản anh gửi 16/12. Bản 1 (sơn mài) xem trong lịch sử git.
+**Bản 3 (17/12/2026):** cảnh thật cùng nền hình tập lớn (khối `LOOK`), ảnh mẫu `anh_tu_ref.png`, thoại hài theo bản anh gửi 16/12. Viết theo chuẩn bản 4 của tập 1–3: không chỉ bằng ngón tay, bạn diễn không mở miệng, nhãn AI cả ba nền tảng, kiểm tra răng đen. Bản 1 (sơn mài) xem trong lịch sử git.
 
 **Kỹ thuật quay: quay chậm khói cơm lam, cận mặt phồng má.** Mỗi clip mở bằng 2–3 giây quay chậm khói hoặc hơi nước bốc từ ống nứa, rồi về tốc độ thường; cú hài rơi vào cận mặt Anh Tư.
 
@@ -87,14 +87,14 @@ File Muse: `ls-n4-ong-com-lam-3.mp4` · Ảnh khung đầu: `ls-n4-canh-can-ong.
 ```
 Vertical 9:16 video, 10 seconds, dusk at the campfire beside the stream, smoke drifting in orange light. The video starts exactly on image_1. One continuous close shot.
 
-Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. His comrade is a lean Lam Sơn soldier dressed like the figures in image_3.
+Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash. His comrade is a lean Lam Sơn soldier dressed like the figures in image_3.
 
 RHYTHM: he eats half the bamboo and calls the other half a reservation. If the comrade speaks or moves his lips, it is wrong.
 SLOW MOTION RULE - VERY IMPORTANT: 0-3s is slow motion, then normal speed to the end.
-ONE VOICE RULE - VERY IMPORTANT: only Anh Tư speaks; his comrade only gestures.
+ONE VOICE RULE - VERY IMPORTANT: only Anh Tư speaks; his comrade only gestures and never opens his mouth.
 
-0-3s: slow motion: steam curls from the broken end of the charred bamboo tube; in close-up Anh Tư chews, cheeks puffed full, eyes wide and happy.
-3-7s: normal speed: his comrade leans into frame and silently rubs his own belly and points at Anh Tư, eyebrows raised, asking without words.
+0-3s: slow motion: steam curls from the broken end of the charred bamboo tube; in close-up Anh Tư chews, cheeks puffed full, eyes wide and happy, his blackened teeth visible.
+3-7s: normal speed: his comrade leans into frame, mouth closed, rubs his own belly in a slow circle and tilts his head toward Anh Tư, eyebrows raised, asking without words. Avoid: pointing fingers.
 7-10s: Anh Tư swallows, lifts the remaining half of the bamboo tube into the firelight like a trophy and looks into the lens, completely serious. Avoid: a cut.
 
 Audio: Anh Tư speaks in Vietnamese, from 0.4s to 9.2s, exactly: "Cơm dính vỏ ngon nhất, em ăn luôn nửa ống. Bạn hỏi no chưa, em bảo: còn nửa ống nữa mà." His voice: a warm, slightly husky male voice around 30, natural Northern (Hà Nội) accent, dry deadpan. Under it: crunching bamboo crust, crackling campfire, evening insects. No music.
@@ -129,7 +129,9 @@ LOOK: Cinematic historical film in the look of film concept art: realistic but s
 
 - Ống cơm lam là ống nứa cháy xém thật, không vàng, không chạm khắc.
 - Đoạn quay chậm chỉ 0–3 giây; không tua nhanh thời gian.
-- Bạn của Anh Tư không nói, không mấp máy môi; không ai giơ ngón tay đếm.
+- Bạn của Anh Tư không nói, không mở miệng; ra hiệu bằng xoa bụng, không chỉ ngón tay. Không ai giơ ngón tay đếm.
+- Clip 1: cái móc treo trống trơn, không có nồi; đôi dép rơm nằm trên đá, Anh Tư vẫn đi chân đất.
+- Chỉ một giọng Anh Tư ở cả 4 clip; răng đen, vết sẹo lông mày trái giữ đúng, nhất là cảnh cận mặt nhai cơm.
 
 ## Đăng
 
@@ -138,7 +140,8 @@ LOOK: Cinematic historical film in the look of film concept art: realistic but s
 **Mô tả:**
 ```
 Mất nồi, Anh Tư nấu cơm trong ống nứa… rồi ăn luôn nửa ống 🎋 Tối nay 19h: Người mặc áo bào.
-#povlichsu #POV #lichsuvietnam #lamson #anhtu #haihuoc
+Video do AI tạo; Anh Tư và lời thoại là hư cấu.
+#povlichsu #POV #lichsuvietnam #lamson #anhtu #comlam #haihuoc
 ```
 
 **YouTube Shorts:** `Ống cơm lam · Lam Sơn tập nhỏ 4 #Shorts`. Thêm: "Video do AI tạo; Anh Tư và lời thoại là hư cấu."
