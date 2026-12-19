@@ -73,14 +73,14 @@ Cả 20 tập đã có kịch bản bản 2. Chi tiết hook và tên file: `mon
 | Ngày | 12h trưa · tập nhỏ | 19h tối · tập chính | Loại | Trạng thái |
 |---|---|---|---|---|
 | Thứ Ba 29/12 (21h) | | Trailer "Mười chín người" | | ✅ |
-| Thứ Tư 30/12 | Nhỏ 1 · Muối quan, mắm nhà | Chính 1 · Ba bát muối | thường | ⏳ viết mới |
+| Thứ Tư 30/12 | Nhỏ 1 · Muối quan, mắm nhà 🐆 | Chính 1 · Ba bát muối | thường | ⏳ viết mới |
 | Thứ Năm 31/12 | Nhỏ 2 · Tóc em cũng bị quản | Chính 2 · Mười chín bát cơm | thường | ✅ bản 5 (ls-n1, ls-c1) |
 | Thứ Sáu 1/1 | Nhỏ 3 · Mùng hai Tết đi lính | Chính 3 · Trận đầu Lạc Thủy | ⚔ | ✅ bản 5 (ls-n2, ls-c2; Lê Lợi sau lưng 19/12) |
 | Thứ Bảy 2/1 | Nhỏ 4 · Dao cũ trên Chí Linh | Chính 4 · Lương hết trên núi Chí Linh | thường | ✅ bản 5 (ls-n3, ls-c3) |
 | Chủ Nhật 3/1 | Nhỏ 5 · Ống cơm lam | Chính 5 · Người mặc áo bào | ⚔ | 🔁 chuyển 30s, thay bản PC224 |
-| Thứ Hai 4/1 | Nhỏ 6 · Canh hai đầu | Chính 6 · Hai con sông, một đường lui | ⚔ | 🔁 |
-| Thứ Ba 5/1 | Nhỏ 7 · Vác lương qua đèo | Chính 7 · Kẹp giữa hai đầu | ⚔ | 🔁 |
-| Thứ Tư 6/1 | Nhỏ 8 · Trồng lúa mùa hòa | Chính 8 · Cấy lúa, mài giáo | thường | 🔁 |
+| Thứ Hai 4/1 | Nhỏ 6 · Canh hai đầu 🐆 | Chính 6 · Hai con sông, một đường lui | ⚔ | 🔁 |
+| Thứ Ba 5/1 | Nhỏ 7 · Vác lương qua đèo 🐆 | Chính 7 · Kẹp giữa hai đầu | ⚔ | 🔁 |
+| Thứ Tư 6/1 | Nhỏ 8 · Trồng lúa mùa hòa 🐆 | Chính 8 · Cấy lúa, mài giáo | thường | 🔁 |
 | Thứ Năm 7/1 | Nhỏ 9 · Thổi bễ lò rèn 🐆 | Chính 9 · Về núi cũ, đánh trận mới | ⚔ | ⏳ |
 | Thứ Sáu 8/1 | Nhỏ 10 · Gùi cơm đất Nghệ 🐆 | Chính 10 · Lửa trại bỏ không | ⚔ | 🔁 |
 | Thứ Bảy 9/1 | Nhỏ 11 · Thư ướt chữ | Chính 11 · Thư dụ Cầm Bành | thường | ⏳ |
@@ -90,7 +90,7 @@ Cả 20 tập đã có kịch bản bản 2. Chi tiết hook và tên file: `mon
 | Thứ Tư 13/1 | Nhỏ 15 · Mài mực Bồ Đề | Chính 15 · Bắn thư thay tên | thường | ⏳ |
 | Thứ Năm 14/1 | Nhỏ 16 · Chạy thua cho giống 🐆 | Chính 16 · Ải Chi Lăng | ⚔ đỉnh | ⏳ |
 | Thứ Sáu 15/1 | Nhỏ 17 · Gác thành vạch cột | Chính 17 · Ấn tướng giặc | ⚔ | ⏳ |
-| Thứ Bảy 16/1 | Nhỏ 18 · Đếm thuyền cho giặc về | Chính 18 · Như nước Đại Việt ta (tập cuối) | thường | ⏳ |
+| Thứ Bảy 16/1 | Nhỏ 18 · Đếm thuyền cho giặc về 🐆 | Chính 18 · Như nước Đại Việt ta (tập cuối) | thường | ⏳ |
 
 Chi tiết, mốc sử và hạn viết: `lam-son/LICH-DANG.md`. Nội dung: `lam-son/KE-HOACH-18-TAP-BAN-5.md`.
 
