@@ -1,9 +1,6 @@
-# Dựng: python3 ../tools/tiktok.py ls-n1-toc-em-cung-bi-quan.plan.txt ls-n1-toc-em-cung-bi-quan.mp4  (tập nhỏ bản 3, cảnh thật phóng sự cầm tay; không phụ đề, không câu cuối; không nhạc nền)
+# Dựng: python3 ../tools/tiktok.py ls-n1-toc-em-cung-bi-quan.plan.txt ls-n1-toc-em-cung-bi-quan.mp4  (tập nhỏ bản 5: một clip 30 giây, phóng sự cầm tay, zoom giật; không phụ đề, không câu cuối; không nhạc nền)
 hook: Chải lệch 1 sợi / cả đồn nhìn em
 nhan: AI tái hiện · lời thoại hư cấu
 chuyen: cat
 
 clip: ls-n1-toc-em-cung-bi-quan-1.mp4 | Thời thuộc Minh · năm 1416
-clip: ls-n1-toc-em-cung-bi-quan-2.mp4 |
-clip: ls-n1-toc-em-cung-bi-quan-3.mp4 |
-clip: ls-n1-toc-em-cung-bi-quan-4.mp4 |

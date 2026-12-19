@@ -1,14 +1,10 @@
-# Dựng: python3 ../tools/tiktok.py ls-c2-tran-dau-lac-thuy.plan.txt ls-c2-tran-dau-lac-thuy.mp4  (bản 4: mực mở/kết, FPV tảng đá; không phụ đề, không câu cuối; không nhạc nền)
+# Dựng: python3 ../tools/tiktok.py ls-c2-tran-dau-lac-thuy.plan.txt ls-c2-tran-dau-lac-thuy.mp4  (bản 5: hai clip 30 giây, tập trận hào hùng: nhạc sử thi trong clip, cờ trơn; không phụ đề, không câu cuối)
 hook: Ăn Tết xong / đi đánh trận đầu
 nhan: AI tái hiện · lời thoại hư cấu
 chuyen: fade 0.4
 
 clip: ls-c2-tran-dau-lac-thuy-1.mp4 | Lam Sơn · Tết Mậu Tuất 1418
-clip: ls-c2-tran-dau-lac-thuy-2.mp4 |
-clip: ls-c2-tran-dau-lac-thuy-3.mp4 |
-clip: ls-c2-tran-dau-lac-thuy-4.mp4 |
-clip: ls-c2-tran-dau-lac-thuy-5.mp4 |
-clip: ls-c2-tran-dau-lac-thuy-6.mp4 |  | chuyen=fadeblack:0.4
+clip: ls-c2-tran-dau-lac-thuy-2.mp4 |  | chuyen=fadeblack:0.4
 
 chu: 1 | 4.0-6.0 | Nghĩa quân Lam Sơn | ly
-chu: 3 | 1.0-3.0 | Quân Minh | tong
+chu: 2 | 2.0-4.0 | Quân Minh | tong

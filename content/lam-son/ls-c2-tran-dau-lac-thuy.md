@@ -1,160 +1,63 @@
-# Lam Sơn, tập 2: Trận đầu Lạc Thủy (bản 4)
+# Lam Sơn, tập 2: Trận đầu Lạc Thủy (bản 5, tập trận hào hùng, hai clip 30 giây)
 
-**Đăng 19h tối thứ Năm 31/12/2026 · 6 clip × 10 giây, khoảng 60 giây** · dọc 9:16 · một bản duy nhất dùng chung TikTok, YouTube Shorts, Facebook.
+**Đăng 19h tối thứ Năm 31/12/2026 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản duy nhất dùng chung TikTok, YouTube Shorts, Facebook.
 
-**Bản 4 (17/12/2026):** sửa từ bản 3: clip 6 đổi thoại sang câu cái mũ giặc (mũ che mắt, hết chuyện "mười năm" mà năm 1418 chưa ai biết), sửa luật máy mâu thuẫn, bỏ nhịp đẩy mũ lên; clip 4 thêm luật đá chỉ rơi xuống đường trống, tên cắm vào cây và đất; clip 5 đổi "drone" thành cú máy kiểu FPV, cấm vật hiện đại; tách hai khối khóa mực và thật ở clip 1, 6; thêm nhãn AI cho TikTok, Facebook; bổ sung kiểm tra. Thoại clip 1–5 giữ nguyên.
+**Bản 5 (19/12/2026): làm lại hẳn theo luật tập trận anh duyệt 19/12** (bản 4 xem trong lịch sử git):
+- **Có nhạc sử thi** (trống trận, cồng đồng, kèn trầm, bè hợp xướng không lời), nhỏ xuống dưới lời, dâng lên giữa các câu.
+- **Có cờ vải trơn** không chữ, không hình: nghĩa quân cờ chàm, quân Minh cờ đỏ sẫm.
+- **Bỏ cảnh hài** (nín thở tím như cà, cái mũ dạ đỏ): tập trận nghiêm trang hoàn toàn.
+- **Bỏ mở và kết bằng tranh mực:** mở thẳng vào toàn cảnh, kết bằng máy cẩu lên hai sườn núi rợp cờ.
+- **Lê Lợi** quay góc thấp, ngược sáng, giơ kiếm; chỉ hô một tiếng ngắn. **Quay vòng** một lần quanh Anh Tư ở cao trào; tăng giảm tốc lúc xung trận.
+- **Ít lời:** mỗi clip 2 câu ngắn + một tiếng hô; còn lại là trận, tiếng hô và nhạc.
+- Vẫn giữ: không máu, không cận cảnh cái chết (thấy người ngã, khiên giáo gãy, giặc vỡ chạy ở cảnh rộng), không trẻ em, không chữ, bên ta không ra kiểu Trung Quốc.
 
-**Bản 3 (16/12/2026):** theo `KE-HOACH-12-TAP-BAN-3.md`, thoại hài theo bản anh gửi 16/12. Bản 2 xem trong lịch sử git.
-- **Mỗi clip một cú máy liền**, không cắt cứng; prompt ngắn, khối khóa dán y nguyên.
-- **Chữ ký chuỗi:** clip 1 xuyên trang tranh mực vào cảnh thật; clip 6 cảnh thật khô lại thành tranh mực trên bàn gỗ.
-- **Vật son: cái mũ dạ đỏ giặc bỏ lại.** Xuất hiện ở clip 6; trên trang tranh kết, chỉ cái mũ còn màu son.
-- **Cảnh đinh (flycam FPV, PC126):** clip 5, máy kiểu FPV lao theo tảng đá lăn từ đỉnh xuống khe núi, xuyên tán cây, tới sát đoàn giặc; quay chậm lúc đá lướt qua khung.
-- **Toàn cảnh hoành tráng:** clip 1 flycam sáng mùng 2 Tết, từ mọi lối mòn giữa núi, dòng người, gùi gạo, voi đổ về thung lũng Lam Sơn như suối đổ về hồ; clip 4 flycam nhìn thẳng xuống khe núi, đoàn giặc áo đỏ như con rắn.
-- **Khóa trang phục:** dán y nguyên khối `LAM SƠN ARMY`, `MING ARMY`, `COSTUME AVOID` (`TRANG-PHUC-2-BEN.md`) và đính ảnh mẫu ở mọi clip có quân.
+**Kỹ thuật:** flycam dòng người đổ về thung lũng như suối đổ về hồ (clip 1); tracking qua hàng người nhận giáo, góc thấp quay vòng quanh Lê Lợi (clip 1); flycam thẳng xuống khe núi, đoàn giặc như con rắn đỏ; FPV lao theo tảng đá, quay chậm; quay vòng quanh Anh Tư giữa khói; cẩu lên kết (clip 2). **Cao trào** giây 40–55.
 
-**GRADE:** rừng xanh ngọc, sương sớm, nắng xiên; khói hương Tết (clip 1–2); trưa trong khe núi, bụi và lá (clip 3–6).
+**GRADE:** bình minh vàng sương, khói hương Tết (clip 1); rừng xanh ngọc, nắng xiên, bụi và khói trận (clip 2).
 
-**Chữ trên hình:** không phụ đề, không câu cuối màn hình. Giữ hook, chữ mốc, ô chú thích phe.
+**Chữ trên hình:** không phụ đề, không câu cuối màn hình. Giữ hook, chữ mốc, ô chú thích phe, nhãn AI.
 
-**Người nói:** dẫn chuyện (clip 1, 4, 5), cai đội (clip 2), Anh Tư (clip 3 giọng trong đầu, clip 6). Lê Lợi chỉ thấy rất xa hoặc sau lưng, không nói.
+**Người nói:** clip 1: dẫn chuyện, cai đội, tiếng hô của Lê Lợi; clip 2: dẫn chuyện, tiếng hô của Lê Lợi, dẫn chuyện. Mỗi lúc một giọng.
 
-**Luật trận:** không máu, không thấy ai chết hay bị đá đè; tảng đá rơi xuống đường chặn đoàn giặc, giặc vỡ hàng chạy dạt. Không cờ. Không nhạc nền; trống, tù và, tiếng hô là âm thanh hiện trường *(chờ anh duyệt)*.
-
-**Nối tập:** trưa nay (N2) Tết của Anh Tư là cục đá mài. Mai (1/1) giặc kéo đến đông, nghĩa quân lui lên núi Chí Linh.
+**Nối tập:** trưa nay (N2) "Mùng hai Tết đi lính". Tối qua (C1) hội thề Lũng Nhai. Mai (1/1) lương hết trên núi Chí Linh.
 
 **Lịch sử:**
-- **Mức A:** mùng 2 tháng Giêng năm Mậu Tuất (7/2/1418), Lê Lợi dấy binh ở Lam Sơn (*Đại Việt sử ký toàn thư*).
-- **Mức B:** cùng năm 1418, nghĩa quân phục kích thắng quân Minh ở Lạc Thủy (vùng Cẩm Thủy, Thanh Hóa ngày nay). **Cần tra trước ngày đăng:** tháng diễn ra trận và địa hình cụ thể; khe núi rừng, đá lăn, nỏ là dựng hình hợp lý.
-- **Hư cấu:** Anh Tư nín thở tím mặt, cái mũ dạ đỏ, cai đội, toàn bộ lời.
+- **Mức A–B:** mùng 2 Tết Mậu Tuất (1418), Lê Lợi dấy binh ở Lam Sơn, xưng Bình Định Vương; sau đó nghĩa quân phục kích thắng quân Minh ở Lạc Thủy (*Đại Việt sử ký toàn thư*, *Lam Sơn thực lục*).
+- **Cần tra trước khi đăng:** tháng và địa hình chính xác của trận Lạc Thủy; số quân hai bên (chưa chắc nên video **không nêu số**).
+- **Hư cấu:** Anh Tư, cai đội, tiếng hô của Lê Lợi, toàn bộ lời; màu cờ không có sử ghi, video chọn màu để phân biệt hai bên.
 
 ## Xem nhanh: lời
 
-| Clip | Chất liệu | Cảnh | Người nói | Câu | Số chữ |
+| Clip | Đoạn | Cảnh | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
-| 1 | Mực → thật | Xuyên trang tranh; flycam mùng 2 Tết, dòng người, voi đổ về thung lũng | Dẫn chuyện | Mùng hai Tết năm Mậu Tuất, một nghìn bốn trăm mười tám, Lê Lợi dấy binh ở Lam Sơn đánh giặc Minh. | 22 |
-| 2 | Thật | Cai đội đi dọc hàng người buộc dép, nhận giáo; hàng người tràn khung | Cai đội | Buộc dép cho chặt, nhận giáo cho đủ. Từ hôm nay không còn là dân làng nữa, là nghĩa quân rồi. | 21 |
-| 3 | Thật | 😄 Nấp trong bụi, đoàn giặc đi qua, mặt Anh Tư tím dần | Anh Tư (giọng trong đầu) | Cai đội cấm thở to, em nín tới mặt tím như cà. Giặc đi qua không hái, chắc cà này héo. | 21 |
-| 4 | Thật | ⚔ Flycam thẳng xuống khe núi; trống nổi; hai sườn núi bung người | Dẫn chuyện | Khi quân Minh lọt hết vào khe núi, trống nổi lên. Đá lăn, tên bắn, nghĩa quân từ hai sườn đổ xuống. | 22 |
-| 5 | Thật | ⚔ **Cao trào:** FPV bám theo tảng đá lăn, quay chậm; đoàn giặc vỡ, chạy dạt | Dẫn chuyện | Trận Lạc Thủy, nghĩa quân thắng trận phục kích đầu tiên. Giặc Minh lần đầu biết: Lam Sơn không dễ đánh. | 21 |
-| 6 | Thật → mực | 😄 Anh Tư đội thử cái mũ dạ đỏ giặc bỏ lại, mũ trùm kín mắt; cẩu lên, khe núi khô thành tranh | Anh Tư | Thắng trận đầu, em được cái mũ giặc. Mũ to che hết mắt, giờ em hiểu sao giặc lọt vào khe núi. | 22 |
+| 1 | 0–10 | Flycam bình minh: dòng người, voi, cờ chàm đổ về thung lũng Lam Sơn | Dẫn chuyện | Mùng hai Tết năm Mậu Tuất, một nghìn bốn trăm mười tám, Lê Lợi dấy binh ở Lam Sơn. | 19 |
+| 1 | 10–20 | Hàng người buộc dép, nhận giáo; cai đội trao giáo cho Anh Tư | Cai đội | Từ hôm nay không còn là dân làng nữa. Là nghĩa quân rồi! | 13 |
+| 1 | 20–30 | Lê Lợi trên mỏm đá, ngược sáng, giơ kiếm; cả thung lũng giơ giáo, cờ; máy quay vòng | Lê Lợi (hô) | Đánh đuổi giặc Minh! | 4 |
+| 2 | 0–10 | Flycam thẳng xuống khe núi, đoàn giặc như rắn đỏ; Anh Tư nằm phục trên sườn | Dẫn chuyện | Quân Minh kéo vào khe núi Lạc Thủy. Trên hai sườn, nghĩa quân nằm chờ. | 15 |
+| 2 | 10–20 | ⚔ Lê Lợi hô; trống nổ; FPV theo tảng đá lăn, quay chậm; nghĩa quân đổ xuống hai sườn | Lê Lợi (hô) | Đánh! | 1 |
+| 2 | 20–30 | ⚔ **Cao trào:** đoàn giặc vỡ; máy quay vòng quanh Anh Tư giữa khói; cẩu lên, hai sườn rợp cờ chàm | Dẫn chuyện | Trận Lạc Thủy, trận thắng đầu tiên. Giặc Minh biết: Lam Sơn không dễ đánh. | 15 |
 
-Lời từ giây 0.8 (dẫn chuyện) hoặc 0.4 (nhân vật) đến 9.2.
+**Hook:** `Ăn Tết xong / đi đánh trận đầu` · dự phòng: `Mùng 2 Tết / dấy binh`
 
-**Hook:** `Ăn Tết xong / đi đánh trận đầu` · dự phòng: `Nín thở / tím như cà`
+**Ảnh cần có:** `ls-c2-canh-day-binh.png` (mới), `ls-c2-canh-khe-nui.png` (prompt sửa: thêm cờ đỏ sẫm), `ls-c2-canh-tang-da.png`, `anh_tu_ref.png`, `cai_doi_sheet.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`.
 
-**Ảnh mẫu cần có (thư mục `lam-son/`):** `anh_tu_ref.png`, `cai_doi_sheet.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `voi_chien_sheet.png`.
+## Ảnh khung đầu clip 1: `ls-c2-canh-day-binh.png` (mới)
 
-## Ảnh khung đầu clip 1: `ls-c2-canh-tranh-thung-lung.png`
+Đính kèm `lam_son_quan_sheet.png`, `voi_chien_sheet.png`.
 
-```
-Vertical 9:16, a traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, filling the whole frame: a ring of steep misty mountains around a small valley, seen from high above, thin footpaths winding down every slope toward the valley floor like threads, a few tiny thatched roofs with wisps of smoke; mist as blank paper. No colour at all. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no flags, no text, no watermark.
-```
-
-## Clip 1 · Trang sử mở ra: mùng 2 Tết dấy binh
-
-File Muse: `ls-c2-tran-dau-lac-thuy-1.mp4` · Ảnh khung đầu: `ls-c2-canh-tranh-thung-lung.png` · Đính kèm: `lam_son_quan_sheet.png`, `voi_chien_sheet.png` · **Chữ hậu kỳ:** mốc "Lam Sơn · Tết Mậu Tuất 1418" · **Chữ phe:** "Nghĩa quân Lam Sơn" (chàm) 4.0–6.0s
-
-```
-Vertical 9:16 video, 10 seconds. The video starts exactly on image_1, an ink-wash painting on dó paper. One continuous camera move, no cut.
-
-The Lam Sơn fighters are dressed like the figures in image_2. The elephants look exactly like image_3.
-
-RHYTHM: a page of history opens and the whole mountain country pours into one valley. If there are flags, uniforms or marching in step, it is wrong.
-TRANSITION RULE - VERY IMPORTANT: in the first 2 seconds the camera pushes straight through the paper surface; the ink valley becomes the real valley at sunrise. From 2s everything is photorealistic.
-
-0-2s: the push through the painting. Avoid: a cut.
-2-7s: flycam high over misty jade-green mountains at sunrise: down every footpath, streams of men with spears, rice baskets and bundles flow toward the valley floor like creeks into a lake, each stream running out of the frame; thin incense smoke from village roofs drifting across. Avoid: counting.
-7-10s: the camera glides lower over the gathering crowd in the valley; a few war elephants wade through it; far away on a low rise, one figure seen from behind stands still. Avoid: his face.
-
-Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Mùng hai Tết năm Mậu Tuất, một nghìn bốn trăm mười tám, Lê Lợi dấy binh ở Lam Sơn đánh giặc Minh." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone. Under it: paper rustle, then morning wind, a far crowd murmur, an elephant call, distant Tết drums. No music.
-
-LAM SƠN ARMY: Vietnamese peasants and hill people of Thanh Hóa, 1416–1428, NO uniform, every man dressed slightly differently: long hair tied in a small topknot wrapped in a cloth headband (brown, indigo or undyed), blackened teeth, lean sun-darkened bodies; short cotton or hemp jackets in brown, indigo or undyed grey, many wearing only a loincloth with an open jacket or a bare chest; bare feet, a few straw sandals; weapons: bamboo and wooden spears with small iron heads, long single-edged machete blades, field knives, wooden crossbows with bamboo quivers of bolts, round woven rattan shields; NO metal helmets, NO matching uniforms, NO armour except a few leaders in simple dark lamellar seen only far away.
-LAM SƠN WAR ELEPHANTS: grey Asian elephants with a simple flat wooden howdah lashed on with thick rope, a bare-chested Vietnamese mahout with a topknot sitting on the neck holding an iron hook goad, one or two spearmen or crossbowmen in the howdah; plain rope and wood only, NO ornate caparisons, NO gold, NO tusk blades, NO banners.
-INK LOCK (0-2s): Traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, five ink tones from pale grey wash to deep black, dry-brush strokes, wet ink bleeding like roots, large blank paper areas; no colour at all. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no text, no watermark.
-EPIC LOCK (2-10s): Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain, slight motion blur on fast action, imperfect handheld framing in battle; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark. GRADE: jade-green mountains, soft morning mist, warm slanting sun.
-COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean armour, Mongol armour, Tang or Song robes and helmets, wuxia fantasy armour, Roman or European armour, metal helmets or uniforms on the Vietnamese side, gold dragon robes, banners, written characters on clothes, shields or hats.
+```text
+Vertical 9:16, grand cinematic historical war epic still in the look of film concept art, high aerial view at sunrise over the Lam Sơn valley in the hills of Thanh Hóa, early spring 1418: from every mountain path, long streams of Vietnamese peasant fighters dressed like the first attached sheet, carrying spears, rice baskets and rattan shields, pour down into the valley like rivers into a lake, the streams running out of the frame; grey war elephants with plain wooden howdahs like the second attached sheet walk among them; dozens of plain indigo cloth flags with no writing whip in the wind; thin smoke from incense and cooking fires lies across the valley; golden god rays through morning mist. Painterly but realistic, fine film grain. No text, no writing or symbols on flags, no blood, no watermark, no children.
 ```
 
-## Clip 2 · Từ hôm nay là nghĩa quân
-
-File Muse: `ls-c2-tran-dau-lac-thuy-2.mp4` · Đính kèm: `anh_tu_ref.png`, `cai_doi_sheet.png`, `lam_son_quan_sheet.png`
-
-```
-Vertical 9:16 video, 10 seconds, the valley of Lam Sơn on the second morning of Tết 1418, misty sunlight. One continuous sideways tracking shot along a long row of men, strict 90-degree side profile.
-
-Anh Tư is the same man as image_1: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The squad leader is the same man as image_2: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic. The other men are dressed like the figures in image_3.
-
-RHYTHM: farmers become soldiers in ten seconds, quietly, with no ceremony. If anyone salutes or marches in step, it is wrong.
-ONE VOICE RULE - VERY IMPORTANT: only the squad leader speaks.
-
-0-4s: the squad leader walks slowly along a row of crouching men tying their straw sandals and leg wraps, the row running out of the frame; he speaks without stopping.
-4-7s: further along, men take bamboo spears one by one from a long pile; Anh Tư takes his, weighs it, nearly drops it, catches it.
-7-10s: the squad leader stops by Anh Tư, tightens his headband with one rough tug and walks on; Anh Tư straightens up. Avoid: a cut.
-
-Audio: the squad leader speaks in Vietnamese, from 0.4s to 9.2s, exactly: "Buộc dép cho chặt, nhận giáo cho đủ. Từ hôm nay không còn là dân làng nữa, là nghĩa quân rồi." His voice: a rough, deep male voice around 45, gruff Northern (Hà Nội) accent. Firm, not shouting. Under it: rustle of straw, clack of bamboo shafts, a crowd murmur, birds. No music.
-
-LAM SƠN ARMY: Vietnamese peasants and hill people of Thanh Hóa, 1416–1428, NO uniform, every man dressed slightly differently: long hair tied in a small topknot wrapped in a cloth headband (brown, indigo or undyed), blackened teeth, lean sun-darkened bodies; short cotton or hemp jackets in brown, indigo or undyed grey, many wearing only a loincloth with an open jacket or a bare chest; bare feet, a few straw sandals; weapons: bamboo and wooden spears with small iron heads, long single-edged machete blades, field knives, wooden crossbows with bamboo quivers of bolts, round woven rattan shields; NO metal helmets, NO matching uniforms, NO armour except a few leaders in simple dark lamellar seen only far away.
-EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain, slight motion blur on fast action, imperfect handheld framing in battle; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark. GRADE: jade-green mountains, soft morning mist, warm slanting sun.
-COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean armour, Mongol armour, Tang or Song robes and helmets, wuxia fantasy armour, Roman or European armour, metal helmets or uniforms on the Vietnamese side, gold dragon robes, banners, written characters on clothes, shields or hats.
-```
-
-## Clip 3 · Nín thở tím như cà
-
-File Muse: `ls-c2-tran-dau-lac-thuy-3.mp4` · Đính kèm: `anh_tu_ref.png`, `minh_quan_sheet.png` · **Chữ phe:** "Quân Minh" (đỏ sẫm) 1.0–3.0s
-
-```
-Vertical 9:16 video, 10 seconds, a forested gorge near Lạc Thủy, 1418, green shade and shafts of sun. One continuous shot with the camera hidden at bush level, leaves framing the edges.
-
-Anh Tư is the same man as image_1: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The Ming soldiers are dressed exactly like image_2.
-
-RHYTHM: the ambush is perfect; his breathing is not. If anyone sees him, or he laughs, it is wrong.
-INNER VOICE RULE - VERY IMPORTANT: Anh Tư's lips stay pressed shut the whole clip; his words are an inner voice-over.
-
-0-4s: through a gap in the leaves, a long column of Ming soldiers in red quilted coats marches along the trail below, tired, the column running out of the frame; Anh Tư crouches in the bush in the foreground, cheeks puffed, holding his breath.
-4-8s: the column keeps coming; his face slowly turns dark red, then purple like an aubergine; his eyes bulge; he glances sideways at the lens.
-8-10s: the last soldiers pass; a soldier glances toward the bush, sees nothing, walks on. Anh Tư still does not breathe. Avoid: a cut.
-
-Audio: Anh Tư's inner voice in Vietnamese, from 0.4s to 9.2s, exactly: "Cai đội cấm thở to, em nín tới mặt tím như cà. Giặc đi qua không hái, chắc cà này héo." His voice: a warm, slightly husky male voice around 30, natural Northern (Hà Nội) accent, dry deadpan. Whispered. Under it: tramping feet, clinking gear, a tired cough in the column, buzzing insects. No music.
-
-MING ARMY: early 15th-century Ming soldiers far from home, many young and tired: knee-length thick quilted cotton coats dyed red, many wearing brigandine on top (dark cloth-covered armour coats with rows of round brass rivet heads); on the head either a red felt round-brimmed hat with a red tassel or a bowl-shaped iron helmet with a short spike and neck flaps; hair in a topknot under a black net cap, NEVER a queue; black cloth boots or straw sandals with leg wraps; weapons: long spears, single-edged sabres at the hip, bows, crossbows, and small bronze hand cannons on wooden poles with smoking fuses; cavalry in brigandine on tall horses with plain saddles; officers only far away in lamellar armour with a dark cloak.
-EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain, slight motion blur on fast action, imperfect handheld framing in battle; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark. GRADE: green forest shade, shafts of sun, dust.
-COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean armour, Mongol armour, Tang or Song robes and helmets, wuxia fantasy armour, Roman or European armour, metal helmets or uniforms on the Vietnamese side, gold dragon robes, banners, written characters on clothes, shields or hats.
-```
-
-## Ảnh khung đầu clip 4: `ls-c2-canh-khe-nui.png`
+## Ảnh khung đầu clip 2: `ls-c2-canh-khe-nui.png` (sửa prompt: thêm cờ)
 
 Đính kèm `minh_quan_sheet.png`.
 
-```
-Vertical 9:16, cinematic historical epic still in the look of film concept art, straight top-down aerial view into a narrow jungle gorge near Lạc Thủy, Thanh Hóa, 1418: steep forested slopes fill the left and right of the frame, dense canopy, shafts of sun; along the trail at the bottom of the gorge, a long column of Ming soldiers in red quilted coats and red felt hats winds through like a red snake, running out of the frame top and bottom, dressed exactly like the attached costume sheet; on the canopy edges above them, rocks and boulders half hidden. Painterly but realistic, fine film grain. No flags, no text, no watermark.
-```
-
-## Clip 4 · ⚔ Trống nổi, hai sườn đổ xuống
-
-File Muse: `ls-c2-tran-dau-lac-thuy-4.mp4` · Ảnh khung đầu: `ls-c2-canh-khe-nui.png` · Đính kèm: `minh_quan_sheet.png`, `lam_son_quan_sheet.png`
-
-```
-Vertical 9:16 video, 10 seconds, a narrow jungle gorge near Lạc Thủy, 1418. The video starts exactly on image_1. One continuous top-down flycam shot that slowly descends, no cut.
-
-The Ming soldiers are dressed exactly like image_2. The Lam Sơn fighters are dressed exactly like image_3.
-
-RHYTHM: a silent gorge explodes from both sides at once. If there is blood, anyone crushed or killed on screen, or flags, it is wrong.
-SCALE RULE - VERY IMPORTANT: the red column and the slopes run out of the frame; the attack comes from both sides along the whole gorge.
-BOULDER RULE - VERY IMPORTANT: boulders land only on the empty trail ahead of and behind the column; bolts thud into tree trunks and the ground; no one is hit.
-
-0-3s: top-down, still: the red column winds along the gorge trail; the canopy is silent.
-3-7s: drums burst out; all along both slopes the canopy shakes and fighters pour down through the trees with spears and crossbows; boulders roll and bounce down the slopes onto the trail ahead of and behind the column.
-7-10s: the camera descends toward the column: the red line buckles and bunches, soldiers raise their spears and arms and look up at both slopes. Avoid: a cut.
-
-Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Khi quân Minh lọt hết vào khe núi, trống nổi lên. Đá lăn, tên bắn, nghĩa quân từ hai sườn đổ xuống." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone. Urgent. Under it: silence and birds, then war drums at 3s, a buffalo horn, rumbling boulders, a great shout from both slopes, crossbow strings. No music score.
-
-LAM SƠN ARMY: Vietnamese peasants and hill people of Thanh Hóa, 1416–1428, NO uniform, every man dressed slightly differently: long hair tied in a small topknot wrapped in a cloth headband (brown, indigo or undyed), blackened teeth, lean sun-darkened bodies; short cotton or hemp jackets in brown, indigo or undyed grey, many wearing only a loincloth with an open jacket or a bare chest; bare feet, a few straw sandals; weapons: bamboo and wooden spears with small iron heads, long single-edged machete blades, field knives, wooden crossbows with bamboo quivers of bolts, round woven rattan shields; NO metal helmets, NO matching uniforms, NO armour except a few leaders in simple dark lamellar seen only far away.
-MING ARMY: early 15th-century Ming soldiers far from home, many young and tired: knee-length thick quilted cotton coats dyed red, many wearing brigandine on top (dark cloth-covered armour coats with rows of round brass rivet heads); on the head either a red felt round-brimmed hat with a red tassel or a bowl-shaped iron helmet with a short spike and neck flaps; hair in a topknot under a black net cap, NEVER a queue; black cloth boots or straw sandals with leg wraps; weapons: long spears, single-edged sabres at the hip, bows, crossbows, and small bronze hand cannons on wooden poles with smoking fuses; cavalry in brigandine on tall horses with plain saddles; officers only far away in lamellar armour with a dark cloak.
-EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain, slight motion blur on fast action, imperfect handheld framing in battle; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark. GRADE: green jungle, shafts of sun, dust rising.
-COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean armour, Mongol armour, Tang or Song robes and helmets, wuxia fantasy armour, Roman or European armour, metal helmets or uniforms on the Vietnamese side, gold dragon robes, banners, written characters on clothes, shields or hats.
+```text
+Vertical 9:16, cinematic historical epic still in the look of film concept art, straight top-down aerial view into a narrow jungle gorge near Lạc Thủy, Thanh Hóa, 1418: steep forested slopes fill the left and right of the frame, dense canopy, shafts of sun; along the trail at the bottom of the gorge, a long column of Ming soldiers in red quilted coats and red felt hats winds through like a red snake, running out of the frame top and bottom, dressed exactly like the attached costume sheet, a few plain dark-red cloth flags with no writing above them; on the canopy edges above them, boulders half hidden. Painterly but realistic, fine film grain. No text, no writing or symbols on flags, no watermark.
 ```
 
-## Ảnh khung đầu clip 5: `ls-c2-canh-tang-da.png`
+## Ảnh bối cảnh tảng đá (đính kèm clip 2): `ls-c2-canh-tang-da.png`
 
 Đính kèm `lam_son_quan_sheet.png`.
 
@@ -162,73 +65,70 @@ COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean 
 Vertical 9:16, cinematic historical epic still in the look of film concept art, on the forested rim of a steep jungle gorge, 1418: in the foreground a huge round boulder on the edge, three Lam Sơn fighters dressed like the attached costume sheet levering it with thick bamboo poles, straining, seen from the side; beyond the edge, far below through the trees, a red column of soldiers on the gorge trail. Shafts of sun, dust, painterly but realistic, fine film grain. No flags, no text, no watermark.
 ```
 
-## Clip 5 · ⚔ Cao trào: bay theo tảng đá (1 nhịp quay chậm)
+## Clip 1 · Dấy binh (30 giây)
 
-File Muse: `ls-c2-tran-dau-lac-thuy-5.mp4` · Ảnh khung đầu: `ls-c2-canh-tang-da.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png`
-
-```
-Vertical 9:16 video, 10 seconds. The video starts exactly on image_1. One continuous FPV-style camera move chasing a rolling boulder, no cut; no drone is ever visible.
-
-The Lam Sơn fighters are dressed exactly like image_2. The Ming soldiers are dressed exactly like image_3.
-
-RHYTHM: one stone becomes the first victory of a ten-year war. If anyone is hit or crushed by the boulder, if there is blood or flags, it is wrong.
-BOULDER RULE - VERY IMPORTANT: the boulder smashes onto the empty trail in front of the column and blocks it; no one is under it.
-SLOW MOTION RULE - VERY IMPORTANT: only 4-6s is in slow motion.
-
-0-4s: the fighters heave; the boulder tips over the edge; the camera dives after it, racing down the steep slope through branches and leaves just behind the bouncing stone.
-4-6s, slow motion: the boulder flies past the lens over the last ledge, dust and leaves hanging in the air, the red column below looking up.
-6-10s, real speed: it crashes onto the trail in a burst of dust, blocking the way; the column breaks, soldiers scatter and run back down the gorge; fighters flood down the slopes after them. Avoid: a cut, drones, modern objects.
-
-Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Trận Lạc Thủy, nghĩa quân thắng trận phục kích đầu tiên. Giặc Minh lần đầu biết: Lam Sơn không dễ đánh." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone. Proud. Under it: grinding stone, crashing branches, rushing wind; in slow motion only a deep rumble; then a huge crash, war drums, shouting. No music score.
-
-LAM SƠN ARMY: Vietnamese peasants and hill people of Thanh Hóa, 1416–1428, NO uniform, every man dressed slightly differently: long hair tied in a small topknot wrapped in a cloth headband (brown, indigo or undyed), blackened teeth, lean sun-darkened bodies; short cotton or hemp jackets in brown, indigo or undyed grey, many wearing only a loincloth with an open jacket or a bare chest; bare feet, a few straw sandals; weapons: bamboo and wooden spears with small iron heads, long single-edged machete blades, field knives, wooden crossbows with bamboo quivers of bolts, round woven rattan shields; NO metal helmets, NO matching uniforms, NO armour except a few leaders in simple dark lamellar seen only far away.
-MING ARMY: early 15th-century Ming soldiers far from home, many young and tired: knee-length thick quilted cotton coats dyed red, many wearing brigandine on top (dark cloth-covered armour coats with rows of round brass rivet heads); on the head either a red felt round-brimmed hat with a red tassel or a bowl-shaped iron helmet with a short spike and neck flaps; hair in a topknot under a black net cap, NEVER a queue; black cloth boots or straw sandals with leg wraps; weapons: long spears, single-edged sabres at the hip, bows, crossbows, and small bronze hand cannons on wooden poles with smoking fuses; cavalry in brigandine on tall horses with plain saddles; officers only far away in lamellar armour with a dark cloak.
-EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain, slight motion blur on fast action, imperfect handheld framing in battle; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark. GRADE: green jungle, golden dust in shafts of sun.
-COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean armour, Mongol armour, Tang or Song robes and helmets, wuxia fantasy armour, Roman or European armour, metal helmets or uniforms on the Vietnamese side, gold dragon robes, banners, written characters on clothes, shields or hats.
-```
-
-## Ảnh khung đầu clip 6: `ls-c2-canh-ket.png`
-
-Đính kèm `anh_tu_ref.png`.
+File Muse: `ls-c2-tran-dau-lac-thuy-1.mp4` · Ảnh khung đầu: `ls-c2-canh-day-binh.png` · Đính kèm: `anh_tu_ref.png`, `cai_doi_sheet.png`, `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Lam Sơn · Tết Mậu Tuất 1418" · **Chữ phe:** "Nghĩa quân Lam Sơn" (chàm) 4.0–6.0s
 
 ```
-Vertical 9:16, cinematic historical film still in the look of film concept art, the jungle gorge trail near Lạc Thủy after the fight, quiet, dust settling in shafts of afternoon sun, 1418. Foreground, filling only the bottom-right third of the frame: a red felt round-brimmed hat with a red tassel lying on the trail. Midground: Anh Tư (the attached photo: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot) walks toward it holding his bamboo spear, curious. A big boulder on the trail behind him, scattered dropped shields. No people lying on the ground, no blood, no flags, no text, no watermark.
+Vertical 9:16 video, 30 seconds, the Lam Sơn valley in the hills of Thanh Hóa at sunrise on the second day of Tết, 1418. The video starts exactly on image_1. Three shots joined by hard cuts at 10s and 20s, building to a heroic peak at 24s.
+
+Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The squad leader is the same man as image_3: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic. The fighters are dressed like the figures in image_4. On the rock stands the leader Lê Lợi: strong Vietnamese man in his early 30s, short black beard, topknot under a dark headband, blackened teeth, plain dark-brown lamellar armour over an indigo tunic, dark cloak, long single-edged sword; no gold, no dragons, no crest.
+
+RHYTHM: a whole countryside becomes an army in one morning. If anyone looks Chinese or wears a metal helmet, it is wrong.
+HERO RULE - VERY IMPORTANT: 20-30s Lê Lợi is filmed from a low angle against the rising sun, his face half lit and stern, the camera making one slow half-orbit around him; he shouts once and nobody else speaks.
+
+0-10s: flycam: streams of fighters, rice baskets, spears and war elephants pour down every path into the valley like rivers into a lake; indigo flags whip in the wind; incense smoke. Avoid: counting.
+10-20s: hard cut, tracking at shoulder height along a line of men tying straw sandals and taking spears from a pile, the line running out of the frame; the squad leader walks down the line and slaps a bamboo spear into Anh Tư's hands; Anh Tư grips it, jaw set, serious, eyes on the ridge.
+20-30s: hard cut: Lê Lợi on a high rock at the head of the valley raises his sword to the sun and shouts; below, the whole valley raises spears and flags in one wave and roars; speed ramp into slow motion as the flags snap and dust lifts in the light; the camera ends rising behind him over the endless sea of spears.
+
+Audio, in Vietnamese, one voice at a time:
+0.8-9.0s, the narrator, off screen, exactly: "Mùng hai Tết năm Mậu Tuất, một nghìn bốn trăm mười tám, Lê Lợi dấy binh ở Lam Sơn." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
+11.0-17.0s, the squad leader, loud, exactly: "Từ hôm nay không còn là dân làng nữa. Là nghĩa quân rồi!" His voice: a rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
+22.0-24.0s, Lê Lợi, one powerful shout, exactly: "Đánh đuổi giặc Minh!" A deep, commanding male voice around 33, Northern accent.
+24-30s: the whole army roars, wordless.
+Music: an epic war score of huge wooden war drums, bronze gongs, low horns and a deep wordless male choir, dropping low under every spoken line. It starts low, rises under the tracking shot and hits its peak with the roar at 24s. Under it: wind, flags snapping, elephants trumpeting, spears clattering.
+
+LAM SƠN ARMY (as in its sheet): Vietnamese peasants with NO uniform: topknots in brown, indigo or undyed headbands, blackened teeth, lean dark bodies, short brown or indigo jackets or bare chests, bare feet; bamboo spears, machetes, wooden crossbows, round rattan shields; NO metal helmets, NO armour.
+EPIC WAR LOCK: grand cinematic historical war epic, painterly but realistic film concept-art look, god rays through dust and smoke, vast layered scale, low heroic angles, fine film grain, speed ramps; Vietnam 15th century. Plain cloth flags with no writing or symbol. No video-game look, no blood, no gore, no close-up death, no text, no watermark. GRADE: gold sunrise through mist, indigo flags, warm dust.
+COSTUME AVOID: Qing queues, samurai, Korean, Mongol, Tang or Song armour, fantasy armour, helmets or uniforms on the Vietnamese side, gold dragons, writing on flags or clothes.
 ```
 
-## Clip 6 · Kết: cái mũ che mắt
+## Clip 2 · Trận Lạc Thủy (30 giây)
 
-File Muse: `ls-c2-tran-dau-lac-thuy-6.mp4` · Ảnh khung đầu: `ls-c2-canh-ket.png` · Đính kèm: `anh_tu_ref.png`
+File Muse: `ls-c2-tran-dau-lac-thuy-2.mp4` · Ảnh khung đầu: `ls-c2-canh-khe-nui.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `ls-c2-canh-tang-da.png` · **Chữ phe:** "Quân Minh" (đỏ sẫm) 2.0–4.0s
 
 ```
-Vertical 9:16 video, 10 seconds. The video starts exactly on image_1. One continuous move ending in a crane-up, no cut, ending as an ink painting.
+Vertical 9:16 video, 30 seconds, a jungle gorge near Lạc Thủy, Thanh Hóa, 1418, slanting sun. The video starts exactly on image_1. Fast battle editing, hard cuts on drum beats.
 
-Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot.
+Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. Ambushers as in image_3 with indigo flags; Ming soldiers as in image_4 with dark-red flags, strong and disciplined. On the ridge stands the leader Lê Lợi: strong Vietnamese man in his early 30s, short black beard, topknot under a dark headband, blackened teeth, plain dark-brown lamellar armour over an indigo tunic, dark cloak, long single-edged sword; no gold, no dragons, no crest.
 
-RHYTHM: his whole prize from the first victory is a hat that blinds him. If he looks proud or mocks the enemy, it is wrong.
-ANCHOR RULE - VERY IMPORTANT: the hat fills at most the bottom-right third of the first frame; the camera holds at eye level until 4s, then rises up and back without stopping.
-ENDING RULE - VERY IMPORTANT: from 7s the real gorge slowly dries into a traditional ink-wash painting on warm ivory dó paper lying on a dark wooden table; Anh Tư becomes a tiny ink figure; the tiny hat on his head is the only colour, vermilion. Hold still for the last second.
+RHYTHM: a disciplined column walks into the trap and the mountains fall on it. If there is blood or any enemy is mocked, it is wrong.
+CAMERA RULE - VERY IMPORTANT: 13-16s an FPV camera dives behind a rolling boulder, first framed like image_5, slow motion as it passes over the column; 22-26s one fast orbit around Anh Tư in the smoke.
 
-0-4s: Anh Tư picks up the red felt hat, dusts it off and puts it on; it is far too big and slides down over his eyes; he talks to the camera from under the brim, eyes hidden, hands groping in the air. Avoid: pushing the hat up.
-4-7s: the camera rises up and back: Anh Tư tiny on the trail, the hat still over his eyes, the boulder, the whole gorge, fighters gathering far off. His voice continues.
-7-10s: the whole gorge dries into the ink painting on the wooden table. Avoid: any cut.
+0-10s: top-down flycam descending: the red column winds below like a snake, fuses smoking; cut to Anh Tư hidden in the grass on the rim among fighters, sweating, spear flat, eyes on the column.
+10-20s: Lê Lợi rises on the ridge and sweeps his sword down with a shout; drums explode; fighters lever the boulder off; the FPV dive; crossbow bolts darken the light; speed ramp: fighters pour down both slopes, Anh Tư leaping among them, indigo flags rising.
+20-30s: in the smoke the red column breaks, shields dropped, men falling back and running, wide shot; the orbit around Anh Tư; then a crane high up: both ridges lined with indigo flags and spears in gold light, Anh Tư tiny below.
 
-Audio: Anh Tư speaks in Vietnamese, from 0.4s to 9.2s, exactly: "Thắng trận đầu, em được cái mũ giặc. Mũ to che hết mắt, giờ em hiểu sao giặc lọt vào khe núi." His voice: a warm, slightly husky male voice around 30, natural Northern (Hà Nội) accent, dry deadpan. Under it: settling dust, birds returning, a far cheer, then a soft paper rustle and silence. No music.
+Audio, in Vietnamese, one voice at a time:
+0.8-8.0s, the narrator, off screen, low and tense, exactly: "Quân Minh kéo vào khe núi Lạc Thủy. Trên hai sườn, nghĩa quân nằm chờ." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
+10.4-11.4s, Lê Lợi, one shout, exactly: "Đánh!"
+21.0-28.0s, the narrator, proud, exactly: "Trận Lạc Thủy, trận thắng đầu tiên. Giặc Minh biết: Lam Sơn không dễ đánh."
+Music: an epic war score of huge wooden war drums, bronze gongs, low horns and a deep wordless male choir, dropping low under every spoken line. Only a heartbeat drum until 10s; full score from the shout, peak at the crane-up. Under it: boulders, bolts, war cries, clashing spears.
 
-EPIC LOCK (0-7s): Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain, slight motion blur on fast action, imperfect handheld framing in battle; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark. GRADE: green jungle, warm afternoon dust.
-INK LOCK (7-10s): Traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, five ink tones from pale grey wash to deep black, dry-brush strokes, wet ink bleeding like roots, large blank paper areas; one vermilion accent only: the hat. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no text, no watermark.
+LAM SƠN ARMY (as in its sheet): Vietnamese peasants with NO uniform: topknots in brown, indigo or undyed headbands, blackened teeth, lean dark bodies, short brown or indigo jackets or bare chests, bare feet; bamboo spears, machetes, wooden crossbows, round rattan shields; NO metal helmets, NO armour.
+MING ARMY (as in its sheet): red quilted knee-length coats, many with dark brass-riveted brigandine; red felt round-brimmed hats with a tassel or bowl-shaped iron helmets with a short spike; topknot under a black net cap, NEVER a queue; long spears, sabres, crossbows, small bronze hand cannons.
+EPIC WAR LOCK: grand cinematic historical war epic, painterly but realistic film concept-art look, god rays through dust and smoke, vast layered scale, low heroic angles, fine film grain, speed ramps; Vietnam 15th century. Plain cloth flags with no writing or symbol. No video-game look, no blood, no gore, no close-up death, no text, no watermark. GRADE: emerald jungle, slanting sun, dust and smoke, red against indigo.
+COSTUME AVOID: Qing queues, samurai, Korean, Mongol, Tang or Song armour, fantasy armour, helmets or uniforms on the Vietnamese side, gold dragons, writing on flags or clothes.
 ```
 
 ## Kiểm tra sau khi tạo
 
-- Không cờ, không máu, không ai bị đá đè; giặc chỉ vỡ hàng, chạy dạt.
-- Lính Minh đúng ảnh mẫu (áo bông đỏ, nón lông đỏ, không đuôi sam); nghĩa quân không mũ sắt, không đồng phục.
-- Lê Lợi ở clip 1 chỉ là bóng người rất xa, sau lưng.
-- Clip 3 môi Anh Tư mím chặt.
-- Clip 4–5: đá chỉ rơi xuống đường trống, tên cắm vào cây và đất; không ai trúng đá, trúng tên.
-- Clip 5: không thấy drone hay vật hiện đại; quay chậm chỉ ở giây 4–6.
-- Clip 6: mũ trùm kín mắt suốt clip, Anh Tư không đẩy mũ lên; trên trang tranh kết chỉ cái mũ màu son.
-- Clip 2: chỉ cai đội nói, không ai chào kiểu quân đội, không bước đều. Răng đen giữ đúng.
-- Clip 1 và 6: chỗ xuyên giấy, chỗ khô thành tranh liền một cú máy; nếu Muse cắt cứng thì nối mờ 0,4 giây khi dựng.
+- Lê Lợi: góc thấp, ngược sáng, áo giáp sẫm trơn, không vàng, không rồng; chỉ hô đúng một câu mỗi clip.
+- Cờ trơn, không chữ, không hình: bên ta chàm, giặc đỏ sẫm.
+- Không máu, không cận cảnh người chết; giặc ngã, vỡ chạy ở cảnh rộng; không chế giễu giặc.
+- Bên ta không mũ sắt, không đồng phục; quân Minh không bím tóc kiểu Mãn Thanh.
+- Nhạc nhỏ xuống dưới lời; mỗi lúc một giọng; Anh Tư không nói ở tập này.
+- Tảng đá lăn xuống, không đè trúng người trong khung hình.
 
 ## Đăng
 
@@ -236,14 +136,12 @@ INK LOCK (7-10s): Traditional Vietnamese ink-wash painting on warm ivory dó pap
 
 **Mô tả:**
 ```
-Mùng 2 Tết Mậu Tuất 1418, Lê Lợi dấy binh ở Lam Sơn. Ăn Tết xong, Anh Tư đi đánh trận đầu: phục kích Lạc Thủy 🪨 Quê bạn ở Cẩm Thủy, Thanh Hóa không? 👇
+Mùng 2 Tết Mậu Tuất 1418, Lê Lợi dấy binh ở Lam Sơn. Rồi trong khe núi Lạc Thủy, nghĩa quân thắng trận phục kích đầu tiên ⚔️ Quê bạn ở Thanh Hóa có ai từng nghe chuyện trận Lạc Thủy? 👇
 Video do AI tạo; Anh Tư, cai đội và lời thoại là hư cấu.
-#povlichsu #POV #lichsuvietnam #lamson #khoinghialamson #lacthuy #leloi #anhtu
+#povlichsu #POV #lichsuvietnam #lamson #khoinghialamson #leloi #lacthuy #anhtu
 ```
 
-**YouTube Shorts:** tiêu đề `Trận đầu Lạc Thủy · Lam Sơn tập 2 #Shorts`. Thêm: "Video do AI tạo, dựa trên Đại Việt sử ký toàn thư; cách đánh trong khe núi là dựng hình; Anh Tư, cai đội và lời thoại là hư cấu."
-
-**Bình luận ghim:** `Mùng 2 Tết năm Mậu Tuất (7/2/1418): ngày khởi nghĩa Lam Sơn 🔥`
+**YouTube Shorts:** tiêu đề `Trận đầu Lạc Thủy · Lê Lợi dấy binh 1418 · Lam Sơn tập 2 #Shorts`. Thêm: "Video do AI tạo, dựa trên Đại Việt sử ký toàn thư và Lam Sơn thực lục; Anh Tư, cai đội và lời thoại là hư cấu."
 
 Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 

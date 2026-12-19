@@ -1,5 +1,7 @@
 # Bàn giao · Lam Sơn bản 3 · ngày 1–3 (16/12/2026)
 
+> **Cập nhật 19/12/2026:** tập 1–3 đã chuyển sang bản 5 (clip 30 giây, Chính 2 làm lại theo luật tập trận hào hùng). Danh sách ảnh mới xem trong từng file tập và `LUAT-BAN-5.md`; phần dưới đây là bàn giao bản 3–4.
+
 Tài liệu này gom mọi thứ anh cần để tự làm 6 tập đầu chuỗi Lam Sơn (3 tập nhỏ, 3 tập lớn): danh sách file, ảnh phải tạo, các bước chạy, luật đã chốt và việc còn chờ.
 
 Tất cả nằm trong thư mục `content/lam-son/`, nhánh `claude/focused-hypatia-lm855k`.

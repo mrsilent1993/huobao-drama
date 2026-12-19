@@ -1,0 +1,40 @@
+# Lam Sơn · luật bản 5 (anh duyệt 19/12/2026)
+
+Áp từ tập 1 trở đi, cho cả chuỗi Lam Sơn và các chuỗi sau.
+
+## 1. Clip 30 giây
+
+Muse tạo thẳng một clip 30 giây, không cần cắt.
+- **Tập nhỏ:** 1 prompt × 30 giây. Bốn nhịp gieo, đẩy, lật, chốt, mỗi nhịp khoảng 7,5 giây; giữ nguyên câu hài 16–22 chữ. Lời nhân vật trong các khoảng 0.4–7.0, 7.8–14.6, 15.4–22.2, 23.0–29.6 giây.
+- **Tập lớn:** 2 prompt × 30 giây (khoảng 60 giây). Mỗi prompt 3 đoạn 10 giây, mỗi đoạn một người nói. Dẫn chuyện bắt đầu từ giây 0.8 của đoạn, nhân vật từ giây 0.4, kết trước giây 9.4.
+- **Cách viết prompt:** mở bằng `Vertical 9:16 video, 30 seconds, …`, chia mốc `0-10s / 10-20s / 20-30s` (tập nhỏ `0-7.5s …`), cắt cứng giữa các đoạn khi đổi cảnh. Dòng `Audio` liệt kê từng câu kèm mốc giây và người nói.
+- **Giới hạn:** tối đa 4 dòng `RULE - VERY IMPORTANT` mỗi prompt. **Cả prompt dưới 5.000 ký tự, kể cả phần useapi tự thêm cho từng ảnh** (mỗi ảnh mẫu người khoảng 270 ký tự). Kiểm tra bằng `doc_tap` + `dung_prompt` của `useapi_muse.py`.
+- **Ảnh:** ảnh bối cảnh các đoạn sau đặt tên có `-canh` và đính kèm; prompt gọi "framed like image_N". Clip 2 nối từ khung cuối clip 1 (`<tập>-1-cuoi.png`) khi liền cảnh.
+- **Tập trận dùng khối rút gọn** `LAM SƠN ARMY (as in its sheet)`, `MING ARMY (as in its sheet)`, `COSTUME AVOID` ngắn cho vừa 5.000 ký tự; ảnh mẫu trang phục vẫn đính kèm đủ.
+
+## 2. Tập có trận: luật hào hùng
+
+Áp cho Chính 2, 4, 5, 6, 7, 9, 10, 11.
+
+| # | Luật cũ | Luật mới |
+|---|---|---|
+| 1 | Không nhạc nền | Có nhạc sử thi trong clip (trống trận, cồng đồng, kèn trầm, bè hợp xướng không lời), nhỏ xuống dưới lời |
+| 2 | Không cờ | Cờ vải trơn không chữ, không hình: nghĩa quân chàm hoặc nâu, quân Minh đỏ sẫm |
+| 3 | Không nói số quân | Được nói số theo sử sách, ghi nguồn; số chưa chắc thì không nói |
+| 4 | Chèn 1–2 cảnh hài | Tập trận nghiêm trang hoàn toàn, hài để dành cho tập nhỏ |
+| 5 | Mở và kết bằng tranh mực | Bỏ ở tập trận: mở thẳng vào toàn cảnh, kết bằng cẩu lên |
+| 6 | Không quay vòng; lia nhanh một lần | Cho quay vòng quanh người anh hùng ở cao trào; cho lia nhanh, tăng giảm tốc |
+| 7 | Mỗi đoạn kín lời 16–22 chữ | Mỗi clip 30 giây 1–2 câu ngắn và một tiếng hô; còn lại là trận, tiếng hô, nhạc |
+| 8 | Vua, tướng chỉ thấy xa hoặc sau lưng, không nói | Lê Lợi và các tướng quay góc thấp, ngược sáng, nửa mặt sáng; chỉ hô một tiếng ngắn |
+| 9 | Không cảnh chết | Cảnh rộng được thấy người ngã, giặc vỡ chạy, khiên giáo gãy; không cận cảnh cái chết |
+| 10 | Không máu | Vẫn không máu; chỉ bùn, bụi, khói, lửa |
+
+Khối dùng chung (bản 5): `EPIC WAR LOCK`, `MUSIC`, `LL` (Lê Lợi: râu ngắn, búi tó khăn sẫm, răng đen, giáp vảy nâu sẫm trơn trên áo chàm, áo choàng sẫm, kiếm một lưỡi; không vàng, không rồng).
+
+## 3. Giữ nguyên ở mọi tập
+
+- Không trẻ em. Không đếm bằng ngón tay. Không chữ, không phụ đề trên hình.
+- Bên ta không ra kiểu Trung Quốc; quân Minh không bím tóc Mãn Thanh.
+- Không sai niên đại. Anh Tư và cai đội không già đi.
+- Không chế giễu quân giặc; giặc mạnh, kỷ luật thì chiến thắng mới hào hùng.
+- Tập không có trận (Chính 1, 3, 8, 12) và 12 tập nhỏ: giữ luật cũ (không nhạc nền, không cờ, chủ tướng xa hoặc sau lưng), chỉ đổi sang clip 30 giây.

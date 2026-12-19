@@ -36,12 +36,12 @@ Câu cuối của tập 10 Mông Cổ (19h cùng ngày) nối sang: Anh Tư ôm 
 
 | Ngày | Giờ | Tập | Phong cách / kỹ thuật | Mốc sử | Kịch bản |
 |---|---|---|---|---|---|
-| **Thứ Tư 30/12** | 12h | Nhỏ 1 · Tóc em cũng bị quản | cảnh thật, phóng sự cầm tay | thời thuộc Minh | ✅ bản 3 (16/12) |
-| | 19h | Chính 1 · Mười chín bát cơm | mực mở/kết, flycam đất bị chiếm, bóng ngược sáng nâng bát | Hội thề Lũng Nhai 1416 | ✅ bản 3 (16/12) |
-| **Thứ Năm 31/12** | 12h | Nhỏ 2 · Mùng hai Tết đi lính | cảnh thật, cận đồ vật | 1418 | ✅ bản 3 (16/12) |
-| | 19h | Chính 2 · Trận đầu Lạc Thủy | ⚔ mực mở/kết, FPV theo tảng đá | mùng 2 Tết Mậu Tuất (7/2/1418) | ✅ bản 3 (16/12) |
-| **Thứ Sáu 1/1/2027** | 12h | Nhỏ 3 · Đào củ trên Chí Linh | cảnh thật, máy từ trong hố | 1418–1423 | ✅ bản 3 (16/12) |
-| | 19h | Chính 3 · Lương hết trên núi Chí Linh | mực mở/kết, bóng ngược sáng, đêm đen trắng điểm đỏ | 1418–1423 | ✅ bản 3 (16/12) |
+| **Thứ Tư 30/12** | 12h | Nhỏ 1 · Tóc em cũng bị quản | cảnh thật, phóng sự cầm tay | thời thuộc Minh | ✅ bản 5 · 1 clip 30s (19/12) |
+| | 19h | Chính 1 · Mười chín bát cơm | mực mở/kết, flycam đất bị chiếm, bóng ngược sáng nâng bát | Hội thề Lũng Nhai 1416 | ✅ bản 5 · 2 clip 30s (19/12) |
+| **Thứ Năm 31/12** | 12h | Nhỏ 2 · Mùng hai Tết đi lính | cảnh thật, cận đồ vật | 1418 | ✅ bản 5 · 1 clip 30s (19/12) |
+| | 19h | Chính 2 · Trận đầu Lạc Thủy | ⚔ hào hùng: nhạc sử thi, cờ trơn, Lê Lợi góc thấp, FPV tảng đá | mùng 2 Tết Mậu Tuất (7/2/1418) | ✅ bản 5 · 2 clip 30s (19/12) |
+| **Thứ Sáu 1/1/2027** | 12h | Nhỏ 3 · Đào củ trên Chí Linh | cảnh thật, máy từ trong hố | 1418–1423 | ✅ bản 5 · 1 clip 30s (19/12) |
+| | 19h | Chính 3 · Lương hết trên núi Chí Linh | mực mở/kết, bóng ngược sáng, đêm đen trắng điểm đỏ | 1418–1423 | ✅ bản 5 · 2 clip 30s (19/12) |
 | **Thứ Bảy 2/1** | 12h | Nhỏ 4 · Ống cơm lam | cảnh thật, quay chậm khói, cận mặt phồng má | 1418–1419 | ✅ bản 3 (17/12) |
 | | 19h | Chính 4 · Người mặc áo bào | ⚔ tập thử PC224: cảnh người quay thật, trận vẽ thủy mặc, áo bào son duy nhất | Lê Lai cứu chúa, 1418 hoặc 1419 | 🧪 bản 3 thử PC224 (16/12) |
 | **Chủ Nhật 3/1** | 12h | Nhỏ 5 · Canh hai đầu | tranh cát | Khôi Huyện 1422 | 🔁 làm lại theo `KE-HOACH-12-TAP-BAN-2.md` |

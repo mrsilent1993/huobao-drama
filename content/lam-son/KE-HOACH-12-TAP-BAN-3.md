@@ -5,6 +5,8 @@
 **Lịch giữ nguyên:** trailer 21h 29/12; 30/12/2026 → 10/1/2027; 12h tập nhỏ, 19h tập chính.
 **Độ dài:** tập lớn 6 clip × 10 giây (50–60 giây), tập nhỏ 4 clip × 10 giây (30–40 giây). Mỗi tập **một bản duy nhất** cho cả ba nền tảng.
 
+> **Cập nhật 19/12/2026 (bản 5):** clip 30 giây (tập nhỏ 1 prompt, tập lớn 2 prompt) và luật hào hùng cho tập có trận: xem `LUAT-BAN-5.md`. Tập 1–3 đã viết lại theo bản 5; Chính 2 bỏ cảnh hài, thêm nhạc sử thi, cờ trơn, Lê Lợi góc thấp hô một tiếng.
+
 ## 1. Đổi gì so với bản 2 (vì sao bản 2 chưa ra video đẹp)
 
 | Bản 2 | Bản 3 |
