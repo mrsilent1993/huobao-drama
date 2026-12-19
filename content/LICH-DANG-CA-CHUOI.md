@@ -73,10 +73,10 @@ Cả 20 tập đã có kịch bản bản 2. Chi tiết hook và tên file: `mon
 | Ngày | 12h trưa · tập nhỏ | 19h tối · tập chính | Loại | Trạng thái |
 |---|---|---|---|---|
 | Thứ Ba 29/12 (21h) | | Trailer "Mười chín người" | | ✅ |
-| Thứ Tư 30/12 | Nhỏ 1 · Muối quan, mắm nhà 🐆 | Chính 1 · Ba bát muối | thường | ⏳ viết mới |
+| Thứ Tư 30/12 | Nhỏ 1 · Muối quan, mắm nhà 🐆 | Chính 1 · Ba bát muối | thường | ✅ `ls-n0`, `ls-c0` |
 | Thứ Năm 31/12 | Nhỏ 2 · Tóc em cũng bị quản | Chính 2 · Mười chín bát cơm | thường | ✅ bản 5 (ls-n1, ls-c1) |
 | Thứ Sáu 1/1 | Nhỏ 3 · Mùng hai Tết đi lính | Chính 3 · Trận đầu Lạc Thủy | ⚔ | ✅ bản 5 (ls-n2, ls-c2; Lê Lợi sau lưng 19/12) |
-| Thứ Bảy 2/1 | Nhỏ 4 · Dao cũ trên Chí Linh | Chính 4 · Lương hết trên núi Chí Linh | thường | ✅ bản 5 (ls-n3, ls-c3) |
+| Thứ Bảy 2/1 | Nhỏ 4 · Đào củ trên Chí Linh | Chính 4 · Lương hết trên núi Chí Linh | thường | ✅ bản 5 (ls-n3, ls-c3) |
 | Chủ Nhật 3/1 | Nhỏ 5 · Ống cơm lam | Chính 5 · Người mặc áo bào | ⚔ | 🔁 chuyển 30s, thay bản PC224 |
 | Thứ Hai 4/1 | Nhỏ 6 · Canh hai đầu 🐆 | Chính 6 · Hai con sông, một đường lui | ⚔ | 🔁 |
 | Thứ Ba 5/1 | Nhỏ 7 · Vác lương qua đèo 🐆 | Chính 7 · Kẹp giữa hai đầu | ⚔ | 🔁 |

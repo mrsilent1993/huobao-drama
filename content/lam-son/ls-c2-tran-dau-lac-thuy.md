@@ -1,4 +1,4 @@
-# Lam Sơn, tập 2: Trận đầu Lạc Thủy (bản 5, tập trận hào hùng, hai clip 30 giây)
+# Lam Sơn, tập 3: Trận đầu Lạc Thủy (bản 5, tập trận hào hùng, hai clip 30 giây)
 
 **Đăng 19h tối thứ Sáu 1/1/2027 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản duy nhất dùng chung TikTok, YouTube Shorts, Facebook.
 

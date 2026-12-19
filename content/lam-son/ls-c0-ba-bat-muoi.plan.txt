@@ -1,0 +1,10 @@
+# Dựng: python3 ../tools/tiktok.py ls-c0-ba-bat-muoi.plan.txt ls-c0-ba-bat-muoi.mp4  (bản 5: hai clip 30 giây, tập thường; cảnh đinh đen trắng điểm đỏ; không nhạc nền, không cờ; không phụ đề, không câu cuối)
+hook: Ba bát muối / một đời bị quản
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: fade 0.4
+
+clip: ls-c0-ba-bat-muoi-1.mp4 | Thanh Hóa · thời thuộc Minh
+clip: ls-c0-ba-bat-muoi-2.mp4 | Lam Sơn · Thanh Hóa | chuyen=cat
+
+chu: 1 | 3.0-5.0 | Đồn quân Minh | tong
+chu: 2 | 1.0-3.0 | Quan Minh | tong

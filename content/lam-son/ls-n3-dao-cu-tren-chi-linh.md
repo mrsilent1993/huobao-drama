@@ -1,4 +1,4 @@
-# Lam Sơn, tập nhỏ 3: Đào củ trên Chí Linh (bản 5, một clip 30 giây)
+# Lam Sơn, tập nhỏ 4: Đào củ trên Chí Linh (bản 5, một clip 30 giây)
 
 **Đăng 12h trưa thứ Bảy 2/1/2027 · 1 clip × 30 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 - Tập nhỏ hài hoàn toàn, khung 4 nhịp gieo, đẩy, lật, chốt trong **một prompt 30 giây**. Anh Tư kể cả 4 nhịp.

@@ -1,4 +1,4 @@
-# Lam Sơn, tập nhỏ 2: Mùng hai Tết đi lính (bản 5, một clip 30 giây)
+# Lam Sơn, tập nhỏ 3: Mùng hai Tết đi lính (bản 5, một clip 30 giây)
 
 **Đăng 12h trưa thứ Sáu 1/1/2027 · 1 clip × 30 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 - Tập nhỏ hài hoàn toàn, khung 4 nhịp gieo, đẩy, lật, chốt trong **một prompt 30 giây**. Anh Tư kể cả 4 nhịp.

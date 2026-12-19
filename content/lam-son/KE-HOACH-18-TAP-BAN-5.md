@@ -48,10 +48,10 @@ Trailer "Mười chín người" 21h thứ Ba 29/12. Tập nhỏ 12h, tập chí
 
 | Ngày | Nhỏ (kỹ thuật hài) | Chính | Loại | Vật son | Nhân vật thật (sau lưng, nói ngắn) | Trạng thái |
 |---|---|---|---|---|---|---|
-| 1 · T4 30/12 | Muối quan, mắm nhà 🐆 (macro bát muối) | Ba bát muối | thường | dây đỏ buộc hũ muối | Lê Lợi từ chối làm quan | ⏳ viết mới |
+| 1 · T4 30/12 | Muối quan, mắm nhà 🐆 (macro bát muối) | Ba bát muối | thường | dây đỏ buộc hũ muối | Lê Lợi từ chối làm quan | ✅ bản 5 (`ls-n0`, `ls-c0`) |
 | 2 · T5 31/12 | Tóc em cũng bị quản | Mười chín bát cơm | thường | bát sơn son | vòng 19 người, xa | ✅ bản 5 (`ls-n1`, `ls-c1`) |
 | 3 · T6 1/1 | Mùng hai Tết đi lính | Trận đầu Lạc Thủy | ⚔ | mũ dạ đỏ | Lê Lợi hô | ✅ bản 5 (`ls-n2`, `ls-c2`, đã chuyển Lê Lợi sang sau lưng) |
-| 4 · T7 2/1 | Dao cũ trên Chí Linh | Lương hết trên núi Chí Linh | thường | giọt mật hổ phách | chủ tướng chia phần, sau lưng | ✅ bản 5 (`ls-n3`, `ls-c3`) |
+| 4 · T7 2/1 | Đào củ trên Chí Linh | Lương hết trên núi Chí Linh | thường | giọt mật hổ phách | chủ tướng chia phần, sau lưng | ✅ bản 5 (`ls-n3`, `ls-c3`) |
 | 5 · CN 3/1 | Ống cơm lam | Người mặc áo bào | ⚔ | áo bào son | Lê Lai hô | 🔁 chuyển sang 30 giây, thay bản PC224 |
 | 6 · T2 4/1 | Canh hai đầu 🐆 (khung cố định, lia một cú) | Hai con sông, một đường lui | ⚔ | ống tên sơn đỏ | Lê Lợi hô, bóng xa | 🔁 viết lại |
 | 7 · T3 5/1 | Vác lương qua đèo 🐆 (tilt-shift) | Kẹp giữa hai đầu | ⚔ | dải vải đỏ buộc dép | Lê Lợi hô | 🔁 viết lại |

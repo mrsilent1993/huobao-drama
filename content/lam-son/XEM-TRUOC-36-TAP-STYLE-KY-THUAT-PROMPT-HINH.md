@@ -16,8 +16,8 @@
 |---|---|---|---|---|---|
 | 1 · Thứ Tư 30/12 | Muối quan, mắm nhà 🐆 | Phim thật hài (PC123 + PC120 khử vẻ AI) · Macro bát muối, máy đẩy dần vào mặt; cắt cứng sang mặt cai đội ở nhịp lật | Ba bát muối | thường | Concept art điện ảnh PC123 + PC120; cao trào PC204 đen trắng điểm đỏ |
 | 2 · Thứ Năm 31/12 | Tóc em cũng bị quản | Phim thật hài (PC123 + PC120) · Phóng sự cầm tay, zoom giật vào mặt mỗi câu chốt | Mười chín bát cơm | thường | PC123 + PC120; cao trào PC203 bóng ngược sáng nâng bát; mở/kết tranh mực |
-| 3 · Thứ Sáu 1/1 | Mùng hai Tết đi lính | Phim thật hài (PC123 + PC120) · Cận vật đẩy vào mặt; kết cẩu lên hàng người rời làng | Trận đầu Lạc Thủy | ⚔ trận | ⚔ Epic concept art PC123 + PC126 phim hành động cảnh thật; nhạc sử thi, cờ trơn |
-| 4 · Thứ Bảy 2/1 | Dao cũ trên Chí Linh | Phim thật hài (PC123 + PC120) · Máy đặt trong hố nhìn lên mặt Anh Tư | Lương hết trên núi Chí Linh | thường | PC123 + PC120; cao trào PC204 đêm đen trắng điểm đỏ; mở/kết tranh mực |
+| 3 · Thứ Sáu 1/1 | Mùng hai Tết đi lính | Phim thật hài (PC123 + PC120) · Cận đồ vật rồi máy đẩy vào mặt | Trận đầu Lạc Thủy | ⚔ trận | ⚔ Epic concept art PC123 + PC126 phim hành động cảnh thật; nhạc sử thi, cờ trơn |
+| 4 · Thứ Bảy 2/1 | Đào củ trên Chí Linh | Phim thật hài (PC123 + PC120) · Máy đặt trong hố nhìn lên mặt Anh Tư | Lương hết trên núi Chí Linh | thường | PC123 + PC120; cao trào PC204 đêm đen trắng điểm đỏ; mở/kết tranh mực |
 | 5 · Chủ Nhật 3/1 | Ống cơm lam | Phim thật hài (PC123 + PC120) · Quay chậm khói, cận mặt phồng má | Người mặc áo bào | ⚔ trận | ⚔ PC203 bóng ngược sáng + epic PC123; áo bào son là màu nổi duy nhất |
 | 6 · Thứ Hai 4/1 | Canh hai đầu 🐆 | Phim thật hài (PC123 + PC120) · Khung cố định, một cú lia nhanh | Hai con sông, một đường lui | ⚔ trận | ⚔ PC136 đường đồng mức hóa núi thật + epic PC123 |
 | 7 · Thứ Ba 5/1 | Vác lương qua đèo 🐆 | Phim thật hài + PC077 tilt-shift mô hình tí hon · Tilt-shift nhìn từ trên cao, người như đồ chơi | Kẹp giữa hai đầu | ⚔ trận | ⚔ Epic PC123 + PC126 |
@@ -93,13 +93,13 @@ Night in a deep forest clearing, Lũng Nhai, Thanh Hóa, 1416: a ring of dark si
 
 ### Nhỏ 3 · Mùng hai Tết đi lính
 
-- **Nội dung:** Sáng mùng hai Tết, Anh Tư xin lì xì, cai đội lì xì cây giáo tre; gói bánh vào gùi, chúc Tết bằng bụng.
+- **Nội dung:** Tết người ta lì xì tiền, Anh Tư được cục đá mài giáo, cắn thử như thử bạc; bánh chưng buộc chặt quá, bị giáo đè bẹp như tờ giấy; mũi ăn no mùi bánh nhà bên.
 - **Phong cách:** Phim thật hài (PC123 + PC120)
-- **Kỹ thuật quay:** Cận vật đẩy vào mặt; kết cẩu lên hàng người rời làng
+- **Kỹ thuật quay:** Cận đồ vật rồi máy đẩy vào mặt
 - **Đính kèm:** anh_tu_ref.png
 
 ```text
-Tết morning, 1418, a Lam Sơn village: extreme close-up of two cupped hands held out for lucky money, and above them a long bamboo spear being laid across those hands; behind, in focus, the surprised face of Anh Tư (the attached photo: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot); beside him the stern half-face of the squad leader (stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic, barefoot); peach blossom branch and incense smoke in soft background, warm slanting sun. Vertical 9:16, cinematic historical film still, real footage look, realistic, natural skin texture, fine film grain, film imperfections (slight halation, soft vignette). Vietnam, early 15th century; Vietnamese, not Chinese or Japanese, clothing and architecture. No text, no letters, no signs, no flags, no watermark, no modern objects, no children.
+Close-up on Tết morning, 1418, a Lam Sơn village: a grey whetstone wrapped in a banana leaf like a precious gift, held up to the mouth of Anh Tư (the attached photo: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot) who bites it like testing silver, wincing and clutching his cheek; beside him on a bamboo mat a square bánh chưng squashed perfectly flat under a bamboo spear; peach blossom branch and incense smoke soft in the background, warm slanting sun. Vertical 9:16, cinematic historical film still, real footage look, realistic, natural skin texture, fine film grain, film imperfections (slight halation, soft vignette). Vietnam, early 15th century; Vietnamese, not Chinese or Japanese, clothing and architecture. No text, no letters, no signs, no flags, no watermark, no modern objects, no children.
 ```
 
 ### Chính 3 · Trận đầu Lạc Thủy (⚔ trận) · ✅ bản 5 đã viết
@@ -116,15 +116,15 @@ FPV view diving down a steep jungle slope right behind a huge rolling boulder ne
 
 ## Ngày 4 · Thứ Bảy 2/1
 
-### Nhỏ 4 · Dao cũ trên Chí Linh
+### Nhỏ 4 · Đào củ trên Chí Linh
 
-- **Nội dung:** Hết gạo trên núi, Anh Tư đào củ mài bằng con dao cũ, đào trúng nhà giun.
+- **Nội dung:** Hết gạo trên núi, Anh Tư đào kho lương dưới đất, đào trúng nhà giun, đào được củ mài cứng tới mức răng xin chuyển đội.
 - **Phong cách:** Phim thật hài (PC123 + PC120)
 - **Kỹ thuật quay:** Máy đặt trong hố nhìn lên mặt Anh Tư
 - **Đính kèm:** anh_tu_ref.png
 
 ```text
-Low angle from inside a shallow hole in red mountain earth looking up: Anh Tư (the attached photo: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot) leans over the hole with an old chipped knife, face streaked with dirt, staring at a wild yam root; one earthworm pokes out of the soil wall in the foreground; jungle canopy and mist above him, Chí Linh mountain, 1418. Vertical 9:16, cinematic historical film still, real footage look, realistic, natural skin texture, fine film grain, film imperfections (slight halation, soft vignette). Vietnam, early 15th century; Vietnamese, not Chinese or Japanese, clothing and architecture. No text, no letters, no signs, no flags, no watermark, no modern objects, no children.
+Low angle from inside a shallow hole in red mountain earth looking up: Anh Tư (the attached photo: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot) leans over the hole with a sharpened digging stick, face streaked with dirt, bowing politely to the earthworm; one earthworm pokes out of the soil wall in the foreground; jungle canopy and mist above him, Chí Linh mountain, 1418. Vertical 9:16, cinematic historical film still, real footage look, realistic, natural skin texture, fine film grain, film imperfections (slight halation, soft vignette). Vietnam, early 15th century; Vietnamese, not Chinese or Japanese, clothing and architecture. No text, no letters, no signs, no flags, no watermark, no modern objects, no children.
 ```
 
 ### Chính 4 · Lương hết trên núi Chí Linh (thường) · ✅ bản 5 đã viết

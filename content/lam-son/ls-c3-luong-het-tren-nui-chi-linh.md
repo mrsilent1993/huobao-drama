@@ -1,4 +1,4 @@
-# Lam Sơn, tập 3: Lương hết trên núi Chí Linh (bản 5, hai clip 30 giây)
+# Lam Sơn, tập 4: Lương hết trên núi Chí Linh (bản 5, hai clip 30 giây)
 
 **Đăng 19h tối thứ Bảy 2/1/2027 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản duy nhất dùng chung TikTok, YouTube Shorts, Facebook.
 

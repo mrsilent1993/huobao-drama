@@ -1,0 +1,8 @@
+# Dựng: python3 ../tools/tiktok.py ls-n0-muoi-quan-mam-nha.plan.txt ls-n0-muoi-quan-mam-nha.mp4  (tập nhỏ bản 5, báo: một clip 30 giây, macro bát muối đẩy vào mặt; không phụ đề, không câu cuối; không nhạc nền)
+hook: Ba bát muối / chia từng hạt
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: cat
+
+clip: ls-n0-muoi-quan-mam-nha-1.mp4 | Thời thuộc Minh · Thanh Hóa
+
+chu: 1 | 16.0-18.0 | Đồn quân Minh | tong
