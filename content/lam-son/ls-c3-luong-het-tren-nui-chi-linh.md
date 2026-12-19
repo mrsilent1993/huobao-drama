@@ -1,6 +1,6 @@
 # Lam Sơn, tập 3: Lương hết trên núi Chí Linh (bản 5, hai clip 30 giây)
 
-**Đăng 19h tối thứ Sáu 1/1/2027 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản duy nhất dùng chung TikTok, YouTube Shorts, Facebook.
+**Đăng 19h tối thứ Bảy 2/1/2027 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản duy nhất dùng chung TikTok, YouTube Shorts, Facebook.
 
 **Bản 5 (19/12/2026):** gộp 6 clip 10 giây thành **2 prompt 30 giây**; mỗi prompt 3 đoạn 10 giây, mỗi đoạn một người nói. Giữ nguyên 6 câu và cảnh của bản 3. Tập này không có trận nên giữ luật cũ: không nhạc nền, không cờ, chủ tướng chỉ thấy sau lưng. Bản 3 (6 clip) xem trong lịch sử git.
 - **Clip 1 (0–30 giây):** trang mực mở ra đoàn bóng đen trên sống núi, bão bụi giặc phía sau → ống cơm và cái bụng hát song ca (hài) → chạy lên núi ôm ống rỗng, dúi lá cho bạn (hài).
@@ -15,7 +15,7 @@
 
 **Luật:** không cảnh giết voi ngựa; không ai ngất, không ai chết; chỉ đói và chia nhau. Không cờ. Không nhạc nền.
 
-**Nối tập:** trưa nay (N3) Anh Tư đào củ mài. Mai (2/1) giặc vây kín núi, tướng Lê Lai mặc áo bào.
+**Nối tập:** trưa nay (N3) Anh Tư đào củ mài. Mai (3/1) giặc vây kín núi, tướng Lê Lai mặc áo bào.
 
 **Lịch sử:**
 - **Mức B:** sau Lạc Thủy, quân Minh kéo đến đông, nghĩa quân lui lên núi Chí Linh, thiếu lương nặng (*Đại Việt sử ký toàn thư*).
@@ -123,7 +123,7 @@ EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly 
 
 ## Đăng
 
-**Tiêu đề:** `Lương hết trên núi Chí Linh | Lam Sơn tập 3`
+**Tiêu đề:** `Lương hết trên núi Chí Linh | Lam Sơn tập 4`
 
 **Mô tả:**
 ```
@@ -132,7 +132,7 @@ Video do AI tạo; Anh Tư, cai đội và lời thoại là hư cấu.
 #povlichsu #POV #lichsuvietnam #lamson #khoinghialamson #chilinh #binhngodaicao #anhtu
 ```
 
-**YouTube Shorts:** tiêu đề `Lương hết trên núi Chí Linh · Lam Sơn tập 3 #Shorts`. Thêm: "Video do AI tạo, dựa trên Đại Việt sử ký toàn thư và Bình Ngô đại cáo; Anh Tư, cai đội và lời thoại là hư cấu."
+**YouTube Shorts:** tiêu đề `Lương hết trên núi Chí Linh · Lam Sơn tập 4 #Shorts`. Thêm: "Video do AI tạo, dựa trên Đại Việt sử ký toàn thư và Bình Ngô đại cáo; Anh Tư, cai đội và lời thoại là hư cấu."
 
 **Bình luận ghim:** `"Linh Sơn lương hết mấy tuần", trích Bình Ngô đại cáo của Nguyễn Trãi 📜`
 

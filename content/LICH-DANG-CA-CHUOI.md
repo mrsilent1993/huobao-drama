@@ -9,12 +9,12 @@ Kênh **POV – Một Ngày Ở Đại Việt**. Tất cả video đăng cùng g
 | 1. Như Nguyệt 1077 | 5/12 → 15/12/2026 | 1 trailer + 20 tập |
 | 2. Ngoại truyện Như Nguyệt | 16/12 → 19/12/2026 | 8 slot (12h, 19h) |
 | 3. Mông Cổ 1258 | 20/12 → 29/12/2026 | 20 tập |
-| 4. Lam Sơn 1416–1428 | trailer 21h 29/12, 24 tập 30/12/2026 → 10/1/2027 | 1 trailer + 24 tập |
-| 5. Sau Lam Sơn | từ 11/1/2027 | các video còn chờ |
+| 4. Lam Sơn 1416–1428 | trailer 21h 29/12, 36 tập 30/12/2026 → 16/1/2027 | 1 trailer + 36 tập (18 + 18) |
+| 5. Sau Lam Sơn | từ 17/1/2027 | các video còn chờ |
 
 **Ký hiệu:** ✅ đã có kịch bản · ⏳ chưa dựng
 
-> ✅ **Lịch anh chốt 14/12/2026:** Như Nguyệt hết 15/12; ngoại truyện Như Nguyệt 16–19/12; Mông Cổ 20–29/12; Lam Sơn ngay sau đó, 30/12 → 10/1 (bản 12 + 12).
+> ✅ **Lịch anh chốt 14/12/2026:** Như Nguyệt hết 15/12; ngoại truyện Như Nguyệt 16–19/12; Mông Cổ 20–29/12; Lam Sơn ngay sau đó, 30/12 → 10/1 (bản 12 + 12). **Cập nhật 19/12:** khung 18 + 18, 30/12 → 16/1.
 
 ## 1. Như Nguyệt 1077 (5/12 → 15/12/2026)
 
@@ -66,27 +66,33 @@ File từng tập: `nhu-nguyet-1077/nn1077-nx<số>-*.md`.
 
 Cả 20 tập đã có kịch bản bản 2. Chi tiết hook và tên file: `mong-co-1258/LICH-DANG.md`. Tập cuối không còn trùng ngày 24 tháng Chạp như lịch cũ; nội dung không phải sửa.
 
-## 4. Lam Sơn 1416–1428 (trailer 21h 29/12, 24 tập 30/12/2026 → 10/1/2027, bản 12 + 12)
+## 4. Lam Sơn 1416–1428 (trailer 21h 29/12, 36 tập 30/12/2026 → 16/1/2027, khung 18 + 18 bản 5, chốt 19/12)
 
-| Ngày | 12h trưa · tập nhỏ | 19h tối · tập chính | |
-|---|---|---|---|
-| Thứ Ba 29/12 (21h) | | Trailer "Mười chín người" | ⏳ |
-| Thứ Tư 30/12 | Nhỏ 1 · Tóc em cũng bị quản | Chính 1 · Mười chín bát cơm | ✅ bản 5 · clip 30s (cả nhỏ và lớn) |
-| Thứ Năm 31/12 | Nhỏ 2 · Mùng hai Tết đi lính | Chính 2 · Trận đầu Lạc Thủy | ✅ bản 5 · clip 30s (cả nhỏ và lớn) |
-| Thứ Sáu 1/1 | Nhỏ 3 · Đào củ trên Chí Linh | Chính 3 · Lương hết trên núi Chí Linh | ✅ bản 5 · clip 30s (cả nhỏ và lớn) |
-| Thứ Bảy 2/1 | Nhỏ 4 · Ống cơm lam | Chính 4 · Người mặc áo bào | Nhỏ ✅ bản 3 · Chính 🧪 bản 3 thử PC224 (lời clip 1 mới) |
-| Chủ Nhật 3/1 | Nhỏ 5 · Canh hai đầu | Chính 5 · Kẹp giữa hai đầu (Khôi Huyện 1422) | Chính ✅ bản 2 · Nhỏ 🔁 |
-| Thứ Hai 4/1 | Nhỏ 6 · Trồng lúa mùa hòa | Chính 6 · Lửa trại bỏ không | ✅ bản 2 |
-| Thứ Ba 5/1 | Nhỏ 7 · Vác lương qua đèo | Chính 7 · Ruộng lầy Tốt Động | ⏳ |
-| Thứ Tư 6/1 | Nhỏ 8 · Chữ em xấu lắm | Chính 8 · Bắn thư thay tên | ⏳ |
-| Thứ Năm 7/1 | Nhỏ 9 · Gác thành Xương Giang | Chính 9 · Thành Xương Giang | ⏳ |
-| Thứ Sáu 8/1 | Nhỏ 10 · Đào hố chờ giặc | Chính 10 · Ải Chi Lăng | ⏳ |
-| Thứ Bảy 9/1 | Nhỏ 11 · Đếm thuyền cho giặc về | Chính 11 · Đóng thuyền tiễn giặc | ⏳ |
-| Chủ Nhật 10/1 | Nhỏ 12 · Tắm voi trước ngày vui | Chính 12 · Như nước Đại Việt ta từ trước | ⏳ |
+| Ngày | 12h trưa · tập nhỏ | 19h tối · tập chính | Loại | Trạng thái |
+|---|---|---|---|---|
+| Thứ Ba 29/12 (21h) | | Trailer "Mười chín người" | | ✅ |
+| Thứ Tư 30/12 | Nhỏ 1 · Muối quan, mắm nhà | Chính 1 · Ba bát muối | thường | ⏳ viết mới |
+| Thứ Năm 31/12 | Nhỏ 2 · Tóc em cũng bị quản | Chính 2 · Mười chín bát cơm | thường | ✅ bản 5 (ls-n1, ls-c1) |
+| Thứ Sáu 1/1 | Nhỏ 3 · Mùng hai Tết đi lính | Chính 3 · Trận đầu Lạc Thủy | ⚔ | ✅ bản 5 (ls-n2, ls-c2; Lê Lợi sau lưng 19/12) |
+| Thứ Bảy 2/1 | Nhỏ 4 · Dao cũ trên Chí Linh | Chính 4 · Lương hết trên núi Chí Linh | thường | ✅ bản 5 (ls-n3, ls-c3) |
+| Chủ Nhật 3/1 | Nhỏ 5 · Ống cơm lam | Chính 5 · Người mặc áo bào | ⚔ | 🔁 chuyển 30s, thay bản PC224 |
+| Thứ Hai 4/1 | Nhỏ 6 · Canh hai đầu | Chính 6 · Hai con sông, một đường lui | ⚔ | 🔁 |
+| Thứ Ba 5/1 | Nhỏ 7 · Vác lương qua đèo | Chính 7 · Kẹp giữa hai đầu | ⚔ | 🔁 |
+| Thứ Tư 6/1 | Nhỏ 8 · Trồng lúa mùa hòa | Chính 8 · Cấy lúa, mài giáo | thường | 🔁 |
+| Thứ Năm 7/1 | Nhỏ 9 · Thổi bễ lò rèn | Chính 9 · Về núi cũ, đánh trận mới | ⚔ | ⏳ |
+| Thứ Sáu 8/1 | Nhỏ 10 · Gùi cơm đất Nghệ | Chính 10 · Lửa trại bỏ không | ⚔ | 🔁 |
+| Thứ Bảy 9/1 | Nhỏ 11 · Thư ướt chữ | Chính 11 · Thư thả bè Trà Lân | thường | ⏳ |
+| Chủ Nhật 10/1 | Nhỏ 12 · Say sóng trên thuyền chiến | Chính 12 · Bỏ chỗ rắn, đánh chỗ mềm | ⚔ | ⏳ |
+| Thứ Hai 11/1 | Nhỏ 13 · Chắn giả, chông thật | Chính 13 · Chông sắt Cổ Sở | ⚔ | ⏳ |
+| Thứ Ba 12/1 | Nhỏ 14 · Nằm bùn chờ giặc | Chính 14 · Ruộng lầy Tốt Động | ⚔ đỉnh | ⏳ |
+| Thứ Tư 13/1 | Nhỏ 15 · Mài mực Bồ Đề | Chính 15 · Bắn thư thay tên | thường | ⏳ |
+| Thứ Năm 14/1 | Nhỏ 16 · Chạy thua cho giống | Chính 16 · Ải Chi Lăng | ⚔ đỉnh | ⏳ |
+| Thứ Sáu 15/1 | Nhỏ 17 · Gác thành vạch cột | Chính 17 · Ấn tướng giặc | ⚔ | ⏳ |
+| Thứ Bảy 16/1 | Nhỏ 18 · Đếm thuyền cho giặc về | Chính 18 · Như nước Đại Việt ta (tập cuối) | thường | ⏳ |
 
-Chi tiết, mốc sử và hạn viết: `lam-son/LICH-DANG.md`. Nội dung: `lam-son/DANH-SACH-12-TAP.md` (bản 12 + 12) và `lam-son/BANG-KE-DE-XUAT.md`.
+Chi tiết, mốc sử và hạn viết: `lam-son/LICH-DANG.md`. Nội dung: `lam-son/KE-HOACH-18-TAP-BAN-5.md`.
 
-## 5. Các video chưa có chỗ (từ 11/1/2027) · chờ anh xếp
+## 5. Các video chưa có chỗ (từ 17/1/2027) · chờ anh xếp
 
 - **2 ngoại truyện truyền thuyết Lam Sơn**: "Lá cây có chữ", "Trả gươm" (`lam-son/BANG-KE-DE-XUAT.md` mục 7).
 - **Ngoại truyện con ngựa** (lớn + nhỏ, nối Mông Cổ).

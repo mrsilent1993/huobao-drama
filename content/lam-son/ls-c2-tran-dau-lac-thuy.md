@@ -1,17 +1,17 @@
 # Lam Sơn, tập 2: Trận đầu Lạc Thủy (bản 5, tập trận hào hùng, hai clip 30 giây)
 
-**Đăng 19h tối thứ Năm 31/12/2026 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản duy nhất dùng chung TikTok, YouTube Shorts, Facebook.
+**Đăng 19h tối thứ Sáu 1/1/2027 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản duy nhất dùng chung TikTok, YouTube Shorts, Facebook.
 
 **Bản 5 (19/12/2026): làm lại hẳn theo luật tập trận anh duyệt 19/12** (bản 4 xem trong lịch sử git):
 - **Có nhạc sử thi** (trống trận, cồng đồng, kèn trầm, bè hợp xướng không lời), nhỏ xuống dưới lời, dâng lên giữa các câu.
 - **Có cờ vải trơn** không chữ, không hình: nghĩa quân cờ chàm, quân Minh cờ đỏ sẫm.
 - **Bỏ cảnh hài** (nín thở tím như cà, cái mũ dạ đỏ): tập trận nghiêm trang hoàn toàn.
 - **Bỏ mở và kết bằng tranh mực:** mở thẳng vào toàn cảnh, kết bằng máy cẩu lên hai sườn núi rợp cờ.
-- **Lê Lợi** quay góc thấp, ngược sáng, giơ kiếm; chỉ hô một tiếng ngắn. **Quay vòng** một lần quanh Anh Tư ở cao trào; tăng giảm tốc lúc xung trận.
+- **Lê Lợi** chỉ thấy từ sau lưng, bóng ngược sáng trên mỏm đá, giơ kiếm; không lộ mặt; chỉ hô một tiếng ngắn. **Quay vòng** một lần quanh Anh Tư ở cao trào; tăng giảm tốc lúc xung trận.
 - **Ít lời:** mỗi clip 2 câu ngắn + một tiếng hô; còn lại là trận, tiếng hô và nhạc.
 - Vẫn giữ: không máu, không cận cảnh cái chết (thấy người ngã, khiên giáo gãy, giặc vỡ chạy ở cảnh rộng), không trẻ em, không chữ, bên ta không ra kiểu Trung Quốc.
 
-**Kỹ thuật:** flycam dòng người đổ về thung lũng như suối đổ về hồ (clip 1); tracking qua hàng người nhận giáo, góc thấp quay vòng quanh Lê Lợi (clip 1); flycam thẳng xuống khe núi, đoàn giặc như con rắn đỏ; FPV lao theo tảng đá, quay chậm; quay vòng quanh Anh Tư giữa khói; cẩu lên kết (clip 2). **Cao trào** giây 40–55.
+**Kỹ thuật:** flycam dòng người đổ về thung lũng như suối đổ về hồ (clip 1); tracking qua hàng người nhận giáo, góc thấp sau lưng Lê Lợi, cẩu lên qua vai ra biển giáo (clip 1); flycam thẳng xuống khe núi, đoàn giặc như con rắn đỏ; FPV lao theo tảng đá, quay chậm; quay vòng quanh Anh Tư giữa khói; cẩu lên kết (clip 2). **Cao trào** giây 40–55.
 
 **GRADE:** bình minh vàng sương, khói hương Tết (clip 1); rừng xanh ngọc, nắng xiên, bụi và khói trận (clip 2).
 
@@ -19,7 +19,7 @@
 
 **Người nói:** clip 1: dẫn chuyện, cai đội, tiếng hô của Lê Lợi; clip 2: dẫn chuyện, tiếng hô của Lê Lợi, dẫn chuyện. Mỗi lúc một giọng.
 
-**Nối tập:** trưa nay (N2) "Mùng hai Tết đi lính". Tối qua (C1) hội thề Lũng Nhai. Mai (1/1) lương hết trên núi Chí Linh.
+**Nối tập:** trưa nay (N2) "Mùng hai Tết đi lính". Tối qua (C1) hội thề Lũng Nhai. Mai (2/1) lương hết trên núi Chí Linh.
 
 **Lịch sử:**
 - **Mức A–B:** mùng 2 Tết Mậu Tuất (1418), Lê Lợi dấy binh ở Lam Sơn, xưng Bình Định Vương; sau đó nghĩa quân phục kích thắng quân Minh ở Lạc Thủy (*Đại Việt sử ký toàn thư*, *Lam Sơn thực lục*).
@@ -32,9 +32,9 @@
 |---|---|---|---|---|---|
 | 1 | 0–10 | Flycam bình minh: dòng người, voi, cờ chàm đổ về thung lũng Lam Sơn | Dẫn chuyện | Mùng hai Tết năm Mậu Tuất, một nghìn bốn trăm mười tám, Lê Lợi dấy binh ở Lam Sơn. | 19 |
 | 1 | 10–20 | Hàng người buộc dép, nhận giáo; cai đội trao giáo cho Anh Tư | Cai đội | Từ hôm nay không còn là dân làng nữa. Là nghĩa quân rồi! | 13 |
-| 1 | 20–30 | Lê Lợi trên mỏm đá, ngược sáng, giơ kiếm; cả thung lũng giơ giáo, cờ; máy quay vòng | Lê Lợi (hô) | Đánh đuổi giặc Minh! | 4 |
+| 1 | 20–30 | Lê Lợi trên mỏm đá, thấy từ sau lưng, bóng ngược sáng, giơ kiếm; cả thung lũng giơ giáo, cờ; máy cẩu qua vai | Lê Lợi (hô) | Đánh đuổi giặc Minh! | 4 |
 | 2 | 0–10 | Flycam thẳng xuống khe núi, đoàn giặc như rắn đỏ; Anh Tư nằm phục trên sườn | Dẫn chuyện | Quân Minh kéo vào khe núi Lạc Thủy. Trên hai sườn, nghĩa quân nằm chờ. | 15 |
-| 2 | 10–20 | ⚔ Lê Lợi hô; trống nổ; FPV theo tảng đá lăn, quay chậm; nghĩa quân đổ xuống hai sườn | Lê Lợi (hô) | Đánh! | 1 |
+| 2 | 10–20 | ⚔ Bóng Lê Lợi xa trên sườn (sau lưng) hô; trống nổ; FPV theo tảng đá lăn, quay chậm; nghĩa quân đổ xuống hai sườn | Lê Lợi (hô) | Đánh! | 1 |
 | 2 | 20–30 | ⚔ **Cao trào:** đoàn giặc vỡ; máy quay vòng quanh Anh Tư giữa khói; cẩu lên, hai sườn rợp cờ chàm | Dẫn chuyện | Trận Lạc Thủy, trận thắng đầu tiên. Giặc Minh biết: Lam Sơn không dễ đánh. | 15 |
 
 **Hook:** `Ăn Tết xong / đi đánh trận đầu` · dự phòng: `Mùng 2 Tết / dấy binh`
@@ -72,14 +72,14 @@ File Muse: `ls-c2-tran-dau-lac-thuy-1.mp4` · Ảnh khung đầu: `ls-c2-canh-da
 ```
 Vertical 9:16 video, 30 seconds, the Lam Sơn valley in the hills of Thanh Hóa at sunrise on the second day of Tết, 1418. The video starts exactly on image_1. Three shots joined by hard cuts at 10s and 20s, building to a heroic peak at 24s.
 
-Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The squad leader is the same man as image_3: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic. The fighters are dressed like the figures in image_4. On the rock stands the leader Lê Lợi: strong Vietnamese man in his early 30s, short black beard, topknot under a dark headband, blackened teeth, plain dark-brown lamellar armour over an indigo tunic, dark cloak, long single-edged sword; no gold, no dragons, no crest.
+Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The squad leader is the same man as image_3: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic. The fighters are dressed like the figures in image_4. On the rock stands the leader Lê Lợi, seen ONLY from behind or as a far silhouette, his face never shown: topknot under a dark headband, plain dark-brown lamellar armour over an indigo tunic, dark cloak, long single-edged sword; no gold, no dragons, no crest.
 
 RHYTHM: a whole countryside becomes an army in one morning. If anyone looks Chinese or wears a metal helmet, it is wrong.
-HERO RULE - VERY IMPORTANT: 20-30s Lê Lợi is filmed from a low angle against the rising sun, his face half lit and stern, the camera making one slow half-orbit around him; he shouts once and nobody else speaks.
+HERO RULE - VERY IMPORTANT: 20-30s Lê Lợi is filmed only from behind, a low angle at his back, a dark silhouette against the rising sun; his face is never seen; he shouts once with his back to us and nobody else speaks.
 
 0-10s: flycam: streams of fighters, rice baskets, spears and war elephants pour down every path into the valley like rivers into a lake; indigo flags whip in the wind; incense smoke. Avoid: counting.
 10-20s: hard cut, tracking at shoulder height along a line of men tying straw sandals and taking spears from a pile, the line running out of the frame; the squad leader walks down the line and slaps a bamboo spear into Anh Tư's hands; Anh Tư grips it, jaw set, serious, eyes on the ridge.
-20-30s: hard cut: Lê Lợi on a high rock at the head of the valley raises his sword to the sun and shouts; below, the whole valley raises spears and flags in one wave and roars; speed ramp into slow motion as the flags snap and dust lifts in the light; the camera ends rising behind him over the endless sea of spears.
+20-30s: hard cut, behind Lê Lợi: on a high rock at the head of the valley, his back to camera, he raises his sword to the sun and shouts; below, the whole valley raises spears and flags in one wave and roars; speed ramp into slow motion as the flags snap and dust lifts in the light; the camera rises over his shoulder above the endless sea of spears.
 
 Audio, in Vietnamese, one voice at a time:
 0.8-9.0s, the narrator, off screen, exactly: "Mùng hai Tết năm Mậu Tuất, một nghìn bốn trăm mười tám, Lê Lợi dấy binh ở Lam Sơn." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
@@ -100,13 +100,13 @@ File Muse: `ls-c2-tran-dau-lac-thuy-2.mp4` · Ảnh khung đầu: `ls-c2-canh-kh
 ```
 Vertical 9:16 video, 30 seconds, a jungle gorge near Lạc Thủy, Thanh Hóa, 1418, slanting sun. The video starts exactly on image_1. Fast battle editing, hard cuts on drum beats.
 
-Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. Ambushers as in image_3 with indigo flags; Ming soldiers as in image_4 with dark-red flags, strong and disciplined. On the ridge stands the leader Lê Lợi: strong Vietnamese man in his early 30s, short black beard, topknot under a dark headband, blackened teeth, plain dark-brown lamellar armour over an indigo tunic, dark cloak, long single-edged sword; no gold, no dragons, no crest.
+Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. Ambushers as in image_3 with indigo flags; Ming soldiers as in image_4 with dark-red flags, strong and disciplined. On the ridge stands the leader Lê Lợi, seen ONLY from behind or as a far silhouette, his face never shown: topknot under a dark headband, plain dark-brown lamellar armour over an indigo tunic, dark cloak, long single-edged sword; no gold, no dragons, no crest.
 
 RHYTHM: a disciplined column walks into the trap and the mountains fall on it. If there is blood or any enemy is mocked, it is wrong.
 CAMERA RULE - VERY IMPORTANT: 13-16s an FPV camera dives behind a rolling boulder, first framed like image_5, slow motion as it passes over the column; 22-26s one fast orbit around Anh Tư in the smoke.
 
 0-10s: top-down flycam descending: the red column winds below like a snake, fuses smoking; cut to Anh Tư hidden in the grass on the rim among fighters, sweating, spear flat, eyes on the column.
-10-20s: Lê Lợi rises on the ridge and sweeps his sword down with a shout; drums explode; fighters lever the boulder off; the FPV dive; crossbow bolts darken the light; speed ramp: fighters pour down both slopes, Anh Tư leaping among them, indigo flags rising.
+10-20s: far up on the ridge, seen from behind, Lê Lợi's silhouette sweeps his sword down with a shout; drums explode; fighters lever the boulder off; the FPV dive; crossbow bolts darken the light; speed ramp: fighters pour down both slopes, Anh Tư leaping among them, indigo flags rising.
 20-30s: in the smoke the red column breaks, shields dropped, men falling back and running, wide shot; the orbit around Anh Tư; then a crane high up: both ridges lined with indigo flags and spears in gold light, Anh Tư tiny below.
 
 Audio, in Vietnamese, one voice at a time:
@@ -123,7 +123,7 @@ COSTUME AVOID: Qing queues, samurai, Korean, Mongol, Tang or Song armour, fantas
 
 ## Kiểm tra sau khi tạo
 
-- Lê Lợi: góc thấp, ngược sáng, áo giáp sẫm trơn, không vàng, không rồng; chỉ hô đúng một câu mỗi clip.
+- Lê Lợi: chỉ thấy sau lưng hoặc bóng xa, không lộ mặt; áo giáp sẫm trơn, không vàng, không rồng; chỉ hô đúng một câu mỗi clip.
 - Cờ trơn, không chữ, không hình: bên ta chàm, giặc đỏ sẫm.
 - Không máu, không cận cảnh người chết; giặc ngã, vỡ chạy ở cảnh rộng; không chế giễu giặc.
 - Bên ta không mũ sắt, không đồng phục; quân Minh không bím tóc kiểu Mãn Thanh.
@@ -132,7 +132,7 @@ COSTUME AVOID: Qing queues, samurai, Korean, Mongol, Tang or Song armour, fantas
 
 ## Đăng
 
-**Tiêu đề:** `Trận đầu Lạc Thủy | Lam Sơn tập 2`
+**Tiêu đề:** `Trận đầu Lạc Thủy | Lam Sơn tập 3`
 
 **Mô tả:**
 ```
@@ -141,7 +141,7 @@ Video do AI tạo; Anh Tư, cai đội và lời thoại là hư cấu.
 #povlichsu #POV #lichsuvietnam #lamson #khoinghialamson #leloi #lacthuy #anhtu
 ```
 
-**YouTube Shorts:** tiêu đề `Trận đầu Lạc Thủy · Lê Lợi dấy binh 1418 · Lam Sơn tập 2 #Shorts`. Thêm: "Video do AI tạo, dựa trên Đại Việt sử ký toàn thư và Lam Sơn thực lục; Anh Tư, cai đội và lời thoại là hư cấu."
+**YouTube Shorts:** tiêu đề `Trận đầu Lạc Thủy · Lê Lợi dấy binh 1418 · Lam Sơn tập 3 #Shorts`. Thêm: "Video do AI tạo, dựa trên Đại Việt sử ký toàn thư và Lam Sơn thực lục; Anh Tư, cai đội và lời thoại là hư cấu."
 
 Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 

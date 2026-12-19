@@ -25,11 +25,13 @@ Muse tạo thẳng một clip 30 giây, không cần cắt.
 | 5 | Mở và kết bằng tranh mực | Bỏ ở tập trận: mở thẳng vào toàn cảnh, kết bằng cẩu lên |
 | 6 | Không quay vòng; lia nhanh một lần | Cho quay vòng quanh người anh hùng ở cao trào; cho lia nhanh, tăng giảm tốc |
 | 7 | Mỗi đoạn kín lời 16–22 chữ | Mỗi clip 30 giây 1–2 câu ngắn và một tiếng hô; còn lại là trận, tiếng hô, nhạc |
-| 8 | Vua, tướng chỉ thấy xa hoặc sau lưng, không nói | Lê Lợi và các tướng quay góc thấp, ngược sáng, nửa mặt sáng; chỉ hô một tiếng ngắn |
+| 8 | Vua, tướng chỉ thấy xa hoặc sau lưng, không nói | **(Anh chốt lại 19/12)** Vua, tướng thật vẫn **chỉ thấy xa hoặc từ sau lưng**, bóng ngược sáng, không bao giờ thấy mặt; **được nói một câu ngắn** (tối đa 8 chữ) hoặc một tiếng hô, nói khi quay lưng nên không thấy môi |
 | 9 | Không cảnh chết | Cảnh rộng được thấy người ngã, giặc vỡ chạy, khiên giáo gãy; không cận cảnh cái chết |
 | 10 | Không máu | Vẫn không máu; chỉ bùn, bụi, khói, lửa |
 
-Khối dùng chung (bản 5): `EPIC WAR LOCK`, `MUSIC`, `LL` (Lê Lợi: râu ngắn, búi tó khăn sẫm, răng đen, giáp vảy nâu sẫm trơn trên áo chàm, áo choàng sẫm, kiếm một lưỡi; không vàng, không rồng).
+Khối dùng chung (bản 5): `EPIC WAR LOCK`, `MUSIC`, `LL` (Lê Lợi **chỉ thấy sau lưng hoặc bóng xa**: búi tó khăn sẫm, giáp vảy nâu sẫm trơn trên áo chàm, áo choàng sẫm, kiếm một lưỡi; không vàng, không rồng; không tả mặt).
+
+**Luật nhân vật thật (mọi tập, chốt 19/12):** Lê Lợi, Lê Lai, Nguyễn Trãi, Trần Nguyên Hãn, Đinh Lễ, Lê Sát, Nguyễn Chích… và tướng Minh (Liễu Thăng, Vương Thông, Mộc Thạnh…) chỉ thấy từ xa hoặc sau lưng, không cận mặt. Lời của họ ngắn, tối đa 8 chữ, nói khi quay lưng hoặc ở xa. Góc thấp và ngược sáng vẫn dùng được, miễn là quay từ sau lưng.
 
 ## 3. Giữ nguyên ở mọi tập
 
@@ -37,4 +39,6 @@ Khối dùng chung (bản 5): `EPIC WAR LOCK`, `MUSIC`, `LL` (Lê Lợi: râu ng
 - Bên ta không ra kiểu Trung Quốc; quân Minh không bím tóc Mãn Thanh.
 - Không sai niên đại. Anh Tư và cai đội không già đi.
 - Không chế giễu quân giặc; giặc mạnh, kỷ luật thì chiến thắng mới hào hùng.
-- Tập không có trận (Chính 1, 3, 8, 12) và 12 tập nhỏ: giữ luật cũ (không nhạc nền, không cờ, chủ tướng xa hoặc sau lưng), chỉ đổi sang clip 30 giây.
+- Tập không có trận và các tập nhỏ: giữ luật cũ (không nhạc nền, không cờ), chỉ đổi sang clip 30 giây.
+- Vua, tướng thật ở mọi tập: chỉ thấy xa hoặc sau lưng, nói ngắn (xem luật 8).
+- Khung chuỗi: **18 tập chính + 18 tập nhỏ** (Anh chốt 19/12), xem `KE-HOACH-18-TAP-BAN-5.md`.

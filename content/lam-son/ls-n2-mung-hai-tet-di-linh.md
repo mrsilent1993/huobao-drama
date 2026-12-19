@@ -1,6 +1,6 @@
 # Lam Sơn, tập nhỏ 2: Mùng hai Tết đi lính (bản 5, một clip 30 giây)
 
-**Đăng 12h trưa thứ Năm 31/12/2026 · 1 clip × 30 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+**Đăng 12h trưa thứ Sáu 1/1/2027 · 1 clip × 30 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 - Tập nhỏ hài hoàn toàn, khung 4 nhịp gieo, đẩy, lật, chốt trong **một prompt 30 giây**. Anh Tư kể cả 4 nhịp.
 
 **Bản 5 (19/12/2026):** gộp 4 clip 10 giây thành một prompt 30 giây; giữ nguyên 4 câu hài, cảnh và kỹ thuật của bản 4 (cục đá mài trơn, bóc góc lá rồi mới cắn). Bản 4 (4 clip) xem trong lịch sử git.
@@ -67,7 +67,7 @@ LOOK: Cinematic historical film in the look of film concept art: realistic but s
 
 ## Đăng
 
-**Tiêu đề:** `Mùng hai Tết đi lính | Lam Sơn tập nhỏ 2`
+**Tiêu đề:** `Mùng hai Tết đi lính | Lam Sơn tập nhỏ 3`
 
 **Mô tả:**
 ```
@@ -76,7 +76,7 @@ Video do AI tạo; Anh Tư và lời thoại là hư cấu.
 #povlichsu #POV #lichsuvietnam #lamson #anhtu #banhchung #haihuoc
 ```
 
-**YouTube Shorts:** `Mùng hai Tết đi lính · Lam Sơn tập nhỏ 2 #Shorts`. Thêm: "Video do AI tạo; Anh Tư và lời thoại là hư cấu."
+**YouTube Shorts:** `Mùng hai Tết đi lính · Lam Sơn tập nhỏ 3 #Shorts`. Thêm: "Video do AI tạo; Anh Tư và lời thoại là hư cấu."
 
 Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 

@@ -1,6 +1,6 @@
 # Lam Sơn, tập nhỏ 1: Tóc em cũng bị quản (bản 5, một clip 30 giây)
 
-**Đăng 12h trưa thứ Tư 30/12/2026 · 1 clip × 30 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+**Đăng 12h trưa thứ Năm 31/12/2026 · 1 clip × 30 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 - Tập nhỏ hài hoàn toàn, khung 4 nhịp gieo, đẩy, lật, chốt trong **một prompt 30 giây**. Anh Tư kể cả 4 nhịp.
 
 **Bản 5 (19/12/2026):** Muse tạo thẳng clip 30 giây, nên gộp 4 clip 10 giây thành một prompt; giữ nguyên 4 câu hài, cảnh và kỹ thuật của bản 4 (nhịp 4 đặt cả bàn tay lên bụng, không chỉ ngón). Bản 4 (4 clip) xem trong lịch sử git.
@@ -11,7 +11,7 @@
 
 **Chữ trên hình:** không phụ đề, không câu cuối màn hình. Giữ hook, chữ mốc, nhãn AI. **Không nhạc nền.**
 
-**Nối tập:** tối nay 19h (C1) hội thề Lũng Nhai.
+**Nối tập:** tối nay 19h (C1) hội thề Lũng Nhai. (Khung 18 tập: ngày 2.)
 
 **Lịch sử:**
 - **Mức B:** thời thuộc Minh (1407–1427), nhà Minh đặt lệ cai trị chặt, bắt dân đổi phong tục, có lệ về đầu tóc, áo quần (*Đại Việt sử ký toàn thư* chép khoảng năm 1414–1417; em tra lại năm chính xác trước khi đăng. Nếu lệ ban ra sau 1416 thì đổi chữ mốc theo năm đó).
@@ -76,7 +76,7 @@ LOOK: Cinematic historical film in the look of film concept art: realistic but s
 
 ## Đăng
 
-**Tiêu đề:** `Tóc em cũng bị quản | Lam Sơn tập nhỏ 1`
+**Tiêu đề:** `Tóc em cũng bị quản | Lam Sơn tập nhỏ 2`
 
 **Mô tả:**
 ```
@@ -85,7 +85,7 @@ Video do AI tạo; Anh Tư và lời thoại là hư cấu, phóng đại để 
 #povlichsu #POV #lichsuvietnam #lamson #anhtu #haihuoc
 ```
 
-**YouTube Shorts:** `Tóc em cũng bị quản · Lam Sơn tập nhỏ 1 #Shorts`. Thêm: "Video do AI tạo; Anh Tư và lời thoại là hư cấu."
+**YouTube Shorts:** `Tóc em cũng bị quản · Lam Sơn tập nhỏ 2 #Shorts`. Thêm: "Video do AI tạo; Anh Tư và lời thoại là hư cấu."
 
 Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 

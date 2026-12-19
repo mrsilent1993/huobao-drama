@@ -1,6 +1,6 @@
 # Lam Sơn, tập 1: Mười chín bát cơm (bản 5, hai clip 30 giây)
 
-**Đăng 19h tối thứ Tư 30/12/2026 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản duy nhất dùng chung TikTok, YouTube Shorts, Facebook.
+**Đăng 19h tối thứ Năm 31/12/2026 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản duy nhất dùng chung TikTok, YouTube Shorts, Facebook.
 
 **Bản 5 (19/12/2026):** Muse tạo thẳng clip 30 giây, nên gộp 6 clip 10 giây thành **2 prompt 30 giây**; mỗi prompt 3 đoạn 10 giây, mỗi đoạn một người nói. Giữ nguyên 6 câu, cảnh và các sửa của bản 4 (nâng bát không uống, cẩu máy đúng giây). Tập này không có trận nên giữ luật cũ: không nhạc nền, không cờ, người thề không lộ mặt. Bản 4 (6 clip) xem trong lịch sử git.
 - **Clip 1 (0–30 giây):** trang mực mở ra vùng đất bị chiếm → bếp rừng, cai đội gõ nồi (hài) → Anh Tư gõ muôi đếm bát (hài).
@@ -13,7 +13,7 @@
 
 **Người nói:** dẫn chuyện (đoạn 1, 5), cai đội (đoạn 2), Anh Tư (đoạn 3 nói, đoạn 4 giọng trong đầu, đoạn 6 nói). Mỗi đoạn 10 giây một người.
 
-**Nối tập:** trưa nay (N1) "Tóc em cũng bị quản". Mai (31/12) mùng 2 Tết dấy binh, trận đầu Lạc Thủy.
+**Nối tập:** trưa nay (N1) "Tóc em cũng bị quản". Tối qua: Ba bát muối. Mai (1/1) mùng 2 Tết dấy binh, trận đầu Lạc Thủy.
 
 **Lịch sử:**
 - **Mức A–B:** năm 1416, Lê Lợi cùng 18 người thề ở Lũng Nhai (*Lam Sơn thực lục*). Tên những người dự thề và địa điểm chính xác của Lũng Nhai cần tra trước khi đăng.
@@ -120,7 +120,7 @@ EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly 
 
 ## Đăng
 
-**Tiêu đề:** `Mười chín bát cơm | Lam Sơn tập 1`
+**Tiêu đề:** `Mười chín bát cơm | Lam Sơn tập 2`
 
 **Mô tả:**
 ```
@@ -129,7 +129,7 @@ Video do AI tạo; Anh Tư, cai đội và lời thoại là hư cấu.
 #povlichsu #POV #lichsuvietnam #lamson #khoinghialamson #hoitheLungNhai #leloi #anhtu
 ```
 
-**YouTube Shorts:** tiêu đề `Mười chín bát cơm · Hội thề Lũng Nhai 1416 · Lam Sơn tập 1 #Shorts`. Thêm: "Video do AI tạo, dựa trên Lam Sơn thực lục; Anh Tư, cai đội và lời thoại là hư cấu."
+**YouTube Shorts:** tiêu đề `Mười chín bát cơm · Hội thề Lũng Nhai 1416 · Lam Sơn tập 2 #Shorts`. Thêm: "Video do AI tạo, dựa trên Lam Sơn thực lục; Anh Tư, cai đội và lời thoại là hư cấu."
 
 **Bình luận ghim:** `Hội thề Lũng Nhai năm 1416 là mở đầu của mười năm kháng chiến chống Minh 🔥`
 
