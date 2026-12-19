@@ -1,0 +1,9 @@
+# Dựng: python3 ../tools/tiktok.py nb-n1-bat-ca-muoi.plan.txt nb-n1-bat-ca-muoi.mp4  (demo tập nhỏ Nhật Bản, cảnh thật khung tĩnh + đẩy nhanh; không phụ đề, không câu cuối; không nhạc nền)
+hook: Bát cà muối / thành báu vật
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: cat
+
+clip: nb-n1-bat-ca-muoi-1.mp4 | Nhật Bản · khoảng năm 1600
+clip: nb-n1-bat-ca-muoi-2.mp4 |
+clip: nb-n1-bat-ca-muoi-3.mp4 |
+clip: nb-n1-bat-ca-muoi-4.mp4 |
