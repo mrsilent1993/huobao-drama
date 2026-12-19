@@ -18,7 +18,7 @@
 **Nối tập:** trưa nay (N3) Anh Tư đào củ mài. Mai (3/1) giặc vây kín núi, tướng Lê Lai mặc áo bào.
 
 **Lịch sử:**
-- **Mức B:** sau Lạc Thủy, quân Minh kéo đến đông, nghĩa quân lui lên núi Chí Linh, thiếu lương nặng (*Đại Việt sử ký toàn thư*).
+- **Mức A:** ngày 16 tháng Giêng 1418, ba ngày sau Lạc Thủy, giặc theo đường tắt đánh úp, bắt gia quyến Lê Lợi và nhiều vợ con quân dân; nghĩa quân lui lên núi Chí Linh, thiếu lương nặng (*Đại Việt sử ký toàn thư*). Video chỉ nói bằng lời, không dựng cảnh bắt người, không có trẻ em.
 - **Mức A:** "Linh Sơn lương hết mấy tuần" (*Bình Ngô đại cáo*).
 - **Mức B:** chủ tướng nhường phần ăn cho quân; có sách chép cả việc giết voi ngựa. Video chỉ kể việc chia phần ăn, **không dựng cảnh giết voi ngựa**.
 - **Hư cấu:** Anh Tư, ống cơm, hòn than, toàn bộ lời.
@@ -27,7 +27,7 @@
 
 | Clip | Đoạn | Cảnh | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
-| 1 | 0–10 | Xuyên trang tranh; tracking ngang đoàn bóng đen trên sống núi; bão bụi giặc phía sau | Dẫn chuyện | Thắng trận phục kích đầu ở Lạc Thủy, nghĩa quân vẫn phải lui lên núi Chí Linh vì giặc quá đông. | 21 |
+| 1 | 0–10 | Xuyên trang tranh; tracking ngang đoàn bóng đen trên sống núi; bão bụi giặc phía sau | Dẫn chuyện | Ba ngày sau Lạc Thủy, giặc đánh úp Lam Sơn, bắt cả gia quyến. Nghĩa quân lui lên Chí Linh. | 20 |
 | 1 | 10–20 | 😄 Anh Tư lắc ống cơm rỗng; bụng kêu đáp lại | Anh Tư | Ống cơm rỗng ba tuần, em lắc nghe kêu lóc cóc. Bụng em lắc theo, hai đứa kêu song ca. | 20 |
 | 1 | 20–30 | 😄 Chạy lên núi ôm ống cơm, dúi nắm lá cho bạn | Anh Tư | Ôm ống rỗng chạy làm gì à? Mai mất ống cả đội ăn lá, anh ăn trước cho em xem ngon không. | 22 |
 | 2 | 0–10 | Đêm đen trắng, chia từng nắm rau rừng, từng củ mài; hòn than đỏ giữa vòng người | Anh Tư (giọng kể) | Trên núi hết gạo. Cả đội chia nhau từng nắm rau rừng, từng củ mài. Không ai ăn phần của ai. | 21 |
@@ -77,7 +77,7 @@ TRANSITION RULE - VERY IMPORTANT: in the first 2 seconds the camera pushes strai
 20-30s: hard cut, handheld moving backward up a steep forest path: Anh Tư runs uphill out of breath, hugging the empty tube with both arms, talking to the camera, fighters climbing past; a comrade runs up beside him; without stopping Anh Tư grabs leaves from a bush and pushes them into the comrade's hand; the comrade stares at the leaves; Anh Tư nods at him encouragingly, then at the lens.
 
 Audio, in Vietnamese, one speaker at a time:
-0.8-9.4s, the narrator, off screen, exactly: "Thắng trận phục kích đầu ở Lạc Thủy, nghĩa quân vẫn phải lui lên núi Chí Linh vì giặc quá đông." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
+0.8-9.4s, the narrator, off screen, exactly: "Ba ngày sau Lạc Thủy, giặc đánh úp Lam Sơn, bắt cả gia quyến. Nghĩa quân lui lên Chí Linh." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
 10.4-19.4s, Anh Tư, to the camera, exactly: "Ống cơm rỗng ba tuần, em lắc nghe kêu lóc cóc. Bụng em lắc theo, hai đứa kêu song ca." His voice: a warm, slightly husky male voice around 30, natural Northern (Hà Nội) accent, dry deadpan.
 20.4-29.4s, Anh Tư, out of breath, exactly: "Ôm ống rỗng chạy làm gì à? Mai mất ống cả đội ăn lá, anh ăn trước cho em xem ngon không."
 Under it: paper rustle, ridge wind, far thunder from the dust, a hollow bamboo rattle, stomach growls, panting, running feet. No music.

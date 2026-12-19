@@ -23,7 +23,8 @@
 
 **Lịch sử:**
 - **Mức A–B:** mùng 2 Tết Mậu Tuất (1418), Lê Lợi dấy binh ở Lam Sơn, xưng Bình Định Vương; sau đó nghĩa quân phục kích thắng quân Minh ở Lạc Thủy (*Đại Việt sử ký toàn thư*, *Lam Sơn thực lục*).
-- **Cần tra trước khi đăng:** tháng và địa hình chính xác của trận Lạc Thủy; số quân hai bên (chưa chắc nên video **không nêu số**).
+- **Toàn thư:** mùng 9 tháng Giêng Mã Kỳ tới Lam Sơn; Lê Lợi lui về Lạc Thủy (huyện Cẩm Thủy) đặt phục, ngày 13 đánh thắng; ngày 16 giặc đánh úp phía sau, bắt gia quyến.
+- **Cần tra trước khi đăng:** địa hình chính xác của trận Lạc Thủy; số quân hai bên (chưa chắc nên video **không nêu số**).
 - **Hư cấu:** Anh Tư, cai đội, tiếng hô của Lê Lợi, toàn bộ lời; màu cờ không có sử ghi, video chọn màu để phân biệt hai bên.
 
 ## Xem nhanh: lời
@@ -33,7 +34,7 @@
 | 1 | 0–10 | Flycam bình minh: dòng người, voi, cờ chàm đổ về thung lũng Lam Sơn | Dẫn chuyện | Mùng hai Tết năm Mậu Tuất, một nghìn bốn trăm mười tám, Lê Lợi dấy binh ở Lam Sơn. | 19 |
 | 1 | 10–20 | Hàng người buộc dép, nhận giáo; cai đội trao giáo cho Anh Tư | Cai đội | Từ hôm nay không còn là dân làng nữa. Là nghĩa quân rồi! | 13 |
 | 1 | 20–30 | Lê Lợi trên mỏm đá, thấy từ sau lưng, bóng ngược sáng, giơ kiếm; cả thung lũng giơ giáo, cờ; máy cẩu qua vai | Lê Lợi (hô) | Đánh đuổi giặc Minh! | 4 |
-| 2 | 0–10 | Flycam thẳng xuống khe núi, đoàn giặc như rắn đỏ; Anh Tư nằm phục trên sườn | Dẫn chuyện | Quân Minh kéo vào khe núi Lạc Thủy. Trên hai sườn, nghĩa quân nằm chờ. | 15 |
+| 2 | 0–10 | Flycam thẳng xuống khe núi, đoàn giặc như rắn đỏ; Anh Tư nằm phục trên sườn | Dẫn chuyện | Ngày mười ba tháng Giêng, quân Minh kéo vào Lạc Thủy. Trên hai sườn, nghĩa quân nằm chờ. | 18 |
 | 2 | 10–20 | ⚔ Bóng Lê Lợi xa trên sườn (sau lưng) hô; trống nổ; FPV theo tảng đá lăn, quay chậm; nghĩa quân đổ xuống hai sườn | Lê Lợi (hô) | Đánh! | 1 |
 | 2 | 20–30 | ⚔ **Cao trào:** đoàn giặc vỡ; máy quay vòng quanh Anh Tư giữa khói; cẩu lên, hai sườn rợp cờ chàm | Dẫn chuyện | Trận Lạc Thủy, trận thắng đầu tiên. Giặc Minh biết: Lam Sơn không dễ đánh. | 15 |
 
@@ -110,7 +111,7 @@ CAMERA RULE - VERY IMPORTANT: 13-16s an FPV camera dives behind a rolling boulde
 20-30s: in the smoke the red column breaks, shields dropped, men falling back and running, wide shot; the orbit around Anh Tư; then a crane high up: both ridges lined with indigo flags and spears in gold light, Anh Tư tiny below.
 
 Audio, in Vietnamese, one voice at a time:
-0.8-8.0s, the narrator, off screen, low and tense, exactly: "Quân Minh kéo vào khe núi Lạc Thủy. Trên hai sườn, nghĩa quân nằm chờ." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
+0.8-9.0s, the narrator, off screen, low and tense, exactly: "Ngày mười ba tháng Giêng, quân Minh kéo vào Lạc Thủy. Trên hai sườn, nghĩa quân nằm chờ." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
 10.4-11.4s, Lê Lợi, one shout, exactly: "Đánh!"
 21.0-28.0s, the narrator, proud, exactly: "Trận Lạc Thủy, trận thắng đầu tiên. Giặc Minh biết: Lam Sơn không dễ đánh."
 Music: an epic war score of huge wooden war drums, bronze gongs, low horns and a deep wordless male choir, dropping low under every spoken line. Only a heartbeat drum until 10s; full score from the shout, peak at the crane-up. Under it: boulders, bolts, war cries, clashing spears.

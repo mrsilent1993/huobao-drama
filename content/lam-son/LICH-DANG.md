@@ -49,7 +49,7 @@ Kế hoạch chi tiết, lời thoại, mốc sử: `KE-HOACH-18-TAP-BAN-5.md`. 
 | Thứ Tư 6/1 | Nhỏ 8 · Trồng lúa mùa hòa | Chính 8 · Cấy lúa, mài giáo | thường | 🔁 |
 | Thứ Năm 7/1 | Nhỏ 9 · Thổi bễ lò rèn | Chính 9 · Về núi cũ, đánh trận mới | ⚔ | ⏳ |
 | Thứ Sáu 8/1 | Nhỏ 10 · Gùi cơm đất Nghệ | Chính 10 · Lửa trại bỏ không | ⚔ | 🔁 |
-| Thứ Bảy 9/1 | Nhỏ 11 · Thư ướt chữ | Chính 11 · Thư thả bè Trà Lân | thường | ⏳ |
+| Thứ Bảy 9/1 | Nhỏ 11 · Đưa thư vào thành | Chính 11 · Thư dụ Cầm Bành | thường | ⏳ |
 | Chủ Nhật 10/1 | Nhỏ 12 · Say sóng trên thuyền chiến | Chính 12 · Bỏ chỗ rắn, đánh chỗ mềm | ⚔ | ⏳ |
 | Thứ Hai 11/1 | Nhỏ 13 · Chắn giả, chông thật | Chính 13 · Chông sắt Cổ Sở | ⚔ | ⏳ |
 | Thứ Ba 12/1 | Nhỏ 14 · Nằm bùn chờ giặc | Chính 14 · Ruộng lầy Tốt Động | ⚔ đỉnh | ⏳ |

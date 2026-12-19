@@ -16,7 +16,7 @@
 **Nối tập:** trưa nay (N1) "Tóc em cũng bị quản". Tối qua: Ba bát muối. Mai (1/1) mùng 2 Tết dấy binh, trận đầu Lạc Thủy.
 
 **Lịch sử:**
-- **Mức A–B:** năm 1416, Lê Lợi cùng 18 người thề ở Lũng Nhai (*Lam Sơn thực lục*). Tên những người dự thề và địa điểm chính xác của Lũng Nhai cần tra trước khi đăng.
+- **Mức A–B:** năm 1416, Lê Lợi cùng 18 người thề ở Lũng Nhai (*Đại Việt thông sử* của Lê Quý Đôn; *Toàn thư* và *Lam Sơn thực lục* không chép). Tên những người dự thề và địa điểm chính xác của Lũng Nhai cần tra trước khi đăng.
 - **Hư cấu:** Anh Tư nấu cơm, mười chín bát, toàn bộ lời. Video không dựng cảnh cắt máu ăn thề.
 
 ## Xem nhanh: lời
@@ -129,7 +129,7 @@ Video do AI tạo; Anh Tư, cai đội và lời thoại là hư cấu.
 #povlichsu #POV #lichsuvietnam #lamson #khoinghialamson #hoitheLungNhai #leloi #anhtu
 ```
 
-**YouTube Shorts:** tiêu đề `Mười chín bát cơm · Hội thề Lũng Nhai 1416 · Lam Sơn tập 2 #Shorts`. Thêm: "Video do AI tạo, dựa trên Lam Sơn thực lục; Anh Tư, cai đội và lời thoại là hư cấu."
+**YouTube Shorts:** tiêu đề `Mười chín bát cơm · Hội thề Lũng Nhai 1416 · Lam Sơn tập 2 #Shorts`. Thêm: "Video do AI tạo, dựa trên Đại Việt thông sử của Lê Quý Đôn; Anh Tư, cai đội và lời thoại là hư cấu."
 
 **Bình luận ghim:** `Hội thề Lũng Nhai năm 1416 là mở đầu của mười năm kháng chiến chống Minh 🔥`
 
