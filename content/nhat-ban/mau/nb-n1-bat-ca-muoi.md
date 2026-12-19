@@ -157,4 +157,4 @@ Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-`python3 ../tools/tiktok.py nb-n1-bat-ca-muoi.plan.txt nb-n1-bat-ca-muoi.mp4`
+`python3 ../../tools/tiktok.py nb-n1-bat-ca-muoi.plan.txt nb-n1-bat-ca-muoi.mp4`
