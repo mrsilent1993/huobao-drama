@@ -31,12 +31,14 @@
 - Không tiếng lóng hiện đại (flex, seen, toxic, deadline, KPI, sếp, chốt đơn…).
 - Anh Tư xưng "em", cai đội "mày/tao", giọng Bắc. Hai người không già đi.
 
-**Tập nhỏ Anh Tư "báo" 🐆 (Anh chốt 19/12): 9/18 tập** (1, 6, 7, 8, 9, 10, 12, 16, 18)
+**Thoại tập nhỏ dạng đối thoại (Anh duyệt tối 19/12):** tập nhỏ 1, 6–18 dùng nguyên văn file `THOAI-HAI-DOI-THOAI.md`: 4 lượt, Anh Tư và cai đội nói xen nhau, mỗi cảnh một người nói. Tập nhỏ 2–4 (đã viết) và 5 giữ lời cũ.
+
+**Tập nhỏ Anh Tư "báo" 🐆:** sau khi chèn thoại đối thoại, còn 4 tập mang chất báo (9, 10, 12, 16)
 - Bốn nhịp: được giao việc, tự tin → làm hỏng → cố sửa, hỏng to hơn, kéo cả đội hoặc cai đội vào → cai đội gánh hậu quả hoặc phạt, có khi vô tình lại giúp được việc.
 - Nhịp chốt có thể do cai đội nói (quát, phạt), các nhịp kia Anh Tư nói.
 - Giới hạn: cái "báo" chỉ là việc vặt (muối, mõ, gùi, ruộng, lò rèn, cơm, thuyền); không làm lộ nghĩa quân, không ai chết hay bị thương, không làm đổi sự kiện sử; không chế giễu quân giặc (giặc chỉ đứng nhìn, giữ nghiêm).
 - Kỹ thuật quay: mỗi tập giữ kỹ thuật riêng, thêm cú cắt cứng sang mặt cai đội ở nhịp lật.
-- 9 tập còn lại (2, 3, 4, 5, 11, 13, 14, 15, 17) giữ kiểu hài cũ.
+- Các tập khác theo thoại đối thoại đã duyệt.
 
 **Ảnh mặt Anh Tư:** dùng `anh_tu_ref.png` (đã có trong repo) cho đến khi Anh chốt khác.
 
@@ -46,39 +48,37 @@ Trailer "Mười chín người" 21h thứ Ba 29/12. Tập nhỏ 12h, tập chí
 
 | Ngày | Nhỏ (kỹ thuật hài) | Chính | Loại | Vật son | Nhân vật thật (sau lưng, nói ngắn) | Trạng thái |
 |---|---|---|---|---|---|---|
-| 1 · T4 30/12 | Muối quan, mắm nhà 🐆 (macro bát muối) | Ba bát muối | thường | dây đỏ buộc hũ muối | Lê Lợi từ chối làm quan | ⏳ viết mới |
+| 1 · T4 30/12 | Muối quan, mắm nhà (macro bát muối) | Ba bát muối | thường | dây đỏ buộc hũ muối | Lê Lợi từ chối làm quan | ⏳ viết mới |
 | 2 · T5 31/12 | Tóc em cũng bị quản | Mười chín bát cơm | thường | bát sơn son | vòng 19 người, xa | ✅ bản 5 (`ls-n1`, `ls-c1`) |
 | 3 · T6 1/1 | Mùng hai Tết đi lính | Trận đầu Lạc Thủy | ⚔ | mũ dạ đỏ | Lê Lợi hô | ✅ bản 5 (`ls-n2`, `ls-c2`, đã chuyển Lê Lợi sang sau lưng) |
 | 4 · T7 2/1 | Dao cũ trên Chí Linh | Lương hết trên núi Chí Linh | thường | giọt mật hổ phách | chủ tướng chia phần, sau lưng | ✅ bản 5 (`ls-n3`, `ls-c3`) |
 | 5 · CN 3/1 | Ống cơm lam | Người mặc áo bào | ⚔ | áo bào son | Lê Lai hô | 🔁 chuyển sang 30 giây, thay bản PC224 |
-| 6 · T2 4/1 | Báo động giả 🐆 (khung cố định, lia một cú) | Hai con sông, một đường lui | ⚔ | ống tên sơn đỏ | Lê Lợi hô, bóng xa | 🔁 viết lại |
-| 7 · T3 5/1 | Vác lương qua đèo 🐆 (tilt-shift) | Kẹp giữa hai đầu | ⚔ | dải vải đỏ buộc dép | Lê Lợi hô | 🔁 viết lại |
-| 8 · T4 6/1 | Trồng lúa mùa hòa 🐆 (tracking ngang ruộng) | Cấy lúa, mài giáo | thường | dây đỏ buộc cán giáo | Nguyễn Trãi viết thư | 🔁 viết lại |
+| 6 · T2 4/1 | Canh hai đầu (khung cố định, lia một cú) | Hai con sông, một đường lui | ⚔ | ống tên sơn đỏ | Lê Lợi hô, bóng xa | 🔁 viết lại |
+| 7 · T3 5/1 | Vác lương qua đèo (tilt-shift) | Kẹp giữa hai đầu | ⚔ | dải vải đỏ buộc dép | Lê Lợi hô | 🔁 viết lại |
+| 8 · T4 6/1 | Trồng lúa mùa hòa (tracking ngang ruộng) | Cấy lúa, mài giáo | thường | dây đỏ buộc cán giáo | Nguyễn Trãi viết thư | 🔁 viết lại |
 | 9 · T5 7/1 | Thổi bễ lò rèn 🐆 (cận lửa, âm thanh bễ) | Về núi cũ, đánh trận mới | ⚔ | hòn đá mài đỏ | Lê Lợi trước lò rèn | ⏳ |
 | 10 · T6 8/1 | Gùi cơm đất Nghệ 🐆 (đối xứng tỉnh bơ) | Lửa trại bỏ không | ⚔ | lửa trại | Nguyễn Chích bàn kế | 🔁 viết lại |
-| 11 · T7 9/1 | Đưa thư vào thành (cầm tay bám lưng) | Thư dụ Cầm Bành | thường | lá thư viền son | Lê Lợi ra lệnh | ⏳ |
+| 11 · T7 9/1 | Thư ướt chữ (FPV bè giấy) | Thư dụ Cầm Bành | thường | lá thư viền son | Lê Lợi ra lệnh | ⏳ |
 | 12 · CN 10/1 | Say sóng trên thuyền chiến 🐆 (máy lắc theo sóng) | Bỏ chỗ rắn, đánh chỗ mềm | ⚔ | buồm nhuộm đỏ | Trần Nguyên Hãn hô | ⏳ |
 | 13 · T2 11/1 | Chắn giả, chông thật (máy sát đất) | Chông sắt Cổ Sở | ⚔ | lá chắn tre viền đỏ | Lý Triện bàn kế đêm | ⏳ |
 | 14 · T3 12/1 | Nằm bùn chờ giặc (máy trong hố bùn) | Ruộng lầy Tốt Động | ⚔ đỉnh | khăn đỏ cột tay | Đinh Lễ hô | ⏳ |
 | 15 · T4 13/1 | Mài mực Bồ Đề (cận tay bút) | Bắn thư thay tên | thường | mũi tên buộc thư lụa đỏ | Nguyễn Trãi | ⏳ |
 | 16 · T5 14/1 | Chạy thua cho giống 🐆 (tracking ngược) | Ải Chi Lăng | ⚔ đỉnh | nón đội ngược | Liễu Thăng (phía giặc), Lê Sát hô | ⏳ |
 | 17 · T6 15/1 | Gác thành vạch cột (đối xứng) | Ấn tướng giặc | ⚔ | ấn tướng dây đỏ | tướng hô voi tiến; Mộc Thạnh (xa) | ⏳ |
-| 18 · T7 16/1 | Tiễn thuyền giặc về 🐆 (bóng ngược sáng) | Như nước Đại Việt ta | thường | bát sơn son trở lại | Lê Lợi tha hàng binh | ⏳ |
+| 18 · T7 16/1 | Đếm thuyền cho giặc về (bóng ngược sáng) | Như nước Đại Việt ta | thường | bát sơn son trở lại | Lê Lợi tha hàng binh | ⏳ |
 
 **Đổi so với file 18 tập gốc**
 
 | Gốc | Bản 5 | Lý do |
 |---|---|---|
 | Nhỏ 1 "Đếm muối bằng muôi" | "Muối quan, mắm nhà" | Tránh trò đếm (AI hay lệch) |
+| Nhỏ 11 | giữ "Thư ướt chữ" (thả bè) | Thoại Anh duyệt; thả bè là chuyện riêng của Anh Tư (hư cấu), tập chính 11 kể đúng sử là sai người mang thư chiêu dụ Cầm Bành |
 | Nhỏ 9 "Mài giáo trong rơm" | "Thổi bễ lò rèn" | Trùng Chính 8 |
 | Chính 9 "Về núi cũ, mài giáo mới" | "Về núi cũ, đánh trận mới" | Trùng mài giáo |
 | Nhỏ 13 "Đếm chông bằng gõ giáo" | "Chắn giả, chông thật" | Tránh trò đếm |
 | Nhỏ 14 "Nằm bùn chờ pháo" | "Nằm bùn chờ giặc" | Gọn, đúng cảnh |
 | Chính 17 "Ấn bạc Xương Giang" | "Ấn tướng giặc" | "Bạc" chưa có nguồn; ấn đưa cho Mộc Thạnh **sau** trận đồng Xương Giang |
 | Chính 11 "Thư thả bè Trà Lân" | "Thư dụ Cầm Bành" | Chưa thấy nguồn chép thả bè; sử chép sai người chiêu dụ Cầm Bành |
-| Nhỏ 11 "Thư ướt chữ" | "Đưa thư vào thành" | Theo Chính 11 |
-| Nhỏ 6 "Canh hai đầu" | "Báo động giả" 🐆 | Tập Anh Tư báo |
-| Nhỏ 18 "Đếm thuyền cho giặc về" | "Tiễn thuyền giặc về" 🐆 | Tập Anh Tư báo, bỏ trò đếm |
 | Nhỏ 5 "Tù và ống cơm" | giữ "Ống cơm lam" bản 3 | Anh đã duyệt làm bản 3 ngày 17/12 |
 | Ngày 2–4 | dùng N1–N3, C1–C3 bản 5 đã viết | Chỉ dời ngày |
 
@@ -88,14 +88,14 @@ Trailer "Mười chín người" 21h thứ Ba 29/12. Tập nhỏ 12h, tập chí
 
 ### Ngày 1 · Thứ Tư 30/12 · thời thuộc Minh 1407–1416
 
-**Nhỏ 1 · Muối quan, mắm nhà** 🐆 báo · macro bát muối, máy đẩy dần vào mặt · hook `Em giấu muối / cả làng bị khám`
+**Nhỏ 1 · Muối quan, mắm nhà** · đối thoại · macro bát muối, máy đẩy dần vào mặt · hook `Ba bát muối / chia từng hạt`
 
 | Nhịp | Cảnh | Người nói | Lời | Chữ |
 |---|---|---|---|---|
-| Gieo | Anh Tư nhét nắm muối vào khăn đầu, nháy mắt vào máy | Anh Tư | "Quan cho mang ba bát muối thôi. Em giấu thêm một nắm trong khăn, kế này cai cũng không ngờ." | 20 |
-| Đẩy | Tới cổng khám, Anh Tư hắt hơi, muối bay trắng trước mặt quan (quan vẫn nghiêm) | Anh Tư | "Tới cổng khám, mũi em ngứa đúng lúc. Hắt hơi một phát, muối bay trắng cả cổng đồn." | 18 |
-| Lật | Quan bắt cả hàng cởi khăn khám lại, cả làng quay sang lườm | Anh Tư | "Quan bắt cả hàng cởi khăn khám lại. Cả làng quay sang nhìn em, ánh mắt mặn hơn muối." | 19 |
-| Chốt | Cai đội cốc đầu Anh Tư, dúi đòn gánh vào tay, cẩu lên chợ quê | Cai đội | "Mày giấu một nắm muối, cả làng mất buổi chợ. Từ mai mày gánh nước cho cả làng." | 18 |
+| Gieo | Cận ba bát muối, Anh Tư chia từng hạt bằng que tre | Anh Tư | "Ba bát muối ăn cả tháng, em chia từng hạt. Hạt nào rơi cả nhà nhìn như rơi tiền." | 19 |
+| Đẩy | Cai đội dúi hũ muối dây đỏ vào tay Anh Tư | Cai đội | "Ôm hũ cho chắc, rơi một hạt tao trừ cơm mày. Ăn nhạt cả tháng đừng kêu tao ác." | 19 |
+| Lật | Bạn lính hắt hơi, muối bay trắng sân trước cổng đồn (quan vẫn nghiêm) | Anh Tư | "Bạn giấu muối trong khăn, hắt hơi trắng sân. Quan chưa bắt, bạn đã tự khai bằng cái mũi." | 19 |
+| Chốt | Cai đội liếc về phía đồn, nói khẽ; cẩu lên chợ quê bị khám | Cai đội | "Muối bị quản, tóc bị quản, sách bị quản. Mày hắt hơi cũng nhỏ thôi, quan nó nghe thấy." | 19 |
 
 **Chính 1 · Ba bát muối** · thường · hook `Ba bát muối / một đời bị quản` · cảnh đinh: đêm đen trắng, chỉ dây đỏ hũ muối còn màu
 
@@ -149,14 +149,14 @@ Sử (đã sửa 19/12): chuyện Lê Lai đổi áo **không có trong *Toàn t
 
 ### Ngày 6 · Thứ Hai 4/1 · Mường Thôi, Bồ Mộng 1419–1421
 
-**Nhỏ 6 · Báo động giả** 🐆 báo · khung cố định, một cú lia nhanh về bụi cây · hook `Canh một đêm / cả trại mất ngủ`
+**Nhỏ 6 · Canh hai đầu** · đối thoại · khung cố định, một cú lia nhanh · hook `Canh hai phía / có một cái cổ`
 
 | Nhịp | Cảnh | Người nói | Lời | Chữ |
 |---|---|---|---|---|
-| Gieo | Đêm, Anh Tư cầm mõ canh gác, mắt căng | Anh Tư | "Cai giao em canh đêm, dặn thấy động là đánh mõ. Em căng mắt như cú, không sót con muỗi nào." | 21 |
-| Đẩy | Bụi cây lay, Anh Tư gõ mõ inh ỏi, cả trại bật dậy cầm giáo | Anh Tư | "Bụi cây động một cái, em gõ mõ liền tay. Cả trại bật dậy cầm giáo, nhanh hơn lúc dậy ăn cơm." | 22 |
-| Lật | Từ bụi chui ra một con hoẵng nhỏ, cả trại đứng nhìn | Anh Tư | "Trong bụi chui ra một con hoẵng nhỏ. Nó nhìn cả trại, cả trại nhìn em, em nhìn lên trời." | 20 |
-| Chốt | Cai đội đặt lại mõ vào tay Anh Tư, cả trại về ngủ, cẩu lên | Cai đội | "Mày báo động con hoẵng thì canh tiếp tới sáng. Có giặc thì gọi tao, có hoẵng thì bắt về." | 20 |
+| Gieo | Đêm, cai đội chia canh, hai người tựa lưng nhau | Cai đội | "Mày canh phía trước, tao canh phía sau. Đứa nào ngủ gật tao đá xuống suối tắm." | 17 |
+| Đẩy | Anh Tư mắt díp lại, hỏi nhỏ | Anh Tư | "Dạ, vậy ai canh hai đứa mình ngủ ạ? Em canh trước, mắt em nó canh giấc ngủ." | 18 |
+| Lật | Cai đội úp nón ngược lên sau gáy Anh Tư | Cai đội | "Đội nón ngược sau gáy cho giặc nó sợ. Nó tưởng mày thức, mày ngủ thì đừng ngáy." | 18 |
+| Chốt | Sáng, hai người tựa lưng, cổ mỗi người một hướng; cẩu lên | Anh Tư | "Sáng cổ em quay một hướng, cổ cai một hướng. Hai đứa canh đủ hai phía rồi cai ạ." | 19 |
 
 **Chính 6 · Hai con sông, một đường lui** · ⚔ · hook `Hết sông Chu / sang sông Mã` · cảnh đinh: bản đồ đồng mức hai con sông hóa núi thật
 
@@ -175,14 +175,14 @@ Sử: dời về Mường Thôi 1419, phục Bồ Mộng cuối 1420 (*Toàn th�
 
 ### Ngày 7 · Thứ Ba 5/1 · Khôi Huyện 1422
 
-**Nhỏ 7 · Vác lương qua đèo** 🐆 báo · tilt-shift, người như mô hình tí hon · hook `Gùi gạo lăn đèo / cả đội đuổi theo`
+**Nhỏ 7 · Vác lương qua đèo** · đối thoại · tilt-shift, người như mô hình tí hon · hook `Em vác gùi / hay gùi vác em`
 
 | Nhịp | Cảnh | Người nói | Lời | Chữ |
 |---|---|---|---|---|
-| Gieo | Cả đội vác gùi nhỏ, Anh Tư xin gùi to nhất | Anh Tư | "Cả đội vác gùi nhỏ, em xin cái gùi to nhất. Khỏe thế này, em vác cả quả đèo cũng được." | 21 |
-| Đẩy | Nghỉ giữa dốc, đặt gùi lên tảng đá, gùi lăn xuống | Anh Tư | "Nghỉ giữa dốc, em đặt gùi lên tảng đá. Em vừa quay lưng, gùi gạo đã tự xuống núi trước." | 20 |
-| Lật | Tilt-shift từ trên cao: cả đội bỏ gùi đuổi theo cái gùi lăn | Anh Tư | "Cả đội bỏ gùi chạy theo gùi của em. Nhìn từ trên cao xuống, cứ như cả đội đang đi săn gạo." | 22 |
-| Chốt | Gùi dừng đúng trước bếp trại dưới chân đèo, cai đội thở dốc | Cai đội | "Gùi của mày tới trại trước cả đội. Lần sau khỏi vác, cứ đặt lên đỉnh dốc cho nó tự lăn." | 21 |
+| Gieo | Tilt-shift: gùi to che hết người, chỉ thấy hai chân bước; cai đội gọi | Cai đội | "Thằng Tư đâu, sao chỉ thấy hai cái chân? Gùi to hơn người, mày chui đâu mất rồi?" | 18 |
+| Đẩy | Giọng Anh Tư vọng ra từ trong gùi | Anh Tư | "Em ở trong gùi, chân ở ngoài đi hộ. Cai gọi em thì gọi vào gùi cho nó nghe." | 19 |
+| Lật | Trâu quay mông, cúi ăn cỏ | Anh Tư | "Trâu không chịu chở nửa gùi cho em cai ạ. Nó quay mông đi, không thèm nhìn em luôn." | 19 |
+| Chốt | Cai đội vỗ lưng trâu, chỉ lên đèo; cẩu lên | Cai đội | "Trâu khôn hơn mày, nó biết việc nào nặng. Mày vác tiếp đi, học trâu thì còn lâu." | 18 |
 
 **Chính 7 · Kẹp giữa hai đầu** · ⚔ · hook `Trước có giặc / sau là vực` · cảnh đinh: máy buộc ngực Anh Tư phá vây
 
@@ -199,14 +199,14 @@ Sử: bị vây ở Khôi Huyện năm 1422, Ai Lao theo phía Minh (*Toàn thư
 
 ### Ngày 8 · Thứ Tư 6/1 · hòa hoãn 1423
 
-**Nhỏ 8 · Trồng lúa mùa hòa** 🐆 báo · tracking ngang dọc bờ ruộng · hook `Hòa một năm / em cấy một vụ`
+**Nhỏ 8 · Trồng lúa mùa hòa** · đối thoại · tracking ngang dọc bờ ruộng · hook `Hòa một năm / em cấy một vụ`
 
 | Nhịp | Cảnh | Người nói | Lời | Chữ |
 |---|---|---|---|---|
-| Gieo | Anh Tư cầm cuốc đứng ở bờ ruộng mạ mới cấy | Anh Tư | "Cai giao em tháo nước vào ruộng mạ mới cấy. Việc nhẹ như lông, em nhắm mắt làm cũng xong." | 20 |
-| Đẩy | Phá nhầm bờ, nước tràn sang ruộng bên, mạ nổi lềnh bềnh | Anh Tư | "Em phá nhầm bờ, nước tràn sang ruộng bên. Mạ nhà người ta nổi lềnh bềnh như đi bơi." | 19 |
-| Lật | Ôm bùn đắp bờ, trượt chân, níu cai đội ngã theo | Anh Tư | "Em ôm bùn đắp bờ, trượt chân ngã sấp. Tiện tay níu cai, giờ hai đứa cùng nằm giữa ruộng." | 20 |
-| Chốt | Cai đội ngồi dậy, mặt dính bùn, cẩu lên ruộng xanh | Cai đội | "Mai mày cấy lại cả hai ruộng cho tao. Cấy bằng tay thôi, đừng cấy bằng mặt nữa." | 18 |
+| Gieo | Anh Tư khoe hàng mạ thẳng tắp | Anh Tư | "Em cấy mạ thẳng lắm, cây nào cũng nghiêm. Cai xem hàng này có thua hàng quân không?" | 18 |
+| Đẩy | Gió qua, mạ ngả cả ruộng, cai đội chống nạnh | Cai đội | "Nghiêm thì tốt, sao cả ruộng nằm ngủ gật? Mày dựng cây này, cây kia nó nằm xuống." | 18 |
+| Lật | Anh Tư ngồi bờ ruộng ôm bụng | Anh Tư | "Lúa chưa chín mà bụng em chín mùi cơm. Mùa gặt còn xa, bữa chiều tính trước cai ạ." | 19 |
+| Chốt | Cai đội đi tiếp dọc bờ; cẩu lên ruộng xanh | Cai đội | "Cấy tiếp đi, lúa xanh rồi tính sau. Giặc về nước thì mày ăn, chưa về thì nhịn." | 18 |
 
 **Chính 8 · Cấy lúa, mài giáo** · thường · hook `Ngoài hòa thân / trong mài giáo` · cảnh đinh: phơi sáng kép ruộng lúa chồng doanh trại
 
@@ -223,14 +223,14 @@ Sử: năm 1423 Lê Lợi sai Lê Vận, Lê Trăn đi giảng hòa (*Toàn thư
 
 ### Ngày 9 · Thứ Năm 7/1 · về Lam Sơn, Đa Căng 1424
 
-**Nhỏ 9 · Thổi bễ lò rèn** 🐆 báo · cận lửa phụt, âm thanh bễ phóng đại · hook `Thổi bễ cả đêm / mặt đen như nồi`
+**Nhỏ 9 · Thổi bễ lò rèn** 🐆 báo · đối thoại · cận lửa phụt, âm thanh bễ phóng đại · hook `Thổi bễ cả đêm / mặt đen như nồi`
 
 | Nhịp | Cảnh | Người nói | Lời | Chữ |
 |---|---|---|---|---|
-| Gieo | Anh Tư xắn tay cầm cán bễ, đầy tự tin | Anh Tư | "Cai giao em thổi bễ lò rèn cả đêm. Em bảo thổi lửa là nghề của em từ hồi còn bé." | 21 |
-| Đẩy | Thổi mạnh, tàn lửa bay xém chóp nón cai đội đứng cạnh | Anh Tư | "Em thổi một hơi thật mạnh cho oai. Tàn lửa bay lên, cháy xém luôn cái chóp nón của cai." | 20 |
-| Lật | Múc nước dội nón, trượt tay dội vào lò, khói phụt đen mặt cả đội | Anh Tư | "Em múc nước dội nón, trượt tay dội vào lò. Khói phụt ra, cả đội đen mặt như nhau." | 19 |
-| Chốt | Thợ rèn giơ lưỡi giáo vừa tôi nước, sáng loáng; cẩu lên sân giáo mới | Anh Tư | "Thợ rèn bảo giáo vừa tôi nước sắc hơn hẳn. Em báo cả đêm, cuối cùng cũng có một việc đúng." | 21 |
+| Gieo | Cai đội đứng cạnh lò rèn giục | Cai đội | "Thổi bễ mạnh lên, lửa sắp tắt rồi kìa. Thổi nhẹ thế giáo bao giờ mới đỏ hả mày?" | 19 |
+| Đẩy | Anh Tư thổi mạnh, lửa phụt, lông mày xém | Anh Tư | "Thổi mạnh lông mày em bay theo lửa luôn. Giáo chưa đỏ, mặt em đỏ trước rồi cai ạ." | 19 |
+| Lật | Cả trại cầm giáo vây Anh Tư mặt đen nhẻm | Cai đội | "Mặt mày đen như đít nồi, tao tưởng giặc vào. Cả trại cầm giáo vây mày, suýt đánh nhầm." | 19 |
+| Chốt | Bình minh, giáo mới xếp kín sân; cẩu lên | Anh Tư | "Sáng giáo sáng bóng xếp kín cả sân trại. Giáo tắm lửa, em tắm khói, thế mới công bằng." | 19 |
 
 **Chính 9 · Về núi cũ, đánh trận mới** · ⚔ · hook `Về núi cũ / đánh trận mới` · cảnh đinh: bóng hàng quân trước lò rèn khổng lồ ngược sáng
 
@@ -249,14 +249,14 @@ Sử: quân Minh giữ Lê Trăn, Lê Lợi tuyệt giao; ngày 20 tháng 9 âm 
 
 ### Ngày 10 · Thứ Sáu 8/1 · vào Nghệ An 1424
 
-**Nhỏ 10 · Gùi cơm đất Nghệ** 🐆 báo · đối xứng tỉnh bơ, máy cố định · hook `Cơm đất Nghệ / chim ăn trước`
+**Nhỏ 10 · Gùi cơm đất Nghệ** 🐆 báo · đối thoại · đối xứng tỉnh bơ, máy cố định · hook `Cơm đất Nghệ / bụng khóc ngon`
 
 | Nhịp | Cảnh | Người nói | Lời | Chữ |
 |---|---|---|---|---|
-| Gieo | Cai đội đặt gùi cơm lên vai Anh Tư | Anh Tư | "Cai giao em gánh cơm cho cả đội đi đường. Em hứa giữ cơm như giữ chính mạng mình." | 19 |
-| Đẩy | Giữa đèo, mở gùi nếm thử, nếm mãi | Anh Tư | "Đi được nửa đèo, em mở gùi nếm thử. Nếm một nắm để kiểm tra, kiểm tra tới nắm thứ năm." | 21 |
-| Lật | Gùi thủng, cơm rơi thành vệt dài, đàn chim bay theo sau | Anh Tư | "Gùi thủng lúc nào không biết, cơm rơi thành vệt dài. Cả đàn chim đi theo em như đi đón dâu." | 21 |
-| Chốt | Tới nơi mở gùi gần rỗng, cả đội nhìn, cẩu lên sông Lam | Cai đội | "Cơm của cả đội, chim ăn trước, mày ăn sau. Tối nay mày nhịn, để chim nó nhớ ơn mày." | 20 |
+| Gieo | Đòn gánh hai gùi cơm cân hai bên | Anh Tư | "Hai gùi cơm hai bên, bụng em làm cân. Nghiêng bên nào bụng em biết trước cả vai." | 18 |
+| Đẩy | Mở gùi, bạn lính hít lấy hít để | Cai đội | "Mở gùi thơm cả đèo, bạn mày hít lấy hít để. Hít nữa hết phần mày, mùi cũng là cơm." | 20 |
+| Lật | Gùi thủng, vệt cơm dài sau lưng | Anh Tư | "Gùi thủng, cơm rơi thành đường dài sau lưng. Tới nơi mở ra chỉ còn cái gùi không." | 18 |
+| Chốt | Tới nơi, cả đội bốc cơm bên sông Lam; cẩu lên | Cai đội | "Cơm đất Nghệ ngon, mày ăn chậm thôi. Sáu năm rau rừng, đừng nuốt cả cái gùi." | 17 |
 
 **Chính 10 · Lửa trại bỏ không** · ⚔ · hook `Lửa vẫn cháy / người đi phục` · cảnh đinh: bản đồ đồng mức hóa núi; tên lửa qua sông quay chậm
 
@@ -273,14 +273,14 @@ Sử: kế Nguyễn Chích vào Nghệ An; qua núi Bồ Lạp bị Sư Hựu, C
 
 ### Ngày 11 · Thứ Bảy 9/1 · Trà Lân 1424–1425
 
-**Nhỏ 11 · Đưa thư vào thành** · máy cầm tay bám sau lưng, đẩy vào mặt ở câu chốt · hook `Một mình đưa thư / chân run trước`
+**Nhỏ 11 · Thư ướt chữ** · đối thoại · FPV bè giấy trôi suối, máy sát mặt nước · hook `Thư trôi sông / chữ ướt hết`
 
-| Nhịp | Cảnh | Lời Anh Tư | Chữ |
-|---|---|---|---|
-| Gieo | Cai đội dúi thư, Anh Tư nhìn quanh | "Cai giao em đưa thư vào thành giặc. Em hỏi đi một mình à, cai bảo có thư đi cùng mày." | 21 |
-| Đẩy | Cổng thành, giáo chĩa xuống | "Tới cổng thành, giặc chĩa giáo xuống đầu. Em giơ thư lên cao, tay run như cầm cục than." | 19 |
-| Lật | Quan giữ thành đọc thư, Anh Tư đứng nghiêm | "Quan giữ thành đọc thư xong, nhìn em rất lâu. Em đứng im, chỉ có cái bụng là dám kêu một tiếng." | 22 |
-| Chốt | Ra cổng đi chậm, khuất cổng chạy, cẩu lên | "Ra khỏi cổng, em đi thật chậm cho oai. Khuất cổng một cái, em chạy nhanh hơn cả ngựa." | 19 |
+| Nhịp | Cảnh | Người nói | Lời | Chữ |
+|---|---|---|---|---|
+| Gieo | Anh Tư thả bè nhỏ buộc thư xuống suối | Anh Tư | "Thả thư trôi sông, em lo chữ ướt hết. Giặc đọc không ra thì thư này phí công." | 18 |
+| Đẩy | Cai đội đứng sau, khoanh tay | Cai đội | "Khô mới là giả, ướt mới giống thư thật. Mày lo chữ, tao lo mày rơi xuống sông." | 18 |
+| Lật | Bè mắc cành, Anh Tư lội gỡ, cá rỉa chân | Anh Tư | "Bè mắc cành, em lội gỡ, cá rỉa chân em. Cá bảo thư này đâu có gửi cho cá." | 19 |
+| Chốt | Bè trôi qua trại giặc xa, cai đội ấn đầu Anh Tư xuống bụi | Cai đội | "Thư trôi qua trại giặc, giặc cúi nhặt đọc. Mày nấp cho kỹ, đừng thò đầu ra xem." | 18 |
 
 **Chính 11 · Thư dụ Cầm Bành** · thường · hook `Một lá thư / mở một thành` · cảnh đinh: cổng thành Trà Lân từ từ mở, máy lùi qua hàng giáo hạ xuống
 
@@ -297,14 +297,14 @@ Sử: tháng 11 âm lịch 1424 Lê Lợi sai người chiêu dụ tri phủ Tr�
 
 ### Ngày 12 · Chủ Nhật 10/1 · Tân Bình, Thuận Hóa 1425
 
-**Nhỏ 12 · Say sóng trên thuyền chiến** 🐆 báo · máy lắc theo sóng, chân trời nghiêng · hook `Thuyền chưa đánh / em say trước`
+**Nhỏ 12 · Say sóng trên thuyền chiến** 🐆 báo · đối thoại · máy lắc theo sóng, chân trời nghiêng · hook `Thuyền chưa đánh / em say trước`
 
 | Nhịp | Cảnh | Người nói | Lời | Chữ |
 |---|---|---|---|---|
-| Gieo | Anh Tư xin cầm lái, cai đội gật | Anh Tư | "Lần đầu lên thuyền chiến, em xin cầm lái cho oai. Cai bảo được, miễn đừng lái vào bờ." | 19 |
-| Đẩy | Bẻ lái, thuyền quay vòng tròn, cả đội chèo mỏi tay | Anh Tư | "Em bẻ lái một cái, thuyền quay vòng tròn luôn. Cả đội chèo mỏi tay mà thuyền vẫn đứng nguyên chỗ." | 21 |
-| Lật | Say sóng buông lái, mái chèo rơi xuống biển, nhảy theo vớt | Anh Tư | "Sóng lên, em say quá buông tay lái. Mái chèo rơi xuống biển, em nhảy theo vớt, giờ phải vớt cả em." | 22 |
-| Chốt | Cai đội lôi Anh Tư ướt sũng lên thuyền, ấn ngồi ôm cột | Cai đội | "Mày ra biển đánh giặc hay ra cho cá ăn? Từ giờ ngồi giữa thuyền, ôm chặt cột buồm cho tao." | 21 |
+| Gieo | Thuyền lắc, Anh Tư ôm cột buồm | Anh Tư | "Thuyền chưa đánh, em say sóng trước rồi cai. Giặc thấy em ôm cột tưởng em xin hàng." | 18 |
+| Đẩy | Anh Tư chèo một bên, thuyền quay vòng | Cai đội | "Mày chèo một bên, thuyền quay vòng tròn. Tốt, giặc chóng mặt trước mình là thắng nửa trận." | 18 |
+| Lật | Sóng tạt vào mặt Anh Tư | Anh Tư | "Sóng tạt vào mặt một cái, em tỉnh say luôn. Thuốc của biển mặn quá, uống ngoài da cũng khỏi." | 20 |
+| Chốt | Cập bến, Anh Tư hôn đất, cai đội kéo dậy; cẩu lên | Cai đội | "Cập bến mày hôn đất làm gì hả Tư? Đất bẩn thế kia, hôn nữa nó cũng không sạch." | 19 |
 
 **Chính 12 · Bỏ chỗ rắn, đánh chỗ mềm** · ⚔ · hook `Bỏ chỗ rắn / đánh chỗ mềm` · cảnh đinh: flycam đoàn thuyền buồm đỏ dọc bờ biển
 
@@ -323,14 +323,14 @@ Sử: tháng 7–8/1425, Trần Nguyên Hãn, Lê Nỗ, Lê Đa Bồ đem quân 
 
 ### Ngày 13 · Thứ Hai 11/1 · Cổ Sở 1426
 
-**Nhỏ 13 · Chắn giả, chông thật** · máy sát đất · hook `Chắn tre giả / chông sắt thật`
+**Nhỏ 13 · Chắn giả, chông thật** · đối thoại · máy sát đất · hook `Chắn tre giả / chông sắt thật`
 
-| Nhịp | Cảnh | Lời Anh Tư | Chữ |
-|---|---|---|---|
-| Gieo | Lá chắn tre vứt đầy đường | "Giặc vứt chắn tre đầy đường rồi bỏ chạy. Em tưởng nhặt được của rơi, mừng như bắt được vàng." | 20 |
-| Đẩy | Cai đội túm cổ áo, lật một tấm thấy chông | "Cai túm cổ áo em lại, lật lên một tấm. Dưới chắn là chông sắt, chân em suýt thành cái sàng." | 21 |
-| Lật | Voi dừng trước bãi, vòi quờ quạng | "Voi dừng trước bãi, vòi quờ như hỏi đường. Em bảo đường này lót sắt, đi qua là khổ cả đời." | 21 |
-| Chốt | Nhổ chông bỏ giỏ, cẩu lên | "Nhổ chông bỏ giỏ, giỏ nặng trĩu cả vai. Mai em đem trả giặc cả giỏ, không giữ cái nào." | 20 |
+| Nhịp | Cảnh | Người nói | Lời | Chữ |
+|---|---|---|---|---|
+| Gieo | Máy sát đất: chắn tre vứt đầy đường, Anh Tư nhặt lên khoe | Anh Tư | "Giặc vứt chắn tre đầy đường, em nhặt được của rơi. Mừng như nhặt vàng, cai xem này." | 18 |
+| Đẩy | Cai đội lật một tấm chắn: chông sắt bên dưới | Cai đội | "Bỏ xuống, của rơi của giặc không ai cho không. Lật lên mà xem, dưới toàn chông sắt đấy." | 19 |
+| Lật | Voi dừng trước bãi chông, vòi quờ quạng | Anh Tư | "Voi dừng trước bãi, vòi quờ như hỏi đường. Em bảo đường lót sắt, voi nghe đứng im luôn." | 19 |
+| Chốt | Nhổ chông bỏ giỏ; cẩu lên bãi Cổ Sở | Cai đội | "Nhổ chông bỏ giỏ, mai đem trả giặc nguyên giỏ. Thiếu một cái tao bắt mày đền bằng chân." | 19 |
 
 **Chính 13 · Chông sắt Cổ Sở** · ⚔ (thua trận nhỏ) · hook `Giặc cũng có mưu / voi dừng chân` · cảnh đinh: quay chậm chân voi dừng trước biển chông
 
@@ -347,14 +347,14 @@ Sử: tháng 8 âm lịch 1426 ba đạo tiến bắc; ngày 7 tháng 10 âm l�
 
 ### Ngày 14 · Thứ Ba 12/1 · Tốt Động, Chúc Động 1426
 
-**Nhỏ 14 · Nằm bùn chờ giặc** · máy trong hố bùn nhìn lên, macro muỗi · hook `Nằm im một đêm / muỗi tới trước`
+**Nhỏ 14 · Nằm bùn chờ giặc** · đối thoại · máy trong hố bùn nhìn lên, macro muỗi · hook `Nằm im một đêm / muỗi tới trước`
 
-| Nhịp | Cảnh | Lời Anh Tư | Chữ |
-|---|---|---|---|
-| Gieo | Mặt bùn, muỗi đậu mũi | "Giặc chưa tới, muỗi phục kích em trước rồi. Tay gãi không kịp, tay đánh thì để dành mai." | 19 |
-| Đẩy | Hố sâu, Anh Tư díp mắt | "Hố sâu quá, em chui xuống suýt ngủ quên. Giặc tới thì nhớ gọi em, gọi nhỏ thôi nhé." | 19 |
-| Lật | Bụng kêu, mặt bùn gợn sóng | "Em chờ giặc, bụng chờ cơm, thi xem ai lì. Trưa rồi bụng đầu hàng, giặc vẫn chưa thấy đâu." | 20 |
-| Chốt | Tiếng động xa, cả đội nín thở | "Giặc tới, cả đội nín thở không ai dám gãi. Muỗi đốt đều cả hai bên, công bằng nhất trận." | 20 |
+| Nhịp | Cảnh | Người nói | Lời | Chữ |
+|---|---|---|---|---|
+| Gieo | Máy trong hố bùn: muỗi đậu mũi Anh Tư | Anh Tư | "Giặc chưa tới, muỗi phục kích em trước rồi. Tay gãi không kịp, tay đánh để dành mai." | 18 |
+| Đẩy | Cai đội bò qua hàng người nằm bùn | Cai đội | "Nằm im, muỗi đốt cũng nhịn cho tao. Nghe hiệu mới đứng dậy, đứa nào gãi tao biết." | 18 |
+| Lật | Bụng kêu, mặt bùn gợn sóng | Anh Tư | "Em chờ giặc, bụng chờ cơm, thi ai lì hơn. Trưa bụng đầu hàng, giặc vẫn chưa thấy đâu." | 19 |
+| Chốt | Tiếng động xa, cả đội nín thở | Cai đội | "Giặc tới rồi, nín thở không ai được gãi. Muỗi đốt đều hai bên, công bằng nhất trận này." | 19 |
 
 **Chính 14 · Ruộng lầy Tốt Động** · ⚔ đỉnh · hook `Nằm im một đêm / cả đồng đứng dậy` · cảnh đinh: cả cánh đồng đứng dậy
 
@@ -371,14 +371,14 @@ Sử: Tốt Động, Chúc Động ngày 5–7/11/1426 (tháng 10 âm lịch); �
 
 ### Ngày 15 · Thứ Tư 13/1 · vây Đông Quan 1426–1427
 
-**Nhỏ 15 · Mài mực Bồ Đề** · cận tay bút, mực bắn lên mặt thành râu · hook `Mài mực một đêm / mặt thành râu`
+**Nhỏ 15 · Mài mực Bồ Đề** · đối thoại · cận tay bút, mực bắn lên mặt thành râu · hook `Mài mực một đêm / mặt thành râu`
 
-| Nhịp | Cảnh | Lời Anh Tư | Chữ |
-|---|---|---|---|
-| Gieo | Mài mực, mực bắn lên mặt | "Mài mực bắn lên mặt em thành râu luôn. Thầy đồ bảo râu này đọc được chữ đấy Tư." | 19 |
-| Đẩy | Chép chữ nguệch ngoạc | "Chữ em viết, chính em đọc còn phải đoán. Giặc đọc xong chắc hoa mắt mà xin hàng." | 18 |
-| Lật | Quả chín rụng ở vườn dân, tay đưa ra rồi đặt lại gốc | "Quả rụng ngoài vườn dân, em đặt lại gốc. Lệnh cấm lấy của dân, quả rụng cũng là của dân." | 20 |
-| Chốt | Trên chòi nhìn thành xa, cẩu lên | "Ngồi chòi mài mực mỏi tay quá trời. Một lá thư bằng một trận, tay em cũng đi đánh giặc." | 20 |
+| Nhịp | Cảnh | Người nói | Lời | Chữ |
+|---|---|---|---|---|
+| Gieo | Mài mực, mực bắn lên mặt thành râu | Anh Tư | "Mài mực bắn lên mặt em thành râu luôn. Thầy bảo râu này đọc được chữ đấy cai ạ." | 19 |
+| Đẩy | Cai đội cầm tờ chữ nguệch ngoạc soi | Cai đội | "Chữ mày viết, mày đọc còn phải đoán mò. Giặc đọc hoa mắt, nó xin hàng cho nhanh." | 18 |
+| Lật | Quả chín rụng vườn dân, tay đưa ra rồi rụt lại | Anh Tư | "Quả rụng vườn dân, tay em đưa ra rồi rụt lại. Quả tự rụng cũng của dân, em không dám." | 20 |
+| Chốt | Trên chòi Bồ Đề nhìn thành Đông Quan; cẩu lên | Cai đội | "Ngồi chòi mài mực mỏi tay thì mài tiếp. Một lá thư một trận, tay mày cũng ra trận." | 19 |
 
 **Chính 15 · Bắn thư thay tên** · thường · hook `Một lá thư / bằng một trận` · cảnh đinh: FPV bay theo mũi tên buộc thư
 
@@ -397,14 +397,14 @@ Sử: vây Đông Quan, lệnh cấm quấy nhiễu dân; thư dụ hàng trong 
 
 ### Ngày 16 · Thứ Năm 14/1 · Chi Lăng 1427
 
-**Nhỏ 16 · Chạy thua cho giống** 🐆 báo · tracking ngược, máy lùi trước mặt · hook `Chạy nhanh dễ / chạy thua khó`
+**Nhỏ 16 · Chạy thua cho giống** 🐆 báo · đối thoại · tracking ngược, máy lùi trước mặt · hook `Chạy nhanh dễ / chạy thua khó`
 
 | Nhịp | Cảnh | Người nói | Lời | Chữ |
 |---|---|---|---|---|
-| Gieo | Chạy nhử, bỏ xa cả đội | Anh Tư | "Chạy nhanh thì em giỏi, chạy thua mới khó. Vấp ba lần rồi mà giặc vẫn chưa đuổi theo." | 19 |
-| Đẩy | Cố chạy chậm, ngoái lại chờ | Anh Tư | "Em chạy chậm chờ giặc, giặc cũng chậm theo. Thi chậm kiểu này em suýt thắng ngược mất." | 18 |
-| Lật | Nón ngược bay, quay lại chụp; đoàn giặc khựng lại | Anh Tư | "Nón bay, em quay lại nhặt vội một cái. Giặc tưởng phản công, cả đoàn đứng khựng lại nhìn em." | 20 |
-| Chốt | Cai đội túm cổ áo kéo Anh Tư chạy tiếp vào khe núi | Cai đội | "Mày nhử giặc hay dọa cho giặc quay về? Chạy cho đúng vào khe, không tao cho mày nhử một mình." | 21 |
+| Gieo | Tracking ngược: chạy nhử bỏ xa cả đội | Anh Tư | "Chạy nhanh em giỏi, chạy thua mới khó cai ạ. Vấp ba lần rồi giặc vẫn chưa đuổi theo." | 19 |
+| Đẩy | Cai đội chạy kèm, túm áo kéo lại | Cai đội | "Chạy chậm chờ giặc, đừng chạy mất hút. Mày thắng ngược là hỏng cả kế của tướng đấy." | 18 |
+| Lật | Nón ngược bay, quay lại nhặt; đoàn giặc khựng lại | Anh Tư | "Nón bay, em quay lại nhặt vội một cái. Giặc tưởng phản công, cả đoàn khựng lại nhìn em." | 19 |
+| Chốt | Lách qua khe đá hẹp; cẩu lên ải | Cai đội | "Khe đá hẹp, bụng mày qua trước người qua sau. Hẹn gặp nhau bên kia đèo, đừng kẹt lại." | 19 |
 
 **Chính 16 · Ải Chi Lăng** · ⚔ đỉnh · hook `Ải hẹp một người / giặc kéo cả đoàn` · cảnh đinh: vách núi "mở mắt", phục binh hiện ra
 
@@ -421,14 +421,14 @@ Sử: ngày 18 tháng 9 âm lịch 1427 Liễu Thăng thua ở Chi Lăng; ngày 
 
 ### Ngày 17 · Thứ Sáu 15/1 · Xương Giang 1427
 
-**Nhỏ 17 · Gác thành vạch cột** · đối xứng hai lính hai bên tường làm y hệt nhau · hook `Gác một thành / vạch kín cột`
+**Nhỏ 17 · Gác thành vạch cột** · đối thoại · đối xứng hai lính hai bên tường · hook `Gác một thành / vạch kín cột`
 
-| Nhịp | Cảnh | Lời Anh Tư | Chữ |
-|---|---|---|---|
-| Gieo | Vạch than lên cột gỗ | "Mỗi ngày vạch một gạch, cột kín cả rồi. Mai em vạch sang cột bên cạnh cho tiện." | 18 |
-| Đẩy | Trên tường thành, lính giặc cũng vạch | "Trong thành giặc cũng vạch gạch đếm ngày. Hai bên thi nhau hết cột, ai thua thì vạch cột mới." | 20 |
-| Lật | Đứng nhìn cột đầy, gãi đầu | "Vạch nhiều quá, em quên mình đang đếm gì. Đếm lại từ đầu, cột nhìn em như muốn khóc." | 19 |
-| Chốt | Cổng thành mở, cẩu lên | "Thành mở cổng rồi, cột gạch kín mít luôn. Việc to nhất đời em là vạch không nhầm cái nào." | 20 |
+| Nhịp | Cảnh | Người nói | Lời | Chữ |
+|---|---|---|---|---|
+| Gieo | Vạch than lên cột gỗ | Anh Tư | "Mỗi ngày vạch một gạch, cột kín cả rồi. Mai em vạch sang cột bên cạnh cho tiện." | 18 |
+| Đẩy | Trên tường thành, lính giặc cũng vạch cột (đối xứng) | Cai đội | "Trong thành giặc cũng vạch gạch đếm ngày. Hai bên thi hết cột, ai thua vạch cột mới." | 18 |
+| Lật | Đứng nhìn cột kín vạch, gãi đầu | Anh Tư | "Vạch nhiều quá em quên mình đang đếm gì. Đếm lại từ đầu, cột nhìn em như muốn khóc." | 19 |
+| Chốt | Cổng thành mở; cẩu lên | Cai đội | "Thành mở cổng rồi, cột gạch kín mít luôn. Việc to nhất đời mày là vạch không nhầm." | 18 |
 
 Ghi chú: không bao giờ cho hình hiện số vạch cụ thể, chỉ "kín cột".
 
@@ -447,14 +447,14 @@ Sử: thành Xương Giang bị hạ ngày 8/9/1427; ngày 15 tháng 10 âm lị
 
 ### Ngày 18 · Thứ Bảy 16/1 · Hội thề Đông Quan 1427, Bình Ngô đại cáo 1428
 
-**Nhỏ 18 · Tiễn thuyền giặc về** 🐆 báo · bóng ngược sáng hàng thuyền tràn khung · hook `Tiễn giặc về nước / em tháo nhầm dây`
+**Nhỏ 18 · Đếm thuyền cho giặc về** · đối thoại · bóng ngược sáng hàng thuyền, gõ mạn thuyền (không đếm bằng ngón tay) · hook `Đếm thuyền / sai chiếc cuối`
 
 | Nhịp | Cảnh | Người nói | Lời | Chữ |
 |---|---|---|---|---|
-| Gieo | Anh Tư buộc dây thuyền ở bến, khoe nút buộc | Anh Tư | "Cai giao em buộc thuyền tiễn giặc về nước. Nút nào em buộc thì bão cũng không gỡ ra được." | 20 |
-| Đẩy | Tháo nhầm dây, một chiếc thuyền trống trôi ra giữa sông | Anh Tư | "Em tháo nhầm dây, một chiếc thuyền tự đi trước. Giặc chưa kịp lên, thuyền đã về nước một mình." | 20 |
-| Lật | Lội ra kéo, bị thuyền kéo ngược theo dòng; hàng lính Minh chờ về đứng nhìn | Anh Tư | "Em lội ra kéo, thuyền lại kéo ngược em đi. Trên bến, lính giặc chờ về đứng nhìn, không ai nói gì." | 22 |
-| Chốt | Một lính Minh trẻ chìa sào kéo Anh Tư lên, hoàng hôn, cẩu lên | Anh Tư | "Cuối cùng chính lính giặc chìa sào kéo em lên. Mười năm đánh nhau, hôm nay mới cầm chung một cây sào." | 22 |
+| Gieo | Gõ mạn từng chiếc thuyền (không đếm bằng ngón tay) | Anh Tư | "Đếm thuyền sai một chiếc, đêm em đếm trong mơ. Mơ sai nữa em xin nghỉ đếm luôn cai ạ." | 20 |
+| Đẩy | Cai đội đứng trên bến | Cai đội | "Sai thì đếm lại, thiếu một chiếc giặc quay lại. Mày muốn tiễn nữa hay đếm cho đúng hả?" | 19 |
+| Lật | Phát lương cho lính Minh xuống thuyền | Anh Tư | "Phát lương cho giặc về, tay phát bụng khóc. Mười năm cơm của em, giặc nhận trước em luôn." | 19 |
+| Chốt | Thuyền rời bến hoàng hôn; cẩu lên | Cai đội | "Tiễn nhanh lên, chậm là họ ở lại ăn cơm. Hôm qua đuổi mày, nay mày tiễn cho khéo." | 19 |
 
 **Chính 18 · Như nước Đại Việt ta** · thường (được dùng tranh mực mở/kết) · hook `Mười năm / một bài cáo` · cảnh đinh: phơi sáng kép mặt Anh Tư với cảnh các tập trước; bát sơn son tập 2 trở lại
 
