@@ -4,12 +4,12 @@
 
 **Bản 5 (20/12/2026), theo `LUAT-BAN-5.md` và kế hoạch 18 tập:**
 - **Clip 1 (dời căn cứ, đặt phục):** bản đồ đường đồng mức hóa núi thật, flycam dọc sông, đoàn người nhỏ như sợi chỉ, voi lội sông → lội sông, Anh Tư giơ ống tên sơn đỏ khỏi mặt nước, cai đội dặn → phục binh nằm hai bên khe núi, chỉ có trống nhịp tim.
-- **Clip 2 (trận Bồ Mộng):** Lê Lợi, bóng xa sau lưng, vung kiếm hô → hai sườn đổ xuống, máy thấp sát nước, giặc vỡ chạy → cẩu lên hai dòng sông, cờ chàm hai bờ.
+- **Clip 2 (trận Bồ Mộng):** Lê Lợi, bóng xa sau lưng, vung kiếm hô → hai sườn đổ xuống, máy thấp sát nước, giặc vỡ chạy → cảnh thắng tan trở lại bản đồ đồng mức, hai dòng sông rợp cờ chàm (bookend với mở đầu).
 - **Vật son:** ống tên sơn đỏ của Anh Tư.
 - **Cảnh đinh:** bản đồ đồng mức hai con sông hóa thành núi thật (PC136).
 - **Tập trận:** nhạc sử thi nhỏ xuống dưới lời; cờ vải trơn (nghĩa quân chàm, quân Minh đỏ sẫm); nghiêm trang, không hài; người ngã chỉ trong cảnh rộng, không máu.
 - **Nhân vật thật:** Lê Lợi chỉ là bóng xa sau lưng, hô 3 chữ (lời hư cấu). Lý Bân chỉ được nhắc tên, không lên hình.
-- **Kỹ thuật quay:** đồng mức hóa núi; flycam dọc sông; máy sát mặt nước; tele qua ngọn cỏ sau lưng phục binh; tăng giảm tốc khi xung trận; cẩu lên kết.
+- **Kỹ thuật quay:** đồng mức hóa núi (mở) rồi tan trở lại bản đồ đồng mức (kết, bookend); flycam dọc sông; máy sát mặt nước; tele qua ngọn cỏ sau lưng phục binh; tăng giảm tốc khi xung trận.
 
 **Đổi so với kế hoạch (sát sử hơn, 20/12):** câu mở và câu kết đổi để chỉ nói điều sách chép: nghĩa quân đóng ở Mường Thôi; cuối năm 1420 phục binh ở Bồ Mộng đánh tan quân Lý Bân. Bỏ "đuổi theo suốt mấy ngày đêm" vì chưa thấy nguồn.
 
@@ -39,7 +39,7 @@
 
 | Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
-| 1 | 0–10 | Bản đồ đường đồng mức hóa núi thật; flycam dọc sông; đoàn người như sợi chỉ, voi lội sông | Dẫn chuyện | Rời núi Chí Linh, nghĩa quân dựa rừng núi thượng nguồn, đóng trại ở Mường Thôi. | 15 |
+| 1 | 0–10 | Bản đồ đường đồng mức hóa núi thật; flycam dọc sông; đoàn người như sợi chỉ, voi lội sông | Dẫn chuyện | Rời Chí Linh, nghĩa quân về đóng Mường Thôi. Quân Minh kéo vào đánh, nghĩa quân đặt phục ở khe sông. | 21 |
 | 1 | 10–20 | Lội sông ngang ngực, Anh Tư giơ ống tên sơn đỏ khỏi mặt nước | Cai đội | Qua sông thì giữ ống tên cho khô. Ướt tên là ướt mạng đấy. | 14 |
 | 1 | 20–30 | Phục binh nằm hai bên khe; tele qua ngọn cỏ; giặc lọt vào → **khung giao** | (trống nhịp tim, gió, nước) | | |
 | 2 | 0–10 | ⚔ **Khung giao** → bóng Lê Lợi xa trên mỏm đá vung kiếm; hai sườn đứng dậy | Lê Lợi (hô, quay lưng) | Phục binh, đánh! Chặn đầu, khóa đuôi, đừng cho một tên nào thoát xuống sông! | 15 |
@@ -81,7 +81,7 @@ HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked and framed like image
 20-30s: hard cut, a steep jungle slope above a river gorge: fighters lie flat in tall grass on both slopes, crossbows loaded, faces streaked with mud, Anh Tư among them, his red quiver under his arm; close on eyes and a hand on a spear; then the telephoto over the grass tops as the Ming column enters the gorge; the handoff frame.
 
 Audio, in Vietnamese, one speaker at a time:
-0.8-9.0s, the narrator, off screen, exactly: "Rời núi Chí Linh, nghĩa quân dựa rừng núi thượng nguồn, đóng trại ở Mường Thôi." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
+0.8-9.0s, the narrator, off screen, exactly: "Rời Chí Linh, nghĩa quân về đóng Mường Thôi. Quân Minh kéo vào đánh, nghĩa quân đặt phục ở khe sông." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
 11.0-18.0s, the squad leader, over the rushing water, exactly: "Qua sông thì giữ ống tên cho khô. Ướt tên là ướt mạng đấy." A rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
 Nobody speaks after 20s.
 MUSIC: an epic score of low horns and a wordless choir under the journey, then from 20s only a heartbeat war drum, wind in the grass and river water; from 27s one low held chord over the heartbeat to the very end, with no final hit and no fade-out. Under it: river rush, splashing, an elephant's rumble, insects, far marching feet.
@@ -104,7 +104,7 @@ HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still, grass moving slig
 
 0-10s: the rise: hundreds of fighters stand up out of the grass on both slopes, crossbow bolts fly in a dark sheet; hard cut, side tracking at a run: they pour down the slope with indigo flags, Anh Tư among them, red quiver bouncing on his back; speed ramp as they reach the trail.
 10-20s: hard cut, camera low just above the river surface: the Ming column breaks in a wide shot, shields dropped, men stumbling back into the shallow water, red flags falling, spray and dust in the sun; fighters drive in from both banks; slow motion for two seconds on a wall of splashing water, then real speed.
-20-30s: hard cut, a long crane up and away: the gorge, the river, and the two great river valleys spreading across the mountains, both banks lined with indigo flags in gold light; hold the last second.
+20-30s: hard cut, high and still over the gorge; the river and the two great valleys slowly turn back into the glowing pale-gold contour-line map from the start, the two rivers now two bright lines with tiny indigo flag-marks along both banks, showing the ground won; hold the last second.
 
 Audio, in Vietnamese, one speaker at a time:
 1.0-8.8s, Lê Lợi, a long shout with his back to us, exactly: "Phục binh, đánh! Chặn đầu, khóa đuôi, đừng cho một tên nào thoát xuống sông!" A deep, commanding male voice around 35, Northern accent.
@@ -112,7 +112,7 @@ Audio, in Vietnamese, one speaker at a time:
 Nobody else speaks.
 MUSIC: 0-1s the same low held chord and heartbeat; the full epic score bursts with the shout: huge war drums, bronze gongs, low horns, deep wordless choir, peaking in the river clash; it opens wide and slower under the crane up. Under it: a roar from the slopes, bolts hissing, splashing, clashing spears, wind.
 
-EPIC WAR LOCK: grand cinematic historical war epic, painterly but realistic film concept-art look, god rays through dust and spray, vast layered scale, low heroic angles, fine film grain, speed ramps; Vietnam 15th century. Plain cloth flags with no writing or symbol. No video-game look, no blood, no gore, no close-up death, no text, no watermark. GRADE: green jungle, silver river, slanting gold sun, red against indigo.
+EPIC WAR LOCK: grand cinematic historical war epic, painterly but realistic film concept-art look, god rays through dust and spray, vast layered scale, low heroic angles, fine film grain, speed ramps; Vietnam 15th century. Plain cloth flags with no writing or symbol. No video-game look, no blood, no gore, no close-up death, no text, no watermark. GRADE: green jungle, silver river, slanting gold sun, red against indigo, then glowing gold contour lines on dark at the very end.
 COSTUME AVOID: Qing queues, samurai, Korean, Mongol, Tang or Song armour, helmets or uniforms on the Vietnamese side, gold dragons, writing on flags.
 ```
 

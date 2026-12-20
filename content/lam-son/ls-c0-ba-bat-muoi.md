@@ -101,7 +101,7 @@ COLOUR RULE - VERY IMPORTANT: 20-30s is framed like image_3: everything black an
 
 0-10s: static symmetrical camera: at the gate of a large old wooden house behind a bamboo hedge, the official holds out a lacquered tray with a folded official robe and a black gauze cap; an old steward bows and pushes the tray back with both hands; the official turns and leaves with his soldiers; through the gate, many poor travellers eat rice from big baskets in the yard. Avoid: faces in close-up.
 10-20s: hard cut: dusk; low angle behind Lê Lợi standing alone on a grass mound above the village, cloak moving in the wind; far away on the hills, wooden Ming outposts and their first torches; he does not move. Avoid: his face, his profile.
-20-30s: hard cut: night in black and white; a small salt jar with a red cord on a wooden doorstep, the red cord the only colour; the camera pulls straight up into a high god’s-eye top-down over the sleeping thatched village until the enemy torches glow as a ring of white points on every hill around it; hold still for the last second.
+20-30s: hard cut: night in black and white; a small salt jar with a red cord on a wooden doorstep, the red cord the only colour; the camera pulls straight up into a high god’s-eye top-down over the sleeping thatched village until enemy outpost torches glow as white points scattered across the dark land to every horizon; hold still for the last second.
 
 Audio, in Vietnamese, one speaker at a time:
 0.8-9.4s, the narrator, off screen, exactly: "Quan Minh dụ Lê Lợi ra làm quan. Ông không theo, dốc của nhà nuôi khách, chờ ngày dấy binh." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
