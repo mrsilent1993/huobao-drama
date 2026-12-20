@@ -4,12 +4,12 @@
 
 **Bản 5 (20/12/2026), theo `LUAT-BAN-5.md` và kế hoạch 18 tập:**
 - **Clip 1 (tiến ra Bắc):** cận chông sắt dưới chắn tre, kéo lên ba đạo quân tiến bắc → cai đội nhìn bãi chắn tre lạ → con voi chiến tiến trước hàng quân về phía trại giặc.
-- **Clip 2 (thua một trận nhỏ):** quay chậm chân voi khựng lại trước chông → phục binh giặc đổ ra, nghĩa quân lui về giữ hàng → đêm, Lý Triện sau lưng trước sa bàn đất, nói một câu, cẩu lên.
+- **Clip 2 (thua một trận nhỏ):** quay chậm chân voi khựng lại trước chông → phục binh giặc đổ ra, nghĩa quân lui về giữ hàng → đêm, Lý Triện sau lưng trước sa bàn đất, nói một câu → máy đẩy sát xuống sa bàn, mũi kiếm ấn vào vũng lầy (nhử sang Tốt Động).
 - **Vật son:** lá chắn tre viền đỏ của Anh Tư.
 - **Cảnh đinh:** quay chậm chân voi khựng lại trước biển chông.
 - **Tập trận (thua trận nhỏ):** nhạc sử thi trầm hơn, nhỏ xuống dưới lời; cờ vải trơn; nghiêm trang, không hài; người ngã chỉ trong cảnh rộng, không máu; **không hiện voi bị thương**.
 - **Nhân vật thật:** Lý Triện chỉ thấy từ sau lưng, nói 7 chữ (lời hư cấu).
-- **Kỹ thuật quay:** cận chông kéo lên flycam; máy thấp sau chân voi; quay chậm; cẩu lên kết.
+- **Kỹ thuật quay:** cận chông kéo lên flycam; máy thấp sau chân voi; quay chậm; đẩy sát xuống sa bàn đất (mũi kiếm vào vũng lầy) kết, không cẩu-lên.
 
 **Đã đối chiếu (20/12):** *Việt Nam sử lược* của Trần Trọng Kim chép trận này: quân Minh gài chông sắt, đan tre làm chắn; "voi xéo phải chông đi không được, rồi lại có phục binh đổ ra đánh, Lý Triện thua chạy về giữ Cao Bộ". Vài trang phổ biến kể khác (Lý Triện thắng), nên lời dẫn chỉ nói điều sách chép: voi giẫm chông, nghĩa quân lui về Cao Bộ.
 
@@ -42,12 +42,12 @@
 
 | Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
-| 1 | 0–10 | Cận chông sắt dưới chắn tre, kéo lên ba đạo quân tiến bắc tràn khung | Dẫn chuyện | Năm một nghìn bốn trăm hai mươi sáu, nghĩa quân chia ba đạo tiến ra Bắc. | 15 |
+| 1 | 0–10 | Cận chông sắt dưới chắn tre, kéo lên ba đạo quân tiến bắc tràn khung | Dẫn chuyện | Đất phía nam đã yên, nghĩa quân chia ba đạo tiến ra Bắc. | 13 |
 | 1 | 10–20 | Cai đội nhìn ruộng đầy chắn tre nằm rạp, nheo mắt | Cai đội | Giặc cũng có mưu. Thấy của rơi thì đừng có nhặt. | 11 |
 | 1 | 20–30 | ⚔ Con voi chiến tiến trước hàng quân, nhạc dâng → **khung giao** | (nhạc, chân voi) | | |
 | 2 | 0–10 | ⚔ **Khung giao** → quay chậm chân voi khựng lại, bụi vàng | Dẫn chuyện | Ở Cổ Sở, giặc gài chông sắt dưới chắn tre. Voi giẫm phải chông, nghĩa quân phải lui về Cao Bộ. | 20 |
 | 2 | 10–20 | Phục binh giặc đổ ra, nghĩa quân giữ hàng lui về, khói bụi | (nhạc trầm) | | |
-| 2 | 20–30 | Đêm, Lý Triện sau lưng trước sa bàn đất, cẩu lên | Lý Triện (quay lưng) | Thua một trận nhỏ, chưa mất gì. Giặc cậy chông, cậy lũy. Đêm nay ta đặt phục, lấy lại bằng mưu. | 23 |
+| 2 | 20–30 | Đêm, Lý Triện sau lưng trước sa bàn đất; máy đẩy sát xuống sa bàn, mũi kiếm vào vũng lầy | Lý Triện (quay lưng) | Thua một trận nhỏ, chưa mất gì. Giặc cậy chông, cậy lũy. Đêm nay ta đặt phục, lấy lại bằng mưu. | 23 |
 
 **Hook:** `Giặc cũng có mưu / voi dừng chân` · dự phòng: `Của rơi đầy ruộng / đừng có nhặt`
 
@@ -84,7 +84,7 @@ HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked very low right behind
 20-30s: hard cut: the single war elephant moves forward in front of the line, the mahout urging it on, fighters advancing on both sides, Anh Tư among them; the camera drops low behind the elephant's hind legs; the handoff frame.
 
 Audio, in Vietnamese, one speaker at a time:
-0.8-8.0s, the narrator, off screen, exactly: "Năm một nghìn bốn trăm hai mươi sáu, nghĩa quân chia ba đạo tiến ra Bắc." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
+0.8-8.0s, the narrator, off screen, exactly: "Đất phía nam đã yên, nghĩa quân chia ba đạo tiến ra Bắc." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
 11.0-15.0s, the squad leader, low and wary, exactly: "Giặc cũng có mưu. Thấy của rơi thì đừng có nhặt." A rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
 Nobody speaks after 16s.
 MUSIC: a broad epic march of war drums, low horns and choir over the three columns; at 10s it thins to a low uneasy drone; from 20s slow heavy drums in time with the elephant's steps; from 27s one low held chord to the very end, with no final hit and no fade-out. Under it: marching feet, wind, dry straw crunching, the elephant's breath and heavy footfalls.
@@ -107,7 +107,7 @@ HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still; at 1s the lifted 
 
 0-10s: the slow-motion halt as above, seen low from behind and then from the side, the foot pulled up before we see anything under it; real speed at 6s: the elephant turns aside, the mahout calming it, the line stopping behind it.
 10-20s: hard cut, wide: from the mist on both flanks Ming soldiers pour out of hiding with spears and dark-red flags; the Lam Sơn line closes shields and falls back step by step in order, Anh Tư's red-rimmed shield in the front rank, the elephant led back among them; dust and smoke drifting.
-20-30s: hard cut, night in a camp at Cao Bộ: by a single torch, the general stands with his back to us over a model of the land shaped in earth and pebbles on the ground, marking a low marsh with his sword tip; fighters wait silently around in the dark; the camera cranes slowly up over the camp and the dark fields; hold the last second.
+20-30s: hard cut, night in a camp at Cao Bộ: by a single torch, the general stands with his back to us over a model of the land shaped in earth and pebbles on the ground; fighters wait silently around in the dark; the camera pushes slowly in, low, past his shoulder down onto the model, until his sword tip presses into a low marsh of dark earth and still water; hold the last second on the marsh.
 
 Audio, in Vietnamese, one speaker at a time:
 1.0-9.2s, the narrator, off screen, grave, exactly: "Ở Cổ Sở, giặc gài chông sắt dưới chắn tre. Voi giẫm phải chông, nghĩa quân phải lui về Cao Bộ." A calm, deep, slow male baritone, Northern Vietnamese accent.

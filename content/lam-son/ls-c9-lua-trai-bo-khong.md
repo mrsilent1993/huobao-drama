@@ -4,12 +4,12 @@
 
 **Bản 5 (20/12/2026), thay bản sáu clip cũ (còn trong lịch sử git):**
 - **Clip 1 (vào Nghệ An):** bản đồ đồng mức hóa núi, đoàn quân qua đèo xuống nam → Nguyễn Chích sau lưng chỉ xuống đồng bằng → đêm bên sông Lam, Anh Tư chất thêm củi vào lửa trại rồi rút theo đoàn, trại còn lửa mà không người.
-- **Clip 2 (Khả Lưu, Bồ Ải):** quân Minh vượt sông vào trại trống → đuổi tới khe núi Bồ Ải, hai sườn đứng dậy, cai đội hô → cẩu lên, lửa trại bỏ không còn cháy bên sông.
+- **Clip 2 (Khả Lưu, Bồ Ải):** quân Minh kéo tới cứu Trà Lân, vượt sông vào trại trống → đuổi tới khe núi Bồ Ải, hai sườn đứng dậy, cai đội hô → cẩu xuống mặt sông, lửa trại bỏ không vẫn cháy soi bóng nước.
 - **Vật son:** lửa trại (Anh Tư chất củi cho lửa cháy lâu).
 - **Cảnh đinh:** dải lửa trại cháy không bóng người bên sông đêm.
 - **Tập trận:** nhạc sử thi nhỏ xuống dưới lời; cờ vải trơn (nghĩa quân chàm, quân Minh đỏ sẫm); nghiêm trang, không hài; người ngã chỉ trong cảnh rộng, không máu.
 - **Nhân vật thật:** Nguyễn Chích chỉ thấy từ sau lưng, nói 7 chữ (lời hư cấu).
-- **Kỹ thuật quay:** đồng mức hóa núi; flycam đêm dọc sông; máy đứng yên bên trại trống; quay chậm loạt tên nỏ; cẩu lên kết.
+- **Kỹ thuật quay:** đồng mức hóa núi; flycam đêm dọc sông; máy đứng yên bên trại trống; quay chậm loạt tên nỏ; cẩu xuống mặt sông kết (khác cẩu-lên các tập quanh đó).
 
 **Đổi so với kế hoạch (sát sử hơn, 20/12):**
 - "Tên lửa qua sông" đổi thành loạt tên nỏ trong khe núi: trận phục ở Bồ Ải là trên đất, sau khi giặc đã qua sông đuổi theo; sách không chép tên lửa.
@@ -41,12 +41,12 @@
 
 | Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
-| 1 | 0–10 | Đồng mức hóa núi; đoàn quân và voi qua đèo xuống nam | Dẫn chuyện | Theo kế Nguyễn Chích, nghĩa quân rời núi Thanh Hóa, tiến vào đất Nghệ An. | 15 |
+| 1 | 0–10 | Đồng mức hóa núi; đoàn quân và voi qua đèo xuống nam | Dẫn chuyện | Qua Đa Căng, nghĩa quân tràn xuống đồng bằng Nghệ An, lấy đó làm đất đứng chân. | 17 |
 | 1 | 10–20 | ⚔ Nguyễn Chích sau lưng trên mỏm đèo, chỉ xuống đồng bằng phía nam | Nguyễn Chích (quay lưng) | Vào Nghệ An. Đất rộng, người đông, lưng tựa núi, mặt ra biển. Lấy đó làm gốc. | 18 |
 | 1 | 20–30 | ⚔ Đêm bên sông, Anh Tư chất củi, rồi cả trại lặng lẽ rút → **khung giao** | (trống nhịp tim, lửa) | | |
-| 2 | 0–10 | ⚔ **Khung giao** → bè quân Minh vượt sông vào trại trống | Dẫn chuyện | Ở Khả Lưu, nghĩa quân để lửa trại cháy rồi rút. Giặc đuổi theo, lọt vào phục binh Bồ Ải. | 20 |
+| 2 | 0–10 | ⚔ **Khung giao** → bè quân Minh vượt sông vào trại trống | Dẫn chuyện | Giặc kéo quân cứu Trà Lân. Nghĩa quân để lửa trại cháy rồi rút, phục sẵn ở Bồ Ải. | 19 |
 | 2 | 10–20 | ⚔ Khe núi, hai sườn đứng dậy; quay chậm loạt tên nỏ; voi lao xuống | Cai đội (hô) | Đánh! | 1 |
-| 2 | 20–30 | Cẩu lên cao: khe núi, rồi xa xa dải lửa trại vẫn cháy bên sông | (nhạc lên đỉnh) | | |
+| 2 | 20–30 | Cẩu xuống sông: lửa trại bỏ không vẫn cháy, soi bóng nước | Dẫn chuyện | Viện binh tan trong khe núi. Trà Lân không còn ai tới cứu. | 13 |
 
 **Hook:** `Lửa vẫn cháy / người đi phục` · dự phòng: `Trại còn lửa / người đâu hết?`
 
@@ -81,7 +81,7 @@ HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked just above the river 
 20-30s: hard cut, night by a wide river: Anh Tư drops an armful of logs onto a campfire, sparks rise; he looks across the water at far enemy fires, then follows the last fighters slipping silently up into the dark hill; the camera drops to the water and turns to face the camp from across the river; the handoff frame.
 
 Audio, in Vietnamese, one speaker at a time:
-0.8-8.5s, the narrator, off screen, exactly: "Theo kế Nguyễn Chích, nghĩa quân rời núi Thanh Hóa, tiến vào đất Nghệ An." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
+0.8-8.5s, the narrator, off screen, exactly: "Qua Đa Căng, nghĩa quân tràn xuống đồng bằng Nghệ An, lấy đó làm đất đứng chân." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
 11.0-19.0s, Nguyễn Chích, firm, with his back to us, exactly: "Vào Nghệ An. Đất rộng, người đông, lưng tựa núi, mặt ra biển. Lấy đó làm gốc." A deep, steady male voice around 40, Northern accent.
 Nobody speaks after 19s.
 MUSIC: an epic march of war drums, low horns and a wordless choir over the pass; from 20s only a heartbeat drum, crackling fire and the river; from 27s one low held chord over the heartbeat to the very end, with no final hit and no fade-out. Under it: marching feet, elephants rumbling, wind, logs falling into fire.
@@ -104,11 +104,12 @@ HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still, smoke and water d
 
 0-10s: the rafts reach the far bank; Ming soldiers with spears and torches move between the empty fires and shelters, searching; an officer points up the dark hill road, and the column hurries after, red flags.
 10-20s: hard cut, a narrow forested pass at first light, low from the slope: the Ming column fills the road below; the squad leader rises from the brush and shouts; both slopes stand up at once; slow motion 12-15s as a dark sheet of crossbow bolts crosses the pass in rays of light; real speed as war elephants and spearmen pour down, and in the wide shot the column breaks and falls back.
-20-30s: hard cut, a long crane up and away from the pass, over the forest, until far behind, at the river, the abandoned campfires still glow in the dawn mist; hold the last second.
+20-30s: hard cut, the camera cranes slowly down from the smoky pass toward the river, coming to rest low over the water, where the abandoned campfires still burn and double in the current; hold the last second.
 
 Audio, in Vietnamese, one speaker at a time:
-1.0-9.0s, the narrator, off screen, low and tense, exactly: "Ở Khả Lưu, nghĩa quân để lửa trại cháy rồi rút. Giặc đuổi theo, lọt vào phục binh Bồ Ải." A calm, deep, slow male baritone, Northern Vietnamese accent.
+1.0-8.8s, the narrator, off screen, low and tense, exactly: "Giặc kéo quân cứu Trà Lân. Nghĩa quân để lửa trại cháy rồi rút, phục sẵn ở Bồ Ải." A calm, deep, slow male baritone, Northern Vietnamese accent.
 11.0-12.0s, the squad leader, one huge shout, exactly: "Đánh!" A rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
+21.0-27.0s, the narrator again, off screen, low, exactly: "Viện binh tan trong khe núi. Trà Lân không còn ai tới cứu." Same narrator voice.
 Nobody else speaks.
 MUSIC: 0-10s the same low held chord and heartbeat with oars and crackling fire; the full epic score bursts with the shout: huge war drums, bronze gongs, low horns, deep wordless choir; in the slow motion only the hiss of bolts over a heartbeat; full score again with the elephants; it opens wide and slower under the crane, ending on a long đàn bầu note over the choir. Under it: a roar from the slopes, elephants trumpeting, clashing spears, then dawn birds.
 

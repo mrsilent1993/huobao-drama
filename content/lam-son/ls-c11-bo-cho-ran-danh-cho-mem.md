@@ -42,7 +42,7 @@
 
 | Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
-| 1 | 0–10 | Flycam biển, đoàn thuyền buồm nâu dọc bờ, lao xuống mũi thuyền | Dẫn chuyện | Năm một nghìn bốn trăm hai mươi lăm, nghĩa quân thủy bộ cùng tiến vào Tân Bình, Thuận Hóa. | 19 |
+| 1 | 0–10 | Flycam biển, đoàn thuyền buồm nâu dọc bờ, lao xuống mũi thuyền | Dẫn chuyện | Giặc còn mạnh trong các thành lớn. Nghĩa quân bỏ chỗ rắn, thủy bộ cùng đánh vào Tân Bình, Thuận Hóa. | 21 |
 | 1 | 10–20 | Máy lắc theo sóng: cai đội ở mũi thuyền nhìn bờ, Anh Tư bám mạn | Cai đội | Thuyền cập bờ là nhảy. Ai say sóng thì say sau trận. | 12 |
 | 1 | 20–30 | ⚔ Thuyền ào vào bãi, quân nhảy xuống nước → **khung giao** | (nhạc, sóng) | | |
 | 2 | 0–10 | ⚔ **Khung giao** → Trần Nguyên Hãn sau lưng trên đồi cát vung kiếm; thủy bộ hợp lại | Trần Nguyên Hãn (hô, quay lưng) | Thủy bộ cùng đánh! Quân dưới thuyền lên, quân trên bờ xuống, kẹp cho chúng không kịp dàn hàng! | 19 |
@@ -84,7 +84,7 @@ HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked low on the bow of the
 20-30s: hard cut: the boats run up onto the beach in a burst of spray, fighters leap into waist-deep surf with spears and shields high, Anh Tư among them; speed ramp; the camera settles on the bow of the grounded boat; the handoff frame.
 
 Audio, in Vietnamese, one speaker at a time:
-0.8-9.0s, the narrator, off screen, exactly: "Năm một nghìn bốn trăm hai mươi lăm, nghĩa quân thủy bộ cùng tiến vào Tân Bình, Thuận Hóa." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
+0.8-9.0s, the narrator, off screen, exactly: "Giặc còn mạnh trong các thành lớn. Nghĩa quân bỏ chỗ rắn, thủy bộ cùng đánh vào Tân Bình, Thuận Hóa." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
 11.0-15.5s, the squad leader, hard over the wind, exactly: "Thuyền cập bờ là nhảy. Ai say sóng thì say sau trận." A rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
 Nobody speaks after 16s.
 MUSIC: an epic score of war drums, low horns and a wordless choir riding the swell, building through the landing; from 27s one held chord over the surf to the very end, with no final hit and no fade-out. Under it: wind in the sails, creaking wood, waves on the hull, oars, splashing surf, shouts of men jumping into water.

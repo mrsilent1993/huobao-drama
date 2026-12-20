@@ -4,12 +4,12 @@
 
 **Bản 5 (20/12/2026), theo `LUAT-BAN-5.md` và kế hoạch 18 tập:**
 - **Clip 1 (vây mà chưa đánh):** cảnh rộng tĩnh thành Trà Lân khổng lồ trên núi, tường cao vượt đầu người, nghĩa quân vây thành như vành đai nhỏ xíu dưới chân → cai đội chỉnh cổ áo, dúi lá thư viền son cho Anh Tư (vui nhẹ) → Anh Tư một mình đi qua lối đất, lên trước cổng thành, máy bám sau lưng, dừng ngước nhìn cổng cao.
-- **Clip 2 (mở cửa thành):** cổng thành từ từ mở, quân Cầm Bành trong thành bỏ giáo bước ra → Lê Lợi sau lưng, xa, đứng giữa hàng nghĩa quân phía dưới chân thành → nghĩa quân theo hàng vào cổng, dân đem thóc, trâu ra đón, cẩu lên.
+- **Clip 2 (mở cửa thành):** cổng thành từ từ mở, quân Cầm Bành trong thành bỏ giáo bước ra → Lê Lợi sau lưng, xa, đứng giữa hàng nghĩa quân phía dưới chân thành → nghĩa quân theo hàng vào cổng, dân đem thóc, trâu ra đón → máy theo sát vào cổng, dừng ở Anh Tư nhận thúng thóc, cúi đầu.
 - **Vật son:** lá thư viền son.
 - **Cảnh đinh:** cổng thành Trà Lân cao lớn từ từ mở, quân giữ thành bước ra.
 - **Tập thường:** không nhạc, không cờ; được vui nhẹ ở đoạn cai đội.
 - **Nhân vật thật:** Lê Lợi chỉ thấy từ sau lưng, xa, nói 6 chữ (lời hư cấu). Cầm Bành chỉ được nhắc tên, không lên hình.
-- **Kỹ thuật quay:** cảnh rộng tĩnh lập thành (không vừa bay vừa nhảy thời gian); máy bám lưng Anh Tư; máy ngước nhìn cổng; máy lùi chậm khi cổng mở; cẩu lên kết. Mỗi cú một việc, không dồn.
+- **Kỹ thuật quay:** cảnh rộng tĩnh lập thành (không vừa bay vừa nhảy thời gian); máy bám lưng Anh Tư; máy ngước nhìn cổng; máy lùi chậm khi cổng mở; máy theo sát vào cổng, dừng ở Anh Tư nhận thóc (không cẩu-lên kết). Mỗi cú một việc, không dồn.
 
 **Ai vây ai giữ (VERY IMPORTANT, sửa theo góp ý 20/12):** nghĩa quân Lam Sơn chỉ ở NGOÀI và DƯỚI chân thành, trong vành đai trại vây; người đứng trên tường và trong thành là quân Cầm Bành (theo Minh). Không để nghĩa quân đứng trên tường hay trong thành cho tới khi cổng mở ở clip 2. Thành phải to lớn, tường cao gấp nhiều lần người.
 
@@ -42,12 +42,12 @@
 
 | Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
-| 1 | 0–10 | Cảnh rộng tĩnh: thành Trà Lân khổng lồ trên núi, vành đai trại vây nhỏ xíu dưới chân | Dẫn chuyện | Cuối năm một nghìn bốn trăm hai mươi tư, nghĩa quân vây thành Trà Lân, nơi Cầm Bành cố thủ. | 19 |
+| 1 | 0–10 | Cảnh rộng tĩnh: thành Trà Lân khổng lồ trên núi, vành đai trại vây nhỏ xíu dưới chân | Dẫn chuyện | Viện binh vừa bị đánh tan ở Khả Lưu. Nghĩa quân vây chặt thành Trà Lân, nơi Cầm Bành cố thủ. | 21 |
 | 1 | 10–20 | 😄 Trong trại vây dưới chân thành: cai đội chỉnh cổ áo Anh Tư, dúi lá thư viền son | Cai đội | Đưa thư thì đi thẳng lưng lên. Run thì run trong bụng, đừng để run ra đến tay. | 18 |
 | 1 | 20–30 | Anh Tư một mình đi lên lối đất trước cổng cao, máy bám sau lưng → **khung giao** | Dẫn chuyện | Lê Lợi không đánh gấp, sai người mang thư vào thành chiêu dụ Cầm Bành. | 15 |
 | 2 | 0–10 | **Khung giao** → cổng cao từ từ mở, quân Cầm Bành trong thành bỏ giáo bước ra | Dẫn chuyện | Viện binh không tới, Cầm Bành mở cửa thành ra hàng. Nghĩa quân vào thành mà không động tới dân. | 20 |
 | 2 | 10–20 | Dưới chân thành, Lê Lợi sau lưng, xa, trước hàng nghĩa quân đứng ngoài | Lê Lợi (quay lưng) | Vào thành cho có hàng lối. Không ai được lấy của dân một thứ gì. Được lòng dân mới giữ được thành. | 23 |
-| 2 | 20–30 | Nghĩa quân theo hàng vào cổng; dân đem thóc, trâu ra đón; cẩu lên | Dẫn chuyện | Bình Ngô đại cáo chép: miền Trà Lân trúc chẻ tro bay. | 12 |
+| 2 | 20–30 | Nghĩa quân vào cổng; máy theo sát dừng ở Anh Tư nhận thóc dân đón | Dẫn chuyện | Bình Ngô đại cáo chép: miền Trà Lân trúc chẻ tro bay. | 12 |
 
 **Hook:** `Một lá thư / mở một thành` · dự phòng: `Không đánh / mà thành mở`
 
@@ -85,7 +85,7 @@ HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is a low angle behind Anh Tư, 
 20-30s: hard cut, the camera follows close behind Anh Tư, alone, as he climbs the earth path up toward the gate and the walls rise huge above him; the besieging line stays far behind and below him; at 27s he stops at the foot of the gate and looks up; the handoff frame.
 
 Audio, in Vietnamese, one speaker at a time:
-0.8-9.0s, the narrator, off screen, exactly: "Cuối năm một nghìn bốn trăm hai mươi tư, nghĩa quân vây thành Trà Lân, nơi Cầm Bành cố thủ." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
+0.8-9.0s, the narrator, off screen, exactly: "Viện binh vừa bị đánh tan ở Khả Lưu. Nghĩa quân vây chặt thành Trà Lân, nơi Cầm Bành cố thủ." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
 10.4-17.5s, the squad leader, gruff but kind, exactly: "Đưa thư thì đi thẳng lưng lên. Run thì run trong bụng, đừng để run ra đến tay." A rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
 20.8-26.0s, the narrator, off screen, exactly: "Lê Lợi không đánh gấp, sai người mang thư vào thành chiêu dụ Cầm Bành." Same narrator voice.
 Nobody speaks after 26s.
@@ -109,7 +109,7 @@ HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still; at 1s the great g
 
 0-10s: the huge gate swings slowly open above Anh Tư; from inside, Cầm Bành's defenders file out with empty hands and lay their spears on the ground; the camera pulls back and down past Anh Tư to show the besiegers' line waiting far below at the foot of the walls.
 10-20s: hard cut, wide and low at the foot of the walls: in front of the long Lam Sơn line, small and far, the leader stands with his back to us, one hand raised palm out; the line stays still, nobody rushes the gate.
-20-30s: hard cut, morning: the Lam Sơn fighters walk up in an orderly file through the open gate; just inside, townspeople bring baskets of rice and lead a buffalo to them, Anh Tư accepts a basket and bows; the camera cranes slowly up above the gate tower and the long walls on the ridge, the Lam River shining far below; hold the last second.
+20-30s: hard cut, morning: the Lam Sơn fighters walk up in an orderly file through the open gate; the camera drifts forward low with them through the gateway, past townspeople bringing baskets of rice and leading a buffalo, and settles close on Anh Tư as he takes a basket in both hands and bows; behind him the open gate and the long ridge wall; hold the last second.
 
 Audio, in Vietnamese, one speaker at a time:
 1.4-9.4s, the narrator, off screen, exactly: "Viện binh không tới, Cầm Bành mở cửa thành ra hàng. Nghĩa quân vào thành mà không động tới dân." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
