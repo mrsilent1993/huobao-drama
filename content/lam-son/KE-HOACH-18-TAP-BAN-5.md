@@ -55,8 +55,8 @@ Trailer "Mười chín người" 21h thứ Ba 29/12. Tập nhỏ 12h, tập chí
 | 5 · CN 3/1 | Ống cơm lam | Người mặc áo bào | ⚔ | áo bào son | Lê Lai hô | ✅ bản 5 (`ls-n4`, `ls-c4`) |
 | 6 · T2 4/1 | Canh hai đầu 🐆 (khung cố định, lia một cú) | Hai con sông, một đường lui | ⚔ | ống tên sơn đỏ | Lê Lợi hô, bóng xa | ✅ bản 5 (`ls-c5`) |
 | 7 · T3 5/1 | Vác lương qua đèo 🐆 (tilt-shift) | Kẹp giữa hai đầu | ⚔ | dải vải đỏ buộc cổ tay | Lê Lợi hô | ✅ bản 5 (`ls-c6`) |
-| 8 · T4 6/1 | Trồng lúa mùa hòa 🐆 (tracking ngang ruộng) | Cấy lúa, mài giáo | thường | dây đỏ buộc cán giáo | Nguyễn Trãi viết thư | 🔁 viết lại |
-| 9 · T5 7/1 | Thổi bễ lò rèn 🐆 (cận lửa, âm thanh bễ) | Về núi cũ, đánh trận mới | ⚔ | hòn đá mài đỏ | Lê Lợi trước lò rèn | ⏳ |
+| 8 · T4 6/1 | Trồng lúa mùa hòa 🐆 (tracking ngang ruộng) | Cấy lúa, mài giáo | thường | dây đỏ buộc cán giáo | Nguyễn Trãi viết thư | ✅ bản 5 (`ls-c7`) |
+| 9 · T5 7/1 | Thổi bễ lò rèn 🐆 (cận lửa, âm thanh bễ) | Về núi cũ, đánh trận mới | ⚔ | hòn đá mài đỏ | Lê Lợi trước lò rèn | ✅ bản 5 (`ls-c8`) |
 | 10 · T6 8/1 | Gùi cơm đất Nghệ 🐆 (đối xứng tỉnh bơ) | Lửa trại bỏ không | ⚔ | lửa trại | Nguyễn Chích bàn kế | 🔁 viết lại |
 | 11 · T7 9/1 | Thư ướt chữ (FPV bè giấy) | Thư dụ Cầm Bành | thường | lá thư viền son | Lê Lợi ra lệnh | ⏳ |
 | 12 · CN 10/1 | Say sóng trên thuyền chiến 🐆 (máy lắc theo sóng) | Bỏ chỗ rắn, đánh chỗ mềm | ⚔ | buồm nhuộm đỏ | Trần Nguyên Hãn hô | ⏳ |
@@ -212,12 +212,12 @@ Sử: bị vây ở Khôi Huyện (sách ghi 1422 hoặc 1423, lời dẫn khôn
 
 | Clip · đoạn | Cảnh + kỹ thuật | Người nói | Lời | Chữ |
 |---|---|---|---|---|
-| 1 · 0–10 | Cận cây mạ, kéo ra flycam ruộng Lam Sơn xanh tới chân núi | Dẫn chuyện | "Năm một nghìn bốn trăm hai mươi ba, Lê Lợi sai Lê Trăn sang giảng hòa, quân về ruộng cấy lúa, tích lương." | 23 |
+| 1 · 0–10 | Cận cây mạ, kéo ra flycam ruộng Lam Sơn xanh tới chân núi | Dẫn chuyện | "Lê Lợi sai Lê Trăn sang trại giặc giảng hòa. Nghĩa quân về ruộng, cấy lúa tích lương." | 18 |
 | 1 · 10–20 | 😄 Cai đội đi dọc bờ ruộng soi hàng mạ | Cai đội | "Cấy thẳng vào, mạ nghiêng là mất mặt tao. Lúa nhà tao cũng phải có kỷ luật." | 17 |
 | 1 · 20–30 | 😄 Đêm trong lều, Anh Tư giấu cán giáo dây đỏ vào bó rơm | Anh Tư | "Ngày cấy lúa, đêm giấu giáo trong rơm. Rơm ngứa muốn kêu, em phải ôm chặt cho nó im." | 19 |
 | 2 · 0–10 | Nguyễn Trãi **sau lưng**, tay cầm bút bên ngọn đèn | Nguyễn Trãi | "Lời thư phải mềm, giáo phải sắc." | 7 |
-| 2 · 10–20 | Hàng ngà voi lễ vật đi về phía đồn giặc | Dẫn chuyện | "Thư cầu hòa lời lẽ nhún nhường. Giặc tưởng nghĩa quân đã mệt, đâu biết lò rèn đỏ lửa suốt đêm." | 21 |
-| 2 · 20–30 | Phơi sáng kép ruộng lúa và doanh trại, cẩu cao | Anh Tư | "Hòa được hai năm, bụng em cũng hòa theo. Nhưng giáo trong rơm thì chưa ngủ ngày nào." | 18 |
+| 2 · 10–20 | Đoàn khiêng hòm lễ vật đi về phía đồn giặc | Dẫn chuyện | "Thư cầu hòa lời lẽ nhún nhường. Giặc tưởng nghĩa quân đã mệt, đâu biết lò rèn vẫn đỏ." | 19 |
+| 2 · 20–30 | Phơi sáng kép ruộng lúa và doanh trại, cẩu cao | Anh Tư | "Hòa được hơn một năm, bụng em cũng hòa theo. Nhưng giáo trong rơm thì chưa ngủ ngày nào." | 18 |
 
 Sử: năm 1423 Lê Lợi sai Lê Vận, Lê Trăn đi giảng hòa (*Toàn thư*, *Việt Nam sử lược*); thư từ trong *Quân trung từ mệnh tập* (mức B). Câu của Nguyễn Trãi là hư cấu.
 
@@ -241,7 +241,7 @@ Sử: năm 1423 Lê Lợi sai Lê Vận, Lê Trăn đi giảng hòa (*Toàn thư
 | 1 · 20–30 | Hàng quân tập giáo, bóng dài, nhạc dâng | — | (nhạc, búa rèn) | — |
 | 2 · 0–10 | ⚔ Đêm, đồn Đa Căng, máy thấp sát đất, đoàn người tràn tới cổng | Cai đội (hô) | "Phá cổng!" | 2 |
 | 2 · 10–20 | ⚔ Quay chậm cổng đồn vỡ, lửa bùng, giặc chạy dạt | — | (nhạc, tiếng hô trận) | — |
-| 2 · 20–30 | Bình minh, đoàn quân xuôi nam, cẩu lên | Dẫn chuyện | "Ngày hai mươi tháng Chín năm một nghìn bốn trăm hai mươi tư, nghĩa quân đánh úp thành Đa Căng." | 20 |
+| 2 · 20–30 | Bình minh, đoàn quân xuôi nam, cẩu lên | Dẫn chuyện | "Mùa thu năm một nghìn bốn trăm hai mươi tư, nghĩa quân bất ngờ đánh thành Đa Căng." | 17 |
 
 Sử: quân Minh giữ Lê Trăn, Lê Lợi tuyệt giao; ngày 20 tháng 9 âm lịch 1424 đánh úp thành Đa Căng (*Toàn thư*, mức A). Câu của Lê Lợi là hư cấu.
 

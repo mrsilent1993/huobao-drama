@@ -1,0 +1,7 @@
+# Dựng: python3 ../tools/tiktok.py ls-c7-cay-lua-mai-giao.plan.txt ls-c7-cay-lua-mai-giao.mp4  (bản 5: hai clip 30 giây, tập thường, không nhạc, không cờ; chỗ giao là cảnh qua cửa lều sang ngọn đèn: cắt thẳng, không nối mờ, không chữ mốc đầu clip 2; không phụ đề, không câu cuối)
+hook: Ngoài hòa thân / trong mài giáo
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: fade 0.4
+
+clip: ls-c7-cay-lua-mai-giao-1.mp4 | Lam Sơn · năm 1423
+clip: ls-c7-cay-lua-mai-giao-2.mp4 |  | chuyen=cat

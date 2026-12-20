@@ -80,8 +80,8 @@ Cả 20 tập đã có kịch bản bản 2. Chi tiết hook và tên file: `mon
 | Chủ Nhật 3/1 | Nhỏ 5 · Ống cơm lam | Chính 5 · Người mặc áo bào | ⚔ | ✅ bản 5 `ls-n4`, `ls-c4` |
 | Thứ Hai 4/1 | Nhỏ 6 · Canh hai đầu 🐆 | Chính 6 · Hai con sông, một đường lui | ⚔ | ✅ bản 5 `ls-c5` (nhỏ chưa làm) |
 | Thứ Ba 5/1 | Nhỏ 7 · Vác lương qua đèo 🐆 | Chính 7 · Kẹp giữa hai đầu | ⚔ | ✅ bản 5 `ls-c6` (nhỏ chưa làm) |
-| Thứ Tư 6/1 | Nhỏ 8 · Trồng lúa mùa hòa 🐆 | Chính 8 · Cấy lúa, mài giáo | thường | 🔁 |
-| Thứ Năm 7/1 | Nhỏ 9 · Thổi bễ lò rèn 🐆 | Chính 9 · Về núi cũ, đánh trận mới | ⚔ | ⏳ |
+| Thứ Tư 6/1 | Nhỏ 8 · Trồng lúa mùa hòa 🐆 | Chính 8 · Cấy lúa, mài giáo | thường | ✅ bản 5 `ls-c7` (nhỏ chưa làm) |
+| Thứ Năm 7/1 | Nhỏ 9 · Thổi bễ lò rèn 🐆 | Chính 9 · Về núi cũ, đánh trận mới | ⚔ | ✅ bản 5 `ls-c8` (nhỏ chưa làm) |
 | Thứ Sáu 8/1 | Nhỏ 10 · Gùi cơm đất Nghệ 🐆 | Chính 10 · Lửa trại bỏ không | ⚔ | 🔁 |
 | Thứ Bảy 9/1 | Nhỏ 11 · Thư ướt chữ | Chính 11 · Thư dụ Cầm Bành | thường | ⏳ |
 | Chủ Nhật 10/1 | Nhỏ 12 · Say sóng trên thuyền chiến 🐆 | Chính 12 · Bỏ chỗ rắn, đánh chỗ mềm | ⚔ | ⏳ |
