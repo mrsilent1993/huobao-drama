@@ -61,3 +61,8 @@ desktop/resources/
 
 # Video Muse tạo trên máy anh (không commit)
 content/nhu-nguyet-1077/muse/
+
+# Tài khoản/cookie nhạy cảm, không bao giờ commit
+content/acc-*.xlsx
+content/**/acc-*.xlsx
+*cookie*.xlsx
