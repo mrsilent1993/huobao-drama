@@ -1,35 +1,38 @@
 SHORT = {'slug': 'roman-101',
- 'title_vi': 'POV lính La Mã hành quân vào Dacia, năm 101 (20 giây)',
+ 'title_vi': 'POV lính La Mã hành quân vào Dacia, năm 101 (20 giây, một cú máy liền)',
  'pov': True,
  'head': 'photorealistic cinematic historical epic, first-person POV of a Roman legionary marching in a column on a '
          "dirt road near the lower Danube in spring 101 AD, Emperor Trajan's march into Dacia.",
  'style': 'photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain.',
  'clips': [{'beats': [('0-3s',
-                       'Looking down: the right hand grips a pilum (a javelin with a long thin iron shank); the left '
-                       'forearm holds a large curved red rectangular shield painted with golden wings and lightning '
-                       'bolts; hobnailed caligae sandals march in step on the dusty road.'),
+                       'Mid-action: hobnailed sandals march in step on a dusty road; the right hand grips a pilum, '
+                       'the left forearm holds a large curved red shield with golden wings and lightning bolts.'),
                       ('3-7s',
-                       'The view rises to eye level: a long column of legionaries ahead in segmented plate armour, '
-                       'red tunics and helmets with cheek guards, each carrying a pack on a pole over the shoulder; '
-                       'a centurion with a sideways crest on his helmet marches on foot beside the column; the '
-                       'golden eagle standard is carried high at the front.'),
+                       'The view rises to eye level: a column of thousands of legionaries in segmented plate armour '
+                       'stretches ahead along the road, packs on poles; a centurion marches on foot beside it; the '
+                       'golden eagle standard high at the front.'),
                       ('7-10s',
-                       'Slow pan right across the column toward green hills and a wide river; dust rising behind the '
-                       'column; golden morning light.')],
-            'camera': 'Handheld first-person at eye height with a gentle marching sway; golden morning side light; '
-                      'dust in the air.'},
-           {'beats': [('0-4s',
-                       'The column halts on a grassy hilltop; the POV hands drop the pack pole; legionaries dig a '
-                       'ditch with short pick-axes and set sharpened wooden stakes along a fresh earth rampart.'),
-                      ('4-7s',
-                       'Fast motion: rows of brown leather tents rise in perfectly straight lines, campfires are '
-                       'lit, soldiers stir porridge in bronze pots.'),
-                      ('7-10s',
-                       'The camera rises smoothly to a high wide view: the finished square marching camp on the hill '
-                       'at sunset, straight streets of tents, the eagle standard silhouetted against an orange '
+                       'The road crests a hill: a vast green valley with a wide river opens below; dust rising '
+                       'behind the whole column.')],
+            'camera': 'Handheld first-person at eye height with a gentle marching sway. Golden morning side light; '
+                      'dust in the air from the marching feet.'},
+           {'beats': [('0-3s',
+                       'The column halts on a grassy plateau; the POV drops the pack pole; everyone grabs a short '
+                       'pick-axe.'),
+                      ('3-6s',
+                       'Time-lapse inside the shot: a deep ditch is dug around a huge square, an earth rampart with '
+                       'sharpened stakes rises, rows of leather tents pop up in perfectly straight lines.'),
+                      ('6-10s',
+                       'Time slows at sunset; the camera rises from behind the POV shoulder: the finished square '
+                       'camp, smoke from hundreds of campfires, the eagle standard silhouetted against an orange '
                        'sky.')],
-            'camera': 'From first-person eye level, then a smooth crane up to a high angle wide shot; warm sunset '
-                      'backlight; smoke from the campfires.'}],
+            'camera': 'Time-lapse inside the shot, done right: the camera keeps moving smoothly while clouds race, '
+                      'shadows sweep and the work happens piece by piece; nothing melts, slides or morphs into '
+                      'place; then time slows back to real speed. Then Crane up, done right: the camera rises and '
+                      'eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground '
+                      'anchor at the start so the parallax proves the height; never fake it with a tilt-up, a '
+                      'zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, '
+                      'long directional shadows.'}],
  'hook': '20 miles a day.\\NThen build a fort.',
  'end_text': 'Every night\\Nof the campaign.',
  'post': 'Roman legionaries marched 20 miles a day. Then built a fort before they slept.\n'
@@ -56,4 +59,5 @@ SHORT = {'slug': 'roman-101',
  'lines': [{'clip': 1, 't': (0.5, 3.5), 'lang': 'en', 'text': 'Spring, 101. Trajan is marching us north.'},
            {'clip': 1, 't': (5.5, 8), 'lang': 'en', 'text': 'Twenty miles. Every single day.'},
            {'clip': 2, 't': (0.5, 1.5), 'lang': 'la', 'text': 'Consistite!', 'sub': '[Halt!]'},
-           {'clip': 2, 't': (6, 9.5), 'lang': 'en', 'text': 'Then we dig a fort before we sleep.'}]}
+           {'clip': 2, 't': (6, 9.5), 'lang': 'en', 'text': 'Then we dig a fort before we sleep.'}],
+ 'continuous': True}

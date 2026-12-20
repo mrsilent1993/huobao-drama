@@ -1,4 +1,4 @@
-# La Mã tập 22: Lính lê dương bị cấm cưới vợ (20 giây)
+# La Mã tập 22: Lính lê dương bị cấm cưới vợ (20 giây, một cú máy liền)
 
 **Chữ mở (0–2,6 giây, hậu kỳ chèn):** 25 years in the army.\NMarriage? Illegal.  
 **Chữ kết (3,5 giây cuối):** Ban lifted in 197 AD.\NToo late for me.  
@@ -17,17 +17,17 @@
 
 ```
 Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), at dusk at the gate of a legionary fortress on the Rhine frontier, around 100 AD; adults only.
-Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.
 
 0-3s: Mid-action: the POV hand presses a small bronze brooch into a woman's open hand across a low wooden fence; her fingers close around it.
 3-7s: The view lifts: the civilian village just outside the fortress walls, timber houses and small shops, smoke from cooking fires; the woman, an adult in a long dark wool dress and shawl, smiles from the doorway of a small house.
-7-10s: A horn call; the POV turns toward the fortress gate where two guards stand with torches; the gate begins to swing shut.
-10-14s: The POV walks back in through the gate as the heavy wooden doors close behind; a last glance over the shoulder at the village lights.
-14-17s: Inside a barrack room, tent-mates sit on bunks playing dice by a small lamp; one raises an eyebrow and grins at the POV.
-17-20s: Crane up from behind the POV shoulder over the fortress wall: the fortress on one side, the village with its warm windows on the other, at golden hour.
+7-10s: A horn call; the POV turns and walks toward the fortress gate where two guards stand with torches.
+10-13s: The POV walks in through the gate as the heavy wooden doors swing shut behind; a last glance over the shoulder at the village lights.
+13-16s: Along the fortress street, barrack windows glow; through one, tent-mates play dice by a lamp and one grins at the POV.
+16-20s: The camera rises from behind the POV shoulder over the fortress wall: the fortress on one side, the village with its warm windows on the other.
 
-Camera 0-10s: Handheld first-person at eye level; warm dusk light, torchlight at the gate; smoke from the village cooking fires.
-Camera 10-20s: First-person walking at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera 0-10s: Handheld first-person at eye level, then walking. Warm dusk light, torchlight at the gate; smoke from the village cooking fires.
+Camera 10-20s: First-person walk. Steadicam, done right: the camera floats forward at a real human gait, smooth, no footfall shake, no handheld tremor, no weightless drift; foreground, midground and background each have their own small action at the same time. Then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -53,9 +53,9 @@ Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first
 
 0-3s: Mid-action: the POV hand presses a small bronze brooch into a woman's open hand across a low wooden fence; her fingers close around it.
 3-7s: The view lifts: the civilian village just outside the fortress walls, timber houses and small shops, smoke from cooking fires; the woman, an adult in a long dark wool dress and shawl, smiles from the doorway of a small house.
-7-10s: A horn call; the POV turns toward the fortress gate where two guards stand with torches; the gate begins to swing shut.
+7-10s: A horn call; the POV turns and walks toward the fortress gate where two guards stand with torches.
 
-Camera: Handheld first-person at eye level; warm dusk light, torchlight at the gate; smoke from the village cooking fires.
+Camera: Handheld first-person at eye level, then walking. Warm dusk light, torchlight at the gate; smoke from the village cooking fires.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -74,11 +74,11 @@ Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), at dusk at the gate of a legionary fortress on the Rhine frontier, around 100 AD; adults only. Continue seamlessly from the attached start frame.
 
-0-4s: The POV walks back in through the gate as the heavy wooden doors close behind; a last glance over the shoulder at the village lights.
-4-7s: Inside a barrack room, tent-mates sit on bunks playing dice by a small lamp; one raises an eyebrow and grins at the POV.
-7-10s: Crane up from behind the POV shoulder over the fortress wall: the fortress on one side, the village with its warm windows on the other, at golden hour.
+0-3s: The POV walks in through the gate as the heavy wooden doors swing shut behind; a last glance over the shoulder at the village lights.
+3-6s: Along the fortress street, barrack windows glow; through one, tent-mates play dice by a lamp and one grins at the POV.
+6-10s: The camera rises from behind the POV shoulder over the fortress wall: the fortress on one side, the village with its warm windows on the other.
 
-Camera: First-person walking at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera: First-person walk. Steadicam, done right: the camera floats forward at a real human gait, smooth, no footfall shake, no handheld tremor, no weightless drift; foreground, midground and background each have their own small action at the same time. Then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

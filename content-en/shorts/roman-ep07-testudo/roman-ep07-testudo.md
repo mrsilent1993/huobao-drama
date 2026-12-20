@@ -1,4 +1,4 @@
-# La Mã tập 7: Bên trong đội hình rùa (20 giây)
+# La Mã tập 7: Bên trong đội hình rùa (20 giây, một cú máy liền)
 
 **Chữ mở (0–2,6 giây, hậu kỳ chèn):** 30 men. One shell.\NZero visibility.  
 **Chữ kết (3,5 giây cuối):** Shields overhead.\NWalk as one.  
@@ -17,17 +17,17 @@
 
 ```
 Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, a drill on the training field outside a legionary fortress, no enemy, no fighting.
-Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.
 
-0-3s: Darkness and thin slits of sunlight: the POV hands hold a large curved red rectangular shield overhead; shields of the men around overlap like roof tiles.
-3-7s: Inside the formation: helmets and shoulders of soldiers packed close, breathing hard, everyone stepping in time; light flickers through the gaps.
-7-10s: A muffled shout from outside; every shield shifts and locks tighter, the gaps close, and the space goes almost dark.
-10-14s: The order to break: the overhead shields lift, daylight floods in, the POV blinks and looks out across the field.
-14-17s: Ahead, another unit of about thirty soldiers forms its own tortoise and walks as one block toward a wooden practice wall, red shields on the front, sides and overhead like a shell; a centurion with a sideways crested helmet walks beside it.
-17-20s: Crane up over the field: the shell of shields gleaming at golden hour, other units drilling in the distance, the fortress rampart behind.
+0-3s: Mid-action: darkness and thin slits of sunlight; the POV hands hold a large curved red shield overhead; the shields around overlap like roof tiles.
+3-7s: Inside the formation: helmets and shoulders packed close, breathing hard, everyone stepping in time; light flickers through the gaps.
+7-10s: A muffled shout from outside; every shield shifts and locks tighter; the space goes almost dark.
+10-13s: The order to break: the overhead shields lift, daylight floods in, the POV blinks and looks out.
+13-16s: Across the huge field, ten other units of about thirty men each form their own tortoises and advance as one, red shells of shields moving in rows.
+16-20s: The camera rises from behind the POV shoulder: the whole field of moving shield-shells gleaming, the fortress rampart behind.
 
-Camera 0-10s: Handheld first-person in a cramped space, stepping in time; hard sun leaking through gaps between shields; dust kicked up by the feet.
-Camera 10-20s: First-person at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera 0-10s: Handheld first-person in a cramped space, stepping in time. Hard sun leaking through the gaps; dust kicked up by the feet.
+Camera 10-20s: First-person at eye level, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -51,11 +51,11 @@ The video ends exactly at 20 seconds on the final wide shot, stable and clean.
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, a drill on the training field outside a legionary fortress, no enemy, no fighting.
 
-0-3s: Darkness and thin slits of sunlight: the POV hands hold a large curved red rectangular shield overhead; shields of the men around overlap like roof tiles.
-3-7s: Inside the formation: helmets and shoulders of soldiers packed close, breathing hard, everyone stepping in time; light flickers through the gaps.
-7-10s: A muffled shout from outside; every shield shifts and locks tighter, the gaps close, and the space goes almost dark.
+0-3s: Mid-action: darkness and thin slits of sunlight; the POV hands hold a large curved red shield overhead; the shields around overlap like roof tiles.
+3-7s: Inside the formation: helmets and shoulders packed close, breathing hard, everyone stepping in time; light flickers through the gaps.
+7-10s: A muffled shout from outside; every shield shifts and locks tighter; the space goes almost dark.
 
-Camera: Handheld first-person in a cramped space, stepping in time; hard sun leaking through gaps between shields; dust kicked up by the feet.
+Camera: Handheld first-person in a cramped space, stepping in time. Hard sun leaking through the gaps; dust kicked up by the feet.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -74,11 +74,11 @@ Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, a drill on the training field outside a legionary fortress, no enemy, no fighting. Continue seamlessly from the attached start frame.
 
-0-4s: The order to break: the overhead shields lift, daylight floods in, the POV blinks and looks out across the field.
-4-7s: Ahead, another unit of about thirty soldiers forms its own tortoise and walks as one block toward a wooden practice wall, red shields on the front, sides and overhead like a shell; a centurion with a sideways crested helmet walks beside it.
-7-10s: Crane up over the field: the shell of shields gleaming at golden hour, other units drilling in the distance, the fortress rampart behind.
+0-3s: The order to break: the overhead shields lift, daylight floods in, the POV blinks and looks out.
+3-6s: Across the huge field, ten other units of about thirty men each form their own tortoises and advance as one, red shells of shields moving in rows.
+6-10s: The camera rises from behind the POV shoulder: the whole field of moving shield-shells gleaming, the fortress rampart behind.
 
-Camera: First-person at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera: First-person at eye level, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

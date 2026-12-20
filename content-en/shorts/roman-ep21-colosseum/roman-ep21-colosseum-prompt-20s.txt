@@ -1,16 +1,16 @@
 ===== ONE 20-SECOND CLIP (roman-ep21-colosseum.mp4) =====
 Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) on leave in Rome, entering the Colosseum on a morning before the games, around 100 AD; no fighting shown.
-Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.
 
 0-3s: Mid-action: the POV climbs steep stone stairs inside a dim vaulted corridor packed with people in tunics and togas; light ahead at the top.
 3-7s: The POV steps out of a dark archway into blinding light: the giant oval bowl of the Colosseum opens up, tens of thousands of spectators filling the tiers.
-7-10s: The POV looks down: the empty sand floor of the arena far below, workers raking it smooth; huge canvas awnings stretched overhead casting shade.
-10-14s: The POV squeezes onto a stone bench high up among cheering spectators; a man next to him offers roasted chickpeas from a small cloth bag.
-14-17s: Across the bowl: marble seats of the senators at the bottom, wooden seats at the top, a sea of people.
-17-20s: Crane up from behind the POV shoulder and out over the rim: the whole Colosseum and the city of Rome around it, at golden hour.
+7-10s: The POV looks down: the empty sand floor far below being raked smooth; huge canvas awnings stretched overhead casting shade.
+10-13s: The POV squeezes onto a stone bench high up among cheering spectators; a man next to the POV offers roasted chickpeas from a small cloth bag.
+13-16s: Across the bowl: marble seats at the bottom, wooden seats at the top, a sea of people.
+16-20s: The camera rises from behind the POV shoulder and out over the rim: the whole Colosseum and the city of Rome around it.
 
-Camera 0-10s: Handheld first-person climbing, then a slow look around; strong daylight bursting in from the opening; dust in the corridor from the crowd's feet.
-Camera 10-20s: First-person seated at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera 0-10s: First-person climb. Steadicam, done right: the camera floats forward at a real human gait, smooth, no footfall shake, no handheld tremor, no weightless drift; foreground, midground and background each have their own small action at the same time. Strong daylight bursting in from the opening; dust in the corridor from the crowd's feet.
+Camera 10-20s: First-person seated, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

@@ -1,4 +1,4 @@
-# La Mã tập 6: Ngày lĩnh lương, bị trừ gần hết (20 giây)
+# La Mã tập 6: Ngày lĩnh lương, bị trừ gần hết (20 giây, một cú máy liền)
 
 **Chữ mở (0–2,6 giây, hậu kỳ chèn):** Myth: paid in salt.\NReality: worse.  
 **Chữ kết (3,5 giây cuối):** Food, boots, tent fund...\NWelcome to the legion.  
@@ -17,17 +17,17 @@
 
 ```
 Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, payday at the headquarters building of a legionary fortress.
-Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.
 
-0-3s: Close, mid-action: across a wooden table, a hand slides silver coins one by one away from the open palm of the POV; only a few coins are left in it.
-3-7s: The view lifts: a standard-bearer wearing a bear-skin over his helmet sits at the table with wax tablets and stacks of worn silver coins with no readable markings, tapping a tablet; behind the POV, a long queue of soldiers in a stone colonnaded courtyard.
+0-3s: Mid-action, close: across a wooden table, a hand slides silver coins one by one away from the open palm of the POV; only a few are left.
+3-7s: The view lifts: a standard-bearer with a bear-skin over his helmet sits at the table with wax tablets and stacks of worn silver coins with no readable markings, tapping a tablet; behind, a long queue of soldiers in a stone colonnaded courtyard.
 7-10s: The POV fingers close slowly around the few coins left; the standard-bearer is already waving the next soldier forward.
-10-14s: The POV turns away from the table, the closed fist held against the chest.
-14-17s: Behind the table, a strongbox of savings beside the legion's golden eagle standard in a small shrine, guarded by two soldiers.
-17-20s: The POV walks out into the street of the fortress at golden hour, a tent-mate claps the POV on the shoulder and laughs; the camera rises over the rooftops of the barracks.
+10-13s: The POV turns away holding the fist against the chest, passing a strongbox of savings beside the legion's golden eagle standard in a small shrine, guarded by two soldiers.
+13-16s: Out in the fortress street, a tent-mate claps the POV on the shoulder and laughs.
+16-20s: The camera rises from behind the POV shoulder over the rooftops of long barrack blocks, the whole fortress and the river beyond.
 
-Camera 0-10s: Handheld first-person at eye level, close on the hands, then a short tilt up to the table; warm daylight from the open courtyard; dust in the air from the crowd's feet.
-Camera 10-20s: Close first-person on the hand, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera 0-10s: Handheld first-person at eye level, close on the hands, then a short tilt up. Warm daylight from the open courtyard; dust in the air from the crowd's feet.
+Camera 10-20s: First-person walk. Steadicam, done right: the camera floats forward at a real human gait, smooth, no footfall shake, no handheld tremor, no weightless drift; foreground, midground and background each have their own small action at the same time. Then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -51,11 +51,11 @@ The video ends exactly at 20 seconds on the final wide shot, stable and clean.
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, payday at the headquarters building of a legionary fortress.
 
-0-3s: Close, mid-action: across a wooden table, a hand slides silver coins one by one away from the open palm of the POV; only a few coins are left in it.
-3-7s: The view lifts: a standard-bearer wearing a bear-skin over his helmet sits at the table with wax tablets and stacks of worn silver coins with no readable markings, tapping a tablet; behind the POV, a long queue of soldiers in a stone colonnaded courtyard.
+0-3s: Mid-action, close: across a wooden table, a hand slides silver coins one by one away from the open palm of the POV; only a few are left.
+3-7s: The view lifts: a standard-bearer with a bear-skin over his helmet sits at the table with wax tablets and stacks of worn silver coins with no readable markings, tapping a tablet; behind, a long queue of soldiers in a stone colonnaded courtyard.
 7-10s: The POV fingers close slowly around the few coins left; the standard-bearer is already waving the next soldier forward.
 
-Camera: Handheld first-person at eye level, close on the hands, then a short tilt up to the table; warm daylight from the open courtyard; dust in the air from the crowd's feet.
+Camera: Handheld first-person at eye level, close on the hands, then a short tilt up. Warm daylight from the open courtyard; dust in the air from the crowd's feet.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -75,11 +75,11 @@ Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, payday at the headquarters building of a legionary fortress. Continue seamlessly from the attached start frame.
 
-0-4s: The POV turns away from the table, the closed fist held against the chest.
-4-7s: Behind the table, a strongbox of savings beside the legion's golden eagle standard in a small shrine, guarded by two soldiers.
-7-10s: The POV walks out into the street of the fortress at golden hour, a tent-mate claps the POV on the shoulder and laughs; the camera rises over the rooftops of the barracks.
+0-3s: The POV turns away holding the fist against the chest, passing a strongbox of savings beside the legion's golden eagle standard in a small shrine, guarded by two soldiers.
+3-6s: Out in the fortress street, a tent-mate claps the POV on the shoulder and laughs.
+6-10s: The camera rises from behind the POV shoulder over the rooftops of long barrack blocks, the whole fortress and the river beyond.
 
-Camera: Close first-person on the hand, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera: First-person walk. Steadicam, done right: the camera floats forward at a real human gait, smooth, no footfall shake, no handheld tremor, no weightless drift; foreground, midground and background each have their own small action at the same time. Then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

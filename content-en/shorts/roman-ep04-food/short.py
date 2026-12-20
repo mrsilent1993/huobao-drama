@@ -2,33 +2,36 @@ SHORT = {'slug': 'roman-ep04-food',
  'pov': True,
  'style': 'photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO '
           'stirrups, NO modern objects.',
- 'title_vi': 'La Mã tập 4: Bữa ăn của lính, tự xay bột (20 giây)',
+ 'title_vi': 'La Mã tập 4: Bữa ăn của lính, tự xay bột (20 giây, một cú máy liền)',
  'head': 'photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional '
          'character), around 100 AD, inside a marching camp at dawn and dusk.',
  'clips': [{'beats': [('0-3s',
-                       'Looking down: the POV hands turn the wooden handle of a heavy round stone hand-mill set on a '
-                       'cloth; whole wheat grains go in the hole on top, coarse flour spills out around the edge.'),
+                       'Mid-action: the POV hands turn the wooden handle of a heavy round stone hand-mill; wheat '
+                       'grains go in the top, coarse flour spills out around the edge.'),
                       ('3-7s',
                        'Inside a brown leather tent shared by eight soldiers: tunics, packs and helmets hang on the '
-                       'tent poles; two tent-mates sit on the ground, one pours wheat, one yawns.'),
+                       'poles; two tent-mates sit on the ground, one pours wheat, one yawns.'),
                       ('7-10s',
-                       'The POV lifts a small bowl of flour and steps out of the tent: straight rows of leather '
-                       'tents, smoke rising from many small cooking fires in the morning mist.')],
-            'camera': 'Handheld first-person at seated eye height, then rising as the POV stands; soft dawn light '
-                      'through the tent opening; smoke from the cooking fires.'},
-           {'beats': [('0-4s',
-                       'At the fire: the POV hands press dough into flat round loaves and lay them on hot stones '
-                       'beside the embers; a bronze pot of wheat porridge bubbles with steam.'),
-                      ('4-7s',
-                       'The tent-mates sit around the fire: a slab of bacon sizzles on a skewer, a soldier pours '
-                       'sour wine mixed with water from a jug into wooden cups.'),
-                      ('7-10s',
-                       'Crane up from the POV shoulder over the camp at dusk: hundreds of small fires in straight '
-                       'rows, steam and smoke rising, the earth rampart around the camp.')],
-            'camera': 'Close first-person at the fire, then crane up, done right: the camera rises and eases '
-                      'slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor '
-                      'at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above '
-                      'the horizon, warm amber light raking sideways, long directional shadows.'}],
+                       'The POV lifts the bowl of flour and steps out of the tent: straight rows of leather tents, '
+                       'smoke from many small cooking fires in the morning mist.')],
+            'camera': 'Handheld first-person at seated eye height, rising as the POV stands. Soft dawn light through '
+                      'the tent opening; smoke from the cooking fires.'},
+           {'beats': [('0-3s',
+                       'At the fire, the POV hands press dough into flat round loaves and lay them on hot stones; a '
+                       'bronze pot of porridge bubbles with steam.'),
+                      ('3-6s',
+                       'Time-lapse inside the shot to dusk: the tent-mates gather round the fire, a slab of bacon '
+                       'sizzles on a skewer, sour wine poured into wooden cups.'),
+                      ('6-10s',
+                       'The camera rises from behind the POV shoulder over the camp at dusk: hundreds of small fires '
+                       'in straight rows, steam and smoke rising, the earth rampart around it all.')],
+            'camera': 'Time-lapse inside the shot, done right: the camera keeps moving smoothly while clouds race, '
+                      'shadows sweep and the work happens piece by piece; nothing melts, slides or morphs into '
+                      'place; then time slows back to real speed. Then Crane up, done right: the camera rises and '
+                      'eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground '
+                      'anchor at the start so the parallax proves the height; never fake it with a tilt-up, a '
+                      'zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, '
+                      'long directional shadows.'}],
  'hook': 'Roman army dinner?\\NGrind it yourself.',
  'end_text': 'Wheat. Bacon. Sour wine.\\NAgain tomorrow.',
  'post': 'The Roman army had no cooks. You ground your own flour.\n'
@@ -51,4 +54,5 @@ SHORT = {'slug': 'roman-ep04-food',
  'lines': [{'clip': 1, 't': (0.5, 2.5), 'lang': 'en', 'text': 'No cooks in the legion.'},
            {'clip': 1, 't': (6, 8.5), 'lang': 'en', 'text': 'Eight men. One tent. One mill.'},
            {'clip': 2, 't': (0.5, 1.5), 'lang': 'la', 'text': 'Ad cenam!', 'sub': '[Dinner!]'},
-           {'clip': 2, 't': (6, 9.5), 'lang': 'en', 'text': 'Same food tomorrow. And the day after.'}]}
+           {'clip': 2, 't': (6, 9.5), 'lang': 'en', 'text': 'Same food tomorrow. And the day after.'}],
+ 'continuous': True}

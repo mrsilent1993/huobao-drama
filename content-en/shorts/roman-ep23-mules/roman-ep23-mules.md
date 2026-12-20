@@ -1,4 +1,4 @@
-# La Mã tập 23: Vì sao lính La Mã bị gọi là "con la" (20 giây)
+# La Mã tập 23: Vì sao lính La Mã bị gọi là "con la" (20 giây, một cú máy liền)
 
 **Chữ mở (0–2,6 giây, hậu kỳ chèn):** They called Roman soldiers\N“mules”. Here’s why.  
 **Chữ kết (3,5 giây cuối):** Marius’ mules:\Nabout 30 kg each.  
@@ -17,17 +17,17 @@
 
 ```
 Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), packing up and marching out of a camp in the morning, around 100 AD.
-Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.
 
-0-3s: Mid-action: the POV hands lash a bronze cooking pot, a leather bag of grain, a folded cloak, a small saw and a pick-axe onto a T-shaped wooden carrying pole; two sharpened wooden stakes tied on last.
+0-3s: Mid-action: the POV hands lash a bronze cooking pot, a leather bag of grain, a folded cloak, a small saw and a pick-axe onto a T-shaped wooden carrying pole; two sharpened stakes tied on last.
 3-7s: The POV heaves the loaded pole onto the shoulder; the view sways under the weight; tent-mates do the same around a fire pit, groaning.
-7-10s: A real mule walks past the POV led by a soldier, carrying only a rolled-up leather tent, swishing its tail.
-10-14s: The POV marches out through the camp gate in a column; every soldier ahead has the same loaded pole over the shoulder, pots and bags swinging.
-14-17s: The column stretches along a dirt road through green hills, shields on the backs, poles bobbing in rhythm.
-17-20s: Crane up from behind the POV shoulder: the long column of loaded soldiers and a few mules winding into the distance at golden hour.
+7-10s: A real mule walks past led by a soldier, carrying only a rolled-up leather tent, swishing its tail.
+10-13s: The POV marches out through the camp gate in a column; every soldier ahead has the same loaded pole, pots and bags swinging.
+13-16s: The column stretches for miles along a dirt road through green hills, poles bobbing in rhythm.
+16-20s: The camera rises from behind the POV shoulder: the endless column of loaded soldiers and a few mules winding into the distance.
 
-Camera 0-10s: Handheld first-person close on the hands, then a heavy swaying lift; soft morning light; dust from the camp being packed.
-Camera 10-20s: First-person marching at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera 0-10s: Handheld first-person close on the hands, then a heavy swaying lift. Soft morning light; dust from the camp being packed.
+Camera 10-20s: Marching first-person, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -51,11 +51,11 @@ The video ends exactly at 20 seconds on the final wide shot, stable and clean.
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), packing up and marching out of a camp in the morning, around 100 AD.
 
-0-3s: Mid-action: the POV hands lash a bronze cooking pot, a leather bag of grain, a folded cloak, a small saw and a pick-axe onto a T-shaped wooden carrying pole; two sharpened wooden stakes tied on last.
+0-3s: Mid-action: the POV hands lash a bronze cooking pot, a leather bag of grain, a folded cloak, a small saw and a pick-axe onto a T-shaped wooden carrying pole; two sharpened stakes tied on last.
 3-7s: The POV heaves the loaded pole onto the shoulder; the view sways under the weight; tent-mates do the same around a fire pit, groaning.
-7-10s: A real mule walks past the POV led by a soldier, carrying only a rolled-up leather tent, swishing its tail.
+7-10s: A real mule walks past led by a soldier, carrying only a rolled-up leather tent, swishing its tail.
 
-Camera: Handheld first-person close on the hands, then a heavy swaying lift; soft morning light; dust from the camp being packed.
+Camera: Handheld first-person close on the hands, then a heavy swaying lift. Soft morning light; dust from the camp being packed.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -75,11 +75,11 @@ Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), packing up and marching out of a camp in the morning, around 100 AD. Continue seamlessly from the attached start frame.
 
-0-4s: The POV marches out through the camp gate in a column; every soldier ahead has the same loaded pole over the shoulder, pots and bags swinging.
-4-7s: The column stretches along a dirt road through green hills, shields on the backs, poles bobbing in rhythm.
-7-10s: Crane up from behind the POV shoulder: the long column of loaded soldiers and a few mules winding into the distance at golden hour.
+0-3s: The POV marches out through the camp gate in a column; every soldier ahead has the same loaded pole, pots and bags swinging.
+3-6s: The column stretches for miles along a dirt road through green hills, poles bobbing in rhythm.
+6-10s: The camera rises from behind the POV shoulder: the endless column of loaded soldiers and a few mules winding into the distance.
 
-Camera: First-person marching at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera: Marching first-person, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

@@ -1,16 +1,16 @@
 ===== ONE 20-SECOND CLIP (roman-ep05-road.mp4) =====
 Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, in the Iron Gates gorge of the Danube in 100 AD, where Trajan's legions cut a road into the cliff.
-Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.
 
-0-3s: Looking down: the POV hands hammer an iron chisel into grey limestone; stone chips fly; far below, the green Danube rushes through the narrow gorge.
-3-7s: Along the cliff, soldiers in tunics with leather belts cut a narrow ledge into the rock face; square holes are cut into the wall below the ledge.
-7-10s: Two soldiers slide a long heavy wooden beam into one of the square holes so it sticks out over the river like a bracket; a centurion with a sideways crested helmet watches from the ledge.
-10-14s: The POV walks along a finished wooden walkway laid on the beams, planks under the feet, the cliff on the left, the drop to the river on the right.
-14-17s: A long line of soldiers with packs marches along the cliff road ahead, small against the giant rock walls.
-17-20s: The camera rises from behind the POV shoulder over the gorge: the thin road clinging to the cliff for miles through the gorge, tiny marching soldiers, high limestone walls at golden hour.
+0-3s: Mid-action: the POV hands hammer an iron chisel into grey limestone; chips fly; far below, the green Danube rushes through a narrow gorge.
+3-7s: Along the cliff, soldiers cut a narrow ledge into the rock face; square holes are cut into the wall below; two soldiers slide a long wooden beam into a hole so it sticks out over the river.
+7-10s: The POV steps onto a finished stretch: a wooden walkway laid on the beams, planks underfoot, the cliff on the left, the sheer drop on the right.
+10-13s: The POV walks along the walkway; the river roars below between the planks.
+13-16s: Ahead, a long line of soldiers with packs marches along the cliff road, tiny against the giant limestone walls.
+16-20s: The camera rises from behind the POV shoulder and out over the gorge: the thin road clinging to the cliff for miles, tiny marching soldiers, towering walls.
 
-Camera 0-10s: Handheld first-person close on the hands, then looking along the cliff; hard sun from the side; dust from the chisels.
-Camera 10-20s: First-person walking at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera 0-10s: Handheld first-person close on the hands, then walking. Hard sun from the side; dust from the chisels.
+Camera 10-20s: First-person walk. Steadicam, done right: the camera floats forward at a real human gait, smooth, no footfall shake, no handheld tremor, no weightless drift; foreground, midground and background each have their own small action at the same time. Then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

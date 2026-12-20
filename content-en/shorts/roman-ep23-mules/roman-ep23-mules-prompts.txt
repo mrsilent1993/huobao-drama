@@ -1,11 +1,11 @@
 ===== BACKUP CLIP 1 (roman-ep23-mules-1.mp4) =====
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), packing up and marching out of a camp in the morning, around 100 AD.
 
-0-3s: Mid-action: the POV hands lash a bronze cooking pot, a leather bag of grain, a folded cloak, a small saw and a pick-axe onto a T-shaped wooden carrying pole; two sharpened wooden stakes tied on last.
+0-3s: Mid-action: the POV hands lash a bronze cooking pot, a leather bag of grain, a folded cloak, a small saw and a pick-axe onto a T-shaped wooden carrying pole; two sharpened stakes tied on last.
 3-7s: The POV heaves the loaded pole onto the shoulder; the view sways under the weight; tent-mates do the same around a fire pit, groaning.
-7-10s: A real mule walks past the POV led by a soldier, carrying only a rolled-up leather tent, swishing its tail.
+7-10s: A real mule walks past led by a soldier, carrying only a rolled-up leather tent, swishing its tail.
 
-Camera: Handheld first-person close on the hands, then a heavy swaying lift; soft morning light; dust from the camp being packed.
+Camera: Handheld first-person close on the hands, then a heavy swaying lift. Soft morning light; dust from the camp being packed.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -20,11 +20,11 @@ AUDIO RULES: keep the natural sound of the scene under the voice; no music swell
 ===== BACKUP CLIP 2 (roman-ep23-mules-2.mp4) =====
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), packing up and marching out of a camp in the morning, around 100 AD. Continue seamlessly from the attached start frame.
 
-0-4s: The POV marches out through the camp gate in a column; every soldier ahead has the same loaded pole over the shoulder, pots and bags swinging.
-4-7s: The column stretches along a dirt road through green hills, shields on the backs, poles bobbing in rhythm.
-7-10s: Crane up from behind the POV shoulder: the long column of loaded soldiers and a few mules winding into the distance at golden hour.
+0-3s: The POV marches out through the camp gate in a column; every soldier ahead has the same loaded pole, pots and bags swinging.
+3-6s: The column stretches for miles along a dirt road through green hills, poles bobbing in rhythm.
+6-10s: The camera rises from behind the POV shoulder: the endless column of loaded soldiers and a few mules winding into the distance.
 
-Camera: First-person marching at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera: Marching first-person, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

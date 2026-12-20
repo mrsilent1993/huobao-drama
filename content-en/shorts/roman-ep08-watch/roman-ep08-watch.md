@@ -1,4 +1,4 @@
-# La Mã tập 8: Gác đêm trên tường trại (20 giây)
+# La Mã tập 8: Gác đêm trên tường trại (20 giây, một cú máy liền)
 
 **Chữ mở (0–2,6 giây, hậu kỳ chèn):** Sleep on night watch?\NBad idea in Rome.  
 **Chữ kết (3,5 giây cuối):** Four watches a night.\NStay awake.  
@@ -17,17 +17,17 @@
 
 ```
 Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), night watch on the rampart walkway of a legionary fortress on the Rhine frontier, around 100 AD.
-Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.
 
-0-3s: Night: the POV hands grip the top of a wooden palisade; a single torch in an iron holder flickers nearby; beyond the wall, dark forest and river mist under the moon.
-3-7s: The POV looks along the walkway: another sentry far away, a small silhouette by a torch; the fortress below asleep, rows of dark barrack roofs.
-7-10s: Footsteps: a small patrol with a lantern climbs the wooden steps toward the POV; the lead soldier holds out a small blank wooden tablet with no marks on it.
-10-14s: The POV hand takes the blank tablet, turns it over, and hands it back; the patrol soldier nods once.
-14-17s: The patrol walks on along the wall with the lantern, getting smaller; the POV turns back to the dark forest.
-17-20s: Crane up from behind the POV shoulder: the whole fortress at night, tiny torches dotted along the walls, the river glowing in moonlight.
+0-3s: Mid-action, night: the POV hands grip the top of a wooden palisade; a torch flickers nearby; beyond the wall, dark forest and river mist under the moon.
+3-7s: The POV looks along the walkway: another sentry far away by a torch; the fortress below asleep, rows of dark barrack roofs.
+7-10s: Footsteps: a small patrol with a lantern climbs the wooden steps; the lead soldier holds out a small blank wooden tablet with no marks on it.
+10-13s: The POV hand takes the blank tablet, turns it over and hands it back; the patrol soldier nods once.
+13-16s: The patrol walks on along the wall with the lantern, getting smaller; the POV turns back to the dark forest.
+16-20s: The camera rises from behind the POV shoulder: the whole fortress at night, tiny torches dotted along all four walls, the river glowing in moonlight, stars above.
 
-Camera 0-10s: Handheld first-person at eye level, slow and still; moonlight blue with warm torchlight from the torch on the wall; mist from the river at night.
-Camera 10-20s: Close first-person, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Night: moonlight and small warm torch points only.
+Camera 0-10s: Handheld first-person at eye level, slow and still. Blue moonlight with warm torchlight from the torch on the wall; mist from the river.
+Camera 10-20s: First-person at eye level, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Night: moonlight and small warm torch points only; never pitch black, every shape readable.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -51,11 +51,11 @@ The video ends exactly at 20 seconds on the final wide shot, stable and clean.
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), night watch on the rampart walkway of a legionary fortress on the Rhine frontier, around 100 AD.
 
-0-3s: Night: the POV hands grip the top of a wooden palisade; a single torch in an iron holder flickers nearby; beyond the wall, dark forest and river mist under the moon.
-3-7s: The POV looks along the walkway: another sentry far away, a small silhouette by a torch; the fortress below asleep, rows of dark barrack roofs.
-7-10s: Footsteps: a small patrol with a lantern climbs the wooden steps toward the POV; the lead soldier holds out a small blank wooden tablet with no marks on it.
+0-3s: Mid-action, night: the POV hands grip the top of a wooden palisade; a torch flickers nearby; beyond the wall, dark forest and river mist under the moon.
+3-7s: The POV looks along the walkway: another sentry far away by a torch; the fortress below asleep, rows of dark barrack roofs.
+7-10s: Footsteps: a small patrol with a lantern climbs the wooden steps; the lead soldier holds out a small blank wooden tablet with no marks on it.
 
-Camera: Handheld first-person at eye level, slow and still; moonlight blue with warm torchlight from the torch on the wall; mist from the river at night.
+Camera: Handheld first-person at eye level, slow and still. Blue moonlight with warm torchlight from the torch on the wall; mist from the river.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -74,11 +74,11 @@ Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), night watch on the rampart walkway of a legionary fortress on the Rhine frontier, around 100 AD. Continue seamlessly from the attached start frame.
 
-0-4s: The POV hand takes the blank tablet, turns it over, and hands it back; the patrol soldier nods once.
-4-7s: The patrol walks on along the wall with the lantern, getting smaller; the POV turns back to the dark forest.
-7-10s: Crane up from behind the POV shoulder: the whole fortress at night, tiny torches dotted along the walls, the river glowing in moonlight.
+0-3s: The POV hand takes the blank tablet, turns it over and hands it back; the patrol soldier nods once.
+3-6s: The patrol walks on along the wall with the lantern, getting smaller; the POV turns back to the dark forest.
+6-10s: The camera rises from behind the POV shoulder: the whole fortress at night, tiny torches dotted along all four walls, the river glowing in moonlight, stars above.
 
-Camera: Close first-person, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Night: moonlight and small warm torch points only.
+Camera: First-person at eye level, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Night: moonlight and small warm torch points only; never pitch black, every shape readable.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

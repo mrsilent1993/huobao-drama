@@ -1,4 +1,4 @@
-# POV lính La Mã hành quân vào Dacia, năm 101 (20 giây)
+# POV lính La Mã hành quân vào Dacia, năm 101 (20 giây, một cú máy liền)
 
 **Chữ mở (0–2,6 giây, hậu kỳ chèn):** 20 miles a day.\NThen build a fort.  
 **Chữ kết (3,5 giây cuối):** Every night\Nof the campaign.  
@@ -17,17 +17,17 @@
 
 ```
 Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary marching in a column on a dirt road near the lower Danube in spring 101 AD, Emperor Trajan's march into Dacia.
-Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.
 
-0-3s: Looking down: the right hand grips a pilum (a javelin with a long thin iron shank); the left forearm holds a large curved red rectangular shield painted with golden wings and lightning bolts; hobnailed caligae sandals march in step on the dusty road.
-3-7s: The view rises to eye level: a long column of legionaries ahead in segmented plate armour, red tunics and helmets with cheek guards, each carrying a pack on a pole over the shoulder; a centurion with a sideways crest on his helmet marches on foot beside the column; the golden eagle standard is carried high at the front.
-7-10s: Slow pan right across the column toward green hills and a wide river; dust rising behind the column; golden morning light.
-10-14s: The column halts on a grassy hilltop; the POV hands drop the pack pole; legionaries dig a ditch with short pick-axes and set sharpened wooden stakes along a fresh earth rampart.
-14-17s: Fast motion: rows of brown leather tents rise in perfectly straight lines, campfires are lit, soldiers stir porridge in bronze pots.
-17-20s: The camera rises smoothly to a high wide view: the finished square marching camp on the hill at sunset, straight streets of tents, the eagle standard silhouetted against an orange sky.
+0-3s: Mid-action: hobnailed sandals march in step on a dusty road; the right hand grips a pilum, the left forearm holds a large curved red shield with golden wings and lightning bolts.
+3-7s: The view rises to eye level: a column of thousands of legionaries in segmented plate armour stretches ahead along the road, packs on poles; a centurion marches on foot beside it; the golden eagle standard high at the front.
+7-10s: The road crests a hill: a vast green valley with a wide river opens below; dust rising behind the whole column.
+10-13s: The column halts on a grassy plateau; the POV drops the pack pole; everyone grabs a short pick-axe.
+13-16s: Time-lapse inside the shot: a deep ditch is dug around a huge square, an earth rampart with sharpened stakes rises, rows of leather tents pop up in perfectly straight lines.
+16-20s: Time slows at sunset; the camera rises from behind the POV shoulder: the finished square camp, smoke from hundreds of campfires, the eagle standard silhouetted against an orange sky.
 
-Camera 0-10s: Handheld first-person at eye height with a gentle marching sway; golden morning side light; dust in the air.
-Camera 10-20s: From first-person eye level, then a smooth crane up to a high angle wide shot; warm sunset backlight; smoke from the campfires.
+Camera 0-10s: Handheld first-person at eye height with a gentle marching sway. Golden morning side light; dust in the air from the marching feet.
+Camera 10-20s: Time-lapse inside the shot, done right: the camera keeps moving smoothly while clouds race, shadows sweep and the work happens piece by piece; nothing melts, slides or morphs into place; then time slows back to real speed. Then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -51,11 +51,11 @@ The video ends exactly at 20 seconds on the final wide shot, stable and clean.
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary marching in a column on a dirt road near the lower Danube in spring 101 AD, Emperor Trajan's march into Dacia.
 
-0-3s: Looking down: the right hand grips a pilum (a javelin with a long thin iron shank); the left forearm holds a large curved red rectangular shield painted with golden wings and lightning bolts; hobnailed caligae sandals march in step on the dusty road.
-3-7s: The view rises to eye level: a long column of legionaries ahead in segmented plate armour, red tunics and helmets with cheek guards, each carrying a pack on a pole over the shoulder; a centurion with a sideways crest on his helmet marches on foot beside the column; the golden eagle standard is carried high at the front.
-7-10s: Slow pan right across the column toward green hills and a wide river; dust rising behind the column; golden morning light.
+0-3s: Mid-action: hobnailed sandals march in step on a dusty road; the right hand grips a pilum, the left forearm holds a large curved red shield with golden wings and lightning bolts.
+3-7s: The view rises to eye level: a column of thousands of legionaries in segmented plate armour stretches ahead along the road, packs on poles; a centurion marches on foot beside it; the golden eagle standard high at the front.
+7-10s: The road crests a hill: a vast green valley with a wide river opens below; dust rising behind the whole column.
 
-Camera: Handheld first-person at eye height with a gentle marching sway; golden morning side light; dust in the air.
+Camera: Handheld first-person at eye height with a gentle marching sway. Golden morning side light; dust in the air from the marching feet.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -74,11 +74,11 @@ Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-10
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary marching in a column on a dirt road near the lower Danube in spring 101 AD, Emperor Trajan's march into Dacia. Continue seamlessly from the attached start frame.
 
-0-4s: The column halts on a grassy hilltop; the POV hands drop the pack pole; legionaries dig a ditch with short pick-axes and set sharpened wooden stakes along a fresh earth rampart.
-4-7s: Fast motion: rows of brown leather tents rise in perfectly straight lines, campfires are lit, soldiers stir porridge in bronze pots.
-7-10s: The camera rises smoothly to a high wide view: the finished square marching camp on the hill at sunset, straight streets of tents, the eagle standard silhouetted against an orange sky.
+0-3s: The column halts on a grassy plateau; the POV drops the pack pole; everyone grabs a short pick-axe.
+3-6s: Time-lapse inside the shot: a deep ditch is dug around a huge square, an earth rampart with sharpened stakes rises, rows of leather tents pop up in perfectly straight lines.
+6-10s: Time slows at sunset; the camera rises from behind the POV shoulder: the finished square camp, smoke from hundreds of campfires, the eagle standard silhouetted against an orange sky.
 
-Camera: From first-person eye level, then a smooth crane up to a high angle wide shot; warm sunset backlight; smoke from the campfires.
+Camera: Time-lapse inside the shot, done right: the camera keeps moving smoothly while clouds race, shadows sweep and the work happens piece by piece; nothing melts, slides or morphs into place; then time slows back to real speed. Then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

@@ -1,4 +1,4 @@
-# La Mã tập 9: Nhà tắm nóng trong doanh trại (20 giây)
+# La Mã tập 9: Nhà tắm nóng trong doanh trại (20 giây, một cú máy liền)
 
 **Chữ mở (0–2,6 giây, hậu kỳ chèn):** Hot baths on the frontier.\NIn 100 AD.  
 **Chữ kết (3,5 giây cuối):** Caerleon fortress baths:\Nruins still standing.  
@@ -17,17 +17,17 @@
 
 ```
 Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), the bath house inside a legionary fortress in Britain, around 100 AD.
-Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.
 
-0-3s: The POV hands pour olive oil from a small bronze flask onto the forearm, then scrape it off with a curved bronze scraper; steam drifts past.
-3-7s: A large vaulted hall: soldiers in towels sit on stone benches around a big hot pool, steam rising from the water; light falls through high windows.
-7-10s: In a corner two soldiers play a board game with small glass counters on a stone bench, laughing; one rolls bone dice.
-10-14s: The POV steps down stone stairs into the hot pool; the water rises to the chest; ripples, steam.
-14-17s: The POV leans back against the edge and looks up at the vaulted ceiling, steam curling in the window light; tent-mates in the water nearby.
-17-20s: Crane up from behind the POV shoulder and out through a high window: the long bath building with smoke rising from its furnace chimney, the fortress and green hills at golden hour.
+0-3s: Mid-action: the POV hands pour olive oil from a small bronze flask onto the forearm and scrape it off with a curved bronze scraper; steam drifts past.
+3-7s: A vast vaulted hall: soldiers in towels on stone benches around a big hot pool, steam rising from the water, light falling through high windows.
+7-10s: In a corner two soldiers play a board game with glass counters on a stone bench, laughing; one rolls bone dice.
+10-13s: The POV steps down stone stairs into the hot pool; the water rises to the chest; ripples, steam.
+13-16s: The POV leans back and looks up at the vaulted ceiling, steam curling in the window light.
+16-20s: The camera rises from behind the POV shoulder up through the steam and out a high window: the long bath building with smoke from its furnace chimney, the fortress and green hills.
 
-Camera 0-10s: Handheld first-person at seated eye height, then a slow look around the hall; soft daylight shafts from the high windows through the steam rising from the hot pool.
-Camera 10-20s: First-person at water level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera 0-10s: Handheld first-person at seated eye height, then a slow look around. Soft daylight shafts from the high windows through the steam rising from the hot pool.
+Camera 10-20s: First-person at water level, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -51,11 +51,11 @@ The video ends exactly at 20 seconds on the final wide shot, stable and clean.
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), the bath house inside a legionary fortress in Britain, around 100 AD.
 
-0-3s: The POV hands pour olive oil from a small bronze flask onto the forearm, then scrape it off with a curved bronze scraper; steam drifts past.
-3-7s: A large vaulted hall: soldiers in towels sit on stone benches around a big hot pool, steam rising from the water; light falls through high windows.
-7-10s: In a corner two soldiers play a board game with small glass counters on a stone bench, laughing; one rolls bone dice.
+0-3s: Mid-action: the POV hands pour olive oil from a small bronze flask onto the forearm and scrape it off with a curved bronze scraper; steam drifts past.
+3-7s: A vast vaulted hall: soldiers in towels on stone benches around a big hot pool, steam rising from the water, light falling through high windows.
+7-10s: In a corner two soldiers play a board game with glass counters on a stone bench, laughing; one rolls bone dice.
 
-Camera: Handheld first-person at seated eye height, then a slow look around the hall; soft daylight shafts from the high windows through the steam rising from the hot pool.
+Camera: Handheld first-person at seated eye height, then a slow look around. Soft daylight shafts from the high windows through the steam rising from the hot pool.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -74,11 +74,11 @@ Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), the bath house inside a legionary fortress in Britain, around 100 AD. Continue seamlessly from the attached start frame.
 
-0-4s: The POV steps down stone stairs into the hot pool; the water rises to the chest; ripples, steam.
-4-7s: The POV leans back against the edge and looks up at the vaulted ceiling, steam curling in the window light; tent-mates in the water nearby.
-7-10s: Crane up from behind the POV shoulder and out through a high window: the long bath building with smoke rising from its furnace chimney, the fortress and green hills at golden hour.
+0-3s: The POV steps down stone stairs into the hot pool; the water rises to the chest; ripples, steam.
+3-6s: The POV leans back and looks up at the vaulted ceiling, steam curling in the window light.
+6-10s: The camera rises from behind the POV shoulder up through the steam and out a high window: the long bath building with smoke from its furnace chimney, the fortress and green hills.
 
-Camera: First-person at water level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera: First-person at water level, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

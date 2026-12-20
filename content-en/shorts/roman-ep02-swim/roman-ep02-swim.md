@@ -1,4 +1,4 @@
-# La Mã tập 2: Tân binh phải biết bơi (20 giây)
+# La Mã tập 2: Tân binh phải biết bơi (20 giây, một cú máy liền)
 
 **Chữ mở (0–2,6 giây, hậu kỳ chèn):** Can’t swim? Then you\Ncan’t be a legionary.  
 **Chữ kết (3,5 giây cuối):** No bridge? No problem.\NEvery recruit swims.  
@@ -17,17 +17,17 @@
 
 ```
 Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, on the bank of a wide calm side-arm of the Rhine near a legionary fortress, summer.
-Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.
 
-0-3s: Looking down: bare feet step off the muddy bank into cold green river water; the POV hands push the reeds aside; goosebumps on the forearms.
-3-7s: Ahead, a line of recruits in plain off-white loincloths and short tunics wade chest-deep, then start swimming toward the far bank; a centurion in a red cloak with a sideways crested helmet stands on the bank behind, holding a short vine stick.
-7-10s: The POV dives forward and swims: arms stroke through the water in front of the lens, splashes, the far bank with willows and a wooden watchtower coming closer.
-10-14s: The POV hands grab roots on the far bank and pull the body out of the water; dripping arms, other recruits climbing out beside, laughing and panting.
-14-17s: The POV turns back: the whole river, small heads of recruits still swimming in a line, the fortress turf-and-timber rampart on the other side.
-17-20s: Crane up from behind the POV shoulder: the wide river, the fortress, green forest beyond, recruits small on both banks.
+0-3s: Mid-action: bare feet step off a muddy bank into cold green river water; the POV hands push reeds aside; goosebumps on the forearms.
+3-7s: Ahead, a long line of recruits in loincloths and short tunics wade chest-deep, then start swimming toward the far bank of a wide river; a centurion stands on the bank behind.
+7-10s: The POV dives forward and swims: arms stroke through the water in front of the lens, splashes, the lens half in and half out of the water.
+10-13s: The far bank with willows and a wooden watchtower comes closer, stroke by stroke.
+13-16s: The POV hands grab roots and pull the body out; dripping arms; other recruits climb out beside, laughing and panting.
+16-20s: The camera rises from behind the POV shoulder: the wide river, a line of small heads still swimming across, the fortress on the far bank, green forest beyond.
 
-Camera 0-10s: Handheld first-person at water level, the lens half in and half out of the water at the end; soft morning light; mist rising from the river surface at dawn.
-Camera 10-20s: First-person at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera 0-10s: Handheld first-person at water level. Soft dawn light; mist rising from the river surface.
+Camera 10-20s: Swimming first-person continuing, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows. at sunrise, mist burning off the water.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -51,11 +51,11 @@ The video ends exactly at 20 seconds on the final wide shot, stable and clean.
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, on the bank of a wide calm side-arm of the Rhine near a legionary fortress, summer.
 
-0-3s: Looking down: bare feet step off the muddy bank into cold green river water; the POV hands push the reeds aside; goosebumps on the forearms.
-3-7s: Ahead, a line of recruits in plain off-white loincloths and short tunics wade chest-deep, then start swimming toward the far bank; a centurion in a red cloak with a sideways crested helmet stands on the bank behind, holding a short vine stick.
-7-10s: The POV dives forward and swims: arms stroke through the water in front of the lens, splashes, the far bank with willows and a wooden watchtower coming closer.
+0-3s: Mid-action: bare feet step off a muddy bank into cold green river water; the POV hands push reeds aside; goosebumps on the forearms.
+3-7s: Ahead, a long line of recruits in loincloths and short tunics wade chest-deep, then start swimming toward the far bank of a wide river; a centurion stands on the bank behind.
+7-10s: The POV dives forward and swims: arms stroke through the water in front of the lens, splashes, the lens half in and half out of the water.
 
-Camera: Handheld first-person at water level, the lens half in and half out of the water at the end; soft morning light; mist rising from the river surface at dawn.
+Camera: Handheld first-person at water level. Soft dawn light; mist rising from the river surface.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -74,11 +74,11 @@ Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, on the bank of a wide calm side-arm of the Rhine near a legionary fortress, summer. Continue seamlessly from the attached start frame.
 
-0-4s: The POV hands grab roots on the far bank and pull the body out of the water; dripping arms, other recruits climbing out beside, laughing and panting.
-4-7s: The POV turns back: the whole river, small heads of recruits still swimming in a line, the fortress turf-and-timber rampart on the other side.
-7-10s: Crane up from behind the POV shoulder: the wide river, the fortress, green forest beyond, recruits small on both banks.
+0-3s: The far bank with willows and a wooden watchtower comes closer, stroke by stroke.
+3-6s: The POV hands grab roots and pull the body out; dripping arms; other recruits climb out beside, laughing and panting.
+6-10s: The camera rises from behind the POV shoulder: the wide river, a line of small heads still swimming across, the fortress on the far bank, green forest beyond.
 
-Camera: First-person at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera: Swimming first-person continuing, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows. at sunrise, mist burning off the water.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
