@@ -78,8 +78,8 @@ Cả 20 tập đã có kịch bản bản 2. Chi tiết hook và tên file: `mon
 | Thứ Sáu 1/1 | Nhỏ 3 · Mùng hai Tết đi lính | Chính 3 · Trận đầu Lạc Thủy | ⚔ | ✅ bản 5 (ls-n2, ls-c2; Lê Lợi sau lưng 19/12) |
 | Thứ Bảy 2/1 | Nhỏ 4 · Đào củ trên Chí Linh | Chính 4 · Lương hết trên núi Chí Linh | thường | ✅ bản 5 (ls-n3, ls-c3) |
 | Chủ Nhật 3/1 | Nhỏ 5 · Ống cơm lam | Chính 5 · Người mặc áo bào | ⚔ | ✅ bản 5 `ls-n4`, `ls-c4` |
-| Thứ Hai 4/1 | Nhỏ 6 · Canh hai đầu 🐆 | Chính 6 · Hai con sông, một đường lui | ⚔ | 🔁 |
-| Thứ Ba 5/1 | Nhỏ 7 · Vác lương qua đèo 🐆 | Chính 7 · Kẹp giữa hai đầu | ⚔ | 🔁 |
+| Thứ Hai 4/1 | Nhỏ 6 · Canh hai đầu 🐆 | Chính 6 · Hai con sông, một đường lui | ⚔ | ✅ bản 5 `ls-c5` (nhỏ chưa làm) |
+| Thứ Ba 5/1 | Nhỏ 7 · Vác lương qua đèo 🐆 | Chính 7 · Kẹp giữa hai đầu | ⚔ | ✅ bản 5 `ls-c6` (nhỏ chưa làm) |
 | Thứ Tư 6/1 | Nhỏ 8 · Trồng lúa mùa hòa 🐆 | Chính 8 · Cấy lúa, mài giáo | thường | 🔁 |
 | Thứ Năm 7/1 | Nhỏ 9 · Thổi bễ lò rèn 🐆 | Chính 9 · Về núi cũ, đánh trận mới | ⚔ | ⏳ |
 | Thứ Sáu 8/1 | Nhỏ 10 · Gùi cơm đất Nghệ 🐆 | Chính 10 · Lửa trại bỏ không | ⚔ | 🔁 |

@@ -53,8 +53,8 @@ Trailer "Mười chín người" 21h thứ Ba 29/12. Tập nhỏ 12h, tập chí
 | 3 · T6 1/1 | Mùng hai Tết đi lính | Trận đầu Lạc Thủy | ⚔ | mũ dạ đỏ | Lê Lợi hô | ✅ bản 5 (`ls-n2`, `ls-c2`, đã chuyển Lê Lợi sang sau lưng) |
 | 4 · T7 2/1 | Đào củ trên Chí Linh | Lương hết trên núi Chí Linh | thường | giọt mật hổ phách | chủ tướng chia phần, sau lưng | ✅ bản 5 (`ls-n3`, `ls-c3`) |
 | 5 · CN 3/1 | Ống cơm lam | Người mặc áo bào | ⚔ | áo bào son | Lê Lai hô | ✅ bản 5 (`ls-n4`, `ls-c4`) |
-| 6 · T2 4/1 | Canh hai đầu 🐆 (khung cố định, lia một cú) | Hai con sông, một đường lui | ⚔ | ống tên sơn đỏ | Lê Lợi hô, bóng xa | 🔁 viết lại |
-| 7 · T3 5/1 | Vác lương qua đèo 🐆 (tilt-shift) | Kẹp giữa hai đầu | ⚔ | dải vải đỏ buộc dép | Lê Lợi hô | 🔁 viết lại |
+| 6 · T2 4/1 | Canh hai đầu 🐆 (khung cố định, lia một cú) | Hai con sông, một đường lui | ⚔ | ống tên sơn đỏ | Lê Lợi hô, bóng xa | ✅ bản 5 (`ls-c5`) |
+| 7 · T3 5/1 | Vác lương qua đèo 🐆 (tilt-shift) | Kẹp giữa hai đầu | ⚔ | dải vải đỏ buộc cổ tay | Lê Lợi hô | ✅ bản 5 (`ls-c6`) |
 | 8 · T4 6/1 | Trồng lúa mùa hòa 🐆 (tracking ngang ruộng) | Cấy lúa, mài giáo | thường | dây đỏ buộc cán giáo | Nguyễn Trãi viết thư | 🔁 viết lại |
 | 9 · T5 7/1 | Thổi bễ lò rèn 🐆 (cận lửa, âm thanh bễ) | Về núi cũ, đánh trận mới | ⚔ | hòn đá mài đỏ | Lê Lợi trước lò rèn | ⏳ |
 | 10 · T6 8/1 | Gùi cơm đất Nghệ 🐆 (đối xứng tỉnh bơ) | Lửa trại bỏ không | ⚔ | lửa trại | Nguyễn Chích bàn kế | 🔁 viết lại |
@@ -167,13 +167,13 @@ Sử (đã sửa 19/12): chuyện Lê Lai đổi áo **không có trong *Toàn t
 | 1 · 20–30 | Phục binh nằm hai bên khe núi, nhạc trống tim | — | (nhạc, gió, nước) | — |
 | 2 · 0–10 | ⚔ Bóng Lê Lợi xa trên sườn, sau lưng, vung kiếm | Lê Lợi (hô) | "Phục binh, đánh!" | 3 |
 | 2 · 10–20 | ⚔ Hai bờ đổ xuống, máy thấp sát nước, giặc vỡ chạy dạt | — | (nhạc, tiếng hô trận) | — |
-| 2 · 20–30 | Cẩu lên hai lưu vực sông, cờ chàm hai bờ | Dẫn chuyện | "Ở Bồ Mộng, phục binh đánh tan quân giặc, đuổi theo suốt mấy ngày đêm." | 15 |
+| 2 · 20–30 | Cẩu lên hai lưu vực sông, cờ chàm hai bờ | Dẫn chuyện | "Cuối năm một nghìn bốn trăm hai mươi, phục binh ở Bồ Mộng đánh tan quân Lý Bân." | 17 |
 
 Sử: dời về Mường Thôi 1419, phục Bồ Mộng cuối 1420 (*Toàn thư*, mức A–B). Không nêu số quân.
 
 ## Giai đoạn 3 · Cầm cự và hòa hoãn
 
-### Ngày 7 · Thứ Ba 5/1 · Khôi Huyện 1422
+### Ngày 7 · Thứ Ba 5/1 · Khôi Huyện khoảng 1422–1423
 
 **Nhỏ 7 · Vác lương qua đèo** 🐆 báo · đối thoại · tilt-shift, người như mô hình tí hon · hook `Em vác gùi / hay gùi vác em`
 
@@ -188,14 +188,14 @@ Sử: dời về Mường Thôi 1419, phục Bồ Mộng cuối 1420 (*Toàn th�
 
 | Clip · đoạn | Cảnh + kỹ thuật | Người nói | Lời | Chữ |
 |---|---|---|---|---|
-| 1 · 0–10 | Flycam gọng kìm: tường giặc áo đỏ một đầu, bụi giáo đầu kia, một bên vực | Dẫn chuyện | "Năm một nghìn bốn trăm hai mươi hai, Ai Lao trở mặt. Ở Khôi Huyện, nghĩa quân bị kẹp giữa hai đầu." | 22 |
+| 1 · 0–10 | Flycam gọng kìm: tường giặc áo đỏ một đầu, bụi giáo đầu kia, một bên vực | Dẫn chuyện | "Quân Minh hẹn quân Ai Lao hai mặt cùng đánh. Ở Khôi Huyện, nghĩa quân bị kẹp giữa hai đầu." | 19 |
 | 1 · 10–20 | Cai đội chỉ kiếm về phía trước, mặt nghiêm | Cai đội | "Sau lưng là vực. Muốn sống thì chỉ có đường lên phía trước." | 13 |
 | 1 · 20–30 | Hàng người bám vai nhau, nhạc dâng | — | (nhạc) | — |
 | 2 · 0–10 | ⚔ Lê Lợi **sau lưng** trên ngựa chỉ kiếm về trước | Lê Lợi (hô) | "Đánh thẳng mặt trước, mở đường!" | 6 |
 | 2 · 10–20 | ⚔ Máy buộc ngực Anh Tư lao vào biển giáo, quay chậm vỡ tường khiên | — | (nhạc, tiếng hô trận) | — |
 | 2 · 20–30 | Hoàng hôn, đoàn người còn lại thưa thớt đi lên đồi, cẩu lên | Dẫn chuyện | "Nghĩa quân mở được đường ra. Bình Ngô đại cáo chép: Khôi Huyện quân không một đội." | 17 |
 
-Sử: bị vây ở Khôi Huyện năm 1422, Ai Lao theo phía Minh (*Toàn thư*, mức A–B); "Khôi Huyện quân không một đội": *Bình Ngô đại cáo*. Vị trí Khôi Huyện còn bàn. Kể trung tính về Ai Lao.
+Sử: bị vây ở Khôi Huyện (sách ghi 1422 hoặc 1423, lời dẫn không nêu năm), quân Minh hẹn Ai Lao cùng đánh (*Toàn thư*, mức A–B); "Khôi Huyện quân không một đội": *Bình Ngô đại cáo*. Vị trí Khôi Huyện còn bàn. Kể trung tính về Ai Lao.
 
 ### Ngày 8 · Thứ Tư 6/1 · hòa hoãn 1423
 
@@ -498,7 +498,7 @@ Tra qua các bản chép lại *Toàn thư*, *Việt Nam sử lược* và bài 
 - Hội thề Đông Quan: [Hội thề Đông Quan](https://vi.wikipedia.org/wiki/H%E1%BB%99i_th%E1%BB%81_%C4%90%C3%B4ng_Quan)
 - Chính sách muối, sách vở; Hội thề Lũng Nhai: [Chính sách đô hộ của nhà Minh](https://nghiencuuquocte.org/2022/01/16/chinh-sach-binh-dinh-va-do-ho-dai-viet-cua-nha-minh/), [Hội thề Lũng Nhai](https://vi.wikipedia.org/wiki/H%E1%BB%99i_th%E1%BB%81_L%C5%A9ng_Nhai)
 
-**Còn phải đối chiếu trước khi viết prompt:** chông sắt ở Cổ Sở; trận Bồ Mộng (năm, tướng giặc); lệ "ba bát muối" trong bản gốc; câu Lê Lai hô.
+**Còn phải đối chiếu trước khi viết prompt:** chông sắt ở Cổ Sở; trận Bồ Mộng (đã đối chiếu 20/12: cuối năm 1420, Lý Bân, Phương Chính); lệ "ba bát muối" trong bản gốc; câu Lê Lai hô.
 
 ## Việc tiếp theo
 

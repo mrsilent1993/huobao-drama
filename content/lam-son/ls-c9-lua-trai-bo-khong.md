@@ -44,7 +44,7 @@ Lời từ giây 0.8 (dẫn chuyện) hoặc 0.4 (nhân vật) đến 9.2.
 
 **Ảnh mẫu cần có (thư mục `lam-son/`):** `anh_tu_ref.png`, `cai_doi_sheet.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `voi_chien_sheet.png`.
 
-## Ảnh khung đầu clip 1: `ls-c6-canh-ban-do.png`
+## Ảnh khung đầu clip 1: `ls-c9-canh-ban-do.png`
 
 ```
 Vertical 9:16, photograph seen from above at an angle of a handmade relief contour map of the mountains of central Vietnam: many stacked layers of thick cut paper in earthy greens, ochres and browns, each layer following a contour line, forming steep hills and long valleys, a thin blue river winding between them toward the bottom of the frame. A tiny line of glowing orange torch lights, like a string of embers, winds along a valley from the top of the map toward the bottom. Warm low side light, soft shadows between the layers, shallow depth of field. No writing, no labels, no place names, no flags, no hands, no text, no watermark.
@@ -52,7 +52,7 @@ Vertical 9:16, photograph seen from above at an angle of a handmade relief conto
 
 ## Clip 1 · Đi ngược vào Nam (3 cảnh)
 
-File Muse: `ls-c6-lua-trai-bo-khong-1.mp4` · Ảnh khung đầu: `ls-c6-canh-ban-do.png` · Đính kèm: `lam_son_quan_sheet.png`, `voi_chien_sheet.png` · **Chữ hậu kỳ:** mốc "Thanh Hóa → Nghệ An · năm 1424" · **Chữ phe:** "Nghĩa quân Lam Sơn" (chàm) 6.4–8.8s
+File Muse: `ls-c9-lua-trai-bo-khong-1.mp4` · Ảnh khung đầu: `ls-c9-canh-ban-do.png` · Đính kèm: `lam_son_quan_sheet.png`, `voi_chien_sheet.png` · **Chữ hậu kỳ:** mốc "Thanh Hóa → Nghệ An · năm 1424" · **Chữ phe:** "Nghĩa quân Lam Sơn" (chàm) 6.4–8.8s
 
 ```
 Vertical 9:16 video, 10 seconds, the opening of a photorealistic epic historical war film, central Vietnam, 1424. The video starts exactly on image_1, a handmade layered paper relief map, and turns into real landscape. Three shots, the first two joined by one continuous move, then one hard cut.
@@ -78,7 +78,7 @@ COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean 
 
 ## Clip 2 · Đánh giặc mà đi ngược
 
-File Muse: `ls-c6-lua-trai-bo-khong-2.mp4` · Đính kèm: `anh_tu_ref.png`, `cai_doi_sheet.png`, `lam_son_quan_sheet.png`
+File Muse: `ls-c9-lua-trai-bo-khong-2.mp4` · Đính kèm: `anh_tu_ref.png`, `cai_doi_sheet.png`, `lam_son_quan_sheet.png`
 
 ```
 Vertical 9:16 video, 10 seconds, photorealistic epic historical war film, a jungle mountain trail heading south toward Nghệ An, late afternoon, 1424. Two shots joined by one hard cut at 6s.
@@ -100,7 +100,7 @@ AVOID: flags, banners, written characters on anything, blood, wounds, corpses, s
 COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean armour, Mongol armour, Tang or Song robes and helmets, wuxia fantasy armour, Roman or European armour, metal helmets or uniforms on the Vietnamese side, gold dragon robes, banners, written characters on clothes, shields or hats.
 ```
 
-## Tấm nền bờ sông (tạo trước, dùng cho clip 3, 4, 5): `ls-c6-canh-song-lam.png`
+## Tấm nền bờ sông (tạo trước, dùng cho clip 3, 4, 5): `ls-c9-canh-song-lam.png`
 
 Đính kèm `lam_son_quan_sheet.png`.
 
@@ -110,7 +110,7 @@ Vertical 9:16, photorealistic epic historical film still, night, a wide aerial v
 
 ## Clip 3 · Kế này bụng em duyệt (2 cảnh)
 
-File Muse: `ls-c6-lua-trai-bo-khong-3.mp4` · Đính kèm: `anh_tu_ref.png`, `ls-c6-canh-song-lam.png`, `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Sông Lam · năm 1424"
+File Muse: `ls-c9-lua-trai-bo-khong-3.mp4` · Đính kèm: `anh_tu_ref.png`, `ls-c9-canh-song-lam.png`, `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Sông Lam · năm 1424"
 
 ```
 Vertical 9:16 video, 10 seconds, photorealistic epic historical war film, the camp on the bank of the Lam river at nightfall, 1424; the camp and river are the ones in image_2. Two shots joined by one hard cut at 6s.
@@ -134,7 +134,7 @@ COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean 
 
 ## Clip 4 · Lửa cháy trong trại không người (4 cảnh)
 
-File Muse: `ls-c6-lua-trai-bo-khong-4.mp4` · Ảnh khung đầu: `ls-c6-canh-song-lam.png` · Đính kèm: `minh_quan_sheet.png`, `lam_son_quan_sheet.png` · **Chữ phe:** "Quân Minh" (đỏ sẫm) 3.0–5.0s
+File Muse: `ls-c9-lua-trai-bo-khong-4.mp4` · Ảnh khung đầu: `ls-c9-canh-song-lam.png` · Đính kèm: `minh_quan_sheet.png`, `lam_son_quan_sheet.png` · **Chữ phe:** "Quân Minh" (đỏ sẫm) 3.0–5.0s
 
 ```
 Vertical 9:16 video, 10 seconds, photorealistic epic historical war film, night on the bank of the Lam river in Nghệ An, 1424. The video starts exactly on image_1. Four shots joined by hard cuts that land exactly on drum beats.
@@ -160,7 +160,7 @@ COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean 
 
 ## Clip 5 · Cao trào: hai bờ bùng lên (4 cảnh, 1 nhịp quay chậm)
 
-File Muse: `ls-c6-lua-trai-bo-khong-5.mp4` · Ảnh khung đầu: `ls-c6-lua-trai-bo-khong-4-cuoi.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `voi_chien_sheet.png` · **Chữ phe:** "Nghĩa quân phục kích" (chàm) 2.6–4.8s
+File Muse: `ls-c9-lua-trai-bo-khong-5.mp4` · Ảnh khung đầu: `ls-c9-lua-trai-bo-khong-4-cuoi.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `voi_chien_sheet.png` · **Chữ phe:** "Nghĩa quân phục kích" (chàm) 2.6–4.8s
 
 ```
 Vertical 9:16 video, 10 seconds, photorealistic epic historical war film, night turning to dawn on the Lam river in Nghệ An, 1424. The video starts exactly on image_1 and continues. Four shots joined by hard cuts.
@@ -186,7 +186,7 @@ AVOID: flags, banners, written characters on anything, blood, wounds, corpses, s
 COSTUME AVOID: Qing queues or shaved foreheads, Japanese samurai armour, Korean armour, Mongol armour, Tang or Song robes and helmets, wuxia fantasy armour, Roman or European armour, metal helmets or uniforms on the Vietnamese side, gold dragon robes, banners, written characters on clothes, shields or hats.
 ```
 
-## Ảnh khung đầu clip 6: `ls-c6-canh-ket.png`
+## Ảnh khung đầu clip 6: `ls-c9-canh-ket.png`
 
 Đính kèm `anh_tu_ref.png`.
 
@@ -196,7 +196,7 @@ Vertical 9:16, photorealistic epic historical film still, early morning on the b
 
 ## Clip 6 · Kết: bụng được lên chức
 
-File Muse: `ls-c6-lua-trai-bo-khong-6.mp4` · Ảnh khung đầu: `ls-c6-canh-ket.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`
+File Muse: `ls-c9-lua-trai-bo-khong-6.mp4` · Ảnh khung đầu: `ls-c9-canh-ket.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`
 
 ```
 Vertical 9:16 video, 10 seconds, photorealistic epic historical war film, early morning on the bank of the Lam river, mist on the water, 1425. The video starts exactly on image_1. One shot turning into a grand crane-up, no cut.
@@ -244,4 +244,4 @@ Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-- `python3 ../tools/tiktok.py ls-c6-lua-trai-bo-khong.plan.txt ls-c6-lua-trai-bo-khong.mp4`
+- `python3 ../tools/tiktok.py ls-c9-lua-trai-bo-khong.plan.txt ls-c9-lua-trai-bo-khong.mp4`

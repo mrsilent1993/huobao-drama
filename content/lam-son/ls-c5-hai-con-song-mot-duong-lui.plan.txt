@@ -1,0 +1,11 @@
+# Dựng: python3 ../tools/tiktok.py ls-c5-hai-con-song-mot-duong-lui.plan.txt ls-c5-hai-con-song-mot-duong-lui.mp4  (bản 5: hai clip 30 giây, tập trận hào hùng, nhạc sử thi trong clip, cờ trơn; chỗ giao là cảnh qua ngọn cỏ xuống khe sông: cắt thẳng, không nối mờ, không chữ mốc đầu clip 2; không phụ đề, không câu cuối)
+hook: Hết sông Chu / sang sông Mã
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: fade 0.4
+
+clip: ls-c5-hai-con-song-mot-duong-lui-1.mp4 | Mường Thôi · khoảng 1420
+clip: ls-c5-hai-con-song-mot-duong-lui-2.mp4 |  | chuyen=cat
+
+chu: 1 | 4.0-6.0 | Nghĩa quân Lam Sơn | ly
+chu: 1 | 24.0-26.0 | Quân Minh | tong
+chu: 2 | 21.0-24.0 | Bồ Mộng · cuối năm 1420 | ly

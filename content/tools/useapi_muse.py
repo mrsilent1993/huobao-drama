@@ -102,7 +102,10 @@ def dung_prompt(c):
     for k in c["kem"]:
         goc = os.path.splitext(k)[0]
         ten = TEN_ANH.get(goc, goc)
-        if "-canh" in goc or goc.endswith(("-dong", "-trong")):
+        if goc.endswith("-khung-giao"):
+            # khung giao hai clip: bố cục cảnh cuối clip 1, không phải ảnh mặt người
+            dong.append(f"image_{i} is the handoff frame: the last 2 seconds must match its camera position, framing, composition and light exactly; it is not a face reference.")
+        elif "-canh" in goc or goc.endswith(("-dong", "-trong")):
             # ảnh bối cảnh (vd khung "trống" của cú cắt khớp hình): không coi là ảnh người
             dong.append(f"image_{i} is a reference image of the setting ({ten}): match its camera position, framing and look exactly where the prompt names image_{i}.")
         elif goc.startswith("anh_tu_") and goc != "anh_tu_ref":

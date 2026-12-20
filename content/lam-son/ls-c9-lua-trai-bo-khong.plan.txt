@@ -1,0 +1,15 @@
+# Dựng: python3 ../tools/tiktok.py ls-c9-lua-trai-bo-khong.plan.txt ls-c9-lua-trai-bo-khong.mp4  (6 clip; không phụ đề, không câu cuối; không nhạc nền)
+hook: Lửa vẫn cháy / người đi phục
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: fade 0.4
+
+clip: ls-c9-lua-trai-bo-khong-1.mp4 | Thanh Hóa → Nghệ An · năm 1424
+clip: ls-c9-lua-trai-bo-khong-2.mp4 |  | chuyen=cat
+clip: ls-c9-lua-trai-bo-khong-3.mp4 | Sông Lam · năm 1424 | chuyen=cat
+clip: ls-c9-lua-trai-bo-khong-4.mp4 |  | chuyen=cat
+clip: ls-c9-lua-trai-bo-khong-5.mp4 |  | chuyen=cat
+clip: ls-c9-lua-trai-bo-khong-6.mp4 |  | chuyen=fadeblack:0.4
+
+chu: 1 | 6.4-8.8 | Nghĩa quân Lam Sơn | ly
+chu: 4 | 3.0-5.0 | Quân Minh | tong
+chu: 5 | 2.6-4.8 | Nghĩa quân phục kích | ly

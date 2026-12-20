@@ -1,0 +1,10 @@
+# Dựng: python3 ../tools/tiktok.py ls-c6-kep-giua-hai-dau.plan.txt ls-c6-kep-giua-hai-dau.mp4  (bản 5: hai clip 30 giây, tập trận hào hùng, nhạc sử thi trong clip, cờ trơn; chỗ giao là cảnh sau lưng hàng đầu trước tường khiên: cắt thẳng, không nối mờ, không chữ mốc đầu clip 2; không phụ đề, không câu cuối)
+hook: Trước có giặc / sau là vực
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: fade 0.4
+
+clip: ls-c6-kep-giua-hai-dau-1.mp4 | Khôi Huyện · khoảng 1422–1423
+clip: ls-c6-kep-giua-hai-dau-2.mp4 |  | chuyen=cat
+
+chu: 1 | 3.0-5.0 | Quân Minh | tong
+chu: 1 | 5.5-7.5 | Quân Ai Lao | tong
