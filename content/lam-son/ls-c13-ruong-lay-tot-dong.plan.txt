@@ -1,0 +1,9 @@
+# Dựng: python3 ../tools/tiktok.py ls-c13-ruong-lay-tot-dong.plan.txt ls-c13-ruong-lay-tot-dong.mp4  (bản 5: hai clip 30 giây, tập trận hào hùng, nhạc sử thi trong clip, cờ trơn; chỗ giao khung cố định: cắt thẳng, không nối mờ, không chữ mốc đầu clip 2; không phụ đề, không câu cuối)
+hook: Nằm im một đêm / cả đồng đứng dậy
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: fade 0.4
+
+clip: ls-c13-ruong-lay-tot-dong-1.mp4 | Tốt Động, Chúc Động · cuối năm 1426
+clip: ls-c13-ruong-lay-tot-dong-2.mp4 |  | chuyen=cat
+
+chu: 1 | 5.0-7.0 | Quân Minh | tong

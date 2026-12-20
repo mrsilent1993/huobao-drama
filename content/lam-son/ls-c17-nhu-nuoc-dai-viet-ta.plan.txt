@@ -1,0 +1,9 @@
+# Dựng: python3 ../tools/tiktok.py ls-c17-nhu-nuoc-dai-viet-ta.plan.txt ls-c17-nhu-nuoc-dai-viet-ta.mp4  (bản 5: hai clip 30 giây, tập kết, tập thường, không nhạc, không cờ, được mở và kết bằng tranh mực; chỗ giao khung cố định: cắt thẳng, không nối mờ, không chữ mốc đầu clip 2; không phụ đề, không câu cuối)
+hook: Mười năm / một bài cáo
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: fade 0.4
+
+clip: ls-c17-nhu-nuoc-dai-viet-ta-1.mp4 | Hội thề Đông Quan · cuối năm 1427
+clip: ls-c17-nhu-nuoc-dai-viet-ta-2.mp4 |  | chuyen=cat
+
+chu: 2 | 4.0-7.0 | Đông Kinh · năm 1428 | ly

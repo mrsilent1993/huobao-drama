@@ -86,11 +86,11 @@ Cả 20 tập đã có kịch bản bản 2. Chi tiết hook và tên file: `mon
 | Thứ Bảy 9/1 | Nhỏ 11 · Thư ướt chữ | Chính 11 · Thư dụ Cầm Bành | thường | ✅ bản 5 `ls-c10` (nhỏ chưa làm) |
 | Chủ Nhật 10/1 | Nhỏ 12 · Say sóng trên thuyền chiến 🐆 | Chính 12 · Bỏ chỗ rắn, đánh chỗ mềm | ⚔ | ✅ bản 5 `ls-c11` (nhỏ chưa làm) |
 | Thứ Hai 11/1 | Nhỏ 13 · Chắn giả, chông thật | Chính 13 · Chông sắt Cổ Sở | ⚔ | ✅ bản 5 `ls-c12` (nhỏ chưa làm) |
-| Thứ Ba 12/1 | Nhỏ 14 · Nằm bùn chờ giặc | Chính 14 · Ruộng lầy Tốt Động | ⚔ đỉnh | ⏳ |
-| Thứ Tư 13/1 | Nhỏ 15 · Mài mực Bồ Đề | Chính 15 · Bắn thư thay tên | thường | ⏳ |
-| Thứ Năm 14/1 | Nhỏ 16 · Chạy thua cho giống 🐆 | Chính 16 · Ải Chi Lăng | ⚔ đỉnh | ⏳ |
-| Thứ Sáu 15/1 | Nhỏ 17 · Gác thành vạch cột | Chính 17 · Ấn tướng giặc | ⚔ | ⏳ |
-| Thứ Bảy 16/1 | Nhỏ 18 · Đếm thuyền cho giặc về 🐆 | Chính 18 · Như nước Đại Việt ta (tập cuối) | thường | ⏳ |
+| Thứ Ba 12/1 | Nhỏ 14 · Nằm bùn chờ giặc | Chính 14 · Ruộng lầy Tốt Động | ⚔ đỉnh | ✅ bản 5 `ls-c13` (nhỏ chưa làm) |
+| Thứ Tư 13/1 | Nhỏ 15 · Mài mực Bồ Đề | Chính 15 · Bắn thư thay tên | thường | ✅ bản 5 `ls-c14` (nhỏ chưa làm) |
+| Thứ Năm 14/1 | Nhỏ 16 · Chạy thua cho giống 🐆 | Chính 16 · Ải Chi Lăng | ⚔ đỉnh | ✅ bản 5 `ls-c15` (nhỏ chưa làm) |
+| Thứ Sáu 15/1 | Nhỏ 17 · Gác thành vạch cột | Chính 17 · Ấn tướng giặc | ⚔ | ✅ bản 5 `ls-c16` (nhỏ chưa làm) |
+| Thứ Bảy 16/1 | Nhỏ 18 · Đếm thuyền cho giặc về 🐆 | Chính 18 · Như nước Đại Việt ta (tập cuối) | thường | ✅ bản 5 `ls-c17` (nhỏ chưa làm) |
 
 Chi tiết, mốc sử và hạn viết: `lam-son/LICH-DANG.md`. Nội dung: `lam-son/KE-HOACH-18-TAP-BAN-5.md`.
 

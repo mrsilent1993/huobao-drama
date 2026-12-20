@@ -61,11 +61,11 @@ Trailer "Mười chín người" 21h thứ Ba 29/12. Tập nhỏ 12h, tập chí
 | 11 · T7 9/1 | Thư ướt chữ (FPV bè giấy) | Thư dụ Cầm Bành | thường | lá thư viền son | Lê Lợi ra lệnh | ✅ bản 5 (`ls-c10`) |
 | 12 · CN 10/1 | Say sóng trên thuyền chiến 🐆 (máy lắc theo sóng) | Bỏ chỗ rắn, đánh chỗ mềm | ⚔ | dải vải son đầu cột buồm | Trần Nguyên Hãn hô | ✅ bản 5 (`ls-c11`) |
 | 13 · T2 11/1 | Chắn giả, chông thật (máy sát đất) | Chông sắt Cổ Sở | ⚔ | lá chắn tre viền đỏ | Lý Triện bàn kế đêm | ✅ bản 5 (`ls-c12`) |
-| 14 · T3 12/1 | Nằm bùn chờ giặc (máy trong hố bùn) | Ruộng lầy Tốt Động | ⚔ đỉnh | khăn đỏ cột tay | Đinh Lễ hô | ⏳ |
-| 15 · T4 13/1 | Mài mực Bồ Đề (cận tay bút) | Bắn thư thay tên | thường | mũi tên buộc thư lụa đỏ | Nguyễn Trãi | ⏳ |
-| 16 · T5 14/1 | Chạy thua cho giống 🐆 (tracking ngược) | Ải Chi Lăng | ⚔ đỉnh | nón đội ngược | Liễu Thăng (phía giặc), Lê Sát hô | ⏳ |
-| 17 · T6 15/1 | Gác thành vạch cột (đối xứng) | Ấn tướng giặc | ⚔ | ấn tướng dây đỏ | tướng hô voi tiến; Mộc Thạnh (xa) | ⏳ |
-| 18 · T7 16/1 | Đếm thuyền cho giặc về 🐆 (bóng ngược sáng) | Như nước Đại Việt ta | thường | bát sơn son trở lại | Lê Lợi tha hàng binh | ⏳ |
+| 14 · T3 12/1 | Nằm bùn chờ giặc (máy trong hố bùn) | Ruộng lầy Tốt Động | ⚔ đỉnh | khăn đỏ cột tay | Đinh Lễ hô | ✅ bản 5 (`ls-c13`) |
+| 15 · T4 13/1 | Mài mực Bồ Đề (cận tay bút) | Bắn thư thay tên | thường | mũi tên buộc thư lụa đỏ | Nguyễn Trãi | ✅ bản 5 (`ls-c14`) |
+| 16 · T5 14/1 | Chạy thua cho giống 🐆 (tracking ngược) | Ải Chi Lăng | ⚔ đỉnh | dải vải son trên cán cờ đội nhử | Liễu Thăng (phía giặc), Lê Sát hô | ✅ bản 5 (`ls-c15`) |
+| 17 · T6 15/1 | Gác thành vạch cột (đối xứng) | Ấn tướng giặc | ⚔ | ấn tướng dây đỏ | tướng hô voi tiến; Mộc Thạnh (xa) | ✅ bản 5 (`ls-c16`) |
+| 18 · T7 16/1 | Đếm thuyền cho giặc về 🐆 (bóng ngược sáng) | Như nước Đại Việt ta | thường | bát sơn son trở lại | Lê Lợi tha hàng binh | ✅ bản 5 (`ls-c17`) |
 
 **Đổi so với file 18 tập gốc**
 

@@ -1,0 +1,10 @@
+# Dựng: python3 ../tools/tiktok.py ls-c16-an-tuong-giac.plan.txt ls-c16-an-tuong-giac.mp4  (bản 5: hai clip 30 giây, tập trận hào hùng, nhạc sử thi trong clip, cờ trơn; chỗ giao khung cố định: cắt thẳng, không nối mờ, không chữ mốc đầu clip 2; không phụ đề, không câu cuối)
+hook: Một cái ấn / tan một đạo quân
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: fade 0.4
+
+clip: ls-c16-an-tuong-giac-1.mp4 | Xương Giang · năm 1427
+clip: ls-c16-an-tuong-giac-2.mp4 |  | chuyen=cat
+
+chu: 1 | 6.0-8.0 | Viện binh nhà Minh | tong
+chu: 1 | 13.0-15.0 | Nghĩa quân Lam Sơn | ly

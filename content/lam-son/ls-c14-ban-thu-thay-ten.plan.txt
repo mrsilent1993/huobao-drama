@@ -1,0 +1,7 @@
+# Dựng: python3 ../tools/tiktok.py ls-c14-ban-thu-thay-ten.plan.txt ls-c14-ban-thu-thay-ten.mp4  (bản 5: hai clip 30 giây, tập thường, không nhạc, không cờ; chỗ giao khung cố định: cắt thẳng, không nối mờ, không chữ mốc đầu clip 2; không phụ đề, không câu cuối)
+hook: Một lá thư / bằng một trận
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: fade 0.4
+
+clip: ls-c14-ban-thu-thay-ten-1.mp4 | Bồ Đề, vây Đông Quan · năm 1427
+clip: ls-c14-ban-thu-thay-ten-2.mp4 |  | chuyen=cat

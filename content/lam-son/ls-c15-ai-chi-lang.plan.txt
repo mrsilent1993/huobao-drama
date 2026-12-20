@@ -1,0 +1,10 @@
+# Dựng: python3 ../tools/tiktok.py ls-c15-ai-chi-lang.plan.txt ls-c15-ai-chi-lang.mp4  (bản 5: hai clip 30 giây, tập trận hào hùng, nhạc sử thi trong clip, cờ trơn; chỗ giao khung cố định: cắt thẳng, không nối mờ, không chữ mốc đầu clip 2; không phụ đề, không câu cuối)
+hook: Ải hẹp một người / giặc kéo cả đoàn
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: fade 0.4
+
+clip: ls-c15-ai-chi-lang-1.mp4 | Lạng Sơn · mùa thu 1427
+clip: ls-c15-ai-chi-lang-2.mp4 |  | chuyen=cat
+
+chu: 1 | 4.0-6.0 | Viện binh nhà Minh | tong
+chu: 2 | 21.0-24.0 | Ải Chi Lăng · mùa thu 1427 | ly
