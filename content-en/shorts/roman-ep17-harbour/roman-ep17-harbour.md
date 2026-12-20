@@ -1,4 +1,4 @@
-# La Mã tập 17: Xây cảng giữa biển bằng bê tông La Mã (20 giây)
+# La Mã tập 17: Xây cảng giữa biển bằng bê tông La Mã (20 giây, một cú máy liền)
 
 **Chữ mở (0–2,6 giây, hậu kỳ chèn):** Roman concrete gets\Nstronger in the sea.  
 **Chữ kết (3,5 giây cuối):** Roman concrete:\Nsome still in the sea.  
@@ -17,17 +17,17 @@
 
 ```
 Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) on building duty at Trajan's new harbour at Centumcellae on the coast of Italy, around 106 AD.
-Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.
 
-0-3s: Mid-action: the POV hands shovel grey volcanic ash into a big wooden trough, a crewmate pours lime and water, the mix turns into a thick grey paste.
-3-7s: Workers carry baskets of the wet mix and tip them into a huge wooden box frame standing in the sea, waves slapping outside it.
-7-10s: Big rough stones are dropped into the wet mix inside the frame with a heavy splash.
-10-14s: Weeks later: the wooden frame is gone; a solid grey concrete block stands in the sea, waves breaking on it; the POV hand knocks on it.
-14-17s: Out at sea, a wooden cargo ship tips huge stone blocks over its side with a great splash, building an island breakwater.
-17-20s: Crane up from behind the POV shoulder: the curved harbour walls, the island breakwater, ships inside the calm water, at golden hour.
+0-3s: Mid-action: the POV hands shovel grey volcanic ash into a big wooden trough; a crewmate pours lime and water; it turns into thick grey paste.
+3-7s: Workers tip baskets of the wet mix into a huge wooden box frame standing in the open sea, waves slapping outside it.
+7-10s: The camera starts to rise; out at sea a wooden cargo ship tips huge stone blocks over its side with a great splash.
+10-14s: Still rising, time-lapse: weeks fly by, the wooden frames come away, grey concrete blocks grow into two long curved harbour arms, and an island breakwater rises out of the sea between them.
+14-17s: Time slows to real speed: wooden ships sail into the calm water inside the new harbour.
+17-20s: High wide view at golden hour: the finished harbour on the open coast, waves breaking white on the breakwater, calm water inside.
 
-Camera 0-10s: Handheld first-person close on the trough, then a look along the frame; hard coastal sun; salt spray from the waves and dust from the ash.
-Camera 10-20s: First-person at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera 0-10s: Handheld first-person close on the trough, then a slow rise. Hard coastal sun; salt spray from the waves, dust from the ash.
+Camera 10-20s: Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Time-lapse inside the shot, done right: the camera keeps moving smoothly while clouds race, shadows sweep and the structure is built piece by piece; nothing melts, slides or morphs into place; then time slows back to real speed. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -51,11 +51,11 @@ The video ends exactly at 20 seconds on the final wide shot, stable and clean.
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) on building duty at Trajan's new harbour at Centumcellae on the coast of Italy, around 106 AD.
 
-0-3s: Mid-action: the POV hands shovel grey volcanic ash into a big wooden trough, a crewmate pours lime and water, the mix turns into a thick grey paste.
-3-7s: Workers carry baskets of the wet mix and tip them into a huge wooden box frame standing in the sea, waves slapping outside it.
-7-10s: Big rough stones are dropped into the wet mix inside the frame with a heavy splash.
+0-3s: Mid-action: the POV hands shovel grey volcanic ash into a big wooden trough; a crewmate pours lime and water; it turns into thick grey paste.
+3-7s: Workers tip baskets of the wet mix into a huge wooden box frame standing in the open sea, waves slapping outside it.
+7-10s: The camera starts to rise; out at sea a wooden cargo ship tips huge stone blocks over its side with a great splash.
 
-Camera: Handheld first-person close on the trough, then a look along the frame; hard coastal sun; salt spray from the waves and dust from the ash.
+Camera: Handheld first-person close on the trough, then a slow rise. Hard coastal sun; salt spray from the waves, dust from the ash.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -74,11 +74,11 @@ Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) on building duty at Trajan's new harbour at Centumcellae on the coast of Italy, around 106 AD. Continue seamlessly from the attached start frame.
 
-0-4s: Weeks later: the wooden frame is gone; a solid grey concrete block stands in the sea, waves breaking on it; the POV hand knocks on it.
-4-7s: Out at sea, a wooden cargo ship tips huge stone blocks over its side with a great splash, building an island breakwater.
-7-10s: Crane up from behind the POV shoulder: the curved harbour walls, the island breakwater, ships inside the calm water, at golden hour.
+0-4s: Still rising, time-lapse: weeks fly by, the wooden frames come away, grey concrete blocks grow into two long curved harbour arms, and an island breakwater rises out of the sea between them.
+4-7s: Time slows to real speed: wooden ships sail into the calm water inside the new harbour.
+7-10s: High wide view at golden hour: the finished harbour on the open coast, waves breaking white on the breakwater, calm water inside.
 
-Camera: First-person at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera: Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Time-lapse inside the shot, done right: the camera keeps moving smoothly while clouds race, shadows sweep and the structure is built piece by piece; nothing melts, slides or morphs into place; then time slows back to real speed. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

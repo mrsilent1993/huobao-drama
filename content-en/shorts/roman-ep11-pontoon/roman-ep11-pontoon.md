@@ -1,4 +1,4 @@
-# La Mã tập 11: Vượt sông Danube trên cầu thuyền, năm 101 (20 giây)
+# La Mã tập 11: Vượt sông Danube trên cầu thuyền, năm 101 (20 giây, một cú máy liền)
 
 **Chữ mở (0–2,6 giây, hậu kỳ chèn):** No bridge? Tie\Nthe boats together.  
 **Chữ kết (3,5 giây cuối):** Carved on Trajan's Column:\Nboats, planks, an army.  
@@ -17,17 +17,17 @@
 
 ```
 Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), spring 101 AD, crossing the Danube into Dacia on a bridge of boats at the start of Trajan's first Dacian war.
-Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.
 
-0-3s: Looking down: hobnailed sandals step from the muddy bank onto wooden planks laid across a line of boats lashed side by side; the planks rock slightly.
-3-7s: Ahead, a long column of legionaries with shields on their backs and packs on poles marches across the bridge of boats; the wide brown river on both sides.
-7-10s: The POV glances right: a second bridge of boats crossing the river further downstream, another long column on it, tiny in the distance.
-10-14s: Midway: the boards creak, water slaps the boat hulls just below, ropes strain; the soldier ahead keeps walking steadily.
-14-17s: The far bank comes closer: green wooded hills of Dacia; the first soldiers step onto the land and form up.
-17-20s: Crane up from behind the POV shoulder: two thin bridges of boats across the wide Danube, columns of tiny soldiers on both, hills ahead at golden hour.
+0-3s: Mid-action: hobnailed sandals step from the muddy bank onto wooden planks laid across a line of boats lashed side by side; the planks dip under the weight.
+3-7s: Ahead, a column of hundreds of legionaries with shields on their backs marches across the long bridge of boats; the wide brown Danube on both sides, mist on the water.
+7-10s: The POV glances right: far downstream, a second bridge of boats crosses the river with another endless column on it, tiny in the mist.
+10-13s: Midway: boards creak, water slaps the hulls right below, ropes strain; the soldier ahead keeps walking steadily.
+13-16s: The far bank comes closer: green wooded hills of Dacia; the first soldiers step ashore and form up in long blocks.
+16-20s: The camera rises from behind the POV shoulder: two thin bridges of boats across the vast Danube, thousands crossing, the morning sun breaking through the mist.
 
-Camera 0-10s: Handheld first-person at eye height with a marching sway; morning light with mist on the river at dawn; spray from the current against the boats.
-Camera 10-20s: First-person walking at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera 0-10s: Handheld first-person at eye height with a marching sway. Dawn mist on the river; spray from the current against the boats.
+Camera 10-20s: Marching first-person continuing, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour at sunrise: low sun breaking through the mist, warm light raking across the water.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -51,11 +51,11 @@ The video ends exactly at 20 seconds on the final wide shot, stable and clean.
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), spring 101 AD, crossing the Danube into Dacia on a bridge of boats at the start of Trajan's first Dacian war.
 
-0-3s: Looking down: hobnailed sandals step from the muddy bank onto wooden planks laid across a line of boats lashed side by side; the planks rock slightly.
-3-7s: Ahead, a long column of legionaries with shields on their backs and packs on poles marches across the bridge of boats; the wide brown river on both sides.
-7-10s: The POV glances right: a second bridge of boats crossing the river further downstream, another long column on it, tiny in the distance.
+0-3s: Mid-action: hobnailed sandals step from the muddy bank onto wooden planks laid across a line of boats lashed side by side; the planks dip under the weight.
+3-7s: Ahead, a column of hundreds of legionaries with shields on their backs marches across the long bridge of boats; the wide brown Danube on both sides, mist on the water.
+7-10s: The POV glances right: far downstream, a second bridge of boats crosses the river with another endless column on it, tiny in the mist.
 
-Camera: Handheld first-person at eye height with a marching sway; morning light with mist on the river at dawn; spray from the current against the boats.
+Camera: Handheld first-person at eye height with a marching sway. Dawn mist on the river; spray from the current against the boats.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -74,11 +74,11 @@ Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), spring 101 AD, crossing the Danube into Dacia on a bridge of boats at the start of Trajan's first Dacian war. Continue seamlessly from the attached start frame.
 
-0-4s: Midway: the boards creak, water slaps the boat hulls just below, ropes strain; the soldier ahead keeps walking steadily.
-4-7s: The far bank comes closer: green wooded hills of Dacia; the first soldiers step onto the land and form up.
-7-10s: Crane up from behind the POV shoulder: two thin bridges of boats across the wide Danube, columns of tiny soldiers on both, hills ahead at golden hour.
+0-3s: Midway: boards creak, water slaps the hulls right below, ropes strain; the soldier ahead keeps walking steadily.
+3-6s: The far bank comes closer: green wooded hills of Dacia; the first soldiers step ashore and form up in long blocks.
+6-10s: The camera rises from behind the POV shoulder: two thin bridges of boats across the vast Danube, thousands crossing, the morning sun breaking through the mist.
 
-Camera: First-person walking at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera: Marching first-person continuing, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour at sunrise: low sun breaking through the mist, warm light raking across the water.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

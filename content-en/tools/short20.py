@@ -76,9 +76,13 @@ def shift(t, off):
 def prompt_single(s):
     """One 20-second prompt for models that make 20 s clips: clip 2's beats shifted by +10 s."""
     c1, c2 = s["clips"]
-    lines = [f"Vertical 9:16 video, 20 seconds, {s['head']}",
-             "Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light "
-             "logic; one clean hard cut at 10s only, no other cuts, no fades.", ""]
+    if s.get("continuous"):
+        structure = ("Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; "
+                     "where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.")
+    else:
+        structure = ("Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and "
+                     "light logic; one clean hard cut at 10s only, no other cuts, no fades.")
+    lines = [f"Vertical 9:16 video, 20 seconds, {s['head']}", structure, ""]
     lines += [f"{shift(t, 0)}: {d}" for t, d in c1["beats"]]
     lines += [f"{shift(t, 10)}: {d}" for t, d in c2["beats"]]
     lines += ["", f"Camera 0-10s: {c1['camera']}", f"Camera 10-20s: {c2['camera']}", f"Style: {s['style']}", HARD]

@@ -2,34 +2,35 @@ SHORT = {'slug': 'roman-ep11-pontoon',
  'pov': True,
  'style': 'photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO '
           'stirrups, NO modern objects.',
- 'title_vi': 'La Mã tập 11: Vượt sông Danube trên cầu thuyền, năm 101 (20 giây)',
+ 'title_vi': 'La Mã tập 11: Vượt sông Danube trên cầu thuyền, năm 101 (20 giây, một cú máy liền)',
  'head': 'photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), '
          "spring 101 AD, crossing the Danube into Dacia on a bridge of boats at the start of Trajan's first Dacian "
          'war.',
  'clips': [{'beats': [('0-3s',
-                       'Looking down: hobnailed sandals step from the muddy bank onto wooden planks laid across a '
-                       'line of boats lashed side by side; the planks rock slightly.'),
+                       'Mid-action: hobnailed sandals step from the muddy bank onto wooden planks laid across a line '
+                       'of boats lashed side by side; the planks dip under the weight.'),
                       ('3-7s',
-                       'Ahead, a long column of legionaries with shields on their backs and packs on poles marches '
-                       'across the bridge of boats; the wide brown river on both sides.'),
+                       'Ahead, a column of hundreds of legionaries with shields on their backs marches across the '
+                       'long bridge of boats; the wide brown Danube on both sides, mist on the water.'),
                       ('7-10s',
-                       'The POV glances right: a second bridge of boats crossing the river further downstream, '
-                       'another long column on it, tiny in the distance.')],
-            'camera': 'Handheld first-person at eye height with a marching sway; morning light with mist on the '
-                      'river at dawn; spray from the current against the boats.'},
-           {'beats': [('0-4s',
-                       'Midway: the boards creak, water slaps the boat hulls just below, ropes strain; the soldier '
-                       'ahead keeps walking steadily.'),
-                      ('4-7s',
-                       'The far bank comes closer: green wooded hills of Dacia; the first soldiers step onto the '
-                       'land and form up.'),
-                      ('7-10s',
-                       'Crane up from behind the POV shoulder: two thin bridges of boats across the wide Danube, '
-                       'columns of tiny soldiers on both, hills ahead at golden hour.')],
-            'camera': 'First-person walking at eye level, then crane up, done right: the camera rises and eases '
-                      'slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor '
-                      'at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above '
-                      'the horizon, warm amber light raking sideways, long directional shadows.'}],
+                       'The POV glances right: far downstream, a second bridge of boats crosses the river with '
+                       'another endless column on it, tiny in the mist.')],
+            'camera': 'Handheld first-person at eye height with a marching sway. Dawn mist on the river; spray from '
+                      'the current against the boats.'},
+           {'beats': [('0-3s',
+                       'Midway: boards creak, water slaps the hulls right below, ropes strain; the soldier ahead '
+                       'keeps walking steadily.'),
+                      ('3-6s',
+                       'The far bank comes closer: green wooded hills of Dacia; the first soldiers step ashore and '
+                       'form up in long blocks.'),
+                      ('6-10s',
+                       'The camera rises from behind the POV shoulder: two thin bridges of boats across the vast '
+                       'Danube, thousands crossing, the morning sun breaking through the mist.')],
+            'camera': 'Marching first-person continuing, then Crane up, done right: the camera rises and eases '
+                      'slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor '
+                      'at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a '
+                      'cut. Golden hour at sunrise: low sun breaking through the mist, warm light raking across the '
+                      'water.'}],
  'lines': [{'clip': 1, 't': (0.5, 2.5), 'lang': 'en', 'text': 'The Danube. No bridge yet.'},
            {'clip': 1, 't': (3.5, 6.5), 'lang': 'en', 'text': 'So we make one. From boats.'},
            {'clip': 2, 't': (1, 2), 'lang': 'la', 'text': 'Lente!', 'sub': '[Slowly!]'},
@@ -51,4 +52,5 @@ SHORT = {'slug': 'roman-ep11-pontoon',
              '**B** · Khẩu lệnh Latin: nghĩa từ đúng (*lente* = chậm thôi), nhưng câu hô chính xác trong quân đội '
              'không được ghi lại; là dựng lại hợp lý.',
              '**C** · Nhân vật người lính và lời tiếng Anh (giọng trong đầu) là hư cấu; người La Mã nói tiếng '
-             'Latin.']}
+             'Latin.'],
+ 'continuous': True}

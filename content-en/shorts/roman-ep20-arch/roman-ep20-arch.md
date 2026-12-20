@@ -1,4 +1,4 @@
-# La Mã tập 20: Dựng vòm đá, giây phút tháo khung gỗ (20 giây)
+# La Mã tập 20: Dựng vòm đá, giây phút tháo khung gỗ (20 giây, một cú máy liền)
 
 **Chữ mở (0–2,6 giây, hậu kỳ chèn):** Remove the frame.\NWill the arch hold?  
 **Chữ kết (3,5 giây cuối):** The stones lock\Neach other in place.  
@@ -17,17 +17,17 @@
 
 ```
 Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) building the stone gateway of a legionary fortress, around 100 AD.
-Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.
 
 0-3s: Mid-action: the POV hands slide a wedge-shaped cut stone onto a curved wooden frame, next to other stones climbing up the curve.
-3-7s: Masons set stones up both sides of the curved frame; scaffolding around a big stone gateway half built.
-7-10s: A wooden crane lowers the last wedge stone into the gap at the very top of the arch; it slides in with a thud and dust.
-10-14s: Below the arch, soldiers knock out the wooden wedges under the frame with mallets; the frame drops a few inches; dust falls.
-14-17s: Everyone steps back and stares up; the bare stone arch stands on its own; one soldier lets out a breath and laughs.
-17-20s: Crane up from behind the POV shoulder: the finished double-arched stone gateway of the fortress, walls stretching away, at golden hour.
+3-7s: Masons set stones up both sides of the frame; scaffolding around a giant stone gateway with twin arches, fortress walls stretching away on both sides.
+7-10s: A wooden crane lowers the last wedge stone into the gap at the very top of the arch; it slides in with a thud and a puff of dust.
+10-13s: Below the arch, soldiers knock out the wooden wedges under the frame with mallets; the frame drops a few inches; dust falls.
+13-16s: Everyone steps back and stares up; the bare stone arch stands on its own; one soldier lets out a breath and laughs.
+16-20s: The camera rises from behind the POV shoulder: the finished double-arched gateway, the walls stretching away, a column of soldiers marching in through the new gate.
 
-Camera 0-10s: Handheld first-person close on the hands, then looking up at the arch; hard sun from the side; stone dust in the air.
-Camera 10-20s: First-person looking up, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera 0-10s: Handheld first-person close on the hands, then looking up at the arch. Hard sun from the side; stone dust in the air.
+Camera 10-20s: First-person looking up, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -52,10 +52,10 @@ The video ends exactly at 20 seconds on the final wide shot, stable and clean.
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) building the stone gateway of a legionary fortress, around 100 AD.
 
 0-3s: Mid-action: the POV hands slide a wedge-shaped cut stone onto a curved wooden frame, next to other stones climbing up the curve.
-3-7s: Masons set stones up both sides of the curved frame; scaffolding around a big stone gateway half built.
-7-10s: A wooden crane lowers the last wedge stone into the gap at the very top of the arch; it slides in with a thud and dust.
+3-7s: Masons set stones up both sides of the frame; scaffolding around a giant stone gateway with twin arches, fortress walls stretching away on both sides.
+7-10s: A wooden crane lowers the last wedge stone into the gap at the very top of the arch; it slides in with a thud and a puff of dust.
 
-Camera: Handheld first-person close on the hands, then looking up at the arch; hard sun from the side; stone dust in the air.
+Camera: Handheld first-person close on the hands, then looking up at the arch. Hard sun from the side; stone dust in the air.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -73,11 +73,11 @@ Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) building the stone gateway of a legionary fortress, around 100 AD. Continue seamlessly from the attached start frame.
 
-0-4s: Below the arch, soldiers knock out the wooden wedges under the frame with mallets; the frame drops a few inches; dust falls.
-4-7s: Everyone steps back and stares up; the bare stone arch stands on its own; one soldier lets out a breath and laughs.
-7-10s: Crane up from behind the POV shoulder: the finished double-arched stone gateway of the fortress, walls stretching away, at golden hour.
+0-3s: Below the arch, soldiers knock out the wooden wedges under the frame with mallets; the frame drops a few inches; dust falls.
+3-6s: Everyone steps back and stares up; the bare stone arch stands on its own; one soldier lets out a breath and laughs.
+6-10s: The camera rises from behind the POV shoulder: the finished double-arched gateway, the walls stretching away, a column of soldiers marching in through the new gate.
 
-Camera: First-person looking up, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera: First-person looking up, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

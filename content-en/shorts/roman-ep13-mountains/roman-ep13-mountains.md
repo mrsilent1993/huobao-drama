@@ -1,4 +1,4 @@
-# La Mã tập 13: Lên núi tới kinh đô Dacia, năm 106 (20 giây)
+# La Mã tập 13: Lên núi tới kinh đô Dacia, năm 106 (20 giây, một cú máy liền)
 
 **Chữ mở (0–2,6 giây, hậu kỳ chèn):** Their capital hid\Nin the clouds.  
 **Chữ kết (3,5 giây cuối):** Sarmizegetusa, 106 AD:\Nthe last Dacian stronghold.  
@@ -17,17 +17,17 @@
 
 ```
 Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), summer 106 AD, marching up the forested Orastie Mountains toward the Dacian capital Sarmizegetusa; no fighting.
-Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.
 
-0-3s: Looking down: hobnailed sandals climb a steep muddy path between roots and rocks; the POV hand grabs a branch to pull up.
-3-7s: A long column of legionaries winds up the forest path ahead in thick mist between tall beech trees, shields on their backs, nobody talking.
-7-10s: The POV stops at a gap in the trees: across the valley, high on a far ridge, the stone walls and terraces of a mountain fortress appear through the mist, small and far away.
-10-14s: The column reaches a clearing on the ridge and halts; soldiers drop packs and drink from leather water skins, looking toward the far fortress.
-14-17s: Soldiers start cutting trees and stacking timber for a camp rampart; the far fortress still visible across the valley.
-17-20s: Crane up from behind the POV shoulder: endless forested mountains, the Roman camp starting on one ridge, the distant fortress on another, mist in the valleys at golden hour.
+0-3s: Mid-action: hobnailed sandals climb a steep muddy path between roots and rocks; the POV hand grabs a branch to pull up.
+3-7s: A long column of legionaries winds up through a forest of giant beech trees in thick mist, the trees dwarfing the men, nobody talking.
+7-10s: The POV reaches a rocky ridge; the fog in front begins to part.
+10-14s: Across a vast valley, on a far mountaintop, the stone walls and terraces of the Dacian fortress emerge from the clouds, small and far; the soldiers around the POV stop and stare.
+14-17s: Behind the POV, soldiers start felling trees for a camp rampart, the far fortress still visible.
+17-20s: The camera rises from behind the POV shoulder: endless forested mountains, a sea of clouds in the valleys, the Roman column on one ridge, the distant fortress on another.
 
-Camera 0-10s: Handheld first-person at eye height, climbing; soft grey light in the mist at dawn; breath visible in the cold air.
-Camera 10-20s: First-person at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera 0-10s: Handheld first-person climbing at eye height. Soft grey dawn light in the mist; breath visible in the cold air.
+Camera 10-20s: First-person at eye level, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -51,11 +51,11 @@ The video ends exactly at 20 seconds on the final wide shot, stable and clean.
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), summer 106 AD, marching up the forested Orastie Mountains toward the Dacian capital Sarmizegetusa; no fighting.
 
-0-3s: Looking down: hobnailed sandals climb a steep muddy path between roots and rocks; the POV hand grabs a branch to pull up.
-3-7s: A long column of legionaries winds up the forest path ahead in thick mist between tall beech trees, shields on their backs, nobody talking.
-7-10s: The POV stops at a gap in the trees: across the valley, high on a far ridge, the stone walls and terraces of a mountain fortress appear through the mist, small and far away.
+0-3s: Mid-action: hobnailed sandals climb a steep muddy path between roots and rocks; the POV hand grabs a branch to pull up.
+3-7s: A long column of legionaries winds up through a forest of giant beech trees in thick mist, the trees dwarfing the men, nobody talking.
+7-10s: The POV reaches a rocky ridge; the fog in front begins to part.
 
-Camera: Handheld first-person at eye height, climbing; soft grey light in the mist at dawn; breath visible in the cold air.
+Camera: Handheld first-person climbing at eye height. Soft grey dawn light in the mist; breath visible in the cold air.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -74,11 +74,11 @@ Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), summer 106 AD, marching up the forested Orastie Mountains toward the Dacian capital Sarmizegetusa; no fighting. Continue seamlessly from the attached start frame.
 
-0-4s: The column reaches a clearing on the ridge and halts; soldiers drop packs and drink from leather water skins, looking toward the far fortress.
-4-7s: Soldiers start cutting trees and stacking timber for a camp rampart; the far fortress still visible across the valley.
-7-10s: Crane up from behind the POV shoulder: endless forested mountains, the Roman camp starting on one ridge, the distant fortress on another, mist in the valleys at golden hour.
+0-4s: Across a vast valley, on a far mountaintop, the stone walls and terraces of the Dacian fortress emerge from the clouds, small and far; the soldiers around the POV stop and stare.
+4-7s: Behind the POV, soldiers start felling trees for a camp rampart, the far fortress still visible.
+7-10s: The camera rises from behind the POV shoulder: endless forested mountains, a sea of clouds in the valleys, the Roman column on one ridge, the distant fortress on another.
 
-Camera: First-person at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera: First-person at eye level, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

@@ -1,4 +1,4 @@
-# La Mã tập 19: Đào hào chữ V và rãnh bẻ cổ chân (20 giây)
+# La Mã tập 19: Đào hào chữ V và rãnh bẻ cổ chân (20 giây, một cú máy liền)
 
 **Chữ mở (0–2,6 giây, hậu kỳ chèn):** This ditch hides a trap.\NLook down.  
 **Chữ kết (3,5 giây cuối):** V-shaped ditch.\NSquare slot. Bad day.  
@@ -17,17 +17,17 @@
 
 ```
 Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) digging the defensive ditch around a new fort, around 100 AD.
-Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.
 
 0-3s: Mid-action: the POV swings a short iron pick-axe into hard earth deep inside a ditch; clods fly.
-3-7s: The ditch walls slope steeply up on both sides in a V shape; soldiers pass wicker baskets of earth up the slope to men piling a rampart of turf blocks.
-7-10s: The POV looks down at the very bottom of the V: a narrow square slot cut into the floor of the ditch, just wide enough for a foot.
-10-14s: A centurion with a sideways crested helmet walks along the top edge, measuring the depth with a long wooden rod, nodding.
-14-17s: The POV climbs out with dirty hands; soldiers stack cut turf blocks into a neat rampart wall.
-17-20s: Crane up from behind the POV shoulder: the new square fort with its sharp V-shaped ditches around it, at golden hour.
+3-7s: The ditch walls slope steeply up on both sides in a V; soldiers pass wicker baskets of earth up the slope to men stacking turf blocks into a rampart.
+7-10s: The POV looks down at the very bottom of the V: a narrow square slot cut into the floor, just wide enough for a foot.
+10-13s: The POV climbs out up the steep slope, dirty hands grabbing the turf.
+13-16s: At the top, a centurion with a sideways crested helmet measures the depth with a long wooden rod and nods; the turf rampart rises behind him.
+16-20s: The camera rises from behind the POV shoulder: a huge new square fort with two sharp V-shaped ditches all around it, hundreds of tiny soldiers still digging along the far sides.
 
-Camera 0-10s: Handheld first-person low inside the ditch, then looking down; hard sun from the side; dust from the digging.
-Camera 10-20s: First-person looking up from the ditch, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera 0-10s: Handheld first-person low inside the ditch, then looking down. Hard sun from the side; dust from the digging.
+Camera 10-20s: First-person climbing, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -52,10 +52,10 @@ The video ends exactly at 20 seconds on the final wide shot, stable and clean.
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) digging the defensive ditch around a new fort, around 100 AD.
 
 0-3s: Mid-action: the POV swings a short iron pick-axe into hard earth deep inside a ditch; clods fly.
-3-7s: The ditch walls slope steeply up on both sides in a V shape; soldiers pass wicker baskets of earth up the slope to men piling a rampart of turf blocks.
-7-10s: The POV looks down at the very bottom of the V: a narrow square slot cut into the floor of the ditch, just wide enough for a foot.
+3-7s: The ditch walls slope steeply up on both sides in a V; soldiers pass wicker baskets of earth up the slope to men stacking turf blocks into a rampart.
+7-10s: The POV looks down at the very bottom of the V: a narrow square slot cut into the floor, just wide enough for a foot.
 
-Camera: Handheld first-person low inside the ditch, then looking down; hard sun from the side; dust from the digging.
+Camera: Handheld first-person low inside the ditch, then looking down. Hard sun from the side; dust from the digging.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -75,11 +75,11 @@ Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) digging the defensive ditch around a new fort, around 100 AD. Continue seamlessly from the attached start frame.
 
-0-4s: A centurion with a sideways crested helmet walks along the top edge, measuring the depth with a long wooden rod, nodding.
-4-7s: The POV climbs out with dirty hands; soldiers stack cut turf blocks into a neat rampart wall.
-7-10s: Crane up from behind the POV shoulder: the new square fort with its sharp V-shaped ditches around it, at golden hour.
+0-3s: The POV climbs out up the steep slope, dirty hands grabbing the turf.
+3-6s: At the top, a centurion with a sideways crested helmet measures the depth with a long wooden rod and nods; the turf rampart rises behind him.
+6-10s: The camera rises from behind the POV shoulder: a huge new square fort with two sharp V-shaped ditches all around it, hundreds of tiny soldiers still digging along the far sides.
 
-Camera: First-person looking up from the ditch, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera: First-person climbing, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

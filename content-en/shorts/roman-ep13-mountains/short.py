@@ -2,34 +2,33 @@ SHORT = {'slug': 'roman-ep13-mountains',
  'pov': True,
  'style': 'photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO '
           'stirrups, NO modern objects.',
- 'title_vi': 'La Mã tập 13: Lên núi tới kinh đô Dacia, năm 106 (20 giây)',
+ 'title_vi': 'La Mã tập 13: Lên núi tới kinh đô Dacia, năm 106 (20 giây, một cú máy liền)',
  'head': 'photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), '
          'summer 106 AD, marching up the forested Orastie Mountains toward the Dacian capital Sarmizegetusa; no '
          'fighting.',
  'clips': [{'beats': [('0-3s',
-                       'Looking down: hobnailed sandals climb a steep muddy path between roots and rocks; the POV '
-                       'hand grabs a branch to pull up.'),
+                       'Mid-action: hobnailed sandals climb a steep muddy path between roots and rocks; the POV hand '
+                       'grabs a branch to pull up.'),
                       ('3-7s',
-                       'A long column of legionaries winds up the forest path ahead in thick mist between tall beech '
-                       'trees, shields on their backs, nobody talking.'),
-                      ('7-10s',
-                       'The POV stops at a gap in the trees: across the valley, high on a far ridge, the stone walls '
-                       'and terraces of a mountain fortress appear through the mist, small and far away.')],
-            'camera': 'Handheld first-person at eye height, climbing; soft grey light in the mist at dawn; breath '
+                       'A long column of legionaries winds up through a forest of giant beech trees in thick mist, '
+                       'the trees dwarfing the men, nobody talking.'),
+                      ('7-10s', 'The POV reaches a rocky ridge; the fog in front begins to part.')],
+            'camera': 'Handheld first-person climbing at eye height. Soft grey dawn light in the mist; breath '
                       'visible in the cold air.'},
            {'beats': [('0-4s',
-                       'The column reaches a clearing on the ridge and halts; soldiers drop packs and drink from '
-                       'leather water skins, looking toward the far fortress.'),
+                       'Across a vast valley, on a far mountaintop, the stone walls and terraces of the Dacian '
+                       'fortress emerge from the clouds, small and far; the soldiers around the POV stop and stare.'),
                       ('4-7s',
-                       'Soldiers start cutting trees and stacking timber for a camp rampart; the far fortress still '
-                       'visible across the valley.'),
+                       'Behind the POV, soldiers start felling trees for a camp rampart, the far fortress still '
+                       'visible.'),
                       ('7-10s',
-                       'Crane up from behind the POV shoulder: endless forested mountains, the Roman camp starting '
-                       'on one ridge, the distant fortress on another, mist in the valleys at golden hour.')],
-            'camera': 'First-person at eye level, then crane up, done right: the camera rises and eases slightly '
-                      'backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the '
-                      'start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the '
-                      'horizon, warm amber light raking sideways, long directional shadows.'}],
+                       'The camera rises from behind the POV shoulder: endless forested mountains, a sea of clouds '
+                       'in the valleys, the Roman column on one ridge, the distant fortress on another.')],
+            'camera': 'First-person at eye level, then Crane up, done right: the camera rises and eases slightly '
+                      'backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the '
+                      'start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. '
+                      'Golden hour: sun just above the horizon, warm amber light raking sideways, long directional '
+                      'shadows.'}],
  'lines': [{'clip': 1, 't': (0.5, 3), 'lang': 'en', 'text': 'No roads up here. Just trees.'},
            {'clip': 1, 't': (4, 5), 'lang': 'la', 'text': 'Silentium!', 'sub': '[Silence!]'},
            {'clip': 2, 't': (0.5, 3), 'lang': 'en', 'text': 'Their capital. Right over there.'},
@@ -52,4 +51,5 @@ SHORT = {'slug': 'roman-ep13-mountains',
              '**B** · Khẩu lệnh Latin: nghĩa từ đúng (*silentium* = im lặng), nhưng câu hô chính xác trong quân đội '
              'không được ghi lại; là dựng lại hợp lý.',
              '**C** · Nhân vật người lính và lời tiếng Anh (giọng trong đầu) là hư cấu; người La Mã nói tiếng '
-             'Latin.']}
+             'Latin.'],
+ 'continuous': True}

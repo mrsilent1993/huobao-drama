@@ -1,4 +1,4 @@
-# La Mã tập 10: Giải ngũ sau 25 năm (20 giây)
+# La Mã tập 10: Giải ngũ sau 25 năm (20 giây, một cú máy liền)
 
 **Chữ mở (0–2,6 giây, hậu kỳ chèn):** 25 years of service.\NThen this.  
 **Chữ kết (3,5 giây cuối):** Honourable discharge.\NSee you, recruits.  
@@ -17,17 +17,17 @@
 
 ```
 Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), now an old veteran on his last day in a legionary fortress, around 100 AD.
-Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+Structure: ONE continuous shot for the full 20 seconds, no cuts, no fades, no dissolves; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot.
 
 0-3s: Mid-action: weathered, wrinkled old hands push a battered curved red rectangular shield and a short sword in its scabbard into the arms of a young soldier in a clean tunic.
-3-7s: The young soldier steps back holding them; behind him, in the training field, a row of new recruits hits wooden posts with wooden swords.
-7-10s: The POV walks toward the open fortress gate with a small bundle over the shoulder; two guards at the gate step aside and nod.
-10-14s: Outside the gate: a dirt road leading away through green fields; the POV walks on, the fortress behind.
-14-17s: A small plot of farmland with a simple stone farmhouse, a few vines and an olive tree; the old hands push open a wooden gate.
-17-20s: Crane up from behind the POV shoulder: the small farm, the road, and far away the fortress walls on the horizon at golden hour.
+3-7s: The POV turns and walks away across the vast training field: long rows of new recruits hit wooden posts with wooden swords, dust rising; the young soldier stands behind holding the shield.
+7-10s: The POV walks toward the huge open stone gate of the fortress; two guards nod; golden light streams through the gate arch.
+10-13s: The POV steps out through the gate: a long straight road runs away across wide green farmland toward a river.
+13-16s: Along the road, veterans' farms with vineyards and olive trees; a small stone farmhouse with an open wooden gate waits on the left.
+16-20s: The camera rises from behind the POV shoulder: the fortress behind, the road, farms and vineyards spreading to the horizon, the river shining.
 
-Camera 0-10s: Handheld first-person at eye level, slow and steady; soft early morning light; dust from the recruits' feet in the training field.
-Camera 10-20s: First-person walking at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera 0-10s: First-person walk. Steadicam, done right: the camera floats forward at a real human gait, smooth, no footfall shake, no handheld tremor, no weightless drift; foreground, midground and background each have their own small action at the same time. Low warm morning sun; dust from the recruits' feet.
+Camera 10-20s: First-person walk continuing, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -52,10 +52,10 @@ The video ends exactly at 20 seconds on the final wide shot, stable and clean.
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), now an old veteran on his last day in a legionary fortress, around 100 AD.
 
 0-3s: Mid-action: weathered, wrinkled old hands push a battered curved red rectangular shield and a short sword in its scabbard into the arms of a young soldier in a clean tunic.
-3-7s: The young soldier steps back holding them; behind him, in the training field, a row of new recruits hits wooden posts with wooden swords.
-7-10s: The POV walks toward the open fortress gate with a small bundle over the shoulder; two guards at the gate step aside and nod.
+3-7s: The POV turns and walks away across the vast training field: long rows of new recruits hit wooden posts with wooden swords, dust rising; the young soldier stands behind holding the shield.
+7-10s: The POV walks toward the huge open stone gate of the fortress; two guards nod; golden light streams through the gate arch.
 
-Camera: Handheld first-person at eye level, slow and steady; soft early morning light; dust from the recruits' feet in the training field.
+Camera: First-person walk. Steadicam, done right: the camera floats forward at a real human gait, smooth, no footfall shake, no handheld tremor, no weightless drift; foreground, midground and background each have their own small action at the same time. Low warm morning sun; dust from the recruits' feet.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -74,11 +74,11 @@ Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), now an old veteran on his last day in a legionary fortress, around 100 AD. Continue seamlessly from the attached start frame.
 
-0-4s: Outside the gate: a dirt road leading away through green fields; the POV walks on, the fortress behind.
-4-7s: A small plot of farmland with a simple stone farmhouse, a few vines and an olive tree; the old hands push open a wooden gate.
-7-10s: Crane up from behind the POV shoulder: the small farm, the road, and far away the fortress walls on the horizon at golden hour.
+0-3s: The POV steps out through the gate: a long straight road runs away across wide green farmland toward a river.
+3-6s: Along the road, veterans' farms with vineyards and olive trees; a small stone farmhouse with an open wooden gate waits on the left.
+6-10s: The camera rises from behind the POV shoulder: the fortress behind, the road, farms and vineyards spreading to the horizon, the river shining.
 
-Camera: First-person walking at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera: First-person walk continuing, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

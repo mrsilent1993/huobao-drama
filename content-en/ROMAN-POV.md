@@ -97,4 +97,5 @@ Các con số trọng số ("reply 5–20 điểm", "copy link ~20 điểm", tê
 1. Viết `shorts/<slug>/short.py`, chạy `python3 content-en/tools/short20.py build ...`, phải ra `bad 0`.
 2. Bộ dựng xuất `<slug>-prompt-20s.txt`: **một prompt 20 giây liền** (dùng chính). File `<slug>-prompts.txt` là bản dự phòng 2 clip × 10 giây.
 3. Anh làm 1 clip 20 giây trên Muse, lưu thành `shorts/<slug>/clips/<slug>.mp4`, rồi chạy `short20.py finish` để chèn chữ mở, phụ đề, chữ kết và nhãn AI. (Nếu dùng bản dự phòng: `<slug>-1.mp4` + `<slug>-2.mp4`, finish tự ghép.)
+   - Tập 10–20 (làm lại 20/12/2026) viết riêng cho **một cú máy liền 20 giây không cắt** (`continuous: True`); các tập cần nhảy thời gian (cầu, cảng, cống) dùng time-lapse ngay trong cú máy.
 4. Tập 30 giây (`roman-camp-30s`): dùng `roman-camp-30s-prompt-30s.txt`, một clip 30 giây liền.

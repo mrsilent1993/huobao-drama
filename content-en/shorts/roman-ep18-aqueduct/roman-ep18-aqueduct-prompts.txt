@@ -1,11 +1,11 @@
 ===== BACKUP CLIP 1 (roman-ep18-aqueduct-1.mp4) =====
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) helping survey and build an aqueduct for a legionary fortress, around 100 AD.
 
-0-3s: Mid-action: the POV eye at the end of a long wooden levelling table on legs; water in a long groove on its top lies perfectly still; the POV hand taps a wedge under one leg.
-3-7s: Across the hillside, a surveyor sights along a wooden cross on a pole with four hanging plumb lines; soldiers plant a line of tall marker poles.
-7-10s: Soldiers dig a long narrow channel following the poles along the slope, baskets of earth passed hand to hand.
+0-3s: Mid-action: the POV eye at the end of a long wooden levelling table; water in a long groove on top lies perfectly still; the POV hand taps a wedge under one leg.
+3-7s: Across the hillside, a surveyor sights along a wooden cross on a pole with four hanging plumb lines; soldiers plant a line of tall marker poles across the valley.
+7-10s: The camera starts to rise; time begins to speed up: soldiers dig a long channel following the poles along the slope.
 
-Camera: Close first-person at table height, then a look across the hillside; hard morning sun from the side; dust from the digging.
+Camera: Close first-person at table height, then a slow rise. Hard morning sun from the side; dust from the digging.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -19,11 +19,11 @@ AUDIO RULES: keep the natural sound of the scene under the voice; no music swell
 ===== BACKUP CLIP 2 (roman-ep18-aqueduct-2.mp4) =====
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) helping survey and build an aqueduct for a legionary fortress, around 100 AD. Continue seamlessly from the attached start frame.
 
-0-4s: Months later: tall stone arches stand across a valley, wooden scaffolding on the last ones, workers on top.
-4-7s: On top of the arches, the POV kneels by a stone channel lined with smooth mortar as the first clear water arrives, flowing gently past the hands.
-7-10s: Crane up from behind the POV shoulder: the aqueduct arches marching across the valley toward the fortress at golden hour.
+0-4s: Still rising, time-lapse: tall stone arches rise across the valley one after another, scaffolding climbing and vanishing.
+4-7s: Time slows to real speed: the camera glides along the top of the finished arches beside the stone channel as the first clear water arrives, flowing gently.
+7-10s: High wide view at golden hour: the aqueduct marching across the valley on its arches all the way to the fortress.
 
-Camera: First-person at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera: Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Time-lapse inside the shot, done right: the camera keeps moving smoothly while clouds race, shadows sweep and the structure is built piece by piece; nothing melts, slides or morphs into place; then time slows back to real speed. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.

@@ -1,11 +1,11 @@
 ===== BACKUP CLIP 1 (roman-ep14-scorpion-1.mp4) =====
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), artillery drill on the training field outside a legionary fortress, around 100 AD; target practice only.
 
-0-3s: The POV hands turn the winch handle of a scorpion, a bolt-shooting torsion machine on a wooden stand; two thick bundles of twisted cord groan as the arms pull back.
-3-7s: A crewmate lays a long wooden bolt with an iron tip in the slider; the POV leans to aim along it toward a straw target on a wooden frame far across the field.
-7-10s: The POV pulls the trigger lever: the arms snap forward with a loud crack, the bolt flies away from the camera across the field.
+0-3s: Mid-action: the POV hands crank the winch of a scorpion, a bolt-shooting torsion machine on a wooden stand; two thick bundles of twisted cord groan as the arms pull back.
+3-6s: A crewmate lays a long wooden bolt with an iron tip in the slider; the POV leans in and aims along it down a long field at a straw target on a wooden frame far away.
+6-10s: The POV pulls the trigger lever: the arms snap forward with a loud crack and the bolt streaks away across the field and slams into the far target, straw bursting out.
 
-Camera: Handheld first-person close on the machine, then a steady look down the field; hard morning sun from the side; dust from the crew's feet.
+Camera: Handheld first-person close on the machine, then a steady look down the field. Hard morning sun from the side; dust from the crew's feet.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
@@ -13,24 +13,24 @@ First-person view: exactly two hands with five fingers each, no extra arms or le
 SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
 AUDIO (spoken lines, sound only):
 - 0.5-2.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "Today I'm on the scorpion."
-- 7-8s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else: "Mitte!"
+- 5-6s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else: "Mitte!"
 AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 
 ===== BACKUP CLIP 2 (roman-ep14-scorpion-2.mp4) =====
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), artillery drill on the training field outside a legionary fortress, around 100 AD; target practice only. Continue seamlessly from the attached start frame.
 
-0-4s: Far across the field the bolt hits the straw target; straw bursts out of it.
-4-7s: The crew laughs; down the line, more scorpions on wooden stands and one mounted on a mule cart, other crews winding them.
-7-10s: Crane up from behind the POV shoulder: the long row of machines, the field, the fortress rampart behind, at golden hour.
+0-3s: The crew laughs and slaps the POV on the shoulder.
+3-6s: Down the line, a long row of twenty scorpions fires one after another, bolts arcing across the field; one machine is mounted on a mule cart.
+6-10s: The camera rises from behind the POV shoulder over the whole row of machines, the field and the fortress rampart behind.
 
-Camera: Long-lens view of the target, then first-person, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Camera: First-person at eye level, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
 
 SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
 AUDIO (spoken lines, sound only):
-- 4-6.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "Twisted sinew. That's the spring."
-- 7-9.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "Miss again, and I clean it."
+- 0.5-3s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "Twisted sinew. That's the spring."
+- 6.5-8.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "Hit. No cleaning duty today."
 AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
