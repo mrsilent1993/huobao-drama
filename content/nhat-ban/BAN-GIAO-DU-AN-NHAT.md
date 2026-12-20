@@ -152,7 +152,7 @@ Skill hữu ích đã có trong `.claude/skills/`: `funny-reels`, `seedance-meme
 |---|---|
 | Nhân vật | **A: Gon**, lính bộ ashigaru khoảng 30 tuổi. Ảnh mẫu `gon_ref.png` (prompt ở `nb-n1-bat-tra.md`) |
 | Giai đoạn | Theo nhân vật: **Chiến Quốc, khoảng 1560–1600** |
-| Lồng tiếng | **Tiếng Anh**, giọng tự nhiên, không giả giọng Nhật. Lời đếm theo từ tiếng Anh, 16–22 từ/clip. Chữ trên hình (hook, mốc, nhãn AI) cũng tiếng Anh |
+| Lồng tiếng | **Tiếng Anh**, giọng tự nhiên, không giả giọng Nhật. Lời đếm theo từ tiếng Anh, 16–22 từ/clip. Chữ trên hình (hook, mốc, nhãn `AI recreation · fictional dialogue`) cũng tiếng Anh (anh chốt giữ) |
 | Cờ lưng | **Cho phép cờ trơn, không chữ, không huy hiệu** ở cảnh trận. Khi đó trong `LOOK` thay `no flags` bằng `only plain unmarked back banners, no crests, no symbols` |
 | Tên kênh, tập lớn | Chưa trả lời |
 
