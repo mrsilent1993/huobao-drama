@@ -7,6 +7,8 @@
 - **Clip 2 (30–60 giây):** đêm đen trắng chia nhau từng nắm rau → **cao trào** hòn than đỏ chuyền tay tới chủ tướng, cẩu lên thấy vòng đuốc giặc quanh núi → bình minh trở lại màu, cẩu lên, núi khô thành tranh mực.
 - **Vật son:** hòn than hồng giữ trong ống tre; trong đêm đen trắng, hòn than là màu duy nhất.
 
+**Chỗ giao hai clip (sửa 20/12):** cắt khớp hình trên hai bàn tay chia đồ ăn. Cuối clip 1 (27,5–30 giây) là cận tay Anh Tư dúi nắm lá vào tay bạn, đứng yên, ánh chiều tắt dần. Clip 2 mở bằng cận tay chia rau rừng trong đêm đen trắng (ảnh khung đầu đã sửa), giữ 1,5 giây rồi mới kéo ra. Tiếng thở chìm vào gió chiều, rồi gió đêm. Dựng: cắt thẳng.
+
 **GRADE:** vàng bình minh, bóng đen ngược sáng (đoạn 1) → xám trưa (đoạn 2–3) → đen trắng đêm, chỉ than đỏ (đoạn 4–5) → bình minh trở lại màu (đoạn 6).
 
 **Chữ trên hình:** không phụ đề, không câu cuối màn hình. Giữ hook, chữ mốc, ô chú thích phe, nhãn AI.
@@ -44,12 +46,12 @@
 Vertical 9:16, a traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, filling the whole frame: a long jagged mountain ridge in bold black dry-brush strokes across the middle of the page, a thin line of tiny ink figures, horses and elephants walking along its crest, and far behind them a huge pale-grey ink wash rising like a storm cloud; dawn sky as blank paper. No colour at all. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no flags, no text, no watermark.
 ```
 
-## Ảnh khung đầu clip 2: `ls-c3-canh-dem-den-trang.png`
+## Ảnh khung đầu clip 2: `ls-c3-canh-dem-den-trang.png` (sửa 20/12: cận hai bàn tay để khớp cuối clip 1)
 
-Đính kèm `anh_tu_ref.png`, `lam_son_quan_sheet.png`.
+Đính kèm `lam_son_quan_sheet.png`.
 
 ```
-Vertical 9:16, black-and-white film still with heavy grain, night on the summit of the mountain of Chí Linh, 1418: a circle of thin Vietnamese fighters dressed like the attached costume sheet sit close together on the rocks, sharing small handfuls of wild greens and pieces of wild yam on banana leaves, the circle running out of the frame; among them Anh Tư (the attached photo: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot). In the middle of the circle, a short bamboo tube holds one glowing ember, the ONLY colour in the image: deep vermilion red. Mist, soft low light from the ember. Monochrome except the ember. No flags, no text, no watermark.
+Vertical 9:16, black-and-white film still with heavy grain, night on the summit of the mountain of Chí Linh, 1418. Close-up filling the frame: one lean sun-darkened hand pressing a small handful of wild greens into another man's open palm, both hands rough and dirty, cotton sleeves like the attached costume sheet. Softly out of focus behind the hands: a circle of thin fighters sitting close on the rocks, and in the middle a short bamboo tube holding one glowing ember, the ONLY colour in the image: deep vermilion red. Mist, soft low light from the ember. Monochrome except the ember. No faces in focus, no flags, no text, no watermark.
 ```
 
 ## Ảnh bối cảnh kết (đính kèm clip 2): `ls-c3-canh-ket.png`
@@ -74,15 +76,15 @@ TRANSITION RULE - VERY IMPORTANT: in the first 2 seconds the camera pushes strai
 
 0-10s: the push through the painting; strict 90-degree side profile, the camera tracks along the ridge beside a long line of black silhouettes walking fast, men with spears and baskets, horses and a few elephants, the line running out of the frame; the camera rises to reveal far behind them a vast golden-brown dust cloud from the enemy army covering the horizon like a storm. Avoid: counting, flags.
 10-20s: hard cut: a rocky camp among trees high on the mountain, grey midday mist; Anh Tư sits on a rock and shakes a long bamboo rice tube by his ear; it rattles hollow; his stomach growls back; he shakes again, the stomach answers in rhythm; he conducts it with a little flourish and nods at the lens, deadpan.
-20-30s: hard cut, handheld moving backward up a steep forest path: Anh Tư runs uphill out of breath, hugging the empty tube with both arms, talking to the camera, fighters climbing past; a comrade runs up beside him; without stopping Anh Tư grabs leaves from a bush and pushes them into the comrade's hand; the comrade stares at the leaves; Anh Tư nods at him encouragingly, then at the lens.
+20-30s: hard cut, handheld moving backward up a steep forest path: Anh Tư runs uphill out of breath, hugging the empty tube with both arms, talking to the camera, fighters climbing past; a comrade runs up beside him; without stopping Anh Tư grabs leaves from a bush and pushes them into the comrade's hand; the comrade stares at the leaves; Anh Tư nods at him, then at the lens. HANDOFF: 27.5-30s close-up of the two hands, Anh Tư's hand pressing the green leaves into his comrade's open palm, held still, the light dimming toward evening.
 
 Audio, in Vietnamese, one speaker at a time:
 0.8-9.4s, the narrator, off screen, exactly: "Ba ngày sau Lạc Thủy, giặc đánh úp Lam Sơn, bắt cả gia quyến. Nghĩa quân lui lên Chí Linh." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
 10.4-19.4s, Anh Tư, to the camera, exactly: "Ống cơm rỗng ba tuần, em lắc nghe kêu lóc cóc. Bụng em lắc theo, hai đứa kêu song ca." His voice: a warm, slightly husky male voice around 30, natural Northern (Hà Nội) accent, dry deadpan.
 20.4-29.4s, Anh Tư, out of breath, exactly: "Ôm ống rỗng chạy làm gì à? Mai mất ống cả đội ăn lá, anh ăn trước cho em xem ngon không."
-Under it: paper rustle, ridge wind, far thunder from the dust, a hollow bamboo rattle, stomach growls, panting, running feet. No music.
+Under it: paper rustle, ridge wind, far thunder from the dust, a hollow bamboo rattle, stomach growls, panting that fades into evening wind by 28s. No music.
 
-LAM SƠN ARMY: Vietnamese peasants and hill people of Thanh Hóa, 1416–1428, NO uniform, every man dressed slightly differently: long hair tied in a small topknot wrapped in a cloth headband (brown, indigo or undyed), blackened teeth, lean sun-darkened bodies; short cotton or hemp jackets in brown, indigo or undyed grey, many wearing only a loincloth with an open jacket or a bare chest; bare feet, a few straw sandals; weapons: bamboo and wooden spears with small iron heads, long single-edged machete blades, field knives, wooden crossbows with bamboo quivers of bolts, round woven rattan shields; NO metal helmets, NO matching uniforms, NO armour except a few leaders in simple dark lamellar seen only far away.
+LAM SƠN ARMY (as in its sheet): Vietnamese peasants with NO uniform: topknots in brown, indigo or undyed headbands, blackened teeth, lean dark bodies, short brown or indigo jackets or bare chests, bare feet; bamboo spears, machetes, wooden crossbows, round rattan shields; NO metal helmets, NO armour.
 EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain, slight motion blur on fast action, imperfect handheld framing in battle; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark. GRADE: blazing gold dawn with black silhouettes, then grey midday mist and dark green forest.
 INK LOCK: Traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, five ink tones from pale grey wash to deep black, dry-brush strokes, wet ink bleeding like roots, large blank paper areas; no colour at all. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no text, no watermark. (first 2 seconds only)
 ```
@@ -92,25 +94,25 @@ INK LOCK: Traditional Vietnamese ink-wash painting on warm ivory dó paper with 
 File Muse: `ls-c3-luong-het-tren-nui-chi-linh-2.mp4` · Ảnh khung đầu: `ls-c3-canh-dem-den-trang.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `cai_doi_sheet.png`, `ls-c3-canh-ket.png` · **Chữ phe:** "Vòng vây quân Minh" (đỏ sẫm) 16.5–18.5s
 
 ```
-Vertical 9:16 video, 30 seconds, the summit of Chí Linh, 1418. The video starts exactly on image_1. Night until a hard cut at 20s to dawn.
+Vertical 9:16 video, 30 seconds, the summit of Chí Linh, 1418. The video starts exactly on image_1, a close-up of hands sharing wild greens, and pulls back from it. Night until a hard cut at 20s to dawn.
 
 Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The fighters are dressed like the figures in image_3. The squad leader is the same man as image_4: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic.
 
-RHYTHM: hunger shared fairly; the leader gives his own food away while the mountain is surrounded; at dawn, hope returns. If anyone grabs food, faints, cries or kills an animal, or the leader's face shows, it is wrong.
+RHYTHM: hunger shared fairly; the leader gives his own food away while the mountain is surrounded; at dawn, hope returns. If anyone grabs food, faints or cries, or the leader's face shows, it is wrong.
 COLOUR RULE - VERY IMPORTANT: 0-20s is black-and-white with heavy grain; the only colour is one vermilion ember in a short bamboo tube.
 ENDING RULE - VERY IMPORTANT: 20-30s starts framed like image_5, the rice tube in at most the bottom-left third; the camera rises so it leaves within 0.8 seconds; from 27s the mountain dries into an ink-wash painting on dó paper on a dark wooden table, the two men tiny ink figures, one tiny ember glow the only colour; hold still for the last second.
 
-0-10s: a slow sideways move behind the men's backs: hands pass small handfuls of wild greens, each man taking a little; a piece of wild yam is broken and shared; Anh Tư gives half of his piece to the man beside him; the ember glows red in the middle. Nobody's lips move.
+0-10s: 0-1.5s hold close on the hands like image_1, then the camera pulls back and moves sideways behind the men's backs: hands pass small handfuls of wild greens, each man taking a little; a piece of wild yam is broken and shared; Anh Tư gives half of his piece to the man beside him; the ember glows red in the middle. Nobody's lips move.
 10-20s: close on hands passing the ember tube around the circle; it reaches a man seen only from behind at the head, who breaks his own piece of yam and gives it to the fighters beside him; the camera cranes slowly up and away: the small circle, the black mountain, and all around its foot ring after ring of white torch dots to the edges of the frame; the ember a tiny red point. Avoid: his face.
-20-30s: hard cut to gold dawn in colour over a sea of misty hills: Anh Tư and the squad leader sit on a rock edge; Anh Tư turns and speaks quietly to the camera; the squad leader rests a heavy hand on his shoulder without a word; the crane up and the ink painting.
+20-30s: hard cut to gold dawn in colour over a sea of misty hills: Anh Tư and the squad leader sit on a rock edge; Anh Tư speaks quietly to the camera; the squad leader rests a hand on his shoulder without a word; the crane up and the ink painting.
 
 Audio, in Vietnamese, one speaker at a time:
 0.4-9.4s, Anh Tư's voice-over, quiet and serious, exactly: "Trên núi hết gạo. Cả đội chia nhau từng nắm rau rừng, từng củ mài. Không ai ăn phần của ai." His voice: a warm, slightly husky male voice around 30, natural Northern (Hà Nội) accent, dry deadpan.
 10.8-19.4s, the narrator, off screen, slow and grave, exactly: "Bình Ngô đại cáo còn chép: Linh Sơn lương hết mấy tuần. Chủ tướng chia cả phần ăn của mình cho quân." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
 20.4-29.0s, Anh Tư, calm and warm, exactly: "Cai đội bảo em: thua một trận chưa phải thua cả đời. Còn người… là còn đường về núi."
-Under it: night wind, the ember crackling, a far slow enemy drum below, then dawn birds, a paper rustle, silence. No music.
+Under it: evening wind becoming night wind, the ember crackling, a far slow enemy drum below, then dawn birds, a paper rustle. No music.
 
-EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain, slight motion blur on fast action, imperfect handheld framing in battle; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark. GRADE: grainy black-and-white night with one vermilion ember, then warm gold dawn. From 27s: INK LOCK: Traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, five ink tones from pale grey wash to deep black, dry-brush strokes, wet ink bleeding like roots, large blank paper areas; one vermilion accent only: the ember. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no text, no watermark.
+EPIC LOCK: Cinematic historical epic in the look of film concept art: painterly but realistic, volumetric god rays through mist and smoke, vast scale with layered depth, fine film grain; Vietnam 15th century. No glossy video-game look, no flags, no blood, no text, no watermark. GRADE: grainy black-and-white night with one vermilion ember, then warm gold dawn. From 27s: INK LOCK: Traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, five ink tones from pale grey wash to deep black, dry-brush strokes, wet ink bleeding like roots, large blank paper areas; one vermilion accent only: the ember. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no text, no watermark.
 ```
 
 ## Kiểm tra sau khi tạo

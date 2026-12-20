@@ -52,7 +52,7 @@ Trailer "Mười chín người" 21h thứ Ba 29/12. Tập nhỏ 12h, tập chí
 | 2 · T5 31/12 | Tóc em cũng bị quản | Mười chín bát cơm | thường | bát sơn son | vòng 19 người, xa | ✅ bản 5 (`ls-n1`, `ls-c1`) |
 | 3 · T6 1/1 | Mùng hai Tết đi lính | Trận đầu Lạc Thủy | ⚔ | mũ dạ đỏ | Lê Lợi hô | ✅ bản 5 (`ls-n2`, `ls-c2`, đã chuyển Lê Lợi sang sau lưng) |
 | 4 · T7 2/1 | Đào củ trên Chí Linh | Lương hết trên núi Chí Linh | thường | giọt mật hổ phách | chủ tướng chia phần, sau lưng | ✅ bản 5 (`ls-n3`, `ls-c3`) |
-| 5 · CN 3/1 | Ống cơm lam | Người mặc áo bào | ⚔ | áo bào son | Lê Lai hô | 🔁 chuyển sang 30 giây, thay bản PC224 |
+| 5 · CN 3/1 | Ống cơm lam | Người mặc áo bào | ⚔ | áo bào son | Lê Lai hô | ✅ bản 5 (`ls-n4`, `ls-c4`) |
 | 6 · T2 4/1 | Canh hai đầu 🐆 (khung cố định, lia một cú) | Hai con sông, một đường lui | ⚔ | ống tên sơn đỏ | Lê Lợi hô, bóng xa | 🔁 viết lại |
 | 7 · T3 5/1 | Vác lương qua đèo 🐆 (tilt-shift) | Kẹp giữa hai đầu | ⚔ | dải vải đỏ buộc dép | Lê Lợi hô | 🔁 viết lại |
 | 8 · T4 6/1 | Trồng lúa mùa hòa 🐆 (tracking ngang ruộng) | Cấy lúa, mài giáo | thường | dây đỏ buộc cán giáo | Nguyễn Trãi viết thư | 🔁 viết lại |

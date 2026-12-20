@@ -11,6 +11,8 @@
 - **Ít lời:** mỗi clip 2 câu ngắn + một tiếng hô; còn lại là trận, tiếng hô và nhạc.
 - Vẫn giữ: không máu, không cận cảnh cái chết (thấy người ngã, khiên giáo gãy, giặc vỡ chạy ở cảnh rộng), không trẻ em, không chữ, bên ta không ra kiểu Trung Quốc.
 
+**Chỗ giao hai clip (sửa 20/12):** cắt khớp hình trên tán rừng nhìn thẳng từ trên xuống. Cuối clip 1, máy cẩu qua vai Lê Lợi lên cao, chúc thẳng xuống tán rừng, đứng yên 28–30 giây. Clip 2 mở bằng khung nhìn thẳng xuống khe núi (`ls-c2-canh-khe-nui.png`), đứng yên 1 giây rồi mới hạ máy. Âm thanh: cuối clip 1 giữ một hợp âm dài, không tiếng trống chốt, không nhỏ dần; đầu clip 2 hợp âm ấy chìm vào tiếng trống nhịp tim. Dựng: cắt thẳng, không nối đen.
+
 **Kỹ thuật:** flycam dòng người đổ về thung lũng như suối đổ về hồ (clip 1); tracking qua hàng người nhận giáo, góc thấp sau lưng Lê Lợi, cẩu lên qua vai ra biển giáo (clip 1); flycam thẳng xuống khe núi, đoàn giặc như con rắn đỏ; FPV lao theo tảng đá, quay chậm; quay vòng quanh Anh Tư giữa khói; cẩu lên kết (clip 2). **Cao trào** giây 40–55.
 
 **GRADE:** bình minh vàng sương, khói hương Tết (clip 1); rừng xanh ngọc, nắng xiên, bụi và khói trận (clip 2).
@@ -71,7 +73,7 @@ Vertical 9:16, cinematic historical epic still in the look of film concept art, 
 File Muse: `ls-c2-tran-dau-lac-thuy-1.mp4` · Ảnh khung đầu: `ls-c2-canh-day-binh.png` · Đính kèm: `anh_tu_ref.png`, `cai_doi_sheet.png`, `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Lam Sơn · Tết Mậu Tuất 1418" · **Chữ phe:** "Nghĩa quân Lam Sơn" (chàm) 4.0–6.0s
 
 ```
-Vertical 9:16 video, 30 seconds, the Lam Sơn valley in the hills of Thanh Hóa at sunrise on the second day of Tết, 1418. The video starts exactly on image_1. Three shots joined by hard cuts at 10s and 20s, building to a heroic peak at 24s.
+Vertical 9:16 video, 30 seconds, the Lam Sơn valley in the hills of Thanh Hóa at sunrise on the second day of Tết, 1418. The video starts exactly on image_1. Three shots joined by hard cuts at 10s and 20s.
 
 Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The squad leader is the same man as image_3: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic. The fighters are dressed like the figures in image_4. On the rock stands the leader Lê Lợi, seen ONLY from behind or as a far silhouette, his face never shown: topknot under a dark headband, plain dark-brown lamellar armour over an indigo tunic, dark cloak, long single-edged sword; no gold, no dragons, no crest.
 
@@ -79,18 +81,18 @@ RHYTHM: a whole countryside becomes an army in one morning. If anyone looks Chin
 HERO RULE - VERY IMPORTANT: 20-30s Lê Lợi is filmed only from behind, a low angle at his back, a dark silhouette against the rising sun; his face is never seen; he shouts once with his back to us and nobody else speaks.
 
 0-10s: flycam: streams of fighters, rice baskets, spears and war elephants pour down every path into the valley like rivers into a lake; indigo flags whip in the wind; incense smoke. Avoid: counting.
-10-20s: hard cut, tracking at shoulder height along a line of men tying straw sandals and taking spears from a pile, the line running out of the frame; the squad leader walks down the line and slaps a bamboo spear into Anh Tư's hands; Anh Tư grips it, jaw set, serious, eyes on the ridge.
-20-30s: hard cut, behind Lê Lợi: on a high rock at the head of the valley, his back to camera, he raises his sword to the sun and shouts; below, the whole valley raises spears and flags in one wave and roars; speed ramp into slow motion as the flags snap and dust lifts in the light; the camera rises over his shoulder above the endless sea of spears.
+10-20s: hard cut, tracking at shoulder height along a line of men tying straw sandals and taking spears from a pile, the line running out of the frame; the squad leader slaps a bamboo spear into Anh Tư's hands; Anh Tư grips it, jaw set, eyes on the ridge.
+20-30s: hard cut, behind Lê Lợi: on a high rock at the head of the valley, his back to camera, he raises his sword to the sun and shouts; below, the whole valley raises spears and flags in one wave and roars; speed ramp into slow motion as the flags snap and dust lifts in the light; the camera rises over his shoulder above the endless sea of spears, keeps rising and tilts straight down until sunlit jungle canopy fills the frame; locked and still 28-30s.
 
 Audio, in Vietnamese, one voice at a time:
 0.8-9.0s, the narrator, off screen, exactly: "Mùng hai Tết năm Mậu Tuất, một nghìn bốn trăm mười tám, Lê Lợi dấy binh ở Lam Sơn." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
 11.0-17.0s, the squad leader, loud, exactly: "Từ hôm nay không còn là dân làng nữa. Là nghĩa quân rồi!" His voice: a rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
 22.0-24.0s, Lê Lợi, one powerful shout, exactly: "Đánh đuổi giặc Minh!" A deep, commanding male voice around 33, Northern accent.
 24-30s: the whole army roars, wordless.
-Music: an epic war score of huge wooden war drums, bronze gongs, low horns and a deep wordless male choir, dropping low under every spoken line. It starts low, rises under the tracking shot and hits its peak with the roar at 24s. Under it: wind, flags snapping, elephants trumpeting, spears clattering.
+Music: an epic war score of huge wooden war drums, bronze gongs, low horns and a deep wordless male choir, dropping low under every spoken line. It rises under the tracking shot, peaks with the roar at 24s, then holds one long chord to the very end: no final hit, no fade. Under it: wind, flags snapping, elephants trumpeting.
 
 LAM SƠN ARMY (as in its sheet): Vietnamese peasants with NO uniform: topknots in brown, indigo or undyed headbands, blackened teeth, lean dark bodies, short brown or indigo jackets or bare chests, bare feet; bamboo spears, machetes, wooden crossbows, round rattan shields; NO metal helmets, NO armour.
-EPIC WAR LOCK: grand cinematic historical war epic, painterly but realistic film concept-art look, god rays through dust and smoke, vast layered scale, low heroic angles, fine film grain, speed ramps; Vietnam 15th century. Plain cloth flags with no writing or symbol. No video-game look, no blood, no gore, no close-up death, no text, no watermark. GRADE: gold sunrise through mist, indigo flags, warm dust.
+EPIC WAR LOCK: grand cinematic historical war epic, painterly but realistic film concept-art look, god rays through dust and smoke, vast layered scale, low heroic angles, fine film grain, speed ramps; Vietnam 15th century. Plain cloth flags with no writing or symbol. No video-game look, no blood, no gore, no close-up death, no text, no watermark. GRADE: gold sunrise, indigo flags, warm dust.
 COSTUME AVOID: Qing queues, samurai, Korean, Mongol, Tang or Song armour, fantasy armour, helmets or uniforms on the Vietnamese side, gold dragons, writing on flags or clothes.
 ```
 
@@ -106,7 +108,7 @@ Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned
 RHYTHM: a disciplined column walks into the trap and the mountains fall on it. If there is blood or any enemy is mocked, it is wrong.
 CAMERA RULE - VERY IMPORTANT: 13-16s an FPV camera dives behind a rolling boulder, first framed like image_5, slow motion as it passes over the column; 22-26s one fast orbit around Anh Tư in the smoke.
 
-0-10s: top-down flycam descending: the red column winds below like a snake, fuses smoking; cut to Anh Tư hidden in the grass on the rim among fighters, sweating, spear flat, eyes on the column.
+0-10s: top-down flycam, still for 1s, then descending: the red column winds below like a snake; cut to Anh Tư hidden in the grass on the rim among fighters, sweating, spear flat, eyes on the column.
 10-20s: far up on the ridge, seen from behind, Lê Lợi's silhouette sweeps his sword down with a shout; drums explode; fighters lever the boulder off; the FPV dive; crossbow bolts darken the light; speed ramp: fighters pour down both slopes, Anh Tư leaping among them, indigo flags rising.
 20-30s: in the smoke the red column breaks, shields dropped, men falling back and running, wide shot; the orbit around Anh Tư; then a crane high up: both ridges lined with indigo flags and spears in gold light, Anh Tư tiny below.
 
@@ -114,7 +116,7 @@ Audio, in Vietnamese, one voice at a time:
 0.8-9.0s, the narrator, off screen, low and tense, exactly: "Ngày mười ba tháng Giêng, quân Minh kéo vào Lạc Thủy. Trên hai sườn, nghĩa quân nằm chờ." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
 10.4-11.4s, Lê Lợi, one shout, exactly: "Đánh!"
 21.0-28.0s, the narrator, proud, exactly: "Trận Lạc Thủy, trận thắng đầu tiên. Giặc Minh biết: Lam Sơn không dễ đánh."
-Music: an epic war score of huge wooden war drums, bronze gongs, low horns and a deep wordless male choir, dropping low under every spoken line. Only a heartbeat drum until 10s; full score from the shout, peak at the crane-up. Under it: boulders, bolts, war cries, clashing spears.
+Music: an epic war score of huge wooden war drums, bronze gongs, low horns and a deep wordless male choir, dropping low under every spoken line. 0-1s the long chord carried over from the previous clip sinks into a heartbeat drum until 10s; full score from the shout, peak at the crane-up. Under it: boulders, bolts, war cries, clashing spears.
 
 LAM SƠN ARMY (as in its sheet): Vietnamese peasants with NO uniform: topknots in brown, indigo or undyed headbands, blackened teeth, lean dark bodies, short brown or indigo jackets or bare chests, bare feet; bamboo spears, machetes, wooden crossbows, round rattan shields; NO metal helmets, NO armour.
 MING ARMY (as in its sheet): red quilted knee-length coats, many with dark brass-riveted brigandine; red felt round-brimmed hats with a tassel or bowl-shaped iron helmets with a short spike; topknot under a black net cap, NEVER a queue; long spears, sabres, crossbows, small bronze hand cannons.

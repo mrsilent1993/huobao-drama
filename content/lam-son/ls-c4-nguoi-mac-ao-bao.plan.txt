@@ -1,14 +1,10 @@
-# Dựng: python3 ../tools/tiktok.py ls-c4-nguoi-mac-ao-bao.plan.txt ls-c4-nguoi-mac-ao-bao.mp4  (bản 3 thử PC224: thật xen thủy mặc; không phụ đề, không câu cuối; không nhạc nền)
-hook: 1 tấm áo bào / đổi 1 mạng người
+# Dựng: python3 ../tools/tiktok.py ls-c4-nguoi-mac-ao-bao.plan.txt ls-c4-nguoi-mac-ao-bao.mp4  (bản 5: hai clip 30 giây, tập trận hào hùng, nhạc sử thi trong clip, cờ trơn; chỗ giao là bóng người áo son trên đỉnh đèo: cắt thẳng, không nối mờ, không chữ mốc đầu clip 2; không phụ đề, không câu cuối)
+hook: Một tấm áo bào / đổi một mạng
 nhan: AI tái hiện · lời thoại hư cấu
 chuyen: fade 0.4
 
-clip: ls-c4-nguoi-mac-ao-bao-1.mp4 | Núi Chí Linh · khoảng 1418–1419
-clip: ls-c4-nguoi-mac-ao-bao-2.mp4 |
-clip: ls-c4-nguoi-mac-ao-bao-3.mp4 |
-clip: ls-c4-nguoi-mac-ao-bao-4.mp4 |
-clip: ls-c4-nguoi-mac-ao-bao-5.mp4 |  | chuyen=cat
-clip: ls-c4-nguoi-mac-ao-bao-6.mp4 |  | chuyen=fadeblack:0.4
+clip: ls-c4-nguoi-mac-ao-bao-1.mp4 | Núi Chí Linh · nghĩa quân bị vây
+clip: ls-c4-nguoi-mac-ao-bao-2.mp4 |  | chuyen=cat
 
-chu: 2 | 2.6-4.8 | Quân Minh vây núi | tong
-chu: 4 | 0.6-2.4 | Cánh quân cảm tử | ly
+chu: 1 | 3.0-5.0 | Vòng vây quân Minh | tong
+chu: 1 | 23.0-25.0 | Đội cảm tử | ly

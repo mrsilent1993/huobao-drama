@@ -1,228 +1,157 @@
-# Lam Sơn, tập 4: Người mặc áo bào (bản 3 · tập thử PC224)
+# Lam Sơn, tập 5: Người mặc áo bào (bản 5, tập trận hào hùng, hai clip 30 giây)
 
-**Đăng 19h tối thứ Bảy 2/1/2027 · 6 clip × 10 giây, khoảng 60 giây** · dọc 9:16 · một bản duy nhất dùng chung TikTok, YouTube Shorts, Facebook.
+**Đăng 19h tối Chủ Nhật 3/1/2027 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
-**Tập thử (anh chọn 16/12/2026):** áp phong cách **PC224 "thủy mặc bước vào đời thật"** cho tập chính. Anh tạo thử 6 clip, ưng thì em áp cho cả 12 tập; không ưng thì chỉ mất một tập. Bản 2 (cảnh thật toàn bộ) xem lại trong lịch sử git.
+**Bản 5 (20/12/2026), theo `LUAT-BAN-5.md` và kế hoạch 18 tập:** thay bản thử PC224 (6 clip tranh mực, xem trong lịch sử git).
+- **Clip 1 (dựng, đêm):** flycam núi đen giữa vòng đuốc giặc → cận tay Anh Tư gấp áo bào son, cai đội giao việc → người khoác áo bào, **chỉ thấy lưng**, lên ngựa trước hàng cảm tử ở đỉnh đèo.
+- **Clip 2 (trận, rạng đông):** Lê Lai hô, áo bào son dẫn đoàn cảm tử đổ đèo ngược sáng → biển giặc dồn về chấm son, quay chậm; phía kia núi một dòng người lặng lẽ thoát ra → sào phơi trống bên suối, Anh Tư cúi lạy, cẩu lên.
+- **Vật son:** áo bào son, màu đậm duy nhất trong cả tập.
+- **Tập trận:** nhạc sử thi, nhỏ xuống dưới lời; cờ vải trơn (nghĩa quân chàm, quân Minh đỏ sẫm); nghiêm trang, không hài; không máu, không cận cái chết, **không hiện cảnh Lê Lai chết** (chỉ nói "bị bắt").
+- **Nhân vật thật:** Lê Lai và Lê Lợi chỉ thấy từ sau lưng hoặc bóng xa, không bao giờ thấy mặt. Lê Lai hô một câu khi quay lưng (lời hư cấu theo truyền thuyết, caption ghi rõ). Lê Lợi không nói.
+- **Kỹ thuật quay:** flycam đêm; cận tay; góc thấp sau lưng người cưỡi ngựa ngược sáng; máy bám sau lưng phi ngựa đổ đèo; quay chậm khi biển giặc dồn về; cẩu lên kết.
 
-**Cách làm (khác hẳn bản 2):**
-- **Cảnh người quay thật, cảnh trận vẽ mực.**
-  - Cảnh thật (clip 1, 3, 6): Anh Tư, cai đội, lời thoại, máy gần, ít người. Muse làm tốt phần này.
-  - Thủy mặc trên giấy dó (clip 2, 4, 5): vòng vây, cú xung trận, biển quân giặc. Quân là nét mực, va chạm là mực bắn tung. Không phải vẽ từng người, không cần khóa trang phục, không lộ mặt tướng, không máu.
-- **Một màu đỏ son duy nhất: tấm áo bào.** Trong tranh mực mọi thứ đen xám; chỉ áo bào màu son. Trong cảnh thật áo bào cũng cùng màu son ấy.
-- **Mở và kết bằng trang sử.** Clip 1 mở trên bức tranh mực, máy đẩy xuyên qua mặt giấy vào cảnh thật. Clip 6 kết bằng cảnh thật khô lại thành tranh mực trên bàn gỗ; trên tranh còn một vệt son mờ nơi tấm áo bào đã ở đó.
-- **Mỗi clip một cú máy liền** (clip 3 hai cảnh), prompt khoảng 1.600–1.900 ký tự (bản 2: 3.100–4.900), kèm một khối khóa phong cách ngắn dán y nguyên.
+## Chỗ giao hai clip: bóng người áo son trên đỉnh đèo
 
-**Giữ từ bản 2:** hook, người nói, cảnh hài ở clip 1, lời clip 2–6. **Lời clip 1 theo bản anh gửi 16/12** (cập nhật 17/12/2026).
+| Lớp | Cuối clip 1 (28–30 giây) | Đầu clip 2 (0–1 giây) |
+|---|---|---|
+| **Hình** | Máy đứng yên, góc thấp sau lưng người áo bào son trên ngựa ở đỉnh đèo, khung giống `ls-c4-khung-giao.png`: chân trời rạng vàng nhạt phía trước, đuốc giặc dưới thung, hàng cảm tử hai bên | Mở đúng khung cuối thật của clip 1 (`ls-c4-nguoi-mac-ao-bao-1-cuoi.png`), giữ yên 1 giây |
+| **Chuyển động** | Ngựa đứng yên, chỉ áo bào bay nhẹ sang phải theo gió | Áo bay cùng hướng; giây 1 ngựa chồm, lao xuống dốc, máy bám theo |
+| **Tốc độ** | Tốc độ thật | Tốc độ thật; quay chậm chỉ từ giây 12 |
+| **Màu** | Xanh đêm sắp sáng, áo son, đuốc trắng vàng | Giống hệt |
+| **Âm thanh** | Trống nhịp tim và một hợp âm hợp xướng giữ dài; **không tiếng trống chốt, không nhỏ dần**; không ai nói từ giây 28 | Cùng hợp âm; tiếng hô của Lê Lai ở giây 1.0, trống trận nổ theo |
 
-**Luật giữ:**
-- Lê Lai và Lê Lợi chỉ là hình mực nhỏ, thấy từ sau lưng hoặc rất xa; không nói.
-- Không cảnh chết: tấm áo bị mực xám nuốt, không thấy người ngã. Vệt son **không loang như máu**: nó mờ dần dưới lớp mực, không chảy, không giọt.
-- Không cờ, không chữ, không thư pháp, không triện, không số quân.
-- Không nhạc nền. Clip trận dùng tiếng trống, tù và, tiếng hô làm âm thanh hiện trường *(chờ anh duyệt câu hỏi số 3)*.
+**Khi dựng:** cắt thẳng, không nối mờ, không chữ mốc ở đầu clip 2.
 
-**Khối khóa phong cách (dán y nguyên vào prompt):**
-- `INK LOCK`: Traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, five ink tones from pale grey wash to deep black, dry-brush strokes, wet ink bleeding like roots, large blank paper areas; one vermilion accent only: the robe. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no text, no watermark.
-- `REAL LOCK`: Photorealistic historical film, Vietnam 1418, Arri Alexa 65, fine film grain, cold blue-grey mountain mist, soft diffused light; the robe is plain deep vermilion silk, no dragons, no embroidery, no gold, no yellow. No flags, no text, no watermark.
+## Nối tập và lịch sử
 
-**Nối tập:** trưa nay (N4) Anh Tư mất nồi, đeo ống cơm lam. Tối qua (C3) nghĩa quân hết lương trên Chí Linh. Mai (3/1) "Kẹp giữa hai đầu".
+**Nối tập:** trưa nay (Nhỏ 5) "Ống cơm lam". Tối qua: lương hết trên núi Chí Linh. Mai (4/1): Nhỏ 6 "Canh hai đầu", Chính 6 "Hai con sông, một đường lui".
 
-**Lịch sử:** như bản 2.
-- **Mức A–B:** Lê Lai mặc áo bào của Lê Lợi, dẫn quân cảm tử xông ra, xưng là chủ tướng; quân Minh dồn đuổi, bắt và giết ông; Lê Lợi thoát vây (*Đại Việt sử ký toàn thư*, *Lam Sơn thực lục*). Sách ghi năm 1418 hoặc 1419.
-- **Mức B:** "Hai mốt Lê Lai, hai hai Lê Lợi".
-- **Hư cấu:** Anh Tư, cai đội, toàn bộ lời. Màu áo bào không có sử ghi; video chọn màu son trơn làm màu nhấn.
+**Lịch sử (đã tra 19/12):**
+- **Mức B:** chuyện Lê Lai mặc áo bào của chủ tướng, dẫn quân cảm tử phá vây cứu Lê Lợi **không có trong *Đại Việt sử ký toàn thư***; chép trong *Đại Việt thông sử*, *Khâm định Việt sử thông giám cương mục*, *Việt sử tiêu án*. Năm ghi 1419 hoặc 1422 tùy sách, nên lời dẫn nói "sử đời sau chép" và không nói năm.
+- *Toàn thư* chép năm 1427 có việc giết Tư mã Lê Lai; sử gia còn bàn có phải cùng một người không. Video không nêu.
+- Câu "hai mốt Lê Lai, hai hai Lê Lợi" (giỗ Lê Lai trước giỗ Lê Lợi một ngày) là dân gian.
+- **Hư cấu:** Anh Tư, cai đội, việc gấp áo, sào phơi áo, lời của họ; câu hô của Lê Lai theo truyền thuyết.
 
-## Xem nhanh
+## Xem nhanh: lời
 
-| Clip | Chất liệu | Cảnh | Người nói | Câu | Số chữ |
+| Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
-| 1 | Mực → thật | 😄 Máy xuyên qua bức tranh vào bờ suối thật; Anh Tư giặt áo bào như nâng trứng | Anh Tư | Giặt áo bào em nâng như trứng, tay run như trộm. Áo rách một đường, lưng em ăn mười roi. | 20 |
-| 2 | Mực | Núi Chí Linh bằng mực; quanh chân núi, lửa giặc là những chấm giấy trắng không tô, vòng vây khép dần | Dẫn chuyện | Quân Minh vây kín núi Chí Linh. Nghĩa quân bị dồn vào thế hiểm, không còn đường thoát ra. | 19 |
-| 3 | Thật | Đêm trên núi; cai đội gọi Anh Tư; Anh Tư gấp tấm áo son | Cai đội | Thằng Tư, mang áo bào ra đây. Có người xin mặc nó… mày gấp cho thẳng vào. | 17 |
-| 4 | Mực | ⚔ Một nét cọ đen dài đổ xuống sườn núi, mũi nét là chấm son áo bào; rừng giáo xám; va chạm là mực bắn tung | Dẫn chuyện | Tướng Lê Lai mặc áo bào, dẫn quân cảm tử xông thẳng vào trận giặc, tự xưng là Lê Lợi. | 20 |
-| 5 | Mực | ⚔ **Cao trào:** cả biển mực xám xoáy về chấm son; quay chậm: tấm áo son tung rộng lần cuối rồi bị mực xám phủ; phía kia tranh, một dòng người mực nhỏ lặng lẽ đi vào khoảng giấy trắng | Dẫn chuyện | Giặc dồn cả về phía tấm áo bào. Lê Lai hy sinh. Lê Lợi cùng nghĩa quân thoát khỏi vòng vây. | 21 |
-| 6 | Thật → mực | Anh Tư im lặng, cầm sào phơi không, cúi lạy; máy vút lên; cảnh khô lại thành tranh mực trên bàn gỗ, còn vệt son mờ | Dẫn chuyện | Dân gian còn nhớ: hai mốt Lê Lai, hai hai Lê Lợi. Giỗ người cứu chúa, được làm trước một ngày. | 21 |
+| 1 | 0–10 | Đêm, flycam núi đen giữa biển đuốc giặc khép vòng | Dẫn chuyện | Giặc vây kín núi Chí Linh. Đuốc giặc khép vòng quanh núi, nghĩa quân không còn đường thoát. | 18 |
+| 1 | 10–20 | Cận tay Anh Tư gấp áo bào son bên đống lửa; cai đội đứng cạnh | Cai đội | Thằng Tư, mang áo bào ra đây. Có người xin mặc nó, mày gấp cho thẳng. | 16 |
+| 1 | 20–30 | Người khoác áo bào, **chỉ thấy lưng**, lên ngựa trước hàng cảm tử trên đỉnh đèo → **khung giao** | Dẫn chuyện | Sử đời sau chép: tướng Lê Lai xin mặc áo bào của chủ tướng, dẫn quân cảm tử ra phá vây. | 21 |
+| 2 | 0–10 | ⚔ **Khung giao** → áo bào son phi ngựa đổ đèo, ngược sáng, máy bám sau lưng, đoàn cảm tử theo | Lê Lai (hô, quay lưng) | Ta là chúa Lam Sơn đây! | 6 |
+| 2 | 10–20 | ⚔ Biển giặc dồn về chấm son, quay chậm; phía kia núi một dòng người lặng lẽ thoát ra | Dẫn chuyện | Giặc dồn cả về phía tấm áo bào. Lê Lai bị bắt, Lê Lợi thoát khỏi vòng vây. | 18 |
+| 2 | 20–30 | Bình minh bên suối, sào phơi trống, Anh Tư cúi lạy; cẩu lên rừng vắng | Dẫn chuyện | Dân gian còn nhớ: hai mốt Lê Lai, hai hai Lê Lợi. | 12 |
 
-Lời từ giây 0.8 (dẫn chuyện) hoặc 0.4 (nhân vật) đến 9.2.
+**Hook:** `Một tấm áo bào / đổi một mạng` · dự phòng: `Ta là / chúa Lam Sơn đây!`
 
-**Hook:** `1 tấm áo bào / đổi 1 mạng người` *(chờ anh duyệt)* · dự phòng: `Tấm áo em giặt / không trở về`
+**Ảnh cần có:** `ls-c4-canh-vong-duoc.png`, `ls-c4-khung-giao.png`, `ls-c4-canh-sao-phoi.png` (prompt dưới đây), `anh_tu_ref.png`, `cai_doi_sheet.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`. Sau khi có clip 1: `python3 ../tools/khung_cuoi.py ls-c4-nguoi-mac-ao-bao-1.mp4`.
 
-**Ảnh mẫu cần có:** `anh_tu_ref.png`, `cai_doi_sheet.png`. **Không cần** ảnh mẫu trang phục 2 bên cho tập này (cảnh quân đều là mực).
+## Ảnh khung đầu clip 1: `ls-c4-canh-vong-duoc.png`
 
-## Ảnh khung đầu clip 1: `ls-c4-canh-tranh-suoi.png`
-
-```
-Vertical 9:16, a traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, filling the whole frame: a small mountain stream among rocks and bamboo on the mountain of Chí Linh in morning mist, painted in five ink tones, dry-brush rocks, wet ink bleeding like roots, large blank paper areas for the mist; on the bank, a long bamboo drying pole with one plain robe hanging on it, the robe painted in vermilion, the only colour in the painting; beside it, a tiny ink figure of a lean man crouching at the water. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no flags, no text, no watermark.
+```text
+Vertical 9:16, grand cinematic historical war epic still in the look of film concept art, high aerial night view over the jungle mountains of Chí Linh, Thanh Hóa, early 15th century: one black forested mountain in the centre, and all around its foot, ring after ring of thousands of enemy torches glowing gold-white in the valleys, closing in like a noose and running out of the frame; thin smoke and mist lit from below; a deep blue night sky with faint stars. Painterly but realistic, fine film grain. No people visible close, no text, no flags, no watermark.
 ```
 
-## Clip 1 · Xuyên qua tranh, giặt áo bào như nâng trứng
+## Khung giao (cuối clip 1, đầu clip 2): `ls-c4-khung-giao.png`
 
-File Muse: `ls-c4-nguoi-mac-ao-bao-1.mp4` · Ảnh khung đầu: `ls-c4-canh-tranh-suoi.png` · Đính kèm: `anh_tu_ref.png` · **Chữ hậu kỳ:** mốc "Núi Chí Linh · khoảng 1418–1419"
+Đính kèm `lam_son_quan_sheet.png`.
 
-```
-Vertical 9:16 video, 10 seconds. The video starts exactly on image_1, an ink-wash painting on dó paper. One continuous camera move, no cut.
-
-Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot.
-
-RHYTHM: a page of history opens onto the most careful laundry in the army. If he grins, or anyone else appears close, it is wrong.
-TRANSITION RULE - VERY IMPORTANT: in the first 2 seconds the camera pushes straight through the paper surface; the ink stream becomes a real misty mountain stream, the vermilion robe becomes a real vermilion silk robe. From 2s everything is photorealistic.
-ONE VOICE RULE - VERY IMPORTANT: only Anh Tư speaks.
-
-0-2s: the push through the painting into the real stream. Avoid: a cut.
-2-6s: Anh Tư crouches in the shallow water, lifting the wet vermilion robe on both flat palms like a tray of eggs, speaking to the camera, serious.
-6-10s: his hands tremble like a nervous thief's; a drop falls from the hem; he freezes, catches it, then lays the robe over the bamboo pole as gently as a sleeping baby, holding his breath. Avoid: slapstick, any beating.
-
-Audio: Anh Tư speaks in Vietnamese, from 0.4s to 9.2s, exactly: "Giặt áo bào em nâng như trứng, tay run như trộm. Áo rách một đường, lưng em ăn mười roi." His voice: a warm, slightly husky male voice around 30, natural Northern (Hà Nội) accent, dry deadpan. Under it: soft paper rustle, then stream water, birds, drips. No music.
-
-REAL LOCK: Photorealistic historical film, Vietnam 1418, Arri Alexa 65, fine film grain, cold blue-grey mountain mist, soft diffused light; the robe is plain deep vermilion silk, no dragons, no embroidery, no gold, no yellow. No flags, no text, no watermark.
+```text
+Vertical 9:16, grand cinematic historical war epic still in the look of film concept art, low angle from directly behind a rider on a dark horse standing on the crest of a jungle mountain pass just before dawn, early 15th century. The rider is seen ONLY from behind, his face never visible: topknot under a dark headband, a long flowing vermilion-red robe over plain dark-brown lamellar armour, the robe lifting gently to the right in the wind; it is the only strong colour in the image. Ahead, below the pass, a valley full of gold-white enemy torches and smoke; on the horizon a thin pale-gold line of first light. On both sides of the rider, a line of Lam Sơn fighters on foot dressed like the attached costume sheet, spears raised, plain indigo cloth flags. Deep blue pre-dawn light, fine film grain. No face visible, no writing on flags, no text, no watermark.
 ```
 
-## Ảnh khung đầu clip 2: `ls-c4-canh-muc-vong-vay.png`
-
-```
-Vertical 9:16, a traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, filling the whole frame, night: the dark mountain of Chí Linh painted in deep black ink in the centre, mist as blank paper; all around its foot, layer after layer, an immense ring of enemy campfires shown as small unpainted dots of bare glowing paper inside grey ink wash, with tiny dry-brush tents and pikes between them, the ring running out of the frame. No colour at all. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no flags, no text, no watermark.
-```
-
-## Clip 2 · Vòng vây bằng mực
-
-File Muse: `ls-c4-nguoi-mac-ao-bao-2.mp4` · Ảnh khung đầu: `ls-c4-canh-muc-vong-vay.png` · **Chữ phe:** "Quân Minh vây núi" (đỏ sẫm) 2.6–4.8s
-
-```
-Vertical 9:16 video, 10 seconds. The video starts exactly on image_1 and stays an ink-wash painting for the whole clip. One slow continuous camera move, no cut.
-
-RHYTHM: a ring of fire closes around one dark mountain. If the image turns photographic or 3D, or any colour appears, it is wrong.
-INK RULE - VERY IMPORTANT: every frame stays ink on dó paper; only the ink moves: washes spread, dots appear, strokes grow.
-
-0-4s: the camera descends slowly over the painted mountain; grey ink wash creeps across the paper around its foot. Avoid: a cut.
-4-8s: new dots of bare glowing paper bloom one after another in the grey wash, ring after ring, closing in on the mountain like a tightening noose; tiny dry-brush pikes rise between them. Avoid: counting.
-8-10s: on the black summit, a thin row of tiny ink figures seen from behind stands still, looking down at the ring. Avoid: faces.
-
-Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Quân Minh vây kín núi Chí Linh. Nghĩa quân bị dồn vào thế hiểm, không còn đường thoát ra." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone, grave. Under it: wet ink spreading, the far murmur of a huge camp, a slow enemy drum, cold wind. No music score.
-
-INK LOCK: Traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, five ink tones from pale grey wash to deep black, dry-brush strokes, wet ink bleeding like roots, large blank paper areas; one vermilion accent only: the robe (not in this clip). Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no text, no watermark.
-```
-
-## Clip 3 · Có người xin mặc nó (2 cảnh, cảnh thật)
-
-File Muse: `ls-c4-nguoi-mac-ao-bao-3.mp4` · Đính kèm: `anh_tu_ref.png`, `cai_doi_sheet.png`
-
-```
-Vertical 9:16 video, 10 seconds, the hidden camp on the summit of Chí Linh just before dawn, mist and small fires. Two shots joined by one hard cut at 5s.
-
-Anh Tư is the same man as image_1: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic with a brown sash. The squad leader is the same man as image_2: stocky Vietnamese man around 45, deep frown lines, short greying beard, small topknot under a dark indigo headband, indigo cotton tunic.
-
-RHYTHM: an ordinary order that hides the hardest decision of the war. If anyone smiles, or the general's face is seen, it is wrong.
-ONE VOICE RULE - VERY IMPORTANT: only the squad leader speaks.
-
-Shot 1, 0-5s, medium close: the squad leader nudges the sleeping Anh Tư with his foot and speaks low and grave, not meeting his eyes. Avoid: shouting.
-Shot 2, 5-10s, hard cut, telephoto through mist: Anh Tư lifts the vermilion robe off the bamboo pole and folds it into a neat square with shaking hands; far behind, out of focus, a general seen only from behind waits by a horse. Avoid: the general's face.
-
-Audio: the squad leader speaks in Vietnamese, from 0.4s to 9.2s, exactly: "Thằng Tư, mang áo bào ra đây. Có người xin mặc nó… mày gấp cho thẳng vào." His voice: a rough, deep male voice around 45, gruff Northern (Hà Nội) accent, low, heavy. Under it: silk rustling, a horse shifting, quiet footsteps, a far camp murmur. No music.
-
-REAL LOCK: Photorealistic historical film, Vietnam 1418, Arri Alexa 65, fine film grain, cold blue-grey mountain mist, soft diffused light; the robe is plain deep vermilion silk, no dragons, no embroidery, no gold, no yellow. No flags, no text, no watermark.
-```
-
-## Ảnh khung đầu clip 4: `ls-c4-canh-muc-xung-tran.png`
-
-```
-Vertical 9:16, a traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, filling the whole frame, grey dawn: the steep slope of a mountain in bold dry-brush black strokes, mist as blank paper; at the top of the slope, a small band of tiny ink soldiers with spears and round shields seen from behind, led by one tiny rider on horseback whose robe is painted in vermilion, the only colour; below them, at the foot of the slope, a vast grey ink wash bristling with a forest of thin dry-brush pikes, running out of the frame. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no flags, no text, no watermark.
-```
-
-## Clip 4 · Xung trận bằng một nét cọ
-
-File Muse: `ls-c4-nguoi-mac-ao-bao-4.mp4` · Ảnh khung đầu: `ls-c4-canh-muc-xung-tran.png` · **Chữ phe:** "Cánh quân cảm tử" (chàm) 0.6–2.4s
-
-```
-Vertical 9:16 video, 10 seconds. The video starts exactly on image_1 and stays an ink-wash painting for the whole clip. One continuous camera move following the charge, no cut.
-
-RHYTHM: a small band in front of a sea, pouring down toward it like one brushstroke, a vermilion point at its head. If the image turns photographic or 3D, if there is blood, a face, or any red other than the robe, it is wrong.
-INK RULE - VERY IMPORTANT: every frame stays ink on dó paper; the charge is drawn as it happens: the band becomes one long flowing black brushstroke, the vermilion robe at its tip.
-
-0-3s: the tiny rider raises an arm; the band starts down the slope. Avoid: his face.
-3-7s: the camera races alongside as the band streams down the slope as one long sweeping black brushstroke, the vermilion robe flaring at its tip, dry-brush hooves and spears flickering inside the stroke. Avoid: a cut.
-7-10s: the stroke crashes into the grey forest of pikes; a great burst of black ink splashes across the paper, droplets flying, the vermilion point still visible inside it. Avoid: red spreading.
-
-Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Tướng Lê Lai mặc áo bào, dẫn quân cảm tử xông thẳng vào trận giặc, tự xưng là Lê Lợi." The same calm, deep Northern narrator, firm. Under it: war drums, a buffalo horn, galloping hooves, a great shout, the hiss of a wet brush, a huge splash of ink at the impact. No music score.
-
-INK LOCK: Traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, five ink tones from pale grey wash to deep black, dry-brush strokes, wet ink bleeding like roots, large blank paper areas; one vermilion accent only: the robe. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no text, no watermark.
-```
-
-## Clip 5 · Cao trào: biển mực nuốt tấm áo son (1 nhịp quay chậm)
-
-File Muse: `ls-c4-nguoi-mac-ao-bao-5.mp4` · Ảnh khung đầu: `ls-c4-nguoi-mac-ao-bao-4-cuoi.png`
-
-```
-Vertical 9:16 video, 10 seconds. The video starts exactly on image_1 and stays an ink-wash painting for the whole clip. The camera pulls back slowly, no cut.
-
-RHYTHM: the whole siege turns toward one vermilion point, and on the other side of the painting a door opens. If the image turns photographic, if anyone falls, if there is blood or the red runs like liquid, it is wrong.
-SLOW MOTION RULE - VERY IMPORTANT: only 3-6s is in slow motion.
-RED RULE - VERY IMPORTANT: the vermilion never drips or runs; it is covered over by grey ink and fades softly under it.
-
-0-3s: the whole grey ink army swirls across the paper like a tide toward the vermilion point, every ring of glowing dots emptying after it.
-3-6s, slow motion: the vermilion robe flares wide one last time above the grey; then layers of grey wash close over it until only a faint vermilion glow remains under the ink. Avoid: drops; a falling figure.
-6-10s: the camera pulls back to show the whole painting: on one side the grey ink storm; on the far side of the mountain, a thin line of tiny ink figures, one leading, slips silently down a gully into the blank white paper. Avoid: faces.
-
-Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Giặc dồn cả về phía tấm áo bào. Lê Lai hy sinh. Lê Lợi cùng nghĩa quân thoát khỏi vòng vây." The same calm, deep Northern narrator, slower, solemn; a short pause before "Lê Lai hy sinh". Under it: the roar of a turning army, then in slow motion only wind and one deep drum beat, then silent footsteps. No music score.
-
-INK LOCK: Traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, five ink tones from pale grey wash to deep black, dry-brush strokes, wet ink bleeding like roots, large blank paper areas; one vermilion accent only: the robe. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no text, no watermark.
-```
-
-## Ảnh khung đầu clip 6: `ls-c4-canh-ket.png`
+## Ảnh bối cảnh kết (đính kèm clip 2): `ls-c4-canh-sao-phoi.png`
 
 Đính kèm `anh_tu_ref.png`.
 
+```text
+Vertical 9:16, cinematic historical film still in the look of film concept art, early morning beside a quiet mountain stream on Chí Linh, early 15th century, soft gold light through mist. Foreground, filling only the bottom-left third: a bamboo drying pole on two forked sticks, completely empty, one small scrap of vermilion thread caught on it. Midground: Anh Tư (the attached photo: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot) kneels on the stones and bows low toward the empty pole. Behind: still water, ferns, giant trees, mist. Fine film grain, quiet and solemn. No flags, no text, no watermark, no children.
 ```
-Vertical 9:16, photorealistic historical film still, the small mountain stream on Chí Linh, Thanh Hóa, at a grey misty dawn, around 1418. Foreground, filling only the bottom-right third of the frame: a worn wooden laundry paddle on a wet flat rock. Midground, long telephoto lens: Anh Tư (the attached photo: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot) stands on the bank holding an empty bamboo drying pole across both hands, head bowed. Misty bamboo and rocks behind. Arri Alexa 65, fine film grain, cold soft dawn light. No robe anywhere. No flags, no text, no watermark.
-```
 
-## Clip 6 · Kết: cảnh thật khô lại thành trang sử
+## Clip 1 · Vòng đuốc, gấp áo bào, người áo son lên ngựa (30 giây)
 
-File Muse: `ls-c4-nguoi-mac-ao-bao-6.mp4` · Ảnh khung đầu: `ls-c4-canh-ket.png` · Đính kèm: `anh_tu_ref.png`
+File Muse: `ls-c4-nguoi-mac-ao-bao-1.mp4` · Ảnh khung đầu: `ls-c4-canh-vong-duoc.png` · Đính kèm: `anh_tu_ref.png`, `cai_doi_sheet.png`, `lam_son_quan_sheet.png`, `ls-c4-khung-giao.png` · **Chữ hậu kỳ:** mốc "Núi Chí Linh · nghĩa quân bị vây" · **Chữ phe:** "Vòng vây quân Minh" (đỏ sẫm) 3.0–5.0s, "Đội cảm tử" (chàm) 23.0–25.0s
 
 ```
-Vertical 9:16 video, 10 seconds. The video starts exactly on image_1. One continuous crane-up, no cut, ending as an ink painting.
+Vertical 9:16 video, 30 seconds, the mountain of Chí Linh, Thanh Hóa, early 15th century, one night before dawn. The video starts exactly on image_1. Three segments joined by hard cuts at 10s and 20s.
 
-Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic with a brown sash, barefoot.
+Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The squad leader is the same man as image_3: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic. The fighters are dressed like image_4. The general Lê Lai is seen ONLY from behind, his face never shown: topknot under a dark headband, the leader's long vermilion-red robe over plain dark-brown lamellar armour, a dark horse.
 
-RHYTHM: silence for the man who wore the robe; the day becomes a page of history. If Anh Tư speaks, cries loudly or smiles, it is wrong.
-SILENCE RULE - VERY IMPORTANT: Anh Tư's mouth never moves; only the off-screen narrator speaks.
-ENDING RULE - VERY IMPORTANT: from 7s the real landscape slowly dries into a traditional ink-wash painting on warm ivory dó paper lying on a dark wooden table; Anh Tư becomes a tiny ink figure by the stream; under the grey wash on the mountainside, one faint vermilion mark remains where the robe was. Hold still for the last second.
+RHYTHM: a mountain surrounded, a robe folded in silence, and one man who walks out wearing it. If anyone jokes, the general's face or profile is seen, or the robe is not vermilion, it is wrong.
+HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked low behind the rider, framed like image_5: robe lifting gently to the right, torches below, a thin pale-gold line on the horizon; the horse stands still; hold to the last frame, no fade.
 
-0-4s: Anh Tư lays the empty pole on the rock beside the paddle and bows deeply toward the valley. Avoid: tears streaming.
-4-7s: the camera rises up and back over the paddle, which leaves the frame within 0.8 seconds: the stream, the bamboo, the misty mountain.
-7-10s: the whole view dries into the ink painting on the wooden table. Avoid: any cut.
+0-10s: starting on image_1, slow aerial push toward the black mountain: rings of torches tighten in the valleys; a slow orbit shows them on every side; down through smoke to a few small campfires hidden among the rocks near the summit.
+10-20s: hard cut, close: by a small fire Anh Tư's hands fold a long vermilion robe slowly and carefully, smoothing each fold, his hands not quite steady; the squad leader stands beside him, speaks low, then looks away toward the dark pass; Anh Tư lifts the folded robe with both arms like something sacred.
+20-30s: hard cut, the crest of the pass: a line of fighters with spears and indigo flags waits in the dark; a man seen only from behind takes the vermilion robe, swings it over his armour and mounts a dark horse; the camera drops low behind him; the fighters close in at his sides; he rides to the very edge of the crest and stops, the valley of torches below; the handoff frame.
 
-Audio: only the narrator speaks, off screen, in Vietnamese, from 0.8s to 9.2s, exactly: "Dân gian còn nhớ: hai mốt Lê Lai, hai hai Lê Lợi. Giỗ người cứu chúa, được làm trước một ngày." The same calm, deep Northern narrator, very slow and gentle. Under it: the stream, wind in bamboo, then soft paper rustle and silence. No music.
+Audio, in Vietnamese, one speaker at a time:
+0.8-9.4s, the narrator, off screen, exactly: "Giặc vây kín núi Chí Linh. Đuốc giặc khép vòng quanh núi, nghĩa quân không còn đường thoát." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
+10.4-19.4s, the squad leader, low and heavy, exactly: "Thằng Tư, mang áo bào ra đây. Có người xin mặc nó, mày gấp cho thẳng." A rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
+20.8-27.8s, the narrator, slow, exactly: "Sử đời sau chép: tướng Lê Lai xin mặc áo bào của chủ tướng, dẫn quân cảm tử ra phá vây."
+MUSIC: a low heartbeat war drum and distant bronze gong from the start, a deep wordless male choir rising from 20s; from 27s it holds one long chord over the heartbeat to the very end, with no final hit and no fade-out. Under it: night wind, crackling fire, cloth rustling, a horse snorting, spears shifting.
 
-REAL LOCK until 7s, then INK LOCK: Traditional Vietnamese ink-wash painting on warm ivory dó paper, five ink tones, dry-brush strokes, large blank paper areas, one faint vermilion mark only. Not Chinese shan-shui, not Japanese sumi-e, no calligraphy, no seals, no flags, no text, no watermark.
+LAM SƠN ARMY (as in its sheet): Vietnamese peasants with NO uniform: topknots in brown, indigo or undyed headbands, blackened teeth, short brown or indigo jackets or bare chests, bare feet; bamboo spears, machetes, wooden crossbows, round rattan shields; NO metal helmets.
+EPIC WAR LOCK: grand cinematic historical war epic, painterly but realistic film concept-art look, god rays through smoke, vast layered scale, low heroic angles, fine film grain; Vietnam 15th century. Plain cloth flags with no writing or symbol. No video-game look, no blood, no text, no watermark. GRADE: deep blue night, gold-white torches, one vermilion robe.
+```
+
+## Clip 2 · Đổ đèo, biển giặc dồn về chấm son, sào phơi trống (30 giây)
+
+File Muse: `ls-c4-nguoi-mac-ao-bao-2.mp4` · Ảnh khung đầu: `ls-c4-nguoi-mac-ao-bao-1-cuoi.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `anh_tu_ref.png`, `ls-c4-canh-sao-phoi.png` · **Chữ hậu kỳ:** không mốc ở đầu clip (giữ chỗ giao liền)
+
+```
+Vertical 9:16 video, 30 seconds, the mountain of Chí Linh at first light, early 15th century. The video starts exactly on image_1 and continues the same moment: a rider in a vermilion robe seen from behind on the crest of a pass, torches below, a thin gold line on the horizon. Three segments joined by hard cuts at 10s and 20s.
+
+The rider is the general Lê Lai, seen ONLY from behind or far away, his face never shown: topknot under a dark headband, long vermilion robe over plain dark-brown lamellar armour, a dark horse. Lam Sơn fighters dressed like image_2 with plain indigo flags; Ming soldiers dressed like image_3, red quilted coats, red felt hats or spiked iron helmets, topknots under black net caps, never a queue, plain dark-red flags, strong and disciplined. Lê Lợi appears only as one far silhouette in a line of men. Anh Tư is the same man as image_4: lean Vietnamese man around 30, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic, barefoot.
+
+RHYTHM: one red robe pulls a whole army toward it, so that the real leader can walk away. If any face of Lê Lai or Lê Lợi is seen, there is blood, or his capture or death is shown close, it is wrong.
+HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1, the robe still lifting to the right; at 1s he shouts with his back to us and the horse plunges down the slope at real speed, the camera chasing behind him.
+SLOW MOTION RULE - VERY IMPORTANT: 12-17s heavy slow motion, high wide view: the whole torch-lit enemy army turns and floods toward the tiny vermilion point.
+
+0-10s: the charge: chasing behind the vermilion robe down the steep jungle slope into the dawn light, backlit, dust and smoke, the death squad pouring down beside him with spears and indigo flags; speed ramp as they hit the enemy line, wide shot, Ming soldiers turning, shields raised.
+10-20s: hard cut, high wide: in slow motion the red mass of the Ming army swirls toward the tiny vermilion robe far below; hard cut, the far side of the mountain in mist: a thin silent line of men slips down a hidden path into the jungle, one man among them a far dark silhouette, never close.
+20-30s: hard cut, starting framed like image_5: morning by a quiet stream; Anh Tư kneels and bows low toward an empty bamboo drying pole; the camera cranes slowly up over the empty forest and the misty mountains in soft gold light; hold the last second.
+
+Audio, in Vietnamese, one speaker at a time:
+1.0-3.0s, Lê Lai, one huge shout with his back to us, exactly: "Ta là chúa Lam Sơn đây!" A deep, powerful male voice, Northern accent.
+10.8-19.4s, the narrator, off screen, exactly: "Giặc dồn cả về phía tấm áo bào. Lê Lai bị bắt, Lê Lợi thoát khỏi vòng vây." A calm, deep, slow male baritone, Northern Vietnamese accent.
+21.5-27.5s, the narrator, very slow, exactly: "Dân gian còn nhớ: hai mốt Lê Lai, hai hai Lê Lợi."
+MUSIC: 0-1s the same held chord and heartbeat; full epic score bursts with the shout: huge war drums, gongs, low horns, choir; slowed-down choir in the slow motion; at 20s it falls to one long đàn bầu note and soft choir for the ending. Under it: hooves, war cries, clashing spears, then stream water and morning birds.
+
+EPIC WAR LOCK: grand cinematic historical war epic, painterly but realistic film concept-art look, god rays through dust and smoke, vast layered scale, low heroic angles, fine film grain, speed ramps; Vietnam 15th century. Plain cloth flags with no writing or symbol. No video-game look, no blood, no gore, no close-up death, no text, no watermark. GRADE: blue dawn turning gold, one vermilion robe, then soft gold morning mist.
 ```
 
 ## Kiểm tra sau khi tạo
 
-- Clip 2, 4, 5 vẫn là mực trên giấy dó, không thành ảnh thật, không 3D; không có màu nào ngoài chấm son áo bào.
-- Màu son không chảy, không giọt, không loang như máu. Nếu clip 5 ra giống máu: tạo lại, hoặc đổi câu RED RULE thành "the vermilion point is hidden by a rising wall of grey mist".
-- Clip 1 và 6: chỗ xuyên giấy, chỗ khô thành tranh là liền một cú máy; nếu Muse cắt cứng thì vẫn dùng được (nối mờ 0,4 giây khi dựng).
-- Tay đủ ngón; mặt Anh Tư và cai đội đúng ảnh mẫu; không cờ, không chữ, không triện.
-- Clip 1: tay Anh Tư run nhưng không thấy cảnh đánh roi; răng đen giữ đúng.
+- **Chỗ giao:** giây cuối clip 1 và giây đầu clip 2 cùng khung (sau lưng người áo son trên đỉnh đèo), cùng hướng áo bay, cùng màu; hợp âm liền, không tiếng trống chốt ở cuối clip 1. Lệch thì tạo lại clip 1 trước, giữ đứng yên 2 giây cuối, rồi cắt lại khung.
+- Lê Lai, Lê Lợi không lộ mặt, không nghiêng mặt; Lê Lai hô khi quay lưng; Lê Lợi chỉ là bóng xa, không nói.
+- Áo bào màu son là màu đậm duy nhất; không vàng, không rồng thêu.
+- Không máu, không cận cái chết; không hiện cảnh Lê Lai bị bắt hay chết cận cảnh.
+- Quân Minh không tóc đuôi sam; quân ta không mũ sắt; cờ trơn không chữ.
+- Anh Tư, cai đội răng đen, sẹo lông mày trái của Anh Tư.
 
 ## Đăng
 
-**Tiêu đề:** `Người mặc áo bào | Lam Sơn tập 4`
+**Tiêu đề:** `Người mặc áo bào | Lam Sơn tập 5`
 
 **Mô tả:**
 ```
-Sáng hôm ấy Anh Tư còn giặt tấm áo bào như nâng trứng. Rồi giặc vây kín núi Chí Linh, và tướng Lê Lai mặc tấm áo ấy, dẫn quân cảm tử xông thẳng vào trận, tự xưng là Lê Lợi. "Hai mốt Lê Lai, hai hai Lê Lợi." 🕯 Sử chép việc này năm 1418 hoặc 1419. Quê bạn có đền thờ Lê Lai không? 👇
-Video do AI tạo; Anh Tư, cai đội và lời thoại là hư cấu.
-#povlichsu #POV #lichsuvietnam #lamson #khoinghialamson #lelai #leloi #anhtu #thuymac
+Giặc vây kín núi Chí Linh. Có một người xin mặc áo bào của chủ tướng, phi ngựa xuống đèo và hô: "Ta là chúa Lam Sơn đây!" Dân gian còn nhớ: hai mốt Lê Lai, hai hai Lê Lợi 🙏
+Video do AI tạo, theo chuyện sử đời sau chép (Đại Việt thông sử, Cương mục); Anh Tư, cai đội, lời thoại và câu hô là hư cấu.
+#povlichsu #POV #lichsuvietnam #lamson #lelai #leloi #khoinghialamson #anhtu
 ```
 
-**YouTube Shorts:** tiêu đề `Người mặc áo bào · Lê Lai cứu chúa · Lam Sơn tập 4 #Shorts`. Thêm: "Video do AI tạo, dựa trên Đại Việt sử ký toàn thư và Lam Sơn thực lục; cảnh trận vẽ theo lối thủy mặc; Anh Tư, cai đội và lời thoại là hư cấu. Sách chép sự việc năm 1418 hoặc 1419."
+**YouTube Shorts:** `Người mặc áo bào · Lê Lai cứu chúa · Lam Sơn tập 5 #Shorts`. Thêm dòng nguồn như trên.
 
-**Bình luận ghim:** `"Hai mốt Lê Lai, hai hai Lê Lợi": giỗ Lê Lai làm trước giỗ Lê Lợi một ngày 🕯`
+**Bình luận ghim:** `Vì sao giỗ Lê Lai (21 tháng Tám âm lịch) trước giỗ Lê Lợi (22 tháng Tám) một ngày? 🕯️`
 
-**Facebook:** đăng cùng bản 60 giây như TikTok và YouTube.
+**Trả lời bình luận hay gặp:**
+- "Toàn thư có chép không?": "Toàn thư không chép chuyện đổi áo; chuyện này có trong Đại Việt thông sử, Cương mục và Việt sử tiêu án."
+- "Năm nào?": "Các sách ghi khác nhau (1419 hoặc 1422), nên video không nói năm."
 
 Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-`python3 ../tools/tiktok.py ls-c4-nguoi-mac-ao-bao.plan.txt ls-c4-nguoi-mac-ao-bao.mp4`
+1. `python3 ../tools/khung_cuoi.py ls-c4-nguoi-mac-ao-bao-1.mp4`
+2. `python3 ../tools/tiktok.py ls-c4-nguoi-mac-ao-bao.plan.txt ls-c4-nguoi-mac-ao-bao.mp4`

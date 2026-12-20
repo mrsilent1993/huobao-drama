@@ -4,7 +4,7 @@ nhan: AI tái hiện · lời thoại hư cấu
 chuyen: fade 0.4
 
 clip: ls-c2-tran-dau-lac-thuy-1.mp4 | Lam Sơn · Tết Mậu Tuất 1418
-clip: ls-c2-tran-dau-lac-thuy-2.mp4 |  | chuyen=fadeblack:0.4
+clip: ls-c2-tran-dau-lac-thuy-2.mp4 |  | chuyen=cat
 
 chu: 1 | 4.0-6.0 | Nghĩa quân Lam Sơn | ly
 chu: 2 | 2.0-4.0 | Quân Minh | tong

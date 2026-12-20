@@ -1,9 +1,6 @@
-# Dựng: python3 ../tools/tiktok.py ls-n4-ong-com-lam.plan.txt ls-n4-ong-com-lam.mp4  (tập nhỏ bản 3, cảnh thật quay chậm khói, cận mặt; không phụ đề, không câu cuối; không nhạc nền)
+# Dựng: python3 ../tools/tiktok.py ls-n4-ong-com-lam.plan.txt ls-n4-ong-com-lam.mp4  (tập nhỏ bản 5: một clip 30 giây, quay chậm khói đầu mỗi nhịp; không phụ đề, không câu cuối; không nhạc nền)
 hook: Cơm dính vỏ / em ăn luôn ống
 nhan: AI tái hiện · lời thoại hư cấu
 chuyen: cat
 
 clip: ls-n4-ong-com-lam-1.mp4 | Núi Chí Linh · khoảng 1418–1419
-clip: ls-n4-ong-com-lam-2.mp4 |
-clip: ls-n4-ong-com-lam-3.mp4 |
-clip: ls-n4-ong-com-lam-4.mp4 |

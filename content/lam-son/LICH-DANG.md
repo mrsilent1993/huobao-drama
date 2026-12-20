@@ -45,7 +45,7 @@ Kế hoạch chi tiết, lời thoại, mốc sử: `KE-HOACH-18-TAP-BAN-5.md`. 
 | Thứ Năm 31/12 | Nhỏ 2 · Tóc em cũng bị quản | Chính 2 · Mười chín bát cơm | thường | ✅ bản 5 (ls-n1, ls-c1) |
 | Thứ Sáu 1/1 | Nhỏ 3 · Mùng hai Tết đi lính | Chính 3 · Trận đầu Lạc Thủy | ⚔ | ✅ bản 5 (ls-n2, ls-c2; Lê Lợi sau lưng 19/12) |
 | Thứ Bảy 2/1 | Nhỏ 4 · Đào củ trên Chí Linh | Chính 4 · Lương hết trên núi Chí Linh | thường | ✅ bản 5 (ls-n3, ls-c3) |
-| Chủ Nhật 3/1 | Nhỏ 5 · Ống cơm lam | Chính 5 · Người mặc áo bào | ⚔ | 🔁 chuyển 30s, thay bản PC224 |
+| Chủ Nhật 3/1 | Nhỏ 5 · Ống cơm lam | Chính 5 · Người mặc áo bào | ⚔ | ✅ bản 5 `ls-n4`, `ls-c4` |
 | Thứ Hai 4/1 | Nhỏ 6 · Canh hai đầu 🐆 | Chính 6 · Hai con sông, một đường lui | ⚔ | 🔁 |
 | Thứ Ba 5/1 | Nhỏ 7 · Vác lương qua đèo 🐆 | Chính 7 · Kẹp giữa hai đầu | ⚔ | 🔁 |
 | Thứ Tư 6/1 | Nhỏ 8 · Trồng lúa mùa hòa 🐆 | Chính 8 · Cấy lúa, mài giáo | thường | 🔁 |
