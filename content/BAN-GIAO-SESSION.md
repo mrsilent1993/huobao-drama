@@ -125,6 +125,7 @@ Luật đầy đủ theo ngày ở `TIEU-CHUAN-KICH-BAN.md`. Khi hai luật vên
 
 ### 6a. Thư viện 224 phong cách
 - `phong-cach-la/TAT-CA-PHONG-CACH-VIDEO.md`: thư viện anh gửi 16/12, **224 phong cách** có mã PC001–PC224, kèm prompt mẫu.
+- `phong-cach-la/CHI-MUC-PHONG-CACH-KY-THUAT.md`: chỉ mục hợp nhất anh gửi 20/12: PC001–226, LD-01–15, 50 cú máy, 25 kỹ thuật theo thể loại, PT01–40, 28 mẫu phim ngắn, 22 phong cách đạo diễn; cuối file có danh sách file nguồn còn thiếu và 6 luật áp dụng.
 - `phong-cach-la/HOC-TU-THU-VIEN-224.md`: bản em học lại: nhóm phong cách, luật dùng, đối chiếu từng tập, kỹ thuật trận, đề xuất.
 - Phong cách Trung Quốc, Nhật phải **Việt hóa**: giấy dó, điệp, sơn mài, chàm; không chữ đọc được, không mái kiểu Tử Cấm Thành.
 - Thư viện cũ: `phong-cach-la/THU-VIEN-PHONG-CACH-KENH.md`, `THU-VIEN-VAN-KINH.md`, `style-ngoai-truyen-nhu-nguyet.md`, `style-trailer-dai-bang.md`, `nghien-cuu/thu-vien-13-phong-cach-ai-video.md`.
