@@ -8,7 +8,7 @@
 - **Vật son:** ấn tướng buộc dây đỏ.
 - **Cảnh đinh:** máy dưới bụng voi xung trận.
 - **Tập trận:** nhạc sử thi nhỏ xuống dưới lời; cờ vải trơn; nghiêm trang, không hài; người ngã chỉ trong cảnh rộng, không máu.
-- **Nhân vật thật:** vị tướng trên voi (không nêu tên) chỉ thấy từ sau lưng, hô 2 chữ; Mộc Thạnh chỉ là doanh trại ở xa, không lên mặt.
+- **Nhân vật thật:** vị tướng trên voi (không nêu tên) chỉ thấy từ sau lưng, hô một câu dài; Mộc Thạnh chỉ là doanh trại ở xa, không lên mặt.
 - **Kỹ thuật quay:** flycam từ thành ra đồng; máy thấp sau hàng voi; máy dưới bụng voi; cận ấn; cẩu lên kết.
 
 **Đổi so với kế hoạch (sát sử hơn, 20/12):**
@@ -45,7 +45,7 @@
 | 1 | 0–10 | Thành Xương Giang cờ chàm, flycam ra cánh đồng, doanh lũy áo đỏ | Dẫn chuyện | Thành Xương Giang đã về tay nghĩa quân. Tàn quân của Thôi Tụ, Hoàng Phúc kẹt giữa cánh đồng. | 19 |
 | 1 | 10–20 | ⚔ Viện binh đắp lũy giữa đồng, vòng vây nghĩa quân khép lại | (nhạc trầm, tiếng ngựa) | | |
 | 1 | 20–30 | ⚔ Đàn voi dàn hàng; cai đội đi dọc hàng → **khung giao** | Cai đội | Voi đi trước, giáo theo sau. Đứa nào chậm thì ăn bụi. | 12 |
-| 2 | 0–10 | ⚔ **Khung giao** → vị tướng trên voi chỉ giáo, hàng voi tiến | Tướng (hô, quay lưng) | Voi tiến! | 2 |
+| 2 | 0–10 | ⚔ **Khung giao** → vị tướng trên voi chỉ giáo, hàng voi tiến | Tướng (hô, quay lưng) | Voi tiến! Phá lũy, mở lối! Giáo theo sau voi, tràn vào, đừng dừng lại! | 15 |
 | 2 | 10–20 | ⚔ Máy dưới bụng voi, lũy vỡ; Anh Tư hạ giáo, chỉ đường cho một lính giặc đã buông giáo | (nhạc, tiếng hô trận) | | |
 | 2 | 20–30 | Cận ấn dây đỏ trong tay sứ giả; xa, doanh trại nhổ trại trong đêm, cẩu lên | Dẫn chuyện | Ở mặt Vân Nam, ấn tín của Liễu Thăng được đưa tới Mộc Thạnh. Mộc Thạnh vội rút quân về nước. | 20 |
 
@@ -110,7 +110,7 @@ HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still, dust drifting rig
 20-30s: hard cut, night, close: a hand holds out a bronze military seal tied with a red cord, a folded document beside it, in torchlight; hard cut, very wide: on a far hillside, a great enemy camp of tents and torches is pulling up stakes and streaming away north in the dark; the camera cranes high into the night sky; hold the last second.
 
 Audio, in Vietnamese, one speaker at a time:
-1.0-2.0s, the commander, one huge shout with his back to us, exactly: "Voi tiến!" A deep, commanding male voice around 40, Northern accent.
+1.0-8.0s, the commander, a long shout with his back to us, exactly: "Voi tiến! Phá lũy, mở lối! Giáo theo sau voi, tràn vào, đừng dừng lại!" A deep, commanding male voice around 40, Northern accent.
 21.0-29.0s, the narrator, off screen, exactly: "Ở mặt Vân Nam, ấn tín của Liễu Thăng được đưa tới Mộc Thạnh. Mộc Thạnh vội rút quân về nước." A calm, deep, slow male baritone, Northern Vietnamese accent.
 Nobody else speaks.
 MUSIC: 0-1s the same held chord; the full epic score bursts with the shout and the elephants' trumpeting: huge war drums, bronze gongs, low horns, a deep choir; under the belly shot only pounding drums in time with the feet; at the moment of mercy, silence except one soft held choir note; at 20s a low, quiet, victorious theme with a long đàn bầu note. Under it: elephants trumpeting, timber cracking, a roar, then night insects, far horses and a camp breaking up.

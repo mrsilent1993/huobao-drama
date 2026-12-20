@@ -8,7 +8,7 @@
 - **Vật son:** khăn đỏ cột tay Anh Tư (hiệu nhận nhau trong bùn).
 - **Cảnh đinh:** cả cánh đồng đứng dậy từ bùn.
 - **Tập trận đỉnh:** nhạc sử thi nhỏ xuống dưới lời; cờ vải trơn; nghiêm trang, không hài; người ngã chỉ trong cảnh rộng, không máu.
-- **Nhân vật thật:** Đinh Lễ chỉ thấy từ sau lưng, hô 3 chữ (lời hư cấu). Vương Thông, Lý Triện chỉ được nhắc tên.
+- **Nhân vật thật:** Đinh Lễ chỉ thấy từ sau lưng, hô một câu dài (lời hư cấu). Vương Thông, Lý Triện chỉ được nhắc tên.
 - **Kỹ thuật quay:** máy trong hố bùn; flycam; máy sát mặt bùn nâng lên; quay chậm bùn văng; cẩu lên kết.
 
 **Đổi so với kế hoạch:** câu dẫn mở bỏ "tháng mười một năm 1426" (đưa lên chữ mốc) cho đủ thời gian đọc chậm; các nguồn ghi ngày trận khác nhau (tháng 10 âm lịch, khoảng đầu tháng 11/1426 dương lịch), nên lời không nêu ngày.
@@ -41,7 +41,7 @@
 | 1 | 0–10 | Máy trong hố bùn nhìn lên, kéo ra flycam đại quân giặc lội vào đồng lầy | Dẫn chuyện | Vương Thông kéo đại quân từ Đông Quan, chia đường đánh xuống Cao Bộ. | 14 |
 | 1 | 10–20 | Cai đội bò qua hàng người nằm bùn, Anh Tư buộc khăn đỏ vào tay | Cai đội | Nằm im. Đỉa cắn cũng nhịn. Nghe hiệu mới được đứng dậy. | 12 |
 | 1 | 20–30 | ⚔ Sương xám, vệt đỏ giặc lội vào → **khung giao** | (trống tim, nước bùn) | | |
-| 2 | 0–10 | ⚔ **Khung giao** → Đinh Lễ bật dậy giữa ruộng, sau lưng, giơ kiếm | Đinh Lễ (hô, quay lưng) | Đứng dậy! Đánh! | 3 |
+| 2 | 0–10 | ⚔ **Khung giao** → Đinh Lễ bật dậy giữa ruộng, sau lưng, giơ kiếm | Đinh Lễ (hô, quay lưng) | Đứng dậy! Cả cánh đồng này, đứng dậy hết! Khóa đường chúng chạy về Đông Quan! | 17 |
 | 2 | 10–20 | ⚔ Máy sát bùn nâng lên: cả cánh đồng đứng dậy, quay chậm bùn văng | (nhạc, tiếng hô trận) | | |
 | 2 | 20–30 | Ngựa giặc sa lầy, giặc vỡ chạy ở cảnh rộng, cẩu lên | Dẫn chuyện | Phục binh của Đinh Lễ, Lý Triện đứng dậy từ trong bùn. Vương Thông bị thương, chạy về Đông Quan. | 20 |
 
@@ -106,7 +106,7 @@ HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still, mist drifting rig
 20-30s: hard cut, wide: Ming horses sink to the belly in the marsh, the red column breaks apart and flees back north through the mist, red flags falling into the water; the camera cranes high over the marsh as the mist lifts and sun breaks through; hold the last second.
 
 Audio, in Vietnamese, one speaker at a time:
-1.0-2.5s, Đinh Lễ, one huge shout with his back to us, exactly: "Đứng dậy! Đánh!" A deep, commanding male voice around 35, Northern accent.
+1.0-8.8s, Đinh Lễ, a long shout with his back to us, exactly: "Đứng dậy! Cả cánh đồng này, đứng dậy hết! Khóa đường chúng chạy về Đông Quan!" A deep, commanding male voice around 35, Northern accent.
 21.0-29.0s, the narrator, off screen, proud, exactly: "Phục binh của Đinh Lễ, Lý Triện đứng dậy từ trong bùn. Vương Thông bị thương, chạy về Đông Quan." A calm, deep, slow male baritone, Northern Vietnamese accent.
 Nobody else speaks.
 MUSIC: 0-1s the same low held chord; the full epic score bursts with the shout: huge war drums, bronze gongs, low horns, a massive wordless choir; in the slow motion the choir holds one enormous chord over a heartbeat; full score again in the charge; it opens wide and bright under the crane, with one long đàn bầu note. Under it: a roar from the whole field, mud sucking and splashing, horses screaming, clashing spears, then wind and birds.

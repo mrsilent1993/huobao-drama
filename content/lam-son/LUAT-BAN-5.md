@@ -25,13 +25,13 @@ Muse tạo thẳng một clip 30 giây, không cần cắt.
 | 5 | Mở và kết bằng tranh mực | Bỏ ở tập trận: mở thẳng vào toàn cảnh, kết bằng cẩu lên |
 | 6 | Không quay vòng; lia nhanh một lần | Cho quay vòng quanh người anh hùng ở cao trào; cho lia nhanh, tăng giảm tốc |
 | 7 | Mỗi đoạn kín lời 16–22 chữ | Mỗi clip 30 giây 1–2 câu ngắn và một tiếng hô; còn lại là trận, tiếng hô, nhạc |
-| 8 | Vua, tướng chỉ thấy xa hoặc sau lưng, không nói | **(Anh chốt lại 19/12)** Vua, tướng thật vẫn **chỉ thấy xa hoặc từ sau lưng**, bóng ngược sáng, không bao giờ thấy mặt; **được nói một câu ngắn** (tối đa 8 chữ) hoặc một tiếng hô, nói khi quay lưng nên không thấy môi |
+| 8 | Vua, tướng chỉ thấy xa hoặc sau lưng, không nói | **(Anh chốt lại 20/12)** Vua, tướng thật vẫn **chỉ thấy xa hoặc từ sau lưng**, bóng ngược sáng, không bao giờ thấy mặt; **được nói bình thường** — câu dài, nhiều câu, nói ở nhiều đoạn để lấp khoảng trống, miễn là luôn quay lưng hoặc ở xa nên không thấy môi. Bỏ giới hạn 8 chữ. Lời vẫn là hư cấu, caption ghi rõ. Vẫn giữ: mỗi đoạn 10 giây chỉ một người nói, lời dứt trước giây 9.4 |
 | 9 | Không cảnh chết | Cảnh rộng được thấy người ngã, giặc vỡ chạy, khiên giáo gãy; không cận cảnh cái chết |
 | 10 | Không máu | Vẫn không máu; chỉ bùn, bụi, khói, lửa |
 
 Khối dùng chung (bản 5): `EPIC WAR LOCK`, `MUSIC`, `LL` (Lê Lợi **chỉ thấy sau lưng hoặc bóng xa**: búi tó khăn sẫm, giáp vảy nâu sẫm trơn trên áo chàm, áo choàng sẫm, kiếm một lưỡi; không vàng, không rồng; không tả mặt).
 
-**Luật nhân vật thật (mọi tập, chốt 19/12):** Lê Lợi, Lê Lai, Nguyễn Trãi, Trần Nguyên Hãn, Đinh Lễ, Lê Sát, Nguyễn Chích… và tướng Minh (Liễu Thăng, Vương Thông, Mộc Thạnh…) chỉ thấy từ xa hoặc sau lưng, không cận mặt. Lời của họ ngắn, tối đa 8 chữ, nói khi quay lưng hoặc ở xa. Góc thấp và ngược sáng vẫn dùng được, miễn là quay từ sau lưng.
+**Luật nhân vật thật (mọi tập, chốt 20/12):** Lê Lợi, Lê Lai, Nguyễn Trãi, Trần Nguyên Hãn, Đinh Lễ, Lê Sát, Nguyễn Chích… và tướng Minh (Liễu Thăng, Vương Thông, Mộc Thạnh…) chỉ thấy từ xa hoặc sau lưng, không cận mặt. **Bỏ giới hạn 8 chữ:** họ được nói đủ dài để lấp đoạn, được nói ở nhiều đoạn, miễn là luôn quay lưng hoặc ở xa (không thấy môi). Lời là hư cấu, caption ghi rõ. Góc thấp và ngược sáng vẫn dùng được, miễn là quay từ sau lưng. Vẫn giữ: mỗi đoạn 10 giây chỉ một người nói, lời dứt trước giây 9.4.
 
 ## 3. Giữ nguyên ở mọi tập
 
@@ -40,5 +40,5 @@ Khối dùng chung (bản 5): `EPIC WAR LOCK`, `MUSIC`, `LL` (Lê Lợi **chỉ 
 - Không sai niên đại. Anh Tư và cai đội không già đi.
 - Không chế giễu quân giặc; giặc mạnh, kỷ luật thì chiến thắng mới hào hùng.
 - Tập không có trận và các tập nhỏ: giữ luật cũ (không nhạc nền, không cờ), chỉ đổi sang clip 30 giây.
-- Vua, tướng thật ở mọi tập: chỉ thấy xa hoặc sau lưng, nói ngắn (xem luật 8).
+- Vua, tướng thật ở mọi tập: chỉ thấy xa hoặc sau lưng; được nói đủ dài, nhiều đoạn (xem luật 8, sửa 20/12).
 - Khung chuỗi: **18 tập chính + 18 tập nhỏ** (Anh chốt 19/12), xem `KE-HOACH-18-TAP-BAN-5.md`.

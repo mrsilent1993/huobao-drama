@@ -47,7 +47,7 @@
 | 1 | 20–30 | ⚔ Con voi chiến tiến trước hàng quân, nhạc dâng → **khung giao** | (nhạc, chân voi) | | |
 | 2 | 0–10 | ⚔ **Khung giao** → quay chậm chân voi khựng lại, bụi vàng | Dẫn chuyện | Ở Cổ Sở, giặc gài chông sắt dưới chắn tre. Voi giẫm phải chông, nghĩa quân phải lui về Cao Bộ. | 20 |
 | 2 | 10–20 | Phục binh giặc đổ ra, nghĩa quân giữ hàng lui về, khói bụi | (nhạc trầm) | | |
-| 2 | 20–30 | Đêm, Lý Triện sau lưng trước sa bàn đất, cẩu lên | Lý Triện (quay lưng) | Thua trận nhỏ. Đêm nay đặt phục. | 7 |
+| 2 | 20–30 | Đêm, Lý Triện sau lưng trước sa bàn đất, cẩu lên | Lý Triện (quay lưng) | Thua một trận nhỏ, chưa mất gì. Giặc cậy chông, cậy lũy. Đêm nay ta đặt phục, lấy lại bằng mưu. | 23 |
 
 **Hook:** `Giặc cũng có mưu / voi dừng chân` · dự phòng: `Của rơi đầy ruộng / đừng có nhặt`
 
@@ -111,7 +111,7 @@ HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still; at 1s the lifted 
 
 Audio, in Vietnamese, one speaker at a time:
 1.0-9.2s, the narrator, off screen, grave, exactly: "Ở Cổ Sở, giặc gài chông sắt dưới chắn tre. Voi giẫm phải chông, nghĩa quân phải lui về Cao Bộ." A calm, deep, slow male baritone, Northern Vietnamese accent.
-21.0-24.0s, Lý Triện, low and hard, with his back to us, exactly: "Thua trận nhỏ. Đêm nay đặt phục." A deep, steady male voice around 35, Northern accent.
+21.0-29.0s, Lý Triện, low and hard, with his back to us, exactly: "Thua một trận nhỏ, chưa mất gì. Giặc cậy chông, cậy lũy. Đêm nay ta đặt phục, lấy lại bằng mưu." A deep, steady male voice around 35, Northern accent.
 Nobody else speaks.
 MUSIC: 0-1s the same low held chord; in the slow motion a deep heartbeat drum and a low horn; at 10s heavy war drums and a dark wordless choir under the retreat, restrained and sad; at 20s only a low drum pulse and a single đàn bầu line rising slowly, ending on a held note of resolve. Under it: bamboo cracking, the elephant trumpeting, a far roar, shields knocking, then torch crackle, night insects and wind.
 

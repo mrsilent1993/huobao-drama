@@ -41,10 +41,10 @@
 | Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
 | 1 | 0–10 | Mưa phùn, núi đá vôi, flycam viện binh tràn qua biên giới | Dẫn chuyện | Mùa thu năm một nghìn bốn trăm hai mươi bảy, viện binh nhà Minh tràn qua biên giới. | 17 |
-| 1 | 10–20 | Liễu Thăng sau lưng trên ngựa, áo choàng đỏ, chỉ roi về trước | Liễu Thăng (quay lưng) | Đuổi theo! Đừng để chúng chạy thoát! | 7 |
+| 1 | 10–20 | Liễu Thăng sau lưng trên ngựa, áo choàng đỏ, chỉ roi về trước | Liễu Thăng (quay lưng) | Đuổi theo! Lũ giặc cỏ chạy cả rồi! Đừng để một tên thoát, thẳng tới Đông Quan! | 18 |
 | 1 | 20–30 | ⚔ Tracking ngược: đội nhử (có Anh Tư) chạy vào khe → **khung giao** | (nhạc, vó ngựa) | | |
 | 2 | 0–10 | ⚔ **Khung giao** → kỵ binh lọt ải hẹp, ống dài nén đoàn ngựa | Dẫn chuyện | Đuổi tới ải Chi Lăng, đoàn kỵ binh lọt vào khe hẹp, hai bên là bùn lầy và vách núi. | 19 |
-| 2 | 10–20 | ⚔ Máy thấp ngửa vách: vách "mở mắt", phục binh đổ xuống; Lê Sát sau lưng trên vách | Lê Sát (hô, quay lưng) | Đổ xuống! | 2 |
+| 2 | 10–20 | ⚔ Máy thấp ngửa vách: vách "mở mắt", phục binh đổ xuống; Lê Sát sau lưng trên vách | Lê Sát (hô ×2, quay lưng) | Đổ xuống! … Khóa hai đầu, đừng cho ngựa quay lại! | 10 |
 | 2 | 20–30 | Mũ tướng giặc rơi trên bùn (cảnh rộng), cẩu lên toàn ải | Dẫn chuyện | Ngày mười tám, trận Chi Lăng, Liễu Thăng thất thế. Ngày hai mươi, trận Mã Yên, Liễu Thăng tử trận. | 18 |
 
 **Hook:** `Ải hẹp một người / giặc kéo cả đoàn` · dự phòng: `Vách núi / mở mắt`
@@ -83,8 +83,8 @@ HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked low in the middle of 
 
 Audio, in Vietnamese, one speaker at a time:
 0.8-9.0s, the narrator, off screen, exactly: "Mùa thu năm một nghìn bốn trăm hai mươi bảy, viện binh nhà Minh tràn qua biên giới." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
-11.0-13.5s, Liễu Thăng, a commanding shout, with his back to us, exactly: "Đuổi theo! Đừng để chúng chạy thoát!" A powerful male voice around 50, speaking Vietnamese.
-Nobody speaks after 14s.
+11.0-19.0s, Liễu Thăng, a commanding shout, with his back to us, exactly: "Đuổi theo! Lũ giặc cỏ chạy cả rồi! Đừng để một tên thoát, thẳng tới Đông Quan!" A powerful male voice around 50, speaking Vietnamese.
+Nobody speaks after 19s.
 MUSIC: a dark, heavy epic score for the invading army: low brass, war drums, a deep choir; from 20s a driving rhythm with the hooves and the running feet, rising; from 27s one huge held chord over the hooves to the very end, with no final hit and no fade-out. Under it: drizzle, thousands of hooves, harness, wet mud, panting runners.
 
 LAM SƠN ARMY (as in its sheet): Vietnamese peasants with NO uniform: topknots in brown, indigo or undyed headbands, blackened teeth, short brown or indigo jackets or bare chests, bare feet; bamboo and iron-tipped spears, machetes, wooden crossbows, round rattan shields; NO metal helmets.
@@ -109,7 +109,7 @@ HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still, drizzle slanting 
 
 Audio, in Vietnamese, one speaker at a time:
 1.0-9.0s, the narrator, off screen, tense, exactly: "Đuổi tới ải Chi Lăng, đoàn kỵ binh lọt vào khe hẹp, hai bên là bùn lầy và vách núi." A calm, deep, slow male baritone, Northern Vietnamese accent.
-11.0-12.0s, Lê Sát, one huge shout with his back to us, exactly: "Đổ xuống!" A deep, commanding male voice around 40, Northern accent.
+11.0-12.0s, Lê Sát, a huge shout with his back to us, exactly: "Đổ xuống!"; then 16.5-18.8s, still on the ledge with his back to us, exactly: "Khóa hai đầu, đừng cho ngựa quay lại!" A deep, commanding male voice around 40, Northern accent.
 21.0-28.8s, the narrator, off screen, slow and grave, exactly: "Ngày mười tám, trận Chi Lăng, Liễu Thăng thất thế. Ngày hai mươi, trận Mã Yên, Liễu Thăng tử trận." Same narrator voice.
 MUSIC: 0-10s the same huge held chord over thundering hooves; the full epic score explodes with the shout: massive war drums, bronze gongs, low horns, a giant wordless choir; in the slow motion one held choir chord over a heartbeat; full score again as the slopes pour down; at 20s it falls to a slow solemn theme, low strings, one long đàn bầu note and soft choir. Under it: hooves, horses screaming, a roar from the cliffs, bolts hissing, rain, then dripping water and wind.
 

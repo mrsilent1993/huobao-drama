@@ -8,7 +8,7 @@
 - **Vật son:** dải vải đỏ buộc cổ tay Anh Tư (kế hoạch ghi "buộc dép", đổi vì Anh Tư đi chân đất).
 - **Cảnh đinh:** máy buộc ngực Anh Tư phá vây.
 - **Tập trận:** nhạc sử thi nhỏ xuống dưới lời; cờ vải trơn (nghĩa quân chàm, quân Minh đỏ sẫm); nghiêm trang, không hài; người ngã chỉ trong cảnh rộng, không máu.
-- **Nhân vật thật:** Lê Lợi chỉ thấy từ sau lưng, hô 6 chữ (lời hư cấu).
+- **Nhân vật thật:** Lê Lợi chỉ thấy từ sau lưng, hô một câu dài (lời hư cấu).
 - **Kể trung tính về Ai Lao:** không chế giễu, không tả xấu; quân Ai Lao chỉ thấy xa.
 
 **Đổi so với kế hoạch (sát sử hơn, 20/12):** câu mở không nói "năm 1422, Ai Lao trở mặt", vì Ai Lao đã tuyệt giao với nghĩa quân từ năm 1420–1421, còn trận ở Khôi các sách ghi năm 1422 hoặc 1423. Câu mới chỉ nói điều chắc: quân Minh hẹn quân Ai Lao hai mặt cùng đánh, nghĩa quân bị kẹp ở Khôi Huyện.
@@ -42,7 +42,7 @@
 | 1 | 0–10 | Flycam gọng kìm: tường khiên áo đỏ một đầu, hàng giáo Ai Lao đầu kia, một bên vực | Dẫn chuyện | Quân Minh hẹn quân Ai Lao hai mặt cùng đánh. Ở Khôi Huyện, nghĩa quân bị kẹp giữa hai đầu. | 19 |
 | 1 | 10–20 | Mép vực; cai đội chỉ giáo về phía trước, mặt nghiêm; Anh Tư buộc dải vải đỏ vào cổ tay | Cai đội | Sau lưng là vực. Muốn sống thì chỉ có đường lên phía trước. | 13 |
 | 1 | 20–30 | Hàng người bám vai nhau, nhạc dâng → **khung giao** | (nhạc) | | |
-| 2 | 0–10 | ⚔ **Khung giao** → Lê Lợi sau lưng trên ngựa chém kiếm về trước; hàng đầu lao lên | Lê Lợi (hô, quay lưng) | Đánh thẳng mặt trước, mở đường! | 6 |
+| 2 | 0–10 | ⚔ **Khung giao** → Lê Lợi sau lưng trên ngựa chém kiếm về trước; hàng đầu lao lên | Lê Lợi (hô, quay lưng) | Đánh thẳng mặt trước, mở đường mà ra! Sau lưng là vực, chỉ có tiến, không có lùi! | 18 |
 | 2 | 10–20 | ⚔ Máy buộc ngực Anh Tư lao vào biển giáo; quay chậm tường khiên vỡ | (nhạc, tiếng hô trận) | | |
 | 2 | 20–30 | Hoàng hôn, đoàn người còn lại thưa thớt lên đồi, cẩu lên | Dẫn chuyện | Nghĩa quân mở được đường ra. Bình Ngô đại cáo chép: Khôi Huyện quân không một đội. | 17 |
 
@@ -110,7 +110,7 @@ CHEST CAMERA RULE - VERY IMPORTANT: 10-20s the camera is strapped to Anh Tư's c
 20-30s: hard cut, red-gold sunset: a thin, tired column of survivors climbs a grassy hill in silence, a few elephants, lowered indigo flags, Anh Tư among them, the red strip on his wrist; the camera cranes slowly up over them and the dark mountains; hold the last second.
 
 Audio, in Vietnamese, one speaker at a time:
-1.0-3.5s, Lê Lợi, one huge shout with his back to us, exactly: "Đánh thẳng mặt trước, mở đường!" A deep, commanding male voice around 37, Northern accent.
+1.0-9.0s, Lê Lợi, a long shout with his back to us, exactly: "Đánh thẳng mặt trước, mở đường mà ra! Sau lưng là vực, chỉ có tiến, không có lùi!" A deep, commanding male voice around 37, Northern accent.
 20.8-29.0s, the narrator, off screen, slow and grave, exactly: "Nghĩa quân mở được đường ra. Bình Ngô đại cáo chép: Khôi Huyện quân không một đội." A calm, deep, slow male baritone, Northern Vietnamese accent.
 Nobody else speaks.
 MUSIC: 0-1s the same sustained chord; the full epic score bursts with the shout: huge war drums, bronze gongs, low horns, choir; in the slow motion only a deep heartbeat and Anh Tư's breathing; full score again as he breaks through; at 20s it falls to low strings, one long đàn bầu note and soft choir. Under it: a roar, clashing spears, cracking shields, running feet, then slow footsteps and evening wind.

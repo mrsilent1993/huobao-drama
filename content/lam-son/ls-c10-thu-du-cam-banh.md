@@ -46,7 +46,7 @@
 | 1 | 10–20 | 😄 Trong trại vây dưới chân thành: cai đội chỉnh cổ áo Anh Tư, dúi lá thư viền son | Cai đội | Đưa thư thì đi thẳng lưng lên. Run thì run trong bụng, đừng để run ra đến tay. | 18 |
 | 1 | 20–30 | Anh Tư một mình đi lên lối đất trước cổng cao, máy bám sau lưng → **khung giao** | Dẫn chuyện | Lê Lợi không đánh gấp, sai người mang thư vào thành chiêu dụ Cầm Bành. | 15 |
 | 2 | 0–10 | **Khung giao** → cổng cao từ từ mở, quân Cầm Bành trong thành bỏ giáo bước ra | Dẫn chuyện | Viện binh không tới, Cầm Bành mở cửa thành ra hàng. Nghĩa quân vào thành mà không động tới dân. | 20 |
-| 2 | 10–20 | Dưới chân thành, Lê Lợi sau lưng, xa, trước hàng nghĩa quân đứng ngoài | Lê Lợi (quay lưng) | Không ai được lấy của dân. | 6 |
+| 2 | 10–20 | Dưới chân thành, Lê Lợi sau lưng, xa, trước hàng nghĩa quân đứng ngoài | Lê Lợi (quay lưng) | Vào thành cho có hàng lối. Không ai được lấy của dân một thứ gì. Được lòng dân mới giữ được thành. | 23 |
 | 2 | 20–30 | Nghĩa quân theo hàng vào cổng; dân đem thóc, trâu ra đón; cẩu lên | Dẫn chuyện | Bình Ngô đại cáo chép: miền Trà Lân trúc chẻ tro bay. | 12 |
 
 **Hook:** `Một lá thư / mở một thành` · dự phòng: `Không đánh / mà thành mở`
@@ -113,7 +113,7 @@ HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still; at 1s the great g
 
 Audio, in Vietnamese, one speaker at a time:
 1.4-9.4s, the narrator, off screen, exactly: "Viện binh không tới, Cầm Bành mở cửa thành ra hàng. Nghĩa quân vào thành mà không động tới dân." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
-11.0-13.5s, Lê Lợi, firm and calm, with his back to us, exactly: "Không ai được lấy của dân." A deep, commanding male voice around 40, Northern accent.
+11.0-19.0s, Lê Lợi, firm and calm, with his back to us, exactly: "Vào thành cho có hàng lối. Không ai được lấy của dân một thứ gì. Được lòng dân mới giữ được thành." A deep, commanding male voice around 40, Northern accent.
 21.0-26.5s, the narrator, off screen, proud, exactly: "Bình Ngô đại cáo chép: miền Trà Lân trúc chẻ tro bay." Same narrator voice.
 Nobody else speaks.
 Under it: the gate creaking, a long silence of wind, spear butts touching the ground, then footsteps, a buffalo lowing, baskets set down, morning birds. No music.

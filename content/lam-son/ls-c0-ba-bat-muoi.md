@@ -96,7 +96,7 @@ Vertical 9:16 video, 30 seconds, Lam Sơn, Thanh Hóa, about 1415, under Ming oc
 The Ming soldiers are dressed like image_2, topknots under black net caps, never a queue; the official wears a plain dark-green round-collar robe and a black gauze cap, stern and dignified. The leader Lê Lợi is seen ONLY from behind or as a far silhouette, his face never shown: topknot under a dark headband, plain dark-brown cotton tunic, dark cloak; no armour yet, no gold, no dragons.
 
 RHYTHM: the occupier offers a robe and a hat; a quiet man refuses and feeds the poor instead; at night the whole land is ringed with enemy fires. If Lê Lợi's face is seen, or there is shouting or fighting, it is wrong.
-HERO RULE - VERY IMPORTANT: 10-20s Lê Lợi is filmed only from behind, a low angle at his back on a mound at dusk, a dark silhouette; he speaks once, softly, with his back to us.
+HERO RULE - VERY IMPORTANT: 10-20s Lê Lợi is filmed only from behind, a low angle at his back on a mound at dusk, a dark silhouette; he speaks, softly, with his back to us, through the segment.
 COLOUR RULE - VERY IMPORTANT: 20-30s is framed like image_3: everything black and white, only the red cord on the salt jar keeps its colour.
 
 0-10s: static camera, symmetrical: at the gate of a large old wooden house behind a bamboo hedge, the official holds out a lacquered tray with a folded official robe and a black gauze cap; an old steward bows and pushes the tray back with both hands; the official turns and leaves with his soldiers; through the gate, many poor travellers eat rice from big baskets in the yard. Avoid: faces in close-up.
@@ -105,7 +105,7 @@ COLOUR RULE - VERY IMPORTANT: 20-30s is framed like image_3: everything black an
 
 Audio, in Vietnamese, one speaker at a time:
 0.8-9.4s, the narrator, off screen, exactly: "Quan Minh dụ Lê Lợi ra làm quan. Ông không theo, dốc của nhà nuôi khách, chờ ngày dấy binh." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
-12.0-15.0s, Lê Lợi, softly, his back to us, exactly: "Trượng phu phải cứu nạn lớn." A deep, calm male voice around 30, Northern accent.
+11.0-19.0s, Lê Lợi, softly, his back to us, exactly: "Dân mình khổ đủ rồi. Trượng phu sinh ra ở đời, phải cứu lấy nạn lớn, chứ không cúi đầu mãi." A deep, calm male voice around 30, Northern accent.
 20.8-29.4s, the narrator, slow, exactly: "Bình Ngô đại cáo chép: nặng thuế khóa sạch không đầm núi. Người ta bắt đầu nhớ mình từng có nước riêng."
 Under it: footsteps on a dirt path, bowls and chopsticks in the yard, evening wind in the grass, far dogs, crickets, then night silence. No music.
 

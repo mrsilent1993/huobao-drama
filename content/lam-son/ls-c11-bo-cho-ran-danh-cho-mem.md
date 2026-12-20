@@ -8,7 +8,7 @@
 - **Vật son:** dải vải son buộc đầu cột buồm thuyền Anh Tư.
 - **Cảnh đinh:** flycam đoàn thuyền buồm dọc bờ biển miền Trung.
 - **Tập trận:** nhạc sử thi nhỏ xuống dưới lời; cờ vải trơn (nghĩa quân chàm, quân Minh đỏ sẫm); nghiêm trang, không hài; người ngã chỉ trong cảnh rộng, không máu.
-- **Nhân vật thật:** Trần Nguyên Hãn chỉ thấy từ sau lưng, hô 4 chữ (lời hư cấu).
+- **Nhân vật thật:** Trần Nguyên Hãn chỉ thấy từ sau lưng, hô một câu dài (lời hư cấu).
 - **Kỹ thuật quay:** flycam biển lao xuống mũi thuyền; máy lắc theo sóng; máy thấp sát cát; cẩu cao kết.
 
 **Đổi so với kế hoạch (sát sử hơn, 20/12):**
@@ -45,7 +45,7 @@
 | 1 | 0–10 | Flycam biển, đoàn thuyền buồm nâu dọc bờ, lao xuống mũi thuyền | Dẫn chuyện | Năm một nghìn bốn trăm hai mươi lăm, nghĩa quân thủy bộ cùng tiến vào Tân Bình, Thuận Hóa. | 19 |
 | 1 | 10–20 | Máy lắc theo sóng: cai đội ở mũi thuyền nhìn bờ, Anh Tư bám mạn | Cai đội | Thuyền cập bờ là nhảy. Ai say sóng thì say sau trận. | 12 |
 | 1 | 20–30 | ⚔ Thuyền ào vào bãi, quân nhảy xuống nước → **khung giao** | (nhạc, sóng) | | |
-| 2 | 0–10 | ⚔ **Khung giao** → Trần Nguyên Hãn sau lưng trên đồi cát vung kiếm; thủy bộ hợp lại | Trần Nguyên Hãn (hô, quay lưng) | Thủy bộ cùng đánh! | 4 |
+| 2 | 0–10 | ⚔ **Khung giao** → Trần Nguyên Hãn sau lưng trên đồi cát vung kiếm; thủy bộ hợp lại | Trần Nguyên Hãn (hô, quay lưng) | Thủy bộ cùng đánh! Quân dưới thuyền lên, quân trên bờ xuống, kẹp cho chúng không kịp dàn hàng! | 19 |
 | 2 | 10–20 | ⚔ Giả thua nhử giặc, phục binh hai bên kẹp lại, máy thấp sát cát | (nhạc, tiếng hô trận) | | |
 | 2 | 20–30 | Cẩu cao thấy cả dải đất phía nam, thành giặc lẻ loi như đảo | Dẫn chuyện | Cuối năm ấy, đất từ Thanh Hóa trở vào đã về tay nghĩa quân. Giặc chỉ còn mấy thành bị vây. | 20 |
 
@@ -110,7 +110,7 @@ HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still, flags blowing rig
 20-30s: hard cut, a huge crane up: the long coast of the south, green plains and rivers under clouds, indigo flags along the roads, and far off a few walled forts sitting alone like islands; hold the last second.
 
 Audio, in Vietnamese, one speaker at a time:
-1.0-2.8s, Trần Nguyên Hãn, one huge shout with his back to us, exactly: "Thủy bộ cùng đánh!" A deep, commanding male voice around 40, Northern accent.
+1.0-8.8s, Trần Nguyên Hãn, a long shout with his back to us, exactly: "Thủy bộ cùng đánh! Quân dưới thuyền lên, quân trên bờ xuống, kẹp cho chúng không kịp dàn hàng!" A deep, commanding male voice around 40, Northern accent.
 21.0-28.8s, the narrator, off screen, proud, exactly: "Cuối năm ấy, đất từ Thanh Hóa trở vào đã về tay nghĩa quân. Giặc chỉ còn mấy thành bị vây." A calm, deep, slow male baritone, Northern Vietnamese accent.
 Nobody else speaks.
 MUSIC: 0-1s the same held chord; the full epic score bursts with the shout: huge war drums, bronze gongs, low horns, deep wordless choir; a tense low pulse during the feigned retreat, the full score again as the ambush rises; it opens wide and slower under the crane, with one long đàn bầu note. Under it: surf, running feet in sand, an elephant trumpeting, a roar from the scrub, clashing spears, wind.

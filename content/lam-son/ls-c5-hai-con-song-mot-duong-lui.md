@@ -42,7 +42,7 @@
 | 1 | 0–10 | Bản đồ đường đồng mức hóa núi thật; flycam dọc sông; đoàn người như sợi chỉ, voi lội sông | Dẫn chuyện | Rời núi Chí Linh, nghĩa quân dựa rừng núi thượng nguồn, đóng trại ở Mường Thôi. | 15 |
 | 1 | 10–20 | Lội sông ngang ngực, Anh Tư giơ ống tên sơn đỏ khỏi mặt nước | Cai đội | Qua sông thì giữ ống tên cho khô. Ướt tên là ướt mạng đấy. | 14 |
 | 1 | 20–30 | Phục binh nằm hai bên khe; tele qua ngọn cỏ; giặc lọt vào → **khung giao** | (trống nhịp tim, gió, nước) | | |
-| 2 | 0–10 | ⚔ **Khung giao** → bóng Lê Lợi xa trên mỏm đá vung kiếm; hai sườn đứng dậy | Lê Lợi (hô, quay lưng) | Phục binh, đánh! | 3 |
+| 2 | 0–10 | ⚔ **Khung giao** → bóng Lê Lợi xa trên mỏm đá vung kiếm; hai sườn đứng dậy | Lê Lợi (hô, quay lưng) | Phục binh, đánh! Chặn đầu, khóa đuôi, đừng cho một tên nào thoát xuống sông! | 15 |
 | 2 | 10–20 | ⚔ Hai sườn đổ xuống; máy thấp sát mặt nước; giặc vỡ, dạt xuống sông | (nhạc, tiếng hô trận) | | |
 | 2 | 20–30 | Cẩu lên cao: hai dòng sông, cờ chàm hai bờ | Dẫn chuyện | Cuối năm một nghìn bốn trăm hai mươi, phục binh ở Bồ Mộng đánh tan quân Lý Bân. | 17 |
 
@@ -107,7 +107,7 @@ HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still, grass moving slig
 20-30s: hard cut, a long crane up and away: the gorge, the river, and the two great river valleys spreading across the mountains, both banks lined with indigo flags in gold light; hold the last second.
 
 Audio, in Vietnamese, one speaker at a time:
-1.0-2.5s, Lê Lợi, one shout with his back to us, exactly: "Phục binh, đánh!" A deep, commanding male voice around 35, Northern accent.
+1.0-8.8s, Lê Lợi, a long shout with his back to us, exactly: "Phục binh, đánh! Chặn đầu, khóa đuôi, đừng cho một tên nào thoát xuống sông!" A deep, commanding male voice around 35, Northern accent.
 21.0-28.5s, the narrator, off screen, proud, exactly: "Cuối năm một nghìn bốn trăm hai mươi, phục binh ở Bồ Mộng đánh tan quân Lý Bân." A calm, deep, slow male baritone, Northern Vietnamese accent.
 Nobody else speaks.
 MUSIC: 0-1s the same low held chord and heartbeat; the full epic score bursts with the shout: huge war drums, bronze gongs, low horns, deep wordless choir, peaking in the river clash; it opens wide and slower under the crane up. Under it: a roar from the slopes, bolts hissing, splashing, clashing spears, wind.

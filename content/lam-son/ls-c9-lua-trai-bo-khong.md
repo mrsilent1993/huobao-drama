@@ -42,7 +42,7 @@
 | Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
 | 1 | 0–10 | Đồng mức hóa núi; đoàn quân và voi qua đèo xuống nam | Dẫn chuyện | Theo kế Nguyễn Chích, nghĩa quân rời núi Thanh Hóa, tiến vào đất Nghệ An. | 15 |
-| 1 | 10–20 | ⚔ Nguyễn Chích sau lưng trên mỏm đèo, chỉ xuống đồng bằng phía nam | Nguyễn Chích (quay lưng) | Vào Nghệ An. Đất rộng, người đông. | 7 |
+| 1 | 10–20 | ⚔ Nguyễn Chích sau lưng trên mỏm đèo, chỉ xuống đồng bằng phía nam | Nguyễn Chích (quay lưng) | Vào Nghệ An. Đất rộng, người đông, lưng tựa núi, mặt ra biển. Lấy đó làm gốc. | 18 |
 | 1 | 20–30 | ⚔ Đêm bên sông, Anh Tư chất củi, rồi cả trại lặng lẽ rút → **khung giao** | (trống nhịp tim, lửa) | | |
 | 2 | 0–10 | ⚔ **Khung giao** → bè quân Minh vượt sông vào trại trống | Dẫn chuyện | Ở Khả Lưu, nghĩa quân để lửa trại cháy rồi rút. Giặc đuổi theo, lọt vào phục binh Bồ Ải. | 20 |
 | 2 | 10–20 | ⚔ Khe núi, hai sườn đứng dậy; quay chậm loạt tên nỏ; voi lao xuống | Cai đội (hô) | Đánh! | 1 |
@@ -82,8 +82,8 @@ HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked just above the river 
 
 Audio, in Vietnamese, one speaker at a time:
 0.8-8.5s, the narrator, off screen, exactly: "Theo kế Nguyễn Chích, nghĩa quân rời núi Thanh Hóa, tiến vào đất Nghệ An." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
-11.0-14.5s, Nguyễn Chích, firm, with his back to us, exactly: "Vào Nghệ An. Đất rộng, người đông." A deep, steady male voice around 40, Northern accent.
-Nobody speaks after 15s.
+11.0-19.0s, Nguyễn Chích, firm, with his back to us, exactly: "Vào Nghệ An. Đất rộng, người đông, lưng tựa núi, mặt ra biển. Lấy đó làm gốc." A deep, steady male voice around 40, Northern accent.
+Nobody speaks after 19s.
 MUSIC: an epic march of war drums, low horns and a wordless choir over the pass; from 20s only a heartbeat drum, crackling fire and the river; from 27s one low held chord over the heartbeat to the very end, with no final hit and no fade-out. Under it: marching feet, elephants rumbling, wind, logs falling into fire.
 
 LAM SƠN ARMY (as in its sheet): Vietnamese peasants with NO uniform: topknots in brown, indigo or undyed headbands, blackened teeth, short brown or indigo jackets or bare chests, bare feet; bamboo and iron-tipped spears, machetes, wooden crossbows, round rattan shields; NO metal helmets.

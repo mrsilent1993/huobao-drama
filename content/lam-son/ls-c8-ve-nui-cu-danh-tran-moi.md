@@ -42,7 +42,7 @@
 | Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
 | 1 | 0–10 | Flycam đêm qua thung lũng, lò rèn đỏ lửa khắp nơi; Anh Tư mài mũi giáo bằng hòn đá đỏ | Dẫn chuyện | Giặc giữ sứ giả Lê Trăn không cho về. Lê Lợi cắt đứt giảng hòa, quyết đánh tiếp. | 18 |
-| 1 | 10–20 | ⚔ Lê Lợi sau lưng trước lò rèn khổng lồ, bóng ngược sáng | Lê Lợi (quay lưng) | Lần này, ta đi tìm giặc. | 6 |
+| 1 | 10–20 | ⚔ Lê Lợi sau lưng trước lò rèn khổng lồ, bóng ngược sáng | Lê Lợi (quay lưng) | Mười năm giặc đi tìm ta. Lần này, ta đi tìm giặc. Giáo đã đủ, lửa đã già. | 20 |
 | 1 | 20–30 | ⚔ Hàng quân tập giáo, bóng dài; rước đuốc đi ra → **khung giao** | (nhạc, búa rèn) | | |
 | 2 | 0–10 | ⚔ **Khung giao** → đoàn đuốc tràn tới cổng, máy thấp sát đất | Cai đội (hô) | Phá cổng! | 2 |
 | 2 | 10–20 | ⚔ Quay chậm cổng vỡ, lửa bùng, giặc dạt chạy | (nhạc, tiếng hô trận) | | |
@@ -84,8 +84,8 @@ HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked low on the road, fram
 
 Audio, in Vietnamese, one speaker at a time:
 0.8-9.0s, the narrator, off screen, exactly: "Giặc giữ sứ giả Lê Trăn không cho về. Lê Lợi cắt đứt giảng hòa, quyết đánh tiếp." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
-11.0-13.5s, Lê Lợi, low and certain, with his back to us, exactly: "Lần này, ta đi tìm giặc." A deep, commanding male voice around 39, Northern accent.
-Nobody speaks after 14s.
+11.0-19.0s, Lê Lợi, low and certain, with his back to us, exactly: "Mười năm giặc đi tìm ta. Lần này, ta đi tìm giặc. Giáo đã đủ, lửa đã già." A deep, commanding male voice around 39, Northern accent.
+Nobody speaks after 19s.
 MUSIC: hammers on anvils become the rhythm of an epic score: war drums, low horns, a deep wordless male choir, rising under the drill and the march; from 27s one low held chord over marching feet to the very end, with no final hit and no fade-out. Under it: roaring forges, bellows, hissing quenched iron, the whetstone scraping, torches crackling.
 
 LAM SƠN ARMY (as in its sheet): Vietnamese peasants with NO uniform: topknots in brown, indigo or undyed headbands, blackened teeth, short brown or indigo jackets or bare chests, bare feet; bamboo and iron-tipped spears, machetes, wooden crossbows, round rattan shields; NO metal helmets.

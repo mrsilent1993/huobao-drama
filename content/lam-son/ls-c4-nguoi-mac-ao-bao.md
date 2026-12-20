@@ -39,7 +39,7 @@
 | 1 | 0–10 | Đêm, flycam núi đen giữa biển đuốc giặc khép vòng | Dẫn chuyện | Giặc vây kín núi Chí Linh. Đuốc giặc khép vòng quanh núi, nghĩa quân không còn đường thoát. | 18 |
 | 1 | 10–20 | Cận tay Anh Tư gấp áo bào son bên đống lửa; cai đội đứng cạnh | Cai đội | Thằng Tư, mang áo bào ra đây. Có người xin mặc nó, mày gấp cho thẳng. | 16 |
 | 1 | 20–30 | Người khoác áo bào, **chỉ thấy lưng**, lên ngựa trước hàng cảm tử trên đỉnh đèo → **khung giao** | Dẫn chuyện | Sử đời sau chép: tướng Lê Lai xin mặc áo bào của chủ tướng, dẫn quân cảm tử ra phá vây. | 21 |
-| 2 | 0–10 | ⚔ **Khung giao** → áo bào son phi ngựa đổ đèo, ngược sáng, máy bám sau lưng, đoàn cảm tử theo | Lê Lai (hô, quay lưng) | Ta là chúa Lam Sơn đây! | 6 |
+| 2 | 0–10 | ⚔ **Khung giao** → áo bào son phi ngựa đổ đèo, ngược sáng, máy bám sau lưng, đoàn cảm tử theo | Lê Lai (hô ×2, quay lưng) | Ta là chúa Lam Sơn đây! … Có giỏi thì đuổi theo ta! | 12 |
 | 2 | 10–20 | ⚔ Biển giặc dồn về chấm son, quay chậm; phía kia núi một dòng người lặng lẽ thoát ra | Dẫn chuyện | Giặc dồn cả về phía tấm áo bào. Lê Lai bị bắt, Lê Lợi thoát khỏi vòng vây. | 18 |
 | 2 | 20–30 | Bình minh bên suối, sào phơi trống, Anh Tư cúi lạy; cẩu lên rừng vắng | Dẫn chuyện | Dân gian còn nhớ: hai mốt Lê Lai, hai hai Lê Lợi. | 12 |
 
@@ -113,7 +113,7 @@ SLOW MOTION RULE - VERY IMPORTANT: 12-17s heavy slow motion, high wide view: the
 20-30s: hard cut, starting framed like image_5: morning by a quiet stream; Anh Tư kneels and bows low toward an empty bamboo drying pole; the camera cranes slowly up over the empty forest and the misty mountains in soft gold light; hold the last second.
 
 Audio, in Vietnamese, one speaker at a time:
-1.0-3.0s, Lê Lai, one huge shout with his back to us, exactly: "Ta là chúa Lam Sơn đây!" A deep, powerful male voice, Northern accent.
+1.0-3.0s, Lê Lai, a huge shout with his back to us, exactly: "Ta là chúa Lam Sơn đây!"; then 4.5-8.8s, still galloping with his back to us, exactly: "Có giỏi thì đuổi theo ta!" A deep, powerful male voice, Northern accent.
 10.8-19.4s, the narrator, off screen, exactly: "Giặc dồn cả về phía tấm áo bào. Lê Lai bị bắt, Lê Lợi thoát khỏi vòng vây." A calm, deep, slow male baritone, Northern Vietnamese accent.
 21.5-27.5s, the narrator, very slow, exactly: "Dân gian còn nhớ: hai mốt Lê Lai, hai hai Lê Lợi."
 MUSIC: 0-1s the same held chord and heartbeat; full epic score bursts with the shout: huge war drums, gongs, low horns, choir; slowed-down choir in the slow motion; at 20s it falls to one long đàn bầu note and soft choir for the ending. Under it: hooves, war cries, clashing spears, then stream water and morning birds.

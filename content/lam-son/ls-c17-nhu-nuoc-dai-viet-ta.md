@@ -42,7 +42,7 @@
 | Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
 | 1 | 0–10 | Trang tranh mực hóa bến sông, thuyền quân Minh rời bến | Dẫn chuyện | Cuối năm một nghìn bốn trăm hai mươi bảy, Vương Thông thề ở Đông Quan, rút quân về nước. | 18 |
-| 1 | 10–20 | Lê Lợi sau lưng, rất xa, nhìn hàng binh giặc xuống thuyền | Lê Lợi (quay lưng) | Cho họ về. Đừng giết người đã hàng. | 8 |
+| 1 | 10–20 | Lê Lợi sau lưng, rất xa, nhìn hàng binh giặc xuống thuyền | Lê Lợi (quay lưng) | Cho họ về. Đừng giết người đã hàng. Mình đánh để dân được sống, chứ đâu phải để báo oán. | 21 |
 | 1 | 20–30 | 😄 Giữa làng, Anh Tư cầm tờ giấy ngược, đọc thuộc → **khung giao** | Anh Tư | Giấy cầm ngược mà em vẫn đọc thuộc lòng. Chữ Đại Việt em học bằng bụng đói mười năm. | 19 |
 | 2 | 0–10 | **Khung giao** → bay vào kinh thành rợp người, vua rất xa trên lầu | Dẫn chuyện | Năm một nghìn bốn trăm hai mươi tám, Lê Lợi lên ngôi. Nguyễn Trãi viết Bình Ngô đại cáo. | 18 |
 | 2 | 10–20 | Phơi sáng kép mặt Anh Tư với cảnh các tập trước, cẩu rất cao | Dẫn chuyện | Như nước Đại Việt ta từ trước, vốn xưng nền văn hiến đã lâu. | 14 |
@@ -84,7 +84,7 @@ HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked at shoulder height be
 
 Audio, in Vietnamese, one speaker at a time:
 0.8-9.0s, the narrator, off screen, exactly: "Cuối năm một nghìn bốn trăm hai mươi bảy, Vương Thông thề ở Đông Quan, rút quân về nước." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
-11.0-14.0s, Lê Lợi, calm and firm, with his back to us, exactly: "Cho họ về. Đừng giết người đã hàng." A deep, steady male voice around 43, Northern accent.
+11.0-19.0s, Lê Lợi, calm and firm, with his back to us, exactly: "Cho họ về. Đừng giết người đã hàng. Mình đánh để dân được sống, chứ đâu phải để báo oán." A deep, steady male voice around 43, Northern accent.
 20.4-27.0s, Anh Tư, proud and a little sheepish, exactly: "Giấy cầm ngược mà em vẫn đọc thuộc lòng. Chữ Đại Việt em học bằng bụng đói mười năm." A warm male voice around 30, Northern (Hà Nội) accent.
 Nobody speaks after 27s.
 Under it: a brush on paper fading into river water, oars, ropes, quiet feet on planks, wind, then village sounds: roosters, chickens, a shoulder pole creaking, soft laughter. No music.
