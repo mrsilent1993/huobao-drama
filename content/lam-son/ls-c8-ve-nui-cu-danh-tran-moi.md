@@ -46,7 +46,7 @@
 | 1 | 20–30 | ⚔ Hàng quân tập giáo, bóng dài; rước đuốc đi ra → **khung giao** | (nhạc, búa rèn) | | |
 | 2 | 0–10 | ⚔ **Khung giao** → đoàn quân xông tới, bắc cầu qua hào, đâm cây phá cổng (quân ở ngoài tường) | Cai đội (hô, quay lưng) | Phá cổng! Bắc cầu qua hào! Cổng vỡ là tràn vào, đừng cho tên nào chạy thoát! | 17 |
 | 2 | 10–20 | ⚔ Quay chậm cổng vỡ, lửa bùng, giặc dạt chạy | (nhạc, tiếng hô trận) | | |
-| 2 | 20–30 | Bình minh, đoàn quân xuôi nam, cờ chàm; cẩu lên | Dẫn chuyện | Mùa thu năm một nghìn bốn trăm hai mươi tư, nghĩa quân bất ngờ đánh thành Đa Căng. | 17 |
+| 2 | 20–30 | Bình minh, đoàn quân xuôi nam, cờ chàm; cẩu lên | Dẫn chuyện | Nghĩa quân hạ được thành Đa Căng, quân giặc bỏ chạy — trận thắng đầu tiên sau ngày tuyệt giao. | 19 |
 
 **Hook:** `Về núi cũ / đánh trận mới` · dự phòng: `Hết hòa rồi / lò rèn đỏ lửa`
 
@@ -107,11 +107,11 @@ SIEGE RULE - VERY IMPORTANT: the Lam Sơn army stays OUTSIDE below the towering 
 
 0-10s: the run: camera low racing with the charging column, hundreds of torches, Anh Tư among them, the huge dark citadel filling the sky; hard cut to a wide low angle from outside the moat up at the towering gatehouse: fighters throw bamboo bridges over the moat and heave a long log ram to the gates, massed below the wall, while Ming defenders high above shoot bolts and hurl stones down; the attackers stay outside, tiny beneath the great wall.
 10-20s: hard cut to the gate, slow motion 12s-16s: the ram slams home and the huge gates split and burst inward, splinters and sparks in the dawn, fire racing up the gatehouse roof; real speed snaps back as Lam Sơn fighters flood IN through the shattered gate while the Ming garrison breaks, falling back and out the far side, dark-red flags dropping.
-20-30s: hard cut, sunrise: a long column with indigo flags marches south along a river road out of the valley, smoke rising behind from the empty citadel; the camera cranes high over them toward the southern mountains; hold the last second.
+20-30s: hard cut, sunrise: a long column with indigo flags marches south along a river road out of the valley, smoke rising behind from the empty citadel; the camera cranes high over them toward the mountains; hold the last second.
 
 Audio, in Vietnamese, one speaker at a time:
 1.0-8.5s, the squad leader, a long roaring shout over the charge, with his back to us, exactly: "Phá cổng! Bắc cầu qua hào! Cổng vỡ là tràn vào, đừng cho tên nào chạy thoát!" A rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
-21.0-28.5s, the narrator, off screen, proud, exactly: "Mùa thu năm một nghìn bốn trăm hai mươi tư, nghĩa quân bất ngờ đánh thành Đa Căng." A calm, deep, slow male baritone, Northern Vietnamese accent.
+20.4-28.8s, the narrator, off screen, proud, exactly: "Nghĩa quân hạ được thành Đa Căng, quân giặc bỏ chạy — trận thắng đầu tiên sau ngày tuyệt giao." A calm, deep, slow male baritone, Northern Vietnamese accent.
 Nobody else speaks.
 MUSIC: 0-1s the same low held chord; the full epic score bursts with the shout: huge war drums, bronze gongs, low horns, deep wordless choir; in the slow motion only a deep heartbeat drum and cracking wood; full score again through the gate; at 20s it opens wide and slower, with one long đàn bầu note over the choir. Under it: running feet, a roar, the ram's thuds, bolts hissing, fire, then marching feet and morning birds.
 
