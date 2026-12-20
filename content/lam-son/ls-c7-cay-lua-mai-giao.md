@@ -9,7 +9,7 @@
 - **Cảnh đinh:** phơi sáng kép ruộng lúa chồng lò rèn đỏ lửa.
 - **Tập thường:** không nhạc, không cờ; được vui nhẹ ở đoạn cai đội và Anh Tư.
 - **Nhân vật thật:** Nguyễn Trãi chỉ thấy từ sau lưng, nói 7 chữ (lời hư cấu). Lê Lợi, Lê Trăn chỉ được nhắc tên.
-- **Kỹ thuật quay:** cận macro kéo ra flycam; tracking ngang dọc bờ ruộng; máy cầm tay trong lều tối; phơi sáng kép; cẩu lên kết.
+- **Kỹ thuật quay:** lướt sát mặt nước ruộng rồi nâng lên (tránh trùng kéo lùi tập 1); tracking ngang dọc bờ ruộng; máy cầm tay trong lều tối; phơi sáng kép (cảnh đinh); kết kéo lùi chậm.
 
 **Đổi so với kế hoạch (sát sử hơn, 20/12):**
 - Bỏ năm khỏi lời dẫn mở (đưa lên chữ mốc) để câu ngắn lại.
@@ -41,7 +41,7 @@
 
 | Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
-| 1 | 0–10 | Cận cây mạ trong nước, kéo ra flycam ruộng xanh tới chân núi | Dẫn chuyện | Lê Lợi sai Lê Trăn sang trại giặc giảng hòa. Nghĩa quân về ruộng, cấy lúa tích lương. | 18 |
+| 1 | 0–10 | Cận cây mạ trong nước, lướt sát mặt nước qua người cấy rồi nâng lên | Dẫn chuyện | Sau trận Khôi quân chẳng còn mấy. Lê Lợi sai Lê Trăn sang cầu hòa, cho quân về ruộng tích lương, dưỡng sức. | 23 |
 | 1 | 10–20 | 😄 Tracking ngang: cai đội đi dọc bờ ruộng, cúi soi hàng mạ, nắn lại một cây nghiêng | Cai đội | Cấy thẳng vào, mạ nghiêng là mất mặt tao. Lúa nhà tao cũng phải có kỷ luật. | 17 |
 | 1 | 20–30 | 😄 Đêm trong lều, Anh Tư nhét cán giáo dây đỏ vào bó rơm, ôm chặt → **khung giao** | Anh Tư | Ngày cấy lúa, đêm giấu giáo trong rơm. Rơm ngứa muốn kêu, em phải ôm chặt cho nó im. | 19 |
 | 2 | 0–10 | **Khung giao** → đẩy vào ngọn đèn; Nguyễn Trãi sau lưng, cầm bút | Nguyễn Trãi (quay lưng) | Lời thư phải mềm, giáo phải sắc. | 7 |
@@ -76,12 +76,12 @@ Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned
 RHYTHM: soldiers who have become farmers again, gentle and a little funny, with the spears never far away. Played straight and warm, not slapstick. If there is music, a flag, or the spear's cord is not red, it is wrong.
 HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked inside the dark tent, framed like image_4: through the half-lifted flap, across the yard, the stilt house with one oil lamp and a man writing with his back to us; only the lamp flickers; hold to the last frame, no fade.
 
-0-10s: starting on image_1, the camera pulls back and rises from the single seedling into a high flycam: wide green paddies of the valley to the foot of the mountains, rows of barefoot men and women bending to plant, buffalo, straw hats, morning mist.
+0-10s: starting on image_1, the camera glides low and sideways just over the water, skimming past rows of barefoot planters and their reflections, then lifts to reveal the wide green paddies of the valley to the foot of the mountains, buffalo, straw hats, morning mist.
 10-20s: hard cut, a sideways tracking shot along a paddy dike: the squad leader walks slowly, hands behind his back like an inspector, bends, frowns at one leaning seedling and straightens it with two fingers; men in the water straighten their backs as he passes.
 20-30s: hard cut, night inside a dark tent, handheld and close: Anh Tư pushes a spear shaft wrapped with a red cord deep into a bundle of straw, it rustles, he hugs the bundle tight with both arms and glances at the flap; at 26.5s the camera drifts past him to the half-lifted flap and settles into the handoff frame.
 
 Audio, in Vietnamese, one speaker at a time:
-0.8-9.0s, the narrator, off screen, exactly: "Lê Lợi sai Lê Trăn sang trại giặc giảng hòa. Nghĩa quân về ruộng, cấy lúa tích lương." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
+0.8-9.0s, the narrator, off screen, exactly: "Sau trận Khôi quân chẳng còn mấy. Lê Lợi sai Lê Trăn sang cầu hòa, cho quân về ruộng tích lương, dưỡng sức." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
 10.4-17.5s, the squad leader, gruff but proud, exactly: "Cấy thẳng vào, mạ nghiêng là mất mặt tao. Lúa nhà tao cũng phải có kỷ luật." A rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
 20.4-26.5s, Anh Tư, a low whisper, exactly: "Ngày cấy lúa, đêm giấu giáo trong rơm. Rơm ngứa muốn kêu, em phải ôm chặt cho nó im." A warm male voice around 30, Northern (Hà Nội) accent.
 Nobody speaks after 27s.
@@ -104,7 +104,7 @@ HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still, only the lamp fli
 
 0-10s: the push in ends behind the scholar: the brush moves over the paper, the lamp flame, his big shadow on the bamboo wall; the writing is never readable.
 10-20s: hard cut, a misty morning dirt road between paddies, wide and calm: a small procession of unarmed men in plain clothes carries lacquered boxes hung on bamboo poles, walking away from us toward a far Ming fort on a hill; no flags.
-20-30s: hard cut, a double exposure: the green paddy at sunset laid over a roaring orange forge where hammers beat spearheads; Anh Tư stands in the paddy holding a rice seedling, the forge fire glowing through him; the camera cranes slowly up and away; the forge layer fades and leaves only the quiet valley; hold the last second.
+20-30s: hard cut, a double exposure: the green paddy at sunset laid over a roaring orange forge where hammers beat spearheads; Anh Tư stands in the paddy holding a rice seedling, the forge fire glowing through him; the camera slowly pulls back on the double exposure; the forge layer fades and leaves only the quiet valley; hold the last second.
 
 Audio, in Vietnamese, one speaker at a time:
 1.0-3.5s, Nguyễn Trãi, softly, with his back to us, exactly: "Lời thư phải mềm, giáo phải sắc." A calm, thoughtful male voice around 40, Northern accent.

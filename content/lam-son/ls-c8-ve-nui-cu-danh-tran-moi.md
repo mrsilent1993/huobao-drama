@@ -41,12 +41,12 @@
 
 | Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
-| 1 | 0–10 | Flycam đêm qua thung lũng, lò rèn đỏ lửa khắp nơi; Anh Tư mài mũi giáo bằng hòn đá đỏ | Dẫn chuyện | Giặc giữ sứ giả Lê Trăn không cho về. Lê Lợi cắt đứt giảng hòa, quyết đánh tiếp. | 18 |
+| 1 | 0–10 | Flycam đêm qua thung lũng, lò rèn đỏ lửa khắp nơi; Anh Tư mài mũi giáo bằng hòn đá đỏ | Dẫn chuyện | Giặc giữ sứ Lê Trăn, Lê Lợi tuyệt giao. Theo kế Nguyễn Chích, nghĩa quân mở đường đánh vào Nghệ An. | 21 |
 | 1 | 10–20 | ⚔ Lê Lợi sau lưng trước lò rèn khổng lồ, bóng ngược sáng | Lê Lợi (quay lưng) | Mười năm giặc đi tìm ta. Lần này, ta đi tìm giặc. Giáo đã đủ, lửa đã già. | 20 |
 | 1 | 20–30 | ⚔ Hàng quân tập giáo, bóng dài; rước đuốc đi ra → **khung giao** | (nhạc, búa rèn) | | |
 | 2 | 0–10 | ⚔ **Khung giao** → đoàn quân xông tới, bắc cầu qua hào, đâm cây phá cổng (quân ở ngoài tường) | Cai đội (hô, quay lưng) | Phá cổng! Bắc cầu qua hào! Cổng vỡ là tràn vào, đừng cho tên nào chạy thoát! | 17 |
 | 2 | 10–20 | ⚔ Quay chậm cổng vỡ, lửa bùng, giặc dạt chạy | (nhạc, tiếng hô trận) | | |
-| 2 | 20–30 | Bình minh, đoàn quân xuôi nam, cờ chàm; cẩu lên | Dẫn chuyện | Nghĩa quân hạ được thành Đa Căng, quân giặc bỏ chạy — trận thắng đầu tiên sau ngày tuyệt giao. | 19 |
+| 2 | 20–30 | Bình minh, đoàn quân xuôi nam, cờ chàm; cẩu lên | Dẫn chuyện | Nghĩa quân hạ được thành Đa Căng, quân giặc bỏ chạy — trận mở màn thắng lợi trên đường vào Nghệ An. | 21 |
 
 **Hook:** `Về núi cũ / đánh trận mới` · dự phòng: `Hết hòa rồi / lò rèn đỏ lửa`
 
@@ -83,7 +83,7 @@ HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked low on the road, fram
 20-30s: hard cut: fighters drill with spears in long shadows cast by the forges, then take torches and form a column; speed ramp as the column moves out of the valley; the camera drops low behind them on the road; the handoff frame.
 
 Audio, in Vietnamese, one speaker at a time:
-0.8-9.0s, the narrator, off screen, exactly: "Giặc giữ sứ giả Lê Trăn không cho về. Lê Lợi cắt đứt giảng hòa, quyết đánh tiếp." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
+0.8-9.0s, the narrator, off screen, exactly: "Giặc giữ sứ Lê Trăn, Lê Lợi tuyệt giao. Theo kế Nguyễn Chích, nghĩa quân mở đường đánh vào Nghệ An." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
 11.0-19.0s, Lê Lợi, low and certain, with his back to us, exactly: "Mười năm giặc đi tìm ta. Lần này, ta đi tìm giặc. Giáo đã đủ, lửa đã già." A deep, commanding male voice around 39, Northern accent.
 Nobody speaks after 19s.
 MUSIC: hammers on anvils become the rhythm of an epic score: war drums, low horns, a deep wordless male choir, rising under the drill and the march; from 27s one low held chord over marching feet to the very end, with no final hit and no fade-out. Under it: roaring forges, bellows, hissing quenched iron, the whetstone scraping, torches crackling.
@@ -111,7 +111,7 @@ SIEGE RULE - VERY IMPORTANT: the Lam Sơn army stays OUTSIDE below the towering 
 
 Audio, in Vietnamese, one speaker at a time:
 1.0-8.5s, the squad leader, a long roaring shout over the charge, with his back to us, exactly: "Phá cổng! Bắc cầu qua hào! Cổng vỡ là tràn vào, đừng cho tên nào chạy thoát!" A rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
-20.4-28.8s, the narrator, off screen, proud, exactly: "Nghĩa quân hạ được thành Đa Căng, quân giặc bỏ chạy — trận thắng đầu tiên sau ngày tuyệt giao." A calm, deep, slow male baritone, Northern Vietnamese accent.
+20.4-28.8s, the narrator, off screen, proud, exactly: "Nghĩa quân hạ được thành Đa Căng, quân giặc bỏ chạy — trận mở màn thắng lợi trên đường vào Nghệ An." A calm, deep, slow male baritone, Northern Vietnamese accent.
 Nobody else speaks.
 MUSIC: 0-1s the same low held chord; the full epic score bursts with the shout: huge war drums, bronze gongs, low horns, deep wordless choir; in the slow motion only a deep heartbeat drum and cracking wood; full score again through the gate; at 20s it opens wide and slower, with one long đàn bầu note over the choir. Under it: running feet, a roar, the ram's thuds, bolts hissing, fire, then marching feet and morning birds.
 

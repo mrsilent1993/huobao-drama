@@ -39,12 +39,12 @@
 
 | Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
-| 1 | 0–10 | Flycam gọng kìm: tường khiên áo đỏ một đầu, hàng giáo Ai Lao đầu kia, một bên vực | Dẫn chuyện | Quân Minh hẹn quân Ai Lao hai mặt cùng đánh. Ở Khôi Huyện, nghĩa quân bị kẹp giữa hai đầu. | 19 |
+| 1 | 0–10 | Flycam gọng kìm: tường khiên áo đỏ một đầu, hàng giáo Ai Lao đầu kia, một bên vực | Dẫn chuyện | Thắng mấy trận nhưng chưa đủ mạnh; quân Minh lại hẹn quân Ai Lao hai mặt cùng đánh, kẹp nghĩa quân ở Khôi Huyện. | 24 |
 | 1 | 10–20 | Mép vực; cai đội chỉ giáo về phía trước, mặt nghiêm; Anh Tư buộc dải vải đỏ vào cổ tay | Cai đội | Sau lưng là vực. Muốn sống thì chỉ có đường lên phía trước. | 13 |
 | 1 | 20–30 | Hàng người bám vai nhau, nhạc dâng → **khung giao** | (nhạc) | | |
 | 2 | 0–10 | ⚔ **Khung giao** → Lê Lợi sau lưng trên ngựa chém kiếm về trước; hàng đầu lao lên | Lê Lợi (hô, quay lưng) | Đánh thẳng mặt trước, mở đường mà ra! Sau lưng là vực, chỉ có tiến, không có lùi! | 18 |
 | 2 | 10–20 | ⚔ Máy buộc ngực Anh Tư lao vào biển giáo; quay chậm tường khiên vỡ | (nhạc, tiếng hô trận) | | |
-| 2 | 20–30 | Hoàng hôn, đoàn người còn lại thưa thớt lên đồi, cẩu lên | Dẫn chuyện | Nghĩa quân mở được đường ra. Bình Ngô đại cáo chép: Khôi Huyện quân không một đội. | 17 |
+| 2 | 20–30 | Hoàng hôn, máy bám sau lưng đoàn người thưa thớt lên đồi, dừng ở dải vải đỏ cổ tay Anh Tư | Dẫn chuyện | Nghĩa quân liều chết phá vây, quân chẳng còn mấy. Bình Ngô đại cáo: Khôi Huyện quân không một đội. | 20 |
 
 **Hook:** `Trước có giặc / sau là vực` · dự phòng: `Chỉ còn / một đường: lên`
 
@@ -83,7 +83,7 @@ HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked at shoulder height be
 20-30s: hard cut, tracking along the front rank from behind: men step in and grip each other's shoulders, spears levelled, a slow wave running down the line; Anh Tư in the line, the red strip on his wrist; the music climbs; the camera settles behind the front rank; the handoff frame.
 
 Audio, in Vietnamese, one speaker at a time:
-0.8-9.4s, the narrator, off screen, exactly: "Quân Minh hẹn quân Ai Lao hai mặt cùng đánh. Ở Khôi Huyện, nghĩa quân bị kẹp giữa hai đầu." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
+0.8-9.4s, the narrator, off screen, exactly: "Thắng mấy trận nhưng chưa đủ mạnh; quân Minh lại hẹn quân Ai Lao hai mặt cùng đánh, kẹp nghĩa quân ở Khôi Huyện." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
 11.0-17.0s, the squad leader, low and hard, exactly: "Sau lưng là vực. Muốn sống thì chỉ có đường lên phía trước." A rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
 Nobody speaks after 20s.
 MUSIC: a heartbeat war drum and wind under the aerial; low horns and a deep wordless male choir rise from 20s, climbing to one huge sustained chord at 27s that holds to the very end, with no final hit and no fade-out. Under it: wind over the cliff, a stone falling, armour and shields shifting, men breathing.
@@ -107,11 +107,11 @@ CHEST CAMERA RULE - VERY IMPORTANT: 10-20s the camera is strapped to Anh Tư's c
 
 0-10s: the charge: the rider spurs forward, the front rank runs after him into the dust with spears levelled and indigo flags; hard cut, wide side view: the whole army hits the red shield wall at one point.
 10-20s: the chest camera: Anh Tư runs into a forest of spear points and shields; in slow motion the shield wall cracks open in front of him, shields tipping, Ming soldiers stumbling back in the dust, a gap of gold light opening; back to real speed as he bursts through with others beside him.
-20-30s: hard cut, red-gold sunset: a thin, tired column of survivors climbs a grassy hill in silence, a few elephants, lowered indigo flags, Anh Tư among them, the red strip on his wrist; the camera cranes slowly up over them and the dark mountains; hold the last second.
+20-30s: hard cut, red-gold sunset: a low camera trails from behind a thin, tired column of survivors climbing a grassy hill in silence, lowered indigo flags, a few elephants; it drifts in and settles on the red cloth strip on Anh Tư's wrist as the column crests the hill against the dark mountains; hold the last second.
 
 Audio, in Vietnamese, one speaker at a time:
 1.0-9.0s, Lê Lợi, a long shout with his back to us, exactly: "Đánh thẳng mặt trước, mở đường mà ra! Sau lưng là vực, chỉ có tiến, không có lùi!" A deep, commanding male voice around 37, Northern accent.
-20.8-29.0s, the narrator, off screen, slow and grave, exactly: "Nghĩa quân mở được đường ra. Bình Ngô đại cáo chép: Khôi Huyện quân không một đội." A calm, deep, slow male baritone, Northern Vietnamese accent.
+20.8-29.0s, the narrator, off screen, slow and grave, exactly: "Nghĩa quân liều chết phá vây, quân chẳng còn mấy. Bình Ngô đại cáo: Khôi Huyện quân không một đội." A calm, deep, slow male baritone, Northern Vietnamese accent.
 Nobody else speaks.
 MUSIC: 0-1s the same sustained chord; the full epic score bursts with the shout: huge war drums, bronze gongs, low horns, choir; in the slow motion only a deep heartbeat and Anh Tư's breathing; full score again as he breaks through; at 20s it falls to low strings, one long đàn bầu note and soft choir. Under it: a roar, clashing spears, cracking shields, running feet, then slow footsteps and evening wind.
 
