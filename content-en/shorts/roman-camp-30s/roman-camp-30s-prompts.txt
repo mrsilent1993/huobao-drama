@@ -1,4 +1,4 @@
-===== START FRAME IMAGE (roman-camp-canh.png) =====
+===== BACKUP START FRAME IMAGE (roman-camp-canh.png) =====
 Vertical 9:16, epic photorealistic historical reconstruction, ultra-wide 16mm lens, very high viewpoint from a rocky mountain ledge looking down over a vast green valley in Dacia, spring 101 AD.
 FOREGROUND (bottom of the frame, close to the camera): a grey rocky ledge; on it a single Roman standard-bearer seen from behind, a lion skin over his helmet and shoulders, red cloak blowing in the wind, holding a tall pole topped with a golden eagle with spread wings; he is small against the huge view.
 MIDGROUND (middle of the frame, far below): a wide flat grassy plateau beside a bend of a broad river; one giant ancient oak tree stands alone near the river bank; tiny surveyors in red tunics plant tall plain white wooden poles marking the corners of an enormous square several hundred metres across.
@@ -7,7 +7,7 @@ Light: dark storm clouds breaking apart, shafts of sunlight pouring through the 
 Period: 101 AD, segmented plate armour, red tunics, large curved red rectangular shields, packs on poles. No flags or banners, no text, no letters, no modern objects, no children.
 
 
-===== CLIP 1 (roman-camp-1.mp4) =====
+===== BACKUP CLIP 1 (roman-camp-1.mp4) =====
 HARD RULES, highest priority, never break any of them:
 - The video starts exactly on the attached first-frame image and stays inside this one view for all 10 seconds.
 - The camera is LOCKED: same height, same angle, same framing for all 10 seconds; no zoom, no pan, no cut.
@@ -31,7 +31,7 @@ Audio: strong wind on the ledge, cloak snapping, a vast distant rumble of thousa
 Final frame: a gigantic empty square of fresh brown rampart and ditch with four gate gaps on the plateau; the eagle-bearer on the ledge, the oak tree, the river bend and the snow peaks unchanged; stable and clean.
 
 
-===== CLIP 2 (roman-camp-2.mp4) =====
+===== BACKUP CLIP 2 (roman-camp-2.mp4) =====
 HARD RULES, highest priority, never break any of them:
 - This clip is the DIRECT CONTINUATION of the previous clip: the attached image is its LAST FRAME. Start exactly on it: same view, same light, same rampart, same eagle-bearer, same oak tree; then the time-lapse simply carries on.
 - The camera is LOCKED: same height, same angle, same framing for all 10 seconds; no zoom, no pan, no cut. Never re-establish the scene, never go back to the empty plateau.
@@ -54,7 +54,7 @@ Audio: thousands of mallets on stakes like distant rain, tents snapping in the w
 Final frame: the finished gigantic square camp with its palisade, the city of tents in straight blocks, the great central tent, the eagle-bearer on the ledge, the oak tree and the river unchanged, warm low sun, stable and clean.
 
 
-===== CLIP 3 (roman-camp-3.mp4) =====
+===== BACKUP CLIP 3 (roman-camp-3.mp4) =====
 HARD RULES, highest priority, never break any of them:
 - This clip is the DIRECT CONTINUATION of the previous clip: the attached image is its LAST FRAME. Start exactly on it.
 - 0-5s the camera stays LOCKED. 5-10s ONE crane up only, as described below; no zoom, no pan, no cut.

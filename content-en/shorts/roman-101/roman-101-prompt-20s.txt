@@ -1,0 +1,27 @@
+===== ONE 20-SECOND CLIP (roman-101.mp4) =====
+Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary marching in a column on a dirt road near the lower Danube in spring 101 AD, Emperor Trajan's march into Dacia.
+Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+
+0-3s: Looking down: the right hand grips a pilum (a javelin with a long thin iron shank); the left forearm holds a large curved red rectangular shield painted with golden wings and lightning bolts; hobnailed caligae sandals march in step on the dusty road.
+3-7s: The view rises to eye level: a long column of legionaries ahead in segmented plate armour, red tunics and helmets with cheek guards, each carrying a pack on a pole over the shoulder; a centurion with a sideways crest on his helmet marches on foot beside the column; the golden eagle standard is carried high at the front.
+7-10s: Slow pan right across the column toward green hills and a wide river; dust rising behind the column; golden morning light.
+10-14s: The column halts on a grassy hilltop; the POV hands drop the pack pole; legionaries dig a ditch with short pick-axes and set sharpened wooden stakes along a fresh earth rampart.
+14-17s: Fast motion: rows of brown leather tents rise in perfectly straight lines, campfires are lit, soldiers stir porridge in bronze pots.
+17-20s: The camera rises smoothly to a high wide view: the finished square marching camp on the hill at sunset, straight streets of tents, the eagle standard silhouetted against an orange sky.
+
+Camera 0-10s: Handheld first-person at eye height with a gentle marching sway; golden morning side light; dust in the air.
+Camera 10-20s: From first-person eye level, then a smooth crane up to a high angle wide shot; warm sunset backlight; smoke from the campfires.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
+VOICE B: a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else.
+AUDIO (spoken lines, sound only):
+- 0.5-3.5s, VOICE A: "Spring, 101. Trajan is marching us north."
+- 5.5-8s, VOICE A: "Twenty miles. Every single day."
+- 10.5-11.5s, VOICE B (Latin): "Consistite!"
+- 16-19.5s, VOICE A: "Then we dig a fort before we sleep."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+The video ends exactly at 20 seconds on the final wide shot, stable and clean.

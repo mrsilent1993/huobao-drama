@@ -13,7 +13,40 @@
 | 2 | 0.5–3 | Lính (giọng trong đầu) | Now I get land. Or cash. | Now I get land. Or cash. |
 | 2 | 6.5–9.5 | Lính (giọng trong đầu) | First thing I'll do? Sleep in. | First thing I'll do? Sleep in. |
 
-## Clip 1 (0–10 giây)
+## Prompt 20 giây (một clip liền, file Muse: `clips/roman-ep10-discharge.mp4`)
+
+```
+Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), now an old veteran on his last day in a legionary fortress, around 100 AD.
+Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+
+0-3s: Mid-action: weathered, wrinkled old hands push a battered curved red rectangular shield and a short sword in its scabbard into the arms of a young soldier in a clean tunic.
+3-7s: The young soldier steps back holding them; behind him, in the training field, a row of new recruits hits wooden posts with wooden swords.
+7-10s: The POV walks toward the open fortress gate with a small bundle over the shoulder; two guards at the gate step aside and nod.
+10-14s: Outside the gate: a dirt road leading away through green fields; the POV walks on, the fortress behind.
+14-17s: A small plot of farmland with a simple stone farmhouse, a few vines and an olive tree; the old hands push open a wooden gate.
+17-20s: Crane up from behind the POV shoulder: the small farm, the road, and far away the fortress walls on the horizon at golden hour.
+
+Camera 0-10s: Handheld first-person at eye level, slow and steady; soft early morning light; dust from the recruits' feet in the training field.
+Camera 10-20s: First-person walking at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
+VOICE B: a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else.
+AUDIO (spoken lines, sound only):
+- 0.5-3.5s, VOICE A: "Twenty-five years. Started with a wooden sword."
+- 8-9s, VOICE B (Latin): "Vale!"
+- 10.5-13s, VOICE A: "Now I get land. Or cash."
+- 16.5-19.5s, VOICE A: "First thing I'll do? Sleep in."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+The video ends exactly at 20 seconds on the final wide shot, stable and clean.
+```
+
+## Dự phòng: 2 clip × 10 giây (khi Muse chỉ làm được 10 giây)
+
+### Clip 1 (0–10 giây)
 
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), now an old veteran on his last day in a legionary fortress, around 100 AD.
@@ -34,7 +67,7 @@ AUDIO (spoken lines, sound only):
 AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 ```
 
-## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
+### Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
 
 Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep10-discharge/clips/roman-ep10-discharge-1.mp4` để lấy ảnh khung cuối, rồi tải ảnh đó vào ô ảnh đầu (image-to-video).
 

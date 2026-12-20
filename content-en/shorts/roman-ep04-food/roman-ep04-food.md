@@ -13,7 +13,40 @@
 | 2 | 0.5–1.5 | Centurion hô xa (Latin) | Ad cenam! | [Dinner!] |
 | 2 | 6–9.5 | Lính (giọng trong đầu) | Same food tomorrow. And the day after. | Same food tomorrow. And the day after. |
 
-## Clip 1 (0–10 giây)
+## Prompt 20 giây (một clip liền, file Muse: `clips/roman-ep04-food.mp4`)
+
+```
+Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, inside a marching camp at dawn and dusk.
+Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+
+0-3s: Looking down: the POV hands turn the wooden handle of a heavy round stone hand-mill set on a cloth; whole wheat grains go in the hole on top, coarse flour spills out around the edge.
+3-7s: Inside a brown leather tent shared by eight soldiers: tunics, packs and helmets hang on the tent poles; two tent-mates sit on the ground, one pours wheat, one yawns.
+7-10s: The POV lifts a small bowl of flour and steps out of the tent: straight rows of leather tents, smoke rising from many small cooking fires in the morning mist.
+10-14s: At the fire: the POV hands press dough into flat round loaves and lay them on hot stones beside the embers; a bronze pot of wheat porridge bubbles with steam.
+14-17s: The tent-mates sit around the fire: a slab of bacon sizzles on a skewer, a soldier pours sour wine mixed with water from a jug into wooden cups.
+17-20s: Crane up from the POV shoulder over the camp at dusk: hundreds of small fires in straight rows, steam and smoke rising, the earth rampart around the camp.
+
+Camera 0-10s: Handheld first-person at seated eye height, then rising as the POV stands; soft dawn light through the tent opening; smoke from the cooking fires.
+Camera 10-20s: Close first-person at the fire, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
+VOICE B: a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else.
+AUDIO (spoken lines, sound only):
+- 0.5-2.5s, VOICE A: "No cooks in the legion."
+- 6-8.5s, VOICE A: "Eight men. One tent. One mill."
+- 10.5-11.5s, VOICE B (Latin): "Ad cenam!"
+- 16-19.5s, VOICE A: "Same food tomorrow. And the day after."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+The video ends exactly at 20 seconds on the final wide shot, stable and clean.
+```
+
+## Dự phòng: 2 clip × 10 giây (khi Muse chỉ làm được 10 giây)
+
+### Clip 1 (0–10 giây)
 
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, inside a marching camp at dawn and dusk.
@@ -34,7 +67,7 @@ AUDIO (spoken lines, sound only):
 AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 ```
 
-## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
+### Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
 
 Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep04-food/clips/roman-ep04-food-1.mp4` để lấy ảnh khung cuối, rồi tải ảnh đó vào ô ảnh đầu (image-to-video).
 

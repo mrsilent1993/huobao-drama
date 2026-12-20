@@ -13,7 +13,40 @@
 | 1 | 7–9.5 | Lính (giọng trong đầu) | Food. Boots. Tent fund. | Food. Boots. Tent fund. |
 | 2 | 6–9 | Lính (giọng trong đầu) | Still better than farming. | Still better than farming. |
 
-## Clip 1 (0–10 giây)
+## Prompt 20 giây (một clip liền, file Muse: `clips/roman-ep06-pay.mp4`)
+
+```
+Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, payday at the headquarters building of a legionary fortress.
+Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+
+0-3s: Close, mid-action: across a wooden table, a hand slides silver coins one by one away from the open palm of the POV; only a few coins are left in it.
+3-7s: The view lifts: a standard-bearer wearing a bear-skin over his helmet sits at the table with wax tablets and stacks of worn silver coins with no readable markings, tapping a tablet; behind the POV, a long queue of soldiers in a stone colonnaded courtyard.
+7-10s: The POV fingers close slowly around the few coins left; the standard-bearer is already waving the next soldier forward.
+10-14s: The POV turns away from the table, the closed fist held against the chest.
+14-17s: Behind the table, a strongbox of savings beside the legion's golden eagle standard in a small shrine, guarded by two soldiers.
+17-20s: The POV walks out into the street of the fortress at golden hour, a tent-mate claps the POV on the shoulder and laughs; the camera rises over the rooftops of the barracks.
+
+Camera 0-10s: Handheld first-person at eye level, close on the hands, then a short tilt up to the table; warm daylight from the open courtyard; dust in the air from the crowd's feet.
+Camera 10-20s: Close first-person on the hand, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
+VOICE B: a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else.
+AUDIO (spoken lines, sound only):
+- 0.5-2s, VOICE A: "Payday. Finally."
+- 3.5-4.5s, VOICE B (Latin): "Proximus!"
+- 7-9.5s, VOICE A: "Food. Boots. Tent fund."
+- 16-19s, VOICE A: "Still better than farming."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+The video ends exactly at 20 seconds on the final wide shot, stable and clean.
+```
+
+## Dự phòng: 2 clip × 10 giây (khi Muse chỉ làm được 10 giây)
+
+### Clip 1 (0–10 giây)
 
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman legionary (a fictional character), around 100 AD, payday at the headquarters building of a legionary fortress.
@@ -35,7 +68,7 @@ AUDIO (spoken lines, sound only):
 AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 ```
 
-## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
+### Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
 
 Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep06-pay/clips/roman-ep06-pay-1.mp4` để lấy ảnh khung cuối, rồi tải ảnh đó vào ô ảnh đầu (image-to-video).
 

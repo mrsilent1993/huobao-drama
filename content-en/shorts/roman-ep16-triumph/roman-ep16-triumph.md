@@ -13,7 +13,40 @@
 | 2 | 0.5–3.5 | Lính (giọng trong đầu) | Today we're allowed to mock the general. | Today we're allowed to mock the general. |
 | 2 | 6–8 | Lính (giọng trong đầu) | Just not too loudly. | Just not too loudly. |
 
-## Clip 1 (0–10 giây)
+## Prompt 20 giây (một clip liền, file Muse: `clips/roman-ep16-triumph.mp4`)
+
+```
+Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), marching in Trajan's triumph through the streets of Rome after the Dacian wars, 107 AD; the emperor only seen far away from behind.
+Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+
+0-3s: Mid-action: the POV marches in step through a packed Roman street, a laurel wreath on the helmet of the soldier ahead; flower petals fall from above.
+3-7s: Huge crowds on temple steps and balconies cheer; white marble columns, bronze statues, people throwing petals.
+7-10s: Far ahead, seen from behind: a gilded chariot pulled by four white horses, a figure in purple standing in it, a man behind him holding a golden wreath over his head.
+10-14s: Around the POV, soldiers grin and sing loudly, nudging each other, pointing toward the chariot far ahead.
+14-17s: The parade passes the giant curved wall of the Colosseum; crowds on its arches waving.
+17-20s: Crane up from behind the POV shoulder: the whole procession winding through the Forum between temples, crowds on every step, at golden hour.
+
+Camera 0-10s: Tracking shot alongside the column at marching pace, eye level; hard bright sun; petals and dust in the air from the crowd.
+Camera 10-20s: First-person marching at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
+VOICE B: a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else.
+AUDIO (spoken lines, sound only):
+- 0.5-3s, VOICE A: "Rome, 107. We won in Dacia."
+- 4-5.5s, VOICE B (Latin): "Io triumphe!"
+- 10.5-13.5s, VOICE A: "Today we're allowed to mock the general."
+- 16-18s, VOICE A: "Just not too loudly."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+The video ends exactly at 20 seconds on the final wide shot, stable and clean.
+```
+
+## Dự phòng: 2 clip × 10 giây (khi Muse chỉ làm được 10 giây)
+
+### Clip 1 (0–10 giây)
 
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), marching in Trajan's triumph through the streets of Rome after the Dacian wars, 107 AD; the emperor only seen far away from behind.
@@ -34,7 +67,7 @@ AUDIO (spoken lines, sound only):
 AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 ```
 
-## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
+### Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
 
 Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep16-triumph/clips/roman-ep16-triumph-1.mp4` để lấy ảnh khung cuối, rồi tải ảnh đó vào ô ảnh đầu (image-to-video).
 

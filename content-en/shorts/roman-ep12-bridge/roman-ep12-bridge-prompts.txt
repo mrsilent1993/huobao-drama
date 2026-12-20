@@ -1,4 +1,4 @@
-===== CLIP 1 (roman-ep12-bridge-1.mp4) =====
+===== BACKUP CLIP 1 (roman-ep12-bridge-1.mp4) =====
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), about 104 AD at Drobeta, building Trajan's great bridge across the Danube.
 
 0-3s: The POV hands pull a thick rope over a wooden pulley; the rope runs to a big wooden treadwheel crane lifting a squared stone block.
@@ -16,7 +16,7 @@ AUDIO (spoken lines, sound only):
 - 3.5-6.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "Twenty stone piers. In the Danube."
 AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 
-===== CLIP 2 (roman-ep12-bridge-2.mp4) =====
+===== BACKUP CLIP 2 (roman-ep12-bridge-2.mp4) =====
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), about 104 AD at Drobeta, building Trajan's great bridge across the Danube. Continue seamlessly from the attached start frame.
 
 0-4s: Months later: the POV walks onto the finished bridge, a wide wooden deck on high timber arches resting on stone piers.

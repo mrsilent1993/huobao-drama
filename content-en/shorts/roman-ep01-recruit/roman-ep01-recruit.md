@@ -13,7 +13,40 @@
 | 2 | 1–4 | Lính (giọng trong đầu) | Twice the weight of the real one. | Twice the weight of the real one. |
 | 2 | 6–9.5 | Lính (giọng trong đầu) | Now the real one feels like nothing. | Now the real one feels like nothing. |
 
-## Clip 1 (0–10 giây)
+## Prompt 20 giây (một clip liền, file Muse: `clips/roman-ep01-recruit.mp4`)
+
+```
+Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman recruit (a fictional character) on the training field outside a legionary fortress on the Rhine frontier, around 100 AD.
+Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+
+0-3s: Looking down: the right hand grips a thick, clumsy wooden practice sword, the left forearm holds a heavy round-cornered wicker shield; the arms tremble with effort; a tall wooden post planted in the ground stands right ahead, its surface chipped by thousands of blows.
+3-7s: The POV strikes the post again and again with the wooden sword, wood chips flying; to the left and right, a long row of other recruits in plain off-white tunics hack at their own posts in the same rhythm.
+7-10s: Lateral move to the right along the row of posts: a centurion in a red cloak with a sideways crested helmet walks behind the recruits holding a short vine stick; in the background the fortress turf-and-timber rampart with wooden gate towers; dust kicked up by the recruits' feet.
+10-13s: Later the same day: the POV hands drop the wooden sword and wicker shield onto the trampled grass at the foot of the post.
+13-17s: The centurion, seen from behind, hands over a real short iron sword in a scabbard; the POV hands draw it slowly: a short straight double-edged blade with a pointed tip, plain wooden grip and round pommel; the hand lifts it easily, light as a feather after the wooden one; the blade catches the low sun.
+17-20s: Crane up from behind the POV shoulder: the whole training field at golden hour, rows of wooden posts with long shadows, small recruits in tunics standing in line, the fortress rampart and the wide Rhine river behind, smoke rising from the fortress cooking fires.
+
+Camera 0-10s: Handheld first-person at eye height for the strikes, then a lateral dolly (trucking): the camera slides sideways at a constant slow speed, parallel to the row of posts, layered parallax with foreground passing faster than background, level horizon; no pan, no cut. Hard morning sun from the side; dust from the recruits' feet.
+Camera 10-20s: Close first-person at chest height on the hands and sword, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping the POV shoulder as foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO metal armour on the recruits, NO horses in the drill, NO flags, NO stirrups.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
+VOICE B: a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else.
+AUDIO (spoken lines, sound only):
+- 0.5-3.5s, VOICE A: "Day one. My sword is wood."
+- 5-6s, VOICE B (Latin): "Iterum!"
+- 11-14s, VOICE A: "Twice the weight of the real one."
+- 16-19.5s, VOICE A: "Now the real one feels like nothing."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+The video ends exactly at 20 seconds on the final wide shot, stable and clean.
+```
+
+## Dự phòng: 2 clip × 10 giây (khi Muse chỉ làm được 10 giây)
+
+### Clip 1 (0–10 giây)
 
 ```
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a young Roman recruit (a fictional character) on the training field outside a legionary fortress on the Rhine frontier, around 100 AD.
@@ -34,7 +67,7 @@ AUDIO (spoken lines, sound only):
 AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 ```
 
-## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
+### Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
 
 Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep01-recruit/clips/roman-ep01-recruit-1.mp4` để lấy ảnh khung cuối, rồi tải ảnh đó vào ô ảnh đầu (image-to-video).
 

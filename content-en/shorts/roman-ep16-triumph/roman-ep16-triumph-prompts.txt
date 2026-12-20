@@ -1,4 +1,4 @@
-===== CLIP 1 (roman-ep16-triumph-1.mp4) =====
+===== BACKUP CLIP 1 (roman-ep16-triumph-1.mp4) =====
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), marching in Trajan's triumph through the streets of Rome after the Dacian wars, 107 AD; the emperor only seen far away from behind.
 
 0-3s: Mid-action: the POV marches in step through a packed Roman street, a laurel wreath on the helmet of the soldier ahead; flower petals fall from above.
@@ -16,7 +16,7 @@ AUDIO (spoken lines, sound only):
 - 4-5.5s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else: "Io triumphe!"
 AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
 
-===== CLIP 2 (roman-ep16-triumph-2.mp4) =====
+===== BACKUP CLIP 2 (roman-ep16-triumph-2.mp4) =====
 Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), marching in Trajan's triumph through the streets of Rome after the Dacian wars, 107 AD; the emperor only seen far away from behind. Continue seamlessly from the attached start frame.
 
 0-4s: Around the POV, soldiers grin and sing loudly, nudging each other, pointing toward the chariot far ahead.

@@ -1,0 +1,27 @@
+===== ONE 20-SECOND CLIP (roman-ep21-colosseum.mp4) =====
+Vertical 9:16 video, 20 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) on leave in Rome, entering the Colosseum on a morning before the games, around 100 AD; no fighting shown.
+Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light logic; one clean hard cut at 10s only, no other cuts, no fades.
+
+0-3s: Mid-action: the POV climbs steep stone stairs inside a dim vaulted corridor packed with people in tunics and togas; light ahead at the top.
+3-7s: The POV steps out of a dark archway into blinding light: the giant oval bowl of the Colosseum opens up, tens of thousands of spectators filling the tiers.
+7-10s: The POV looks down: the empty sand floor of the arena far below, workers raking it smooth; huge canvas awnings stretched overhead casting shade.
+10-14s: The POV squeezes onto a stone bench high up among cheering spectators; a man next to him offers roasted chickpeas from a small cloth bag.
+14-17s: Across the bowl: marble seats of the senators at the bottom, wooden seats at the top, a sea of people.
+17-20s: Crane up from behind the POV shoulder and out over the rim: the whole Colosseum and the city of Rome around it, at golden hour.
+
+Camera 0-10s: Handheld first-person climbing, then a slow look around; strong daylight bursting in from the opening; dust in the corridor from the crowd's feet.
+Camera 10-20s: First-person seated at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
+VOICE B: a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else.
+AUDIO (spoken lines, sound only):
+- 0.3-3.3s, VOICE A: "Leave in Rome. First time in here."
+- 5-7.5s, VOICE A: "Fifty thousand people. One building."
+- 11-12s, VOICE B (Latin): "Sedete!"
+- 16-18.5s, VOICE A: "Built before I was born."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+The video ends exactly at 20 seconds on the final wide shot, stable and clean.

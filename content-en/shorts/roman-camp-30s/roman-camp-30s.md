@@ -1,6 +1,6 @@
 # La Mã, đoạn 30 giây: Một vạn người, một buổi chiều, một pháo đài (Dacia, năm 101)
 
-**3 clip × 10 giây, khoảng 30 giây**, dọc 9:16. Đăng riêng trên X (tài khoản La Mã) hoặc chèn cạnh tập 3 (`roman-101`).
+**Một clip 30 giây liền** (dự phòng: 3 clip × 10 giây), dọc 9:16. Đăng riêng trên X (tài khoản La Mã) hoặc chèn cạnh tập 3 (`roman-101`).
 
 **File Muse đặt tên:** `roman-camp-1..3.mp4` · **Giọng:** công thức seri: 3 câu tiếng Anh của người lính (giọng trầm, trong đầu, không ai mấp máy môi) + 1 khẩu lệnh Latin hô xa. Không người dẫn chuyện.
 
@@ -36,7 +36,52 @@
 
 Câu clip 3 dời lên đầu clip để 5 giây cuối (cú cẩu lên) chỉ còn nhạc và tiếng kèn.
 
-## Ảnh khung đầu (tạo một lần, cho clip 1): lưu thành `roman-camp-canh.png`
+## Prompt 30 giây (một clip liền, file Muse: `clips/roman-camp-30s.mp4`)
+
+Dán nguyên khối này vào Muse. Ảnh khung đầu bên dưới là tùy chọn: có thì cảnh giữ đúng bố cục hơn.
+
+```
+Vertical 9:16 video, 30 seconds, ONE continuous shot with no cuts. Epic photorealistic historical reconstruction: an ultra-wide aerial time-lapse of one afternoon in Dacia, spring 101 AD, in which a Roman army builds a huge marching camp, ending at blue hour.
+
+HARD RULES, highest priority, never break any of them:
+- If a first-frame image is attached, start exactly on it.
+- 0-25s the camera is LOCKED: same height, same angle, same framing; no zoom, no pan, no cut. 25-30s ONE crane up only, as described below.
+- No flags or banners, no on-screen text, letters or numbers, no blood, no fighting, no children, no modern objects.
+
+The view (fixed for 0-25s): ultra-wide 16mm, very high viewpoint from a rocky mountain ledge looking down over a vast green valley.
+FOREGROUND (bottom of the frame): a grey rocky ledge; a single Roman standard-bearer seen from behind, a lion skin over his helmet and shoulders, red cloak blowing, holding a tall pole topped with a golden eagle with spread wings; he never moves from his spot.
+MIDGROUND: a wide flat grassy plateau beside a bend of a broad river; one giant ancient oak tree alone near the river bank.
+BACKGROUND: the wide silver Danube winding through the valley, forested ridges, snow-capped Carpathian peaks on the horizon; a dirt road curving down from the mountains.
+Period: 101 AD, segmented plate armour, red tunics, large curved red rectangular shields, packs on poles.
+
+Time-lapse, done right: the camera and the geography stay fixed (ledge and eagle-bearer, oak tree, river bend, snow peaks); only light, racing cloud shadows, water, dust and the flowing rivers of tiny people move. No camera shake, nothing morphs; every structure is built piece by piece and then stays exactly where it is. Three planes act at once: the eagle-bearer's cloak whips in the foreground, the camp grows in the midground, the column pours down the mountain road in the background.
+
+0-3s: storm clouds break apart, shafts of sunlight pour through the gaps onto the empty plateau; tiny surveyors plant tall plain white wooden poles at the corners of an enormous square; a column of thousands of tiny legionaries miles long winds down the mountain road, dust rising along its whole length.
+3-10s: the column floods onto the plateau like a river of armour; an enormous ditch is cut around all four sides of the square at once; the dug earth is thrown inward and a long brown rampart rises section by section all the way round, hundreds of metres on each side, with four gate gaps in the middle of each side; dust rises like a golden haze.
+10-14s: along the top of the whole rampart a palisade of sharpened wooden stakes rises section by section until a spiky wall runs all the way round.
+14-20s: inside the square, a city of thousands of brown leather tents appears in perfectly straight rows along two wide crossing avenues; a great tent rises where they meet; long lines of mules and carts file in through the gates; the sun lowers.
+20-25s: the time-lapse slows to real time: the sun sinks behind the snow peaks; thousands of small cooking fires light up in rows between the tents; on the far side of the river a second Roman camp of the same size glows with its own fires; sentries with torches line the palisade; the eagle-bearer lifts the golden eagle and it catches the very last ray of sun.
+25-30s (crane up, done right): the camera rises and eases slightly backward, one continuous slow ascent past the eagle-bearer's shoulder, which stays as the foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. The view opens to the entire valley at blue hour: two great squares of torchlight mirrored in the Danube, thousands of campfires like a second sky, snow peaks still glowing pink, the first stars.
+
+Light: storm light, then hard afternoon sun with racing cloud shadows, then golden hour turning into blue hour; never a pitch-black sky; every shape stays readable. Crowds far away are hidden by distance, dust and smoke: figures soft, fires bloom into round glows, nothing sharp far away.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+VOICE A, the same voice for the whole video: voice-over, the soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent.
+VOICE B: a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c like k, v like w), only this one Latin word, nothing else.
+AUDIO (spoken lines, sound only; nobody on screen moves their lips):
+- 0.8-4.0s, VOICE A: "Twenty miles marched. Now we build a fort."
+- 6.0-7.0s, VOICE B (Latin): "Fodite!"
+- 10.8-14.2s, VOICE A: "Ten thousand men. One wall. Before dark."
+- 21.0-24.0s, VOICE A, slower: "Tomorrow we tear it down. And march."
+- 25-30s: no voice.
+Sound: strong wind on the ledge, cloak snapping, a vast distant rumble of picks and feet, mallets on stakes like distant rain, deep bronze horn calls echoing across the valley, low epic drums building; at 25s one long horn call answered by the other camp, then a low choir rises and holds.
+
+The video ends exactly at 30 seconds high above the valley at blue hour, stable and clean.
+```
+
+## Dự phòng: 3 clip × 10 giây (khi Muse chỉ làm được 10 giây)
+
+### Ảnh khung đầu (tạo một lần, cho clip 1): lưu thành `roman-camp-canh.png`
 
 ```
 Vertical 9:16, epic photorealistic historical reconstruction, ultra-wide 16mm lens, very high viewpoint from a rocky mountain ledge looking down over a vast green valley in Dacia, spring 101 AD.
@@ -47,7 +92,7 @@ Light: dark storm clouds breaking apart, shafts of sunlight pouring through the 
 Period: 101 AD, segmented plate armour, red tunics, large curved red rectangular shields, packs on poles. No flags or banners, no text, no letters, no modern objects, no children.
 ```
 
-## Clip 1 · đoàn quân đổ xuống, đào hào khổng lồ
+### Clip 1 · đoàn quân đổ xuống, đào hào khổng lồ
 
 File Muse: `roman-camp-1.mp4` · Ảnh khung đầu: `roman-camp-canh.png`
 
@@ -78,7 +123,7 @@ Audio: strong wind on the ledge, cloak snapping, a vast distant rumble of thousa
 Final frame: a gigantic empty square of fresh brown rampart and ditch with four gate gaps on the plateau; the eagle-bearer on the ledge, the oak tree, the river bend and the snow peaks unchanged; stable and clean.
 ```
 
-## Clip 2 · hàng rào cọc, thành phố lều mọc lên (nối liền clip 1)
+### Clip 2 · hàng rào cọc, thành phố lều mọc lên (nối liền clip 1)
 
 File Muse: `roman-camp-2.mp4` · Ảnh khung đầu: **khung cuối clip 1** `roman-camp-1-last.png`
 
@@ -106,7 +151,7 @@ Audio: thousands of mallets on stakes like distant rain, tents snapping in the w
 Final frame: the finished gigantic square camp with its palisade, the city of tents in straight blocks, the great central tent, the eagle-bearer on the ledge, the oak tree and the river unchanged, warm low sun, stable and clean.
 ```
 
-## Clip 3 · hàng nghìn ngọn lửa, cẩu máy lộ cả thung lũng (nối liền clip 2)
+### Clip 3 · hàng nghìn ngọn lửa, cẩu máy lộ cả thung lũng (nối liền clip 2)
 
 File Muse: `roman-camp-3.mp4` · Ảnh khung đầu: **khung cuối clip 2** `roman-camp-2-last.png`
 

@@ -92,16 +92,9 @@ Chữ mở trên video và **dòng đầu bài đăng** dùng cùng một ý (tr
 
 Các con số trọng số ("reply 5–20 điểm", "copy link ~20 điểm", tên mô hình "Phoenix") trong tài liệu tổng hợp: em xếp **hạng C** cho đến khi kiểm được với mã nguồn X công khai.
 
-## Quy trình mỗi tập
+## Quy trình mỗi tập (cập nhật 20/12/2026: một prompt liền cho cả tập)
 
 1. Viết `shorts/<slug>/short.py`, chạy `python3 content-en/tools/short20.py build ...`, phải ra `bad 0`.
-2. Xuất Word/PDF, gói zip cho Muse.
-3. Anh làm clip 1 trên Muse/Flow → `short20.py lastframe` → làm clip 2 bằng ảnh khung cuối → `short20.py finish`.
-
-## Nhật ký số liệu X
-
-| Ngày chụp | Kỳ | Lượt xem | Tương tác % | Người tương tác | Vào hồ sơ | Trả lời | Thích | Đăng lại | Dấu trang | Chia sẻ | Follower xác minh | Lượt xem xác minh 90 ngày |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 11/12/2026 | khoảng 5–11/12 | 1.772 | 2,8% | 50 | 21 | 6 | 23 | 0 | 0 | 0 | 257/500 | khoảng 37K/500K (đọc từ thanh, hạng B) |
-
-Mục tiêu bật kiếm tiền: cần thêm 243 follower xác minh và khoảng 463K lượt xem xác minh trong 90 ngày (khoảng 5.200 lượt/ngày, hiện khoảng 250/ngày). Trả lời bình luận không được tính.
+2. Bộ dựng xuất `<slug>-prompt-20s.txt`: **một prompt 20 giây liền** (dùng chính). File `<slug>-prompts.txt` là bản dự phòng 2 clip × 10 giây.
+3. Anh làm 1 clip 20 giây trên Muse, lưu thành `shorts/<slug>/clips/<slug>.mp4`, rồi chạy `short20.py finish` để chèn chữ mở, phụ đề, chữ kết và nhãn AI. (Nếu dùng bản dự phòng: `<slug>-1.mp4` + `<slug>-2.mp4`, finish tự ghép.)
+4. Tập 30 giây (`roman-camp-30s`): dùng `roman-camp-30s-prompt-30s.txt`, một clip 30 giây liền.

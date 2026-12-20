@@ -1,4 +1,4 @@
-"""20-second visual shorts (no dialogue): two 10 s clips chained by the last frame, text added in post.
+"""20-second POV shorts: one 20 s clip (or, as a backup, two 10 s clips chained by the last frame), text added in post.
 
 Usage:
   python3 content-en/tools/short20.py build    content-en/shorts/<slug>/short.py   -> sheet .md + prompts .txt
@@ -64,6 +64,36 @@ def prompt(s, k):
         lines.append(VOICE_RULES)
     if k == 1:
         lines.append("START FRAME: use the last frame of clip 1 as the first frame (image-to-video).")
+    return "\n".join(lines)
+
+
+def shift(t, off):
+    a, b = t.rstrip("s").split("-")
+    f = lambda x: f"{float(x) + off:g}"
+    return f"{f(a)}-{f(b)}s"
+
+
+def prompt_single(s):
+    """One 20-second prompt for models that make 20 s clips: clip 2's beats shifted by +10 s."""
+    c1, c2 = s["clips"]
+    lines = [f"Vertical 9:16 video, 20 seconds, {s['head']}",
+             "Structure: shot 1 from 0 to 10s, shot 2 from 10 to 20s; same soldier, same place, same look and light "
+             "logic; one clean hard cut at 10s only, no other cuts, no fades.", ""]
+    lines += [f"{shift(t, 0)}: {d}" for t, d in c1["beats"]]
+    lines += [f"{shift(t, 10)}: {d}" for t, d in c2["beats"]]
+    lines += ["", f"Camera 0-10s: {c1['camera']}", f"Camera 10-20s: {c2['camera']}", f"Style: {s['style']}", HARD]
+    if s.get("pov"):
+        lines.append(POV_HANDS)
+    if s.get("lines"):
+        lines += ["", LANG_LOCK, f"VOICE A, the same voice for the whole video: {VOICE_EN}.",
+                  f"VOICE B: {VOICE_LA}.", "AUDIO (spoken lines, sound only):"]
+        for ln in s["lines"]:
+            a, b = ln["t"]
+            off = 10 * (ln["clip"] - 1)
+            who = "VOICE A" if ln["lang"] == "en" else "VOICE B (Latin)"
+            lines.append(f'- {a + off:g}-{b + off:g}s, {who}: "{ln["text"]}"')
+        lines.append(VOICE_RULES)
+    lines.append("The video ends exactly at 20 seconds on the final wide shot, stable and clean.")
     return "\n".join(lines)
 
 
@@ -142,6 +172,7 @@ def build(path):
     out = os.path.dirname(os.path.abspath(path))
     slug = s["slug"]
     ps = [prompt(s, k) for k in range(2)]
+    one = prompt_single(s)
     md = [f"# {s['title_vi']}", "",
           f"**Chữ mở (0–2,6 giây, hậu kỳ chèn):** {s['hook']}  ",
           f"**Chữ kết (3,5 giây cuối):** {s['end_text']}  ",
@@ -150,22 +181,26 @@ def build(path):
           "| Clip | Giây | Ai nói | Lời | Phụ đề |", "|---|---|---|---|---|",
           *[f"| {x['clip']} | {x['t'][0]}–{x['t'][1]} | {'Lính (giọng trong đầu)' if x['lang'] == 'en' else 'Centurion hô xa (Latin)'}"
             f" | {x['text']} | {x.get('sub', x['text'])} |" for x in s.get("lines", [])], "",
-          "## Clip 1 (0–10 giây)", "", "```", ps[0], "```", "",
-          "## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu", "",
+          f"## Prompt 20 giây (một clip liền, file Muse: `clips/{slug}.mp4`)", "", "```", one, "```", "",
+          "## Dự phòng: 2 clip × 10 giây (khi Muse chỉ làm được 10 giây)", "",
+          "### Clip 1 (0–10 giây)", "", "```", ps[0], "```", "",
+          "### Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu", "",
           f"Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/{slug}/clips/{slug}-1.mp4` "
           "để lấy ảnh khung cuối, rồi tải ảnh đó vào ô ảnh đầu (image-to-video).", "",
           "```", ps[1], "```", "",
           "## Bài đăng X", "", "```", s["post"], "```", "",
           "## Nguồn", "", *[f"- {x}" for x in s["sources"]], ""]
     open(os.path.join(out, f"{slug}.md"), "w").write("\n".join(md))
+    open(os.path.join(out, f"{slug}-prompt-20s.txt"), "w").write(f"===== ONE 20-SECOND CLIP ({slug}.mp4) =====\n{one}\n")
     open(os.path.join(out, f"{slug}-prompts.txt"), "w").write(
-        f"===== CLIP 1 ({slug}-1.mp4) =====\n{ps[0]}\n\n===== CLIP 2 ({slug}-2.mp4) =====\n{ps[1]}\n")
+        f"===== BACKUP CLIP 1 ({slug}-1.mp4) =====\n{ps[0]}\n\n===== BACKUP CLIP 2 ({slug}-2.mp4) =====\n{ps[1]}\n")
     import zipfile
-    txt = os.path.join(out, f"{slug}-prompts.txt")
-    if any(ord(ch) > 0x2FF for ch in open(txt).read()):
+    txts = [os.path.join(out, f"{slug}-prompt-20s.txt"), os.path.join(out, f"{slug}-prompts.txt")]
+    if any(ord(ch) > 0x2FF for t in txts for ch in open(t).read()):
         print("  - WARNING: non-English characters in the Muse prompts")
     with zipfile.ZipFile(os.path.join(out, f"{slug}-muse.zip"), "w") as z:
-        z.write(txt, os.path.basename(txt))
+        for t in txts:
+            z.write(t, os.path.basename(t))
     print(f"ok -> {out}")
 
 
@@ -180,13 +215,14 @@ def finish_short(path):
     s = load(path)
     root = os.path.dirname(os.path.abspath(path))
     slug = s["slug"]
-    files = [os.path.join(root, "clips", f"{slug}-{k}.mp4") for k in (1, 2)]
+    single = os.path.join(root, "clips", f"{slug}.mp4")
+    files = [single] if os.path.exists(single) else [os.path.join(root, "clips", f"{slug}-{k}.mp4") for k in (1, 2)]
     for f in files:
         if not os.path.exists(f):
-            sys.exit(f"missing {f}")
+            sys.exit(f"missing {single} (one 20 s clip) or {f}")
     total = sum(finish.duration(f) for f in files)
     ass = os.path.join(root, f"{slug}-final.ass")
-    off = [0.0, finish.duration(files[0])]
+    off = [0.0, 10.0] if len(files) == 1 else [0.0, finish.duration(files[0])]
     ev = [("Sub", off[x["clip"] - 1] + x["t"][0], off[x["clip"] - 1] + x["t"][1], x.get("sub", x["text"]))
           for x in s.get("lines", [])]
     ev += [("Hook", 0.0, 2.6, s["hook"]), ("End", total - 3.5, total, s["end_text"]),
@@ -208,7 +244,8 @@ def finish_short(path):
                      f"format=yuv420p[v{i}]")
         parts.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo[a{i}]" if finish.has_audio(f) else
                      f"anullsrc=r=48000:cl=stereo,atrim=0:{finish.duration(f)}[a{i}]")
-    graph = ";".join(parts) + f";[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a];[v]ass='{ass}'[vout]"
+    joined = "".join(f"[v{i}][a{i}]" for i in range(len(files)))
+    graph = ";".join(parts) + f";{joined}concat=n={len(files)}:v=1:a=1[v][a];[v]ass='{ass}'[vout]"
     out = os.path.join(root, f"{slug}-final.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", graph, "-map", "[vout]",
                     "-map", "[a]", "-c:v", "libx264", "-crf", "18", "-c:a", "aac", "-b:a", "192k",
