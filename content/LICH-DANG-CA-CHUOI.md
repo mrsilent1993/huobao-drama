@@ -82,10 +82,10 @@ Cả 20 tập đã có kịch bản bản 2. Chi tiết hook và tên file: `mon
 | Thứ Ba 5/1 | Nhỏ 7 · Vác lương qua đèo 🐆 | Chính 7 · Kẹp giữa hai đầu | ⚔ | ✅ bản 5 `ls-c6` (nhỏ chưa làm) |
 | Thứ Tư 6/1 | Nhỏ 8 · Trồng lúa mùa hòa 🐆 | Chính 8 · Cấy lúa, mài giáo | thường | ✅ bản 5 `ls-c7` (nhỏ chưa làm) |
 | Thứ Năm 7/1 | Nhỏ 9 · Thổi bễ lò rèn 🐆 | Chính 9 · Về núi cũ, đánh trận mới | ⚔ | ✅ bản 5 `ls-c8` (nhỏ chưa làm) |
-| Thứ Sáu 8/1 | Nhỏ 10 · Gùi cơm đất Nghệ 🐆 | Chính 10 · Lửa trại bỏ không | ⚔ | 🔁 |
-| Thứ Bảy 9/1 | Nhỏ 11 · Thư ướt chữ | Chính 11 · Thư dụ Cầm Bành | thường | ⏳ |
-| Chủ Nhật 10/1 | Nhỏ 12 · Say sóng trên thuyền chiến 🐆 | Chính 12 · Bỏ chỗ rắn, đánh chỗ mềm | ⚔ | ⏳ |
-| Thứ Hai 11/1 | Nhỏ 13 · Chắn giả, chông thật | Chính 13 · Chông sắt Cổ Sở | ⚔ | ⏳ |
+| Thứ Sáu 8/1 | Nhỏ 10 · Gùi cơm đất Nghệ 🐆 | Chính 10 · Lửa trại bỏ không | ⚔ | ✅ bản 5 `ls-c9` (nhỏ chưa làm) |
+| Thứ Bảy 9/1 | Nhỏ 11 · Thư ướt chữ | Chính 11 · Thư dụ Cầm Bành | thường | ✅ bản 5 `ls-c10` (nhỏ chưa làm) |
+| Chủ Nhật 10/1 | Nhỏ 12 · Say sóng trên thuyền chiến 🐆 | Chính 12 · Bỏ chỗ rắn, đánh chỗ mềm | ⚔ | ✅ bản 5 `ls-c11` (nhỏ chưa làm) |
+| Thứ Hai 11/1 | Nhỏ 13 · Chắn giả, chông thật | Chính 13 · Chông sắt Cổ Sở | ⚔ | ✅ bản 5 `ls-c12` (nhỏ chưa làm) |
 | Thứ Ba 12/1 | Nhỏ 14 · Nằm bùn chờ giặc | Chính 14 · Ruộng lầy Tốt Động | ⚔ đỉnh | ⏳ |
 | Thứ Tư 13/1 | Nhỏ 15 · Mài mực Bồ Đề | Chính 15 · Bắn thư thay tên | thường | ⏳ |
 | Thứ Năm 14/1 | Nhỏ 16 · Chạy thua cho giống 🐆 | Chính 16 · Ải Chi Lăng | ⚔ đỉnh | ⏳ |

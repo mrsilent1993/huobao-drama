@@ -1,0 +1,7 @@
+# Dựng: python3 ../tools/tiktok.py ls-c10-thu-du-cam-banh.plan.txt ls-c10-thu-du-cam-banh.mp4  (bản 5: hai clip 30 giây, tập thường, không nhạc, không cờ; chỗ giao là sau lưng Anh Tư trước cổng thành đóng: cắt thẳng, không nối mờ, không chữ mốc đầu clip 2; không phụ đề, không câu cuối)
+hook: Một lá thư / mở một thành
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: fade 0.4
+
+clip: ls-c10-thu-du-cam-banh-1.mp4 | Thành Trà Lân · cuối năm 1424
+clip: ls-c10-thu-du-cam-banh-2.mp4 |  | chuyen=cat

@@ -1,0 +1,11 @@
+# Dựng: python3 ../tools/tiktok.py ls-c11-bo-cho-ran-danh-cho-mem.plan.txt ls-c11-bo-cho-ran-danh-cho-mem.mp4  (bản 5: hai clip 30 giây, tập trận hào hùng, nhạc sử thi trong clip, cờ trơn; chỗ giao là từ mũi thuyền nhìn lên đồi cát: cắt thẳng, không nối mờ, không chữ mốc đầu clip 2; không phụ đề, không câu cuối)
+hook: Bỏ chỗ rắn / đánh chỗ mềm
+nhan: AI tái hiện · lời thoại hư cấu
+chuyen: fade 0.4
+
+clip: ls-c11-bo-cho-ran-danh-cho-mem-1.mp4 | Biển Tân Bình · năm 1425
+clip: ls-c11-bo-cho-ran-danh-cho-mem-2.mp4 |  | chuyen=cat
+
+chu: 1 | 4.0-6.0 | Thủy quân Lam Sơn | ly
+chu: 2 | 12.0-14.0 | Quân Minh | tong
+chu: 2 | 21.0-24.0 | Tân Bình, Thuận Hóa · năm 1425 | ly

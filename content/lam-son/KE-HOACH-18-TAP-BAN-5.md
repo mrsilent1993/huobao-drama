@@ -57,10 +57,10 @@ Trailer "Mười chín người" 21h thứ Ba 29/12. Tập nhỏ 12h, tập chí
 | 7 · T3 5/1 | Vác lương qua đèo 🐆 (tilt-shift) | Kẹp giữa hai đầu | ⚔ | dải vải đỏ buộc cổ tay | Lê Lợi hô | ✅ bản 5 (`ls-c6`) |
 | 8 · T4 6/1 | Trồng lúa mùa hòa 🐆 (tracking ngang ruộng) | Cấy lúa, mài giáo | thường | dây đỏ buộc cán giáo | Nguyễn Trãi viết thư | ✅ bản 5 (`ls-c7`) |
 | 9 · T5 7/1 | Thổi bễ lò rèn 🐆 (cận lửa, âm thanh bễ) | Về núi cũ, đánh trận mới | ⚔ | hòn đá mài đỏ | Lê Lợi trước lò rèn | ✅ bản 5 (`ls-c8`) |
-| 10 · T6 8/1 | Gùi cơm đất Nghệ 🐆 (đối xứng tỉnh bơ) | Lửa trại bỏ không | ⚔ | lửa trại | Nguyễn Chích bàn kế | 🔁 viết lại |
-| 11 · T7 9/1 | Thư ướt chữ (FPV bè giấy) | Thư dụ Cầm Bành | thường | lá thư viền son | Lê Lợi ra lệnh | ⏳ |
-| 12 · CN 10/1 | Say sóng trên thuyền chiến 🐆 (máy lắc theo sóng) | Bỏ chỗ rắn, đánh chỗ mềm | ⚔ | buồm nhuộm đỏ | Trần Nguyên Hãn hô | ⏳ |
-| 13 · T2 11/1 | Chắn giả, chông thật (máy sát đất) | Chông sắt Cổ Sở | ⚔ | lá chắn tre viền đỏ | Lý Triện bàn kế đêm | ⏳ |
+| 10 · T6 8/1 | Gùi cơm đất Nghệ 🐆 (đối xứng tỉnh bơ) | Lửa trại bỏ không | ⚔ | lửa trại | Nguyễn Chích bàn kế | ✅ bản 5 (`ls-c9`) |
+| 11 · T7 9/1 | Thư ướt chữ (FPV bè giấy) | Thư dụ Cầm Bành | thường | lá thư viền son | Lê Lợi ra lệnh | ✅ bản 5 (`ls-c10`) |
+| 12 · CN 10/1 | Say sóng trên thuyền chiến 🐆 (máy lắc theo sóng) | Bỏ chỗ rắn, đánh chỗ mềm | ⚔ | dải vải son đầu cột buồm | Trần Nguyên Hãn hô | ✅ bản 5 (`ls-c11`) |
+| 13 · T2 11/1 | Chắn giả, chông thật (máy sát đất) | Chông sắt Cổ Sở | ⚔ | lá chắn tre viền đỏ | Lý Triện bàn kế đêm | ✅ bản 5 (`ls-c12`) |
 | 14 · T3 12/1 | Nằm bùn chờ giặc (máy trong hố bùn) | Ruộng lầy Tốt Động | ⚔ đỉnh | khăn đỏ cột tay | Đinh Lễ hô | ⏳ |
 | 15 · T4 13/1 | Mài mực Bồ Đề (cận tay bút) | Bắn thư thay tên | thường | mũi tên buộc thư lụa đỏ | Nguyễn Trãi | ⏳ |
 | 16 · T5 14/1 | Chạy thua cho giống 🐆 (tracking ngược) | Ải Chi Lăng | ⚔ đỉnh | nón đội ngược | Liễu Thăng (phía giặc), Lê Sát hô | ⏳ |
@@ -343,7 +343,7 @@ Sử: tháng 7–8/1425, Trần Nguyên Hãn, Lê Nỗ, Lê Đa Bồ đem quân 
 | 2 · 10–20 | Đoàn quân lui về, khói bụi, nhạc trầm | — | (nhạc) | — |
 | 2 · 20–30 | Đêm, tướng Lý Triện **sau lưng** trước bản đồ, cẩu lên | Lý Triện | "Thua trận nhỏ. Đêm nay đặt phục." | 7 |
 
-Sử: tháng 8 âm lịch 1426 ba đạo tiến bắc; ngày 7 tháng 10 âm lịch 1426 Lý Triện đánh trại giặc ở Cổ Sở, thất lợi, phải lui (*Toàn thư*, mức A). Chi tiết chông sắt dưới chắn tre theo bản tổng 18 tập, **cần đối chiếu Toàn thư** trước khi đăng. Không hiện voi bị thương.
+Sử: tháng 8 âm lịch 1426 ba đạo tiến bắc; ngày 7 tháng 10 âm lịch 1426 Lý Triện đánh trại giặc ở Cổ Sở, thất lợi, phải lui (*Toàn thư*, mức A). Chi tiết chông sắt dưới chắn tre: đã đối chiếu *Việt Nam sử lược* (voi xéo phải chông, Lý Triện lui giữ Cao Bộ); chỉ một voi. Không hiện voi bị thương.
 
 ### Ngày 14 · Thứ Ba 12/1 · Tốt Động, Chúc Động 1426
 
@@ -498,7 +498,7 @@ Tra qua các bản chép lại *Toàn thư*, *Việt Nam sử lược* và bài 
 - Hội thề Đông Quan: [Hội thề Đông Quan](https://vi.wikipedia.org/wiki/H%E1%BB%99i_th%E1%BB%81_%C4%90%C3%B4ng_Quan)
 - Chính sách muối, sách vở; Hội thề Lũng Nhai: [Chính sách đô hộ của nhà Minh](https://nghiencuuquocte.org/2022/01/16/chinh-sach-binh-dinh-va-do-ho-dai-viet-cua-nha-minh/), [Hội thề Lũng Nhai](https://vi.wikipedia.org/wiki/H%E1%BB%99i_th%E1%BB%81_L%C5%A9ng_Nhai)
 
-**Còn phải đối chiếu trước khi viết prompt:** chông sắt ở Cổ Sở; trận Bồ Mộng (đã đối chiếu 20/12: cuối năm 1420, Lý Bân, Phương Chính); lệ "ba bát muối" trong bản gốc; câu Lê Lai hô.
+**Còn phải đối chiếu trước khi viết prompt:** chông sắt ở Cổ Sở (đã đối chiếu 20/12, *Việt Nam sử lược*); trận Bồ Mộng (đã đối chiếu 20/12: cuối năm 1420, Lý Bân, Phương Chính); lệ "ba bát muối" trong bản gốc; câu Lê Lai hô.
 
 ## Việc tiếp theo
 
