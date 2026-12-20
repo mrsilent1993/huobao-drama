@@ -19,7 +19,7 @@
 
 | Lớp | Cuối clip 1 (28–30 giây) | Đầu clip 2 (0–1 giây) |
 |---|---|---|
-| **Hình** | Máy đứng yên sát đất sau lưng đoàn quân cầm đuốc đang đi xa; cuối đường, trên gò, tường đất và hàng rào gỗ của thành giặc, cổng gỗ, vài đuốc đỏ trên lầu cổng; trời chuyển xanh rạng đông. Khung giống `ls-c8-khung-giao.png` | Mở đúng khung cuối thật của clip 1 (`ls-c8-ve-nui-cu-danh-tran-moi-1-cuoi.png`), giữ yên 1 giây |
+| **Hình** | Máy đứng yên sát đất sau lưng đoàn quân cầm đuốc đang đi xa; cuối đường, tường đất cao dày của thành giặc, góc thành có pháo đài, hào nước trước mặt, lầu cổng gạch mái ngói với vài đuốc đỏ; trời chuyển xanh rạng đông. Khung giống `ls-c8-khung-giao.png` | Mở đúng khung cuối thật của clip 1 (`ls-c8-ve-nui-cu-danh-tran-moi-1-cuoi.png`), giữ yên 1 giây |
 | **Chuyển động** | Đoàn đuốc đi thẳng ra xa, khói đuốc bay sang trái | Cùng hướng; giây 1 đoàn đuốc vụt chạy về phía cổng |
 | **Tốc độ** | Tốc độ thật | Tốc độ thật, tăng tốc khi xung trận |
 | **Màu** | Xanh rạng đông, đuốc cam | Giống hệt |
@@ -34,7 +34,7 @@
 **Lịch sử:**
 - **Mức A–B:** quân Minh giữ sứ giả Lê Trăn không cho về, Lê Lợi tuyệt giao, đánh tiếp (*Toàn thư*). Năm 1424, theo kế của Nguyễn Chích chuyển vào Nghệ An, trận đầu là đánh úp thành Đa Căng (vùng Thọ Xuân, Thanh Hóa), quân giữ thành bỏ chạy (*Toàn thư*; Phan Huy Lê và các tác giả, 1977).
 - **Không nêu:** ngày cụ thể, số quân, tên tướng giặc giữ thành.
-- **Dựng hình:** lò rèn đêm, hình dạng thành Đa Căng (tường đất, rào gỗ), giờ đánh.
+- **Dựng hình:** lò rèn đêm, hình dạng thành Đa Căng: em chưa tìm được mô tả hay dấu tích của thành này, nên dựng theo kiểu thành quân Minh đã biết rõ là Xương Giang (thành đất hình chữ nhật, tường cao dày, bốn góc có pháo đài, hào rộng bao quanh), nhỏ hơn; giờ đánh.
 - **Hư cấu:** câu "Lần này, ta đi tìm giặc."; Anh Tư, cai đội, hòn đá mài đỏ, lời của họ.
 
 ## Xem nhanh: lời
@@ -63,7 +63,7 @@ Vertical 9:16, grand cinematic historical war epic still in the look of film con
 Đính kèm `lam_son_quan_sheet.png`.
 
 ```text
-Vertical 9:16, grand cinematic historical war epic still in the look of film concept art, camera low near the ground on a dirt road at first dawn, early 15th century Thanh Hóa: directly behind a long column of Lam Sơn fighters dressed like the attached sheet walking away from us, torches held high, spears on shoulders, plain indigo flags furled; torch smoke drifting left. At the end of the road, on a low mound, a Ming fort: earthen ramparts topped with a timber palisade, a heavy wooden gate under a wooden gate tower with a few red torches, plain dark-red flags. Deep blue dawn sky, orange torchlight. Fine film grain. No faces visible, no writing on flags, no text, no watermark.
+Vertical 9:16, grand cinematic historical war epic still in the look of film concept art, camera low near the ground on a dirt road at first dawn, early 15th century Thanh Hóa: directly behind a long column of Lam Sơn fighters dressed like the attached sheet walking away from us, torches held high, spears on shoulders, plain indigo flags furled; torch smoke drifting left. At the end of the road, a Ming garrison citadel on the plain: a large rectangle of high, thick rammed-earth walls with sloped sides and a walkway on top, a raised bastion at each corner, a wide water-filled moat all around, and a brick-and-timber gatehouse with a dark tiled roof over heavy wooden gates reached by a wooden bridge, a few red torches on the gatehouse, plain dark-red flags on the walls. Deep blue dawn sky, orange torchlight. Fine film grain. No faces visible, no writing on flags, no text, no watermark.
 ```
 
 ## Clip 1 · Tuyệt giao, lò rèn đỏ lửa (30 giây)
@@ -76,7 +76,7 @@ Vertical 9:16 video, 30 seconds, the Lam Sơn valley in Thanh Hóa at night, 142
 Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot; he carries a small red whetstone. The fighters are dressed like image_3. The leader Lê Lợi is seen ONLY from behind or as a black silhouette against fire, his face never shown: topknot under a dark headband, plain dark-brown lamellar armour over an indigo tunic, dark cloak, long single-edged sword; no gold, no dragons.
 
 RHYTHM: the truce is over; a whole valley of forges becomes an army walking out at dawn. If anyone jokes, the leader's face or profile is seen, or the whetstone is not red, it is wrong.
-HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked low on the road, framed like image_4: behind the torch column walking away toward the fort on the mound, torch smoke drifting left, deep blue dawn; hold to the last frame, no fade.
+HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked low on the road, framed like image_4: behind the torch column walking away toward the walled citadel, torch smoke drifting left, deep blue dawn; hold to the last frame, no fade.
 
 0-10s: starting on image_1, the flycam glides low over the valley of glowing forges, sparks streaming past the lens; it settles close on Anh Tư at a forge, running the red whetstone along a new spearhead, sparks on his face.
 10-20s: hard cut, the hero shot: a giant forge fire seen from behind the leader, who stands as a black silhouette against the flames, cloak moving in the heat; in front of the fire a long row of fighters' silhouettes lift their spears; slow orbit a quarter turn around his back, never reaching his face; he speaks with his back to us.
@@ -97,16 +97,16 @@ EPIC WAR LOCK: grand cinematic historical war epic, painterly but realistic film
 File Muse: `ls-c8-ve-nui-cu-danh-tran-moi-2.mp4` · Ảnh khung đầu: `ls-c8-ve-nui-cu-danh-tran-moi-1-cuoi.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Thành Đa Căng · mùa thu 1424" đặt từ giây 21 (không đặt đầu clip, giữ chỗ giao liền)
 
 ```
-Vertical 9:16 video, 30 seconds, the road to the Ming fort of Đa Căng in Thanh Hóa, first dawn, autumn 1424. The video starts exactly on image_1 and continues the same moment: low behind the torch column, the fort on the mound ahead. Three segments joined by hard cuts at 10s and 20s.
+Vertical 9:16 video, 30 seconds, the road to the Ming citadel of Đa Căng in Thanh Hóa, first dawn, autumn 1424. The video starts exactly on image_1 and continues the same moment: low behind the torch column, the walled citadel ahead. Three segments joined by hard cuts at 10s and 20s.
 
-Anh Tư is the same man as image_2, the red whetstone tucked in his sash. Lam Sơn fighters dressed like image_3 with plain indigo flags; their squad leader is a stocky man around 45 with a short greying beard and a dark indigo headband. Ming soldiers dressed like image_4: red quilted coats, brigandine, red felt hats or spiked iron helmets, topknots under black net caps, never a queue, plain dark-red flags. The fort: earthen ramparts, a timber palisade, a heavy wooden gate under a gate tower.
+Anh Tư is the same man as image_2, the red whetstone tucked in his sash. Lam Sơn fighters dressed like image_3 with plain indigo flags; their squad leader is a stocky man around 45 with a short greying beard and a dark indigo headband. Ming soldiers dressed like image_4: red quilted coats, brigandine, red felt hats or spiked iron helmets, topknots under black net caps, never a queue, plain dark-red flags. The citadel: a Ming garrison citadel on the plain: a large rectangle of high, thick rammed-earth walls with sloped sides and a walkway on top, a raised bastion at each corner, a wide water-filled moat all around, and a brick-and-timber gatehouse with a dark tiled roof over heavy wooden gates reached by a wooden bridge.
 
 RHYTHM: the first strike after the truce, fast and sudden. If there is blood, a close-up death, cannons or gunpowder, or any enemy is mocked, it is wrong.
 HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still, torch smoke drifting left; at 1s the squad leader's shout rings out and the whole torch column breaks into a run toward the gate.
 
-0-10s: the run: camera low near the ground racing with the column, torches streaming, Anh Tư among the runners; hard cut, wide: fighters with a log ram and ladders reach the palisade, crossbow bolts fly up at the gate tower.
-10-20s: hard cut, slow motion from 12s to 16s: the wooden gate cracks and bursts inward, splinters and sparks in the dawn light, a fire catches the gate tower; real speed again as fighters pour through and Ming soldiers in the wide shot fall back and run out the far side, red flags dropping.
-20-30s: hard cut, sunrise: a long column with indigo flags marches south along a river road out of the valley, smoke rising behind from the empty fort; the camera cranes high over them toward the southern mountains; hold the last second.
+0-10s: the run: camera low near the ground racing with the column, torches streaming, Anh Tư among the runners; hard cut, wide: fighters throw bamboo bridges across the moat, climb the sloped earth wall with ladders, and carry a log ram over the wooden bridge to the gate while crossbow bolts fly up at the gatehouse.
+10-20s: hard cut, slow motion from 12s to 16s: the heavy wooden gates crack and burst inward under the brick gatehouse, splinters and sparks in the dawn light, a fire catches the gatehouse roof; real speed again as fighters pour through and Ming soldiers in the wide shot fall back and run out the far side, red flags dropping.
+20-30s: hard cut, sunrise: a long column with indigo flags marches south along a river road out of the valley, smoke rising behind from the empty citadel; the camera cranes high over them toward the southern mountains; hold the last second.
 
 Audio, in Vietnamese, one speaker at a time:
 1.0-2.0s, the squad leader, one huge shout, exactly: "Phá cổng!" A rough, deep male voice around 45, gruff Northern (Hà Nội) accent.

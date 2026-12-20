@@ -34,6 +34,7 @@
 
 **Lịch sử:**
 - **Mức A:** thành Xương Giang bị nghĩa quân hạ trước khi viện binh tới (tháng 9 âm lịch 1427). Tàn quân viện binh của Thôi Tụ, Hoàng Phúc bị vây và đánh tan ở cánh đồng Xương Giang. Sắc thư, ấn tín của Liễu Thăng được đưa tới Mộc Thạnh (đạo viện binh mặt Vân Nam); Mộc Thạnh vội rút chạy về nước (*Toàn thư*).
+- **Thành Xương Giang (đã tra 20/12):** quân Minh xây năm 1407; hình chữ nhật khoảng 600 × 450 m (khoảng 27 ha); tường đắp đất cao, dày; bốn góc có pháo đài cao hơn mặt thành khoảng 4 m; hào bao quanh, dấu vết còn rộng khoảng 15 m (Cổng thông tin tỉnh Bắc Giang; Wikipedia).
 - **Không nêu:** số chết, số bị bắt; tên vị tướng trên voi.
 - **Hư cấu:** tiếng hô "Voi tiến!"; Anh Tư, cai đội, lời của họ; cảnh Anh Tư tha một lính giặc.
 
@@ -55,7 +56,7 @@
 ## Ảnh khung đầu clip 1: `ls-c16-canh-xuong-giang.png`
 
 ```text
-Vertical 9:16, grand cinematic historical war epic still in the look of film concept art, low aerial view at golden afternoon over the earthen walls of the small fortress of Xương Giang, northern Vietnam, 1427: plain indigo cloth flags now flying on its gate tower and ramparts; beyond the walls a wide flat plain of dry fields, and in the middle of the plain a hastily built enemy camp of earth banks and timber stakes with red-coated soldiers and plain dark-red flags; dust in the air. Painterly but realistic, god rays, fine film grain. No writing on flags, no text, no watermark.
+Vertical 9:16, grand cinematic historical war epic still in the look of film concept art, low aerial view at golden afternoon over the citadel of Xương Giang, northern Vietnam, 1427, a large rectangular Ming citadel about 600 by 450 metres: very high, very thick rammed-earth walls with a wide walkway on top, a taller bastion at each of the four corners, a moat about fifteen metres wide all around, a gatehouse with a dark tiled roof in the middle of each side; plain indigo cloth flags now flying on its gatehouses, corner bastions and walls; beyond the walls a wide flat plain of dry fields, and in the middle of the plain a hastily built enemy camp of earth banks and timber stakes with red-coated soldiers and plain dark-red flags; dust in the air. Painterly but realistic, god rays, fine film grain. No writing on flags, no text, no watermark.
 ```
 
 ## Khung giao: `ls-c16-khung-giao.png`
@@ -78,7 +79,7 @@ The squad leader is the same man as image_2: stocky Vietnamese man around 45, we
 RHYTHM: the last great enemy force is trapped in the open, and the elephants line up. Heavy and grand. If anyone jokes, there is writing on any flag, or a real person's face is seen, it is wrong.
 HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked low behind the line of elephants, framed like image_5: the commander on the middle elephant seen from behind, the red camp ahead in golden dust drifting right; hold to the last frame, no fade.
 
-0-10s: starting on image_1, the camera glides over the indigo flags on the walls and out across the plain to the red enemy camp in the middle of the fields.
+0-10s: starting on image_1, the camera glides over the indigo flags on the huge earth walls and corner bastions, across the wide moat, and out across the plain to the red enemy camp in the middle of the fields.
 10-20s: hard cut, wide and high: red-coated soldiers dig earth banks and drive stakes in haste while, all around the horizon, long dark lines of Lam Sơn fighters with indigo flags close in slowly on every side, a ring tightening.
 20-30s: hard cut, low: a line of war elephants steps into place side by side, dust rising gold; the squad leader walks along the spearmen behind them and speaks without stopping; the camera settles low behind the elephants; the handoff frame.
 
