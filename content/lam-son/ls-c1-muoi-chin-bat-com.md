@@ -23,7 +23,7 @@
 
 | Clip | Đoạn | Cảnh | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
-| 1 | 0–10 | Xuyên trang tranh; flycam vùng đất bị chiếm; chạng vạng lao xuống bìa rừng | Dẫn chuyện | Năm một nghìn bốn trăm mười sáu, giữa rừng Lũng Nhai, có những người lặng lẽ tìm đến gặp nhau trong đêm. | 22 |
+| 1 | 0–10 | Xuyên trang tranh; flycam vùng đất bị chiếm; chạng vạng lao xuống bìa rừng | Dẫn chuyện | Năm một nghìn bốn trăm mười sáu, giữa rừng Lũng Nhai, Lê Lợi cùng các hào kiệt lặng lẽ tìm đến nhau trong đêm. | 24 |
 | 1 | 10–20 | 😄 Bếp rừng, cai đội gõ cán giáo vào miệng nồi, chỉ chỗ trống bên lửa | Cai đội | Thằng Tư! Mười chín bát, thiếu một bát là mày ngồi vào chỗ đó thề thay, cấm ăn cơm trước. | 20 |
 | 1 | 20–30 | 😄 Gõ muôi đếm hàng bát tràn khung, tàn lửa nổ làm lạc, bụng kêu | Anh Tư | Em đếm mười chín bát ba lần rồi, lần nào cũng thừa một cái bụng đói. Bụng đó là của em. | 21 |
 | 2 | 0–10 | Bưng mâm cơm qua rễ đại thụ vào vòng người, nhìn từ sau lưng | Anh Tư (giọng trong đầu) | Em bưng cơm ra, không dám nhìn mặt ai. Các bác ngồi quanh lửa, nói nhỏ như sợ rừng nghe thấy. | 21 |
@@ -74,7 +74,7 @@ COUNTING RULE - VERY IMPORTANT: Anh Tư counts only by tapping each bowl with a 
 20-30s: hard cut, slow sideways track: a long row of dark earthenware bowls of steaming rice on banana leaves, one at the head lacquered deep vermilion; Anh Tư crouches tapping the ladle on each bowl, talking to the camera; an ember pops, he loses his place and walks back to the vermilion bowl; his stomach growls; he looks down at it, then into the lens, deadpan.
 
 Audio, in Vietnamese, one speaker at a time:
-0.8-9.4s, the narrator, off screen, exactly: "Năm một nghìn bốn trăm mười sáu, giữa rừng Lũng Nhai, có những người lặng lẽ tìm đến gặp nhau trong đêm." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
+0.8-9.4s, the narrator, off screen, exactly: "Năm một nghìn bốn trăm mười sáu, giữa rừng Lũng Nhai, Lê Lợi cùng các hào kiệt lặng lẽ tìm đến nhau trong đêm." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
 10.4-19.4s, the squad leader, exactly: "Thằng Tư! Mười chín bát, thiếu một bát là mày ngồi vào chỗ đó thề thay, cấm ăn cơm trước." His voice: a rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
 20.4-29.4s, Anh Tư, to the camera, exactly: "Em đếm mười chín bát ba lần rồi, lần nào cũng thừa một cái bụng đói. Bụng đó là của em." His voice: a warm, slightly husky male voice around 30, natural Northern (Hà Nội) accent, dry deadpan.
 Under it: paper rustle, wind over the fields, crickets at dusk, then a crackling fire, a spear rapping the pot, ladle taps, a stomach growl at 27s. No music.
