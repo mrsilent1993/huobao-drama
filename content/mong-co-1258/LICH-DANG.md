@@ -33,7 +33,7 @@
 | **Thứ Ba 22/12** | 12h | Nhỏ 3 · Xa nhà ba tuần (bản 2, 2D vẽ tay) | Xa nhà ba tuần / em khóc / hai lần | `mc1258-n3-xa-nha-ba-tuan.md` | ✅ |
 | | 19h | Chính 3 · Từ thượng nguồn sông Thao (bản 2, 6 clip) | Giặc không đến / từ phía bắc | `mc1258-c3-tu-thuong-nguon-song-thao.md` | ✅ |
 | **Thứ Tư 23/12** | 12h | Nhỏ 4 · Voi chiến nhà Trần (bản 2, cel cổ điển) | Voi chẳng sợ gì / chỉ sợ / cái nồi | `mc1258-n4-voi-chien-nha-tran.md` | ✅ |
-| | 19h | Chính 4 · Bình Lệ Nguyên (bản 2, 6 clip) | Vua ra trận / và… / voi quay đầu | `mc1258-c4-binh-le-nguyen.md` | ✅ |
+| | 19h | Chính 4 · Bình Lệ Nguyên (bản 5, 2 clip 30 giây, trận hào hùng) | Vua ra trận / và… / voi quay đầu | `mc1258-c4-binh-le-nguyen.md` | ✅ |
 | **Thứ Năm 24/12** | 12h | Nhỏ 5 · Lui về Phù Lỗ (bản 2, nghiêng-dịch từ trên cao) | Cả nước lui / mình em / tiến | `mc1258-n5-lui-ve-phu-lo.md` | ✅ |
 | | 19h | Chính 5 · Lê Phụ Trần cứu vua (bản 2, 6 clip) | Tên như mưa / một tấm ván / che vua | `mc1258-c5-le-phu-tran-cuu-vua.md` | ✅ |
 | **Thứ Sáu 25/12** | 12h | Nhỏ 6 · Dân rời kinh thành (bản 2, bột màu) | Cả phố đi xuôi / mình em / đi ngang | `mc1258-n6-dan-roi-kinh-thanh.md` | ✅ |
