@@ -9,7 +9,7 @@
 
 **Phong cách:** concept art điện ảnh, khử vẻ AI (PC123 + PC120); cảnh đinh đen trắng điểm đỏ (PC204).
 
-**Kỹ thuật quay (mã chiêu vận kính):** #69 macro → #04/#84 kéo lùi + nâng hé lộ toàn cảnh; #14 trượt ngang hàng người bị khám; #10 đẩy siết khung hai người; #08 đẩy vi mô ở cổng; #09 đẩy sau lưng + #97 bóng ngược sáng Lê Lợi; #33/#39 cẩu nâng hé lộ chân trời (đêm đen trắng).
+**Kỹ thuật quay:** tập tĩnh, phần lớn máy đứng/quan sát. Hai cú đắt: mở bằng **#69 macro → #04 kéo lùi hé lộ** (bát muối → cả nước bị chiếm); kết **#35 kéo thẳng lên góc thượng đế** thấy vòng đuốc giặc vây quanh. Lê Lợi quay lưng, bóng ngược sáng (#09/#97).
 
 **Chữ trên hình:** không phụ đề, không câu cuối màn hình. Giữ hook, chữ mốc, ô phe, nhãn AI.
 
@@ -71,11 +71,11 @@ Vertical 9:16 video, 30 seconds, Thanh Hóa, early 15th century, under Ming occu
 Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The squad leader is the same man as image_3: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic, barefoot. Ming soldiers are dressed like image_4, topknots under black net caps, never a queue; the official wears a plain dark-green round-collar robe and a black gauze cap, stern and dignified. Villagers are thin peasants in brown and undyed cotton with baskets on shoulder poles.
 
 RHYTHM: a whole country is weighed out bowl by bowl; two small men hold on to one jar of salt as if it were the country. If anyone is beaten, the Ming look like cartoon villains, or anyone laughs out loud, it is wrong.
-CAMERA RULE - VERY IMPORTANT: 0-10s one continuous reveal pull-back and ascend (drone pull-back & ascend reveal) from the extreme macro salt bowl up into a high flycam over the plain, zero cuts; 10-20s a strict lateral truck at walking pace along the line.
+CAMERA RULE - VERY IMPORTANT: 0-10s one continuous reveal pull-back from the extreme macro salt bowl up into a high flycam over the plain, zero cuts; 10-20s a slow sideways move at walking pace along the line, otherwise calm and observational.
 
 0-10s: macro of the salt bowl on the scales; the camera pulls back past the official's sleeve, rises over the checkpoint and the wooden outpost on its hill, and keeps rising until rice fields run to the horizon, an outpost on every low hill, and long lines of villagers carrying baskets of tax rice, salt and cloth toward the outposts, the lines running out of the frame. Avoid: faces, flags.
 10-20s: hard cut: at the checkpoint, villagers stand in line while soldiers open baskets and pour salt into a big jar; the camera tracks beside Anh Tư, who hugs a small clay jar tied with a red cord to his chest and talks to the camera, glancing at the scales. Avoid: hitting, shouting.
-20-30s: hard cut: on the road beyond the checkpoint, the squad leader stops Anh Tư, takes the red cord on the jar and ties it again, tighter, with a hard knot, then presses the jar back into Anh Tư's arms and speaks, a subtle two-shot tighten push on them both; Anh Tư staggers as if the jar were very heavy, deadpan.
+20-30s: hard cut: on the road beyond the checkpoint, the squad leader stops Anh Tư, takes the red cord on the jar and ties it again, tighter, with a hard knot, then presses the jar back into Anh Tư's arms and speaks; Anh Tư staggers as if the jar were very heavy, deadpan.
 
 Audio, in Vietnamese, one speaker at a time:
 0.8-9.4s, the narrator, off screen, exactly: "Năm một nghìn bốn trăm lẻ bảy, giặc Minh chiếm nước ta, đổi thành quận Giao Chỉ, bãi muối cũng bị quan giữ." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
@@ -96,12 +96,12 @@ Vertical 9:16 video, 30 seconds, Lam Sơn, Thanh Hóa, about 1415, under Ming oc
 The Ming soldiers are dressed like image_2, topknots under black net caps, never a queue; the official wears a plain dark-green round-collar robe and a black gauze cap, stern and dignified. The leader Lê Lợi is seen ONLY from behind or as a far silhouette, his face never shown: topknot under a dark headband, plain dark-brown cotton tunic, dark cloak; no armour yet, no gold, no dragons.
 
 RHYTHM: the occupier offers a robe and a hat; a quiet man refuses and feeds the poor instead; at night the whole land is ringed with enemy fires. If Lê Lợi's face is seen, or there is shouting or fighting, it is wrong.
-HERO RULE - VERY IMPORTANT: 10-20s Lê Lợi is filmed only from behind — a low push behind the subject into a backlit silhouette glide at his back on a mound at dusk; his face never shown; he speaks, softly, with his back to us, through the segment.
+HERO RULE - VERY IMPORTANT: 10-20s Lê Lợi is filmed only from behind, a low, almost still angle at his back on a mound at dusk, a dark backlit silhouette; his face never shown; he speaks, softly, with his back to us, through the segment.
 COLOUR RULE - VERY IMPORTANT: 20-30s is framed like image_3: everything black and white, only the red cord on the salt jar keeps its colour.
 
-0-10s: static camera with a subtle breathing push, symmetrical: at the gate of a large old wooden house behind a bamboo hedge, the official holds out a lacquered tray with a folded official robe and a black gauze cap; an old steward bows and pushes the tray back with both hands; the official turns and leaves with his soldiers; through the gate, many poor travellers eat rice from big baskets in the yard. Avoid: faces in close-up.
+0-10s: static symmetrical camera: at the gate of a large old wooden house behind a bamboo hedge, the official holds out a lacquered tray with a folded official robe and a black gauze cap; an old steward bows and pushes the tray back with both hands; the official turns and leaves with his soldiers; through the gate, many poor travellers eat rice from big baskets in the yard. Avoid: faces in close-up.
 10-20s: hard cut: dusk; low angle behind Lê Lợi standing alone on a grass mound above the village, cloak moving in the wind; far away on the hills, wooden Ming outposts and their first torches; he does not move. Avoid: his face, his profile.
-20-30s: hard cut: night in black and white; a small salt jar with a red cord on a wooden doorstep, the red cord the only colour; the camera makes a slow crane up and pull-out, a ground-to-horizon rise, over the sleeping thatched village until enemy torches glow as white points on every hill around; hold still for the last second.
+20-30s: hard cut: night in black and white; a small salt jar with a red cord on a wooden doorstep, the red cord the only colour; the camera pulls straight up into a high god’s-eye top-down over the sleeping thatched village until the enemy torches glow as a ring of white points on every hill around it; hold still for the last second.
 
 Audio, in Vietnamese, one speaker at a time:
 0.8-9.4s, the narrator, off screen, exactly: "Quan Minh dụ Lê Lợi ra làm quan. Ông không theo, dốc của nhà nuôi khách, chờ ngày dấy binh." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.

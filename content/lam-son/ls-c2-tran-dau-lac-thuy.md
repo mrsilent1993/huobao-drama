@@ -13,7 +13,7 @@
 
 **Chỗ giao hai clip (sửa 20/12):** cắt khớp hình trên tán rừng nhìn thẳng từ trên xuống. Cuối clip 1, máy cẩu qua vai Lê Lợi lên cao, chúc thẳng xuống tán rừng, đứng yên 28–30 giây. Clip 2 mở bằng khung nhìn thẳng xuống khe núi (`ls-c2-canh-khe-nui.png`), đứng yên 1 giây rồi mới hạ máy. Âm thanh: cuối clip 1 giữ một hợp âm dài, không tiếng trống chốt, không nhỏ dần; đầu clip 2 hợp âm ấy chìm vào tiếng trống nhịp tim. Dựng: cắt thẳng, không nối đen.
 
-**Kỹ thuật (mã chiêu vận kính):** clip 1 — #84 drone hé lộ dòng người đổ về thung lũng, #14 trượt ngang hàng người nhận giáo, #09 đẩy sau lưng Lê Lợi, #38/#54 cẩu qua vai chúc xuống tán rừng (khung giao); clip 2 — #86 thẳng đỉnh đầu + #36 lao xuống khe núi, #75/#81 FPV gắn tảng đá + #92 tăng giảm tốc, #24 vòng một chiều quanh Anh Tư, #33/#84 cẩu nâng kết. **Cao trào** giây 40–55.
+**Kỹ thuật:** tập trận nên máy động mạnh hơn, nhưng mỗi cú một việc. Cú đắt: clip 1 kết bằng **cẩu qua vai Lê Lợi chúc thẳng xuống tán rừng** (#54 khung giao); clip 2 — **#36 lao thẳng xuống khe núi** lộ ổ phục, **#75/#81 FPV gắn tảng đá** + **#92 tăng–giảm tốc**, một **#24 vòng một chiều** quanh Anh Tư (no reversing). Mở bằng toàn cảnh trên cao (không kéo lùi như tập 1). **Cao trào** 40–55.
 
 **GRADE:** bình minh vàng sương, khói hương Tết (clip 1); rừng xanh ngọc, nắng xiên, bụi và khói trận (clip 2).
 
@@ -78,10 +78,10 @@ Vertical 9:16 video, 30 seconds, the Lam Sơn valley in the hills of Thanh Hóa 
 Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The squad leader is the same man as image_3: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic. The fighters are dressed like the figures in image_4. On the rock stands the leader Lê Lợi, seen ONLY from behind or as a far silhouette, his face never shown: topknot under a dark headband, plain dark-brown lamellar armour over an indigo tunic, dark cloak, long single-edged sword; no gold, no dragons, no crest.
 
 RHYTHM: a whole countryside becomes an army in one morning. If anyone looks Chinese or wears a metal helmet, it is wrong.
-HERO RULE - VERY IMPORTANT: 20-30s Lê Lợi is filmed only from behind — a low-angle hero push behind the subject, a dark silhouette against the rising sun; his face is never seen; he shouts once with his back to us and nobody else speaks.
+HERO RULE - VERY IMPORTANT: 20-30s Lê Lợi is filmed only from behind, a low angle at his back, a dark silhouette against the rising sun; his face is never seen; he shouts once with his back to us and nobody else speaks.
 
-0-10s: a high drone descend-reveal: streams of fighters, rice baskets, spears and war elephants pour down every path into the valley like rivers into a lake; indigo flags whip in the wind; incense smoke. Avoid: counting.
-10-20s: hard cut, a shoulder-height lateral truck along a line of men tying straw sandals and taking spears from a pile, the line running out of the frame; the squad leader slaps a bamboo spear into Anh Tư's hands; Anh Tư grips it, jaw set, eyes on the ridge.
+0-10s: a high, sweeping aerial over the valley: streams of fighters, rice baskets, spears and war elephants pour down every path into the valley like rivers into a lake; indigo flags whip in the wind; incense smoke. Avoid: counting.
+10-20s: hard cut, a tracking shot at shoulder height along a line of men tying straw sandals and taking spears from a pile, the line running out of the frame; the squad leader slaps a bamboo spear into Anh Tư's hands; Anh Tư grips it, jaw set, eyes on the ridge.
 20-30s: hard cut, behind Lê Lợi: on a high rock at the head of the valley, his back to camera, he raises his sword to the sun and shouts; below, the whole valley raises spears and flags in one wave and roars; speed ramp into slow motion as the flags snap and dust lifts in the light; a crane up over his shoulder above the endless sea of spears, rising and tilting straight down until sunlit jungle canopy fills the frame for a frame-through handoff; locked and still 28-30s.
 
 Audio, in Vietnamese, one voice at a time:
@@ -108,9 +108,9 @@ Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned
 RHYTHM: a disciplined column walks into the trap and the mountains fall on it. If there is blood or any enemy is mocked, it is wrong.
 CAMERA RULE - VERY IMPORTANT: 13-16s an object-mounted FPV on the rolling boulder, framed like image_5, speed-ramp slow motion as it passes over the column; 22-26s one strictly unidirectional high-speed orbit around Anh Tư in the smoke, no reversing.
 
-0-10s: a top-down 90° drone hold, still for 1s, then a top-down drop-in descend: the red column winds below like a snake; cut to Anh Tư hidden in the grass on the rim among fighters, sweating, spear flat, eyes on the column.
+0-10s: a straight top-down hold, still for 1s, then dropping in fast toward the gorge: the red column winds below like a snake; cut to Anh Tư hidden in the grass on the rim among fighters, sweating, spear flat, eyes on the column.
 10-20s: far up on the ridge, seen from behind, Lê Lợi's silhouette sweeps his sword down with a shout; drums explode; fighters lever the boulder off; the FPV dive; crossbow bolts darken the light; speed ramp: fighters pour down both slopes, Anh Tư leaping among them, indigo flags rising.
-20-30s: in the smoke the red column breaks, shields dropped, men falling back and running, wide shot; the orbit around Anh Tư; then a crane up and pull-out: both ridges lined with indigo flags and spears in gold light, Anh Tư tiny below.
+20-30s: in the smoke the red column breaks, shields dropped, men falling back and running, wide shot; the orbit around Anh Tư; then a crane up: both ridges lined with indigo flags and spears in gold light, Anh Tư tiny below.
 
 Audio, in Vietnamese, one voice at a time:
 0.8-9.0s, the narrator, off screen, low and tense, exactly: "Ngày mười ba tháng Giêng, quân Minh kéo vào Lạc Thủy. Trên hai sườn, nghĩa quân nằm chờ." The narrator: a calm, deep, slow male baritone with a Northern Vietnamese accent, documentary tone.
