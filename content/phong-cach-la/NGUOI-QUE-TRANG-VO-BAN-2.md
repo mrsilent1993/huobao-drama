@@ -59,7 +59,7 @@ Only black pencil, pale violet grid, faint red margin, and the red scarf and the
 
 ## 2. Prompt video 30 giây (Muse, gắn ảnh khung đầu làm `image_1`)
 
-Khoảng 3.500 ký tự, dưới giới hạn 5.000 kể cả phần mở đầu useapi tự thêm.
+Khoảng 2.800 ký tự, dưới xa giới hạn 5.000 kể cả phần mở đầu useapi tự thêm.
 
 ```text
 Vertical 9:16 video, 30 seconds, hand-drawn stick-figure animation living on one page of a Vietnamese ô ly notebook. The video starts exactly on image_1 and ends exactly on image_1.
