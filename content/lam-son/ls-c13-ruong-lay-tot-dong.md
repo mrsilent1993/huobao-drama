@@ -38,7 +38,7 @@
 
 | Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
 |---|---|---|---|---|---|
-| 1 | 0–10 | Máy trong hố bùn nhìn lên, kéo ra flycam đại quân giặc lội vào đồng lầy | Dẫn chuyện | Vương Thông kéo đại quân từ Đông Quan, chia đường đánh xuống Cao Bộ. | 14 |
+| 1 | 0–10 | Máy trong hố bùn nhìn lên, kéo ra flycam đại quân giặc lội vào đồng lầy | Dẫn chuyện | Nghĩa quân lui về Cao Bộ, phục sẵn ở ruộng lầy. Vương Thông kéo đại quân từ Đông Quan đánh xuống. | 21 |
 | 1 | 10–20 | Cai đội bò qua hàng người nằm bùn, Anh Tư buộc khăn đỏ vào tay | Cai đội | Nằm im. Đỉa cắn cũng nhịn. Nghe hiệu mới được đứng dậy. | 12 |
 | 1 | 20–30 | ⚔ Sương xám, vệt đỏ giặc lội vào → **khung giao** | (trống tim, nước bùn) | | |
 | 2 | 0–10 | ⚔ **Khung giao** → Đinh Lễ bật dậy giữa ruộng, sau lưng, giơ kiếm | Đinh Lễ (hô, quay lưng) | Đứng dậy! Cả cánh đồng này, đứng dậy hết! Khóa đường chúng chạy về Đông Quan! | 17 |
@@ -80,7 +80,7 @@ HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked on the mud surface be
 20-30s: hard cut: through the reeds, the red column wades closer and closer, horses sinking to the knee; close on eyes in the mud, a hand tightening on a spear; the camera settles low behind one lying man's head; the handoff frame.
 
 Audio, in Vietnamese, one speaker at a time:
-0.8-8.0s, the narrator, off screen, low, exactly: "Vương Thông kéo đại quân từ Đông Quan, chia đường đánh xuống Cao Bộ." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
+0.8-8.8s, the narrator, off screen, low, exactly: "Nghĩa quân lui về Cao Bộ, phục sẵn ở ruộng lầy. Vương Thông kéo đại quân từ Đông Quan đánh xuống." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
 11.0-15.5s, the squad leader, a hard whisper, exactly: "Nằm im. Đỉa cắn cũng nhịn. Nghe hiệu mới được đứng dậy." A rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
 Nobody speaks after 16s.
 MUSIC: low horns and a dark wordless choir over the great army; at 10s only a slow heartbeat drum; from 20s the heartbeat quickens with the enemy's wading; from 27s one low held chord to the very end, with no final hit and no fade-out. Under it: thousands of feet sloshing in mud, horses snorting, armour clinking, frogs going silent, breathing.
