@@ -1,6 +1,6 @@
 # La Mã tập 4: Bữa ăn của lính, tự xay bột (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Dinner in Rome's army:\Nfirst, grind your own flour  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Roman army dinner?\NGrind it yourself.  
 **Chữ kết (3,5 giây cuối):** Wheat. Bacon. Sour wine.\NAgain tomorrow.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,11 +61,9 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Dinner in the Roman army, about 100 AD.
+The Roman army had no cooks. You ground your own flour.
 
-No cooks. My tent of 8 gets wheat, and we grind it ourselves on a stone hand-mill.
-
-Bread, porridge, some bacon, sour wine with water.
+My tent of 8 gets wheat and a stone hand-mill. Bread, porridge, some bacon, sour wine with water.
 
 Would you eat this every day?
 

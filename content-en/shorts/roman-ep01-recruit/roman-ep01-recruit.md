@@ -1,6 +1,6 @@
 # La Mã tập 1: Ngày đầu làm tân binh, kiếm gỗ nặng gấp đôi (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Day 1 in Rome's army:\Nmy sword is made of wood  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Rome trained with swords\Ntwice as heavy. Why?  
 **Chữ kết (3,5 giây cuối):** Train twice as heavy.\NFight light.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,11 +61,9 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Day 1 as a Roman recruit, about 100 AD.
+Roman recruits trained with swords twice as heavy as the real ones. Here’s why.
 
-My first sword is wood. My shield is wicker. Both are twice the weight of the real ones.
-
-I hit a post until my arms shake. In battle, the real sword feels light.
+Wooden sword, wicker shield, a post to hit until your arms shake. In battle, the real sword feels light.
 
 Could you last the first week?
 

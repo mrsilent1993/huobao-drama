@@ -1,7 +1,7 @@
 # POV lính La Mã hành quân vào Dacia, năm 101 (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** POV: Roman legionary, 101 AD  
-**Chữ kết (3,5 giây cuối):** 20 Roman miles.\NThen build the camp.  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** 20 miles a day.\NThen build a fort.  
+**Chữ kết (3,5 giây cuối):** Every night\Nof the campaign.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
 ## Lời (80% tiếng Anh giọng lính trầm, 20% khẩu lệnh Latin)
@@ -61,9 +61,9 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-POV: You are a Roman legionary, 101 AD. Emperor Trajan is marching you into Dacia.
+Roman legionaries marched 20 miles a day. Then built a fort before they slept.
 
-20 Roman miles a day with a heavy pack. Then you dig a fortified camp before you sleep.
+Spring 101 AD: Trajan marches us into Dacia with heavy packs. Ditch, rampart, stakes, tents. Every night.
 
 Would you survive 25 years of this?
 

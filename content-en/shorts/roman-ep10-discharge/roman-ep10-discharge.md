@@ -1,6 +1,6 @@
 # La Mã tập 10: Giải ngũ sau 25 năm (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Last day in the legion.\N25 years done.  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** 25 years of service.\NThen this.  
 **Chữ kết (3,5 giây cuối):** Honourable discharge.\NSee you, recruits.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,7 +61,7 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-My last day as a Roman legionary, about 100 AD.
+25 years in the Roman army. This is what you got at the end.
 
 25 years. I started hitting a post with a wooden sword. Now I hand my shield to a kid.
 

@@ -51,7 +51,7 @@ Period: 101 AD, segmented plate armour, red tunics, large curved red rectangular
 
 File Muse: `roman-camp-1.mp4` · Ảnh khung đầu: `roman-camp-canh.png`
 
-**Chữ mở (hậu kỳ chèn):** "Ten thousand men.\NOne afternoon. One fort." 0–2,6s
+**Chữ mở (hậu kỳ chèn):** "They built this.\NEvery. Single. Night." 0–2,6s
 
 **Video (Muse)**
 ```
@@ -139,7 +139,7 @@ Final frame: high above the valley at blue hour, two squares of torchlight mirro
 
 | Giây (tổng) | Kiểu | Chữ |
 |---|---|---|
-| 0–2,6 | Chữ mở | Ten thousand men. / One afternoon. One fort. |
+| 0–2,6 | Chữ mở | They built this. / Every. Single. Night. |
 | 0,8–4,0 | Phụ đề | Twenty miles marched. Now we build a fort. |
 | 6,0–7,0 | Phụ đề | [Dig!] |
 | 10,8–14,2 | Phụ đề | Ten thousand men. One wall. Before dark. |
@@ -150,11 +150,11 @@ Final frame: high above the valley at blue hour, two squares of torchlight mirro
 ## Bài đăng X (0 hashtag, câu cuối là câu hỏi)
 
 ```
-Spring 101 AD, Dacia. Ten thousand of us marched 20 miles today.
+Roman armies built this every single night on campaign.
+
+Spring 101 AD, Dacia. Ten thousand of us, after a 20-mile march.
 
 Before anyone sleeps: a ditch, a wall, a palisade, and a city of tents in straight lines.
-
-Tomorrow we tear it down and do it again.
 
 Could you do this after a 20-mile march?
 

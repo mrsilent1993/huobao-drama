@@ -1,6 +1,6 @@
 # La Mã tập 9: Nhà tắm nóng trong doanh trại (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** The best part of\Nlegion life? This.  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Hot baths on the frontier.\NIn 100 AD.  
 **Chữ kết (3,5 giây cuối):** Caerleon fortress baths:\Nruins still standing.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,11 +61,9 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Roman legionary, Britain, about 100 AD.
+Roman frontier forts had heated bath houses. In 100 AD.
 
-The frontier is cold and wet. But the fortress has its own heated bath house.
-
-Oil, a bronze scraper, a hot pool, and a board game in the corner.
+Britain is cold and wet. But we get oil, a bronze scraper, a hot pool, and a board game in the corner.
 
 Would you sign up for this?
 

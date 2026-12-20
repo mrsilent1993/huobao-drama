@@ -1,6 +1,6 @@
 # La Mã tập 13: Lên núi tới kinh đô Dacia, năm 106 (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** 106 AD: the hardest\Nmarch of my life  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Their capital hid\Nin the clouds.  
 **Chữ kết (3,5 giây cuối):** Sarmizegetusa, 106 AD:\Nthe last Dacian stronghold.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,7 +61,7 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Summer 106 AD. Trajan's legions climb into the mountains of Dacia.
+The Dacian capital sat high in the mountains, hidden in fog. Trajan’s legions climbed anyway.
 
 No roads. Thick forest, fog, and somewhere above us, their capital.
 

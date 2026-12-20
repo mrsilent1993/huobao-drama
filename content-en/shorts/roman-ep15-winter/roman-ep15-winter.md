@@ -1,6 +1,6 @@
 # La Mã tập 15: Mùa đông ở biên giới Britannia, nhận quà tất (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Winter in Britain.\NA parcel from home.  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** A 1,900-year-old letter:\N“I sent you socks”  
 **Chữ kết (3,5 giây cuối):** Real letter, Vindolanda:\Nsocks, sandals, 2 underpants  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,11 +61,9 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Roman soldier, northern Britain, about 100 AD. It's freezing.
+A real letter from about 100 AD: “I have sent you socks, sandals and two pairs of underpants.”
 
-Then a parcel arrives: socks, sandals, two pairs of underpants.
-
-We know because the actual letter survived, at Vindolanda.
+Found at Vindolanda, on Rome’s northern frontier in Britain.
 
 What would you want in your parcel?
 

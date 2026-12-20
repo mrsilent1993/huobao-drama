@@ -1,6 +1,6 @@
 # La Mã tập 18: Đo dốc làm cống dẫn nước (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** No pumps. No engines.\NJust a slope.  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** No pumps. No engines.\NWater for miles.  
 **Chữ kết (3,5 giây cuối):** Pont du Gard aqueduct:\Ndrops ~25 cm per km.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,9 +61,9 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Roman legionary, about 100 AD. The fortress needs water.
+The Romans moved water for miles with no pumps. Just a tiny slope.
 
-No pumps. We measure the slope with a water table and a cross on a stick, then build so the water flows downhill. Barely.
+We measure it with a water table and a cross on a stick, then build so the water flows downhill. Barely.
 
 Would you trust that slope?
 

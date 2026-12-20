@@ -1,6 +1,6 @@
 # La Mã tập 8: Gác đêm trên tường trại (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Night watch on the wall.\NFour hours. No sleep.  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Sleep on night watch?\NBad idea in Rome.  
 **Chữ kết (3,5 giây cuối):** Four watches a night.\NStay awake.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,7 +61,7 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Night watch, Roman fortress, about 100 AD.
+Falling asleep on night watch was one of the worst crimes in the Roman army.
 
 The night is split into four watches. A patrol comes round to check you're awake, and the password changes every night.
 
@@ -74,6 +74,7 @@ AI-generated
 
 - **A** · Đêm chia làm 4 phiên gác (vigiliae) (Vegetius III.8).
 - **A** · Mật khẩu (signum) truyền bằng thẻ gỗ (tessera), có tuần tra kiểm tra lính gác (Polybius VI.34–35).
+- **A** · Ngủ gật khi gác là tội rất nặng (Polybius VI.37); bài đăng chỉ nói "one of the worst crimes", không tả hình phạt.
 - **B** · Polybius tả quân thời Cộng hòa; áp cho năm 100 là hợp lý nhưng chi tiết có thể khác.
 - **B** · Ngủ gật khi gác bị phạt rất nặng; clip chỉ đùa "Don't.", không nói hình phạt.
 - **B** · Khẩu lệnh Latin: nghĩa từ đúng (*signum* = mật khẩu, hiệu lệnh), nhưng câu hô chính xác trong quân đội không được ghi lại; là dựng lại hợp lý.

@@ -1,6 +1,6 @@
 # La Mã tập 21: Lần đầu bước vào Colosseum (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** A soldier from the frontier\Nwalks into this  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** 50,000 seats.\NBuilt in about 10 years.  
 **Chữ kết (3,5 giây cuối):** Opened 80 AD.\NStill standing.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,7 +61,7 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Roman legionary on leave in Rome, about 100 AD.
+The Colosseum: about 50,000 seats, built in roughly 10 years.
 
 I've slept in tents for years. Then I walk up the stairs into this.
 

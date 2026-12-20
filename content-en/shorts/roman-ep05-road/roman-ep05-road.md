@@ -1,6 +1,6 @@
 # La Mã tập 5: Làm đường trên vách núi sông Danube (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Our job today:\Nbuild a road on a cliff  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Trajan built a road\Non a vertical cliff.  
 **Chữ kết (3,5 giây cuối):** Danube gorge, 100 AD.\NThe plaque survives.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,7 +61,7 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Roman legionary, 100 AD. Trajan wants a road along the Danube.
+Trajan built a road on a vertical cliff above the Danube, in 100 AD.
 
 Problem: the river runs between cliffs.
 

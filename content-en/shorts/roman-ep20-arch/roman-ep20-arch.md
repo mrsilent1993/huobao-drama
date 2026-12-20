@@ -1,6 +1,6 @@
 # La Mã tập 20: Dựng vòm đá, giây phút tháo khung gỗ (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** The scariest moment\Nin Roman building  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Remove the frame.\NWill the arch hold?  
 **Chữ kết (3,5 giây cuối):** The stones lock\Neach other in place.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,7 +61,7 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Roman legionary, about 100 AD. We're building the fortress gate.
+The scariest moment in Roman building: knocking out the frame under a new arch.
 
 The stones sit on a wooden frame. Then comes the scary part: knock the frame out and see if the arch holds.
 

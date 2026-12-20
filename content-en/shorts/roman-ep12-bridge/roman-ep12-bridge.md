@@ -1,7 +1,7 @@
 # La Mã tập 12: Xây cầu Trajan qua sông Danube (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Our new job:\Nbridge the Danube  
-**Chữ kết (3,5 giây cuối):** Over 1 km long.\NPiers still in the river.  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Rome bridged the Danube.\NOver 1 km.  
+**Chữ kết (3,5 giây cuối):** Its piers are still\Nin the river.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
 ## Lời (80% tiếng Anh giọng lính trầm, 20% khẩu lệnh Latin)
@@ -61,7 +61,7 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Roman legionary, about 104 AD. Trajan wants a permanent bridge over the Danube.
+In 105 AD, Rome built a bridge over the Danube more than a kilometre long.
 
 Stone piers in the river, timber arches on top. Over a kilometre long.
 

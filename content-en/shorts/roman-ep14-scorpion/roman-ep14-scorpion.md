@@ -1,6 +1,6 @@
 # La Mã tập 14: Tập bắn nỏ xoắn scorpio (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Rome had a sniper\Nmachine. I run one.  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** A 1,900-year-old\Nsniper machine.  
 **Chữ kết (3,5 giây cuối):** Hand-wound, no gunpowder.\NHits across the field.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,7 +61,7 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Roman legionary, about 100 AD. Today's drill: the scorpion.
+The Romans had a sniper machine, powered by twisted sinew.
 
 A bolt-thrower powered by twisted sinew. Wind it, aim it, loose it.
 

@@ -55,7 +55,11 @@ Lịch đăng giờ VN: **21h** (tập mạnh nhất) · **1h** (kỹ thuật/đ
 | 20 | `shorts/roman-ep20-arch/` | Dựng vòm đá, giây phút tháo khung gỗ | Có prompt |
 | 21 | `shorts/roman-ep21-colosseum/` | Lính đi phép, lần đầu bước vào Colosseum | Có prompt |
 
-Còn lại: 22 Đèn hải đăng và cảng Trajan ở Portus · 23 Cần cẩu chạy bằng bánh xe người đạp · 24 Hệ thống sưởi dưới sàn
+| 22 | `shorts/roman-ep22-marriage/` | Lính bị cấm cưới vợ đến năm 197 | Có prompt |
+| 23 | `shorts/roman-ep23-mules/` | Vì sao lính bị gọi là "con la của Marius" | Có prompt |
+| — | `shorts/roman-camp-30s/` | Trại hành quân 30 giây, bản hoành tráng | Có prompt |
+
+Còn lại: 24 Đèn hải đăng và cảng Trajan ở Portus · Cần cẩu chạy bằng bánh xe người đạp · Hệ thống sưởi dưới sàn
 
 ### Mạch 4: Đời thường ở Rome (8)
 25 Ở nhà tập thể insula tầng 5 · 26 Nhà vệ sinh công cộng ngồi chung · 27 Quán ăn đường phố (thermopolium) · 28 Chợ Trajan · 29 Nhà tắm công cộng · 30 Xe chở hàng chỉ được vào thành ban đêm · 31 Đội cứu hỏa vigiles · 32 Xem đua xe ở Circus Maximus
@@ -67,6 +71,14 @@ Còn lại: 22 Đèn hải đăng và cảng Trajan ở Portus · 23 Cần cẩu
 38 Hầm dưới Colosseum, thang nâng thú · 39 Trường đấu sĩ: tập với kiếm gỗ (gọi lại tập 1) · 40 Bác sĩ của đấu sĩ, ăn đậu và lúa mạch · 41 Tấm bạt che nắng velarium do lính thủy kéo · 42 Buổi sáng trước khi đấu trường mở cửa (không cảnh chết)
 
 **Thứ tự đăng (gợi ý, 21h · 1h · 5h):** ngày 1: tập 1, 5, 2 · ngày 2: tập 3, 4, 7 · ngày 3: tập 6, 9, 8 · ngày 4: tập 11, 12, 14 · ngày 5: tập 13, 15, 10 · ngày 6: tập 16, 17, 19 · ngày 7: tập 21, 18, 20. Sau 3 ngày so hook thắng/thua rồi chỉnh.
+
+## Luật hook (chốt 20/12/2026)
+
+Chữ mở trên video và **dòng đầu bài đăng** dùng cùng một ý (trên X, chữ bài đăng được đọc trước khi video chạy).
+- Tối đa 8 từ; mỗi dòng chữ trên video tối đa 30 ký tự.
+- Phải có ít nhất một: **sự thật ngược điều người ta tưởng**, **con số lạ**, hoặc **câu hỏi "why"**.
+- Không mở bằng "Day…" hay "POV…" (kiểu nhật ký, quá nhiều kênh dùng). Bộ kiểm tra chặn.
+- Lời giải nằm trong video trước giây 20; chữ kết là câu trả lời.
 
 ## Quy tắc đăng bài trên X (chốt 08/12/2026, theo tài liệu chiến lược của anh)
 

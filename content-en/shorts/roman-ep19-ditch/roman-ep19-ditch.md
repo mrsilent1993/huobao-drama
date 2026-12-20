@@ -1,6 +1,6 @@
 # La Mã tập 19: Đào hào chữ V và rãnh bẻ cổ chân (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Rome's secret weapon?\NA ditch.  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** This ditch hides a trap.\NLook down.  
 **Chữ kết (3,5 giây cuối):** V-shaped ditch.\NSquare slot. Bad day.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,7 +61,7 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Roman legionary, about 100 AD. Every fort gets a V-shaped ditch.
+Every Roman fort ditch hid a trap at the bottom.
 
 At the very bottom, a narrow square slot. Archaeologists call it the ankle-breaker.
 

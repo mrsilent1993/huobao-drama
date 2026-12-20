@@ -83,6 +83,12 @@ def check(s):
         for w in BANNED:
             if w in body:
                 bad.append(f"clip {k}: banned word in beats: {w.strip()!r}")
+    hook_words = len(s["hook"].replace("\\N", " ").split())
+    if hook_words > 8:
+        bad.append(f"hook: {hook_words} words, max 8 (claim, odd number or a why-question)")
+    first = s["post"].split("\n")[0]
+    if first.lower().startswith(("day ", "pov")):
+        bad.append("post: first line is a diary/POV opener; lead with the surprising claim")
     for key, limit in (("hook", 30), ("end_text", 30)):
         for line in s[key].split("\\N"):
             if len(line) > limit:

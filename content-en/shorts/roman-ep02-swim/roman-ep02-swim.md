@@ -1,6 +1,6 @@
 # La Mã tập 2: Tân binh phải biết bơi (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Day 9: the centurion says\Nwe swim the river  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Can’t swim? Then you\Ncan’t be a legionary.  
 **Chữ kết (3,5 giây cuối):** No bridge? No problem.\NEvery recruit swims.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,11 +61,9 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Day 9 as a Roman recruit.
+In Rome’s army, every recruit had to learn to swim.
 
-No armour today. The centurion points at the river and says: swim.
-
-Rivers don't always have bridges, so every legionary learns.
+No armour today. The centurion points at the river and says one word: swim. Not every river has a bridge.
 
 Could you cross it?
 

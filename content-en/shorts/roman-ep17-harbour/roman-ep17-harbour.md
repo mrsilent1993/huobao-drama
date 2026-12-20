@@ -1,6 +1,6 @@
 # La Mã tập 17: Xây cảng giữa biển bằng bê tông La Mã (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Trajan wants a harbour\Nin the open sea.  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Roman concrete gets\Nstronger in the sea.  
 **Chữ kết (3,5 giây cuối):** Roman concrete:\Nsome still in the sea.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,7 +61,7 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-About 106 AD. Trajan wants a new harbour on the open coast of Italy.
+Roman harbour concrete gets stronger in seawater. Some of it still stands.
 
 The trick: volcanic ash concrete that hardens underwater. And ships dumping huge stones to build an island.
 
@@ -74,6 +74,7 @@ AI-generated
 
 - **A** · Pliny Trẻ tả việc xây cảng Centumcellae (nay là Civitavecchia), có thả đá lớn từ thuyền để làm đảo chắn sóng (Thư VI.31).
 - **A** · Bê tông tro núi lửa (pozzolana) đông cứng dưới nước (Vitruvius II.6, V.12); nhiều cảng cổ còn tồn tại.
+- **B** · "Mạnh lên trong nước biển": nghiên cứu năm 2017 (Jackson và cộng sự) thấy nước biển tạo tinh thể mới làm bê tông cảng La Mã chắc hơn theo thời gian; kết luận còn đang được nghiên cứu tiếp.
 - **B** · Không rõ có lính tham gia xây cảng này; nhân vật là lính đi làm công trình là giả định.
 - **B** · Khung gỗ chứa bê tông trong nước là cách Vitruvius mô tả; chi tiết thao tác là tái hiện.
 - **B** · Khẩu lệnh Latin: nghĩa từ đúng (*iacite* = ném/thả xuống (số nhiều)), nhưng câu hô chính xác không được ghi lại; là dựng lại hợp lý.

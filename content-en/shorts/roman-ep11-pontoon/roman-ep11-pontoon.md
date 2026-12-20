@@ -1,6 +1,6 @@
 # La Mã tập 11: Vượt sông Danube trên cầu thuyền, năm 101 (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Spring 101: we cross\Nthe Danube on boats  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** No bridge? Tie\Nthe boats together.  
 **Chữ kết (3,5 giây cuối):** Carved on Trajan's Column:\Nboats, planks, an army.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,13 +61,11 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Spring 101 AD. Trajan's army crosses the Danube into Dacia.
+No bridge over the Danube? Rome tied boats together and marched an army across.
 
-No bridge. So we tie boats together, lay planks on top, and march across.
+Spring 101 AD. Planks on boats, a full pack, the river slapping underneath. It’s carved on Trajan’s Column.
 
-It's carved on Trajan's Column in Rome.
-
-Would you walk it with a full pack?
+Would you walk it?
 
 AI-generated
 ```

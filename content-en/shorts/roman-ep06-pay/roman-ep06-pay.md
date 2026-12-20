@@ -1,6 +1,6 @@
 # La Mã tập 6: Ngày lĩnh lương, bị trừ gần hết (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Payday in Rome's army.\NLet's see what's left.  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Myth: paid in salt.\NReality: worse.  
 **Chữ kết (3,5 giây cuối):** Food, boots, tent fund...\NWelcome to the legion.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,11 +61,9 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Payday in the Roman army, about 100 AD.
+No, Roman soldiers weren’t paid in salt. The truth is worse.
 
 Before I touch a coin, they deduct my food, my boots, my bedding and the tent fund.
-
-And no, we weren't paid in salt.
 
 How much would you have left?
 

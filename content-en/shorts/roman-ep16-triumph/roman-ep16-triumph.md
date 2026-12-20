@@ -1,6 +1,6 @@
 # La Mã tập 16: Diễu hành khải hoàn ở Rome, năm 107 (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Rome, 107 AD.\NToday we're the heroes.  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** Roman soldiers sang rude\Nsongs about their general  
 **Chữ kết (3,5 giây cuối):** Then came 123 days\Nof games.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,7 +61,7 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Rome, 107 AD. Trajan's triumph for conquering Dacia, and I'm marching in it.
+At a Roman triumph, soldiers were allowed to sing rude songs about their own general.
 
 Tradition says soldiers sing rude songs about their own general today.
 

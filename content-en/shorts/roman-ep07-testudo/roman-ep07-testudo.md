@@ -1,6 +1,6 @@
 # La Mã tập 7: Bên trong đội hình rùa (20 giây)
 
-**Chữ mở (0–2,6 giây, hậu kỳ chèn):** POV: you're inside\Nthe Roman tortoise  
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** 30 men. One shell.\NZero visibility.  
 **Chữ kết (3,5 giây cuối):** Shields overhead.\NWalk as one.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
@@ -61,7 +61,7 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-POV: Roman legionary, about 100 AD. Today's drill: the tortoise.
+30 men, one shell of shields, and you can’t see a thing.
 
 Front rank shields forward, sides out, everyone else overhead. Dark, hot, and you all step together.
 

@@ -1,0 +1,83 @@
+# La Mã tập 22: Lính lê dương bị cấm cưới vợ (20 giây)
+
+**Chữ mở (0–2,6 giây, hậu kỳ chèn):** 25 years in the army.\NMarriage? Illegal.  
+**Chữ kết (3,5 giây cuối):** Ban lifted in 197 AD.\NToo late for me.  
+**Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
+
+## Lời (80% tiếng Anh giọng lính trầm, 20% khẩu lệnh Latin)
+
+| Clip | Giây | Ai nói | Lời | Phụ đề |
+|---|---|---|---|---|
+| 1 | 0.5–2.5 | Lính (giọng trong đầu) | She lives outside the wall. | She lives outside the wall. |
+| 1 | 7.5–8.5 | Centurion hô xa (Latin) | Redi! | [Get back inside!] |
+| 2 | 0.5–3.5 | Lính (giọng trong đầu) | Officially, she's nobody to me. | Officially, she's nobody to me. |
+| 2 | 6–8.5 | Lính (giọng trong đầu) | Twenty more years of this. | Twenty more years of this. |
+
+## Clip 1 (0–10 giây)
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), at dusk at the gate of a legionary fortress on the Rhine frontier, around 100 AD; adults only.
+
+0-3s: Mid-action: the POV hand presses a small bronze brooch into a woman's open hand across a low wooden fence; her fingers close around it.
+3-7s: The view lifts: the civilian village just outside the fortress walls, timber houses and small shops, smoke from cooking fires; the woman, an adult in a long dark wool dress and shawl, smiles from the doorway of a small house.
+7-10s: A horn call; the POV turns toward the fortress gate where two guards stand with torches; the gate begins to swing shut.
+
+Camera: Handheld first-person at eye level; warm dusk light, torchlight at the gate; smoke from the village cooking fires.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+AUDIO (spoken lines, sound only):
+- 0.5-2.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "She lives outside the wall."
+- 7.5-8.5s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else: "Redi!"
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+```
+
+## Clip 2 (10–20 giây): dùng khung cuối clip 1 làm khung đầu
+
+Chạy `python3 content-en/tools/short20.py lastframe content-en/shorts/roman-ep22-marriage/clips/roman-ep22-marriage-1.mp4` để lấy ảnh khung cuối, rồi tải ảnh đó vào ô ảnh đầu (image-to-video).
+
+```
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), at dusk at the gate of a legionary fortress on the Rhine frontier, around 100 AD; adults only. Continue seamlessly from the attached start frame.
+
+0-4s: The POV walks back in through the gate as the heavy wooden doors close behind; a last glance over the shoulder at the village lights.
+4-7s: Inside a barrack room, tent-mates sit on bunks playing dice by a small lamp; one raises an eyebrow and grins at the POV.
+7-10s: Crane up from behind the POV shoulder over the fortress wall: the fortress on one side, the village with its warm windows on the other, at golden hour.
+
+Camera: First-person walking at eye level, then crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent of about 4 seconds, keeping a foreground anchor at the start; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+AUDIO (spoken lines, sound only):
+- 0.5-3.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "Officially, she's nobody to me."
+- 6-8.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "Twenty more years of this."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
+```
+
+## Bài đăng X
+
+```
+Roman legionaries were banned from legal marriage while they served. Up to 25 years.
+
+Many had partners anyway, living in the village outside the fortress walls.
+
+The ban lasted until 197 AD.
+
+Would you have signed up?
+
+AI-generated
+```
+
+## Nguồn
+
+- **A** · Lính đang phục vụ bị cấm kết hôn hợp pháp từ thời Augustus; Septimius Severus bãi bỏ năm 197 (Herodian III.8.5).
+- **A** · Claudius cho lính hưởng quyền lợi như người có vợ dù họ không được cưới (Cassius Dio 60.24).
+- **A** · Làng dân sự (canabae, vicus) mọc cạnh doanh trại; nhiều lính có gia đình không chính thức ở đó.
+- **B** · Phạt khi về trễ, giờ đóng cổng: là tái hiện.
+- **B** · Clip không có trẻ em theo luật kênh.
+- **B** · Khẩu lệnh Latin: nghĩa từ đúng (*redi* = quay lại), nhưng câu hô chính xác không được ghi lại; là dựng lại hợp lý.
+- **C** · Nhân vật người lính và lời tiếng Anh (giọng trong đầu) là hư cấu; người La Mã nói tiếng Latin.
