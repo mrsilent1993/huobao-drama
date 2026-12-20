@@ -145,3 +145,17 @@ Skill hữu ích đã có trong `.claude/skills/`: `funny-reels`, `seedance-meme
 4. Tên kênh / tên chuỗi?
 5. Chỉ làm tập nhỏ 30–40 giây, hay thêm tập lớn 50–60 giây?
 6. Cờ lưng (sashimono) là đặc trưng trận Chiến Quốc: giữ luật "không cờ" hay cho phép cờ trơn không chữ, không huy hiệu?
+
+## 9. Anh đã chọn (20/12/2026)
+
+| Câu | Chọn |
+|---|---|
+| Nhân vật | **A: Gon**, lính bộ ashigaru khoảng 30 tuổi. Ảnh mẫu `gon_ref.png` (prompt ở `nb-n1-bat-tra.md`) |
+| Giai đoạn | Theo nhân vật: **Chiến Quốc, khoảng 1560–1600** |
+| Lồng tiếng | **Tiếng Anh**, giọng tự nhiên, không giả giọng Nhật. Lời đếm theo từ tiếng Anh, 16–22 từ/clip. Chữ trên hình (hook, mốc, nhãn AI) cũng tiếng Anh |
+| Cờ lưng | **Cho phép cờ trơn, không chữ, không huy hiệu** ở cảnh trận. Khi đó trong `LOOK` thay `no flags` bằng `only plain unmarked back banners, no crests, no symbols` |
+| Tên kênh, tập lớn | Chưa trả lời |
+
+Giọng cố định của Gon: `His voice: a dry, slightly nasal male voice around 30, natural neutral English, deadpan and unhurried.`
+
+Tập 1 (bản viết lại demo): `nb-n1-bat-tra.md` · "Bát trà giá bằng cả làng".

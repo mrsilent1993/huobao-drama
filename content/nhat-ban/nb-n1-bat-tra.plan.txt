@@ -1,0 +1,9 @@
+# Dựng: python3 ../tools/tiktok.py nb-n1-bat-tra.plan.txt nb-n1-bat-tra.mp4  (tập nhỏ Nhật Bản 1, Gon, khung tĩnh + đẩy nhanh; không phụ đề, không câu cuối; không nhạc nền)
+hook: One tea bowl / worth my village
+nhan: AI recreation · fictional dialogue
+chuyen: cat
+
+clip: nb-n1-bat-tra-1.mp4 | Japan · around 1600
+clip: nb-n1-bat-tra-2.mp4 |
+clip: nb-n1-bat-tra-3.mp4 |
+clip: nb-n1-bat-tra-4.mp4 |
