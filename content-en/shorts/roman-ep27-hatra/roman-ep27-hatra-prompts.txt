@@ -1,0 +1,36 @@
+===== BACKUP CLIP 1 (roman-ep27-hatra-1.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), in the siege camp before the desert city of Hatra in Mesopotamia, 117 AD; no fighting close.
+
+0-3s: Mid-action: the POV hand waves frantically at a swarm of flies covering a piece of bread and a cup of water.
+3-7s: A Roman camp in brutal desert heat: soldiers hide under cloaks stretched on spears, heat haze shimmering over the sand.
+7-10s: Far away through the haze, the huge round walls and towers of Hatra rise from the flat desert; the sky above it turns dark purple.
+
+Camera: Handheld first-person at seated eye level, then a slow look across the camp. Harsh white midday sun, heat haze; dust blowing. Battle and crowds stay far away, soft in rain, snow, dust or haze; nothing sharp far away; no weapons striking anyone.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+AUDIO (spoken lines, sound only):
+- 0.5-3s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "Heat. No water. And the flies."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+
+===== BACKUP CLIP 2 (roman-ep27-hatra-2.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), in the siege camp before the desert city of Hatra in Mesopotamia, 117 AD; no fighting close. Continue seamlessly from the attached start frame.
+
+0-3s: Thunder cracks; big hailstones bounce off the raised shields and the sand; soldiers crouch under their shields, laughing in disbelief.
+3-6s: The storm passes; a rainbow arcs over the round walls of Hatra; steam rises from the wet sand.
+6-10s: The camera rises from behind the POV shoulder: the Roman camp packing up, a long column starting to march away across the desert, the round city untouched behind it.
+
+Camera: First-person crouched, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows. after the storm.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+AUDIO (spoken lines, sound only):
+- 0.5-1.5s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else: "Scuta!"
+- 3-5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "Hail. In the desert."
+- 6.5-9.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "We're leaving. The city won."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).

@@ -1,0 +1,36 @@
+===== BACKUP CLIP 1 (roman-ep26-gold-1.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), in the Dacian mountains near Sarmizegetusa after its fall in 106 AD, searching for the hidden royal treasure; no fighting.
+
+0-3s: Mid-action: the POV hands heave a big stone onto a dam of rocks and logs being built across a rushing mountain river.
+3-7s: Soldiers dig a channel; the river turns aside into it, and the old riverbed drains, leaving wet stones and pools glittering in the sun.
+7-10s: Seen from behind, a captured Dacian nobleman in a fine wool cloak and cap stands between two guards and points at one spot in the dry riverbed.
+
+Camera: Handheld first-person close on the hands, then a look along the river. Hard mountain sun; spray from the water against the dam. Battle and crowds stay far away, soft in rain, snow, dust or haze; nothing sharp far away; no weapons striking anyone.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+AUDIO (spoken lines, sound only):
+- 0.5-3.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "A river. Moved. Then moved back."
+- 7.5-9.8s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "A prisoner showed us where."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+
+===== BACKUP CLIP 2 (roman-ep26-gold-2.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character), in the Dacian mountains near Sarmizegetusa after its fall in 106 AD, searching for the hidden royal treasure; no fighting. Continue seamlessly from the attached start frame.
+
+0-3s: The POV swings a pick-axe into the gravel at the spot; it rings against a big flat stone slab.
+3-6s: Soldiers lever the slab up: underneath, a pit full of gleaming gold and silver vessels, plates and heaps of coins with no readable markings; the soldiers freeze and stare.
+6-10s: The camera rises from behind the POV shoulder: the dry riverbed, soldiers carrying heavy chests up the bank, forested mountains all around.
+
+Camera: First-person at eye level, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+AUDIO (spoken lines, sound only):
+- 0.5-1.5s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else: "Effodite!"
+- 6.5-8.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "Gold. Under a river."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).

@@ -61,6 +61,17 @@ Lịch đăng giờ VN: **21h** (tập mạnh nhất) · **1h** (kỹ thuật/đ
 
 Còn lại: 24 Đèn hải đăng và cảng Trajan ở Portus · Cần cẩu chạy bằng bánh xe người đạp · Hệ thống sưởi dưới sàn
 
+### Mạch Trận đánh (thời Trajan, làm 20/12/2026; quay xa, không máu, không cảnh chết)
+| # | Thư mục | Nội dung | Trạng thái |
+|---|---|---|---|
+| 24 | `shorts/roman-ep24-tapae/` | Tapae 101: Trajan xé áo làm băng | Có prompt |
+| 25 | `shorts/roman-ep25-adamclisi/` | Kỵ binh giáp vảy vượt sông băng, mùa đông 101–102 | Có prompt |
+| 26 | `shorts/roman-ep26-gold/` | Kho vàng vua Dacia giấu dưới lòng sông, 106 | Có prompt |
+| 27 | `shorts/roman-ep27-hatra/` | Hatra 117: thua vì nắng, ruồi, mưa đá | Có prompt |
+| 28 | `shorts/roman-ep28-gulf/` | Ra tới vịnh Ba Tư 116, "quá già để đi Ấn Độ" | Có prompt |
+
+Thứ tự đăng theo thời gian: 24 → 25 → 26 → 28 (năm 116) → 27 (năm 117, khép mạch bằng thất bại).
+
 ### Mạch 4: Đời thường ở Rome (8)
 25 Ở nhà tập thể insula tầng 5 · 26 Nhà vệ sinh công cộng ngồi chung · 27 Quán ăn đường phố (thermopolium) · 28 Chợ Trajan · 29 Nhà tắm công cộng · 30 Xe chở hàng chỉ được vào thành ban đêm · 31 Đội cứu hỏa vigiles · 32 Xem đua xe ở Circus Maximus
 
