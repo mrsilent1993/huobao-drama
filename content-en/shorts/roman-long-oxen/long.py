@@ -1,7 +1,7 @@
 LONG = {'slug': 'roman-long-oxen',
  'title_vi': 'Hannibal và 2.000 con bò đeo đuốc, 217 TCN (45 giây, một prompt liền)',
  'head': 'photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), a '
-         "Roman guard at a mountain pass in Italy at night, 217 BC, watching for Hannibal's trapped army.",
+         "Roman guard at a mountain pass in Italy from dusk into night, 217 BC, watching for Hannibal's trapped army.",
  'style': 'photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO '
           'stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved '
           'OVAL shields; NO segmented plate armour, NO rectangular shields.',

@@ -1,0 +1,23 @@
+Vertical 9:16 video, 15 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), in the front of Scipio's army on the plain of Zama in North Africa, 202 BC, facing Hannibal's elephants.
+Structure: ONE continuous shot, no cuts, no fades; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot. Same soldier, same gear throughout.
+START FRAME: start exactly on the attached image, the last frame of the previous part, and simply carry on.
+
+0-5s: The elephants start to walk, then run; the whole line thunders toward the POV, dust towering behind it.
+5-10s: All along the Roman line bronze trumpets and horns blare at once and soldiers beat their shields; some elephants shy, swerve and run back the way they came.
+10-15s: The rest keep coming, filling the view, huge and fast; the POV shield shakes.
+
+Camera 0-15s: Handheld first-person at eye height. Trembling with the ground; dust from the elephants' feet.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+FINAL FRAME: hold the last composition steady and sharp for the final half second; the next clip starts on it.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
+VOICE B: a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else.
+AUDIO (spoken lines, sound only):
+- 1-3s, VOICE A: "Nobody move. Not yet."
+- 5.5-6.5s, VOICE B (Latin): "Tubae!"
+- 11-13.5s, VOICE A: "I'd like to move now, please."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+The video ends exactly at 15 seconds, stable and clean.

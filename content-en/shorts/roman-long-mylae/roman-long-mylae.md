@@ -82,8 +82,9 @@ Camera 0-15s: Handheld first-person at eye height. Bright beach sun; sand dust.
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
+FINAL FRAME: hold the last composition steady and sharp for the final half second; the next clip starts on it.
 
-SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation. NEVER Vietnamese, never Latin, never any other language, never gibberish or invented words. Only the lines written below are spoken.
 VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
 AUDIO (spoken lines, sound only):
 - 0.3-3.2s, VOICE A: "This is how Rome learned to row."
@@ -108,8 +109,9 @@ Camera 0-15s: Handheld first-person at eye height. Swaying with the deck; hard s
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
+FINAL FRAME: hold the last composition steady and sharp for the final half second; the next clip starts on it.
 
-SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation. NEVER Vietnamese, never Latin, never any other language, never gibberish or invented words. Only the lines written below are spoken.
 VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
 AUDIO (spoken lines, sound only):
 - 1-3.5s, VOICE A: "Carthage has ruled the sea forever."

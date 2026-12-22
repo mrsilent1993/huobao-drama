@@ -10,8 +10,9 @@ Camera 0-15s: Handheld first-person at eye height. Hard summer sun; dust from th
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
+FINAL FRAME: hold the last composition steady and sharp for the final half second; the next clip starts on it.
 
-SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation. NEVER Vietnamese, never Latin, never any other language, never gibberish or invented words. Only the lines written below are spoken.
 VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
 AUDIO (spoken lines, sound only):
 - 0.5-3s, VOICE A: "Caesar says: build a wall. Fine."
@@ -33,6 +34,7 @@ Camera 0-15s: Handheld first-person at eye height. A slow turn, then steady; dus
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
+FINAL FRAME: hold the last composition steady and sharp for the final half second; the next clip starts on it.
 
 SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
 VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
@@ -58,7 +60,7 @@ Style: photorealistic historical epic, natural light, real dust and sweat, 24mm,
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
 
-SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation. NEVER Vietnamese, never Latin, never any other language, never gibberish or invented words. Only the lines written below are spoken.
 VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
 AUDIO (spoken lines, sound only):
 - 0.5-3s, VOICE A: "That is a lot of friends."

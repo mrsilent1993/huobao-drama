@@ -27,7 +27,7 @@
 ## Prompt 45 giây (file Muse: `clips/roman-long-oxen.mp4`)
 
 ```
-Vertical 9:16 video, 45 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), a Roman guard at a mountain pass in Italy at night, 217 BC, watching for Hannibal's trapped army.
+Vertical 9:16 video, 45 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), a Roman guard at a mountain pass in Italy from dusk into night, 217 BC, watching for Hannibal's trapped army.
 Structure: ONE continuous shot, no cuts, no fades; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot. Same soldier, same gear throughout.
 
 0-5s: Mid-action, dusk: the POV hands warm themselves over a small campfire in a narrow mountain pass; the pass is blocked by a few dozen Roman guards with oval shields.
@@ -71,7 +71,7 @@ The video ends exactly at 45 seconds, stable and clean.
 ### Đoạn 1
 
 ```
-Vertical 9:16 video, 15 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), a Roman guard at a mountain pass in Italy at night, 217 BC, watching for Hannibal's trapped army.
+Vertical 9:16 video, 15 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), a Roman guard at a mountain pass in Italy from dusk into night, 217 BC, watching for Hannibal's trapped army.
 Structure: ONE continuous shot, no cuts, no fades; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot. Same soldier, same gear throughout.
 
 0-5s: Mid-action, dusk: the POV hands warm themselves over a small campfire in a narrow mountain pass; the pass is blocked by a few dozen Roman guards with oval shields.
@@ -82,8 +82,9 @@ Camera 0-15s: Handheld first-person at eye height. Deep blue dusk with warm camp
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
+FINAL FRAME: hold the last composition steady and sharp for the final half second; the next clip starts on it.
 
-SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation. NEVER Vietnamese, never Latin, never any other language, never gibberish or invented words. Only the lines written below are spoken.
 VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
 AUDIO (spoken lines, sound only):
 - 0.5-2.5s, VOICE A: "Hannibal is trapped down there."
@@ -96,7 +97,7 @@ The video ends exactly at 15 seconds, stable and clean.
 ### Đoạn 2
 
 ```
-Vertical 9:16 video, 15 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), a Roman guard at a mountain pass in Italy at night, 217 BC, watching for Hannibal's trapped army.
+Vertical 9:16 video, 15 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), a Roman guard at a mountain pass in Italy from dusk into night, 217 BC, watching for Hannibal's trapped army.
 Structure: ONE continuous shot, no cuts, no fades; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot. Same soldier, same gear throughout.
 START FRAME: start exactly on the attached image, the last frame of the previous part, and simply carry on.
 
@@ -108,6 +109,7 @@ Camera 0-15s: Handheld first-person at eye height. Then running. Blue moonlight,
 Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
+FINAL FRAME: hold the last composition steady and sharp for the final half second; the next clip starts on it.
 
 SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
 VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
@@ -123,7 +125,7 @@ The video ends exactly at 15 seconds, stable and clean.
 ### Đoạn 3
 
 ```
-Vertical 9:16 video, 15 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), a Roman guard at a mountain pass in Italy at night, 217 BC, watching for Hannibal's trapped army.
+Vertical 9:16 video, 15 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), a Roman guard at a mountain pass in Italy from dusk into night, 217 BC, watching for Hannibal's trapped army.
 Structure: ONE continuous shot, no cuts, no fades; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot. Same soldier, same gear throughout.
 START FRAME: start exactly on the attached image, the last frame of the previous part, and simply carry on.
 
@@ -136,7 +138,7 @@ Style: photorealistic historical epic, natural light, real dust and sweat, 24mm,
 HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
 First-person view: exactly two hands with five fingers each, no extra arms or legs.
 
-SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation. NEVER Vietnamese, never Latin, never any other language, never gibberish or invented words. Only the lines written below are spoken.
 VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
 AUDIO (spoken lines, sound only):
 - 2-3.5s, VOICE A: "Those are cows."

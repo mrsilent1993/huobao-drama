@@ -1,0 +1,21 @@
+Vertical 9:16 video, 15 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), building Caesar's siege lines around the hilltop town of Alesia in Gaul, 52 BC.
+Structure: ONE continuous shot, no cuts, no fades; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot. Same soldier, same gear throughout.
+START FRAME: start exactly on the attached image, the last frame of the previous part, and simply carry on.
+
+0-5s: Dawn, real speed: on the hills outside, a huge relief army appears as a long dark line in the haze.
+5-10s: On the wall the POV looks one way at the town, then the other way at the hills; Roman soldiers stand back to back, half facing in, half facing out.
+10-15s: The camera rises: two enormous rings of walls with the small Roman army between them, the town in the middle; the haze thins, the far hills are empty again, and tiny figures walk out of the town gate laying their shields in a pile.
+
+Camera 0-15s: Handheld first-person at eye height. Then: The camera rises on a crane from behind the POV shoulder and eases slightly backward, one slow continuous ascent; never a tilt-up, a zoom-out or a cut. Golden hour, warm low sun, long shadows. No weapon ever strikes anyone; crowds stay far and soft in haze.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation. NEVER Vietnamese, never Latin, never any other language, never gibberish or invented words. Only the lines written below are spoken.
+VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
+AUDIO (spoken lines, sound only):
+- 0.5-3s, VOICE A: "That is a lot of friends."
+- 5.5-8s, VOICE A: "So who's trapped now?"
+- 10.5-13s, VOICE A: "We held both walls. Somehow."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+The video ends exactly at 15 seconds, stable and clean.

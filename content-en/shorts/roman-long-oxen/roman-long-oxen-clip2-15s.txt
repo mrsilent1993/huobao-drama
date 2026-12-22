@@ -1,0 +1,23 @@
+Vertical 9:16 video, 15 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), a Roman guard at a mountain pass in Italy from dusk into night, 217 BC, watching for Hannibal's trapped army.
+Structure: ONE continuous shot, no cuts, no fades; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot. Same soldier, same gear throughout.
+START FRAME: start exactly on the attached image, the last frame of the previous part, and simply carry on.
+
+0-5s: Night: far down in the valley all the campfires go out at the same moment. Silence.
+5-10s: Then hundreds of lights appear on the mountainside above the pass, then thousands, a river of torches climbing the ridge.
+10-15s: The guards grab shields and run; the POV scrambles uphill through dark bushes toward the lights, breathing hard.
+
+Camera 0-15s: Handheld first-person at eye height. Then running. Blue moonlight, warm torch points, every shape readable.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+FINAL FRAME: hold the last composition steady and sharp for the final half second; the next clip starts on it.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
+VOICE B: a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else.
+AUDIO (spoken lines, sound only):
+- 1-3s, VOICE A: "Why did it go dark?"
+- 6-7s, VOICE B (Latin): "Ad arma!"
+- 11-13.5s, VOICE A: "A whole army on the ridge!"
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+The video ends exactly at 15 seconds, stable and clean.

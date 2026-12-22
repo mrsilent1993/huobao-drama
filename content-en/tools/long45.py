@@ -31,7 +31,10 @@ def audio(s, a0, a1):
     said = [x for x in s["lines"] if a0 <= x[0] < a1]
     if not said:
         return []
-    out = ["", s20.LANG_LOCK, f"VOICE A, the same voice for the whole video: {s20.VOICE_EN}."]
+    lock = s20.LANG_LOCK if any(len(x) == 4 for x in said) else (
+        "SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation. NEVER Vietnamese, never Latin, never any other "
+        "language, never gibberish or invented words. Only the lines written below are spoken.")
+    out = ["", lock, f"VOICE A, the same voice for the whole video: {s20.VOICE_EN}."]
     if any(len(x) == 4 for x in said):
         out.append(f"VOICE B: {s20.VOICE_LA}.")
     out.append("AUDIO (spoken lines, sound only):")
@@ -52,6 +55,8 @@ def prompt(s, k=None):
     out += ["", *[f"Camera {i * PART - a0}-{(i + 1) * PART - a0}s: {c}" for i, c in enumerate(s["camera"])
                   if a0 <= i * PART < a1],
             f"Style: {s['style']}", s20.HARD, s20.POV_HANDS]
+    if k in (0, 1):
+        out.append("FINAL FRAME: hold the last composition steady and sharp for the final half second; the next clip starts on it.")
     return "\n".join(out + audio(s, a0, a1) + [f"The video ends exactly at {a1 - a0} seconds, stable and clean."])
 
 
@@ -108,6 +113,8 @@ def build(path):
     f1, f2 = (os.path.join(out, f"{slug}-{n}.txt") for n in ("prompt-45s", "prompts-3x15s"))
     open(f1, "w").write(f"===== ONE 45-SECOND CLIP ({slug}.mp4) =====\n{one}\n")
     open(f2, "w").write("\n\n".join(f"===== BACKUP PART {i} ({slug}-{i}.mp4) =====\n{p}" for i, p in enumerate(parts, 1)) + "\n")
+    for i, p in enumerate(parts, 1):  # one file per 15 s clip, prompt only: paste the whole file
+        open(os.path.join(out, f"{slug}-clip{i}-15s.txt"), "w").write(p + "\n")
     with zipfile.ZipFile(os.path.join(out, f"{slug}-muse.zip"), "w") as z:
         for f in (f1, f2):
             z.write(f, os.path.basename(f))

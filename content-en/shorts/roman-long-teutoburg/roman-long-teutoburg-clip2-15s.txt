@@ -1,0 +1,24 @@
+Vertical 9:16 video, 15 seconds, photorealistic cinematic historical epic, first-person POV of a Roman legionary (a fictional character) marching with Varus's army into a German forest, autumn 9 AD; the attack itself is never shown.
+Structure: ONE continuous shot, no cuts, no fades; where a beat says time-lapse, time speeds up or slows down inside the same unbroken shot. Same soldier, same gear throughout.
+START FRAME: start exactly on the attached image, the last frame of the previous part, and simply carry on.
+
+0-5s: A storm breaks: heavy rain, violent wind; the POV sandal slips on a wet root and sinks ankle-deep into mud.
+5-10s: Wagons are stuck, the line of soaked soldiers stretches thin between huge trunks, shields heavy with water; a branch crashes down across the track.
+10-15s: The column stops; everyone falls silent; a bird bursts out of the undergrowth.
+
+Camera 0-15s: Handheld first-person at eye height. Struggling through mud. Dim grey-green storm light, every shape readable; rain and mist.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Early Empire gear: mail or segmented armour, curved shields in leather covers.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+FINAL FRAME: hold the last composition steady and sharp for the final half second; the next clip starts on it.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+VOICE A, the same voice for the whole video: voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences.
+VOICE B: a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else.
+AUDIO (spoken lines, sound only):
+- 1-3s, VOICE A: "He's not back."
+- 6-8.5s, VOICE A: "I can't see the front anymore."
+- 11-12s, VOICE B (Latin): "Silete!"
+- 12.5-14.5s, VOICE A: "Why did the birds stop?"
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+The video ends exactly at 15 seconds, stable and clean.
