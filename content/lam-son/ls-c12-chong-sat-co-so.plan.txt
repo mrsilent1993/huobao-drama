@@ -1,10 +1,13 @@
-# Dựng: python3 ../tools/tiktok.py ls-c12-chong-sat-co-so.plan.txt ls-c12-chong-sat-co-so.mp4  (bản 5: hai clip 30 giây, tập trận (thua trận nhỏ), nhạc sử thi trầm trong clip, cờ trơn; chỗ giao là sát đất sau chân voi: cắt thẳng, không nối mờ, không chữ mốc đầu clip 2; không phụ đề, không câu cuối)
+# Dựng: python3 ../tools/tiktok.py ls-c12-chong-sat-co-so.plan.txt ls-c12-chong-sat-co-so.mp4  (bản 6: năm clip 15 giây, cắt thẳng, không nối mờ; không phụ đề, không câu cuối)
 hook: Giặc cũng có mưu / voi dừng chân
 nhan: AI tái hiện · lời thoại hư cấu
 chuyen: fade 0.4
 
-clip: ls-c12-chong-sat-co-so-1.mp4 | Tiến ra Bắc · năm 1426
-clip: ls-c12-chong-sat-co-so-2.mp4 |  | chuyen=cat
+clip: ls-c12-v6-1.mp4 | Đường ra Bắc · cuối năm 1426
+clip: ls-c12-v6-2.mp4 |  | chuyen=cat
+clip: ls-c12-v6-3.mp4 |  | chuyen=cat
+clip: ls-c12-v6-4.mp4 |  | chuyen=cat
+clip: ls-c12-v6-5.mp4 |  | chuyen=cat
 
-chu: 2 | 11.0-13.0 | Quân Minh | tong
-chu: 2 | 21.0-24.0 | Cổ Sở · cuối năm 1426 | ly
+chu: 1 | 4.0-7.5 | Quân Vương Thông | tong
+chu: 2 | 0.5-3.5 | Trại giặc ở Cổ Sở | tong

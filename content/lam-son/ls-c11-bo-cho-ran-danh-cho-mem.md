@@ -1,130 +1,210 @@
-# Lam Sơn, tập 12: Bỏ chỗ rắn, đánh chỗ mềm (bản 5, tập trận hào hùng, hai clip 30 giây)
+# Lam Sơn, tập 12: Bỏ chỗ rắn, đánh chỗ mềm (bản 6, tập trận, năm clip 15 giây)
 
-**Đăng 19h tối Chủ Nhật 10/1/2027 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+**Đăng 19h tối Chủ Nhật 10/1/2027 · 5 clip × 15 giây, khoảng 75 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
-**Bản 5 (20/12/2026), theo `LUAT-BAN-5.md` và kế hoạch 18 tập:**
-- **Clip 1 (thủy quân vượt biển):** flycam biển, đoàn thuyền buồm nâu dọc bờ, lao xuống mũi thuyền → cai đội trên mũi thuyền dặn quân, Anh Tư xanh mặt vì sóng → thuyền ào vào bãi, trên đồi cát là quân bộ và voi đang chờ.
-- **Clip 2 (Tân Bình, Thuận Hóa):** Trần Nguyên Hãn sau lưng trên đồi cát hô → giả thua nhử giặc, phục binh hai bên kẹp lại, máy thấp → cẩu cao thấy cả dải đất phía nam.
-- **Vật son:** dải vải son buộc đầu cột buồm thuyền Anh Tư.
-- **Cảnh đinh:** flycam đoàn thuyền buồm dọc bờ biển miền Trung.
-- **Tập trận:** nhạc sử thi nhỏ xuống dưới lời; cờ vải trơn (nghĩa quân chàm, quân Minh đỏ sẫm); nghiêm trang, không hài; người ngã chỉ trong cảnh rộng, không máu.
-- **Nhân vật thật:** Trần Nguyên Hãn chỉ thấy từ sau lưng, hô một câu dài (lời hư cấu).
-- **Kỹ thuật quay:** flycam biển lao xuống mũi thuyền; máy lắc theo sóng; máy thấp sát cát; cẩu cao kết.
+**Mạch truyện, mỗi clip một ý:**
 
-**Đổi so với kế hoạch (sát sử hơn, 20/12):**
-- Theo *Toàn thư*, Trần Nguyên Hãn chỉ huy **quân bộ** (có voi) đánh vào Tân Bình; **thủy quân** do Lê Ngân, Lê Văn An, Lê Bôi vượt biển tiếp ứng. Nên Trần Nguyên Hãn đứng trên đồi cát đón thuyền, không đứng trên thuyền. Câu hô đổi "Lên bờ! Đánh!" thành "Thủy bộ cùng đánh!".
-- "Buồm nhuộm đỏ" đổi thành buồm nâu với một dải vải son ở đầu cột: giữ màu đỏ cho phe giặc, tránh rối mắt.
-- Câu kết không nói "đến đèo Hải Vân" (chưa chắc ranh giới), chỉ nói "từ Thanh Hóa trở vào".
+1. **Vì sao vào nam:** giặc dồn vào các thành lớn; phía nam ít quân, lại bị cắt rời.
+2. **Nhử:** đánh một hiệp rồi lui, cho giặc đuổi ra bờ sông.
+3. **Phục kích ở bờ sông (không lời):** lau sậy hai bên bật dậy, voi chiến lao qua nước.
+4. **Thủy quân tới:** hơn bảy mươi chiến thuyền vượt biển, thủy bộ cùng đánh.
+5. **Được gì:** phía nam về tay nghĩa quân, thêm mấy vạn người, đủ sức tiến ra Bắc (mở sang tập 13).
 
-## Chỗ giao hai clip: từ mũi thuyền nhìn lên đồi cát
+- **Vật son:** dây đỏ trên cán giáo của Anh Tư; ở clip 5 anh cởi ra buộc cho một lính mới.
+- **Cảnh đinh:** voi chiến phá lau sậy lao qua nước, cả bờ sông đứng dậy sau lưng nó.
+- **Máy quay:** lướt từ thành sang đoàn quân → giữa đám đánh, lùi cùng hàng quân → năm cú trận lớn → bay sát mặt biển cùng đoàn thuyền → cẩu lên dòng người.
+- **Tập trận:** trống trận giống nhau ở các clip; cờ trơn; không hài, không máu.
+- **Nhân vật thật:** Trần Nguyên Hãn, Lê Ngân chỉ có tên trên chữ.
 
-| Lớp | Cuối clip 1 (28–30 giây) | Đầu clip 2 (0–1 giây) |
-|---|---|---|
-| **Hình** | Máy đứng yên thấp ở mũi thuyền vừa mắc cạn, sóng vỗ dưới khung; phía trước bãi cát, trên đồi cát một người cầm kiếm đứng quay lưng nhìn vào đất liền, bên cạnh một con voi chiến và hàng quân bộ cờ chàm. Khung giống `ls-c11-khung-giao.png` | Mở đúng khung cuối thật của clip 1 (`ls-c11-bo-cho-ran-danh-cho-mem-1-cuoi.png`), giữ yên 1 giây |
-| **Chuyển động** | Sóng rút ra, cờ bay sang phải | Cùng hướng gió; giây 1 người trên đồi cát giơ kiếm hô |
-| **Tốc độ** | Tốc độ thật | Tốc độ thật, tăng tốc khi xung trận |
-| **Màu** | Nắng gắt miền Trung, biển xanh xám, cát trắng | Giống hệt |
-| **Âm thanh** | Sóng, gió; nhạc giữ một hợp âm dài, **không tiếng trống chốt, không nhỏ dần** | Cùng hợp âm; tiếng hô ở giây 1.0, trống trận nổ theo |
+**Đổi so với bản 5 (22/12/2026; bản cũ còn trong lịch sử git):**
 
-**Khi dựng:** cắt thẳng, không nối mờ, không chữ mốc ở đầu clip 2.
+- **Trình tự đúng hơn:** bộ binh đặt phục thắng trước, thủy quân tới sau. Bản cũ cho hai cánh hợp nhau ngay từ đầu trận.
+- **Hai cánh quân có tên trên chữ hình**, không bắt Muse đọc tên khó.
+- **Cảnh kết trả lời "được gì"**: thêm quân, đủ sức ra Bắc.
+- **Trận đánh có clip riêng không lời, quy mô lớn** (anh dặn 22/12). Tập dài khoảng 75 giây.
+- **Để Muse đọc đúng tiếng Việt:** mỗi clip 15 giây nhiều nhất một người nói một lần; câu thoại và lệnh đọc rõ dấu đặt ngay đầu prompt. Các prompt Lam Sơn bản 5 thiếu lệnh này. Đây là cách sửa hợp lý nhất em tìm được, **chưa kiểm chứng bằng clip thật**.
 
 ## Nối tập và lịch sử
 
-**Nối tập:** trưa nay (Nhỏ 12) "Say sóng trên thuyền chiến" 🐆. Tối qua: Thư dụ Cầm Bành. Mai (11/1): Nhỏ 13 "Chắn giả, chông thật", Chính 13 "Chông sắt Cổ Sở".
+**Nối tập:** Tối qua: tập 11. Mai (11/1): Chính 13 "Chông sắt Cổ Sở", mở bằng ba đạo quân tiến ra Bắc.
 
 **Lịch sử:**
-- **Mức A:** mùa thu năm 1425, Lê Lợi sai Trần Nguyên Hãn, Lê Nỗ đem quân bộ và voi vào Tân Bình, Thuận Hóa; Lê Ngân, Lê Văn An, Lê Bôi đem thủy quân vượt biển tiếp ứng. Quân Minh ra đánh, nghĩa quân đặt phục, giả thua nhử giặc rồi đánh tan (*Toàn thư*). Từ đó quân Minh ở phía nam chỉ còn giữ các thành bị vây.
-- **Không nêu:** số quân, số thuyền (có nguồn nhưng không cần cho phim), tên tướng giặc.
-- **Dựng hình:** bãi biển đổ bộ, dáng thuyền.
-- **Hư cấu:** câu hô của Trần Nguyên Hãn; Anh Tư ở thủy quân, cai đội, dải vải son, lời của họ.
+
+- ***Việt Nam sử lược*:** năm 1425, Trần Nguyên Hãn đem hơn một nghìn quân vào Tân Bình, Thuận Hóa; tới Bố Chính gặp quân Minh, đặt phục đánh tan. Lê Ngân đem hơn 70 chiến thuyền theo đường biển tới. Nghĩa quân lấy cả hai vùng, mộ thêm mấy vạn quân.
+- **Bài "Chiến dịch giải phóng Nghệ An":** quân Minh ở phía nam ít và bị cô lập.
+- **Kế hoạch 18 tập ghi theo *Toàn thư*:** giả thua nhử giặc, có một con voi.
+- **Phóng lớn để dựng phim:** cảnh trận có nhiều người hơn con số một nghìn trong sách; lời đọc không nói số quân bộ.
+- **Hư cấu:** Anh Tư, cai đội, câu lệnh, dây đỏ.
 
 ## Xem nhanh: lời
 
-| Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
-|---|---|---|---|---|---|
-| 1 | 0–10 | Flycam biển, đoàn thuyền buồm nâu dọc bờ, lao xuống mũi thuyền | Dẫn chuyện | Giặc còn mạnh trong các thành lớn. Nghĩa quân bỏ chỗ rắn, thủy bộ cùng đánh vào Tân Bình, Thuận Hóa. | 21 |
-| 1 | 10–20 | Máy lắc theo sóng: cai đội ở mũi thuyền nhìn bờ, Anh Tư bám mạn | Cai đội | Thuyền cập bờ là nhảy. Ai say sóng thì say sau trận. | 12 |
-| 1 | 20–30 | ⚔ Thuyền ào vào bãi, quân nhảy xuống nước → **khung giao** | (nhạc, sóng) | | |
-| 2 | 0–10 | ⚔ **Khung giao** → Trần Nguyên Hãn sau lưng trên đồi cát vung kiếm; thủy bộ hợp lại | Trần Nguyên Hãn (hô, quay lưng) | Thủy bộ cùng đánh! Quân dưới thuyền lên, quân trên bờ xuống, kẹp cho chúng không kịp dàn hàng! | 19 |
-| 2 | 10–20 | ⚔ Giả thua nhử giặc, phục binh hai bên kẹp lại, máy thấp sát cát | (nhạc, tiếng hô trận) | | |
-| 2 | 20–30 | Cẩu cao thấy cả dải đất phía nam, thành giặc lẻ loi như đảo | Dẫn chuyện | Cuối năm ấy, đất từ Thanh Hóa trở vào đã về tay nghĩa quân. Giặc chỉ còn mấy thành bị vây. | 20 |
+| Clip | Cảnh và máy quay | Người nói | Câu | Số chữ |
+|---|---|---|---|---|
+| 1 | Máy bay dọc tường thành đặc giáo và cờ đỏ → vượt góc thành, theo đoàn quân chàm rời vòng vây, đi dọc bờ biển về nam | Dẫn chuyện | Giặc dồn quân giữ các thành lớn. Phía nam ít quân, lại bị cắt rời. Lê Lợi chọn đánh chỗ mềm trước. | 22 |
+| 2 | ⚔ Hai hàng khiên đâm sầm vào nhau → máy lùi cùng hàng quân ta, cai đội quát sau lưng → giặc thấy thế ùa theo | Cai đội | Đánh một hiệp rồi lui! Cứ lui từ từ, nhử chúng đuổi theo ra bờ sông! | 16 |
+| 3 | ⚔ Không lời: bàn chân giặc trên cát ướt → lau sậy hai bên bật dậy → voi chiến lao qua nước → Anh Tư giữa trận → từ trên cao hai gọng kìm khép lại | (không lời) | trận đánh, tiếng hò, trống |  |
+| 4 | ⚔ Bay sát ngọn sóng giữa đoàn thuyền buồm nâu → thuyền lao lên bãi, quân nhảy xuống nước → thủy bộ cùng tràn tới thành ven biển | Dẫn chuyện | Đường bộ thắng rồi, hơn bảy mươi chiến thuyền vượt biển tới tiếp ứng. Thủy bộ cùng đánh, giặc không đỡ nổi. | 22 |
+| 5 | Cận tay Anh Tư buộc dây đỏ lên giáo của một lính mới → cẩu lên: dòng người mới kéo dài tới chân trời, tất cả quay mặt về bắc | Dẫn chuyện | Phía nam về tay nghĩa quân. Trai tráng theo về mấy vạn người. Giờ ta đủ sức tiến ra Bắc. | 20 |
 
-**Hook:** `Bỏ chỗ rắn / đánh chỗ mềm` · dự phòng: `Đường bộ chặn / thì đi đường biển`
+**Hook:** `Bỏ chỗ rắn / đánh chỗ mềm` · dự phòng: `Giả thua / để thắng`
 
-**Ảnh cần có:** `ls-c11-canh-bien.png`, `ls-c11-khung-giao.png` (prompt dưới đây), `anh_tu_ref.png`, `cai_doi_sheet.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `voi_chien_sheet.png`. Sau khi có clip 1: `python3 ../tools/khung_cuoi.py ls-c11-bo-cho-ran-danh-cho-mem-1.mp4`.
+**Ảnh cần có:** năm ảnh khung đầu dưới đây, thêm `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `anh_tu_ref.png`, `voi_chien_sheet.png`. Các clip không nối khung với nhau, nên clip nào đọc sai chỉ cần tạo lại đúng clip đó.
 
-## Ảnh khung đầu clip 1: `ls-c11-canh-bien.png`
+**Nếu tạo bằng `useapi_muse.py` và trước đây đã chạy tập này:** thêm `--redo` kèm số clip ở lần đầu (ví dụ `--clips 1 --redo 1`), để script không lấy lại clip 30 giây cũ.
 
-```text
-Vertical 9:16, grand cinematic historical war epic still in the look of film concept art, high aerial view over the central Vietnamese coast, early 15th century, bright midday: a long line of dozens of wooden sailing boats with brown woven batten sails runs along a coast of white sand and green hills, white wakes on blue-grey sea; the nearest boat has a small vermilion-red cloth strip tied at the top of its mast. Painterly but realistic, god rays through sea haze, fine film grain. No writing on sails, no flags with symbols, no text, no watermark.
-```
+## Ảnh khung đầu clip 1: `ls-c11-v6-1-dau.png`
 
-## Khung giao: `ls-c11-khung-giao.png`
-
-Đính kèm `lam_son_quan_sheet.png`, `voi_chien_sheet.png`.
+Đính kèm `lam_son_quan_sheet.png`, `minh_quan_sheet.png`.
 
 ```text
-Vertical 9:16, grand cinematic historical war epic still in the look of film concept art, camera low on the bow of a wooden boat just run aground in the surf, foam washing at the bottom of the frame; ahead, a white sand beach rising to a dune; on top of the dune a commander stands with his back to us looking inland, sword at his side, face never visible: topknot under a dark headband, plain dark-brown lamellar armour over an indigo tunic, dark cloak; beside him one grey war elephant with a rope-harness howdah like the second attached sheet, and a line of Lam Sơn foot soldiers dressed like the first attached sheet with plain indigo flags blowing right. Hard central-Vietnam sun, blue-grey sea, white sand. Fine film grain. No faces visible, no writing on flags, no text, no watermark.
+Vertical 9:16, grand cinematic historical war epic still, bright morning, early 15th century central Vietnam: the camera floats just outside the top of a huge rammed-earth citadel wall crowded with Ming soldiers in red quilted coats and iron helmets, a dense hedge of spears, plain dark-red flags, stacked stones; the wall runs away in perspective toward a massive corner bastion; beyond it green plain and a strip of sea. Painterly but realistic, fine film grain. No writing on flags, no text, no watermark.
 ```
 
-## Clip 1 · Thủy quân vượt biển (30 giây)
+## Clip 1 · Phía nam ít quân (15 giây)
 
-File Muse: `ls-c11-bo-cho-ran-danh-cho-mem-1.mp4` · Ảnh khung đầu: `ls-c11-canh-bien.png` · Đính kèm: `anh_tu_ref.png`, `cai_doi_sheet.png`, `lam_son_quan_sheet.png`, `ls-c11-khung-giao.png` · **Chữ hậu kỳ:** mốc "Biển Tân Bình · năm 1425" · **Chữ phe:** "Thủy quân Lam Sơn" (chàm) 4.0–6.0s
-
-```
-Vertical 9:16 video, 30 seconds, the sea off the coast of Tân Bình and Thuận Hóa, central Vietnam, 1425. The video starts exactly on image_1. Three segments joined by hard cuts at 10s and 20s.
-
-Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The squad leader is the same man as image_3: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic. The fighters are dressed like image_4. Boats: wooden sailing boats with brown woven sails; Anh Tư's boat has a vermilion cloth strip at the masthead.
-
-RHYTHM: the army goes around the enemy by sea and lands where it is weak. Serious; Anh Tư is seasick but holds on, never a joke. If the sails are red, there is writing on anything, or the landing looks modern, it is wrong.
-HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked low on the bow of the grounded boat, framed like image_5: surf below, the beach, the commander on the dune with his back to us, the elephant and the line of indigo flags blowing right; hold to the last frame, no fade.
-
-0-10s: starting on image_1, the flycam races low along the line of boats, sails filling the frame, then dives toward the bow of the boat with the red strip at its masthead.
-10-20s: hard cut, on the bow, the camera rolling with the swell: the squad leader stands braced, staring at the coast, and speaks without turning; behind him Anh Tư grips the gunwale, pale and sweating, spear in his other hand, and swallows hard.
-20-30s: hard cut: the boats run up onto the beach in a burst of spray, fighters leap into waist-deep surf with spears and shields high, Anh Tư among them; speed ramp; the camera settles on the bow of the grounded boat; the handoff frame.
-
-Audio, in Vietnamese, one speaker at a time:
-0.8-9.0s, the narrator, off screen, exactly: "Giặc còn mạnh trong các thành lớn. Nghĩa quân bỏ chỗ rắn, thủy bộ cùng đánh vào Tân Bình, Thuận Hóa." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
-11.0-15.5s, the squad leader, hard over the wind, exactly: "Thuyền cập bờ là nhảy. Ai say sóng thì say sau trận." A rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
-Nobody speaks after 16s.
-MUSIC: an epic score of war drums, low horns and a wordless choir riding the swell, building through the landing; from 27s one held chord over the surf to the very end, with no final hit and no fade-out. Under it: wind in the sails, creaking wood, waves on the hull, oars, splashing surf, shouts of men jumping into water.
-
-LAM SƠN ARMY (as in its sheet): Vietnamese peasants with NO uniform: topknots in brown, indigo or undyed headbands, blackened teeth, short brown or indigo jackets or bare chests, bare feet; bamboo and iron-tipped spears, machetes, wooden crossbows, round rattan shields; NO metal helmets.
-EPIC WAR LOCK: grand cinematic historical war epic, painterly but realistic film concept-art look, god rays through sea haze and spray, vast layered scale, low heroic angles, fine film grain, speed ramps; Vietnam 15th century. Plain cloth flags with no writing or symbol. No video-game look, no blood, no text, no watermark. GRADE: hard white sun, blue-grey sea, white sand, indigo cloth.
-```
-
-## Clip 2 · Tân Bình, Thuận Hóa (30 giây)
-
-File Muse: `ls-c11-bo-cho-ran-danh-cho-mem-2.mp4` · Ảnh khung đầu: `ls-c11-bo-cho-ran-danh-cho-mem-1-cuoi.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `voi_chien_sheet.png` · **Chữ hậu kỳ:** mốc "Tân Bình, Thuận Hóa · năm 1425" đặt từ giây 21 · **Chữ phe:** "Quân Minh" (đỏ sẫm) 12.0–14.0s
+File Muse: `ls-c11-v6-1.mp4` · Ảnh khung đầu: `ls-c11-v6-1-dau.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Nghệ An · năm 1425"
 
 ```
-Vertical 9:16 video, 30 seconds, the coast and sand plains of Tân Bình and Thuận Hóa, central Vietnam, 1425. The video starts exactly on image_1 and continues the same moment: low on the grounded bow, the commander on the dune with his back to us, the elephant, the indigo flags. Three segments joined by hard cuts at 10s and 20s.
+Vertical 9:16 video, 15 seconds, a great Ming-held citadel near the coast of Nghệ An, bright morning, 1425. One continuous aerial shot, no cut, starting exactly on image_1.
 
-The commander is the general Trần Nguyên Hãn, seen ONLY from behind, his face never shown: topknot under a dark headband, plain dark-brown lamellar armour over an indigo tunic, dark cloak, long single-edged sword. Lam Sơn fighters dressed like image_2 with plain indigo flags; Ming soldiers dressed like image_3: red quilted coats, brigandine, red felt hats or spiked iron helmets, topknots under black net caps, never a queue, plain dark-red flags, strong and disciplined; war elephants like image_4.
+SPOKEN LANGUAGE - VERY IMPORTANT: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and every tone pronounced clearly and naturally, never English, never Chinese, never invented words. ONE VOICE ONLY in this clip: from 1.0s to 11.0s only the NARRATOR (off-screen voice-over) speaks, once, exactly: "Giặc dồn quân giữ các thành lớn. Phía nam ít quân, lại bị cắt rời. Lê Lợi chọn đánh chỗ mềm trước." Voice: a calm, deep, slow male baritone, documentary style, warm and serious, Northern Vietnamese accent. Nobody else speaks; everyone else keeps their mouth closed. No speech before 1.0s or after 11.0s.
 
-RHYTHM: land army and sea army close like two hands. If the commander's face is seen, there is blood, or any enemy is mocked, it is wrong.
-HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still, flags blowing right; at 1s the commander raises his sword toward the land and shouts with his back to us, and the men from the boats run up the beach to join the line.
+ON THE WALL, dressed like image_3: red quilted coats, brigandine, red felt hats or spiked iron helmets, topknots under black net caps, never a queue, plain dark-red cloth flags, disciplined and strong. ON THE PLAIN, dressed like image_2: Vietnamese peasants with NO uniform: topknots in brown or indigo headbands, short brown or indigo jackets, bare feet, bamboo and iron-tipped spears, crossbows, round rattan shields, no metal helmets, plain indigo cloth flags.
 
-0-10s: the landed fighters run up the sand to join the foot soldiers and the elephant on the dune; the whole joined force turns inland behind the commander; hard cut, wide: a sandy plain with low scrub and a Ming column marching out toward them, dark-red flags.
-10-20s: hard cut, camera low on the sand: a small Lam Sơn group meets the Ming column, then turns and falls back as if beaten; the Ming column surges after them between two lines of scrub; both sides of scrub rise with hidden fighters and the elephant charges from the flank; slow motion 14-16s on sand thrown up by the elephant's feet; real speed as the column breaks and falls back in the wide shot.
-20-30s: hard cut, a huge crane up: the long coast of the south, green plains and rivers under clouds, indigo flags along the roads, and far off a few walled forts sitting alone like islands; hold the last second.
+0-5s: the camera flies fast along the outside of the endless wall, past hundreds of soldiers, spears and flags packed shoulder to shoulder: this place is hard.
+5-11s: it sweeps past the corner bastion, turns once to the right and drops toward the plain, where the Lam Sơn siege lines lie; out of them a long column with indigo flags and one war elephant peels away and marches off along the coast road.
+11-15s: the camera follows the column from above: ahead of it white dunes, open sea and a wide, almost empty southern land under a huge sky. Hold on the horizon.
 
-Audio, in Vietnamese, one speaker at a time:
-1.0-8.8s, Trần Nguyên Hãn, a long shout with his back to us, exactly: "Thủy bộ cùng đánh! Quân dưới thuyền lên, quân trên bờ xuống, kẹp cho chúng không kịp dàn hàng!" A deep, commanding male voice around 40, Northern accent.
-21.0-28.8s, the narrator, off screen, proud, exactly: "Cuối năm ấy, đất từ Thanh Hóa trở vào đã về tay nghĩa quân. Giặc chỉ còn mấy thành bị vây." A calm, deep, slow male baritone, Northern Vietnamese accent.
-Nobody else speaks.
-MUSIC: 0-1s the same held chord; the full epic score bursts with the shout: huge war drums, bronze gongs, low horns, deep wordless choir; a tense low pulse during the feigned retreat, the full score again as the ambush rises; it opens wide and slower under the crane, with one long đàn bầu note. Under it: surf, running feet in sand, an elephant trumpeting, a roar from the scrub, clashing spears, wind.
+SOUND: wind, flags snapping, Ming drums on the wall fading behind, then surf and marching feet. SCORE, the same in every clip of this film and always far below the voice: slow deep war drums and one low sustained string drone in D, no melody, no final hit, no fade-out.
 
-EPIC WAR LOCK: grand cinematic historical war epic, painterly but realistic film concept-art look, god rays through dust and sea haze, vast layered scale, low heroic angles, fine film grain, speed ramps; Vietnam 15th century. Plain cloth flags with no writing or symbol. No video-game look, no blood, no gore, no close-up death, no text, no watermark. GRADE: hard white sun, white sand, red against indigo, then wide gold light over the south.
-COSTUME AVOID: Qing queues, samurai, Korean, Mongol, Tang or Song armour, helmets or uniforms on the Vietnamese side, gold dragons, writing on flags.
+LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. Plain flags only, no writing or symbol. No blood, no close-up death. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: hard red and grey on the wall, then open blue, white sand, green.
+```
+
+## Ảnh khung đầu clip 2: `ls-c11-v6-2-dau.png`
+
+Đính kèm `lam_son_quan_sheet.png`, `minh_quan_sheet.png`.
+
+```text
+Vertical 9:16, grand cinematic historical war epic still, midday on a wide sandy plain with scrub and distant reeds along a river, early 15th century central Vietnam: seen from inside the Vietnamese front rank, over the shoulders of peasant fighters with topknots, headbands, rattan shields and spears, a wall of Ming soldiers in red quilted coats and iron helmets charges straight at us, two paces away, dust exploding under their feet, plain dark-red flags behind. Painterly but realistic, fine film grain. No blood, no writing, no text, no watermark.
+```
+
+## Clip 2 · Đánh một hiệp rồi lui (15 giây)
+
+File Muse: `ls-c11-v6-2.mp4` · Ảnh khung đầu: `ls-c11-v6-2-dau.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** "Cánh quân Trần Nguyên Hãn" 0.5-3.0s
+
+```
+Vertical 9:16 video, 15 seconds, a sandy plain near the river of Bố Chính, central Vietnam, midday, 1425. Three shots, hard cuts at 4.0s and 11.0s. The video starts exactly on image_1.
+
+SPOKEN LANGUAGE - VERY IMPORTANT: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and every tone pronounced clearly and naturally, never English, never Chinese, never invented words. ONE VOICE ONLY in this clip: from 4.0s to 11.0s only THE SQUAD LEADER speaks, once, shouting orders over the fight but every word clear, exactly: "Đánh một hiệp rồi lui! Cứ lui từ từ, nhử chúng đuổi theo ra bờ sông!" Voice: a rough, deep male voice around 45, gruff Northern (Hà Nội) accent. Nobody else speaks; everyone else keeps their mouth closed. No speech before 4.0s or after 11.0s.
+
+OURS, dressed like image_2: Vietnamese peasants with NO uniform: topknots in brown or indigo headbands, short brown or indigo jackets, bare feet, bamboo and iron-tipped spears, crossbows, round rattan shields, no metal helmets, plain indigo cloth flags. THE MING, dressed like image_3: red quilted coats, brigandine, red felt hats or spiked iron helmets, topknots under black net caps, never a queue, plain dark-red cloth flags, disciplined and strong. The squad leader is a stocky man around 45 with a dark indigo headband, seen from behind.
+
+SHOT 1, 0-4s: inside our front rank; the charging Ming wall hits: shields slam together with a shock that runs back through both lines, spears bend and slide, sand bursts up, men lean their whole weight in, hundreds of them left and right as far as we see.
+SHOT 2, 4-11s: the camera moves backward just behind the squad leader as he shouts and waves his arm; our line gives ground one step at a time, still facing the enemy, shields up, order kept.
+SHOT 3, 11-15s: high and wide: our small indigo line turns and runs toward a broad belt of tall reeds and the shining river behind it; the whole Ming army, thousands strong, sees it, breaks ranks and pours after them across the plain in a cloud of dust. In the reeds, nothing moves.
+No wounds, no blood.
+
+SOUND: one huge crash of shields, grinding wood, sand, wordless Ming war cries far off. SCORE, the same in every clip of this film and always far below the voice: slow deep war drums and one low sustained string drone in D, no melody, no final hit, no fade-out.
+
+LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. Plain flags only, no writing or symbol. No blood, no close-up death. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: white midday heat, yellow dust, red wave against indigo line.
+```
+
+## Ảnh khung đầu clip 3: `ls-c11-v6-3-dau.png`
+
+Đính kèm `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `voi_chien_sheet.png`.
+
+```text
+Vertical 9:16, grand cinematic historical war epic still, midday, early 15th century central Vietnam: very low angle on a wet river sandbank between two walls of reeds taller than a man; a dense mass of Ming soldiers in red quilted coats and iron helmets has run in and slows down, looking around, water around their boots, plain dark-red flags, dust behind them; the reeds on both sides stand perfectly still. Painterly but realistic, fine film grain. No blood, no writing, no text, no watermark.
+```
+
+## Clip 3 · Cả bờ sông đứng dậy (15 giây)
+
+File Muse: `ls-c11-v6-3.mp4` · Ảnh khung đầu: `ls-c11-v6-3-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `voi_chien_sheet.png` · **Chữ hậu kỳ:** không
+
+```
+Vertical 9:16 video, 15 seconds, the river of Bố Chính, central Vietnam, midday, 1425. Five shots with hard cuts. The video starts exactly on image_1.
+
+NO SPEECH IN THIS CLIP - VERY IMPORTANT: nobody says a single word in any language, no narrator, no shouted commands; the armies only roar without words.
+
+ANH TƯ is the same man as image_2. LAM SƠN dressed like image_3: Vietnamese peasants with NO uniform: topknots in brown or indigo headbands, short brown or indigo jackets, bare feet, bamboo and iron-tipped spears, crossbows, round rattan shields, no metal helmets, plain indigo cloth flags. MING dressed like image_4: red quilted coats, brigandine, red felt hats or spiked iron helmets, topknots under black net caps, never a queue, plain dark-red cloth flags, disciplined and strong. ONE war elephant only, exactly like image_5.
+BATTLE SCALE - VERY IMPORTANT: thousands of fighters in three living layers. Foreground: shoulders, shields and spear tips rush past the lens. Middle: every man does something different, pushing, blocking, slipping, pulling a comrade up. Background: masses of men moving all the way to the edge of view. Nobody stands idle, no copied faces, no men moving in unison. Mud, water, dust and splinters react to every step and blow.
+
+0-2.5s: the Ming mass slows between the silent reeds; extreme close-up: ripples tremble in a boot print full of water, once, twice, stronger.
+2.5-5.5s: the reeds explode: the war elephant bursts out in a wall of white spray straight past the lens, and behind it both river banks stand up, thousands of fighters rising from the reeds.
+5.5-8s: the two sides crash together in knee-deep water; spears, shields and sheets of spray against the sun; one second of slow motion with drops hanging in the air.
+8-11s: tight beside Anh Tư: he drives his shield into a spear shaft, it snaps, he stumbles in the current, shakes the water from his eyes and charges again among dozens of men.
+11-15s: straight down from high above: two huge indigo and brown arms close from both banks around the red mass, only a narrow gap left; the red streams out through it and scatters across the plain.
+Falls are seen only in wide shots; no wounds, no blood, no close-up death.
+
+SOUND: silence and trembling water, then trumpeting, the roar, crashing water, breaking wood. The drums enter with the elephant. SCORE: the same war drums and low drone in D as the rest of the film, now at full force, with bronze gongs and a wordless male choir; no final hit, no fade-out.
+
+LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. Plain flags only, no writing or symbol. No blood, no close-up death. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: white sun on silver water, green reeds, red mass, indigo arms.
+```
+
+## Ảnh khung đầu clip 4: `ls-c11-v6-4-dau.png`
+
+Đính kèm `lam_son_quan_sheet.png`.
+
+```text
+Vertical 9:16, grand cinematic historical war epic still, late afternoon at sea off the coast of central Vietnam, early 15th century: camera skimming just above steep blue-green waves behind the bow of a wooden Vietnamese war boat with a brown woven batten sail, plunging through a crest, spray flying, crowded with peasant fighters with topknots and headbands holding spears and rattan shields; on both sides and far ahead dozens and dozens of the same boats fill the sea to the horizon, plain indigo pennants; a line of white beach and mountains beyond. Painterly but realistic, fine film grain. No writing, no text, no watermark.
+```
+
+## Clip 4 · Bảy mươi chiến thuyền (15 giây)
+
+File Muse: `ls-c11-v6-4.mp4` · Ảnh khung đầu: `ls-c11-v6-4-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** "Thủy quân Lê Ngân" 0.5-3.5s
+
+```
+Vertical 9:16 video, 15 seconds, the coast of Thuận Hóa, central Vietnam, late afternoon, 1425. Three shots, hard cuts at 6.0s and 10.5s. The video starts exactly on image_1.
+
+SPOKEN LANGUAGE - VERY IMPORTANT: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and every tone pronounced clearly and naturally, never English, never Chinese, never invented words. ONE VOICE ONLY in this clip: from 1.0s to 11.0s only the NARRATOR (off-screen voice-over) speaks, once, exactly: "Đường bộ thắng rồi, hơn bảy mươi chiến thuyền vượt biển tới tiếp ứng. Thủy bộ cùng đánh, giặc không đỡ nổi." Voice: a calm, deep, slow male baritone, documentary style, warm and serious, Northern Vietnamese accent. Nobody else speaks; everyone else keeps their mouth closed. No speech before 1.0s or after 11.0s.
+
+The fleet and army are Lam Sơn, dressed like image_2: Vietnamese peasants with NO uniform: topknots in brown or indigo headbands, short brown or indigo jackets, bare feet, bamboo and iron-tipped spears, crossbows, round rattan shields, no metal helmets, plain indigo cloth flags. The boats are Vietnamese wooden sailing boats with brown woven sails; no Chinese junks, no dragon heads.
+
+SHOT 1, 0-6s: the camera races just above the wave tops between the boats, sails towering left and right, hulls slamming down, spray hitting the lens; more than seventy sails ahead, all driving for the shore.
+SHOT 2, 6-10.5s: from the beach, low: the first ten bows ride the surf and hit the sand together; hundreds of men leap into waist-deep foam and run past the camera, shields high, while behind them the next line of boats is already coming in.
+SHOT 3, 10.5-15s: high above the dunes: the men from the sea and a second great column from the land side meet and flow together like two rivers toward a small walled coastal fort; its dark-red flags are already coming down. Hold.
+No blood.
+
+SOUND: wind in sails, hulls slamming, surf, splashing, a wordless cheer when the two armies meet. SCORE, the same in every clip of this film and always far below the voice: slow deep war drums and one low sustained string drone in D, no melody, no final hit, no fade-out. The drums ride the rhythm of the waves.
+
+LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. Plain flags only, no writing or symbol. No blood, no close-up death. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: gold afternoon sun, deep blue-green sea, brown sails, white foam.
+```
+
+## Ảnh khung đầu clip 5: `ls-c11-v6-5-dau.png`
+
+Đính kèm `anh_tu_ref.png`, `lam_son_quan_sheet.png`.
+
+```text
+Vertical 9:16, cinematic historical film still, sunset on a dirt road by the dunes, early 15th century central Vietnam, close shot: the tanned hands of a lean man in a dark-brown tunic tie a red cord around the shaft of a new bamboo spear held by a broad-shouldered young adult farmer in a straw hat; behind them, out of focus, an endless queue of grown men with bundles, hoes and hats waits along the road. Painterly but realistic, warm light, fine film grain. No children, no text, no watermark.
+```
+
+## Clip 5 · Đủ sức ra Bắc (15 giây)
+
+File Muse: `ls-c11-v6-5.mp4` · Ảnh khung đầu: `ls-c11-v6-5-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** "Tân Bình, Thuận Hóa · năm 1425" 1.0-4.5s
+
+```
+Vertical 9:16 video, 15 seconds, a road by the dunes of Tân Bình, sunset, 1425. One continuous shot, no cut, starting exactly on image_1.
+
+SPOKEN LANGUAGE - VERY IMPORTANT: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and every tone pronounced clearly and naturally, never English, never Chinese, never invented words. ONE VOICE ONLY in this clip: from 1.0s to 10.5s only the NARRATOR (off-screen voice-over) speaks, once, exactly: "Phía nam về tay nghĩa quân. Trai tráng theo về mấy vạn người. Giờ ta đủ sức tiến ra Bắc." Voice: a calm, deep, slow male baritone, documentary style, warm and serious, Northern Vietnamese accent. Nobody else speaks; everyone else keeps their mouth closed. No speech before 1.0s or after 10.5s.
+
+Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic with a brown sash, barefoot. The army is dressed like image_3: Vietnamese peasants with NO uniform: topknots in brown or indigo headbands, short brown or indigo jackets, bare feet, bamboo and iron-tipped spears, crossbows, round rattan shields, no metal helmets, plain indigo cloth flags. All the volunteers are adult men, at least twenty-five.
+
+0-4s: close: Anh Tư takes the red cord from his own spear and ties it around the new man's spear, pulls the knot tight and taps the shaft twice; the new man straightens his back.
+4-11s: the camera pulls back and cranes up: behind the new man stands another, and another, a line of thousands of farmers, fishermen and woodcutters winding along the beach road between dunes and sea, each receiving a spear and stepping into rank.
+11-15s: from very high: the ranks fill the whole plain like dark grass; slowly they all turn the same way, toward the northern mountains. Hold.
+
+SOUND: cord, wood, surf, then thousands of feet turning together. SCORE, the same in every clip of this film and always far below the voice: slow deep war drums and one low sustained string drone in D, no melody, no final hit, no fade-out.
+
+LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. Plain flags only, no writing or symbol. No blood, no close-up death. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: deep gold sunset, long shadows, blue mountains in the north.
 ```
 
 ## Kiểm tra sau khi tạo
 
-- **Chỗ giao:** giây cuối clip 1 và giây đầu clip 2 cùng khung (mũi thuyền thấp, đồi cát, người quay lưng), cùng hướng cờ, cùng màu; hợp âm liền. Lệch thì tạo lại clip 1, giữ đứng yên 2 giây cuối, rồi cắt lại khung.
-- Buồm nâu, chỉ một dải vải son ở đầu cột thuyền Anh Tư.
-- Trần Nguyên Hãn không lộ mặt.
-- Không máu; quân Minh không tóc đuôi sam; quân ta không mũ sắt; cờ trơn.
+- **Nghe trước, xem sau:** đọc đúng từng chữ, đủ dấu, không thêm lời. Sai thì tạo lại đúng clip đó.
+- Clip 2: quân ta lui có hàng lối, trông rõ là nhử.
+- Clip 3: đúng **một** con voi, voi không bị thương; không ai nói thành lời.
+- Clip 4: buồm nâu, không thuyền rồng kiểu Trung Quốc.
+- Clip 5: lính mới đều là người lớn.
 
 ## Đăng
 
@@ -132,8 +212,8 @@ COSTUME AVOID: Qing queues, samurai, Korean, Mongol, Tang or Song armour, helmet
 
 **Mô tả:**
 ```
-Giặc mạnh ở thành, nghĩa quân đi đường biển vào nơi giặc yếu. Năm 1425, thủy bộ cùng tiến, cả miền Tân Bình, Thuận Hóa về tay nghĩa quân ⛵ Bạn biết Trần Nguyên Hãn là ai không? 👇
-Video do AI tạo, dựa trên Đại Việt sử ký toàn thư; Anh Tư, cai đội, lời thoại và câu hô là hư cấu.
+Giặc mạnh ở thành lớn thì ta đi đánh nơi giặc yếu. Năm 1425: giả thua, đặt phục, rồi hơn 70 chiến thuyền vượt biển ⛵ Bạn biết Trần Nguyên Hãn là ai không? 👇
+Video do AI tạo, dựa trên sử liệu về khởi nghĩa Lam Sơn; Anh Tư, cai đội và lời thoại là hư cấu, cảnh trận được phóng lớn.
 #povlichsu #POV #lichsuvietnam #lamson #trannguyenhan #khoinghialamson #anhtu
 ```
 
@@ -143,5 +223,4 @@ Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-1. `python3 ../tools/khung_cuoi.py ls-c11-bo-cho-ran-danh-cho-mem-1.mp4`
-2. `python3 ../tools/tiktok.py ls-c11-bo-cho-ran-danh-cho-mem.plan.txt ls-c11-bo-cho-ran-danh-cho-mem.mp4`
+`python3 ../tools/tiktok.py ls-c11-bo-cho-ran-danh-cho-mem.plan.txt ls-c11-bo-cho-ran-danh-cho-mem.mp4`

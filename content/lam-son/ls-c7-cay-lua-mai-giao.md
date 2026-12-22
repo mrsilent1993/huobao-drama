@@ -19,7 +19,7 @@
 - **Bỏ cảnh Nguyễn Trãi viết thư.** Cảnh đẹp nhưng không đẩy chuyện đi; chỗ đó dành cho việc sứ giả bị giữ, là lý do tập 9 có đánh nhau.
 - **Bỏ phơi sáng kép** ruộng chồng lò rèn: dễ ra hình rối. Thay bằng lò rèn soi bóng thật xuống mặt ruộng đêm.
 - **Bỏ tên Lê Trăn khỏi lời đọc**, đưa lên chữ trên hình, để Muse khỏi đọc sai.
-- **Để Muse đọc đúng tiếng Việt:** mỗi clip 15 giây chỉ một người nói một lần; câu thoại và lệnh đọc rõ dấu đặt ngay đầu prompt. Các prompt Lam Sơn bản 5 thiếu lệnh này. Đây là cách sửa hợp lý nhất em tìm được, **chưa kiểm chứng bằng clip thật**.
+- **Để Muse đọc đúng tiếng Việt:** mỗi clip 15 giây nhiều nhất một người nói một lần; câu thoại và lệnh đọc rõ dấu đặt ngay đầu prompt. Các prompt Lam Sơn bản 5 thiếu lệnh này. Đây là cách sửa hợp lý nhất em tìm được, **chưa kiểm chứng bằng clip thật**.
 
 ## Nối tập và lịch sử
 
@@ -41,9 +41,9 @@
 
 **Hook:** `Ngày cấy lúa / đêm mài giáo` · dự phòng: `Hàng lúa này / là hàng quân`
 
-**Ảnh cần có:** bốn ảnh khung đầu dưới đây, thêm `lam_son_quan_sheet.png`, `cai_doi_sheet.png`, `anh_tu_ref.png`, `minh_quan_sheet.png`. Bốn clip không nối khung với nhau, nên clip nào đọc sai chỉ cần tạo lại đúng clip đó.
+**Ảnh cần có:** bốn ảnh khung đầu dưới đây, thêm `lam_son_quan_sheet.png`, `cai_doi_sheet.png`, `anh_tu_ref.png`, `minh_quan_sheet.png`. Các clip không nối khung với nhau, nên clip nào đọc sai chỉ cần tạo lại đúng clip đó.
 
-**Nếu tạo bằng `useapi_muse.py` và trước đây đã chạy tập này:** thêm `--redo 1,2,3,4` ở lần đầu, để script không lấy lại clip 30 giây cũ.
+**Nếu tạo bằng `useapi_muse.py` và trước đây đã chạy tập này:** thêm `--redo` kèm số clip ở lần đầu (ví dụ `--clips 1 --redo 1`), để script không lấy lại clip 30 giây cũ.
 
 ## Ảnh khung đầu clip 1: `ls-c7-v6-1-dau.png`
 

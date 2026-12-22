@@ -42,3 +42,14 @@ Khối dùng chung (bản 5): `EPIC WAR LOCK`, `MUSIC`, `LL` (Lê Lợi **chỉ 
 - Tập không có trận và các tập nhỏ: giữ luật cũ (không nhạc nền, không cờ), chỉ đổi sang clip 30 giây.
 - Vua, tướng thật ở mọi tập: chỉ thấy xa hoặc sau lưng; được nói đủ dài, nhiều đoạn (xem luật 8, sửa 20/12).
 - Khung chuỗi: **18 tập chính + 18 tập nhỏ** (Anh chốt 19/12), xem `KE-HOACH-18-TAP-BAN-5.md`.
+
+## 4. Bản 6 (22/12/2026): thử từ tập 8
+
+Áp cho các tập lớn viết lại từ tập 8. Phần nào khác mục 1–2 ở trên thì theo mục này. **Chưa kiểm chứng bằng clip thật**; nếu giọng vẫn lỗi thì xem lại.
+
+- **Clip 15 giây**, mỗi clip một ý, nhiều nhất một người nói một lần. Tập thường 4 clip, tập trận 5 clip.
+- **Khóa tiếng Việt:** đoạn `SPOKEN LANGUAGE … VIETNAMESE ONLY` cùng câu thoại đặt ngay sau câu mở prompt.
+- **Mỗi clip có ảnh khung đầu riêng**, cắt thẳng, không nối khung. Clip nào lỗi thì tạo lại đúng clip đó.
+- **Tập có trận lớn (anh dặn 22/12):** sống động, quy mô hoành tráng. Có một clip đánh riêng **không lời**, khoảng 5 cú cắt, xen cận cảnh nhỏ (dây nỏ, giọt sương, bàn chân trong bùn) với toàn cảnh hàng nghìn quân; ba lớp tiền cảnh, trung cảnh, hậu cảnh đều chuyển động.
+- **Nói thẳng ai thắng, ai thua** ở clip sau trận.
+- **Tên riêng khó** đưa lên chữ trên hình, hạn chế trong lời đọc.

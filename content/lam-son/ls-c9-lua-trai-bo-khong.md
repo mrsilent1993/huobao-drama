@@ -1,18 +1,19 @@
-# Lam Sơn, tập 10: Lửa trại bỏ không (bản 6, tập trận, bốn clip 15 giây)
+# Lam Sơn, tập 10: Lửa trại bỏ không (bản 6, tập trận, năm clip 15 giây)
 
-**Đăng 19h tối thứ Sáu 8/1/2027 · 4 clip × 15 giây, khoảng 60 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+**Đăng 19h tối thứ Sáu 8/1/2027 · 5 clip × 15 giây, khoảng 75 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
 **Mạch truyện, mỗi clip một ý:**
 
 1. **Vấn đề:** giặc kéo đại quân tới Khả Lưu, chặn đường vào thành Nghệ An. Đánh thẳng thì thiệt quân.
 2. **Mưu:** ngày kéo cờ đánh trống, đêm đốt thật nhiều lửa, cho giặc tưởng quân ta còn đủ. Trong lúc đó người rút đi hết.
 3. **Giặc mắc mưu:** trại cháy, giặc tưởng ta chạy, đuổi vào khe núi. Anh Tư nằm phục, nín thở.
-4. **Ai thắng:** phục binh đổ ra, nghĩa quân thắng lớn, giặc lui về cố thủ thành Nghệ An.
+4. **Phục binh đổ ra (không lời):** từ một giọt sương trên đầu mũi tên tới hai sườn núi cùng đứng dậy.
+5. **Ai thắng:** nghĩa quân thắng lớn, giặc lui về cố thủ thành Nghệ An; lửa trại bỏ không vẫn cháy bên sông.
 
-- **Vật son:** lửa trại: đốt để lừa giặc ở clip 2, thành cột khói ở clip 3, còn cháy bên sông ở cuối clip 4.
-- **Cảnh đinh:** dãy lửa trại cháy sáng mà không còn người, bóng quân lặng lẽ rút sau lưng.
+- **Vật son:** lửa trại: đốt để lừa giặc ở clip 2, thành cột khói ở clip 3, vẫn cháy bên sông ở cuối clip 5.
+- **Cảnh đinh:** hai sườn núi cùng đứng dậy sau một giây im lặng.
 - **Máy quay:** bay ngang sông → trôi ngang dọc dãy lửa → máy gần như đứng yên, đổi nét từ Anh Tư xuống khe núi → thấp trong khe rồi cẩu lên.
-- **Tập trận:** trống trận và một nốt trầm giữ giống nhau ở cả bốn clip; cờ trơn; không hài, không máu.
+- **Tập trận:** trống trận và một nốt trầm giữ giống nhau ở các clip; cờ trơn; không hài, không máu.
 - **Nhân vật thật:** Lê Lợi chỉ thấy sau lưng.
 
 **Đổi so với bản 5 (22/12/2026; bản cũ còn trong lịch sử git):**
@@ -20,11 +21,12 @@
 - **Sửa lỗi sử của em:** bản cũ nói giặc tới "cứu Trà Lân" rồi tan ở Bồ Ải. Sai: Cầm Bành ở Trà Lân đã hàng **trước** trận Khả Lưu. Mọi câu nối với Trà Lân đã bỏ.
 - **Nguyễn Chích bàn vào Nghệ An** chuyển sang tập 9, đúng lúc của nó. Bản cũ để ông bàn "vào Nghệ An" khi quân đã ở Nghệ An rồi.
 - **Bỏ bè vượt sông và voi:** em chưa đủ nguồn cho hai chi tiết này ở trận Bồ Ải, mà bỏ đi thì mưu lửa trại rõ hơn.
-- **Để Muse đọc đúng tiếng Việt:** mỗi clip 15 giây chỉ một người nói một lần; câu thoại và lệnh đọc rõ dấu đặt ngay đầu prompt. Các prompt Lam Sơn bản 5 thiếu lệnh này. Đây là cách sửa hợp lý nhất em tìm được, **chưa kiểm chứng bằng clip thật**.
+- **Thêm một clip đánh lớn không lời** (anh dặn 22/12): trận sống động, quy mô lớn, xen cận cảnh nhỏ với toàn cảnh hàng nghìn quân. Tập dài khoảng 75 giây.
+- **Để Muse đọc đúng tiếng Việt:** mỗi clip 15 giây nhiều nhất một người nói một lần; câu thoại và lệnh đọc rõ dấu đặt ngay đầu prompt. Các prompt Lam Sơn bản 5 thiếu lệnh này. Đây là cách sửa hợp lý nhất em tìm được, **chưa kiểm chứng bằng clip thật**.
 
 ## Nối tập và lịch sử
 
-**Nối tập:** Tối qua: Về núi cũ, đánh trận mới (Đa Căng). **Chờ anh quyết thứ tự:** đúng sử thì chuyện Trà Lân (đang là tập 11) phải đứng trước tập này. Lời tập này không nhắc Trà Lân, nên đặt ở vị trí 10 hay 11 đều dùng được.
+**Nối tập:** Tối qua: Về núi cũ, đánh trận mới (Đa Căng). Mai (9/1): Chính 11 "Thư dụ Cầm Bành". **Chờ anh quyết thứ tự:** đúng sử thì tập 11 (Trà Lân) phải đứng trước tập này. Lời hai tập không nhắc tới nhau nên đổi chỗ được ngay.
 
 **Lịch sử:**
 
@@ -40,13 +42,14 @@
 | 1 | Flycam sáng sớm qua sông Lam: từ trại nhỏ của nghĩa quân bay ngang sang trại giặc mênh mông chặn kín con đường | Dẫn chuyện | Giặc kéo đại quân tới Khả Lưu, chặn đường vào thành Nghệ An. Đánh thẳng thì thiệt quân, phải dùng mưu. | 21 |
 | 2 | ⚔ Từ sau lưng Lê Lợi, máy trôi ngang dọc dãy lửa trại; càng đi càng vắng, sau lửa là hàng quân lặng lẽ rút vào rừng | Lê Lợi (quay lưng) | Ban ngày cứ kéo cờ, đánh trống. Đêm đến đốt lửa cho nhiều, để giặc tưởng ta còn ở cả đây. | 21 |
 | 3 | ⚔ Anh Tư nằm phục trong dương xỉ trên sườn khe; đổi nét xuống đoàn quân đỏ đang chui vào khe, xa xa cột khói trại cháy | Anh Tư | Giặc thấy trại cháy, tưởng ta bỏ chạy. Nó đuổi theo kìa. Nằm yên, chờ nó vào hết khe núi. | 20 |
-| 4 | ⚔ Trong khe núi: hai sườn cùng đứng dậy, tên nỏ rợp trời → quân ta tràn xuống, đội hình đỏ vỡ → cẩu lên: giặc chạy về thành xa, bên sông lửa trại vẫn cháy | Dẫn chuyện | Phục binh bốn phía đổ ra. Nghĩa quân thắng lớn ở Bồ Ải. Giặc lui về cố thủ thành Nghệ An. | 21 |
+| 4 | ⚔ Không lời: một giây im, giọt sương rơi khỏi mũi tên → hai sườn cùng đứng dậy → mưa tên → Anh Tư lao xuống dốc → từ trên cao, dòng đỏ bị cắt vụn | (không lời) | trận đánh, tiếng hò, trống |  |
+| 5 | Thấp giữa khe đầy cờ chàm → máy cẩu lên cao: giặc chạy về tòa thành xa; ngoái lại bờ sông, lửa trại bỏ không vẫn cháy | Dẫn chuyện | Giặc lọt vào ổ phục, tan vỡ ở Bồ Ải. Nghĩa quân thắng lớn. Giặc lui về cố thủ thành Nghệ An. | 22 |
 
 **Hook:** `Lửa vẫn cháy / người đi phục` · dự phòng: `Trại cháy sáng / không một ai`
 
-**Ảnh cần có:** bốn ảnh khung đầu dưới đây, thêm `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `anh_tu_ref.png`. Bốn clip không nối khung với nhau, nên clip nào đọc sai chỉ cần tạo lại đúng clip đó.
+**Ảnh cần có:** năm ảnh khung đầu dưới đây, thêm `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `anh_tu_ref.png`. Các clip không nối khung với nhau, nên clip nào đọc sai chỉ cần tạo lại đúng clip đó.
 
-**Nếu tạo bằng `useapi_muse.py` và trước đây đã chạy tập này:** thêm `--redo 1,2,3,4` ở lần đầu, để script không lấy lại clip 30 giây cũ.
+**Nếu tạo bằng `useapi_muse.py` và trước đây đã chạy tập này:** thêm `--redo` kèm số clip ở lần đầu (ví dụ `--clips 1 --redo 1`), để script không lấy lại clip 30 giây cũ.
 
 ## Ảnh khung đầu clip 1: `ls-c9-v6-1-dau.png`
 
@@ -73,7 +76,7 @@ THE POINT OF THE SHOT: our camp is small, theirs is enormous and sits exactly on
 4-11s: one smooth steady flight across the river. The mist parts and the Ming camp keeps growing: a long timber palisade, watchtowers, row after row of tents, hundreds of dark-red flags, dense ranks drilling, filling the whole valley floor from the river to the cliffs.
 11-15s: the camera slows and stops above the camp: beyond it the single road squeezed between cliff and river is completely blocked by barricades and troops. Hold.
 
-SOUND: wind, river, distant marching feet and Ming camp drums. SCORE, the same in all four clips of this film and always far below the voice: slow deep war drums and one low sustained string drone in D, no melody, no final hit, no fade-out.
+SOUND: wind, river, distant marching feet and Ming camp drums. SCORE, the same in every clip of this film and always far below the voice: slow deep war drums and one low sustained string drone in D, no melody, no final hit, no fade-out.
 
 LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. Plain flags only, no writing or symbol. No blood, no close-up death. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: jade river, pale mist, dark-red flags against green mountains.
 ```
@@ -103,7 +106,7 @@ THE TRICK: many fires, almost no people. From across the river it looks like a f
 4-12s: the camera drifts slowly sideways to the right, away from him, along the line of fires. The second fire has one man feeding it. The third, fourth and fifth burn high with nobody around, only empty shelters and flags. Behind the fires, in the dark, a long silent file of men with spears wrapped in cloth walks away into the forest.
 12-15s: the camera stops at the last fire. The last man of the file looks back once and disappears between the trees. The empty camp blazes. Hold.
 
-SOUND: crackling fires, the river, soft bare feet, no other human sound. SCORE, the same in all four clips of this film and always far below the voice: slow deep war drums and one low sustained string drone in D, no melody, no final hit, no fade-out. Here the drums are only a slow heartbeat.
+SOUND: crackling fires, the river, soft bare feet, no other human sound. SCORE, the same in every clip of this film and always far below the voice: slow deep war drums and one low sustained string drone in D, no melody, no final hit, no fade-out. Here the drums are only a slow heartbeat.
 
 LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. Plain flags only, no writing or symbol. No blood, no close-up death. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: black night, bright orange fires, cold blue forest.
 ```
@@ -133,36 +136,69 @@ TENSION: nothing happens yet; the trap is about to close.
 5-11s: the focus shifts smoothly from his face down to the road: a long Ming column in red hurries into the pass, spears, helmets and dark-red flags, more and more, filling the road from end to end.
 11-15s: the focus returns to Anh Tư. His hand closes tightly around the spear shaft. In the ferns all around him, dozens of other muddy faces and crossbows we had not noticed become visible. Nobody moves. Hold.
 
-SOUND: hundreds of hurried feet and jingling armour far below, dripping leaves; after 11s even the birds go silent. SCORE, the same in all four clips of this film and always far below the voice: slow deep war drums and one low sustained string drone in D, no melody, no final hit, no fade-out. Here the drums are only a slow heartbeat and stop completely at 13s, leaving only the drone.
+SOUND: hundreds of hurried feet and jingling armour far below, dripping leaves; after 11s even the birds go silent. SCORE, the same in every clip of this film and always far below the voice: slow deep war drums and one low sustained string drone in D, no melody, no final hit, no fade-out. Here the drums are only a slow heartbeat and stop completely at 13s, leaving only the drone.
 
 LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. Plain flags only, no writing or symbol. No blood, no close-up death. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: cold grey-green dawn, wet ferns, red column below.
 ```
 
 ## Ảnh khung đầu clip 4: `ls-c9-v6-4-dau.png`
 
-Đính kèm `lam_son_quan_sheet.png`, `minh_quan_sheet.png`.
+Đính kèm `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`.
 
 ```text
 Vertical 9:16, grand cinematic historical war epic still, low angle on the floor of a narrow mountain pass at first light, early 15th century north-central Vietnam: a dense column of Ming soldiers in red quilted coats, brigandine and spiked iron helmets with topknots under black net caps, plain dark-red flags, has stopped on the dirt road and looks up; on both sides steep slopes thick with ferns and trees rise into mist, seemingly empty. Painterly but realistic, fine film grain. No blood, no writing on flags, no text, no watermark.
 ```
 
-## Clip 4 · Phục binh bốn phía (15 giây)
+## Clip 4 · Hai sườn núi đứng dậy (15 giây)
 
-File Muse: `ls-c9-v6-4.mp4` · Ảnh khung đầu: `ls-c9-v6-4-dau.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** không
+File Muse: `ls-c9-v6-4.mp4` · Ảnh khung đầu: `ls-c9-v6-4-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** không
 
 ```
-Vertical 9:16 video, 15 seconds, the narrow pass of Bồ in Nghệ An, first light, 1424. Two shots, one hard cut at 9.0s. The video starts exactly on image_1.
+Vertical 9:16 video, 15 seconds, the narrow pass of Bồ in Nghệ An, first light, 1424. Five shots with hard cuts. The video starts exactly on image_1.
 
-SPOKEN LANGUAGE - VERY IMPORTANT: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and every tone pronounced clearly and naturally, never English, never Chinese, never invented words. ONE VOICE ONLY in this clip: from 5.0s to 14.2s only the NARRATOR (off-screen voice-over) speaks, once, exactly: "Phục binh bốn phía đổ ra. Nghĩa quân thắng lớn ở Bồ Ải. Giặc lui về cố thủ thành Nghệ An." Voice: a calm, deep, slow male baritone, documentary style, warm and serious, Northern Vietnamese accent. Nobody else speaks; the armies only roar without words. No speech before 5.0s or after 14.2s.
+NO SPEECH IN THIS CLIP - VERY IMPORTANT: nobody says a single word in any language, no narrator, no shouted commands; the armies only roar without words.
 
-AMBUSHERS on the slopes, dressed like image_2: Vietnamese peasants with NO uniform: topknots in brown or indigo headbands, short brown or indigo jackets, bare feet, bamboo and iron-tipped spears, crossbows, round rattan shields, no metal helmets, plain indigo cloth flags. The column on the road, dressed like image_3: red quilted coats, brigandine, red felt hats or spiked iron helmets, topknots under black net caps, never a queue, plain dark-red cloth flags, disciplined and strong.
+ANH TƯ is the same man as image_2. AMBUSHERS dressed like image_3: Vietnamese peasants with NO uniform: topknots in brown or indigo headbands, short brown or indigo jackets, bare feet, bamboo and iron-tipped spears, crossbows, round rattan shields, no metal helmets, plain indigo cloth flags. THE COLUMN dressed like image_4: red quilted coats, brigandine, red felt hats or spiked iron helmets, topknots under black net caps, never a queue, plain dark-red cloth flags, disciplined and strong.
+BATTLE SCALE - VERY IMPORTANT: thousands of fighters in three living layers. Foreground: shoulders, shields and spear tips rush past the lens. Middle: every man does something different, pushing, blocking, slipping, pulling a comrade up. Background: masses of men moving all the way to the edge of view. Nobody stands idle, no copied faces, no men moving in unison. Mud, water, dust and splinters react to every step and blow.
 
-SHOT 1, 0-9s: low on the road inside the halted Ming column. For one second, silence. Then both green slopes stand up at once: hundreds of Lam Sơn fighters rise out of the ferns with a huge wordless roar. Slow motion as a dark sheet of crossbow bolts crosses the sky above the road; real speed returns and the fighters pour down from both sides. In a wide view the red column bends, breaks and runs back, flags and shields falling in the dust. No single death is shown.
-SHOT 2, 9-15s: hard cut, the camera cranes steadily up out of the pass. Below, the Lam Sơn men hold the whole road with their indigo flags raised. Far ahead a thin broken line of red flees toward a large walled city on the plain. Behind, on the river bank, the abandoned campfires are still burning, mirrored in the water. Hold.
+0-2s: total silence. The halted red column on the road looks up at empty green slopes; then an extreme close-up: one dewdrop hangs on the tip of a crossbow bolt among wet ferns, and falls.
+2-5s: very wide from the road: both mountainsides stand up at once, thousands of fighters rising out of the ferns from the road to the ridge, with one gigantic wordless roar that shakes the leaves.
+5-7.5s: from behind the archers high on the slope: a dark cloud of bolts leaves together and falls into the pass; shields fly up below like scales.
+7.5-11s: racing downhill beside Anh Tư: ferns whip the lens, bare feet skid on wet earth, men leap over roots on every side; they hit the column and the first shields go down in the mud.
+11-15s: straight down from high above: the long red column fills the pass like a river, and streams of indigo and brown cut across it in many places at once, breaking it into pieces; the rear turns and runs back through the dust.
+Falls are seen only in wide shots; no wounds, no blood, no close-up death.
 
-SOUND: one second of silence, then the roar, the hiss of bolts, shields and running feet; everything drops well below the voice from 5s. SCORE, the same in all four clips of this film and always far below the voice: slow deep war drums and one low sustained string drone in D, no melody, no final hit, no fade-out. The drums burst to full force with the roar and calm down after 9s; a wordless male choir only after 14.2s.
+SOUND: silence and one drop, then the roar, hissing bolts, a rolling crash of shields, running feet. The drums enter only with the roar. SCORE: the same war drums and low drone in D as the rest of the film, now at full force, with bronze gongs and a wordless male choir; no final hit, no fade-out.
 
-LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. Plain flags only, no writing or symbol. No blood, no close-up death. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: cold dawn mist turning to first gold, red against indigo, small orange fires by the river.
+LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. Plain flags only, no writing or symbol. No blood, no close-up death. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: cold green dawn, white mist, red column, dust catching the first gold light.
+```
+
+## Ảnh khung đầu clip 5: `ls-c9-v6-5-dau.png`
+
+Đính kèm `lam_son_quan_sheet.png`.
+
+```text
+Vertical 9:16, grand cinematic historical film still, early morning in a narrow mountain pass after a battle, early 15th century north-central Vietnam: rows of Vietnamese peasant fighters with topknots, headbands, spears and rattan shields, seen from behind, stand across the whole dirt road raising plain indigo flags; abandoned plain dark-red flags, helmets and shields lie on the ground; golden sunbeams through dust and mist. Painterly but realistic, fine film grain. No bodies, no blood, no writing on flags, no text, no watermark.
+```
+
+## Clip 5 · Lửa vẫn cháy (15 giây)
+
+File Muse: `ls-c9-v6-5.mp4` · Ảnh khung đầu: `ls-c9-v6-5-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** không
+
+```
+Vertical 9:16 video, 15 seconds, the pass of Bồ in Nghệ An, early morning after the battle, 1424. One continuous shot, no cut, starting exactly on image_1.
+
+SPOKEN LANGUAGE - VERY IMPORTANT: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and every tone pronounced clearly and naturally, never English, never Chinese, never invented words. ONE VOICE ONLY in this clip: from 1.0s to 10.8s only the NARRATOR (off-screen voice-over) speaks, once, exactly: "Giặc lọt vào ổ phục, tan vỡ ở Bồ Ải. Nghĩa quân thắng lớn. Giặc lui về cố thủ thành Nghệ An." Voice: a calm, deep, slow male baritone, documentary style, warm and serious, Northern Vietnamese accent. Nobody else speaks; everyone else keeps their mouth closed. No speech before 1.0s or after 10.8s.
+
+The victors are dressed like image_2: Vietnamese peasants with NO uniform: topknots in brown or indigo headbands, short brown or indigo jackets, bare feet, bamboo and iron-tipped spears, crossbows, round rattan shields, no metal helmets, plain indigo cloth flags.
+
+0-4s: low behind the front rank; hundreds of men raise spears and flags; one man lifts a fallen dark-red flag from the mud, looks at it and lays it down.
+4-10s: the camera cranes steadily up out of the pass above the crowded road, higher than the cliffs. Far ahead a thin broken line of red hurries across the plain toward a large walled city, and its gates close behind the first of them.
+10-15s: still rising, the camera turns gently back toward the river. On the bank stands the empty camp, its long row of campfires still burning with nobody around, mirrored in the water. Slow to a stop and hold.
+
+SOUND: a tired cheer without words, wind in flags, then the river and a faint crackle of fires. SCORE, the same in every clip of this film and always far below the voice: slow deep war drums and one low sustained string drone in D, no melody, no final hit, no fade-out.
+
+LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. Plain flags only, no writing or symbol. No blood, no close-up death. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: first gold light through dust, blue river, small orange fires.
 ```
 
 ## Kiểm tra sau khi tạo
@@ -171,7 +207,8 @@ LOOK: cinematic historical film, realistic with a slightly painterly concept-art
 - Clip 1: trại ta nhỏ, trại giặc lớn hơn hẳn và nằm trên con đường.
 - Clip 2: ba đống lửa cuối không có người; không thấy mặt Lê Lợi.
 - Clip 3: Anh Tư nói rõ tiếng, không thì thào mất dấu; có cột khói ở xa.
-- Clip 4: lời bắt đầu từ giây 5, sau tiếng hò; cuối clip thấy giặc chạy và lửa trại còn cháy.
+- Clip 4: có một giây im lặng thật; quân ta đứng dậy kín cả hai sườn; không ai nói thành lời.
+- Clip 5: thấy giặc chạy vào thành xa và lửa trại còn cháy.
 - Quân Minh không tóc đuôi sam; quân ta không mũ sắt; cờ trơn.
 
 ## Đăng
