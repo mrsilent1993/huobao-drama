@@ -1,7 +1,7 @@
 # La Mã tập 27 (Trận đánh 4): Hatra, thành sa mạc đánh bại Trajan, năm 117 (20 giây, một cú máy liền)
 
 **Chữ mở (0–2,6 giây, hậu kỳ chèn):** The city that beat Trajan?\NFlies.  
-**Chữ kết (3,5 giây cuối):** Hatra, 117 AD.\NRome never took it.  
+**Chữ kết (3,5 giây cuối):** Hatra, 117 AD.\NTrajan never took it.  
 **Nhãn:** "AI-generated" nhỏ ở góc suốt video (hậu kỳ chèn).
 
 ## Lời (80% tiếng Anh giọng lính trầm, 20% khẩu lệnh Latin)
@@ -98,7 +98,7 @@ Hatra, 117 AD. Trajan, conqueror of Dacia, besieges a small desert city.
 
 What stops him: brutal heat, no water, flies in every cup, then thunder and hail. (Cassius Dio)
 
-Rome never took Hatra.
+Trajan never took Hatra.
 
 Would you have stayed?
 
@@ -109,6 +109,7 @@ AI-generated
 
 - **A** · Trajan vây Hatra năm 117 và thất bại; Cassius Dio (68.31) kể nắng nóng, thiếu nước, ruồi bu vào đồ ăn thức uống, sấm sét, mưa đá, cầu vồng.
 - **A** · Septimius Severus cũng vây Hatra hai lần (198–199) và thất bại.
+- **B** · Không ghi "Rome never took it": sau này Hatra có thời là đồng minh hoặc chư hầu của La Mã (những năm 230). Nắng nóng là suy từ địa hình sa mạc, Dio chương 31 nói rõ ruồi, sấm, mưa đá.
 - **B** · Tường thành Hatra hình tròn; quy mô và hình dạng năm 117 là tái hiện từ khảo cổ thời sau.
 - **C** · Hài nhắm vào lính La Mã, không chế giễu người Hatra.
 - **B** · Khẩu lệnh Latin: nghĩa từ đúng (*scuta* = khiên (giơ khiên lên)), nhưng câu hô chính xác không được ghi lại; là dựng lại hợp lý.

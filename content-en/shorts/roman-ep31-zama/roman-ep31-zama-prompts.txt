@@ -1,0 +1,36 @@
+===== BACKUP CLIP 1 (roman-ep31-zama-1.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), in the front of Scipio's army on the plain of Zama in North Africa, 202 BC, facing Hannibal's elephants.
+
+0-3s: Mid-action: the ground shakes; pebbles jump beside the POV sandals; the POV hands tighten on the rim of a large oval shield.
+3-7s: The view lifts: a line of eighty war elephants charges across a dusty plain straight toward the POV, growing huge, dust towering behind them.
+7-10s: All along the Roman line, bronze trumpets and horns blare at once; soldiers beat their shields; some elephants shy and swerve away.
+
+Camera: Handheld first-person low, then at eye level, trembling with the ground. Hard African sun; dust from the elephants' feet.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+AUDIO (spoken lines, sound only):
+- 0.5-3s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "Eighty elephants. Straight at us."
+- 6.5-7.5s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else: "Tubae!"
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+
+===== BACKUP CLIP 2 (roman-ep31-zama-2.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), in the front of Scipio's army on the plain of Zama in North Africa, 202 BC, facing Hannibal's elephants. Continue seamlessly from the attached start frame.
+
+0-3s: The whole block of soldiers steps smartly aside together, and a wide straight lane opens through the army.
+3-6s: A giant elephant thunders past down the empty lane, an arm's length from the POV, wind and dust whipping, touching no one.
+6-10s: The camera rises from behind the POV shoulder: an immense army standing in blocks with straight lanes between them, elephants running harmlessly down the lanes and out the back.
+
+Camera: First-person at eye level, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows. No weapon ever strikes anyone; crowds stay far and soft in haze.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+AUDIO (spoken lines, sound only):
+- 0.3-2.8s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "The plan? Step to the side."
+- 6.5-9s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "I can't believe that worked."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).

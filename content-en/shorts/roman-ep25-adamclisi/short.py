@@ -44,7 +44,7 @@ SHORT = {'slug': 'roman-ep25-adamclisi',
          '\n'
          'Sarmatian cavalry: horses and riders covered in scale armour.\n'
          '\n'
-         'After the fighting, Trajan built a huge monument at Adamclisi. You can still visit it.\n'
+         'Afterwards Trajan built a huge monument at Adamclisi. A rebuilt version stands there today.\n'
          '\n'
          'Would you hold the bank?\n'
          '\n'
@@ -54,6 +54,7 @@ SHORT = {'slug': 'roman-ep25-adamclisi',
              '**A** · Cột Trajan khắc tháp canh có đuốc tín hiệu dọc sông Danube.',
              '**A** · Đài Tropaeum Traiani ở Adamclisi (Romania), dựng năm 109; bản dựng lại năm 1977 đứng cạnh tàn '
              'tích gốc.',
+             '**B** · Có sử liệu kể mặt băng vỡ dưới sức nặng của quân vượt sông; clip không quay cảnh này.',
              '**B** · Việc vượt sông trên mặt băng và diễn biến trận là suy từ hình khắc và Cassius Dio; chi tiết '
              'còn tranh cãi.',
              '**B** · Bàn thờ ở Adamclisi khắc tên lính tử trận, khoảng 3.800 người theo ước tính; clip không nêu.',

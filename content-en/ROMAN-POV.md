@@ -72,6 +72,15 @@ Còn lại: 24 Đèn hải đăng và cảng Trajan ở Portus · Cần cẩu ch
 
 Thứ tự đăng theo thời gian: 24 → 25 → 26 → 28 (năm 116) → 27 (năm 117, khép mạch bằng thất bại).
 
+### Mạch Trận nổi tiếng (làm 22/12/2026; mỗi trận một người lính khác)
+| # | Thư mục | Nội dung | Trạng thái |
+|---|---|---|---|
+| 29 | `shorts/roman-ep29-mylae/` | Mylae 260 TCN: mang cầu ra biển | Có prompt |
+| 30 | `shorts/roman-ep30-oxen/` | Hannibal và 2.000 con bò đeo đuốc, 217 TCN | Có prompt |
+| 31 | `shorts/roman-ep31-zama/` | Zama 202 TCN: 80 con voi, bước sang bên | Có prompt |
+| 32 | `shorts/roman-ep32-alesia/` | Alesia 52 TCN: hai bức tường | Có prompt |
+| 33 | `shorts/roman-ep33-teutoburg/` | Rừng Teutoburg năm 9, dừng trước trận phục kích | Có prompt |
+
 ### Mạch 4: Đời thường ở Rome (8)
 25 Ở nhà tập thể insula tầng 5 · 26 Nhà vệ sinh công cộng ngồi chung · 27 Quán ăn đường phố (thermopolium) · 28 Chợ Trajan · 29 Nhà tắm công cộng · 30 Xe chở hàng chỉ được vào thành ban đêm · 31 Đội cứu hỏa vigiles · 32 Xem đua xe ở Circus Maximus
 

@@ -98,7 +98,7 @@ Winter 101 AD. The Danube freezes, and Rome's enemies ride straight across it.
 
 Sarmatian cavalry: horses and riders covered in scale armour.
 
-After the fighting, Trajan built a huge monument at Adamclisi. You can still visit it.
+Afterwards Trajan built a huge monument at Adamclisi. A rebuilt version stands there today.
 
 Would you hold the bank?
 
@@ -110,6 +110,7 @@ AI-generated
 - **A** · Mùa đông 101–102, quân Dacia và kỵ binh Roxolani (Sarmatia) đánh sang tỉnh Moesia; Cột Trajan khắc kỵ binh Sarmatia, người và ngựa đều mặc giáp vảy.
 - **A** · Cột Trajan khắc tháp canh có đuốc tín hiệu dọc sông Danube.
 - **A** · Đài Tropaeum Traiani ở Adamclisi (Romania), dựng năm 109; bản dựng lại năm 1977 đứng cạnh tàn tích gốc.
+- **B** · Có sử liệu kể mặt băng vỡ dưới sức nặng của quân vượt sông; clip không quay cảnh này.
 - **B** · Việc vượt sông trên mặt băng và diễn biến trận là suy từ hình khắc và Cassius Dio; chi tiết còn tranh cãi.
 - **B** · Bàn thờ ở Adamclisi khắc tên lính tử trận, khoảng 3.800 người theo ước tính; clip không nêu.
 - **B** · Khẩu lệnh Latin: nghĩa từ đúng (*ignem* = lửa (đốt lửa lên)), nhưng câu hô chính xác không được ghi lại; là dựng lại hợp lý.

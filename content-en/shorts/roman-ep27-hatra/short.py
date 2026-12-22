@@ -37,12 +37,12 @@ SHORT = {'slug': 'roman-ep27-hatra',
            {'clip': 2, 't': (3, 5), 'lang': 'en', 'text': 'Hail. In the desert.'},
            {'clip': 2, 't': (6.5, 9.5), 'lang': 'en', 'text': "We're leaving. The city won."}],
  'hook': 'The city that beat Trajan?\\NFlies.',
- 'end_text': 'Hatra, 117 AD.\\NRome never took it.',
+ 'end_text': 'Hatra, 117 AD.\\NTrajan never took it.',
  'post': 'Hatra, 117 AD. Trajan, conqueror of Dacia, besieges a small desert city.\n'
          '\n'
          'What stops him: brutal heat, no water, flies in every cup, then thunder and hail. (Cassius Dio)\n'
          '\n'
-         'Rome never took Hatra.\n'
+         'Trajan never took Hatra.\n'
          '\n'
          'Would you have stayed?\n'
          '\n'
@@ -50,6 +50,8 @@ SHORT = {'slug': 'roman-ep27-hatra',
  'sources': ['**A** · Trajan vây Hatra năm 117 và thất bại; Cassius Dio (68.31) kể nắng nóng, thiếu nước, ruồi bu '
              'vào đồ ăn thức uống, sấm sét, mưa đá, cầu vồng.',
              '**A** · Septimius Severus cũng vây Hatra hai lần (198–199) và thất bại.',
+             '**B** · Không ghi "Rome never took it": sau này Hatra có thời là đồng minh hoặc chư hầu của La Mã '
+             '(những năm 230). Nắng nóng là suy từ địa hình sa mạc, Dio chương 31 nói rõ ruồi, sấm, mưa đá.',
              '**B** · Tường thành Hatra hình tròn; quy mô và hình dạng năm 117 là tái hiện từ khảo cổ thời sau.',
              '**C** · Hài nhắm vào lính La Mã, không chế giễu người Hatra.',
              '**B** · Khẩu lệnh Latin: nghĩa từ đúng (*scuta* = khiên (giơ khiên lên)), nhưng câu hô chính xác không '

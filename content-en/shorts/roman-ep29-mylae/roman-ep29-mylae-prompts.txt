@@ -1,0 +1,36 @@
+===== BACKUP CLIP 1 (roman-ep29-mylae-1.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), on the deck of a Roman oared warship off Sicily, 260 BC, as the fleet closes with Carthaginian ships.
+
+0-3s: Mid-action: the POV hands strain on a thick rope; the rope holds up a long wooden boarding bridge standing upright against a pole at the bow, a heavy iron spike like a bird's beak under its tip.
+3-7s: Spray bursts over the bow; rows of oars beat the sea on both sides; dozens of Roman warships advance in line, each with the same strange upright bridge.
+7-10s: A Carthaginian warship looms close, its crew staring up at the bridge in confusion.
+
+Camera: Handheld first-person at eye height, swaying with the deck. Hard sea sun from the side; salt spray from the bow.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+AUDIO (spoken lines, sound only):
+- 0.5-3s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "I'm a farmer. I hate boats."
+- 7-9.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "So we brought a bridge."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+
+===== BACKUP CLIP 2 (roman-ep29-mylae-2.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), on the deck of a Roman oared warship off Sicily, 260 BC, as the fleet closes with Carthaginian ships. Continue seamlessly from the attached start frame.
+
+0-3s: The POV lets the rope go: the bridge swings down and slams onto the other deck, the iron spike biting into the planks; both ships jolt and lock together.
+3-6s: Roman soldiers with raised oval shields hurry across the bridge two by two; the other crew backs away with open hands.
+6-10s: The camera rises from behind the POV shoulder: a vast blue sea filled with more than two hundred warships, pairs of ships locked together by bridges, the coast of Sicily behind.
+
+Camera: First-person at eye level, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows. No weapon ever strikes anyone; crowds stay far and soft in haze.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+AUDIO (spoken lines, sound only):
+- 0.2-1.2s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else: "Demittite!"
+- 6.5-9s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "Now it's a land battle."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).

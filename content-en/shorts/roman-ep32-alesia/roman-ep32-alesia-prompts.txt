@@ -1,0 +1,36 @@
+===== BACKUP CLIP 1 (roman-ep32-alesia-1.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), building Caesar's siege lines around the hilltop town of Alesia in Gaul, 52 BC.
+
+0-3s: Mid-action: the POV hands ram a sharpened stake into the top of a fresh earth rampart and pound it with a mallet.
+3-7s: The view lifts: across the valley a fortified town stands on a high flat hill; the Roman wall with wooden towers curves away around it in both directions, thousands digging.
+7-10s: The POV turns round to face the open country behind; soldiers there are already marking out a second wall facing the other way.
+
+Camera: Handheld first-person close on the hands, then a slow turn. Hard summer sun from the side; dust from the digging.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+AUDIO (spoken lines, sound only):
+- 0.5-2.5s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "One wall to trap them."
+- 4-5s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else: "Properate!"
+- 7-9.8s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "One wall because their friends are coming."
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+
+===== BACKUP CLIP 2 (roman-ep32-alesia-2.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), building Caesar's siege lines around the hilltop town of Alesia in Gaul, 52 BC. Continue seamlessly from the attached start frame.
+
+0-4s: The camera starts to rise from behind the POV shoulder, time-lapse: the second wall, its ditches and towers race outward and close into a giant outer ring.
+4-7s: Time slows: between the two rings, tiny Roman soldiers man both walls, half facing in, half facing out.
+7-10s: High wide view: the hill town inside two enormous rings of walls, and on the far hills a huge relief army appears as a dark line in the haze.
+
+Camera: Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Time-lapse inside the shot, done right: the camera keeps moving smoothly while clouds race and the structure is built piece by piece; nothing morphs; then time slows back to real speed. Golden hour: sun just above the horizon, warm amber light raking sideways, long directional shadows. No weapon ever strikes anyone; crowds stay far and soft in haze.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+AUDIO (spoken lines, sound only):
+- 6.5-9s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "So who's trapped now?"
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).

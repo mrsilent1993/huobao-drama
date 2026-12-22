@@ -94,7 +94,7 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ## Bài đăng X
 
 ```
-Every Roman fort ditch hid a trap at the bottom.
+Many Roman fort ditches hid a nasty surprise at the bottom.
 
 At the very bottom, a narrow square slot. Archaeologists call it the ankle-breaker.
 

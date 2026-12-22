@@ -1,0 +1,36 @@
+===== BACKUP CLIP 1 (roman-ep30-oxen-1.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), a Roman guard at a mountain pass in Italy at night, 217 BC, watching for Hannibal's trapped army.
+
+0-3s: Mid-action, night: the POV hand shakes a sleeping comrade beside a small campfire and points up; the dark mountainside ahead is suddenly crawling with hundreds of moving lights.
+3-7s: The lights multiply into thousands, a river of torches climbing the ridge; Roman guards grab oval shields and stare.
+7-10s: The POV runs uphill through dark bushes toward the lights, other guards running alongside with torches.
+
+Camera: Handheld first-person, then running. Blue moonlight with warm torchlight; never pitch black, every shape readable; smoke from the torches.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+AUDIO (spoken lines, sound only):
+- 0.5-3s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "Hannibal is trapped. Easy night."
+- 4-5s, a centurion shouting off-screen, far away, rough loud male voice, Latin pronounced classically (c always hard like k, v like w), only the exact Latin word(s) given, nothing else: "Ad arma!"
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+
+===== BACKUP CLIP 2 (roman-ep30-oxen-2.mp4) =====
+Vertical 9:16 video, 10 seconds, photorealistic cinematic historical epic, first-person POV of a Roman soldier (a fictional character), a Roman guard at a mountain pass in Italy at night, 217 BC, watching for Hannibal's trapped army. Continue seamlessly from the attached start frame.
+
+0-3s: The POV bursts into a clearing and stops dead: a large calm ox looks straight back, two burning bundles of sticks tied high on its long horns; more oxen with torches wander all around, unharmed.
+3-6s: The guards look at each other, then slowly turn their heads back toward the pass they just left.
+6-10s: The camera rises from behind the POV shoulder: the mountainside covered in wandering lights and, far below, a huge silent army slipping through the empty pass in the moonlight.
+
+Camera: First-person at eye level, then Crane up, done right: the camera rises and eases slightly backward, one continuous slow ascent, keeping the POV shoulder as foreground anchor at the start so the parallax proves the height; never fake it with a tilt-up, a zoom-out or a cut. Moonlight and warm torch points; every shape readable. No weapon ever strikes anyone; crowds stay far and soft in haze.
+Style: photorealistic historical epic, natural light, real dust and sweat, 24mm, slight film grain; NO flags, NO stirrups, NO modern objects; Roman Republic gear only: mail shirts, simple bronze helmets, large curved OVAL shields; NO segmented plate armour, NO rectangular shields.
+HARD RULES: no on-screen text, letters, numbers, subtitles, logos or watermarks anywhere; no modern objects; no blood or injury; distant people are small and simple with no visible faces.
+First-person view: exactly two hands with five fingers each, no extra arms or legs.
+
+SPOKEN LANGUAGE: ENGLISH ONLY, clear natural English pronunciation; the only exception is the single short Latin command written below. NEVER Vietnamese, never any other language, never gibberish or invented words.
+AUDIO (spoken lines, sound only):
+- 1-3s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "Those are cows."
+- 6.5-9s, voice-over, the POV soldier's own inner voice, never seen speaking: a deep, low, calm young male voice, quiet and tired, ENGLISH ONLY with a neutral American-English accent, short pauses between sentences: "So who's guarding the pass?"
+AUDIO RULES: keep the natural sound of the scene under the voice; no music swelling over the voice; nobody on screen moves their lips; no narrator explaining history; nothing spoken is written on screen.
+START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
