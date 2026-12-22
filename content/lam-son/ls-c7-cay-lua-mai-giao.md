@@ -1,127 +1,170 @@
-# Lam Sơn, tập 8: Cấy lúa, mài giáo (bản 5, tập thường, hai clip 30 giây)
+# Lam Sơn, tập 8: Cấy lúa, mài giáo (bản 6, tập thường, bốn clip 15 giây)
 
-**Đăng 19h tối thứ Tư 6/1/2027 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+**Đăng 19h tối thứ Tư 6/1/2027 · 4 clip × 15 giây, khoảng 60 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
-**Bản 5 (20/12/2026), theo `LUAT-BAN-5.md` và kế hoạch 18 tập:**
-- **Clip 1 (mùa hòa):** cận cây mạ kéo ra flycam ruộng Lam Sơn → cai đội soi hàng mạ (vui nhẹ) → đêm trong lều, Anh Tư giấu cán giáo dây đỏ vào bó rơm, máy ra khỏi lều, dừng ở mái nhà có ngọn đèn.
-- **Clip 2 (lời mềm, giáo sắc):** Nguyễn Trãi sau lưng bên ngọn đèn, cầm bút → đoàn mang lễ vật đi về phía đồn giặc → phơi sáng kép ruộng lúa và lò rèn, cẩu lên.
-- **Vật son:** dây đỏ buộc cán giáo của Anh Tư.
-- **Cảnh đinh:** phơi sáng kép ruộng lúa chồng lò rèn đỏ lửa.
-- **Tập thường:** không nhạc, không cờ; được vui nhẹ ở đoạn cai đội và Anh Tư.
-- **Nhân vật thật:** Nguyễn Trãi chỉ thấy từ sau lưng, nói 7 chữ (lời hư cấu). Lê Lợi, Lê Trăn chỉ được nhắc tên.
-- **Kỹ thuật quay:** lướt sát mặt nước ruộng rồi nâng lên (tránh trùng kéo lùi tập 1); tracking ngang dọc bờ ruộng; máy cầm tay trong lều tối; phơi sáng kép (cảnh đinh); kết kéo lùi chậm.
+**Mạch truyện, mỗi clip một ý:**
 
-**Đổi so với kế hoạch (sát sử hơn, 20/12):**
-- Bỏ năm khỏi lời dẫn mở (đưa lên chữ mốc) để câu ngắn lại.
-- Bỏ "hàng ngà voi": em chưa thấy nguồn chép lễ vật là ngà voi; đoàn chỉ khiêng hòm sơn đậy kín.
-- Câu cuối của Anh Tư đổi "hòa được hai năm" thành "hơn một năm": giảng hòa từ năm 1423, đến năm 1424 đã tuyệt giao.
+1. **Vì sao phải hòa:** sau trận Khôi, quân kiệt sức, hết gạo. Lính quấn băng xuống ruộng cấy lúa.
+2. **Cấy mà vẫn luyện quân:** cai đội bắt hàng lúa thẳng như hàng quân; cây mạ của Anh Tư nghiêng, thế là bị phạt canh ruộng cả đêm.
+3. **Đêm canh ruộng thành đêm mài giáo:** Anh Tư ngồi cạnh đúng cây mạ nghiêng ấy, mài giáo; sau lưng, lò rèn đỏ dọc chân núi, soi xuống mặt ruộng.
+4. **Vì sao hết hòa:** giặc sinh nghi, giữ luôn sứ giả. Hàng người gặt đứng thẳng dậy, ai cũng nhấc lên một ngọn giáo: hàng lúa đúng là hàng quân.
 
-## Chỗ giao hai clip: qua cửa lều nhìn sang ngọn đèn
+- **Vật son:** dây đỏ buộc cán giáo của Anh Tư, hòn đá mài đỏ (còn dùng tiếp ở tập 9).
+- **Cảnh đinh:** cả hàng người đứng dậy từ ruộng lúa, giáo dựng lên lần lượt tới cuối ruộng.
+- **Máy quay:** bốn clip bốn cách: nâng và lùi từ mặt nước → đi ngang theo cai đội → vòng chậm quanh Anh Tư → máy đứng yên hẳn.
+- **Tập thường:** không nhạc, không cờ; hài nhẹ ở clip 2 và 3.
 
-| Lớp | Cuối clip 1 (28–30 giây) | Đầu clip 2 (0–1 giây) |
-|---|---|---|
-| **Hình** | Máy đứng yên trong lều tối, nhìn qua cửa lều vén một nửa; bên kia khoảnh sân, một mái nhà sàn có ngọn đèn dầu, một người ngồi viết quay lưng, bóng in lên vách. Khung giống `ls-c7-khung-giao.png` | Mở đúng khung cuối thật của clip 1 (`ls-c7-cay-lua-mai-giao-1-cuoi.png`), giữ yên 1 giây |
-| **Chuyển động** | Ngọn đèn lay nhẹ, đom đóm bay qua sân | Giây 1 máy đẩy chậm thẳng về ngọn đèn |
-| **Tốc độ** | Tốc độ thật | Tốc độ thật |
-| **Màu** | Xanh đêm lạnh, một đốm đèn cam | Giống hệt |
-| **Âm thanh** | Dế, ếch ngoài ruộng, tiếng bút lông sột soạt rất xa; **không nhạc**, không ai nói từ giây 27 | Cùng nền dế, ếch; Nguyễn Trãi nói ở giây 1.0 |
+**Đổi so với bản 5 (22/12/2026; bản cũ còn trong lịch sử git):**
 
-**Khi dựng:** cắt thẳng, không nối mờ, không chữ mốc ở đầu clip 2.
+- **Bỏ cảnh Nguyễn Trãi viết thư.** Cảnh đẹp nhưng không đẩy chuyện đi; chỗ đó dành cho việc sứ giả bị giữ, là lý do tập 9 có đánh nhau.
+- **Bỏ phơi sáng kép** ruộng chồng lò rèn: dễ ra hình rối. Thay bằng lò rèn soi bóng thật xuống mặt ruộng đêm.
+- **Bỏ tên Lê Trăn khỏi lời đọc**, đưa lên chữ trên hình, để Muse khỏi đọc sai.
+- **Để Muse đọc đúng tiếng Việt:** mỗi clip 15 giây chỉ một người nói một lần; câu thoại và lệnh đọc rõ dấu đặt ngay đầu prompt. Các prompt Lam Sơn bản 5 thiếu lệnh này. Đây là cách sửa hợp lý nhất em tìm được, **chưa kiểm chứng bằng clip thật**.
 
 ## Nối tập và lịch sử
 
-**Nối tập:** trưa nay (Nhỏ 8) "Trồng lúa mùa hòa" 🐆. Tối qua: Kẹp giữa hai đầu (Khôi Huyện). Mai (7/1): Nhỏ 9 "Thổi bễ lò rèn", Chính 9 "Về núi cũ, đánh trận mới".
+**Nối tập:** Tối qua: Kẹp giữa hai đầu (Khôi Huyện). Mai (7/1): Chính 9 "Về núi cũ, đánh trận mới", mở đúng bằng việc sứ giả bị giữ.
 
 **Lịch sử:**
-- **Mức A–B:** sau trận ở Khôi và lần lui lên Chí Linh, năm 1423 Lê Lợi sai Lê Trăn sang quân Minh giảng hòa; hai bên tạm ngừng đánh, nghĩa quân về Lam Sơn làm ruộng, tích lương (*Toàn thư*; Phan Huy Lê và các tác giả, 1977). Thư từ với quân Minh thời này còn trong *Quân trung từ mệnh tập* của Nguyễn Trãi (mức B về niên đại từng thư).
-- **Không nêu:** nội dung cụ thể của lễ vật, số lương.
-- **Hư cấu:** câu "Lời thư phải mềm, giáo phải sắc." của Nguyễn Trãi; Anh Tư, cai đội, dây đỏ, lời của họ.
+
+- **Có trong *Việt Nam sử lược* (em đọc lại 22/12):** sau trận Khôi, nghĩa quân lui về Chí Linh, thiếu ăn; Lê Lợi sai Lê Trăn đi xin hòa. Năm 1423, Lê Trăn mang lễ vật sang; Trần Trí ngờ có ý khác, giữ lại không cho về; Lê Lợi tuyệt giao.
+- **Hư cấu, dựng hình:** Anh Tư, cai đội, lời của họ, cảnh cấy có lính bị thương, lò rèn đêm, cảnh hàng quân đứng dậy trong ruộng.
 
 ## Xem nhanh: lời
 
-| Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
-|---|---|---|---|---|---|
-| 1 | 0–10 | Cận cây mạ trong nước, lướt sát mặt nước qua người cấy rồi nâng lên | Dẫn chuyện | Sau trận Khôi quân chẳng còn mấy. Lê Lợi sai Lê Trăn sang cầu hòa, cho quân về ruộng tích lương, dưỡng sức. | 23 |
-| 1 | 10–20 | 😄 Tracking ngang: cai đội đi dọc bờ ruộng, cúi soi hàng mạ, nắn lại một cây nghiêng | Cai đội | Cấy thẳng vào, mạ nghiêng là mất mặt tao. Lúa nhà tao cũng phải có kỷ luật. | 17 |
-| 1 | 20–30 | 😄 Đêm trong lều, Anh Tư nhét cán giáo dây đỏ vào bó rơm, ôm chặt → **khung giao** | Anh Tư | Ngày cấy lúa, đêm giấu giáo trong rơm. Rơm ngứa muốn kêu, em phải ôm chặt cho nó im. | 19 |
-| 2 | 0–10 | **Khung giao** → đẩy vào ngọn đèn; Nguyễn Trãi sau lưng, cầm bút | Nguyễn Trãi (quay lưng) | Lời thư phải mềm, giáo phải sắc. | 7 |
-| 2 | 10–20 | Đoàn người khiêng hòm lễ vật đi trên đường đất về phía đồn giặc xa | Dẫn chuyện | Thư cầu hòa lời lẽ mềm mỏng. Giặc tưởng nghĩa quân đã mệt, đâu biết lò rèn vẫn đỏ. | 19 |
-| 2 | 20–30 | Phơi sáng kép: ruộng lúa xanh chồng lò rèn đỏ lửa; Anh Tư giữa ruộng; cẩu lên | Anh Tư | Hòa được hơn một năm, bụng em cũng hòa theo. Nhưng giáo trong rơm thì chưa ngủ ngày nào. | 19 |
+| Clip | Cảnh và máy quay | Người nói | Câu | Số chữ |
+|---|---|---|---|---|
+| 1 | Cận bàn tay quấn băng cắm cây mạ → máy nâng, lùi dọc hàng: toàn lính bị thương đang cấy | Dẫn chuyện | Sau trận Khôi, nghĩa quân kiệt sức, gạo cũng hết. Lê Lợi đành xin giảng hòa, cho quân về ruộng cấy lúa. | 22 |
+| 2 | 😄 Máy đi ngang bờ ruộng theo cai đội; ông nheo một mắt ngắm hàng mạ như ngắm nỏ; cây mạ cuối hàng từ từ ngả xuống | Cai đội | Cấy cho thẳng hàng, thẳng như hàng quân! Cây nào nghiêng, thằng nào cấy thì đứng canh ruộng cả đêm. | 20 |
+| 3 | 😄 Anh Tư bị phạt ngồi canh, mài giáo cạnh cây mạ nghiêng; máy vòng chậm, lộ lò rèn đỏ soi mặt ruộng | Anh Tư | Ngày em cấy lúa, đêm em mài giáo. Giặc mà hỏi, em bảo rèn liềm gặt cho kịp mùa. | 19 |
+| 4 | Máy đứng yên: cổng trại giặc khép sau lưng sứ giả → cắt: hàng người gặt lần lượt đứng dậy, ai cũng nhấc lên một ngọn giáo | Dẫn chuyện | Sứ giả mang lễ vật sang trại giặc. Giặc sinh nghi, giữ người không cho về. Cuộc hòa đến đây là hết. | 22 |
 
-**Hook:** `Ngoài hòa thân / trong mài giáo` · dự phòng: `Ngày cấy lúa / đêm giấu giáo`
+**Hook:** `Ngày cấy lúa / đêm mài giáo` · dự phòng: `Hàng lúa này / là hàng quân`
 
-**Ảnh cần có:** `ls-c7-canh-cay-ma.png`, `ls-c7-khung-giao.png` (prompt dưới đây), `anh_tu_ref.png`, `cai_doi_sheet.png`. Sau khi có clip 1: `python3 ../tools/khung_cuoi.py ls-c7-cay-lua-mai-giao-1.mp4`.
+**Ảnh cần có:** bốn ảnh khung đầu dưới đây, thêm `lam_son_quan_sheet.png`, `cai_doi_sheet.png`, `anh_tu_ref.png`, `minh_quan_sheet.png`. Bốn clip không nối khung với nhau, nên clip nào đọc sai chỉ cần tạo lại đúng clip đó.
 
-## Ảnh khung đầu clip 1: `ls-c7-canh-cay-ma.png`
+**Nếu tạo bằng `useapi_muse.py` và trước đây đã chạy tập này:** thêm `--redo 1,2,3,4` ở lần đầu, để script không lấy lại clip 30 giây cũ.
 
-```text
-Vertical 9:16, macro close-up at water level in a flooded rice paddy in the Lam Sơn valley, Thanh Hóa, early 15th century, morning: one young green rice seedling standing straight in still muddy water, its reflection below, drops on the leaf catching the sun; behind it, soft and out of focus, a straight row of seedlings and the shapes of a few barefoot farmers bending, green hills beyond. Cinematic, realistic but slightly painterly, fine film grain. No text, no watermark, no modern objects, no children.
-```
+## Ảnh khung đầu clip 1: `ls-c7-v6-1-dau.png`
 
-## Khung giao: `ls-c7-khung-giao.png`
+Đính kèm `lam_son_quan_sheet.png`.
 
 ```text
-Vertical 9:16, cinematic historical film still, night, from inside a dark thatched tent in a Vietnamese peasant army camp, early 15th century: in the soft dark foreground the edge of a straw bundle and a half-lifted woven tent flap; through the opening, across a small dirt yard with a few fireflies, a stilt house with a thatched roof and one small oil lamp burning on the floor; beside the lamp a man sits writing with a brush, seen ONLY from behind, his face never visible: topknot under a black cloth turban, plain dark indigo robe; his large shadow on the bamboo wall. Cold blue night, one warm orange lamp. Fine film grain. No text, no letters readable, no flags, no watermark.
+Vertical 9:16, cinematic film still, camera at water level in a flooded rice paddy at dawn, early 15th century northern Vietnam: in close-up a rough tanned hand with a clean strip of brown cloth bandaged around the wrist and forearm presses one young green rice seedling into still muddy water, ripples spreading, the sky reflected; behind it, soft and out of focus, a straight row of seedlings and bent figures. Realistic with a slightly painterly finish, fine film grain. No blood, no text, no watermark, no modern objects, no children.
 ```
 
-## Clip 1 · Mùa hòa (30 giây)
+## Clip 1 · Lính quấn băng đi cấy (15 giây)
 
-File Muse: `ls-c7-cay-lua-mai-giao-1.mp4` · Ảnh khung đầu: `ls-c7-canh-cay-ma.png` · Đính kèm: `anh_tu_ref.png`, `cai_doi_sheet.png`, `ls-c7-khung-giao.png` · **Chữ hậu kỳ:** mốc "Lam Sơn · năm 1423"
-
-```
-Vertical 9:16 video, 30 seconds, the Lam Sơn valley in Thanh Hóa, early 15th century, a time of truce. The video starts exactly on image_1. Three segments joined by hard cuts at 10s and 20s.
-
-Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The squad leader is the same man as image_3: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic. Both have their trousers rolled to the knee and mud on their legs.
-
-RHYTHM: soldiers who have become farmers again, gentle and a little funny, with the spears never far away. Played straight and warm, not slapstick. If there is music, a flag, or the spear's cord is not red, it is wrong.
-HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked inside the dark tent, framed like image_4: through the half-lifted flap, across the yard, the stilt house with one oil lamp and a man writing with his back to us; only the lamp flickers; hold to the last frame, no fade.
-
-0-10s: starting on image_1, the camera glides low and sideways just over the water, skimming past rows of barefoot planters and their reflections, then lifts to reveal the wide green paddies of the valley to the foot of the mountains, buffalo, straw hats, morning mist.
-10-20s: hard cut, a sideways tracking shot along a paddy dike: the squad leader walks slowly, hands behind his back like an inspector, bends, frowns at one leaning seedling and straightens it with two fingers; men in the water straighten their backs as he passes.
-20-30s: hard cut, night inside a dark tent, handheld and close: Anh Tư pushes a spear shaft wrapped with a red cord deep into a bundle of straw, it rustles, he hugs the bundle tight with both arms and glances at the flap; at 26.5s the camera drifts past him to the half-lifted flap and settles into the handoff frame.
-
-Audio, in Vietnamese, one speaker at a time:
-0.8-9.0s, the narrator, off screen, exactly: "Sau trận Khôi quân chẳng còn mấy. Lê Lợi sai Lê Trăn sang cầu hòa, cho quân về ruộng tích lương, dưỡng sức." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
-10.4-17.5s, the squad leader, gruff but proud, exactly: "Cấy thẳng vào, mạ nghiêng là mất mặt tao. Lúa nhà tao cũng phải có kỷ luật." A rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
-20.4-26.5s, Anh Tư, a low whisper, exactly: "Ngày cấy lúa, đêm giấu giáo trong rơm. Rơm ngứa muốn kêu, em phải ôm chặt cho nó im." A warm male voice around 30, Northern (Hà Nội) accent.
-Nobody speaks after 27s.
-Under it: water splashing around legs, birds over the paddies, a buffalo lowing, then night frogs, crickets and rustling straw. No music.
-
-LOOK: Cinematic historical film in the look of film concept art: realistic but slightly painterly, volumetric light, layered depth, fine film grain, natural skin texture. Vietnam, early 15th century; Vietnamese, not Chinese or Japanese, clothing and architecture. No text, no letters, no signs, no flags, no logos, no watermark, no modern objects, no glossy video-game look, no children. GRADE: fresh green and soft morning gold, then cold blue night with one warm lamp.
-```
-
-## Clip 2 · Lời mềm, giáo sắc (30 giây)
-
-File Muse: `ls-c7-cay-lua-mai-giao-2.mp4` · Ảnh khung đầu: `ls-c7-cay-lua-mai-giao-1-cuoi.png` · Đính kèm: `anh_tu_ref.png` · **Chữ hậu kỳ:** không mốc ở đầu clip (giữ chỗ giao liền)
+File Muse: `ls-c7-v6-1.mp4` · Ảnh khung đầu: `ls-c7-v6-1-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Lam Sơn · năm 1423"
 
 ```
-Vertical 9:16 video, 30 seconds, the Lam Sơn valley in Thanh Hóa, early 15th century, a time of truce. The video starts exactly on image_1 and continues the same moment: through the tent flap, the stilt house with one oil lamp and a man writing with his back to us. Three segments joined by hard cuts at 10s and 20s.
+Vertical 9:16 video, 15 seconds, a flooded rice paddy in the Lam Sơn valley, Thanh Hóa, dawn, 1423. One continuous shot, no cut, starting exactly on image_1.
 
-The writer is the scholar Nguyễn Trãi, seen ONLY from behind or as a shadow, his face never shown: topknot under a black cloth turban, plain dark indigo robe, a brush in his hand. Anh Tư is the same man as image_2: lean Vietnamese man around 30, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown tunic, barefoot.
+SPOKEN LANGUAGE - VERY IMPORTANT: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and every tone pronounced clearly and naturally, never English, never Chinese, never invented words. ONE VOICE ONLY in this clip: from 1.0s to 11.0s only the NARRATOR (off-screen voice-over) speaks, once, exactly: "Sau trận Khôi, nghĩa quân kiệt sức, gạo cũng hết. Lê Lợi đành xin giảng hòa, cho quân về ruộng cấy lúa." Voice: a calm, deep, slow male baritone, documentary style, warm and serious, Northern Vietnamese accent. Nobody else speaks; everyone else keeps their mouth closed. No speech before 1.0s or after 11.0s.
 
-RHYTHM: a soft letter in front, sharp spears behind. If the scholar's face or profile is seen, any writing is readable, or there is music, it is wrong.
-HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still, only the lamp flickering; at 1s the camera starts a slow push straight toward the lamp, out of the tent, across the yard, to just behind the scholar's shoulder; he speaks with his back to us.
+STORY OF THE SHOT: these rice planters are wounded soldiers. The men are Vietnamese peasants with NO uniform: topknots in brown or indigo headbands, short brown or indigo jackets, bare feet, bamboo and iron-tipped spears, crossbows, round rattan shields, no metal helmets, as in image_2, but unarmed here, trousers rolled to the knee.
 
-0-10s: the push in ends behind the scholar: the brush moves over the paper, the lamp flame, his big shadow on the bamboo wall; the writing is never readable.
-10-20s: hard cut, a misty morning dirt road between paddies, wide and calm: a small procession of unarmed men in plain clothes carries lacquered boxes hung on bamboo poles, walking away from us toward a far Ming fort on a hill; no flags.
-20-30s: hard cut, a double exposure: the green paddy at sunset laid over a roaring orange forge where hammers beat spearheads; Anh Tư stands in the paddy holding a rice seedling, the forge fire glowing through him; the camera slowly pulls back on the double exposure; the forge layer fades and leaves only the quiet valley; hold the last second.
+0-4s: close at water level, the bandaged hand presses the seedling into the mud, steadies it and lets go; ripples run out.
+4-11s: the camera rises slowly to waist height while pulling straight back along the row, and man after man comes into view, all bent and planting in one line: one with a cloth around his head, one with an arm in a sling planting with the other hand, one leaning on a bamboo staff.
+11-15s: the pull-back stops on a wide view: the whole line of tired men in the shining water, their spears stacked upright and unused on the dike behind them, dark mountains beyond; hold still.
 
-Audio, in Vietnamese, one speaker at a time:
-1.0-3.5s, Nguyễn Trãi, softly, with his back to us, exactly: "Lời thư phải mềm, giáo phải sắc." A calm, thoughtful male voice around 40, Northern accent.
-10.8-19.0s, the narrator, off screen, exactly: "Thư cầu hòa lời lẽ mềm mỏng. Giặc tưởng nghĩa quân đã mệt, đâu biết lò rèn vẫn đỏ." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
-20.4-27.5s, Anh Tư, quiet and wry, exactly: "Hòa được hơn một năm, bụng em cũng hòa theo. Nhưng giáo trong rơm thì chưa ngủ ngày nào." A warm male voice around 30, Northern (Hà Nội) accent.
-Nobody else speaks.
-Under it: night frogs and crickets, the brush on paper, then footsteps and creaking bamboo poles on the road, then hammer blows on iron mixed with evening wind over the rice. No music.
+SOUND: water around legs, soft mud, a few birds. No music.
 
-LOOK: Cinematic historical film in the look of film concept art: realistic but slightly painterly, volumetric light, layered depth, fine film grain, natural skin texture. Vietnam, early 15th century; Vietnamese, not Chinese or Japanese, clothing and architecture. No text, no readable letters, no signs, no flags, no logos, no watermark, no modern objects, no glossy video-game look, no children. GRADE: cold blue night with one warm lamp, pale misty morning, then green and forge orange at sunset.
+LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: cool green and grey dawn, first pale gold on the water.
+```
+
+## Ảnh khung đầu clip 2: `ls-c7-v6-2-dau.png`
+
+Đính kèm `cai_doi_sheet.png`.
+
+```text
+Vertical 9:16, cinematic film still, bright morning on a narrow earth dike between flooded rice paddies, early 15th century northern Vietnam: a stocky Vietnamese squad leader around 45, short greying beard, small topknot under a dark indigo headband, indigo cotton tunic, trousers rolled to the knee, muddy bare feet, stands in profile with his hands behind his back, inspecting; beside him in the water long perfectly straight rows of young seedlings, a few men bending far behind with their backs to us. Realistic with a slightly painterly finish, fine film grain. No flags, no text, no watermark, no children.
+```
+
+## Clip 2 · Thẳng như hàng quân (15 giây)
+
+File Muse: `ls-c7-v6-2.mp4` · Ảnh khung đầu: `ls-c7-v6-2-dau.png` · Đính kèm: `cai_doi_sheet.png` · **Chữ hậu kỳ:** không
+
+```
+Vertical 9:16 video, 15 seconds, an earth dike between flooded rice paddies in the Lam Sơn valley, bright morning, 1423. One continuous shot, no cut, starting exactly on image_1.
+
+SPOKEN LANGUAGE - VERY IMPORTANT: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and every tone pronounced clearly and naturally, never English, never Chinese, never invented words. ONE VOICE ONLY in this clip: from 1.0s to 10.5s only THE SQUAD LEADER speaks, once, exactly: "Cấy cho thẳng hàng, thẳng như hàng quân! Cây nào nghiêng, thằng nào cấy thì đứng canh ruộng cả đêm." Voice: a rough, deep male voice around 45, gruff Northern (Hà Nội) accent. Nobody else speaks; everyone else keeps their mouth closed. No speech before 1.0s or after 10.5s.
+
+The squad leader is the same man as image_2: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, indigo cotton tunic.
+
+COMEDY, played completely straight: he inspects rice as if it were an army.
+
+0-6s: the camera tracks sideways beside him as he walks slowly along the dike, hands behind his back like an officer reviewing troops, speaking to men we see only from behind.
+6-10.5s: he stops, squats, closes one eye and sights along the row of seedlings like a man aiming a crossbow, finishing his order.
+10.5-15s: silence. The camera slides past his shoulder down the perfect row to its last seedling, which slowly tips over and lies flat on the water with a tiny splash. Next to it a lean man in a brown tunic, seen ONLY from behind, freezes with a bundle of seedlings in his hand. Hold still.
+
+SOUND: water, frogs, a buffalo far away; in the last seconds only the tiny splash and one frog. No music.
+
+LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: fresh green, clean morning sunlight, blue sky in the water.
+```
+
+## Ảnh khung đầu clip 3: `ls-c7-v6-3-dau.png`
+
+Đính kèm `anh_tu_ref.png`.
+
+```text
+Vertical 9:16, cinematic film still, moonlit night, early 15th century northern Vietnam: a lean Vietnamese man around 30 with a small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown tunic, barefoot, sits on a low earth dike beside a flooded rice paddy, a spear lying across his knees with a red cord tied around its shaft, a small red whetstone in his right hand on the spearhead; at his feet in the black mirror-like water one single rice seedling leans crookedly; behind him only darkness and faint mountains. Cold blue moonlight. Realistic with a slightly painterly finish, fine film grain. No flags, no text, no watermark.
+```
+
+## Clip 3 · Đêm canh ruộng (15 giây)
+
+File Muse: `ls-c7-v6-3.mp4` · Ảnh khung đầu: `ls-c7-v6-3-dau.png` · Đính kèm: `anh_tu_ref.png` · **Chữ hậu kỳ:** không
+
+```
+Vertical 9:16 video, 15 seconds, a flooded rice paddy in the Lam Sơn valley, moonlit night, 1423. One continuous shot, no cut, starting exactly on image_1.
+
+SPOKEN LANGUAGE - VERY IMPORTANT: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and every tone pronounced clearly and naturally, never English, never Chinese, never invented words. ONE VOICE ONLY in this clip: from 1.5s to 10.5s only ANH TƯ speaks, once, exactly: "Ngày em cấy lúa, đêm em mài giáo. Giặc mà hỏi, em bảo rèn liềm gặt cho kịp mùa." Voice: a warm, slightly husky male voice around 30, medium-low, natural Hà Nội accent, relaxed, dry humour, clear diction. Nobody else speaks; everyone else keeps their mouth closed. No speech before 1.5s or after 10.5s.
+
+Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic with a brown sash, barefoot. He is being punished: he must guard the paddy all night because of his one crooked seedling, so he uses the night to sharpen his spear.
+
+0-11s: he strokes the red whetstone along the spearhead in a slow steady rhythm and talks quietly, sideways to us, without smiling. The camera makes one slow arc to the right around him, about a quarter circle, one direction only. As it moves, the far side of the valley comes out from behind him: a long line of small forges glowing orange at the foot of the black mountain, sparks rising, every fire mirrored in the dark paddy water.
+11-15s: he stops, looks at the crooked seedling at his feet, and gently pushes it upright with the butt of the spear. It leans over again. He looks at it, then goes back to sharpening. Hold.
+
+SOUND: stone on iron, frogs and crickets, very faint hammer blows from across the valley. No music.
+
+LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: cold blue moonlight with small deep-orange forge fires doubled in the water.
+```
+
+## Ảnh khung đầu clip 4: `ls-c7-v6-4-dau.png`
+
+Đính kèm `minh_quan_sheet.png`, `lam_son_quan_sheet.png`.
+
+```text
+Vertical 9:16, cinematic film still, grey misty morning, early 15th century northern Vietnam, symmetrical wide shot from far behind: a small party of six unarmed Vietnamese men in plain dark robes and topknots, seen only from behind, carries red lacquered boxes hung on bamboo poles along a straight dirt road toward a tall timber palisade fort; its two heavy gate leaves stand wide open, dark inside, guards in red quilted coats and iron helmets on both sides. Realistic with a slightly painterly finish, fine film grain. No flags, no writing, no text, no watermark.
+```
+
+## Clip 4 · Hàng lúa thành hàng quân (15 giây)
+
+File Muse: `ls-c7-v6-4.mp4` · Ảnh khung đầu: `ls-c7-v6-4-dau.png` · Đính kèm: `minh_quan_sheet.png`, `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** "Sứ giả Lê Trăn" 1.0-4.5s
+
+```
+Vertical 9:16 video, 15 seconds, Thanh Hóa, 1423. Two shots, one hard cut at 8.0s. The camera is completely locked in both shots, no movement at all. The video starts exactly on image_1.
+
+SPOKEN LANGUAGE - VERY IMPORTANT: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and every tone pronounced clearly and naturally, never English, never Chinese, never invented words. ONE VOICE ONLY in this clip: from 1.0s to 11.0s only the NARRATOR (off-screen voice-over) speaks, once, exactly: "Sứ giả mang lễ vật sang trại giặc. Giặc sinh nghi, giữ người không cho về. Cuộc hòa đến đây là hết." Voice: a calm, deep, slow male baritone, documentary style, warm and serious, Northern Vietnamese accent. Nobody else speaks; everyone else keeps their mouth closed. No speech before 1.0s or after 11.0s.
+
+The guards are Ming soldiers dressed like image_2: red quilted coats, brigandine, red felt hats or spiked iron helmets, topknots under black net caps, never a queue, disciplined and strong. The men of the second shot are dressed like image_3: Vietnamese peasants with NO uniform: topknots in brown or indigo headbands, short brown or indigo jackets, bare feet, bamboo and iron-tipped spears, crossbows, round rattan shields, no metal helmets.
+
+SHOT 1, 0-8s: the envoy's small party, seen only from behind, walks away from us down the road and in through the open fort gate, getting smaller. When the last man is inside, the two heavy gate leaves swing shut with a deep thud at about 6.5s. The road is empty. Mist drifts.
+
+SHOT 2, 8-15s: hard cut to a tall ripe rice field in low golden sun. A single straight row of men is bent among the rice as if harvesting, seen from behind, running away from us to the far end of the field. At 10s the nearest man, his spear shaft tied with a red cord, stands up straight and raises the spear out of the rice. Then the next man, then the next, one after another in a wave down the whole line, until a straight rank of soldiers with upright spears stands where the harvesters were. Hold perfectly still to the last frame.
+
+SOUND: footsteps and creaking poles, the gate thud, then wind in the rice and the rustle of each man standing up. No music.
+
+LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: shot 1 cold grey mist; shot 2 deep gold rice and long shadows.
 ```
 
 ## Kiểm tra sau khi tạo
 
-- **Chỗ giao:** giây cuối clip 1 và giây đầu clip 2 cùng khung (qua cửa lều sang ngọn đèn), cùng màu xanh đêm, cùng nền dế, ếch. Lệch thì tạo lại clip 1, giữ đứng yên 2 giây cuối, rồi cắt lại khung.
-- Nguyễn Trãi không lộ mặt, không nghiêng mặt; chữ trên giấy không đọc được.
-- Không nhạc, không cờ; dây đỏ trên cán giáo thấy rõ.
-- Đoàn lễ vật không mang ngà voi, không mang vũ khí.
+- **Nghe trước, xem sau:** đọc đúng từng chữ, đủ dấu, không thêm lời. Sai thì tạo lại đúng clip đó.
+- Clip 1: thấy rõ băng vải trên lính, giáo dựng trên bờ; không máu.
+- Clip 2: cây mạ đổ **sau khi** cai đội nói xong; Anh Tư chỉ thấy lưng.
+- Clip 3: vẫn đúng một cây mạ nghiêng; lò rèn hiện dần ra khi máy vòng.
+- Clip 4: cổng khép hẳn trước giây 8; hàng người đứng dậy lần lượt, không bật dậy cùng lúc.
 
 ## Đăng
 
@@ -129,9 +172,9 @@ LOOK: Cinematic historical film in the look of film concept art: realistic but s
 
 **Mô tả:**
 ```
-Năm 1423, nghĩa quân giảng hòa với quân Minh, về ruộng cấy lúa. Ngoài mặt là hòa, trong rơm là giáo 🌾🗡️ Theo bạn, cuộc hòa này kéo dài được bao lâu? 👇
-Video do AI tạo, dựa trên Đại Việt sử ký toàn thư; Anh Tư, cai đội, lời thoại, câu nói của Nguyễn Trãi là hư cấu.
-#povlichsu #POV #lichsuvietnam #lamson #nguyentrai #khoinghialamson #anhtu
+Năm 1423, quân kiệt sức, gạo hết, Lê Lợi xin hòa. Lính về ruộng cấy lúa, nhưng đêm nào lò rèn cũng đỏ 🌾🗡️ Theo bạn, giặc nghi ngờ từ lúc nào? 👇
+Video do AI tạo, dựa trên sử liệu về khởi nghĩa Lam Sơn; Anh Tư, cai đội và lời thoại là hư cấu.
+#povlichsu #POV #lichsuvietnam #lamson #khoinghialamson #anhtu
 ```
 
 **YouTube Shorts:** `Cấy lúa, mài giáo · Mùa hòa 1423 · Lam Sơn tập 8 #Shorts`. Thêm dòng nguồn như trên.
@@ -140,5 +183,4 @@ Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-1. `python3 ../tools/khung_cuoi.py ls-c7-cay-lua-mai-giao-1.mp4`
-2. `python3 ../tools/tiktok.py ls-c7-cay-lua-mai-giao.plan.txt ls-c7-cay-lua-mai-giao.mp4`
+`python3 ../tools/tiktok.py ls-c7-cay-lua-mai-giao.plan.txt ls-c7-cay-lua-mai-giao.mp4`
