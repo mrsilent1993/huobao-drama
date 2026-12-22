@@ -83,6 +83,23 @@ Thứ tự đăng theo thời gian: 24 → 25 → 26 → 28 (năm 116) → 27 (n
 
 **Bản dài 45 giây của 5 trận nổi tiếng** (`shorts/roman-long-*/`, dựng bằng `tools/long45.py`): 3 hồi × 15 giây (tình thế, cú lật, cái kết), một prompt liền, dự phòng 3 đoạn × 15 giây. Mỗi clip 15 giây có file prompt riêng `<slug>-clip1-15s.txt` … `clip3`. Không đăng bản 20 giây và bản 45 giây của cùng một trận sát nhau.
 
+### Mạch Chuyện lạ Rome (10 tập 30 giây, làm 22/12/2026)
+
+Mỗi tập một prompt liền 30 giây trong một file md tiếng Anh; nguồn ở `NGUON.md` cùng thư mục. Dựng bằng `tools/short30.py`. Các tập này thay cho mục 25–32 và 38–41 trùng chủ đề trong danh sách cũ bên dưới.
+
+| # | Thư mục | Nội dung |
+|---|---|---|
+| 34 | `shorts/roman-ep34-toilet/` | Nhà vệ sinh công cộng |
+| 35 | `shorts/roman-ep35-crassus/` | Crassus mua nhà đang cháy |
+| 36 | `shorts/roman-ep36-laundry/` | Giặt đồ bằng nước tiểu |
+| 37 | `shorts/roman-ep37-curse/` | Mất áo choàng, viết bùa nguyền |
+| 38 | `shorts/roman-ep38-fastfood/` | Quán đồ ăn nhanh ở Pompeii |
+| 39 | `shorts/roman-ep39-insula/` | Tầng trên cùng dành cho người nghèo |
+| 40 | `shorts/roman-ep40-nightcarts/` | Cấm xe ban ngày, ồn cả đêm |
+| 41 | `shorts/roman-ep41-gladiatordiet/` | Đấu sĩ ăn lúa mạch, mũm mĩm |
+| 42 | `shorts/roman-ep42-lift/` | Thang máy dưới Colosseum |
+| 43 | `shorts/roman-ep43-velarium/` | Thủy thủ kéo mái che Colosseum |
+
 ### Mạch 4: Đời thường ở Rome (8)
 25 Ở nhà tập thể insula tầng 5 · 26 Nhà vệ sinh công cộng ngồi chung · 27 Quán ăn đường phố (thermopolium) · 28 Chợ Trajan · 29 Nhà tắm công cộng · 30 Xe chở hàng chỉ được vào thành ban đêm · 31 Đội cứu hỏa vigiles · 32 Xem đua xe ở Circus Maximus
 
