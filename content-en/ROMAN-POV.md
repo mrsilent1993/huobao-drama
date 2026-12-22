@@ -81,6 +81,8 @@ Thứ tự đăng theo thời gian: 24 → 25 → 26 → 28 (năm 116) → 27 (n
 | 32 | `shorts/roman-ep32-alesia/` | Alesia 52 TCN: hai bức tường | Có prompt |
 | 33 | `shorts/roman-ep33-teutoburg/` | Rừng Teutoburg năm 9, dừng trước trận phục kích | Có prompt |
 
+**Bản dài 45 giây của 5 trận nổi tiếng** (`shorts/roman-long-*/`, dựng bằng `tools/long45.py`): 3 hồi × 15 giây (tình thế, cú lật, cái kết), một prompt liền, dự phòng 3 đoạn × 15 giây. Không đăng bản 20 giây và bản 45 giây của cùng một trận sát nhau.
+
 ### Mạch 4: Đời thường ở Rome (8)
 25 Ở nhà tập thể insula tầng 5 · 26 Nhà vệ sinh công cộng ngồi chung · 27 Quán ăn đường phố (thermopolium) · 28 Chợ Trajan · 29 Nhà tắm công cộng · 30 Xe chở hàng chỉ được vào thành ban đêm · 31 Đội cứu hỏa vigiles · 32 Xem đua xe ở Circus Maximus
 
