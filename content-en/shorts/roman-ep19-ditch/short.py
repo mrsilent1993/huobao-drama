@@ -37,7 +37,7 @@ SHORT = {'slug': 'roman-ep19-ditch',
  'end_text': 'V-shaped ditch.\\NSquare slot. Bad day.',
  'post': 'Many Roman fort ditches hid a nasty surprise at the bottom.\n'
          '\n'
-         'It's V-shaped, with a narrow square slot cut into the floor. Archaeologists call it the ankle-breaker.\n'
+         'The ditch is V-shaped, with a narrow square slot cut into the floor. Archaeologists call it the ankle-breaker.\n'
          '\n'
          'Would you try to cross it?\n'
          '\n'

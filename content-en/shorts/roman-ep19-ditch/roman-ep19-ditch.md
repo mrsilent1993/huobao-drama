@@ -96,7 +96,7 @@ START FRAME: use the last frame of clip 1 as the first frame (image-to-video).
 ```
 Many Roman fort ditches hid a nasty surprise at the bottom.
 
-At the very bottom, a narrow square slot. Archaeologists call it the ankle-breaker.
+The ditch is V-shaped, with a narrow square slot cut into the floor. Archaeologists call it the ankle-breaker.
 
 Would you try to cross it?
 
