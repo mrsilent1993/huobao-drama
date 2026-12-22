@@ -115,6 +115,14 @@ def build(path):
     open(f2, "w").write("\n\n".join(f"===== BACKUP PART {i} ({slug}-{i}.mp4) =====\n{p}" for i, p in enumerate(parts, 1)) + "\n")
     for i, p in enumerate(parts, 1):  # one file per 15 s clip, prompt only: paste the whole file
         open(os.path.join(out, f"{slug}-clip{i}-15s.txt"), "w").write(p + "\n")
+    # one English-only .md per episode: three clips, then the on-screen text and the post
+    m = [f"# {slug}", ""]
+    for i, p in enumerate(parts, 1):
+        m += [f"## CLIP {i} ({(i - 1) * PART}-{i * PART}s)", "", f"Save as: `{slug}-{i}.mp4`  ",
+              "Start frame: none" if i == 1 else f"Start frame: last frame of `{slug}-{i - 1}.mp4`", "", "```", p, "```", ""]
+    m += ["## ON-SCREEN TEXT (added in editing, not in the video model)", "", f"- Hook: {s['hook'].replace(chr(92) + 'N', ' / ')}",
+          f"- End: {s['end_text'].replace(chr(92) + 'N', ' / ')}", "- Label: AI-generated", "", "## X POST", "", "```", s["post"], "```", ""]
+    open(os.path.join(out, f"{slug}-3clips.md"), "w").write("\n".join(m))
     with zipfile.ZipFile(os.path.join(out, f"{slug}-muse.zip"), "w") as z:
         for f in (f1, f2):
             z.write(f, os.path.basename(f))
