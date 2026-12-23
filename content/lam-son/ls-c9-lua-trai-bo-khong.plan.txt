@@ -1,13 +1,18 @@
-# Dựng: python3 ../tools/tiktok.py ls-c9-lua-trai-bo-khong.plan.txt ls-c9-lua-trai-bo-khong.mp4  (bản 6: năm clip 15 giây, cắt thẳng, không nối mờ; không phụ đề, không câu cuối)
+# Dựng: python3 ../tools/tiktok.py ls-c9-lua-trai-bo-khong.plan.txt ls-c9-lua-trai-bo-khong.mp4  (bản 7: năm clip 15 giây không lời, giọng lồng riêng bằng dòng loi:; cắt thẳng, không phụ đề, không câu cuối)
 hook: Lửa vẫn cháy / người đi phục
 nhan: AI tái hiện · lời thoại hư cấu
 chuyen: fade 0.4
 
-clip: ls-c9-v6-1.mp4 | Khả Lưu · Nghệ An
-clip: ls-c9-v6-2.mp4 |  | chuyen=cat
-clip: ls-c9-v6-3.mp4 |  | chuyen=cat
-clip: ls-c9-v6-4.mp4 |  | chuyen=cat
-clip: ls-c9-v6-5.mp4 |  | chuyen=cat
+clip: ls-c9-v7-1.mp4 | Khả Lưu · Nghệ An
+clip: ls-c9-v7-2.mp4 |  | chuyen=cat
+clip: ls-c9-v7-3.mp4 |  | chuyen=cat
+clip: ls-c9-v7-4.mp4 |  | chuyen=cat
+clip: ls-c9-v7-5.mp4 |  | chuyen=cat
+
+loi: 1 | 1.0 | giong/ls-c9-1.mp3
+loi: 2 | 1.0 | giong/ls-c9-2.mp3
+loi: 3 | 1.0 | giong/ls-c9-3.mp3
+loi: 5 | 1.0 | giong/ls-c9-5.mp3
 
 chu: 1 | 1.5-4.0 | Nghĩa quân Lam Sơn | ly
 chu: 1 | 6.5-9.5 | Quân Minh | tong

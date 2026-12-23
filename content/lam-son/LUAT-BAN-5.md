@@ -48,8 +48,19 @@ Khối dùng chung (bản 5): `EPIC WAR LOCK`, `MUSIC`, `LL` (Lê Lợi **chỉ 
 Áp cho các tập lớn viết lại từ tập 8. Phần nào khác mục 1–2 ở trên thì theo mục này. **Chưa kiểm chứng bằng clip thật**; nếu giọng vẫn lỗi thì xem lại.
 
 - **Clip 15 giây**, mỗi clip một ý, nhiều nhất một người nói một lần. Tập thường 4 clip, tập trận 5 clip.
-- **Khóa tiếng Việt:** đoạn `SPOKEN LANGUAGE … VIETNAMESE ONLY` cùng câu thoại đặt ngay sau câu mở prompt.
+- ~~Khóa tiếng Việt trong prompt~~: bỏ, xem mục 5.
 - **Mỗi clip có ảnh khung đầu riêng**, cắt thẳng, không nối khung. Clip nào lỗi thì tạo lại đúng clip đó.
 - **Tập có trận lớn (anh dặn 22/12):** sống động, quy mô hoành tráng. Có một clip đánh riêng **không lời**, khoảng 5 cú cắt, xen cận cảnh nhỏ (dây nỏ, giọt sương, bàn chân trong bùn) với toàn cảnh hàng nghìn quân; ba lớp tiền cảnh, trung cảnh, hậu cảnh đều chuyển động.
 - **Nói thẳng ai thắng, ai thua** ở clip sau trận.
 - **Tên riêng khó** đưa lên chữ trên hình, hạn chế trong lời đọc.
+
+## 5. Bản 7 (23/12/2026): hình riêng, lời riêng, trận trông như thật
+
+Anh dặn 23/12: câu lời để chung prompt làm Muse vẽ theo câu lời, video không thực tế. Mục này đứng trên mục 1, 2 và 4. **Chưa kiểm chứng bằng clip thật.**
+
+- **Prompt hình không có một câu lời nào**, kể cả lời nhân vật; chỉ tả thứ máy quay thấy và tiếng động tại chỗ. Khóa: `No narrator, no voice-over, no dialogue, no words in any language, no singing`.
+- **Lời nằm ở phần B của tài liệu và file `.loi.txt`**, đọc bằng `tools/giong_doc.py` thành mp3, lồng khi dựng bằng dòng `loi:` trong `.plan.txt`.
+- **Không nhép môi:** người có lời quay lưng, ở xa, hoặc ngậm miệng (lời Anh Tư là nghĩ thầm).
+- **Tả thẳng, không ví von:** không viết "như nước lũ", "mưa tên", "biển người", "lau sậy bật tung"; Muse sẽ vẽ đúng chữ đó. Không viết ý nghĩa của cảnh vào prompt.
+- **Trận vẫn đông và sống động nhưng thật:** vài trăm người thấy rõ, xa hơn thì mờ trong bụi; người có sức nặng, trượt, va nhau; tên nỏ ít, nhanh, khó thấy; không cháy nổ, không người bay, không quay chậm, không tia sáng.
+- **Nhạc:** trong clip chỉ có trống trận rất nhỏ ở tập trận; bỏ bè hợp xướng.

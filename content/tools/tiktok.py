@@ -38,6 +38,7 @@ plan.txt (dòng trống và dòng bắt đầu bằng # được bỏ qua; " / "
     # sub: <số clip> | <giây bắt đầu>-<giây kết thúc trong clip đó> | lời thoại
     chu: 3 | 0.6-4.0 | Trại quân Tống · bờ bắc | tong   # chú thích phe: ô đỏ sẫm (tong) hoặc ô xanh chàm (ly),
     # nằm dưới mốc thời gian, trên phụ đề; nhiều dòng chu cùng clip thì xếp chồng; clip 1 tự lùi sau hook (2,6s)
+    loi: 1 | 1.0 | giong/ls-c7-1.mp3            # (tùy chọn) lồng giọng rời vào clip 1 từ giây 1.0 (tools/giong_doc.py)
 
 Mọi chữ nằm trong vùng an toàn của TikTok: tránh ~200px trên (thanh tab), ~480px dưới
 (caption, nhạc) và ~160px bên phải (nút tim, bình luận, chia sẻ).
@@ -124,7 +125,7 @@ def parse(plan_path):
     base = os.path.dirname(os.path.abspath(plan_path))
     plan = {"hook": "", "end": "", "end_secs": 3.0, "max_secs": None, "trans": ("fade", 0.4),
             "tag": "AI tái hiện · lời thoại hư cấu",
-            "clips": [], "subs": [], "badges": {}, "chus": []}
+            "clips": [], "subs": [], "badges": {}, "chus": [], "lois": []}
     with open(plan_path, encoding="utf-8") as fh:
         for n, raw in enumerate(fh, 1):
             line = raw.strip()
@@ -183,6 +184,12 @@ def parse(plan_path):
                 if side not in PHE_MAU:
                     die(f"dòng {n}: phe phải là {' hoặc '.join(PHE_MAU)}")
                 plan["chus"].append((int(idx), a, b, text, side))
+            elif key == "loi":                  # lồng giọng rời: loi: <clip> | <giây bắt đầu> | file.mp3
+                try:
+                    idx, start, f = [p.strip() for p in val.split("|", 2)]
+                    plan["lois"].append((int(idx), float(start), f if os.path.isabs(f) else os.path.join(base, f)))
+                except ValueError:
+                    die(f"dòng {n} sai định dạng loi: {line}")
             else:
                 die(f"dòng {n} không hiểu: {line}")
     if not plan["clips"]:
@@ -208,6 +215,42 @@ def fix_loudness(path):
                     "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", tmp_out],
                    check=True)
     os.replace(tmp_out, path)
+
+
+def has_audio(path):
+    return bool(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index",
+                                "-of", "csv=p=0", path], capture_output=True, text=True).stdout.strip())
+
+
+def mix_voice(path, voices, out):
+    """Lồng giọng rời vào một clip: tiếng động của clip nhỏ xuống dưới lời, hình giữ nguyên."""
+    dur = probe_duration(path)
+    args, k = ["-i", path], 1
+    if has_audio(path):
+        src = "0:a"
+    else:
+        args += ["-f", "lavfi", "-t", str(dur), "-i", "anullsrc=r=48000:cl=stereo"]
+        src, k = "1:a", 2
+    flt = [f"[{src}]aresample=48000,aformat=channel_layouts=stereo"
+           + (f",loudnorm=I={-24 if voices else -18}:TP=-2:LRA=11,aresample=48000" if src == "0:a" else "")
+           + f",apad=whole_dur={dur},atrim=0:{dur}[nen]"]
+    if voices:
+        for i, (start, f) in enumerate(voices):
+            if not os.path.isfile(f):
+                die(f"không thấy file giọng {f}")
+            args += ["-i", f]
+            flt.append(f"[{k + i}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={int(start * 1000)}:all=1[v{i}]")
+        flt.append("".join(f"[v{i}]" for i in range(len(voices)))
+                   + f"amix=inputs={len(voices)}:normalize=0,apad=whole_dur={dur},atrim=0:{dur},asplit[g1][g2]")
+        flt.append("[nen][g1]sidechaincompress=threshold=0.02:ratio=4:attack=60:release=500[nho]")
+        flt.append("[nho][g2]amix=inputs=2:normalize=0,alimiter=limit=0.84:level=false[a]")
+    else:
+        flt.append("[nen]anull[a]")
+    r = subprocess.run(["ffmpeg", "-v", "error", "-y", *args, "-filter_complex", ";".join(flt), "-map", "0:v:0",
+                        "-map", "[a]", "-c:v", "copy", "-c:a", "pcm_s16le", "-ar", "48000", out],
+                       capture_output=True, text=True)
+    if r.returncode:
+        die("lồng giọng lỗi:\n" + r.stderr.strip()[-1500:])
 
 
 def render(plan, out, version):
@@ -238,6 +281,10 @@ def render(plan, out, version):
             continue
         if version == "tiktok" and isinstance(cut, tuple):
             a, b = max(0.0, cut[0]), min(dur, cut[1])
+        if plan["lois"]:                # có giọng rời: trộn trước, mức tiếng động các clip bằng nhau
+            tron = os.path.join(tmp, f"loi{idx}.mov")
+            mix_voice(path, [(st, f) for i, st, f in plan["lois"] if i == idx], tron)
+            path = tron
         picked.append((idx, path, cap, a, b, trans or plan["trans"]))
     if not picked:
         die("bản TikTok không còn clip nào")
@@ -305,7 +352,8 @@ def render(plan, out, version):
             v.append(drawtext(end_text, 52, "(h-th)*0.45", f"gte(t,{e0})"))
         vf = ",".join(v) + ",format=yuv420p"
         # loudnorm kéo dài đuôi âm thanh; cắt về đúng đoạn hình để không lệch tiếng
-        af = (f"aresample=48000,aformat=channel_layouts=stereo,loudnorm=I={LUFS}:TP=-1.5:LRA=11,"
+        can = "" if plan["lois"] else f"loudnorm=I={LUFS}:TP=-1.5:LRA=11,"
+        af = (f"aresample=48000,aformat=channel_layouts=stereo,{can}"
               f"aresample=48000,atrim={a}:{a + d},asetpts=PTS-STARTPTS,apad=whole_dur={d},atrim=0:{d},"
               f"afade=t=in:d=0.05,afade=t=out:st={d - 0.05}:d=0.05")
         base.append((path, d, vf, af))

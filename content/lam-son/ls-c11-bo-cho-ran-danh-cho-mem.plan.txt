@@ -1,13 +1,18 @@
-# Dựng: python3 ../tools/tiktok.py ls-c11-bo-cho-ran-danh-cho-mem.plan.txt ls-c11-bo-cho-ran-danh-cho-mem.mp4  (bản 6: năm clip 15 giây, cắt thẳng, không nối mờ; không phụ đề, không câu cuối)
+# Dựng: python3 ../tools/tiktok.py ls-c11-bo-cho-ran-danh-cho-mem.plan.txt ls-c11-bo-cho-ran-danh-cho-mem.mp4  (bản 7: năm clip 15 giây không lời, giọng lồng riêng bằng dòng loi:; cắt thẳng, không phụ đề, không câu cuối)
 hook: Bỏ chỗ rắn / đánh chỗ mềm
 nhan: AI tái hiện · lời thoại hư cấu
 chuyen: fade 0.4
 
-clip: ls-c11-v6-1.mp4 | Nghệ An · năm 1425
-clip: ls-c11-v6-2.mp4 |  | chuyen=cat
-clip: ls-c11-v6-3.mp4 |  | chuyen=cat
-clip: ls-c11-v6-4.mp4 |  | chuyen=cat
-clip: ls-c11-v6-5.mp4 |  | chuyen=cat
+clip: ls-c11-v7-1.mp4 | Nghệ An · năm 1425
+clip: ls-c11-v7-2.mp4 |  | chuyen=cat
+clip: ls-c11-v7-3.mp4 |  | chuyen=cat
+clip: ls-c11-v7-4.mp4 |  | chuyen=cat
+clip: ls-c11-v7-5.mp4 |  | chuyen=cat
+
+loi: 1 | 1.0 | giong/ls-c11-1.mp3
+loi: 2 | 4.0 | giong/ls-c11-2.mp3
+loi: 4 | 1.0 | giong/ls-c11-4.mp3
+loi: 5 | 1.0 | giong/ls-c11-5.mp3
 
 chu: 2 | 0.5-3.0 | Cánh quân Trần Nguyên Hãn | ly
 chu: 4 | 0.5-3.5 | Thủy quân Lê Ngân | ly

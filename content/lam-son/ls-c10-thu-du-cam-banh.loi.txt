@@ -1,0 +1,5 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 1.0 | giong/ls-c10-1.mp3 | Nghĩa quân vây thành Trà Lân đã hai tháng. Cầm Bành đóng chặt cổng, chờ giặc ở Nghệ An tới cứu.
+2 | leloi | 1.0 | giong/ls-c10-2.mp3 | Đánh thì phá được thành, nhưng chết cả dân trong đó. Viết thư cho Cầm Bành: mở cổng thì ta tha.
+3 | tu | 1.0 | giong/ls-c10-3.mp3 | Cai bảo run thì run trong bụng. Em run trong bụng rồi, mà sao lá thư nó vẫn rung.
+4 | dan | 3.0 | giong/ls-c10-4.mp3 | Cứu binh không tới, Cầm Bành mở cổng ra hàng. Lê Lợi tha cho, nghĩa quân không động tới dân.

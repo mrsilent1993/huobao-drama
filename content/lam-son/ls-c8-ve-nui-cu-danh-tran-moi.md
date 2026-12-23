@@ -1,211 +1,210 @@
-# Lam Sơn, tập 9: Về núi cũ, đánh trận mới (bản 6, tập trận, năm clip 15 giây)
+# Lam Sơn, tập 9: Về núi cũ, đánh trận mới (bản 7: hình riêng, lời riêng)
 
 **Đăng 19h tối thứ Năm 7/1/2027 · 5 clip × 15 giây, khoảng 75 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+
+**Cách làm bản này (anh dặn 23/12):**
+
+- **Phần A là hình.** Prompt gửi Muse không có một câu lời nào, chỉ tả thứ máy quay thấy và tiếng động tại chỗ.
+- **Phần B là lời.** Lời đọc thành file mp3 riêng, lồng vào khi dựng. Đổi lời không phải tạo lại hình, và ngược lại.
+- Vì không nhép môi, nhân vật khi có lời thì quay từ sau lưng, hoặc ngậm miệng như đang nghĩ thầm.
 
 **Mạch truyện, mỗi clip một ý:**
 
 1. **Vấn đề:** hòa vỡ, ở lại núi thì bị vây. Lê Lợi hỏi: giờ đi đâu?
 2. **Câu trả lời:** Nguyễn Chích chỉ vào Nghệ An, nhưng phải hạ Đa Căng trước, kẻo bị đánh sau lưng. Ông đặt hòn đá mài đỏ lên thành đất trên sa bàn.
 3. **Phá cổng:** cắt từ thành trên sa bàn sang thành thật nhìn từ trên cao; cây phá cổng lao qua hào, cổng vỡ.
-4. **Đánh trong thành (không lời):** hàng nghìn quân tràn vào, từ dây nỏ bật cận cảnh tới cả sân thành như nước lũ.
+4. **Đánh trong thành (không lời):** quân ta chen qua cổng, đẩy lùi hàng khiên giặc trong sân thành, rồi lên được mặt tường.
 5. **Ai thắng:** cờ đỏ rơi, cờ chàm lên, giặc chạy trên đường xa. Đường vào Nghệ An đã mở.
 
-- **Vật son:** hòn đá mài đỏ: đặt lên sa bàn ở clip 2, Anh Tư mài lại mũi giáo mẻ ở clip 4.
-- **Cảnh đinh:** từ thành đất bằng bàn tay cắt sang tòa thành thật khổng lồ, cùng góc nhìn từ trên xuống.
-- **Máy quay:** cẩu lên lộ vòng vây → lướt sát sa bàn → từ trên cao xuống sát đất, ba cú cắt nhanh → kéo lên từ hòn đá mài tới toàn thành.
-- **Tập trận:** trống trận và một nốt trầm giữ giống nhau ở các clip, để cắt nối không bị giật nhạc; cờ trơn; không hài, không máu.
-- **Nhân vật thật:** Lê Lợi, Nguyễn Chích chỉ thấy sau lưng.
+## Xem nhanh
 
-**Đổi so với bản 5 (22/12/2026; bản cũ còn trong lịch sử git):**
+| Clip | Hình (gửi Muse) | Lời (lồng sau) |
+|---|---|---|
+| 1 | Sau lưng Lê Lợi trên mỏm núi đêm → máy nâng lên: lửa trại rải khắp chân núi | **Người dẫn chuyện:** Giặc giữ sứ giả, cuộc hòa đã vỡ. Ở lại núi thì sớm muộn bị vây. Lê Lợi hỏi các tướng: giờ đi đâu? |
+| 2 | Sa bàn đất trong lều → bàn tay đặt hòn đá mài đỏ lên thành đất | **Nguyễn Chích:** Nghệ An đất rộng, người đông, vào đó mới đứng chân được. Nhưng thành Đa Căng ngay sau lưng, phải hạ nó trước. |
+| 3 | Thành nhìn từ trên cao → bắc cầu qua hào → húc cổng tới khi gãy chốt | **Cai đội:** Phá cổng! Bắc cầu qua hào! Cổng vỡ là tràn vào theo tao! |
+| 4 | Đánh trong thành: chen qua cổng, đẩy khiên trong bùn, lên mặt tường | (không lời, chỉ tiếng trận) |
+| 5 | Anh Tư mài chỗ giáo mẻ → tháo cờ đỏ, buộc cờ chàm → giặc đi xa | **Người dẫn chuyện:** Nghĩa quân toàn thắng, hạ được thành Đa Căng. Tướng giặc bỏ thành chạy trốn. Đường vào Nghệ An đã mở. |
 
-- **Sửa lỗi sử của em:** câu "Mười năm giặc đi tìm ta" sai. Dấy binh năm 1418, đánh Đa Căng năm 1424, mới khoảng sáu năm. Câu này đã bỏ.
-- **Có lý do đánh Đa Căng** trước khi đánh. Bản cũ nhảy từ lò rèn sang phá cổng.
-- **Đánh lúc đêm rạng sáng** là dựng hình; sách không chép giờ.
-- **Thay luôn bản thử 15 giây** `ls-c8-da-cang-THU-15s`, vì bản đó cũng có câu "Mười năm" sai.
-- **Thêm một clip đánh lớn không lời** (anh dặn 22/12): trận sống động, quy mô lớn, xen cận cảnh nhỏ với toàn cảnh hàng nghìn quân. Tập dài khoảng 75 giây.
-- **Để Muse đọc đúng tiếng Việt:** mỗi clip 15 giây nhiều nhất một người nói một lần; câu thoại và lệnh đọc rõ dấu đặt ngay đầu prompt. Các prompt Lam Sơn bản 5 thiếu lệnh này. Đây là cách sửa hợp lý nhất em tìm được, **chưa kiểm chứng bằng clip thật**.
+**Hook:** `Hết hòa rồi / giờ đi đâu?` · dự phòng: `Về núi cũ / đánh trận mới`
 
-## Nối tập và lịch sử
+**Ảnh cần có:** năm ảnh khung đầu dưới đây, thêm `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `anh_tu_ref.png`. Clip nào hỏng chỉ cần tạo lại đúng clip đó.
+
+**Nếu trước đây đã chạy tập này bằng `useapi_muse.py`:** lần đầu thêm `--redo` kèm số clip (ví dụ `--clips 1 --redo 1`).
+
+# Phần A · Prompt hình
+
+## Ảnh khung đầu clip 1: `ls-c8-v7-1-dau.png`
+
+Đính kèm `lam_son_quan_sheet.png`.
+
+```text
+Vertical 9:16, photorealistic frame from a historical film shot on location, deep night on a bare rock ledge high on a mountain, early 15th century northern Vietnam, camera close behind a leader seen ONLY from behind, his face never visible: topknot under a dark headband, plain dark-brown lamellar armour over an indigo tunic, long dark cloak moving in the wind, a long single-edged sword at his side; before him darkness and drifting mist. Cold moonlight on his shoulders. No gold, no dragons. Natural light, real skin, dirt and worn cloth, 35mm lens. Not painterly, no glow, no light beams. No text, no watermark.
+```
+
+## Clip 1 · Giờ đi đâu? (15 giây)
+
+File Muse: `ls-c8-v7-1.mp4` · Ảnh khung đầu: `ls-c8-v7-1-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Lam Sơn · năm 1424"
+
+```
+Vertical 9:16 video, 15 seconds, starting exactly on image_1. A bare rock ledge high on a mountain at night, northern Vietnam. One continuous shot, no cut.
+
+A commander is seen ONLY from behind, face and profile never shown: topknot under a dark headband, plain dark-brown lamellar armour, dark cloak, sword. Four officers dressed like image_2 stand behind him, also seen from behind.
+
+0-4s: close behind his shoulders. Wind pulls at the cloak. In front of him there is only darkness and drifting mist.
+4-11s: the camera rises slowly above his shoulder and tilts down. As the mist moves, small campfires become visible in the valley, a few at first, then many, scattered around the whole foot of the mountain.
+11-15s: the camera stops high. The commander takes one step toward the edge and looks from one side of the valley to the other. The officers look at each other.
+
+AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Mountain wind, cloth, a gong struck far below. Very quiet slow war drums far underneath.
+
+LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: near-black blue night, tiny orange fires.
+```
+
+## Ảnh khung đầu clip 2: `ls-c8-v7-2-dau.png`
+
+Đính kèm `lam_son_quan_sheet.png`.
+
+```text
+Vertical 9:16, photorealistic frame from a historical film shot on location, night inside a large thatched war hut, early 15th century northern Vietnam, over-the-shoulder view from behind a kneeling Vietnamese commander, his face never visible: topknot under a black headband, plain dark-indigo tunic, leather bracers; on the earth floor before him a large relief map modelled in packed soil: long mountain ridges, a river made of a strip of pale cloth, and near the front a small square clay fort with four corner towers; torches around, silhouettes of seated men in the dark. Warm torchlight raking across the ridges. Natural light, real skin, dirt and worn cloth, 35mm lens. Not painterly, no glow, no light beams. No writing, no text, no watermark.
+```
+
+## Clip 2 · Phải hạ Đa Căng trước (15 giây)
+
+File Muse: `ls-c8-v7-2.mp4` · Ảnh khung đầu: `ls-c8-v7-2-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** không
+
+```
+Vertical 9:16 video, 15 seconds, starting exactly on image_1. Inside a thatched hut at night, northern Vietnam. One continuous shot, no cut.
+
+A commander is seen ONLY from behind, face never shown: topknot under a black headband, dark-indigo tunic. Around him sit men dressed like image_2, half in shadow, watching the floor. On the earth floor lies a relief map made of soil: ridges, a strip of cloth for a river, a small square clay fort. No writing on it.
+
+0-4s: over his shoulder, his open hand passes slowly over the wide flat far end of the map. Two of the men nod.
+4-11s: the camera moves forward past his shoulder and down, low over the soil ridges, and comes to the small clay fort until it looks straight down on it.
+11-15s: his hand comes into frame and puts a small red whetstone on top of the clay fort. A little dry soil breaks off its wall. The hand leaves. The camera stays, straight down, the square fort in the middle.
+
+AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Torches burning, a sleeve brushing soil, the knock of the stone. Very quiet slow war drums far underneath.
+
+LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: dim hut, warm torchlight on brown soil.
+```
+
+## Ảnh khung đầu clip 3: `ls-c8-v7-3-dau.png`
+
+Đính kèm `lam_son_quan_sheet.png`, `minh_quan_sheet.png`.
+
+```text
+Vertical 9:16, photorealistic frame from a historical war film shot on location, high aerial view looking steeply down before dawn on a huge square Ming garrison citadel, early 15th century northern Vietnam, centred in frame: thick rammed-earth walls about five times a man's height with a wide walkway on top, a massive raised bastion at each of the four corners, a broad deep moat all around, barracks roofs inside, and at the bottom side a great tiled gatehouse with iron-studded gates; outside the moat before the gate, hundreds of tiny torches of an attacking army gather in the dark fields. Deep blue light, orange torches. Natural light, real skin, dirt and worn cloth, 35mm lens. Not painterly, no glow, no light beams. Plain dark-red flags, no writing, no text, no watermark.
+```
+
+## Clip 3 · Phá cổng (15 giây)
+
+File Muse: `ls-c8-v7-3.mp4` · Ảnh khung đầu: `ls-c8-v7-3-dau.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** "Thành Đa Căng · năm 1424" 0.5-3.5s
+
+```
+Vertical 9:16 video, 15 seconds, starting exactly on image_1. A large Ming earth-walled citadel in northern Vietnam just before dawn. Three shots, hard cuts at 4.0s and 10.0s.
+
+ATTACKERS: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, crossbows, round rattan shields, no metal helmets, like image_2, a few plain indigo flags. DEFENDERS: Ming soldiers: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue, like image_3, plain dark-red flags.
+SIEGE RULE - VERY IMPORTANT: until 11s every attacker is OUTSIDE and below the walls; only defenders are on top. The walls are about five times a man's height.
+REAL PHYSICS - VERY IMPORTANT: people have weight; they slip, tire, hesitate and bump into each other. Wood bends, shields are pushed back, mud and water stick to clothes. Crossbow bolts are few, fast and hard to see and hit shields, earth or trees; never a sky full of arrows. No explosion, no fireball, no flying bodies. Hundreds of real men are seen close and at middle distance, unevenly spaced, each doing something different; the rest fade into dust and distance. Falls only in wide shots, no wounds, no blood.
+
+SHOT 1, 0-4s: from high above, the whole square citadel with its four corner bastions, wide moat and one big gatehouse. Outside, groups of men with torches run unevenly toward the gate.
+SHOT 2, 4-10s: low behind a stocky man in a dark indigo headband, seen from behind, at the edge of the moat, the gatehouse high above him. He swings his arm toward the gate. Men drag two long bamboo bridges and let them fall across the water; one lands crooked and is pushed straight. About thirty men carry a heavy log over it in short steps, others hold shields above them; stones fall from the wall and splash into the moat.
+SHOT 3, 10-15s: from behind the men with the log. They hit the gate, step back, hit it again; the bar inside breaks, one gate leaf drops off its hinge and swings in. Men squeeze through the gap, pushing one another.
+
+AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; only breath, effort and shouting without words. Running feet, planks falling, the log hitting wood, splitting timber. Very quiet slow war drums far underneath.
+
+LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: dark blue before dawn, orange torches.
+```
+
+## Ảnh khung đầu clip 4: `ls-c8-v7-4-dau.png`
+
+Đính kèm `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`.
+
+```text
+Vertical 9:16, photorealistic frame from a historical war film shot on location, first grey light, just inside the broken gate of an earth-walled citadel, early 15th century northern Vietnam: Vietnamese peasant fighters with topknots, headbands, bare feet, spears and round rattan shields push through the dark gate passage toward the camera, crowding each other, dust in the air; at the edge of the frame a line of Ming soldiers in red quilted coats and iron helmets holds its shields up. Natural light, real skin, dirt and worn cloth, 35mm lens. Not painterly, no glow, no sparks. No blood, no text, no watermark.
+```
+
+## Clip 4 · Đánh trong thành (15 giây)
+
+File Muse: `ls-c8-v7-4.mp4` · Ảnh khung đầu: `ls-c8-v7-4-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** không
+
+```
+Vertical 9:16 video, 15 seconds, starting exactly on image_1. Inside the same citadel, first light. Five shots with hard cuts.
+
+ANH TƯ is the same man as image_2. OURS: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, crossbows, round rattan shields, no metal helmets, like image_3. MING: Ming soldiers: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue, like image_4.
+REAL PHYSICS - VERY IMPORTANT: people have weight; they slip, tire, hesitate and bump into each other. Wood bends, shields are pushed back, mud and water stick to clothes. Crossbow bolts are few, fast and hard to see and hit shields, earth or trees; never a sky full of arrows. No explosion, no fireball, no flying bodies. Hundreds of real men are seen close and at middle distance, unevenly spaced, each doing something different; the rest fade into dust and distance. Falls only in wide shots, no wounds, no blood.
+
+0-3s: just inside the broken gate. Men push through the dark passage past both sides of the camera and run into a line of Ming shields. The line holds, then slides back half a step in the mud.
+3-5s: two close details: fingers release a crossbow trigger; a spear point goes through the edge of a rattan shield and sticks.
+5-8.5s: from the top of the wall, looking down: the wide yard between thatched barracks. Our men come out of the gate and spread to both sides; the Ming ranks give ground in some places and hold in others. One roof burns with grey smoke.
+8.5-11.5s: handheld beside Anh Tư: he pushes a spear aside with his shield, leans his shoulder into a Ming shield, slips on the mud; a comrade pulls him up by the arm and they go on.
+11.5-15s: a broad earth ramp to the top of the wall. Fighters climb it shoulder to shoulder, shields in front. At the top the Ming line loosens, men turn, and the retreat along the wall begins.
+
+AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; only breath, effort and shouting without words. Shields knocking, feet in mud, wood breaking, a burning roof. Very quiet slow war drums far underneath.
+
+LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: grey-blue first light, brown mud, dull red coats.
+```
+
+## Ảnh khung đầu clip 5: `ls-c8-v7-5-dau.png`
+
+Đính kèm `anh_tu_ref.png`, `lam_son_quan_sheet.png`.
+
+```text
+Vertical 9:16, photorealistic frame from a historical film shot on location, sunrise after a battle, early 15th century northern Vietnam, close shot: the muddy hands of a lean Vietnamese man around 30 in a dark-brown tunic run a small red whetstone along a chipped iron spearhead with a red cord on the shaft; he sits on a fallen beam; behind him, out of focus, the great broken gate of an earth-walled citadel with thin smoke and low morning sun. Natural light, real skin, dirt and worn cloth, 35mm lens. Not painterly, no glow, no light beams. No blood, no text, no watermark.
+```
+
+## Clip 5 · Đường vào Nghệ An đã mở (15 giây)
+
+File Muse: `ls-c8-v7-5.mp4` · Ảnh khung đầu: `ls-c8-v7-5-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** không
+
+```
+Vertical 9:16 video, 15 seconds, starting exactly on image_1. In front of the broken gate of the citadel, sunrise. One continuous shot, no cut.
+
+Anh Tư is the same man as image_2: lean Vietnamese man around 30, tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic, barefoot. He is tired; his mouth stays closed. The others are Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, crossbows, round rattan shields, no metal helmets, like image_3.
+
+0-4s: close on his muddy hands rubbing a small red whetstone over a notch in his spearhead. He stops and turns his head to look up behind him.
+4-9s: the camera moves back and rises with his look along the gatehouse. On its roof two men untie a plain dark-red flag and let it drop; another ties a plain indigo flag to the same pole.
+9-15s: the camera keeps rising above the walls. Our men sit, stand and walk on the wall and in the yard. Far away on the plain a scattered crowd in red coats hurries off along a road. On the other side an empty road leads across fields to distant hills.
+
+AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Stone on iron, tired voices without words, cloth in the wind, birds. Very quiet slow war drums far underneath.
+
+LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: soft early sun, thin smoke, brown earth.
+```
+
+# Phần B · Lời dẫn và lời thoại
+
+Không dán phần này vào Muse. Các file mp3 đã đọc sẵn nằm trong thư mục `giong/`.
+
+| Clip | Ai nói | Vào ở giây | File | Câu |
+|---|---|---|---|---|
+| 1 | Người dẫn chuyện | 1.0 | `giong/ls-c8-1.mp3` | Giặc giữ sứ giả, cuộc hòa đã vỡ. Ở lại núi thì sớm muộn bị vây. Lê Lợi hỏi các tướng: giờ đi đâu? |
+| 2 | Nguyễn Chích | 1.0 | `giong/ls-c8-2.mp3` | Nghệ An đất rộng, người đông, vào đó mới đứng chân được. Nhưng thành Đa Căng ngay sau lưng, phải hạ nó trước. |
+| 3 | Cai đội | 4.3 | `giong/ls-c8-3.mp3` | Phá cổng! Bắc cầu qua hào! Cổng vỡ là tràn vào theo tao! |
+| 5 | Người dẫn chuyện | 1.0 | `giong/ls-c8-5.mp3` | Nghĩa quân toàn thắng, hạ được thành Đa Căng. Tướng giặc bỏ thành chạy trốn. Đường vào Nghệ An đã mở. |
+
+**Prompt giọng** (dán vào công cụ đọc khác nếu anh không dùng file có sẵn; phía sau dấu hai chấm là câu cần đọc):
+
+- **Người dẫn chuyện** (giọng Charon): `Say in a deep, calm, serious Northern Vietnamese male documentary narrator voice, clear diction, normal pace:`
+- **Nguyễn Chích** (giọng Rasalgethi): `Say in a firm, thoughtful Northern Vietnamese male voice, clear diction, normal pace:`
+- **Cai đội** (giọng Fenrir): `Say firmly in a loud, clear, mature Northern Vietnamese male voice, every syllable distinct, normal pace:`
+
+**Đọc lại một câu:** sửa câu trong `ls-c8-ve-nui-cu-danh-tran-moi.loi.txt` rồi chạy `python3 ../tools/giong_doc.py ls-c8-ve-nui-cu-danh-tran-moi.loi.txt --lai 2` (2 là số clip).
+
+## Lịch sử và nối tập
 
 **Nối tập:** Tối qua: Cấy lúa, mài giáo (sứ giả bị giữ). Mai (8/1): Chính 10 "Lửa trại bỏ không".
-
-**Lịch sử:**
 
 - **Có trong *Việt Nam sử lược* (em đọc lại 22/12):** năm 1424, Nguyễn Chích (sách chép là Lê Chích, vì được ban họ vua) bàn rằng Nghệ An đất rộng người nhiều, nên lấy đó làm chỗ đứng; Lê Lợi nghe theo, đánh đồn Đa Căng, tướng giữ là Lương Nhữ Hốt bỏ chạy.
 - **Suy diễn của kịch bản:** lý do "không để Đa Căng sau lưng"; hai cuộc bàn bạc gộp làm một.
 - **Dựng hình:** hình dáng thành Đa Căng (chưa tìm được mô tả, dựng theo kiểu thành quân Minh như Xương Giang); giờ đánh; sa bàn đất.
 - **Hư cấu:** Anh Tư, cai đội, hòn đá mài đỏ, câu chữ cụ thể của Nguyễn Chích.
 
-## Xem nhanh: lời
-
-| Clip | Cảnh và máy quay | Người nói | Câu | Số chữ |
-|---|---|---|---|---|
-| 1 | Lê Lợi sau lưng trên mỏm núi đêm; máy cẩu lên qua vai, sương tan, lộ vòng lửa trại giặc quanh chân núi | Dẫn chuyện | Giặc giữ sứ giả, cuộc hòa đã vỡ. Ở lại núi thì sớm muộn bị vây. Lê Lợi hỏi các tướng: giờ đi đâu? | 24 |
-| 2 | Qua vai Nguyễn Chích, máy lướt sát sa bàn đất như bay trên núi, dừng trên tòa thành đất nhỏ; bàn tay đặt hòn đá mài đỏ lên thành | Nguyễn Chích (quay lưng) | Nghệ An đất rộng, người đông, vào đó mới đứng chân được. Nhưng thành Đa Căng ngay sau lưng, phải hạ nó trước. | 23 |
-| 3 | ⚔ Tòa thành thật nhìn từ trên cao → sau lưng cai đội, cây phá cổng lao qua hào → cổng vỡ, nghĩa quân tràn vào | Cai đội | Phá cổng! Bắc cầu qua hào! Cổng vỡ là tràn vào theo tao! | 13 |
-| 4 | ⚔ Không lời: tràn qua cổng vỡ → cận dây nỏ bật, khiên mây nứt → toàn cảnh sân thành → bám theo Anh Tư → đánh lên mặt tường | (không lời) | trận đánh, tiếng hò, trống |  |
-| 5 | Cận hòn đá mài đỏ trên mũi giáo mẻ → máy kéo lên: Anh Tư trước cổng vỡ, cờ đỏ rơi, cờ chàm lên, giặc chạy xa | Dẫn chuyện | Nghĩa quân toàn thắng, hạ được thành Đa Căng. Tướng giặc bỏ thành chạy trốn. Đường vào Nghệ An đã mở. | 21 |
-
-**Hook:** `Hết hòa rồi / giờ đi đâu?` · dự phòng: `Về núi cũ / đánh trận mới`
-
-**Ảnh cần có:** năm ảnh khung đầu dưới đây, thêm `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `anh_tu_ref.png`. Các clip không nối khung với nhau, nên clip nào đọc sai chỉ cần tạo lại đúng clip đó.
-
-**Nếu tạo bằng `useapi_muse.py` và trước đây đã chạy tập này:** thêm `--redo` kèm số clip ở lần đầu (ví dụ `--clips 1 --redo 1`), để script không lấy lại clip 30 giây cũ.
-
-## Ảnh khung đầu clip 1: `ls-c8-v6-1-dau.png`
-
-Đính kèm `lam_son_quan_sheet.png`.
-
-```text
-Vertical 9:16, grand cinematic historical film still, deep night on a bare rock ledge high on a mountain, early 15th century northern Vietnam, camera close behind a leader seen ONLY from behind, his face never visible: topknot under a dark headband, plain dark-brown lamellar armour over an indigo tunic, long dark cloak moving in the wind, a long single-edged sword at his side; before him nothing but a sea of dark blue mist. Cold moonlight on his shoulders. No gold, no dragons. Painterly but realistic, fine film grain. No text, no watermark.
-```
-
-## Clip 1 · Giờ đi đâu? (15 giây)
-
-File Muse: `ls-c8-v6-1.mp4` · Ảnh khung đầu: `ls-c8-v6-1-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Lam Sơn · năm 1424"
-
-```
-Vertical 9:16 video, 15 seconds, a mountain ledge above the Lam Sơn valley, deep night, 1424. One continuous shot, no cut, starting exactly on image_1.
-
-SPOKEN LANGUAGE - VERY IMPORTANT: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and every tone pronounced clearly and naturally, never English, never Chinese, never invented words. ONE VOICE ONLY in this clip: from 1.0s to 11.5s only the NARRATOR (off-screen voice-over) speaks, once, exactly: "Giặc giữ sứ giả, cuộc hòa đã vỡ. Ở lại núi thì sớm muộn bị vây. Lê Lợi hỏi các tướng: giờ đi đâu?" Voice: a calm, deep, slow male baritone, documentary style, warm and serious, Northern Vietnamese accent. Nobody else speaks; everyone else keeps their mouth closed. No speech before 1.0s or after 11.5s.
-
-The leader Lê Lợi is seen ONLY from behind, his face or profile never shown: topknot under a dark headband, plain dark-brown lamellar armour, dark cloak, sword. His commanders are Vietnamese fighters dressed like image_2, also seen only from behind.
-
-0-4s: close behind his shoulders; only wind, cloak and dark mist in front of him.
-4-11s: the camera cranes slowly straight up over his shoulder and tilts down. The mist in the valley thins and opens, and small orange campfires appear below, first a few, then dozens, forming a wide ring around the foot of the mountain: the enemy is all around.
-11-15s: the crane stops high. The leader stands small on the ledge, four commanders waiting in a half circle behind him, the ring of fires below on every side. Nobody moves. Hold.
-
-SOUND: mountain wind, cloak cloth, a far enemy watch-gong. SCORE, the same in every clip of this film and always far below the voice: slow deep war drums and one low sustained string drone in D, no melody, no final hit, no fade-out.
-
-LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. Plain flags only, no writing or symbol. No blood, no close-up death. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: blue-black night, cold moonlight, tiny orange fires.
-```
-
-## Ảnh khung đầu clip 2: `ls-c8-v6-2-dau.png`
-
-Đính kèm `lam_son_quan_sheet.png`.
-
-```text
-Vertical 9:16, cinematic historical film still, night inside a large thatched war hut, early 15th century northern Vietnam, over-the-shoulder view from behind a kneeling Vietnamese commander, his face never visible: topknot under a black headband, plain dark-indigo tunic, leather bracers; on the earth floor before him a large relief map modelled in packed soil: long mountain ridges, a river made of a strip of pale cloth, and near the front a small square clay fort with four corner towers; torches around, silhouettes of seated men in the dark. Warm torchlight raking across the ridges. Painterly but realistic, fine film grain. No writing, no text, no watermark.
-```
-
-## Clip 2 · Phải hạ Đa Căng trước (15 giây)
-
-File Muse: `ls-c8-v6-2.mp4` · Ảnh khung đầu: `ls-c8-v6-2-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** không
-
-```
-Vertical 9:16 video, 15 seconds, inside a thatched war hut in the Lam Sơn mountains, night, 1424. One continuous shot, no cut, starting exactly on image_1.
-
-SPOKEN LANGUAGE - VERY IMPORTANT: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and every tone pronounced clearly and naturally, never English, never Chinese, never invented words. ONE VOICE ONLY in this clip: from 1.0s to 11.0s only NGUYỄN CHÍCH, with his back to us speaks, once, exactly: "Nghệ An đất rộng, người đông, vào đó mới đứng chân được. Nhưng thành Đa Căng ngay sau lưng, phải hạ nó trước." Voice: a firm, thoughtful male voice around 40, Northern Vietnamese accent. Nobody else speaks; everyone else keeps their mouth closed. No speech before 1.0s or after 11.0s.
-
-The commander Nguyễn Chích is seen ONLY from behind; his face or profile is never shown. The seated men are silhouettes dressed like image_2. The map on the floor is made of soil, clay and cloth and carries no writing.
-
-0-3s: over his shoulder; his open hand sweeps slowly over the far, wide, flat end of the soil map.
-3-11s: the camera glides forward past his shoulder and down, skimming just above the soil ridges like a bird over real mountains, torchlight and long shadows sliding across them, and slows over the small square clay fort until we look straight down on it.
-11-15s: his hand comes into frame from below and sets a small red whetstone firmly on top of the clay fort; a little dry soil crumbles from its walls. Straight top-down view, the square fort centred in frame. Hold still.
-
-SOUND: torches, a sleeve over soil, the dull knock of the stone. SCORE, the same in every clip of this film and always far below the voice: slow deep war drums and one low sustained string drone in D, no melody, no final hit, no fade-out.
-
-LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. Plain flags only, no writing or symbol. No blood, no close-up death. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: dark hut, warm torch orange on brown soil, one red stone.
-```
-
-## Ảnh khung đầu clip 3: `ls-c8-v6-3-dau.png`
-
-Đính kèm `lam_son_quan_sheet.png`, `minh_quan_sheet.png`.
-
-```text
-Vertical 9:16, grand cinematic historical war epic still, high aerial view looking steeply down before dawn on a huge square Ming garrison citadel, early 15th century northern Vietnam, centred in frame: thick rammed-earth walls about five times a man's height with a wide walkway on top, a massive raised bastion at each of the four corners, a broad deep moat all around, barracks roofs inside, and at the bottom side a great tiled gatehouse with iron-studded gates; outside the moat before the gate, hundreds of tiny torches of an attacking army gather in the dark fields. Deep blue light, orange torches. Painterly but realistic, fine film grain. Plain dark-red flags, no writing, no text, no watermark.
-```
-
-## Clip 3 · Phá cổng (15 giây)
-
-File Muse: `ls-c8-v6-3.mp4` · Ảnh khung đầu: `ls-c8-v6-3-dau.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** "Thành Đa Căng · năm 1424" 0.5-3.5s
-
-```
-Vertical 9:16 video, 15 seconds, the Ming citadel of Đa Căng, Thanh Hóa, just before dawn, 1424. Three shots, hard cuts at 4.0s and 10.0s. The video starts exactly on image_1.
-
-SPOKEN LANGUAGE - VERY IMPORTANT: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and every tone pronounced clearly and naturally, never English, never Chinese, never invented words. ONE VOICE ONLY in this clip: from 4.6s to 9.6s only THE SQUAD LEADER speaks, once, shouting over the assault but every word clear, exactly: "Phá cổng! Bắc cầu qua hào! Cổng vỡ là tràn vào theo tao!" Voice: a rough, deep male voice around 45, gruff Northern (Hà Nội) accent. Nobody else speaks; the armies only roar without words. No speech before 4.6s or after 9.6s.
-
-ATTACKERS, dressed like image_2: Vietnamese peasants with NO uniform: topknots in brown or indigo headbands, short brown or indigo jackets, bare feet, bamboo and iron-tipped spears, crossbows, round rattan shields, no metal helmets, plain indigo cloth flags. DEFENDERS, dressed like image_3: red quilted coats, brigandine, red felt hats or spiked iron helmets, topknots under black net caps, never a queue, plain dark-red cloth flags, disciplined and strong. The squad leader is a stocky man around 45 with a dark indigo headband, seen from behind.
-SIEGE RULE - VERY IMPORTANT: before 10s every attacker is OUTSIDE, below the walls, across the moat; only defenders are on the walls. The walls are about five times a man's height and the attackers look tiny beneath them.
-
-SHOT 1, 0-4s: high above the huge square citadel, the camera sinks slowly toward the gatehouse while the torches outside begin to run toward the gate.
-SHOT 2, 4-10s: low behind the squad leader at the edge of the moat, the gatehouse towering above him. He shouts and swings his arm forward; men drop long bamboo bridges across the moat, and forty men run past the camera over them carrying a huge log ram straight at the gates. Bolts and stones fall from high above into the water.
-SHOT 3, 10-15s: from behind the ram team. The log hits; slow motion as both iron-studded gate leaves split and burst inward in a cloud of splinters and dust lit from inside; real speed returns and the attackers flood in through the broken gate in one roaring wave.
-
-SOUND: running feet, planks slamming down, the ram, cracking timber, a wordless battle roar after 10s. SCORE, the same in every clip of this film and always far below the voice: slow deep war drums and one low sustained string drone in D, no melody, no final hit, no fade-out. The drums grow to full force after 10s.
-
-LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. Plain flags only, no writing or symbol. No blood, no close-up death. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: deep blue before dawn, torch orange, dust lit gold through the gate.
-```
-
-## Ảnh khung đầu clip 4: `ls-c8-v6-4-dau.png`
-
-Đính kèm `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`.
-
-```text
-Vertical 9:16, grand cinematic historical war epic still, low angle just inside a shattered citadel gate before dawn, early 15th century northern Vietnam: dozens of Vietnamese peasant fighters with topknots, headbands, bare feet, spears and round rattan shields burst toward us through golden dust and flying splinters, torchlight behind them, more and more men filling the dark gate passage; on both sides the edge of a line of red-coated Ming soldiers with iron helmets braces its shields. Painterly but realistic, fine film grain. No blood, no text, no watermark.
-```
-
-## Clip 4 · Đánh trong thành (15 giây)
-
-File Muse: `ls-c8-v6-4.mp4` · Ảnh khung đầu: `ls-c8-v6-4-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** không
-
-```
-Vertical 9:16 video, 15 seconds, inside the Ming citadel of Đa Căng, just before dawn, 1424. Five fast shots with hard cuts. The video starts exactly on image_1.
-
-NO SPEECH IN THIS CLIP - VERY IMPORTANT: nobody says a single word in any language, no narrator, no shouted commands; the armies only roar without words.
-
-ANH TƯ is the same man as image_2. LAM SƠN dressed like image_3: Vietnamese peasants with NO uniform: topknots in brown or indigo headbands, short brown or indigo jackets, bare feet, bamboo and iron-tipped spears, crossbows, round rattan shields, no metal helmets, plain indigo cloth flags. MING dressed like image_4: red quilted coats, brigandine, red felt hats or spiked iron helmets, topknots under black net caps, never a queue, plain dark-red cloth flags, disciplined and strong.
-BATTLE SCALE - VERY IMPORTANT: thousands of fighters in three living layers. Foreground: shoulders, shields and spear tips rush past the lens. Middle: every man does something different, pushing, blocking, slipping, pulling a comrade up. Background: masses of men moving all the way to the edge of view. Nobody stands idle, no copied faces, no men moving in unison. Mud, water, dust and splinters react to every step and blow.
-
-0-3s: inside the broken gate, the flood of fighters pours past both sides of the lens and crashes into the Ming shield line; the line slides back in the mud.
-3-5s: extreme close-ups, one second each: a crossbow string snaps forward; a spear point punches into a rattan shield and the cane fibres burst.
-5-8.5s: high and very wide: the whole square citadel from inside, a courtyard as big as a village, the indigo and brown tide spreading from the gate between burning barracks, the red ranks bending like a bow.
-8.5-11.5s: running shoulder to shoulder with Anh Tư: he ducks a spear, slams his shield into a Ming shield, slips, is hauled up by a comrade's hand and runs on; half a second of slow motion on the mud flying.
-11.5-15s: the camera climbs with the fighters up a broad earth ramp to the top of the wall as the sky turns red; the Ming line gives way along the whole rampart and streams down toward the far gate.
-Falls are seen only in wide shots; no wounds, no blood, no close-up death.
-
-SOUND: roar without words, shields cracking, hundreds of feet in mud, fire, gongs. SCORE: the same war drums and low drone in D as the rest of the film, now at full force, with bronze gongs and a wordless male choir; no final hit, no fade-out.
-
-LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. Plain flags only, no writing or symbol. No blood, no close-up death. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: deep blue and fire orange, first red line of dawn on the last shot.
-```
-
-## Ảnh khung đầu clip 5: `ls-c8-v6-5-dau.png`
-
-Đính kèm `anh_tu_ref.png`, `lam_son_quan_sheet.png`.
-
-```text
-Vertical 9:16, cinematic historical film still, sunrise after a battle, early 15th century northern Vietnam, close shot: the muddy hands of a lean Vietnamese man around 30 in a dark-brown tunic run a small red whetstone along a chipped iron spearhead with a red cord on the shaft; he sits on a fallen beam; behind him, out of focus, the great broken gate of an earth-walled citadel with thin smoke and shafts of golden sun. Painterly but realistic, fine film grain. No blood, no text, no watermark.
-```
-
-## Clip 5 · Đường vào Nghệ An đã mở (15 giây)
-
-File Muse: `ls-c8-v6-5.mp4` · Ảnh khung đầu: `ls-c8-v6-5-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** không
-
-```
-Vertical 9:16 video, 15 seconds, before the broken gate of the captured citadel of Đa Căng, sunrise, 1424. One continuous shot, no cut, starting exactly on image_1.
-
-SPOKEN LANGUAGE - VERY IMPORTANT: VIETNAMESE ONLY (tiếng Việt), clear standard Northern Vietnamese pronunciation, every syllable and every tone pronounced clearly and naturally, never English, never Chinese, never invented words. ONE VOICE ONLY in this clip: from 1.0s to 11.0s only the NARRATOR (off-screen voice-over) speaks, once, exactly: "Nghĩa quân toàn thắng, hạ được thành Đa Căng. Tướng giặc bỏ thành chạy trốn. Đường vào Nghệ An đã mở." Voice: a calm, deep, slow male baritone, documentary style, warm and serious, Northern Vietnamese accent. Nobody else speaks; everyone else keeps their mouth closed. No speech before 1.0s or after 11.0s.
-
-Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic with a brown sash, barefoot. He is silent, tired and calm. The victors are dressed like image_3: Vietnamese peasants with NO uniform: topknots in brown or indigo headbands, short brown or indigo jackets, bare feet, bamboo and iron-tipped spears, crossbows, round rattan shields, no metal helmets, plain indigo cloth flags.
-
-0-4s: close on the red whetstone sliding along the chipped spearhead; the camera drifts up to his face as he stops and looks up over his shoulder.
-4-9s: the camera pulls back and cranes up with his look, up the front of the great gatehouse: a plain dark-red flag drops from its roof, and Lam Sơn men raise a plain indigo flag in its place, spears lifted along the wall.
-9-15s: the crane keeps rising high above the citadel. The whole huge square of walls is full of Lam Sơn men, and far away on the plain a scattered crowd in red runs off along a road. Beyond the citadel a long open road runs to the horizon in gold light. Slow to a stop and hold.
-
-SOUND: stone on iron, then cheering without words, wind in cloth, morning birds. SCORE, the same in every clip of this film and always far below the voice: slow deep war drums and one low sustained string drone in D, no melody, no final hit, no fade-out. After 11s a wordless male choir joins softly.
-
-LOOK: cinematic historical film, realistic with a slightly painterly concept-art finish, volumetric light, layered depth, natural skin, fine film grain. Vietnam, early 15th century; Vietnamese clothing and architecture, not Chinese or Japanese. Plain flags only, no writing or symbol. No blood, no close-up death. No text, no letters, no watermark, no modern objects, no children, no video-game look. GRADE: gold sunrise through thin smoke, indigo against earth brown.
-```
-
 ## Kiểm tra sau khi tạo
 
-- **Nghe trước, xem sau:** đọc đúng từng chữ, đủ dấu, không thêm lời. Sai thì tạo lại đúng clip đó.
-- Clip 1: không thấy mặt Lê Lợi; vòng lửa hiện rõ ở cuối.
-- Clip 2: khung cuối nhìn thẳng từ trên xuống thành đất, để cắt khớp sang clip 3.
-- Clip 3: thành phải to, người bé tí; trước giây 10 không có nghĩa quân nào trên tường.
-- Clip 4: không ai nói thành lời; quân đông tới tận cuối sân, không ai đứng yên.
-- Clip 5: thấy đủ ba dấu hiệu thắng: cờ đỏ rơi, cờ chàm lên, giặc chạy.
-- Tiếng trống các clip cùng nhịp; clip nào Muse tự thêm giai điệu thì tạo lại clip đó.
+- Clip không có tiếng người nói. Nếu Muse vẫn tự thêm lời thì tạo lại clip đó.
+- Người nói quay lưng hoặc ngậm miệng, không mấp máy môi.
+- Trận trông như thật: không mưa tên kín trời, không người bay, không cháy nổ, đám đông không đi đều như đúc.
+- Clip 1–2: không thấy mặt Lê Lợi, Nguyễn Chích.
+- Clip 3: thành to, người bé; chưa có quân ta trên tường.
+- Clip 5: thấy cờ đỏ bị tháo, cờ chàm buộc lên, giặc đi xa.
 
 ## Đăng
 
@@ -224,4 +223,4 @@ Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-`python3 ../tools/tiktok.py ls-c8-ve-nui-cu-danh-tran-moi.plan.txt ls-c8-ve-nui-cu-danh-tran-moi.mp4`
+`python3 ../tools/tiktok.py ls-c8-ve-nui-cu-danh-tran-moi.plan.txt ls-c8-ve-nui-cu-danh-tran-moi.mp4` (tự lồng giọng theo các dòng `loi:` trong plan)
