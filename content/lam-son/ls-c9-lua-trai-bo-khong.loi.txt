@@ -1,5 +1,5 @@
 # số clip | giọng | giây bắt đầu | file mp3 | câu
-1 | dan | 1.0 | giong/ls-c9-1.mp3 | Giặc kéo đại quân tới Khả Lưu, chặn đường vào thành Nghệ An. Đánh thẳng thì thiệt quân, phải dùng mưu.
-2 | leloi | 1.0 | giong/ls-c9-2.mp3 | Đốt lửa cho nhiều vào, để giặc tưởng ta còn ở cả đây. Còn người thì rút hết vào núi, nằm chờ.
-3 | tu | 1.0 | giong/ls-c9-3.mp3 | Giặc thấy trại cháy, tưởng ta bỏ chạy. Nó đuổi theo kìa. Nằm yên, chờ nó vào hết khe núi.
-5 | dan | 1.0 | giong/ls-c9-5.mp3 | Giặc lọt vào ổ phục, tan vỡ ở Bồ Ải. Nghĩa quân thắng lớn. Giặc lui về cố thủ thành Nghệ An.
+1 | dan | 1.0 | giong/ls-c9-1.mp3 | Giặc kéo đại quân tới Khả Lưu, chặn đường vào thành Nghệ An. Đánh thẳng thì thiệt quân, phải dùng mưu. Mà muốn qua, chỉ có một con đường.
+2 | leloi | 1.0 | giong/ls-c9-2.mp3 | Đốt lửa cho nhiều vào, để giặc tưởng ta còn ở cả đây. Còn người thì rút hết vào núi, nằm chờ. Nhớ đi cho khẽ.
+3 | tu | 1.0 | giong/ls-c9-3.mp3 | Giặc thấy trại cháy, tưởng ta bỏ chạy. Nó đuổi theo kìa. Nằm yên, chờ nó vào hết khe núi. Em thở khẽ thôi, kẻo lộ cả đội.
+5 | dan | 1.0 | giong/ls-c9-5.mp3 | Giặc lọt vào ổ phục, tan vỡ ở Bồ Ải. Nghĩa quân thắng lớn. Giặc lui về cố thủ thành Nghệ An. Mấy đống lửa bên sông vẫn còn ấm.

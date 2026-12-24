@@ -72,3 +72,10 @@ Anh muốn clip có sẵn tiếng. Thay phần "không có câu lời nào" ở 
 - Thứ tự prompt: hình → LOOK → khối `SOUND ONLY` ở cuối, có lệnh không minh họa lời.
 - Lời chỉ nhắc thứ đã có trong cảnh hoặc ý trừu tượng; không nhắc trận khác, vật khác.
 - Clip trận vẫn không lời. Mp3 trong `giong/` là bản dự phòng.
+
+## 7. Bản 9 (12/2026): mỗi prompt một clip 20 giây
+
+Anh chọn 20 giây một clip. Giữ nguyên cách tách khối ở mục 6. **Chưa kiểm chứng bằng clip thật.**
+
+- Thêm một nhịp hành động thật ở giây 15–20, không kéo dài nhịp cũ.
+- Lời khoảng 25–31 chữ, dứt trước giây 19. Clip trận lớn không lời.

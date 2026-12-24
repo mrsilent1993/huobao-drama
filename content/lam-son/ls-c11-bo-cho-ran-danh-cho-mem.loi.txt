@@ -1,5 +1,5 @@
 # số clip | giọng | giây bắt đầu | file mp3 | câu
-1 | dan | 1.0 | giong/ls-c11-1.mp3 | Giặc dồn quân giữ các thành lớn. Phía nam ít quân, lại bị cắt rời. Lê Lợi chọn đánh chỗ mềm trước.
-2 | cai | 4.0 | giong/ls-c11-2.mp3 | Đánh một hiệp rồi lui! Cứ lui từ từ, nhử chúng đuổi theo ra bờ sông!
-4 | dan | 1.0 | giong/ls-c11-4.mp3 | Đường bộ thắng rồi, hơn bảy mươi chiến thuyền vượt biển tới tiếp ứng. Thủy bộ cùng đánh, giặc không đỡ nổi.
-5 | dan | 1.0 | giong/ls-c11-5.mp3 | Phía nam về tay nghĩa quân. Trai tráng theo về mấy vạn người. Giờ ta đủ sức tiến ra Bắc.
+1 | dan | 1.0 | giong/ls-c11-1.mp3 | Giặc dồn quân giữ các thành lớn. Phía nam ít quân, lại bị cắt rời. Lê Lợi chọn đánh chỗ mềm trước, men theo biển mà vào.
+2 | cai | 4.0 | giong/ls-c11-2.mp3 | Đánh một hiệp rồi lui! Cứ lui từ từ, nhử chúng đuổi theo ra bờ sông! Vào lau rồi thì nằm im!
+4 | dan | 1.0 | giong/ls-c11-4.mp3 | Đường bộ thắng rồi, hơn bảy mươi chiến thuyền vượt biển tới tiếp ứng. Thủy bộ cùng đánh, giặc không đỡ nổi, phải bỏ đồn mà chạy.
+5 | dan | 1.0 | giong/ls-c11-5.mp3 | Phía nam về tay nghĩa quân. Trai tráng theo về mấy vạn người, có bác còn cầm ngược ngọn giáo. Giờ ta đủ sức tiến ra Bắc.
