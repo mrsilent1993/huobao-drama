@@ -1,5 +1,4 @@
 # số clip | giọng | giây bắt đầu | file mp3 | câu
-1 | dan | 1.0 | giong/ls-c12-1.mp3 | Nghĩa quân đang thắng lớn ngoài Bắc. Vương Thông đem năm vạn quân sang cứu Đông Quan. Quân đi kín cả thung lũng, nhìn mãi không thấy đuôi.
-2 | cai | 4.8 | giong/ls-c12-2.mp3 | Khoan đã! Giặc chạy mà vứt khiên lại đầy đồng. Của rơi thế này, coi chừng có bẫy! Lùi lại, giẫm đúng dấu chân cũ!
-4 | dan | 1.0 | giong/ls-c12-4.mp3 | Trúng bẫy của giặc, nghĩa quân thua trận này. Cả đội dìu nhau lui về Cao Bộ trong mưa. Thua một trận, nhưng quân vẫn còn.
-5 | trien | 0.8 | giong/ls-c12-5.mp3 | Giặc vừa thắng, thế nào cũng đuổi theo. Ta dụ chúng xuống ruộng lầy Tốt Động, phục sẵn ở đó. Lần này đến lượt chúng sa lầy.
+1 | dan | 1.0 | giong/ls-c12-1.mp3 | Nghĩa quân đang thắng lớn ngoài Bắc. Vương Thông đem năm vạn quân sang cứu Đông Quan. Đến Cổ Sở, giặc bỗng bỏ chạy, vứt khiên đầy đồng.
+2 | cai | 3.5 | giong/ls-c12-2.mp3 | Có chông sắt! Giữ lấy con voi! Khép khiên lại, lui từng bước!
+3 | dan | 1.0 | giong/ls-c12-3.mp3 | Trúng bẫy của giặc, nghĩa quân thua trận, lui về Cao Bộ. Nhưng Lý Triện biết giặc sẽ đuổi theo, nên chọn sẵn ruộng lầy Tốt Động để chờ.

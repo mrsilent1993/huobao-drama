@@ -1,5 +1,4 @@
 # số clip | giọng | giây bắt đầu | file mp3 | câu
-1 | dan | 1.0 | giong/ls-c8-1.mp3 | Giặc giữ sứ giả, cuộc hòa đã vỡ. Ở lại núi thì sớm muộn bị vây, dưới kia đâu cũng thấy lửa giặc. Lê Lợi hỏi các tướng: giờ đi đâu?
-2 | chich | 1.0 | giong/ls-c8-2.mp3 | Nghệ An đất rộng, người đông, vào đó mới đứng chân được. Nhưng thành Đa Căng ngay sau lưng, phải hạ nó trước. Đánh ngay lúc trời chưa sáng.
-3 | cai | 4.3 | giong/ls-c8-3.mp3 | Phá cổng! Bắc cầu qua hào! Giữ khiên cho chắc! Cổng vỡ là tràn vào theo tao!
-5 | dan | 1.0 | giong/ls-c8-5.mp3 | Nghĩa quân toàn thắng, hạ được thành Đa Căng. Tướng giặc bỏ thành chạy trốn. Đường vào Nghệ An đã mở. Từ nay, nghĩa quân có chỗ để đi.
+1 | dan | 1.0 | giong/ls-c8-1.mp3 | Hòa đã vỡ, ở lại núi thì bị vây. Nguyễn Chích bàn: vào Nghệ An, đất rộng người đông. Nhưng phải hạ thành Đa Căng trước đã.
+2 | cai | 3.3 | giong/ls-c8-2.mp3 | Phá cổng! Bắc cầu qua hào! Giữ khiên cho chắc! Cổng vỡ là tràn vào theo tao!
+3 | dan | 1.0 | giong/ls-c8-3.mp3 | Nghĩa quân toàn thắng, hạ được thành Đa Căng. Tướng giặc bỏ thành chạy trốn. Đường vào Nghệ An đã mở. Từ nay, nghĩa quân có chỗ để đi.

@@ -79,3 +79,11 @@ Anh chọn 20 giây một clip. Giữ nguyên cách tách khối ở mục 6. **
 
 - Thêm một nhịp hành động thật ở giây 15–20, không kéo dài nhịp cũ.
 - Lời khoảng 25–31 chữ, dứt trước giây 19. Clip trận lớn không lời.
+
+## 8. Bản 10 (12/2026): mỗi tập chính đúng 60 giây
+
+Anh chốt: **mỗi tập chính 60 giây = 3 clip × 20 giây.** Đổi độ dài clip thì phải đổi số clip theo. Độ dài tập nhỏ anh quyết sau.
+
+- Clip 1: vì sao. Clip 2: đánh hoặc việc chính. Clip 3: kết quả, ai thắng ai thua.
+- Clip trận: lời ngắn (câu hô hoặc ý nghĩ của Anh Tư), dứt sớm rồi để tiếng trận.
+- Hai cảnh trong một clip nối bằng cắt thẳng, ghi rõ giây cắt. Ảnh khung đầu của bản 7 dùng lại được.

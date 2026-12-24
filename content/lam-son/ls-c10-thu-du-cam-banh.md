@@ -1,6 +1,6 @@
-# Lam Sơn, tập 11: Thư dụ Cầm Bành (bản 9: clip 20 giây, chung prompt, tách khối hình và khối tiếng)
+# Lam Sơn, tập 11: Thư dụ Cầm Bành (bản 10: 3 clip × 20 giây, chung prompt, tách khối hình và khối tiếng)
 
-**Đăng 19h tối thứ Bảy 9/1/2027 · 4 clip × 20 giây, khoảng 80 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+**Đăng 19h tối thứ Bảy 9/1/2027 · 3 clip × 20 giây, đúng 60 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
 **Cách làm bản này:**
 
@@ -11,23 +11,21 @@
 
 **Mạch truyện, mỗi clip một ý:**
 
-1. **Vấn đề:** vây hai tháng, Cầm Bành vẫn đóng cổng chờ cứu binh.
-2. **Vì sao gửi thư:** đánh thì phá được, nhưng dân trong thành chết theo. Lê Lợi viết thư: mở cổng thì tha.
-3. **Đưa thư:** Anh Tư một mình đi tới cổng, run trong bụng mà lá thư vẫn rung.
-4. **Kết quả:** cứu binh không tới, cổng mở. Lê Lợi tha, quân không động tới dân.
+1. **Vì sao gửi thư:** vây hai tháng, thành vẫn đóng cổng; đánh thì khổ dân. Lê Lợi gửi thư: mở cổng thì tha.
+2. **Đưa thư:** Anh Tư một mình đi tới cổng, mặt nghiêm mà lá thư cứ rung.
+3. **Kết quả:** cứu binh không tới, Cầm Bành mở cổng ra hàng. Lê Lợi tha, quân không động tới dân.
 
 ## Xem nhanh
 
 | Clip | Hình (gửi Muse) | Lời (có sẵn trong prompt) |
 |---|---|---|
-| 1 | Cổng đóng kín → máy lùi xa: cả vòng vây quanh thành | **Người dẫn chuyện:** Nghĩa quân vây thành Trà Lân đã hai tháng. Cầm Bành đóng chặt cổng, chờ giặc ở Nghệ An tới cứu. Chờ mãi, con đường ấy vẫn không một bóng người. |
-| 2 | Bàn tay gấp thư → ngoài lều là thành có vài ô cửa sáng | **Lê Lợi:** Không đánh nữa, trong thành còn dân. Viết thư cho Cầm Bành: mở cổng ra hàng thì ta tha hết. Mang tới tận cổng cho ta. |
-| 3 | Anh Tư đi tới, mặt nghiêm mà lá thư run → đứng trước cổng cao | **Anh Tư (nghĩ thầm):** Cai bảo run thì run trong bụng. Em run trong bụng rồi, mà sao lá thư nó vẫn rung. |
-| 4 | Cổng mở, quân trong thành đặt giáo → đi qua phố, nhặt giúp bà cụ cái rổ | **Người dẫn chuyện:** Cứu binh không tới, Cầm Bành mở cổng ra hàng. Lê Lợi tha cho, nghĩa quân không động tới dân. Một nhà mở cửa, rồi cả phố mở theo. |
+| 1 | Cổng đóng kín → máy lùi xa: cả vòng vây → đêm, bàn tay gấp thư, trao cho một bàn tay gầy | **Người dẫn chuyện:** Nghĩa quân vây thành Trà Lân hai tháng, Cầm Bành vẫn đóng cổng. Đánh thì khổ dân trong thành. Lê Lợi gửi một lá thư: mở cổng thì tha. |
+| 2 | Anh Tư đi tới, mặt nghiêm mà lá thư run → đứng trước cổng cao | **Anh Tư (nghĩ thầm):** Cai bảo run thì run trong bụng. Em run trong bụng rồi, mà sao lá thư nó vẫn rung. |
+| 3 | Cổng mở, quân trong thành đặt giáo → đi qua phố, nhặt giúp bà cụ cái rổ | **Người dẫn chuyện:** Cứu binh không tới, Cầm Bành mở cổng ra hàng. Lê Lợi tha cho, nghĩa quân không động tới dân. Một nhà mở cửa, rồi cả phố mở theo. |
 
 **Hook:** `Một lá thư / mở một thành` · dự phòng: `Run trong bụng / mà thư vẫn rung`
 
-**Ảnh cần có:** bốn ảnh khung đầu dưới đây, thêm `lam_son_quan_sheet.png`, `anh_tu_ref.png`. Clip nào hỏng chỉ cần tạo lại đúng clip đó.
+**Ảnh cần có:** ba ảnh khung đầu dưới đây (ảnh nào anh đã tạo rồi thì dùng lại, tên giữ nguyên), thêm `lam_son_quan_sheet.png`, `anh_tu_ref.png`. Clip nào hỏng chỉ cần tạo lại đúng clip đó.
 
 **Nếu trước đây đã chạy tập này bằng `useapi_muse.py`:** lần đầu thêm `--redo` kèm số clip (ví dụ `--clips 1 --redo 1`).
 
@@ -43,59 +41,26 @@ Vertical 9:16, photorealistic frame from a historical film shot on location, gre
 
 ## Clip 1 · Hai tháng vây thành (20 giây)
 
-File Muse: `ls-c10-v9-1.mp4` · Ảnh khung đầu: `ls-c10-v7-1-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Thành Trà Lân · cuối năm 1424"
+File Muse: `ls-c10-v10-1.mp4` · Ảnh khung đầu: `ls-c10-v7-1-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Thành Trà Lân · cuối năm 1424"
 
 ```
-Vertical 9:16 video, 20 seconds, starting exactly on image_1. A hill citadel above a river, grey morning, north-central Vietnam. One continuous shot, no cut.
+Vertical 9:16 video, 20 seconds, starting exactly on image_1. A hill citadel above a river, north-central Vietnam. Two shots, one hard cut at 9.0s.
 
-The besiegers are Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, crossbows, round rattan shields, no metal helmets, like image_2. Only the garrison is on the walls; every besieger is outside and below.
+The besiegers are Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, crossbows, round rattan shields, no metal helmets, like image_2. Only the garrison is on the walls; every besieger is outside and below. No writing is readable.
 
-0-3s: close on the big closed gate of dark timber and iron studs. A little dust falls from a beam.
-3-12s: the camera moves straight backward and slowly up, over the moat, a thorn fence, men sitting around cooking pots, one mending a sandal, one asleep, then many shelters. The whole citadel comes into view on its hill, walls about five times a man's height, with huts, ditches and smoke all around it down to the river.
-12-15s: the camera stops far away. The gate is a small dark spot.
-15-20s: the camera turns slowly to one side: a long road leads from the citadel to the horizon. Nobody is on it.
+SHOT 1, 0-9s, grey morning: close on the big closed gate of dark timber and iron studs. The camera moves straight backward and slowly up, over the moat, a thorn fence, men sitting around cooking pots, one mending a sandal, one asleep, until the whole citadel is visible on its hill, walls about five times a man's height, with huts and ditches all around it.
+SHOT 2, 9-20s, night, inside a thatched tent: close on two hands on a low table with a brush, an inkstone and an oil lamp. They fold a sheet of paper with a red border and press the fold flat. The camera rises behind the shoulder of the commander, seen ONLY from behind, face never shown, topknot under a dark headband, plain dark-brown lamellar armour. Through the open door we see the dark citadel with a few small lit windows. He holds the letter out to the side; a thin tanned hand in a brown sleeve takes it.
 
-LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: flat grey light, brown earth, thin smoke.
+LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: flat grey light, then dark night with one warm oil lamp.
 
 SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
-Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Nghĩa quân vây thành Trà Lân đã hai tháng. Cầm Bành đóng chặt cổng, chờ giặc ở Nghệ An tới cứu. Chờ mãi, con đường ấy vẫn không một bóng người." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
-Under the voice, softly: Wind, crows, a cough, a pot lid. No music.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Nghĩa quân vây thành Trà Lân hai tháng, Cầm Bành vẫn đóng cổng. Đánh thì khổ dân trong thành. Lê Lợi gửi một lá thư: mở cổng thì tha." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Wind, crows, a pot lid; then paper, lamp flame, crickets. No music.
 ```
 
-**Lời trong clip này:** Người dẫn chuyện, vào ở giây 1.0: *Nghĩa quân vây thành Trà Lân đã hai tháng. Cầm Bành đóng chặt cổng, chờ giặc ở Nghệ An tới cứu. Chờ mãi, con đường ấy vẫn không một bóng người.*
+**Lời trong clip này:** Người dẫn chuyện, vào ở giây 1.0: *Nghĩa quân vây thành Trà Lân hai tháng, Cầm Bành vẫn đóng cổng. Đánh thì khổ dân trong thành. Lê Lợi gửi một lá thư: mở cổng thì tha.*
 
-## Ảnh khung đầu clip 2: `ls-c10-v7-2-dau.png`
-
-Đính kèm `lam_son_quan_sheet.png`.
-
-```text
-Vertical 9:16, photorealistic frame from a historical film shot on location, night inside a simple thatched command tent, early 15th century north-central Vietnam, close shot from behind and above a man's shoulder: his strong hands fold a sheet of handmade paper with a vermilion-red border on a low wooden table beside a brush, an inkstone and an oil lamp; only the edge of his dark lamellar shoulder armour and indigo sleeve is visible; the writing on the paper is hidden by the fold. Warm lamp light, deep shadows. Natural light, real skin, dirt and worn cloth, 35mm lens. Not painterly, no glow, no light beams. No readable letters, no text, no watermark.
-```
-
-## Clip 2 · Viết cho nó lá thư (20 giây)
-
-File Muse: `ls-c10-v9-2.mp4` · Ảnh khung đầu: `ls-c10-v7-2-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** không
-
-```
-Vertical 9:16 video, 20 seconds, starting exactly on image_1. Inside a thatched tent at night, north-central Vietnam. One continuous shot, no cut.
-
-A commander is seen ONLY from behind, face never shown: topknot under a dark headband, plain dark-brown lamellar armour over an indigo tunic. No writing is readable.
-
-0-5s: close on his hands on a low table with a brush, an inkstone and an oil lamp. He folds a sheet of paper with a red border, once, twice, and presses the fold flat with his thumb.
-5-11s: the camera rises slowly to behind his shoulder. Through the open door of the tent we see the dark citadel on its hill, with a few small lit windows inside the walls. He looks at them.
-11-15s: without turning he holds the letter out to the side. A thin tanned hand in a brown sleeve takes it carefully with two fingers, then with the whole hand.
-15-20s: the hand closes around the letter. A thin man in brown, seen only from behind, bows, steps out of the tent and walks toward the dark citadel.
-
-LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: dark night, one warm oil lamp.
-
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
-Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, steady, commanding male voice, the speaker's mouth is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Không đánh nữa, trong thành còn dân. Viết thư cho Cầm Bành: mở cổng ra hàng thì ta tha hết. Mang tới tận cổng cho ta." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
-Under the voice, softly: Paper, lamp flame, crickets, a dog far away. No music.
-```
-
-**Lời trong clip này:** Lê Lợi, vào ở giây 1.0: *Không đánh nữa, trong thành còn dân. Viết thư cho Cầm Bành: mở cổng ra hàng thì ta tha hết. Mang tới tận cổng cho ta.*
-
-## Ảnh khung đầu clip 3: `ls-c10-v7-3-dau.png`
+## Ảnh khung đầu clip 2: `ls-c10-v7-3-dau.png`
 
 Đính kèm `anh_tu_ref.png`.
 
@@ -103,9 +68,9 @@ Under the voice, softly: Paper, lamp flame, crickets, a dog far away. No music.
 Vertical 9:16, photorealistic frame from a historical film shot on location, early morning on a bare dirt causeway, early 15th century north-central Vietnam: a lean Vietnamese man around 30 with a small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown tunic with a brown sash, barefoot, walks straight toward the camera, very upright and stiff, holding a folded letter with a vermilion-red border in front of his chest with both hands; far behind him, out of focus, a siege camp whose men have all stopped to watch. Natural light, real skin, dirt and worn cloth, 35mm lens. Not painterly, no glow, no light beams. No flags, no text, no watermark.
 ```
 
-## Clip 3 · Run trong bụng (20 giây)
+## Clip 2 · Run trong bụng (20 giây)
 
-File Muse: `ls-c10-v9-3.mp4` · Ảnh khung đầu: `ls-c10-v7-3-dau.png` · Đính kèm: `anh_tu_ref.png` · **Chữ hậu kỳ:** không
+File Muse: `ls-c10-v10-2.mp4` · Ảnh khung đầu: `ls-c10-v7-3-dau.png` · Đính kèm: `anh_tu_ref.png` · **Chữ hậu kỳ:** không
 
 ```
 Vertical 9:16 video, 20 seconds, starting exactly on image_1. A bare earth causeway to a citadel gate, early morning, north-central Vietnam. Two shots, one hard cut at 11.0s.
@@ -125,7 +90,7 @@ Under the voice, softly: Bare feet on earth, rattling paper, wind, then spear sh
 
 **Lời trong clip này:** Anh Tư (nghĩ thầm), vào ở giây 1.0: *Cai bảo run thì run trong bụng. Em run trong bụng rồi, mà sao lá thư nó vẫn rung.*
 
-## Ảnh khung đầu clip 4: `ls-c10-v7-4-dau.png`
+## Ảnh khung đầu clip 3: `ls-c10-v7-4-dau.png`
 
 Đính kèm `lam_son_quan_sheet.png`.
 
@@ -133,9 +98,9 @@ Under the voice, softly: Bare feet on earth, rattling paper, wind, then spear sh
 Vertical 9:16, photorealistic frame from a historical film shot on location, sunny late morning, early 15th century north-central Vietnam, symmetrical frontal wide shot from outside: a colossal citadel gate of iron-studded timber in a brick gateway with a dark tiled roof, a thin vertical line of warm light just appearing between its two closed leaves; before it on both sides of the empty causeway stand long silent ranks of Vietnamese peasant fighters with topknots, headbands and spears, seen from behind. Natural light, real skin, dirt and worn cloth, 35mm lens. Not painterly, no glow, no light beams. No flags, no writing, no text, no watermark.
 ```
 
-## Clip 4 · Cổng mở (20 giây)
+## Clip 3 · Cổng mở (20 giây)
 
-File Muse: `ls-c10-v9-4.mp4` · Ảnh khung đầu: `ls-c10-v7-4-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** không
+File Muse: `ls-c10-v10-3.mp4` · Ảnh khung đầu: `ls-c10-v7-4-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** không
 
 ```
 Vertical 9:16 video, 20 seconds, starting exactly on image_1. The same citadel gate, late morning. One continuous shot, no cut.
@@ -162,15 +127,13 @@ Clip nào hình đẹp mà giọng sai thì không cần tạo lại: tắt ti�
 
 | Clip | Ai nói | Vào ở giây | File | Câu |
 |---|---|---|---|---|
-| 1 | Người dẫn chuyện | 1.0 | `giong/ls-c10-1.mp3` | Nghĩa quân vây thành Trà Lân đã hai tháng. Cầm Bành đóng chặt cổng, chờ giặc ở Nghệ An tới cứu. Chờ mãi, con đường ấy vẫn không một bóng người. |
-| 2 | Lê Lợi | 1.0 | `giong/ls-c10-2.mp3` | Không đánh nữa, trong thành còn dân. Viết thư cho Cầm Bành: mở cổng ra hàng thì ta tha hết. Mang tới tận cổng cho ta. |
-| 3 | Anh Tư (nghĩ thầm) | 1.0 | `giong/ls-c10-3.mp3` | Cai bảo run thì run trong bụng. Em run trong bụng rồi, mà sao lá thư nó vẫn rung. |
-| 4 | Người dẫn chuyện | 3.0 | `giong/ls-c10-4.mp3` | Cứu binh không tới, Cầm Bành mở cổng ra hàng. Lê Lợi tha cho, nghĩa quân không động tới dân. Một nhà mở cửa, rồi cả phố mở theo. |
+| 1 | Người dẫn chuyện | 1.0 | `giong/ls-c10-1.mp3` | Nghĩa quân vây thành Trà Lân hai tháng, Cầm Bành vẫn đóng cổng. Đánh thì khổ dân trong thành. Lê Lợi gửi một lá thư: mở cổng thì tha. |
+| 2 | Anh Tư (nghĩ thầm) | 1.0 | `giong/ls-c10-2.mp3` | Cai bảo run thì run trong bụng. Em run trong bụng rồi, mà sao lá thư nó vẫn rung. |
+| 3 | Người dẫn chuyện | 3.0 | `giong/ls-c10-3.mp3` | Cứu binh không tới, Cầm Bành mở cổng ra hàng. Lê Lợi tha cho, nghĩa quân không động tới dân. Một nhà mở cửa, rồi cả phố mở theo. |
 
 **Prompt giọng** (dán vào công cụ đọc khác nếu anh không dùng file có sẵn; phía sau dấu hai chấm là câu cần đọc):
 
 - **Người dẫn chuyện** (giọng Charon): `Say in a deep, calm, serious Northern Vietnamese male documentary narrator voice, clear diction, normal pace:`
-- **Lê Lợi** (giọng Orus): `Say in a deep, steady, commanding Northern Vietnamese male voice, clear diction, normal pace:`
 - **Anh Tư (nghĩ thầm)** (giọng Achird): `Say in a calm, deadpan, clear Northern Vietnamese male voice, normal pace:`
 
 **Đọc lại một câu:** sửa câu trong `ls-c10-thu-du-cam-banh.loi.txt` rồi chạy `python3 ../tools/giong_doc.py ls-c10-thu-du-cam-banh.loi.txt --lai 2` (2 là số clip).
@@ -189,9 +152,9 @@ Clip nào hình đẹp mà giọng sai thì không cần tạo lại: tắt ti�
 - Nghe đủ câu, đúng dấu, không thêm lời lạ. Hình đẹp mà giọng sai thì dùng mp3 dự phòng.
 - Hình không vẽ thêm thứ gì chỉ có trong lời.
 - Người nói quay lưng hoặc ngậm miệng, không mấp máy môi.
-- Clip 1: không có nghĩa quân trên tường.
-- Clip 3: chỉ lá thư và tay áo run, mặt vẫn nghiêm.
-- Clip 4: cổng mở hẳn rồi quân ta mới vào.
+- Clip 1: không có nghĩa quân trên tường; không thấy mặt Lê Lợi.
+- Clip 2: chỉ lá thư và tay áo run, mặt vẫn nghiêm.
+- Clip 3: cổng mở hẳn rồi quân ta mới vào.
 - Không nhạc, không cờ.
 
 ## Đăng
@@ -201,7 +164,7 @@ Clip nào hình đẹp mà giọng sai thì không cần tạo lại: tắt ti�
 **Mô tả:**
 ```
 Vây hai tháng, Lê Lợi không phá thành mà gửi một lá thư ✉️ "Miền Trà Lân trúc chẻ tro bay", bạn còn nhớ câu này trong Bình Ngô đại cáo không? 👇
-Video do AI tạo, dựa trên sử liệu về khởi nghĩa Lam Sơn; Anh Tư đưa thư, lời thoại và câu nói của Lê Lợi là hư cấu.
+Video do AI tạo, dựa trên sử liệu về khởi nghĩa Lam Sơn; Anh Tư đưa thư, lời thoại và lời thư là hư cấu.
 #povlichsu #POV #lichsuvietnam #lamson #binhngodaicao #tralan #anhtu
 ```
 
