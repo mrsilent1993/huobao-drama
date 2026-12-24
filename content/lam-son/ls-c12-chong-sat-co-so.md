@@ -20,7 +20,7 @@
 | Clip | Hình (gửi Muse) | Lời (có sẵn trong prompt) |
 |---|---|---|
 | 1 | Từ một bước ủng → cả thung lũng quân giặc → giặc bỏ chạy → cả đồng khiên tre, cai đội giơ tay dừng lại | **Người dẫn chuyện:** Nghĩa quân đang thắng lớn ngoài Bắc. Vương Thông đem năm vạn quân sang cứu Đông Quan. Đến Cổ Sở, giặc bỗng bỏ chạy, vứt khiên đầy đồng. |
-| 2 | Chân voi đạp lên khiên tre, dưới là chông sắt → phục binh ba phía → khép khiên quanh voi, lui từng bước | **Cai đội:** Có chông sắt! Giữ lấy con voi! Khép khiên lại, lui từng bước! |
+| 2 | Chân voi đạp lên khiên tre, dưới là chông sắt → phục binh ba phía → khép khiên quanh voi, lui từng bước | **Cai đội:** Dưới khiên là chông sắt! Giữ lấy con voi! Khép khiên lại, lui từng bước! |
 | 3 | Rút quân trong mưa → Lý Triện quay lưng nhìn ruộng lầy, ném chiếc chông → bùn khép lại | **Người dẫn chuyện:** Trúng bẫy của giặc, nghĩa quân thua trận, lui về Cao Bộ. Nhưng Lý Triện biết giặc sẽ đuổi theo, nên chọn sẵn ruộng lầy Tốt Động để chờ. |
 
 **Hook:** `Giặc cũng có mưu / voi dừng chân` · dự phòng: `Của rơi đầy đồng / coi chừng bẫy`
@@ -88,11 +88,11 @@ REAL PHYSICS - VERY IMPORTANT: people have weight; they slip, tire, hesitate and
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: dull dusty light, dark red coats.
 
 SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
-Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a loud, firm, mature male sergeant, heard but his mouth is never seen. It starts at 3.5s, ends before 11s, and says exactly: "Có chông sắt! Giữ lấy con voi! Khép khiên lại, lui từng bước!" The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a loud, firm, mature male sergeant, heard but his mouth is never seen. It starts at 3.5s, ends before 11s, and says exactly: "Dưới khiên là chông sắt! Giữ lấy con voi! Khép khiên lại, lui từng bước!" The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
 Under the voice, softly: Cracking bamboo, the elephant, one gong, spears on shields. Very quiet slow war drums far underneath.
 ```
 
-**Lời trong clip này:** Cai đội, vào ở giây 3.5: *Có chông sắt! Giữ lấy con voi! Khép khiên lại, lui từng bước!*
+**Lời trong clip này:** Cai đội, vào ở giây 3.5: *Dưới khiên là chông sắt! Giữ lấy con voi! Khép khiên lại, lui từng bước!*
 
 ## Ảnh khung đầu clip 3: `ls-c12-v7-4-dau.png`
 
@@ -131,7 +131,7 @@ Clip nào hình đẹp mà giọng sai thì không cần tạo lại: tắt ti�
 | Clip | Ai nói | Vào ở giây | File | Câu |
 |---|---|---|---|---|
 | 1 | Người dẫn chuyện | 1.0 | `giong/ls-c12-1.mp3` | Nghĩa quân đang thắng lớn ngoài Bắc. Vương Thông đem năm vạn quân sang cứu Đông Quan. Đến Cổ Sở, giặc bỗng bỏ chạy, vứt khiên đầy đồng. |
-| 2 | Cai đội | 3.5 | `giong/ls-c12-2.mp3` | Có chông sắt! Giữ lấy con voi! Khép khiên lại, lui từng bước! |
+| 2 | Cai đội | 3.5 | `giong/ls-c12-2.mp3` | Dưới khiên là chông sắt! Giữ lấy con voi! Khép khiên lại, lui từng bước! |
 | 3 | Người dẫn chuyện | 1.0 | `giong/ls-c12-3.mp3` | Trúng bẫy của giặc, nghĩa quân thua trận, lui về Cao Bộ. Nhưng Lý Triện biết giặc sẽ đuổi theo, nên chọn sẵn ruộng lầy Tốt Động để chờ. |
 
 **Prompt giọng** (dán vào công cụ đọc khác nếu anh không dùng file có sẵn; phía sau dấu hai chấm là câu cần đọc):

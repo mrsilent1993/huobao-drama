@@ -20,7 +20,7 @@
 | Clip | Hình (gửi Muse) | Lời (có sẵn trong prompt) |
 |---|---|---|
 | 1 | Bay dọc tường thành đông nghịt giặc → quân ta đi dọc biển → khiên chạm khiên → ta giả thua chạy về lau sậy | **Người dẫn chuyện:** Giặc dồn quân giữ thành lớn, phía nam ít quân. Lê Lợi đánh chỗ mềm trước. Gặp giặc, ta đánh một hiệp rồi giả thua, nhử chúng ra bờ sông. |
-| 2 | Giặc lội xuống sông → voi ra khỏi lau sậy, hai bờ cùng đứng dậy → đánh trong nước ngang gối → giặc vỡ chạy | **Cai đội:** Chờ chúng xuống hết dưới nước đã! Đánh! |
+| 2 | Giặc lội xuống sông → voi ra khỏi lau sậy, hai bờ cùng đứng dậy → đánh trong nước ngang gối → giặc vỡ chạy | **Cai đội:** Chờ chúng xuống hết dưới nước đã! Nào, xông ra! |
 | 3 | Đoàn thuyền giữa sóng → lội lên bãi → Anh Tư buộc dây đỏ cho lính mới, dòng người mới kéo dài | **Người dẫn chuyện:** Hơn bảy mươi chiến thuyền vượt biển tới, thủy bộ cùng đánh. Phía nam về tay nghĩa quân, thêm mấy vạn người. Giờ đủ sức tiến ra Bắc. |
 
 **Hook:** `Bỏ chỗ rắn / đánh chỗ mềm` · dự phòng: `Giả thua / để thắng`
@@ -91,11 +91,11 @@ REAL PHYSICS - VERY IMPORTANT: people have weight; they slip, tire, hesitate and
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: bright sun on brown water, green reeds.
 
 SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
-Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a loud, firm, mature male sergeant, heard but his mouth is never seen. It starts at 0.5s, ends before 4s, and says exactly: "Chờ chúng xuống hết dưới nước đã! Đánh!" The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a loud, firm, mature male sergeant, heard but his mouth is never seen. It starts at 0.5s, ends before 5s, and says exactly: "Chờ chúng xuống hết dưới nước đã! Nào, xông ra!" The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
 Under the voice, softly: Quiet water, then reeds breaking, the elephant, splashing, wood on wood. Very quiet slow war drums far underneath.
 ```
 
-**Lời trong clip này:** Cai đội, vào ở giây 0.5: *Chờ chúng xuống hết dưới nước đã! Đánh!*
+**Lời trong clip này:** Cai đội, vào ở giây 0.5: *Chờ chúng xuống hết dưới nước đã! Nào, xông ra!*
 
 ## Ảnh khung đầu clip 3: `ls-c11-v7-4-dau.png`
 
@@ -134,7 +134,7 @@ Clip nào hình đẹp mà giọng sai thì không cần tạo lại: tắt ti�
 | Clip | Ai nói | Vào ở giây | File | Câu |
 |---|---|---|---|---|
 | 1 | Người dẫn chuyện | 1.0 | `giong/ls-c11-1.mp3` | Giặc dồn quân giữ thành lớn, phía nam ít quân. Lê Lợi đánh chỗ mềm trước. Gặp giặc, ta đánh một hiệp rồi giả thua, nhử chúng ra bờ sông. |
-| 2 | Cai đội | 0.5 | `giong/ls-c11-2.mp3` | Chờ chúng xuống hết dưới nước đã! Đánh! |
+| 2 | Cai đội | 0.5 | `giong/ls-c11-2.mp3` | Chờ chúng xuống hết dưới nước đã! Nào, xông ra! |
 | 3 | Người dẫn chuyện | 1.0 | `giong/ls-c11-3.mp3` | Hơn bảy mươi chiến thuyền vượt biển tới, thủy bộ cùng đánh. Phía nam về tay nghĩa quân, thêm mấy vạn người. Giờ đủ sức tiến ra Bắc. |
 
 **Prompt giọng** (dán vào công cụ đọc khác nếu anh không dùng file có sẵn; phía sau dấu hai chấm là câu cần đọc):
