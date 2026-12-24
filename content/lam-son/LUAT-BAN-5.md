@@ -64,3 +64,11 @@ Anh dặn 23/12: câu lời để chung prompt làm Muse vẽ theo câu lời, v
 - **Tả thẳng, không ví von:** không viết "như nước lũ", "mưa tên", "biển người", "lau sậy bật tung"; Muse sẽ vẽ đúng chữ đó. Không viết ý nghĩa của cảnh vào prompt.
 - **Trận vẫn đông và sống động nhưng thật:** vài trăm người thấy rõ, xa hơn thì mờ trong bụi; người có sức nặng, trượt, va nhau; tên nỏ ít, nhanh, khó thấy; không cháy nổ, không người bay, không quay chậm, không tia sáng.
 - **Nhạc:** trong clip chỉ có trống trận rất nhỏ ở tập trận; bỏ bè hợp xướng.
+
+## 6. Bản 8 (12/2026): giọng vào lại prompt, tách khối
+
+Anh muốn clip có sẵn tiếng. Thay phần "không có câu lời nào" ở mục 5; các luật hình thật khác của mục 5 giữ nguyên. **Chưa kiểm chứng bằng clip thật.**
+
+- Thứ tự prompt: hình → LOOK → khối `SOUND ONLY` ở cuối, có lệnh không minh họa lời.
+- Lời chỉ nhắc thứ đã có trong cảnh hoặc ý trừu tượng; không nhắc trận khác, vật khác.
+- Clip trận vẫn không lời. Mp3 trong `giong/` là bản dự phòng.

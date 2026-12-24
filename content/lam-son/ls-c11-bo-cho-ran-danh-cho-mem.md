@@ -1,12 +1,13 @@
-# Lam Sơn, tập 12: Bỏ chỗ rắn, đánh chỗ mềm (bản 7: hình riêng, lời riêng)
+# Lam Sơn, tập 12: Bỏ chỗ rắn, đánh chỗ mềm (bản 8: chung prompt, tách khối hình và khối tiếng)
 
 **Đăng 19h tối Chủ Nhật 10/1/2027 · 5 clip × 15 giây, khoảng 75 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
-**Cách làm bản này (anh dặn 23/12):**
+**Cách làm bản này:**
 
-- **Phần A là hình.** Prompt gửi Muse không có một câu lời nào, chỉ tả thứ máy quay thấy và tiếng động tại chỗ.
-- **Phần B là lời.** Lời đọc thành file mp3 riêng, lồng vào khi dựng. Đổi lời không phải tạo lại hình, và ngược lại.
-- Vì không nhép môi, nhân vật khi có lời thì quay từ sau lưng, hoặc ngậm miệng như đang nghĩ thầm.
+- Dán **nguyên một khung prompt** vào Muse, clip ra có sẵn tiếng nói.
+- Trong prompt, **hình viết đủ ở trên**, **tiếng nằm riêng ở cuối** kèm lệnh không vẽ theo lời.
+- Lời chỉ nhắc thứ đã có trong cảnh, để nếu Muse có vẽ theo thì cũng không lạc.
+- Không nhép môi: người có lời quay lưng hoặc ngậm miệng.
 
 **Mạch truyện, mỗi clip một ý:**
 
@@ -18,7 +19,7 @@
 
 ## Xem nhanh
 
-| Clip | Hình (gửi Muse) | Lời (lồng sau) |
+| Clip | Hình (gửi Muse) | Lời (có sẵn trong prompt) |
 |---|---|---|
 | 1 | Bay dọc tường thành đông nghịt giặc → theo đoàn quân ta về phía biển | **Người dẫn chuyện:** Giặc dồn quân giữ các thành lớn. Phía nam ít quân, lại bị cắt rời. Lê Lợi chọn đánh chỗ mềm trước. |
 | 2 | Khiên chạm khiên → ta lùi từng bước → giặc bỏ hàng đuổi theo | **Cai đội:** Đánh một hiệp rồi lui! Cứ lui từ từ, nhử chúng đuổi theo ra bờ sông! |
@@ -32,7 +33,7 @@
 
 **Nếu trước đây đã chạy tập này bằng `useapi_muse.py`:** lần đầu thêm `--redo` kèm số clip (ví dụ `--clips 1 --redo 1`).
 
-# Phần A · Prompt hình
+# Prompt từng clip
 
 ## Ảnh khung đầu clip 1: `ls-c11-v7-1-dau.png`
 
@@ -44,7 +45,7 @@ Vertical 9:16, photorealistic frame from a historical war film shot on location,
 
 ## Clip 1 · Phía nam ít quân (15 giây)
 
-File Muse: `ls-c11-v7-1.mp4` · Ảnh khung đầu: `ls-c11-v7-1-dau.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Nghệ An · năm 1425"
+File Muse: `ls-c11-v8-1.mp4` · Ảnh khung đầu: `ls-c11-v7-1-dau.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Nghệ An · năm 1425"
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. A large earth-walled citadel near the sea, bright morning, central Vietnam. One continuous aerial shot, no cut.
@@ -55,10 +56,14 @@ ON THE WALL: Ming soldiers: red quilted coats, brigandine, red felt hats or iron
 5-11s: it passes the corner bastion, turns right and drops toward the plain. From the siege ditches there a long marching column with one war elephant leaves and takes the road along the coast.
 11-15s: the camera follows above the column. Ahead are white dunes, open sea and wide green land with only a few villages.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Wind, flags, then surf and marching feet. Very quiet slow war drums far underneath.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: clear daylight, red coats, white sand, blue sea.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 14s, and says exactly: "Giặc dồn quân giữ các thành lớn. Phía nam ít quân, lại bị cắt rời. Lê Lợi chọn đánh chỗ mềm trước." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Wind, flags, then surf and marching feet. Very quiet slow war drums far underneath.
 ```
+
+**Lời trong clip này:** Người dẫn chuyện, vào ở giây 1.0: *Giặc dồn quân giữ các thành lớn. Phía nam ít quân, lại bị cắt rời. Lê Lợi chọn đánh chỗ mềm trước.*
 
 ## Ảnh khung đầu clip 2: `ls-c11-v7-2-dau.png`
 
@@ -70,7 +75,7 @@ Vertical 9:16, photorealistic frame from a historical war film shot on location,
 
 ## Clip 2 · Đánh một hiệp rồi lui (15 giây)
 
-File Muse: `ls-c11-v7-2.mp4` · Ảnh khung đầu: `ls-c11-v7-2-dau.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** "Cánh quân Trần Nguyên Hãn" 0.5-3.0s
+File Muse: `ls-c11-v8-2.mp4` · Ảnh khung đầu: `ls-c11-v7-2-dau.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** "Cánh quân Trần Nguyên Hãn" 0.5-3.0s
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. A sandy plain near a river, midday, central Vietnam. Three shots, hard cuts at 4.0s and 11.0s.
@@ -82,10 +87,14 @@ SHOT 1, 0-4s: inside our front rank. The Ming front rank runs in and the shields
 SHOT 2, 4-11s: the camera walks backward behind a stocky man in a dark indigo headband, seen from behind. He taps men on the shoulder and pulls them back by the belt. Our line steps back again and again, still facing the enemy, some stumbling, others closing the gap.
 SHOT 3, 11-15s: from a dune: our line turns and runs toward a wide belt of tall reeds at the river. The Ming soldiers see it, leave their ranks and run after them in a long uneven crowd, dust behind them.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; only breath, effort and shouting without words. Shields knocking together, sand, breath, distant shouting without words. Very quiet slow war drums far underneath.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: harsh midday sun, pale sand, dust.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a loud, firm, mature male sergeant, heard but his mouth is never seen. It starts at 4.0s, ends before 14s, and says exactly: "Đánh một hiệp rồi lui! Cứ lui từ từ, nhử chúng đuổi theo ra bờ sông!" The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Shields knocking together, sand, breath, distant shouting without words. Very quiet slow war drums far underneath.
 ```
+
+**Lời trong clip này:** Cai đội, vào ở giây 4.0: *Đánh một hiệp rồi lui! Cứ lui từ từ, nhử chúng đuổi theo ra bờ sông!*
 
 ## Ảnh khung đầu clip 3: `ls-c11-v7-3-dau.png`
 
@@ -97,7 +106,7 @@ Vertical 9:16, photorealistic frame from a historical war film shot on location,
 
 ## Clip 3 · Cả bờ sông đứng dậy (15 giây)
 
-File Muse: `ls-c11-v7-3.mp4` · Ảnh khung đầu: `ls-c11-v7-3-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `voi_chien_sheet.png` · **Chữ hậu kỳ:** không
+File Muse: `ls-c11-v8-3.mp4` · Ảnh khung đầu: `ls-c11-v7-3-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `voi_chien_sheet.png` · **Chữ hậu kỳ:** không
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. A river with sandbanks and tall reeds, midday, central Vietnam. Five shots with hard cuts.
@@ -111,10 +120,12 @@ REAL PHYSICS - VERY IMPORTANT: people have weight; they slip, tire, hesitate and
 8-11s: handheld beside Anh Tư: he blocks a spear shaft with his shield, it breaks, he falls to one knee in the current, wipes his eyes and moves forward with the others.
 11-15s: from high above: our men come from both banks and close in on the crowd in red; one side stays open and the Ming soldiers run out through it across the plain.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; only breath, effort and shouting without words. Quiet water, then reeds breaking, the elephant, splashing, wood on wood. Very quiet slow war drums far underneath.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: bright sun on brown water, green reeds.
+
+AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; only breath, effort and shouting without words. Quiet water, then reeds breaking, the elephant, splashing, wood on wood. Very quiet slow war drums far underneath.
 ```
+
+**Lời trong clip này:** không có, chỉ tiếng trận.
 
 ## Ảnh khung đầu clip 4: `ls-c11-v7-4-dau.png`
 
@@ -126,7 +137,7 @@ Vertical 9:16, photorealistic frame from a historical war film shot on location,
 
 ## Clip 4 · Bảy mươi chiến thuyền (15 giây)
 
-File Muse: `ls-c11-v7-4.mp4` · Ảnh khung đầu: `ls-c11-v7-4-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** "Thủy quân Lê Ngân" 0.5-3.5s
+File Muse: `ls-c11-v8-4.mp4` · Ảnh khung đầu: `ls-c11-v7-4-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** "Thủy quân Lê Ngân" 0.5-3.5s
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. The coast of central Vietnam, late afternoon. Three shots, hard cuts at 6.0s and 10.5s.
@@ -137,10 +148,14 @@ SHOT 1, 0-6s: from a boat in the middle of the fleet, close to the water. The bo
 SHOT 2, 6-10.5s: from the beach: several boats run onto the sand, not at the same moment. Men jump into waist-deep water, hold their shields above the waves, wade out and run up the beach past the camera.
 SHOT 3, 10.5-15s: from high above the dunes: the men from the boats join a second column that has come by land. Together they walk toward a small walled fort on the shore, where a dark-red flag is being taken down.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Wind in sails, creaking hulls, surf, splashing. Very quiet slow war drums far underneath.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: late sun, blue-green sea, brown sails.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 14s, and says exactly: "Đường bộ thắng rồi, hơn bảy mươi chiến thuyền vượt biển tới tiếp ứng. Thủy bộ cùng đánh, giặc không đỡ nổi." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Wind in sails, creaking hulls, surf, splashing. Very quiet slow war drums far underneath.
 ```
+
+**Lời trong clip này:** Người dẫn chuyện, vào ở giây 1.0: *Đường bộ thắng rồi, hơn bảy mươi chiến thuyền vượt biển tới tiếp ứng. Thủy bộ cùng đánh, giặc không đỡ nổi.*
 
 ## Ảnh khung đầu clip 5: `ls-c11-v7-5-dau.png`
 
@@ -152,7 +167,7 @@ Vertical 9:16, photorealistic frame from a historical film shot on location, sun
 
 ## Clip 5 · Đủ sức ra Bắc (15 giây)
 
-File Muse: `ls-c11-v7-5.mp4` · Ảnh khung đầu: `ls-c11-v7-5-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** "Tân Bình, Thuận Hóa · năm 1425" 1.0-4.5s
+File Muse: `ls-c11-v8-5.mp4` · Ảnh khung đầu: `ls-c11-v7-5-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** "Tân Bình, Thuận Hóa · năm 1425" 1.0-4.5s
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. A road beside sand dunes, sunset, central Vietnam. One continuous shot, no cut.
@@ -163,14 +178,18 @@ Anh Tư is the same man as image_2: lean Vietnamese man around 30, tanned, small
 4-11s: the camera moves back and up. Behind the farmer a long line of men waits along the road, farmers, fishermen, woodcutters with bundles and tools; each is given a spear and walks over to a group.
 11-15s: from high above: many groups stand and sit on the plain between dunes and sea. The front ones start walking along the road toward the hills in the north.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Cord, wood, surf, many feet. Very quiet slow war drums far underneath.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: warm sunset, long shadows.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 14s, and says exactly: "Phía nam về tay nghĩa quân. Trai tráng theo về mấy vạn người. Giờ ta đủ sức tiến ra Bắc." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Cord, wood, surf, many feet. Very quiet slow war drums far underneath.
 ```
 
-# Phần B · Lời dẫn và lời thoại
+**Lời trong clip này:** Người dẫn chuyện, vào ở giây 1.0: *Phía nam về tay nghĩa quân. Trai tráng theo về mấy vạn người. Giờ ta đủ sức tiến ra Bắc.*
 
-Không dán phần này vào Muse. Các file mp3 đã đọc sẵn nằm trong thư mục `giong/`.
+# Dự phòng khi Muse đọc sai
+
+Clip nào hình đẹp mà giọng sai thì không cần tạo lại: tắt tiếng clip đó rồi ghép file mp3 dưới đây vào đúng giây.
 
 | Clip | Ai nói | Vào ở giây | File | Câu |
 |---|---|---|---|---|
@@ -198,7 +217,8 @@ Không dán phần này vào Muse. Các file mp3 đã đọc sẵn nằm trong t
 
 ## Kiểm tra sau khi tạo
 
-- Clip không có tiếng người nói. Nếu Muse vẫn tự thêm lời thì tạo lại clip đó.
+- Nghe đủ câu, đúng dấu, không thêm lời lạ. Hình đẹp mà giọng sai thì dùng mp3 dự phòng.
+- Hình không vẽ thêm thứ gì chỉ có trong lời.
 - Người nói quay lưng hoặc ngậm miệng, không mấp máy môi.
 - Trận trông như thật: không mưa tên kín trời, không người bay, không cháy nổ, đám đông không đi đều như đúc.
 - Clip 2: quân ta lui có hàng lối.
@@ -223,4 +243,4 @@ Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-`python3 ../tools/tiktok.py ls-c11-bo-cho-ran-danh-cho-mem.plan.txt ls-c11-bo-cho-ran-danh-cho-mem.mp4` (tự lồng giọng theo các dòng `loi:` trong plan)
+`python3 ../tools/tiktok.py ls-c11-bo-cho-ran-danh-cho-mem.plan.txt ls-c11-bo-cho-ran-danh-cho-mem.mp4` (giọng có sẵn trong clip)

@@ -1,12 +1,13 @@
-# Lam Sơn, tập 13: Chông sắt Cổ Sở (bản 7: hình riêng, lời riêng)
+# Lam Sơn, tập 13: Chông sắt Cổ Sở (bản 8: chung prompt, tách khối hình và khối tiếng)
 
 **Đăng 19h tối thứ Hai 11/1/2027 · 5 clip × 15 giây, khoảng 75 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
-**Cách làm bản này (anh dặn 23/12):**
+**Cách làm bản này:**
 
-- **Phần A là hình.** Prompt gửi Muse không có một câu lời nào, chỉ tả thứ máy quay thấy và tiếng động tại chỗ.
-- **Phần B là lời.** Lời đọc thành file mp3 riêng, lồng vào khi dựng. Đổi lời không phải tạo lại hình, và ngược lại.
-- Vì không nhép môi, nhân vật khi có lời thì quay từ sau lưng, hoặc ngậm miệng như đang nghĩ thầm.
+- Dán **nguyên một khung prompt** vào Muse, clip ra có sẵn tiếng nói.
+- Trong prompt, **hình viết đủ ở trên**, **tiếng nằm riêng ở cuối** kèm lệnh không vẽ theo lời.
+- Lời chỉ nhắc thứ đã có trong cảnh, để nếu Muse có vẽ theo thì cũng không lạc.
+- Không nhép môi: người có lời quay lưng hoặc ngậm miệng.
 
 **Mạch truyện, mỗi clip một ý:**
 
@@ -18,12 +19,12 @@
 
 ## Xem nhanh
 
-| Clip | Hình (gửi Muse) | Lời (lồng sau) |
+| Clip | Hình (gửi Muse) | Lời (có sẵn trong prompt) |
 |---|---|---|
-| 1 | Từ một bước ủng → cả thung lũng quân giặc | **Người dẫn chuyện:** Nghĩa quân chia ba đạo ra Bắc, đánh đâu thắng đó. Vương Thông đem năm vạn quân sang cứu Đông Quan. |
+| 1 | Từ một bước ủng → cả thung lũng quân giặc | **Người dẫn chuyện:** Nghĩa quân đang thắng lớn ngoài Bắc. Vương Thông đem năm vạn quân sang cứu Đông Quan. |
 | 2 | Đang đuổi thì dừng → cả đồng khiên tre → dưới khiên là chông sắt | **Cai đội:** Khoan đã! Giặc chạy mà vứt khiên lại đầy đồng. Của rơi thế này, coi chừng có bẫy! |
 | 3 | Chân voi đạp lên khiên tre → phục binh ba phía → khép khiên quanh voi | (không lời, chỉ tiếng trận) |
-| 4 | Rút quân trong mưa, giặc đứng trên gò không đuổi | **Người dẫn chuyện:** Giặc gài chông sắt, lại có phục binh. Voi giẫm phải chông, không đi được nữa. Nghĩa quân thua trận, lui về Cao Bộ. |
+| 4 | Rút quân trong mưa, giặc đứng trên gò không đuổi | **Người dẫn chuyện:** Trúng bẫy của giặc, nghĩa quân thua trận này. Cả đội dìu nhau lui về Cao Bộ trong mưa. |
 | 5 | Lý Triện quay lưng, ném chiếc chông xuống bùn, bùn khép lại | **Lý Triện:** Giặc vừa thắng, thế nào cũng đuổi theo. Ta dụ chúng xuống ruộng lầy Tốt Động, phục sẵn ở đó. |
 
 **Hook:** `Giặc cũng có mưu / voi dừng chân` · dự phòng: `Của rơi đầy đồng / coi chừng bẫy`
@@ -32,7 +33,7 @@
 
 **Nếu trước đây đã chạy tập này bằng `useapi_muse.py`:** lần đầu thêm `--redo` kèm số clip (ví dụ `--clips 1 --redo 1`).
 
-# Phần A · Prompt hình
+# Prompt từng clip
 
 ## Ảnh khung đầu clip 1: `ls-c12-v7-1-dau.png`
 
@@ -44,7 +45,7 @@ Vertical 9:16, photorealistic frame from a historical war film shot on location,
 
 ## Clip 1 · Năm vạn quân sang cứu (15 giây)
 
-File Muse: `ls-c12-v7-1.mp4` · Ảnh khung đầu: `ls-c12-v7-1-dau.png` · Đính kèm: `minh_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Đường ra Bắc · cuối năm 1426", "Quân Vương Thông" 4.0-7.5s
+File Muse: `ls-c12-v8-1.mp4` · Ảnh khung đầu: `ls-c12-v7-1-dau.png` · Đính kèm: `minh_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Đường ra Bắc · cuối năm 1426", "Quân Vương Thông" 4.0-7.5s
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. A muddy road through a wide valley, overcast morning, northern Vietnam. One continuous shot, no cut.
@@ -55,10 +56,14 @@ The army is Ming soldiers: red quilted coats, brigandine, red felt hats or iron 
 3-8s: the camera moves backward and up: a rank of soldiers, then the group behind it, then horses, ox carts, bronze cannon tied on carts, drivers pushing a stuck wheel.
 8-15s: it keeps rising until the valley is visible from side to side. Column behind column fills the road and the fields beside it, uneven, with gaps and stops, back to the hills where it disappears in mist.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Boots in mud, wheels, oxen, horses. Very quiet slow war drums far underneath.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: grey sky, wet green, dull red.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 14s, and says exactly: "Nghĩa quân đang thắng lớn ngoài Bắc. Vương Thông đem năm vạn quân sang cứu Đông Quan." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Boots in mud, wheels, oxen, horses. Very quiet slow war drums far underneath.
 ```
+
+**Lời trong clip này:** Người dẫn chuyện, vào ở giây 1.0: *Nghĩa quân đang thắng lớn ngoài Bắc. Vương Thông đem năm vạn quân sang cứu Đông Quan.*
 
 ## Ảnh khung đầu clip 2: `ls-c12-v7-2-dau.png`
 
@@ -70,7 +75,7 @@ Vertical 9:16, photorealistic frame from a historical war film shot on location,
 
 ## Clip 2 · Của rơi đầy đồng (15 giây)
 
-File Muse: `ls-c12-v7-2.mp4` · Ảnh khung đầu: `ls-c12-v7-2-dau.png` · Đính kèm: `cai_doi_sheet.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** "Trại giặc ở Cổ Sở" 0.5-3.5s
+File Muse: `ls-c12-v8-2.mp4` · Ảnh khung đầu: `ls-c12-v7-2-dau.png` · Đính kèm: `cai_doi_sheet.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** "Trại giặc ở Cổ Sở" 0.5-3.5s
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. Dry harvested rice fields in front of a bamboo-fenced Ming camp, grey afternoon, northern Vietnam. Three shots, hard cuts at 4.5s and 12.0s.
@@ -81,10 +86,14 @@ SHOT 1, 0-4.5s: handheld, running low among our men through stubble and dust. Ah
 SHOT 2, 4.5-12s: the squad leader raises one arm and stops; men beside him stop too, some bump into those in front. The camera comes over his shoulder: the whole field before the camp is covered with flat woven bamboo shields, hundreds of them, lying close together. He turns his head slowly from left to right. Nobody moves.
 SHOT 3, 12-15s: close at ground level: a spear tip lifts the edge of one shield. Under it, in the straw, stand short sharp black iron spikes. The shadow of an elephant's leg passes over the shield.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Running, breath, then wind and flies, one heavy step. Very quiet slow war drums far underneath.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: dull yellow-grey light, dust.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a loud, firm, mature male sergeant, heard but his mouth is never seen. It starts at 4.8s, ends before 14s, and says exactly: "Khoan đã! Giặc chạy mà vứt khiên lại đầy đồng. Của rơi thế này, coi chừng có bẫy!" The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Running, breath, then wind and flies, one heavy step. Very quiet slow war drums far underneath.
 ```
+
+**Lời trong clip này:** Cai đội, vào ở giây 4.8: *Khoan đã! Giặc chạy mà vứt khiên lại đầy đồng. Của rơi thế này, coi chừng có bẫy!*
 
 ## Ảnh khung đầu clip 3: `ls-c12-v7-3-dau.png`
 
@@ -96,7 +105,7 @@ Vertical 9:16, photorealistic frame from a historical war film shot on location,
 
 ## Clip 3 · Bẫy sập (15 giây)
 
-File Muse: `ls-c12-v7-3.mp4` · Ảnh khung đầu: `ls-c12-v7-3-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `voi_chien_sheet.png` · **Chữ hậu kỳ:** không
+File Muse: `ls-c12-v8-3.mp4` · Ảnh khung đầu: `ls-c12-v7-3-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `voi_chien_sheet.png` · **Chữ hậu kỳ:** không
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. The same field, grey afternoon. Five shots with hard cuts.
@@ -110,10 +119,12 @@ REAL PHYSICS - VERY IMPORTANT: people have weight; they slip, tire, hesitate and
 8-11.5s: handheld beside Anh Tư: he and the men around him close their rattan shields together in front of the elephant. Spears knock against the shields, the line is pushed back, one man replaces another.
 11.5-15s: from high above: the soldiers in red have closed three sides around our men; on the open side our men move out together, step by step, with the elephant in the middle.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; only breath, effort and shouting without words. Cracking bamboo, the elephant, one gong, spears on shields. Very quiet slow war drums far underneath.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: dull dusty light, dark red coats.
+
+AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; only breath, effort and shouting without words. Cracking bamboo, the elephant, one gong, spears on shields. Very quiet slow war drums far underneath.
 ```
+
+**Lời trong clip này:** không có, chỉ tiếng trận.
 
 ## Ảnh khung đầu clip 4: `ls-c12-v7-4-dau.png`
 
@@ -125,7 +136,7 @@ Vertical 9:16, photorealistic frame from a historical war film shot on location,
 
 ## Clip 4 · Thua, lui về Cao Bộ (15 giây)
 
-File Muse: `ls-c12-v7-4.mp4` · Ảnh khung đầu: `ls-c12-v7-4-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `voi_chien_sheet.png` · **Chữ hậu kỳ:** không
+File Muse: `ls-c12-v8-4.mp4` · Ảnh khung đầu: `ls-c12-v7-4-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `voi_chien_sheet.png` · **Chữ hậu kỳ:** không
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. A muddy road between dark fields, rainy dusk, northern Vietnam. One continuous shot, no cut.
@@ -136,10 +147,14 @@ Anh Tư is the same man as image_2: lean Vietnamese man around 30, tanned, small
 6-11s: the camera lets them pass and turns: the last men walk backward with shields raised, looking behind them.
 11-15s: on the low ridge behind them stands a long line of soldiers with torches. They do not follow. The rain gets heavier.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Rain, feet in mud, breathing, a low sound from the elephant. Very quiet slow war drums far underneath.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: dark blue-grey rain, small orange torches far away.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 14s, and says exactly: "Trúng bẫy của giặc, nghĩa quân thua trận này. Cả đội dìu nhau lui về Cao Bộ trong mưa." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Rain, feet in mud, breathing, a low sound from the elephant. Very quiet slow war drums far underneath.
 ```
+
+**Lời trong clip này:** Người dẫn chuyện, vào ở giây 1.0: *Trúng bẫy của giặc, nghĩa quân thua trận này. Cả đội dìu nhau lui về Cao Bộ trong mưa.*
 
 ## Ảnh khung đầu clip 5: `ls-c12-v7-5-dau.png`
 
@@ -151,7 +166,7 @@ Vertical 9:16, photorealistic frame from a historical film shot on location, rai
 
 ## Clip 5 · Bùn nuốt chông (15 giây)
 
-File Muse: `ls-c12-v7-5.mp4` · Ảnh khung đầu: `ls-c12-v7-5-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** không
+File Muse: `ls-c12-v8-5.mp4` · Ảnh khung đầu: `ls-c12-v7-5-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** không
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. The edge of a large flooded muddy field, rainy night, northern Vietnam. Two shots, one hard cut at 11.0s.
@@ -161,20 +176,24 @@ A commander is seen ONLY from behind, face never shown: topknot under a black he
 SHOT 1, 0-11s: the camera moves very slowly toward his back. He turns a small four-pointed iron spike between his fingers and looks out over the dark field; far lightning shows for a moment how wide it is. He weighs the spike in his palm and tosses it forward.
 SHOT 2, 11-15s: close, camera still: the spike lies on the wet mud, tilts, and sinks slowly until the mud closes over it. Raindrops mark the smooth surface.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Steady rain, frogs, far thunder, a small wet thud. Very quiet slow war drums far underneath.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: black night, faint lamp light, wet mud.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a low, controlled, determined male voice, the speaker's mouth is never seen. It starts at 0.8s, ends before 14s, and says exactly: "Giặc vừa thắng, thế nào cũng đuổi theo. Ta dụ chúng xuống ruộng lầy Tốt Động, phục sẵn ở đó." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Steady rain, frogs, far thunder, a small wet thud. Very quiet slow war drums far underneath.
 ```
 
-# Phần B · Lời dẫn và lời thoại
+**Lời trong clip này:** Lý Triện, vào ở giây 0.8: *Giặc vừa thắng, thế nào cũng đuổi theo. Ta dụ chúng xuống ruộng lầy Tốt Động, phục sẵn ở đó.*
 
-Không dán phần này vào Muse. Các file mp3 đã đọc sẵn nằm trong thư mục `giong/`.
+# Dự phòng khi Muse đọc sai
+
+Clip nào hình đẹp mà giọng sai thì không cần tạo lại: tắt tiếng clip đó rồi ghép file mp3 dưới đây vào đúng giây.
 
 | Clip | Ai nói | Vào ở giây | File | Câu |
 |---|---|---|---|---|
-| 1 | Người dẫn chuyện | 1.0 | `giong/ls-c12-1.mp3` | Nghĩa quân chia ba đạo ra Bắc, đánh đâu thắng đó. Vương Thông đem năm vạn quân sang cứu Đông Quan. |
+| 1 | Người dẫn chuyện | 1.0 | `giong/ls-c12-1.mp3` | Nghĩa quân đang thắng lớn ngoài Bắc. Vương Thông đem năm vạn quân sang cứu Đông Quan. |
 | 2 | Cai đội | 4.8 | `giong/ls-c12-2.mp3` | Khoan đã! Giặc chạy mà vứt khiên lại đầy đồng. Của rơi thế này, coi chừng có bẫy! |
-| 4 | Người dẫn chuyện | 1.0 | `giong/ls-c12-4.mp3` | Giặc gài chông sắt, lại có phục binh. Voi giẫm phải chông, không đi được nữa. Nghĩa quân thua trận, lui về Cao Bộ. |
+| 4 | Người dẫn chuyện | 1.0 | `giong/ls-c12-4.mp3` | Trúng bẫy của giặc, nghĩa quân thua trận này. Cả đội dìu nhau lui về Cao Bộ trong mưa. |
 | 5 | Lý Triện | 0.8 | `giong/ls-c12-5.mp3` | Giặc vừa thắng, thế nào cũng đuổi theo. Ta dụ chúng xuống ruộng lầy Tốt Động, phục sẵn ở đó. |
 
 **Prompt giọng** (dán vào công cụ đọc khác nếu anh không dùng file có sẵn; phía sau dấu hai chấm là câu cần đọc):
@@ -196,7 +215,8 @@ Không dán phần này vào Muse. Các file mp3 đã đọc sẵn nằm trong t
 
 ## Kiểm tra sau khi tạo
 
-- Clip không có tiếng người nói. Nếu Muse vẫn tự thêm lời thì tạo lại clip đó.
+- Nghe đủ câu, đúng dấu, không thêm lời lạ. Hình đẹp mà giọng sai thì dùng mp3 dự phòng.
+- Hình không vẽ thêm thứ gì chỉ có trong lời.
 - Người nói quay lưng hoặc ngậm miệng, không mấp máy môi.
 - Trận trông như thật: không mưa tên kín trời, không người bay, không cháy nổ, đám đông không đi đều như đúc.
 - Clip 2: thấy rõ chông sắt dưới khiên tre.
@@ -221,4 +241,4 @@ Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-`python3 ../tools/tiktok.py ls-c12-chong-sat-co-so.plan.txt ls-c12-chong-sat-co-so.mp4` (tự lồng giọng theo các dòng `loi:` trong plan)
+`python3 ../tools/tiktok.py ls-c12-chong-sat-co-so.plan.txt ls-c12-chong-sat-co-so.mp4` (giọng có sẵn trong clip)

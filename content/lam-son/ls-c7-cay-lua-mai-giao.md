@@ -1,12 +1,13 @@
-# Lam Sơn, tập 8: Cấy lúa, mài giáo (bản 7: hình riêng, lời riêng)
+# Lam Sơn, tập 8: Cấy lúa, mài giáo (bản 8: chung prompt, tách khối hình và khối tiếng)
 
 **Đăng 19h tối thứ Tư 6/1/2027 · 4 clip × 15 giây, khoảng 60 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
-**Cách làm bản này (anh dặn 23/12):**
+**Cách làm bản này:**
 
-- **Phần A là hình.** Prompt gửi Muse không có một câu lời nào, chỉ tả thứ máy quay thấy và tiếng động tại chỗ.
-- **Phần B là lời.** Lời đọc thành file mp3 riêng, lồng vào khi dựng. Đổi lời không phải tạo lại hình, và ngược lại.
-- Vì không nhép môi, nhân vật khi có lời thì quay từ sau lưng, hoặc ngậm miệng như đang nghĩ thầm.
+- Dán **nguyên một khung prompt** vào Muse, clip ra có sẵn tiếng nói.
+- Trong prompt, **hình viết đủ ở trên**, **tiếng nằm riêng ở cuối** kèm lệnh không vẽ theo lời.
+- Lời chỉ nhắc thứ đã có trong cảnh, để nếu Muse có vẽ theo thì cũng không lạc.
+- Không nhép môi: người có lời quay lưng hoặc ngậm miệng.
 
 **Mạch truyện, mỗi clip một ý:**
 
@@ -17,7 +18,7 @@
 
 ## Xem nhanh
 
-| Clip | Hình (gửi Muse) | Lời (lồng sau) |
+| Clip | Hình (gửi Muse) | Lời (có sẵn trong prompt) |
 |---|---|---|
 | 1 | Bàn tay quấn băng cắm mạ → máy lùi: toàn lính bị thương đang cấy | **Người dẫn chuyện:** Sau trận Khôi, nghĩa quân kiệt sức, gạo cũng hết. Lê Lợi đành xin giảng hòa, cho quân về ruộng cấy lúa. |
 | 2 | Theo sau lưng cai đội đi soi hàng lúa → cây mạ cuối hàng đổ | **Cai đội:** Cấy cho thẳng hàng, thẳng như hàng quân! Cây nào nghiêng, thằng nào cấy thì đứng canh ruộng cả đêm. |
@@ -30,7 +31,7 @@
 
 **Nếu trước đây đã chạy tập này bằng `useapi_muse.py`:** lần đầu thêm `--redo` kèm số clip (ví dụ `--clips 1 --redo 1`).
 
-# Phần A · Prompt hình
+# Prompt từng clip
 
 ## Ảnh khung đầu clip 1: `ls-c7-v7-1-dau.png`
 
@@ -42,7 +43,7 @@ Vertical 9:16, photorealistic frame from a historical film shot on location, cam
 
 ## Clip 1 · Lính quấn băng đi cấy (15 giây)
 
-File Muse: `ls-c7-v7-1.mp4` · Ảnh khung đầu: `ls-c7-v7-1-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Lam Sơn · năm 1423"
+File Muse: `ls-c7-v8-1.mp4` · Ảnh khung đầu: `ls-c7-v7-1-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Lam Sơn · năm 1423"
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. A flooded rice paddy at dawn in a mountain valley of northern Vietnam. One continuous shot, no cut.
@@ -53,10 +54,14 @@ The men are Vietnamese peasant fighters, no uniform: topknots, brown or indigo h
 4-11s: the camera rises to waist height and moves slowly backward along the row. One man after another comes into view, all bending and planting in the same row: one has cloth tied around his head, one plants with one hand while his other arm hangs in a cloth sling, one leans on a bamboo stick between seedlings.
 11-15s: the camera stops on a wide view: about twenty men in the water, a stack of spears standing on the earth bank behind them, dark hills. They keep working.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Water around legs, mud, a cough, a few birds. No music.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: cool grey-green dawn, pale sky in the water.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 14s, and says exactly: "Sau trận Khôi, nghĩa quân kiệt sức, gạo cũng hết. Lê Lợi đành xin giảng hòa, cho quân về ruộng cấy lúa." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Water around legs, mud, a cough, a few birds. No music.
 ```
+
+**Lời trong clip này:** Người dẫn chuyện, vào ở giây 1.0: *Sau trận Khôi, nghĩa quân kiệt sức, gạo cũng hết. Lê Lợi đành xin giảng hòa, cho quân về ruộng cấy lúa.*
 
 ## Ảnh khung đầu clip 2: `ls-c7-v7-2-dau.png`
 
@@ -68,7 +73,7 @@ Vertical 9:16, photorealistic frame from a historical film shot on location, bri
 
 ## Clip 2 · Thẳng như hàng quân (15 giây)
 
-File Muse: `ls-c7-v7-2.mp4` · Ảnh khung đầu: `ls-c7-v7-2-dau.png` · Đính kèm: `cai_doi_sheet.png` · **Chữ hậu kỳ:** không
+File Muse: `ls-c7-v8-2.mp4` · Ảnh khung đầu: `ls-c7-v7-2-dau.png` · Đính kèm: `cai_doi_sheet.png` · **Chữ hậu kỳ:** không
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. An earth bank between flooded rice paddies, bright morning, northern Vietnam. One continuous shot, no cut.
@@ -79,10 +84,14 @@ The squad leader is the same man as image_2, seen from behind or half from behin
 6-10s: he stops, squats, stretches one arm out along a row to check that it is straight, and stays like that.
 10-15s: the camera moves past his shoulder along the straight row to its last seedling. It leans, then falls flat on the water. Beside it a lean man in a brown tunic, seen only from behind, holds a bundle of seedlings and stops moving.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Water, frogs, a buffalo far away, then one small splash. No music.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: fresh green, clear morning sun.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a loud, firm, mature male sergeant, heard but his mouth is never seen. It starts at 1.0s, ends before 14s, and says exactly: "Cấy cho thẳng hàng, thẳng như hàng quân! Cây nào nghiêng, thằng nào cấy thì đứng canh ruộng cả đêm." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Water, frogs, a buffalo far away, then one small splash. No music.
 ```
+
+**Lời trong clip này:** Cai đội, vào ở giây 1.0: *Cấy cho thẳng hàng, thẳng như hàng quân! Cây nào nghiêng, thằng nào cấy thì đứng canh ruộng cả đêm.*
 
 ## Ảnh khung đầu clip 3: `ls-c7-v7-3-dau.png`
 
@@ -94,7 +103,7 @@ Vertical 9:16, photorealistic frame from a historical film shot on location, moo
 
 ## Clip 3 · Đêm canh ruộng (15 giây)
 
-File Muse: `ls-c7-v7-3.mp4` · Ảnh khung đầu: `ls-c7-v7-3-dau.png` · Đính kèm: `anh_tu_ref.png` · **Chữ hậu kỳ:** không
+File Muse: `ls-c7-v8-3.mp4` · Ảnh khung đầu: `ls-c7-v7-3-dau.png` · Đính kèm: `anh_tu_ref.png` · **Chữ hậu kỳ:** không
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. A flooded rice paddy at night under a half moon, northern Vietnam. One continuous shot, no cut.
@@ -104,10 +113,14 @@ Anh Tư is the same man as image_2: lean Vietnamese man around 30, tanned, small
 0-10s: he sits on the earth bank with a spear across his knees, a red cord tied on its shaft, and rubs a small red whetstone along the spearhead with short even strokes. He stops, tests the edge with his thumb, looks around once and goes on. The camera moves slowly to the right around him, about a quarter circle; behind him, across the dark water, a few small forge fires come into view at the foot of the hill, their reflections broken by ripples.
 10-15s: he looks at one crooked seedling in the water at his feet and pushes it upright with the end of the spear. It leans over again. He looks at it, breathes out, and goes back to sharpening.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Stone on iron, frogs, crickets, faint hammering far away. No music.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: dark blue moonlight, a few small orange fires.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: the private thought of Anh Tư, a calm, deadpan male voice. It starts at 1.0s, ends before 14s, and says exactly: "Ngày em cấy lúa, đêm em mài giáo. Giặc mà hỏi, em bảo rèn liềm gặt cho kịp mùa." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Stone on iron, frogs, crickets, faint hammering far away. No music.
 ```
+
+**Lời trong clip này:** Anh Tư (nghĩ thầm), vào ở giây 1.0: *Ngày em cấy lúa, đêm em mài giáo. Giặc mà hỏi, em bảo rèn liềm gặt cho kịp mùa.*
 
 ## Ảnh khung đầu clip 4: `ls-c7-v7-4-dau.png`
 
@@ -119,7 +132,7 @@ Vertical 9:16, photorealistic frame from a historical film shot on location, gre
 
 ## Clip 4 · Hàng lúa thành hàng quân (15 giây)
 
-File Muse: `ls-c7-v7-4.mp4` · Ảnh khung đầu: `ls-c7-v7-4-dau.png` · Đính kèm: `minh_quan_sheet.png`, `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** "Sứ giả Lê Trăn" 1.0-4.5s
+File Muse: `ls-c7-v8-4.mp4` · Ảnh khung đầu: `ls-c7-v7-4-dau.png` · Đính kèm: `minh_quan_sheet.png`, `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** "Sứ giả Lê Trăn" 1.0-4.5s
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. Northern Vietnam, early 15th century. Two shots, one hard cut at 8.0s. The camera stands still in both.
@@ -130,14 +143,18 @@ SHOT 1, 0-8s, misty morning: six unarmed men in plain dark robes, seen from behi
 
 SHOT 2, 8-15s, late afternoon: a ripe rice field. A row of men bends in the rice, seen from behind. The nearest one, a spear with a red cord on its shaft in his hand, stops, listens, straightens up and lifts the spear out of the rice. The man next to him sees it and does the same, then others further down the row, some quickly, some late, until all of them stand holding spears and look toward the same side of the field.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Footsteps, creaking poles, the thud of the gate, then wind in dry rice and cloth. No music.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: shot 1 cold grey mist; shot 2 warm late sun on yellow rice.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 14s, and says exactly: "Sứ giả mang lễ vật sang trại giặc. Giặc sinh nghi, giữ người không cho về. Cuộc hòa đến đây là hết." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Footsteps, creaking poles, the thud of the gate, then wind in dry rice and cloth. No music.
 ```
 
-# Phần B · Lời dẫn và lời thoại
+**Lời trong clip này:** Người dẫn chuyện, vào ở giây 1.0: *Sứ giả mang lễ vật sang trại giặc. Giặc sinh nghi, giữ người không cho về. Cuộc hòa đến đây là hết.*
 
-Không dán phần này vào Muse. Các file mp3 đã đọc sẵn nằm trong thư mục `giong/`.
+# Dự phòng khi Muse đọc sai
+
+Clip nào hình đẹp mà giọng sai thì không cần tạo lại: tắt tiếng clip đó rồi ghép file mp3 dưới đây vào đúng giây.
 
 | Clip | Ai nói | Vào ở giây | File | Câu |
 |---|---|---|---|---|
@@ -163,7 +180,8 @@ Không dán phần này vào Muse. Các file mp3 đã đọc sẵn nằm trong t
 
 ## Kiểm tra sau khi tạo
 
-- Clip không có tiếng người nói. Nếu Muse vẫn tự thêm lời thì tạo lại clip đó.
+- Nghe đủ câu, đúng dấu, không thêm lời lạ. Hình đẹp mà giọng sai thì dùng mp3 dự phòng.
+- Hình không vẽ thêm thứ gì chỉ có trong lời.
 - Người nói quay lưng hoặc ngậm miệng, không mấp máy môi.
 - Clip 2: cây mạ đổ sau cùng; cai đội không quay mặt lại máy.
 - Clip 3: một cây mạ nghiêng; lò rèn hiện dần khi máy vòng.
@@ -186,4 +204,4 @@ Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-`python3 ../tools/tiktok.py ls-c7-cay-lua-mai-giao.plan.txt ls-c7-cay-lua-mai-giao.mp4` (tự lồng giọng theo các dòng `loi:` trong plan)
+`python3 ../tools/tiktok.py ls-c7-cay-lua-mai-giao.plan.txt ls-c7-cay-lua-mai-giao.mp4` (giọng có sẵn trong clip)

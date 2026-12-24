@@ -1,12 +1,13 @@
-# Lam Sơn, tập 9: Về núi cũ, đánh trận mới (bản 7: hình riêng, lời riêng)
+# Lam Sơn, tập 9: Về núi cũ, đánh trận mới (bản 8: chung prompt, tách khối hình và khối tiếng)
 
 **Đăng 19h tối thứ Năm 7/1/2027 · 5 clip × 15 giây, khoảng 75 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
-**Cách làm bản này (anh dặn 23/12):**
+**Cách làm bản này:**
 
-- **Phần A là hình.** Prompt gửi Muse không có một câu lời nào, chỉ tả thứ máy quay thấy và tiếng động tại chỗ.
-- **Phần B là lời.** Lời đọc thành file mp3 riêng, lồng vào khi dựng. Đổi lời không phải tạo lại hình, và ngược lại.
-- Vì không nhép môi, nhân vật khi có lời thì quay từ sau lưng, hoặc ngậm miệng như đang nghĩ thầm.
+- Dán **nguyên một khung prompt** vào Muse, clip ra có sẵn tiếng nói.
+- Trong prompt, **hình viết đủ ở trên**, **tiếng nằm riêng ở cuối** kèm lệnh không vẽ theo lời.
+- Lời chỉ nhắc thứ đã có trong cảnh, để nếu Muse có vẽ theo thì cũng không lạc.
+- Không nhép môi: người có lời quay lưng hoặc ngậm miệng.
 
 **Mạch truyện, mỗi clip một ý:**
 
@@ -18,7 +19,7 @@
 
 ## Xem nhanh
 
-| Clip | Hình (gửi Muse) | Lời (lồng sau) |
+| Clip | Hình (gửi Muse) | Lời (có sẵn trong prompt) |
 |---|---|---|
 | 1 | Sau lưng Lê Lợi trên mỏm núi đêm → máy nâng lên: lửa trại rải khắp chân núi | **Người dẫn chuyện:** Giặc giữ sứ giả, cuộc hòa đã vỡ. Ở lại núi thì sớm muộn bị vây. Lê Lợi hỏi các tướng: giờ đi đâu? |
 | 2 | Sa bàn đất trong lều → bàn tay đặt hòn đá mài đỏ lên thành đất | **Nguyễn Chích:** Nghệ An đất rộng, người đông, vào đó mới đứng chân được. Nhưng thành Đa Căng ngay sau lưng, phải hạ nó trước. |
@@ -32,7 +33,7 @@
 
 **Nếu trước đây đã chạy tập này bằng `useapi_muse.py`:** lần đầu thêm `--redo` kèm số clip (ví dụ `--clips 1 --redo 1`).
 
-# Phần A · Prompt hình
+# Prompt từng clip
 
 ## Ảnh khung đầu clip 1: `ls-c8-v7-1-dau.png`
 
@@ -44,7 +45,7 @@ Vertical 9:16, photorealistic frame from a historical film shot on location, dee
 
 ## Clip 1 · Giờ đi đâu? (15 giây)
 
-File Muse: `ls-c8-v7-1.mp4` · Ảnh khung đầu: `ls-c8-v7-1-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Lam Sơn · năm 1424"
+File Muse: `ls-c8-v8-1.mp4` · Ảnh khung đầu: `ls-c8-v7-1-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Lam Sơn · năm 1424"
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. A bare rock ledge high on a mountain at night, northern Vietnam. One continuous shot, no cut.
@@ -55,10 +56,14 @@ A commander is seen ONLY from behind, face and profile never shown: topknot unde
 4-11s: the camera rises slowly above his shoulder and tilts down. As the mist moves, small campfires become visible in the valley, a few at first, then many, scattered around the whole foot of the mountain.
 11-15s: the camera stops high. The commander takes one step toward the edge and looks from one side of the valley to the other. The officers look at each other.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Mountain wind, cloth, a gong struck far below. Very quiet slow war drums far underneath.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: near-black blue night, tiny orange fires.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 14s, and says exactly: "Giặc giữ sứ giả, cuộc hòa đã vỡ. Ở lại núi thì sớm muộn bị vây. Lê Lợi hỏi các tướng: giờ đi đâu?" The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Mountain wind, cloth, a gong struck far below. Very quiet slow war drums far underneath.
 ```
+
+**Lời trong clip này:** Người dẫn chuyện, vào ở giây 1.0: *Giặc giữ sứ giả, cuộc hòa đã vỡ. Ở lại núi thì sớm muộn bị vây. Lê Lợi hỏi các tướng: giờ đi đâu?*
 
 ## Ảnh khung đầu clip 2: `ls-c8-v7-2-dau.png`
 
@@ -70,7 +75,7 @@ Vertical 9:16, photorealistic frame from a historical film shot on location, nig
 
 ## Clip 2 · Phải hạ Đa Căng trước (15 giây)
 
-File Muse: `ls-c8-v7-2.mp4` · Ảnh khung đầu: `ls-c8-v7-2-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** không
+File Muse: `ls-c8-v8-2.mp4` · Ảnh khung đầu: `ls-c8-v7-2-dau.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** không
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. Inside a thatched hut at night, northern Vietnam. One continuous shot, no cut.
@@ -81,10 +86,14 @@ A commander is seen ONLY from behind, face never shown: topknot under a black he
 4-11s: the camera moves forward past his shoulder and down, low over the soil ridges, and comes to the small clay fort until it looks straight down on it.
 11-15s: his hand comes into frame and puts a small red whetstone on top of the clay fort. A little dry soil breaks off its wall. The hand leaves. The camera stays, straight down, the square fort in the middle.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Torches burning, a sleeve brushing soil, the knock of the stone. Very quiet slow war drums far underneath.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: dim hut, warm torchlight on brown soil.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a firm, thoughtful male voice, the speaker's mouth is never seen. It starts at 1.0s, ends before 14s, and says exactly: "Nghệ An đất rộng, người đông, vào đó mới đứng chân được. Nhưng thành Đa Căng ngay sau lưng, phải hạ nó trước." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Torches burning, a sleeve brushing soil, the knock of the stone. Very quiet slow war drums far underneath.
 ```
+
+**Lời trong clip này:** Nguyễn Chích, vào ở giây 1.0: *Nghệ An đất rộng, người đông, vào đó mới đứng chân được. Nhưng thành Đa Căng ngay sau lưng, phải hạ nó trước.*
 
 ## Ảnh khung đầu clip 3: `ls-c8-v7-3-dau.png`
 
@@ -96,7 +105,7 @@ Vertical 9:16, photorealistic frame from a historical war film shot on location,
 
 ## Clip 3 · Phá cổng (15 giây)
 
-File Muse: `ls-c8-v7-3.mp4` · Ảnh khung đầu: `ls-c8-v7-3-dau.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** "Thành Đa Căng · năm 1424" 0.5-3.5s
+File Muse: `ls-c8-v8-3.mp4` · Ảnh khung đầu: `ls-c8-v7-3-dau.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** "Thành Đa Căng · năm 1424" 0.5-3.5s
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. A large Ming earth-walled citadel in northern Vietnam just before dawn. Three shots, hard cuts at 4.0s and 10.0s.
@@ -109,10 +118,14 @@ SHOT 1, 0-4s: from high above, the whole square citadel with its four corner bas
 SHOT 2, 4-10s: low behind a stocky man in a dark indigo headband, seen from behind, at the edge of the moat, the gatehouse high above him. He swings his arm toward the gate. Men drag two long bamboo bridges and let them fall across the water; one lands crooked and is pushed straight. About thirty men carry a heavy log over it in short steps, others hold shields above them; stones fall from the wall and splash into the moat.
 SHOT 3, 10-15s: from behind the men with the log. They hit the gate, step back, hit it again; the bar inside breaks, one gate leaf drops off its hinge and swings in. Men squeeze through the gap, pushing one another.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; only breath, effort and shouting without words. Running feet, planks falling, the log hitting wood, splitting timber. Very quiet slow war drums far underneath.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: dark blue before dawn, orange torches.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a loud, firm, mature male sergeant, heard but his mouth is never seen. It starts at 4.3s, ends before 14s, and says exactly: "Phá cổng! Bắc cầu qua hào! Cổng vỡ là tràn vào theo tao!" The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Running feet, planks falling, the log hitting wood, splitting timber. Very quiet slow war drums far underneath.
 ```
+
+**Lời trong clip này:** Cai đội, vào ở giây 4.3: *Phá cổng! Bắc cầu qua hào! Cổng vỡ là tràn vào theo tao!*
 
 ## Ảnh khung đầu clip 4: `ls-c8-v7-4-dau.png`
 
@@ -124,7 +137,7 @@ Vertical 9:16, photorealistic frame from a historical war film shot on location,
 
 ## Clip 4 · Đánh trong thành (15 giây)
 
-File Muse: `ls-c8-v7-4.mp4` · Ảnh khung đầu: `ls-c8-v7-4-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** không
+File Muse: `ls-c8-v8-4.mp4` · Ảnh khung đầu: `ls-c8-v7-4-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** không
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. Inside the same citadel, first light. Five shots with hard cuts.
@@ -138,10 +151,12 @@ REAL PHYSICS - VERY IMPORTANT: people have weight; they slip, tire, hesitate and
 8.5-11.5s: handheld beside Anh Tư: he pushes a spear aside with his shield, leans his shoulder into a Ming shield, slips on the mud; a comrade pulls him up by the arm and they go on.
 11.5-15s: a broad earth ramp to the top of the wall. Fighters climb it shoulder to shoulder, shields in front. At the top the Ming line loosens, men turn, and the retreat along the wall begins.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; only breath, effort and shouting without words. Shields knocking, feet in mud, wood breaking, a burning roof. Very quiet slow war drums far underneath.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: grey-blue first light, brown mud, dull red coats.
+
+AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; only breath, effort and shouting without words. Shields knocking, feet in mud, wood breaking, a burning roof. Very quiet slow war drums far underneath.
 ```
+
+**Lời trong clip này:** không có, chỉ tiếng trận.
 
 ## Ảnh khung đầu clip 5: `ls-c8-v7-5-dau.png`
 
@@ -153,7 +168,7 @@ Vertical 9:16, photorealistic frame from a historical film shot on location, sun
 
 ## Clip 5 · Đường vào Nghệ An đã mở (15 giây)
 
-File Muse: `ls-c8-v7-5.mp4` · Ảnh khung đầu: `ls-c8-v7-5-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** không
+File Muse: `ls-c8-v8-5.mp4` · Ảnh khung đầu: `ls-c8-v7-5-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png` · **Chữ hậu kỳ:** không
 
 ```
 Vertical 9:16 video, 15 seconds, starting exactly on image_1. In front of the broken gate of the citadel, sunrise. One continuous shot, no cut.
@@ -164,14 +179,18 @@ Anh Tư is the same man as image_2: lean Vietnamese man around 30, tanned, small
 4-9s: the camera moves back and rises with his look along the gatehouse. On its roof two men untie a plain dark-red flag and let it drop; another ties a plain indigo flag to the same pole.
 9-15s: the camera keeps rising above the walls. Our men sit, stand and walk on the wall and in the yard. Far away on the plain a scattered crowd in red coats hurries off along a road. On the other side an empty road leads across fields to distant hills.
 
-AUDIO - VERY IMPORTANT: location sound only. No narrator, no voice-over, no dialogue, no words in any language, no singing; every mouth stays closed. Stone on iron, tired voices without words, cloth in the wind, birds. Very quiet slow war drums far underneath.
-
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: soft early sun, thin smoke, brown earth.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 14s, and says exactly: "Nghĩa quân toàn thắng, hạ được thành Đa Căng. Tướng giặc bỏ thành chạy trốn. Đường vào Nghệ An đã mở." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Stone on iron, tired voices without words, cloth in the wind, birds. Very quiet slow war drums far underneath.
 ```
 
-# Phần B · Lời dẫn và lời thoại
+**Lời trong clip này:** Người dẫn chuyện, vào ở giây 1.0: *Nghĩa quân toàn thắng, hạ được thành Đa Căng. Tướng giặc bỏ thành chạy trốn. Đường vào Nghệ An đã mở.*
 
-Không dán phần này vào Muse. Các file mp3 đã đọc sẵn nằm trong thư mục `giong/`.
+# Dự phòng khi Muse đọc sai
+
+Clip nào hình đẹp mà giọng sai thì không cần tạo lại: tắt tiếng clip đó rồi ghép file mp3 dưới đây vào đúng giây.
 
 | Clip | Ai nói | Vào ở giây | File | Câu |
 |---|---|---|---|---|
@@ -199,7 +218,8 @@ Không dán phần này vào Muse. Các file mp3 đã đọc sẵn nằm trong t
 
 ## Kiểm tra sau khi tạo
 
-- Clip không có tiếng người nói. Nếu Muse vẫn tự thêm lời thì tạo lại clip đó.
+- Nghe đủ câu, đúng dấu, không thêm lời lạ. Hình đẹp mà giọng sai thì dùng mp3 dự phòng.
+- Hình không vẽ thêm thứ gì chỉ có trong lời.
 - Người nói quay lưng hoặc ngậm miệng, không mấp máy môi.
 - Trận trông như thật: không mưa tên kín trời, không người bay, không cháy nổ, đám đông không đi đều như đúc.
 - Clip 1–2: không thấy mặt Lê Lợi, Nguyễn Chích.
@@ -223,4 +243,4 @@ Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-`python3 ../tools/tiktok.py ls-c8-ve-nui-cu-danh-tran-moi.plan.txt ls-c8-ve-nui-cu-danh-tran-moi.mp4` (tự lồng giọng theo các dòng `loi:` trong plan)
+`python3 ../tools/tiktok.py ls-c8-ve-nui-cu-danh-tran-moi.plan.txt ls-c8-ve-nui-cu-danh-tran-moi.mp4` (giọng có sẵn trong clip)
