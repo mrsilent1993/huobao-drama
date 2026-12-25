@@ -6,12 +6,14 @@ VN="THE NARRATOR's voice: a deep, calm, serious male documentary voice, never se
 def clip(so,mo,cat,luat,cu,mau,nen):
     a=" ".join(f"SHOT {i}, {h}: {d}" for i,(h,d,_) in enumerate(cu,1))
     ls=[x for _,_,x in cu if x]; ai=[w for _,_,w,_ in ls]
-    v=". ".join(([VN] if N in ai else [])+[n.VC,n.VT])
-    l=" ".join(f"{b}s-{e}s, {w}: \"{c}\"" for b,e,w,c in ls)
-    return " ".join(f"""Cảnh {so}: Vertical 9:16 video, 20 seconds, WITH CLEAR, LOUD VIETNAMESE SPEECH (exact words at the end). {mo} {cat}
+    v=". ".join([n.VC,n.VT])
+    l=" ".join(f"{b}s-{e}s, {w}: \"{c}\"" for b,e,w,c in ls if w!=N)
+    # lời dẫn đặt ngay đầu prompt, chỉ ghi một lần, để Muse không bỏ sót
+    dan=" ".join(f"OPENING NARRATION - REQUIRED, VERY IMPORTANT: the video opens with a voice-over over shots 1 and 2, from {b}s to {e}s. {VN}, speaking Vietnamese with a Northern accent, loud and clear, says exactly once: \"{c}\" This voice must be heard; it is not one of the people in the picture." for b,e,w,c in ls if w==N)
+    return " ".join(f"""Cảnh {so}: Vertical 9:16 video, 20 seconds, WITH CLEAR, LOUD VIETNAMESE SPEECH (exact words below). {dan} {mo} {cat}
 ONE FACE PER SHOT - VERY IMPORTANT: {luat} The man whose face is in the picture is the only one who moves his lips. Keep exactly these shots, do not push in, do not add other shots.
 {n.TU} {n.CAI} {n.COM} {a} {n.look(mau)}
-SPEECH - REQUIRED, VERY IMPORTANT: clear and louder than all other sound, VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace. {v}. Each line is said once, exactly: {l} The voices are clearly different, never at the same time, never exchanged. No other words in any language, no singing, no music, no laughter track. Other sound: {nen}""".split())
+SPEECH - REQUIRED, VERY IMPORTANT: clear and louder than all other sound, VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace. {v}. {"After the opening narration, the two men speak. " if dan else ""}Each line is said once, exactly: {l} The voices are clearly different, never at the same time, never exchanged. No other words in any language, no singing, no music, no laughter track. Other sound: {nen}""".split())
 L=[clip(1,"Northern Vietnam under Ming occupation, about 1415: first a serious historical scene, then a deadpan comedy scene with two men.","Four shots, hard cuts at 4s, 8s and 14s.",
  "shots 1 and 2 are only pictures for the narrator, nobody in them speaks, all mouths are closed; shot 3 shows only THE SERGEANT's face; shot 4 shows only ANH TƯ's face. ANH TƯ and THE SERGEANT are not in shots 1 and 2.",
  [("0-4s, a village gate, bright morning","wide shot, slowly flying forward and down: a long, uneven line of Vietnamese villagers in brown clothes waits at the gate; Ming soldiers in red quilted coats and red felt hats, topknots under black net caps, never a queue, look at the villagers' long hair one by one; a stern Ming official in a plain dark-green robe watches. Nobody is hit.",(0.6,7.6,N,"Giặc Minh chiếm nước ta, quản cả mái tóc. Ở Lam Sơn, những người không chịu đang lặng lẽ tìm nhau.")),
