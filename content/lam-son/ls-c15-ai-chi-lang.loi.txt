@@ -1,0 +1,8 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.8 | giong/tap-16-70s/Canh-1.mp3 | Vương Thông chờ viện binh, và viện binh tới thật. Liễu Thăng dẫn đại quân tràn qua ải bắc.
+2 | tu | 0.8 | giong/tap-16-70s/Canh-2.mp3 | Lệnh trên bảo chạy. Phải chạy cho giống thua thật. Khổ nỗi, em chạy giống quá.
+3 | dan | 0.8 | giong/tap-16-70s/Canh-3.mp3 | Hai bên sườn núi, nghĩa quân đã nằm chờ sẵn. Không ai được ho một tiếng.
+4 | dan | 0.8 | giong/tap-16-70s/Canh-4.mp3 | Liễu Thăng khinh địch, dẫn hơn trăm kỵ binh đuổi trước. Qua cầu, cầu sập, ngựa lún xuống bùn.
+5 | cai | 0.8 | giong/tap-16-70s/Canh-5.mp3 | Giặc vào ải rồi! Đổ xuống! Chặn hai đầu!
+6 | tu | 0.6 | giong/tap-16-70s/Canh-6.mp3 | Lúc nãy em chạy là giả. Bây giờ em quay lại là thật.
+7 | dan | 0.8 | giong/tap-16-70s/Canh-7.mp3 | Ta thắng lớn. Liễu Thăng tử trận dưới núi Mã Yên. Quân Minh mất tướng, vẫn cố tiến về Xương Giang.

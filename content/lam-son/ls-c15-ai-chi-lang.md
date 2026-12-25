@@ -1,128 +1,89 @@
-# Lam Sơn, tập 16: Ải Chi Lăng (bản 5, tập trận đỉnh, hai clip 30 giây)
+# Lam Sơn, tập 16: Ải Chi Lăng (bản 7 clip × 10 giây)
 
-**Đăng 19h tối thứ Năm 14/1/2027 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+**Đăng 19h tối thứ Năm 14/1/2027 · 7 clip × 10 giây = 70 giây** (anh chốt 25/12 cho tập trận lớn) · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
-**Bản 5 (20/12/2026), theo `LUAT-BAN-5.md` và kế hoạch 18 tập:**
-- **Clip 1 (viện binh tràn sang):** mưa phùn, dãy núi đá vôi, flycam viện binh nhà Minh tràn qua biên giới → Liễu Thăng sau lưng trên ngựa, chỉ roi → tracking ngược: nghĩa quân chạy nhử vào khe, dừng ở cửa ải hẹp.
-- **Clip 2 (vách núi mở mắt):** kỵ binh lọt ải hẹp → máy thấp ngửa vách: phục binh hiện ra khắp vách, Lê Sát hô, quay chậm ngựa chồm bùn → mũ tướng giặc rơi trên bùn (cảnh rộng, không thấy xác), cẩu lên toàn ải.
-- **Vật son:** dải vải son buộc ở cán cờ chàm của đội nhử (hiệu cho phục binh). Màu đỏ còn lại thuộc phe giặc.
-- **Cảnh đinh:** hai vách núi "mở mắt", phục binh hiện ra.
-- **Tập trận đỉnh:** nhạc sử thi nhỏ xuống dưới lời; cờ vải trơn; nghiêm trang, không hài; người ngã chỉ trong cảnh rộng, không máu, không cận cái chết.
-- **Nhân vật thật:** Liễu Thăng (phía giặc) và Lê Sát chỉ thấy từ sau lưng hoặc xa; Liễu Thăng nói 7 chữ, Lê Sát hô 2 chữ (lời hư cấu). Giặc mạnh, không chế giễu.
-- **Kỹ thuật quay:** flycam mưa phùn; tracking ngược trước mặt người chạy; ống dài nén đoàn ngựa trong khe; máy thấp ngửa vách; quay chậm; cẩu lên kết.
+File đưa vào site tạo video: `txt-10s/Tap-16-Ai-Chi-Lang-70-giay.txt` (7 dòng, mỗi dòng một clip, không cần ảnh). Giọng rời: `giong/tap-16-70s/Canh-1.mp3` đến `Canh-7.mp3`. Sửa prompt ở `../tools/mau-prompt/tap16-10s.py`. **Chưa kiểm chứng bằng clip thật.**
 
-**Đổi so với kế hoạch:**
-- Câu kết đọc theo *Bình Ngô đại cáo* nhưng đổi "cụt đầu" thành "tử trận" như kế hoạch đã ghi, và nói rõ là sách chép.
-- Vật son đổi từ "nón đội ngược" (chi tiết của tập nhỏ) sang dải vải son trên cán cờ đội nhử.
+## Xem nhanh
 
-## Chỗ giao hai clip: cửa ải hẹp, đội nhử chạy qua máy
-
-| Lớp | Cuối clip 1 (28–30 giây) | Đầu clip 2 (0–1 giây) |
+| Cảnh | Hình | Lời |
 |---|---|---|
-| **Hình** | Máy đứng yên thấp giữa con đường đất hẹp trong khe, hai bên bùn lầy rồi vách đá vôi dựng đứng phủ cây; người cuối cùng của đội nhử vừa chạy vụt qua máy ra khỏi khung; cuối khe, trong mưa phùn, đoàn kỵ binh áo đỏ đang tràn vào. Khung giống `ls-c15-khung-giao.png` | Mở đúng khung cuối thật của clip 1 (`ls-c15-ai-chi-lang-1-cuoi.png`), giữ yên 1 giây |
-| **Chuyển động** | Kỵ binh tiến thẳng về máy, mưa phùn xiên sang trái | Cùng hướng; giây 1 ống kính dài kéo đoàn ngựa sát lại |
-| **Tốc độ** | Tốc độ thật | Tốc độ thật |
-| **Màu** | Xám xanh mưa phùn, đá vôi, vệt đỏ | Giống hệt |
-| **Âm thanh** | Vó ngựa dồn tới, mưa; nhạc giữ một hợp âm dài, **không tiếng trống chốt, không nhỏ dần** | Cùng hợp âm và vó ngựa; dẫn chuyện từ giây 1.0 |
+| 1 | Quân Minh đông kín đường núi đá vôi → sau lưng Liễu Thăng trên ngựa | **Người dẫn chuyện:** Vương Thông chờ viện binh, và viện binh tới thật. Liễu Thăng dẫn đại quân tràn qua ải bắc. |
+| 2 | Anh Tư chạy giữa đám quân giả thua, quăng khiên, ngoái lại xem giặc có đuổi → kỵ binh đỏ đuổi theo từ xa | **Anh Tư (nghĩ thầm):** Lệnh trên bảo chạy. Phải chạy cho giống thua thật. Khổ nỗi, em chạy giống quá. |
+| 3 | Quân ta nấp kín sườn núi, một ông bịt miệng nén ho → nhìn xuống khe, giặc ló ra | **Người dẫn chuyện:** Hai bên sườn núi, nghĩa quân đã nằm chờ sẵn. Không ai được ho một tiếng. |
+| 4 | Liễu Thăng cùng hơn trăm kỵ binh qua cầu gỗ, cầu gãy → ngựa lún bùn, quân sau kẹt lại | **Người dẫn chuyện:** Liễu Thăng khinh địch, dẫn hơn trăm kỵ binh đuổi trước. Qua cầu, cầu sập, ngựa lún xuống bùn. |
+| 5 | Cả sườn núi bật dậy, hai bên cùng đổ xuống khe | **Cai đội (hô, không thấy mặt):** Giặc vào ải rồi! Đổ xuống! Chặn hai đầu! |
+| 6 | Anh Tư quay lại đánh giữa đám đông → bay dọc khe, quân Minh bị cắt nhiều khúc | **Anh Tư (nghĩ thầm):** Lúc nãy em chạy là giả. Bây giờ em quay lại là thật. |
+| 7 | Ngựa không người, mũ sắt trong bùn, quân ta reo → tàn quân Minh đi tiếp qua đồng | **Người dẫn chuyện:** Ta thắng lớn. Liễu Thăng tử trận dưới núi Mã Yên. Quân Minh mất tướng, vẫn cố tiến về Xương Giang. |
 
-**Khi dựng:** cắt thẳng, không nối mờ, không chữ mốc ở đầu clip 2.
+**Hook:** `Lệnh trên / bảo chạy` · dự phòng: `Chạy thua / cho giống`
+
+Hài chỉ ở cảnh 2 và một ông nén ho ở cảnh 3; từ cảnh 4 nghiêm trang. Không cờ ở cả hai phe, vì clip tập 14 từng tự vẽ ngôi sao lên cờ.
 
 ## Nối tập và lịch sử
 
-**Nối tập:** trưa nay (Nhỏ 16) "Chạy thua cho giống" 🐆. Tối qua: Bắn thư thay tên. Mai (15/1): Nhỏ 17 "Gác thành vạch cột", Chính 17 "Ấn tướng giặc".
+**Nối tập:** trưa nay (Nhỏ 16) "Chạy thua cho giống". Tối qua: Bắn thư thay tên. Mai (15/1): Chính 17, Xương Giang.
 
-**Lịch sử:**
-- **Mức A:** mùa thu năm 1427, viện binh nhà Minh do Liễu Thăng chỉ huy kéo sang qua Lạng Sơn. Nghĩa quân giả thua nhử giặc vào ải Chi Lăng; Liễu Thăng thua ở Chi Lăng, rồi tử trận ở Mã Yên khi phục binh của Lê Sát, Trần Lựu và các tướng đổ ra (*Toàn thư*). *Bình Ngô đại cáo*: "Ngày mười tám, trận Chi Lăng, Liễu Thăng thất thế; ngày hai mươi, trận Mã Yên, Liễu Thăng cụt đầu" (ngày âm lịch; có nguồn ghi khác).
-- **Không nêu:** số quân, số chết.
-- **Hư cấu:** câu của Liễu Thăng và tiếng hô của Lê Sát; Anh Tư, cai đội, lời của họ.
-
-## Xem nhanh: lời
-
-| Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
-|---|---|---|---|---|---|
-| 1 | 0–10 | Mưa phùn, núi đá vôi, flycam viện binh tràn qua biên giới | Dẫn chuyện | Mùa thu năm một nghìn bốn trăm hai mươi bảy, viện binh nhà Minh tràn qua biên giới. | 17 |
-| 1 | 10–20 | Liễu Thăng sau lưng trên ngựa, áo choàng đỏ, chỉ roi về trước | Liễu Thăng (quay lưng) | Đuổi theo! Lũ giặc cỏ chạy cả rồi! Đừng để một tên thoát, thẳng tới Đông Quan! | 18 |
-| 1 | 20–30 | ⚔ Tracking ngược: đội nhử (có Anh Tư) chạy vào khe → **khung giao** | (nhạc, vó ngựa) | | |
-| 2 | 0–10 | ⚔ **Khung giao** → kỵ binh lọt ải hẹp, ống dài nén đoàn ngựa | Dẫn chuyện | Đuổi tới ải Chi Lăng, đoàn kỵ binh lọt vào khe hẹp, hai bên là bùn lầy và vách núi. | 19 |
-| 2 | 10–20 | ⚔ Máy thấp ngửa vách: vách "mở mắt", phục binh đổ xuống; Lê Sát sau lưng trên vách | Lê Sát (hô ×2, quay lưng) | Đổ xuống! … Khóa hai đầu, đừng cho ngựa quay lại! | 10 |
-| 2 | 20–30 | Mũ tướng giặc rơi trên bùn (cảnh rộng), cẩu lên toàn ải | Dẫn chuyện | Ngày mười tám, trận Chi Lăng, Liễu Thăng thất thế. Ngày hai mươi, trận Mã Yên, Liễu Thăng tử trận. | 18 |
-
-**Hook:** `Ải hẹp một người / giặc kéo cả đoàn` · dự phòng: `Vách núi / mở mắt`
-
-**Ảnh cần có:** `ls-c15-canh-da-voi.png`, `ls-c15-khung-giao.png` (prompt dưới đây), `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`. Sau khi có clip 1: `python3 ../tools/khung_cuoi.py ls-c15-ai-chi-lang-1.mp4`.
-
-## Ảnh khung đầu clip 1: `ls-c15-canh-da-voi.png`
-
-```text
-Vertical 9:16, grand cinematic historical war epic still in the look of film concept art, high aerial view in fine drizzle over the limestone mountains of Lạng Sơn on the northern border, early 15th century: jagged grey-green karst peaks in rolling mist, a narrow valley road winding between them, and far along the road a long red river of soldiers and horsemen with plain dark-red flags pouring south. Painterly but realistic, god rays through rain mist, fine film grain. No writing on flags, no text, no watermark.
-```
-
-## Khung giao: `ls-c15-khung-giao.png`
-
-Đính kèm `minh_quan_sheet.png`.
-
-```text
-Vertical 9:16, grand cinematic historical war epic still in the look of film concept art, camera low in the middle of a narrow muddy dirt road inside a limestone gorge in drizzle: on both sides strips of deep mud and reeds, then sheer grey limestone cliffs covered with dense brush rising out of frame; at the far end of the gorge, compressed by a long lens, a mass of Ming cavalry in red quilted coats and red cloaks dressed like the attached sheet charging toward us, plain dark-red flags; the cliffs look empty. Grey-green drizzle slanting left, one streak of red. Fine film grain. No faces close, no writing on flags, no text, no watermark.
-```
-
-## Clip 1 · Viện binh tràn sang (30 giây)
-
-File Muse: `ls-c15-ai-chi-lang-1.mp4` · Ảnh khung đầu: `ls-c15-canh-da-voi.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `ls-c15-khung-giao.png` · **Chữ hậu kỳ:** mốc "Lạng Sơn · mùa thu 1427" · **Chữ phe:** "Viện binh nhà Minh" (đỏ sẫm) 4.0–6.0s
-
-```
-Vertical 9:16 video, 30 seconds, the limestone mountains of Lạng Sơn, autumn 1427, fine drizzle. The video starts exactly on image_1. Three segments joined by hard cuts at 10s and 20s.
-
-Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The Lam Sơn decoy group is dressed like image_3, one carrying a plain indigo flag with a vermilion cloth tied on its pole. The Ming cavalry is dressed like image_4: red quilted coats, brigandine, red felt hats or spiked iron helmets, topknots under black net caps, never a queue, plain dark-red flags; powerful and fast. The Ming general Liễu Thăng is seen ONLY from behind, his face never shown: a big man on a dark horse, red cloak, iron helmet, a riding whip.
-
-RHYTHM: a huge, strong enemy army, and a small group running ahead of it on purpose. If anyone jokes, the enemy looks weak or foolish, or a face of a real person is seen, it is wrong.
-HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked low in the middle of the gorge road, framed like image_5: the last decoy has just run past the camera out of frame, the red cavalry charging toward us from the far end, the cliffs looking empty; hold to the last frame, no fade.
-
-0-10s: starting on image_1, the flycam glides through the karst peaks in drizzle and dives along the road over the endless red column, horses, carts, flags.
-10-20s: hard cut, low heroic angle from behind: the general on his dark horse at the head of the cavalry, red cloak streaming, points his whip forward down the valley where a small group of Lam Sơn fighters is running away; he speaks with his back to us.
-20-30s: hard cut, a backward tracking shot in front of the running decoys: Anh Tư and the others sprint toward the camera along a narrowing road between mud and cliffs, the indigo flag with its vermilion cloth bouncing, looking back over their shoulders; the gorge closes in; the camera stops and lets them run past; the handoff frame.
-
-Audio, in Vietnamese, one speaker at a time:
-0.8-9.0s, the narrator, off screen, exactly: "Mùa thu năm một nghìn bốn trăm hai mươi bảy, viện binh nhà Minh tràn qua biên giới." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
-11.0-19.0s, Liễu Thăng, a commanding shout, with his back to us, exactly: "Đuổi theo! Lũ giặc cỏ chạy cả rồi! Đừng để một tên thoát, thẳng tới Đông Quan!" A powerful male voice around 50, speaking Vietnamese.
-Nobody speaks after 19s.
-MUSIC: a dark, heavy epic score for the invading army: low brass, war drums, a deep choir; from 20s a driving rhythm with the hooves and the running feet, rising; from 27s one huge held chord over the hooves to the very end, with no final hit and no fade-out. Under it: drizzle, thousands of hooves, harness, wet mud, panting runners.
-
-LAM SƠN ARMY (as in its sheet): Vietnamese peasants with NO uniform: topknots in brown, indigo or undyed headbands, blackened teeth, short brown or indigo jackets or bare chests, bare feet; bamboo and iron-tipped spears, machetes, wooden crossbows, round rattan shields; NO metal helmets.
-EPIC WAR LOCK: grand cinematic historical war epic, painterly but realistic film concept-art look, god rays through rain mist, vast layered scale, low heroic angles, fine film grain, speed ramps; Vietnam 15th century. Plain cloth flags with no writing or symbol. No video-game look, no blood, no text, no watermark. GRADE: grey-green drizzle, limestone grey, the red army.
-```
-
-## Clip 2 · Vách núi mở mắt (30 giây)
-
-File Muse: `ls-c15-ai-chi-lang-2.mp4` · Ảnh khung đầu: `ls-c15-ai-chi-lang-1-cuoi.png` · Đính kèm: `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** mốc "Ải Chi Lăng · mùa thu 1427" đặt từ giây 21 (không đặt đầu clip, giữ chỗ giao liền)
-
-```
-Vertical 9:16 video, 30 seconds, the gorge of Chi Lăng in Lạng Sơn, autumn 1427, fine drizzle. The video starts exactly on image_1 and continues the same moment: low in the gorge road, the red cavalry charging toward us, the cliffs looking empty. Three segments joined by hard cuts at 10s and 20s.
-
-Lam Sơn fighters dressed like image_1's decoys and image_2, with plain indigo flags; Ming cavalry dressed like image_3: red quilted coats, brigandine, red felt hats or spiked iron helmets, topknots under black net caps, never a queue, plain dark-red flags. The general Lê Sát is seen ONLY from behind, his face never shown: topknot under a dark headband, plain dark-brown lamellar armour over an indigo tunic, dark cloak, long single-edged sword.
-
-RHYTHM: the trap closes; the mountains themselves seem to open their eyes. The peak of the series. If there is blood, a close-up death, a body, a real person's face, or the enemy is mocked, it is wrong.
-HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still, drizzle slanting left; at 1s a long lens pulls the charging cavalry closer and closer, the gorge squeezing them into a narrow file.
-
-0-10s: the cavalry crowds into the gorge, horses slipping at the edges into deep mud, riders pressing forward in the rain; the cliffs above stay silent.
-10-20s: hard cut, camera low looking straight up the cliff: the brush on the limestone "opens its eyes": hundreds of fighters stand up out of the greenery at once on both cliffs, crossbows and spears; on a ledge the general stands with his back to us, sword raised, and shouts; slow motion 13-16s: a horse rears in the mud, spray hanging in the air, a dark sheet of bolts above; real speed as the fighters pour down the slopes and in the wide shot the cavalry is jammed and broken.
-20-30s: hard cut, the rain eases: on the empty muddy road lies one fallen general's helmet with a red tassel, alone, in a wide shot with no body; the camera cranes high above the whole gorge, indigo flags on both cliffs, mist rising from the limestone peaks; hold the last second.
-
-Audio, in Vietnamese, one speaker at a time:
-1.0-9.0s, the narrator, off screen, tense, exactly: "Đuổi tới ải Chi Lăng, đoàn kỵ binh lọt vào khe hẹp, hai bên là bùn lầy và vách núi." A calm, deep, slow male baritone, Northern Vietnamese accent.
-11.0-12.0s, Lê Sát, a huge shout with his back to us, exactly: "Đổ xuống!"; then 16.5-18.8s, still on the ledge with his back to us, exactly: "Khóa hai đầu, đừng cho ngựa quay lại!" A deep, commanding male voice around 40, Northern accent.
-21.0-28.8s, the narrator, off screen, slow and grave, exactly: "Ngày mười tám, trận Chi Lăng, Liễu Thăng thất thế. Ngày hai mươi, trận Mã Yên, Liễu Thăng tử trận." Same narrator voice.
-MUSIC: 0-10s the same huge held chord over thundering hooves; the full epic score explodes with the shout: massive war drums, bronze gongs, low horns, a giant wordless choir; in the slow motion one held choir chord over a heartbeat; full score again as the slopes pour down; at 20s it falls to a slow solemn theme, low strings, one long đàn bầu note and soft choir. Under it: hooves, horses screaming, a roar from the cliffs, bolts hissing, rain, then dripping water and wind.
-
-EPIC WAR LOCK: grand cinematic historical war epic, painterly but realistic film concept-art look, god rays through rain mist, vast layered scale, low heroic angles, fine film grain, speed ramps; Vietnam 15th century. Plain cloth flags with no writing or symbol. No video-game look, no blood, no gore, no close-up death, no bodies, no text, no watermark. GRADE: grey-green drizzle, limestone grey, red against indigo, then pale silver light.
-COSTUME AVOID: Qing queues, samurai, Korean, Mongol, Tang or Song armour, helmets or uniforms on the Vietnamese side, gold dragons, writing on flags.
-```
+- **Giả thua, phục binh:** Trần Lựu giả thua dụ Liễu Thăng vào trận địa mai phục của Lê Sát, Lưu Nhân Chú; khoảng một vạn quân nấp sẵn ở ải ([Trận Chi Lăng – Xương Giang](https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_Chi_L%C4%83ng_%E2%80%93_X%C6%B0%C6%A1ng_Giang), [Liễu Thăng](https://vi.wikipedia.org/wiki/Li%E1%BB%85u_Th%C4%83ng)).
+- **Cầu sập, bùn lầy, hơn trăm kỵ binh:** theo *Minh thực lục*, dẫn lại ở [Liễu Thăng](https://vi.wikipedia.org/wiki/Li%E1%BB%85u_Th%C4%83ng). Sách này gọi chỗ ấy là Đảo Mã Pha.
+- **Ngày và nơi Liễu Thăng chết:** ngày 20 tháng 9 âm lịch (10/10/1427), núi Mã Yên, theo *Toàn thư*. *Bình Ngô đại cáo* chép trận Chi Lăng ngày 18, trận Mã Yên ngày 20; phim gộp thành một mạch.
+- **Số quân không nói trong lời** vì sách vênh nhau: *Toàn thư* 10 vạn, *Minh sử* 7 vạn.
+- **Sau trận:** Thôi Tụ, Hoàng Phúc gom quân, đi tiếp về Xương Giang.
+- **Hư cấu:** Anh Tư, cai đội, mọi lời của họ, ông lính nén ho, con ngựa và chiếc mũ.
+- Các nguồn trên là bản dẫn lại, chưa đối chiếu sách gốc.
 
 ## Kiểm tra sau khi tạo
 
-- **Chỗ giao:** giây cuối clip 1 và giây đầu clip 2 cùng khung (giữa đường khe, kỵ binh tràn tới), cùng hướng mưa, cùng màu; hợp âm và vó ngựa liền. Lệch thì tạo lại clip 1, giữ đứng yên 2 giây cuối, rồi cắt lại khung.
-- Liễu Thăng và Lê Sát không lộ mặt.
-- Cuối clip 2 chỉ có cái mũ, không xác, không máu.
-- Quân Minh mạnh, không bị chế giễu; không tóc đuôi sam; quân ta không mũ sắt; cờ trơn.
+- Cảnh 2: quân ta chạy trước, quân Minh ở xa phía sau; hai bên không chạm nhau.
+- Cảnh 3 và 4: quân ta chỉ ở trên sườn; cảnh 4 không thấy quân ta.
+- Cảnh 4: cầu gãy rồi gãy nguyên đến hết cảnh.
+- Cảnh 5 và 6: quân đông kín, không xếp hàng.
+- Cảnh 7: không thấy xác người; tàn quân Minh và quân ta không chung khung hình.
+- Liễu Thăng không lộ mặt. Không cờ, không ngôi sao, không chữ, không máu; hình không tối.
+
+# Prompt từng cảnh
+
+## Cảnh 1
+
+```
+Cảnh 1: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). Two shots, one hard cut at 6s. An enormous scene filmed like a big-budget historical epic, thousands of soldiers in frame. The limestone mountains of the northern border of Vietnam, autumn 1427, bright overcast morning. MING ARMY: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue; strong and disciplined, never comic. THE MING GENERAL is seen ONLY from behind or very far away, his face and profile never shown: iron helmet with a red tassel, dark armour, long dark-red cloak, brown horse. PLACES: only the Ming army is here, no Vietnamese fighter in the picture. SCALE - VERY IMPORTANT: thousands of men. The frame is packed with people from close to the lens far into the valley, crowds behind crowds fading into mist. Never a small group. People have weight, slip and bump into each other, each man moves differently. No explosion, no flying bodies, no wounds. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, nobody stands in line watching. Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. SHOT 1, 0-6s, high aerial, flying slowly forward along a valley road between tall green limestone peaks: a huge army in red fills the whole road and the grass on both sides, foot soldiers, horsemen, ox carts, spears, coming toward us in an uneven, crowded stream, its end lost in the mist between the mountains. SHOT 2, 6-10s, low, close behind the Ming general on his horse, his back and red cloak large in the frame: he rides at the front of his horsemen; ahead of him the road leads down into a green valley. He points forward with his riding whip. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: bright pale sky, green mountains, white mist, dull red coats. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 0.8s, ends before 9.2s, and says exactly: "Vương Thông chờ viện binh, và viện binh tới thật. Liễu Thăng dẫn đại quân tràn qua ải bắc." The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: thousands of feet and hooves on a dirt road, cart wheels, wind, very low slow war drums.
+```
+
+## Cảnh 2
+
+```
+Cảnh 2: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). Two shots, one hard cut at 5.5s. The entrance of a narrow mountain pass in northern Vietnam, autumn 1427, bright overcast day. In front: Anh Tư, a lean Vietnamese man around 30, tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic, lips closed. OUR ARMY: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, round rattan shields, no metal helmets. MING ARMY: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue; strong and disciplined, never comic. THE PASS: a narrow flat valley floor of wet brown mud and reeds between two steep limestone mountains covered with green forest. PLACES - VERY IMPORTANT: our men run in front, toward the camera, into the pass. The Ming horsemen are far behind them, at least two hundred metres away, following. The two sides do not touch and do not fight. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, nobody stands in line watching. Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. SHOT 1, 0-5.5s, the camera moves backwards in front of Anh Tư at running speed, handheld: he runs straight toward us in the middle of several hundred of our men who have left a low bamboo barricade behind them; men stumble, push each other, throw away shields and baskets. Anh Tư throws his rattan shield away over his shoulder, runs a few steps, then looks back to check that the enemy is really following. SHOT 2, 5.5-10s, from the side, wider: the loose brown crowd runs past the camera into the narrow valley; far behind, at the mouth of the valley, a mass of red horsemen comes on at a gallop. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: bright soft daylight, brown mud, green slopes, a distant line of dull red. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: the private thought of Anh Tư, a calm, deadpan male voice around 30. It starts at 0.8s, ends before 8.5s, and says exactly: "Lệnh trên bảo chạy. Phải chạy cho giống thua thật. Khổ nỗi, em chạy giống quá." The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: many bare feet in mud, panting, a shield falling, distant hooves.
+```
+
+## Cảnh 3
+
+```
+Cảnh 3: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). Two shots, one hard cut at 5s. High on the forested slope above a narrow mountain pass, northern Vietnam, autumn 1427, bright daylight through leaves. OUR ARMY: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, round rattan shields, no metal helmets. THE PASS: a narrow flat valley floor of wet brown mud and reeds between two steep limestone mountains covered with green forest. PLACES - VERY IMPORTANT: our men are only up on the slopes, hidden. The valley floor below is empty until 7s; then Ming horsemen in red appear small, far below, at its far end. Nobody fights yet. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, nobody stands in line watching. Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. SHOT 1, 0-5s, slow sideways movement at ground level behind the men: hundreds of our fighters lie and crouch very close together among ferns, rocks and tree trunks, covered with leaves, spears flat on the ground, more and more of them up the slope between the trees. One old fighter presses his hand hard over his own mouth, his shoulders shake once; the man beside him puts a hand on his back. SHOT 2, 5-10s, over the shoulders of the hidden men, looking down: the narrow muddy valley, one small wooden bridge over a ditch, the opposite slope, quiet and green. At 7s the first red horsemen ride into the far end of the valley. All the men lower their heads a little more. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: fresh green leaves, grey limestone, brown mud below. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 0.8s, ends before 8.5s, and says exactly: "Hai bên sườn núi, nghĩa quân đã nằm chờ sẵn. Không ai được ho một tiếng." The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: leaves in the wind, insects, held breath, then faint hooves far below.
+```
+
+## Cảnh 4
+
+```
+Cảnh 4: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). Two shots, one hard cut at 5s. The muddy floor of a narrow mountain pass in northern Vietnam, autumn 1427, bright overcast day. MING ARMY: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue; strong and disciplined, never comic. THE MING GENERAL is seen ONLY from behind or very far away, his face and profile never shown: iron helmet with a red tassel, dark armour, long dark-red cloak, brown horse. THE PASS: a narrow flat valley floor of wet brown mud and reeds between two steep limestone mountains covered with green forest. PLACES - VERY IMPORTANT: only the Ming are on the valley floor. No Vietnamese fighter is visible; the green slopes look empty. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, nobody stands in line watching. Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. SHOT 1, 0-5s, low beside a small wooden bridge over a wide muddy ditch: the Ming general, seen from behind, gallops across it with about a hundred horsemen close after him, planks shaking, mud flying. As the last of them reach the far side, the middle of the bridge cracks and drops into the ditch; the next riders pull their horses back hard at the edge. SHOT 2, 5-10s, higher, from behind the general's group: on the far side the horses sink into wet mud up to their bellies, twist and struggle, riders pull at the reins and some climb down into the mud. Behind them, on the other side of the broken bridge, a big crowd of red horsemen and foot soldiers is stuck, pushing from behind. The bridge stays broken. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: bright grey daylight, wet brown mud, dull red coats, green slopes. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 0.8s, ends before 9.3s, and says exactly: "Liễu Thăng khinh địch, dẫn hơn trăm kỵ binh đuổi trước. Qua cầu, cầu sập, ngựa lún xuống bùn." The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: hooves on wood, planks cracking, a heavy splash, horses snorting, mud.
+```
+
+## Cảnh 5
+
+```
+Cảnh 5: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). One continuous shot, no cut. An enormous scene filmed like a big-budget historical epic, thousands of soldiers in frame. A narrow mountain pass in northern Vietnam, autumn 1427, bright overcast day. OUR ARMY: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, round rattan shields, no metal helmets. MING ARMY: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue; strong and disciplined, never comic. THE PASS: a narrow flat valley floor of wet brown mud and reeds between two steep limestone mountains covered with green forest. PLACES - VERY IMPORTANT: our army is on both slopes and runs downhill. The Ming are only on the valley floor, in the middle. SCALE - VERY IMPORTANT: thousands of men. The frame is packed with people from close to the lens far into the valley, crowds behind crowds fading into mist. Never a small group. People have weight, slip and bump into each other, each man moves differently. No explosion, no flying bodies, no wounds. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, nobody stands in line watching. Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. 0-2s: the camera is low on the valley floor among red soldiers and stuck horses, seen from behind, looking up at a quiet green mountainside. 2-6s: all over the slope men stand up out of the ferns and from behind rocks and trees, first in the lower part, then higher and higher, until the whole mountainside is full of men in brown and indigo; they run, slide and jump down between the trees with spears and shields. The camera rises quickly. 6-10s: from high above the valley: thousands of our men pour down both slopes at the same time toward the long red crowd squeezed on the muddy floor; the first of them reach it from both sides. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: green slopes, brown and indigo crowds, dull red in the middle, brown mud. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: a loud, firm, mature male sergeant shouting an order, off screen. It starts at 0.8s, ends before 5.5s, and says exactly: "Giặc vào ải rồi! Đổ xuống! Chặn hai đầu!" The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: after the order a huge roar without words from both mountainsides, thousands of running feet, stones rolling, branches breaking, powerful war drums.
+```
+
+## Cảnh 6
+
+```
+Cảnh 6: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). Two shots, one hard cut at 4s. An enormous scene filmed like a big-budget historical epic, thousands of soldiers in frame. The muddy floor of a narrow mountain pass in northern Vietnam, autumn 1427, bright overcast day, a great battle. In front in the first shot: Anh Tư, a lean Vietnamese man around 30, tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic, lips closed, muddy, with a spear and a rattan shield. OUR ARMY: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, round rattan shields, no metal helmets. MING ARMY: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue; strong and disciplined, never comic. THE PASS: a narrow flat valley floor of wet brown mud and reeds between two steep limestone mountains covered with green forest. SCALE - VERY IMPORTANT: thousands of men. The frame is packed with people from close to the lens far into the valley, crowds behind crowds fading into mist. Never a small group. People have weight, slip and bump into each other, each man moves differently. No explosion, no flying bodies, no wounds. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, nobody stands in line watching. Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. SHOT 1, 0-4s, handheld, moving beside Anh Tư: he now runs the other way, against the enemy, inside a dense charging crowd of our men in front, beside and behind him; they push their shields hard into a packed wall of red shields, feet sliding in the mud, water flying. SHOT 2, 4-10s, aerial, flying along the valley: two great crowds of our men press into both sides of the long red army along its whole length and break through it in several places, so it is cut into separate pieces; horses are stuck, spears and shields drop, red soldiers climb out of the mud and run back toward the mouth of the valley. The battle fills the valley from one mountain to the other, far into the mist. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: bright grey daylight, brown mud, dull red against brown and indigo, green slopes. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: the private thought of Anh Tư, a calm, deadpan male voice around 30. It starts at 0.6s, ends before 7s, and says exactly: "Lúc nãy em chạy là giả. Bây giờ em quay lại là thật." The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: battle under the voice, then very loud after it: a roar of thousands without words, shields crashing, splashing, horses, deep war drums.
+```
+
+## Cảnh 7
+
+```
+Cảnh 7: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). Two shots, one hard cut at 5.5s. A narrow mountain pass in northern Vietnam after a battle, autumn 1427, clear bright late afternoon. OUR ARMY: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, round rattan shields, no metal helmets. MING ARMY: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue; strong and disciplined, never comic. THE PASS: a narrow flat valley floor of wet brown mud and reeds between two steep limestone mountains covered with green forest. PLACES - VERY IMPORTANT: shot 1: only a horse and our men, no Ming soldier. Shot 2: only the retreating Ming army, no Vietnamese fighter. No dead bodies are visible anywhere. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, nobody stands in line watching. Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. SHOT 1, 0-5.5s: in the foreground, large in the frame, a brown horse with an empty saddle stands quietly in the mud; beside its feet lies an iron helmet with a red tassel. The camera rises slowly over the horse: behind it, on the valley floor and up both slopes, thousands of our muddy men shout, lift their spears, embrace each other or sit down exhausted. SHOT 2, 5.5-10s, another place, open plain south of the mountains, high aerial: a long, tired red army, still large, moves away from us along a wet road through empty rice fields toward the misty horizon; many limp, carts are pushed by hand, wide gaps between the groups. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: clear late-afternoon light, brown mud, green mountains; then pale gold fields and dull red. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 0.8s, ends before 9.4s, and says exactly: "Ta thắng lớn. Liễu Thăng tử trận dưới núi Mã Yên. Quân Minh mất tướng, vẫn cố tiến về Xương Giang." The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: a great cheer without words, a horse breathing, then slow tired feet and cart wheels, low war drums fading.
+```
 
 ## Đăng
 
@@ -131,7 +92,7 @@ COSTUME AVOID: Qing queues, samurai, Korean, Mongol, Tang or Song armour, helmet
 **Mô tả:**
 ```
 Viện binh nhà Minh tràn sang, đuổi theo một toán quân "chạy thua"… vào đúng ải Chi Lăng. Và vách núi mở mắt ⛰️⚔️ "Ngày mười tám, trận Chi Lăng, Liễu Thăng thất thế", câu tiếp theo trong Bình Ngô đại cáo là gì? 👇
-Video do AI tạo, dựa trên Đại Việt sử ký toàn thư và Bình Ngô đại cáo; Anh Tư, lời thoại và các câu hô là hư cấu.
+Video do AI tạo, dựa trên Đại Việt sử ký toàn thư, Minh thực lục và Bình Ngô đại cáo; Anh Tư, lời thoại và các câu hô là hư cấu.
 #povlichsu #POV #lichsuvietnam #lamson #chilang #binhngodaicao #anhtu
 ```
 
@@ -143,5 +104,4 @@ Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-1. `python3 ../tools/khung_cuoi.py ls-c15-ai-chi-lang-1.mp4`
-2. `python3 ../tools/tiktok.py ls-c15-ai-chi-lang.plan.txt ls-c15-ai-chi-lang.mp4`
+Đặt clip tên `ls-c15-10s-1.mp4` đến `-7.mp4`, rồi: `python3 ../tools/tiktok.py ls-c15-ai-chi-lang.plan.txt ls-c15-ai-chi-lang.mp4`

@@ -1,10 +1,21 @@
-# Dựng: python3 ../tools/tiktok.py ls-c15-ai-chi-lang.plan.txt ls-c15-ai-chi-lang.mp4  (bản 5: hai clip 30 giây, tập trận hào hùng, nhạc sử thi trong clip, cờ trơn; chỗ giao khung cố định: cắt thẳng, không nối mờ, không chữ mốc đầu clip 2; không phụ đề, không câu cuối)
-hook: Ải hẹp một người / giặc kéo cả đoàn
+# Dựng: python3 ../tools/tiktok.py ls-c15-ai-chi-lang.plan.txt ls-c15-ai-chi-lang.mp4  (7 clip 10 giây, cắt thẳng)
+hook: Lệnh trên / bảo chạy
 nhan: AI tái hiện · lời thoại hư cấu
-chuyen: fade 0.4
+chuyen: cat
 
-clip: ls-c15-ai-chi-lang-1.mp4 | Lạng Sơn · mùa thu 1427
-clip: ls-c15-ai-chi-lang-2.mp4 |  | chuyen=cat
+clip: ls-c15-10s-1.mp4 | Lạng Sơn · mùa thu 1427
+clip: ls-c15-10s-2.mp4 | 
+clip: ls-c15-10s-3.mp4 | 
+clip: ls-c15-10s-4.mp4 | 
+clip: ls-c15-10s-5.mp4 | 
+clip: ls-c15-10s-6.mp4 | 
+clip: ls-c15-10s-7.mp4 | 
 
-chu: 1 | 4.0-6.0 | Viện binh nhà Minh | tong
-chu: 2 | 21.0-24.0 | Ải Chi Lăng · mùa thu 1427 | ly
+# Chỉ bật khi thay TOÀN BỘ giọng bằng mp3 và clip đã tắt tiếng nói.
+# loi: 1 | 0.8 | giong/tap-16-70s/Canh-1.mp3
+# loi: 2 | 0.8 | giong/tap-16-70s/Canh-2.mp3
+# loi: 3 | 0.8 | giong/tap-16-70s/Canh-3.mp3
+# loi: 4 | 0.8 | giong/tap-16-70s/Canh-4.mp3
+# loi: 5 | 0.8 | giong/tap-16-70s/Canh-5.mp3
+# loi: 6 | 0.6 | giong/tap-16-70s/Canh-6.mp3
+# loi: 7 | 0.8 | giong/tap-16-70s/Canh-7.mp3
