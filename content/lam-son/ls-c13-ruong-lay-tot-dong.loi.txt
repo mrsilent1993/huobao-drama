@@ -1,0 +1,4 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 1.0 | giong/ls-c13-1.mp3 | Nghĩa quân nằm sẵn ở ruộng lầy Tốt Động. Bắt được lính do thám, ta biết mật hiệu của giặc: nghe pháo nổ là hai mặt cùng đánh.
+2 | tu | 3.0 | giong/ls-c13-2.mp3 | Pháo này ta bắn. Giặc tưởng hiệu của nó, kéo vào hết kìa. Đỉa cắn cũng nằm im.
+3 | dan | 1.0 | giong/ls-c13-3.mp3 | Nghĩa quân đại thắng. Vương Thông bị thương, bỏ chạy về thành Đông Quan. Từ trận này, giặc chỉ còn biết đóng cổng, chờ viện binh.

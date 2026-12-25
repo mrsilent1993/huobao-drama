@@ -1,9 +1,13 @@
-# Dựng: python3 ../tools/tiktok.py ls-c13-ruong-lay-tot-dong.plan.txt ls-c13-ruong-lay-tot-dong.mp4  (bản 5: hai clip 30 giây, tập trận hào hùng, nhạc sử thi trong clip, cờ trơn; chỗ giao khung cố định: cắt thẳng, không nối mờ, không chữ mốc đầu clip 2; không phụ đề, không câu cuối)
-hook: Nằm im một đêm / cả đồng đứng dậy
+# Dựng: python3 ../tools/tiktok.py ls-c13-ruong-lay-tot-dong.plan.txt ls-c13-ruong-lay-tot-dong.mp4  (bản 10: ba clip 20 giây, giọng có sẵn trong clip; cắt thẳng, không phụ đề, không câu cuối)
+hook: Đỉa cắn / cũng cấm nhúc nhích
 nhan: AI tái hiện · lời thoại hư cấu
 chuyen: fade 0.4
 
-clip: ls-c13-ruong-lay-tot-dong-1.mp4 | Tốt Động, Chúc Động · cuối năm 1426
-clip: ls-c13-ruong-lay-tot-dong-2.mp4 |  | chuyen=cat
+clip: ls-c13-v10-1.mp4 | Tốt Động · cuối năm 1426
+clip: ls-c13-v10-2.mp4 |  | chuyen=cat
+clip: ls-c13-v10-3.mp4 |  | chuyen=cat
 
-chu: 1 | 5.0-7.0 | Quân Minh | tong
+# Dòng loi: dưới đây đang tắt. Chỉ bật khi thay TOÀN BỘ giọng bằng mp3 và clip Muse đã tắt tiếng nói.
+# loi: 1 | 1.0 | giong/ls-c13-1.mp3
+# loi: 2 | 3.0 | giong/ls-c13-2.mp3
+# loi: 3 | 1.0 | giong/ls-c13-3.mp3

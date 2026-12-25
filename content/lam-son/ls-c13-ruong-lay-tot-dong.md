@@ -1,125 +1,164 @@
-# Lam Sơn, tập 14: Ruộng lầy Tốt Động (bản 5, tập trận đỉnh, hai clip 30 giây)
+# Lam Sơn, tập 14: Ruộng lầy Tốt Động (bản 10: 3 clip × 20 giây, chung prompt, tách khối hình và khối tiếng)
 
-**Đăng 19h tối thứ Ba 12/1/2027 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+**Đăng 19h tối thứ Ba 12/1/2027 · 3 clip × 20 giây, đúng 60 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
-**Bản 5 (20/12/2026), theo `LUAT-BAN-5.md` và kế hoạch 18 tập:**
-- **Clip 1 (nằm bùn):** máy trong hố bùn nhìn lên, kéo ra flycam đại quân giặc lội vào đồng lầy → cai đội bò qua hàng người nằm bùn, dặn → sương xám, vệt đỏ giặc lội tới, chỉ còn tiếng tim.
-- **Clip 2 (cả cánh đồng đứng dậy):** Đinh Lễ đứng dậy giữa ruộng, sau lưng, hô → máy sát bùn nâng lên, cả cánh đồng đứng dậy, quay chậm bùn văng → ngựa giặc sa lầy, giặc vỡ ở cảnh rộng, cẩu lên.
-- **Vật son:** khăn đỏ cột tay Anh Tư (hiệu nhận nhau trong bùn).
-- **Cảnh đinh:** cả cánh đồng đứng dậy từ bùn.
-- **Tập trận đỉnh:** nhạc sử thi nhỏ xuống dưới lời; cờ vải trơn; nghiêm trang, không hài; người ngã chỉ trong cảnh rộng, không máu.
-- **Nhân vật thật:** Đinh Lễ chỉ thấy từ sau lưng, hô một câu dài (lời hư cấu). Vương Thông, Lý Triện chỉ được nhắc tên.
-- **Kỹ thuật quay:** máy trong hố bùn; flycam; máy sát mặt bùn nâng lên; quay chậm bùn văng; cẩu lên kết.
+**Cách làm bản này:**
 
-**Đổi so với kế hoạch:** câu dẫn mở bỏ "tháng mười một năm 1426" (đưa lên chữ mốc) cho đủ thời gian đọc chậm; các nguồn ghi ngày trận khác nhau (tháng 10 âm lịch, khoảng đầu tháng 11/1426 dương lịch), nên lời không nêu ngày.
+- Dán **nguyên một khung prompt** vào Muse, clip ra có sẵn tiếng nói.
+- Trong prompt, **hình viết đủ ở trên**, **tiếng nằm riêng ở cuối** kèm lệnh không vẽ theo lời.
+- Lời chỉ nhắc thứ đã có trong cảnh, để nếu Muse có vẽ theo thì cũng không lạc.
+- Không nhép môi: người có lời quay lưng hoặc ngậm miệng.
 
-## Chỗ giao hai clip: trong bùn, sau lưng người nằm phục
+**Mạch truyện, mỗi clip một ý:**
 
-| Lớp | Cuối clip 1 (28–30 giây) | Đầu clip 2 (0–1 giây) |
+1. **Vì sao dám đánh:** bắt được lính do thám, ta biết mật hiệu của giặc là tiếng pháo. Đêm mưa, cả đội xuống ruộng nằm sẵn.
+2. **Đánh thế nào:** ta bắn pháo trước. Giặc tưởng hiệu của mình nên kéo vào ruộng lầy, rồi cả cánh đồng đứng dậy.
+3. **Ai thắng:** nghĩa quân đại thắng. Vương Thông bị thương, chạy về Đông Quan, từ đó chỉ còn cố thủ chờ viện binh (mở sang tập 15, 16).
+
+## Xem nhanh
+
+| Clip | Hình (gửi Muse) | Lời (có sẵn trong prompt) |
 |---|---|---|
-| **Hình** | Máy đứng yên sát mặt bùn, sau gáy một người nằm phục phủ bùn và rơm (Đinh Lễ, không thấy mặt); phía trước qua lớp sương xám, một vệt dài áo đỏ quân Minh đang lội vào, cờ đỏ sẫm. Khung giống `ls-c13-khung-giao.png` | Mở đúng khung cuối thật của clip 1 (`ls-c13-ruong-lay-tot-dong-1-cuoi.png`), giữ yên 1 giây |
-| **Chuyển động** | Vệt đỏ tiến lại gần, sương trôi sang phải | Giây 1 người nằm trước máy bật dậy, giơ kiếm, quay lưng về máy |
-| **Tốc độ** | Tốc độ thật | Tốc độ thật, quay chậm từ giây 12 |
-| **Màu** | Xám sương, nâu bùn, vệt đỏ | Giống hệt |
-| **Âm thanh** | Trống nhịp tim, tiếng lội bùn của giặc; nhạc giữ một hợp âm trầm dài, **không tiếng trống chốt, không nhỏ dần** | Cùng hợp âm; tiếng hô ở giây 1.0, trống trận nổ theo |
+| 1 | Lính do thám chỉ vào ống pháo hiệu → đêm mưa, cả đội nằm xuống ruộng, phủ rơm, biến mất | **Người dẫn chuyện:** Nghĩa quân nằm sẵn ở ruộng lầy Tốt Động. Bắt được lính do thám, ta biết mật hiệu của giặc: nghe pháo nổ là hai mặt cùng đánh. |
+| 2 | Phát pháo nổ → giặc kéo vào đường hẹp → Anh Tư nằm im, đỉa trên má → cả cánh đồng đứng dậy → giặc sa lầy | **Anh Tư (nghĩ thầm):** Pháo này ta bắn. Giặc tưởng hiệu của nó, kéo vào hết kìa. Đỉa cắn cũng nằm im. |
+| 3 | Vương Thông gục trên ngựa chạy xa → Anh Tư gỡ con đỉa → thành Đông Quan đóng cổng, quân ta kéo tới | **Người dẫn chuyện:** Nghĩa quân đại thắng. Vương Thông bị thương, bỏ chạy về thành Đông Quan. Từ trận này, giặc chỉ còn biết đóng cổng, chờ viện binh. |
 
-**Khi dựng:** cắt thẳng, không nối mờ, không chữ mốc ở đầu clip 2.
+**Hook:** `Đỉa cắn / cũng cấm nhúc nhích` · dự phòng: `Pháo của ta / giặc tưởng của nó`
 
-## Nối tập và lịch sử
+**Ảnh cần có:** ba ảnh khung đầu dưới đây, thêm `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `cai_doi_sheet.png`. Clip nào hỏng chỉ cần tạo lại đúng clip đó.
 
-**Nối tập:** trưa nay (Nhỏ 14) "Nằm bùn chờ giặc". Tối qua: Chông sắt Cổ Sở. Mai (13/1): Nhỏ 15 "Mài mực Bồ Đề", Chính 15 "Bắn thư thay tên".
+**Nếu trước đây đã chạy tập này bằng `useapi_muse.py`:** lần đầu thêm `--redo` kèm số clip (ví dụ `--clips 1 --redo 1`).
 
-**Lịch sử:**
-- **Mức A:** cuối năm 1426 Vương Thông đem đại quân từ Đông Quan chia đường đánh xuống Cao Bộ; nghĩa quân của Đinh Lễ, Lý Triện, Nguyễn Xí đặt phục ở Tốt Động, Chúc Động, đánh tan; Vương Thông bị thương, chạy về Đông Quan (*Toàn thư*).
-- **Không nêu:** số quân, số chết (các nguồn vênh nhau), ngày cụ thể.
-- **Hư cấu:** câu hô "Đứng dậy! Đánh!" của Đinh Lễ; Anh Tư, cai đội, khăn đỏ, lời của họ.
+# Prompt từng clip
 
-## Xem nhanh: lời
+## Ảnh khung đầu clip 1: `ls-c13-v10-1-dau.png`
 
-| Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
-|---|---|---|---|---|---|
-| 1 | 0–10 | Máy trong hố bùn nhìn lên, kéo ra flycam đại quân giặc lội vào đồng lầy | Dẫn chuyện | Nghĩa quân lui về Cao Bộ, phục sẵn ở ruộng lầy. Vương Thông kéo đại quân từ Đông Quan đánh xuống. | 21 |
-| 1 | 10–20 | Cai đội bò qua hàng người nằm bùn, Anh Tư buộc khăn đỏ vào tay | Cai đội | Nằm im. Đỉa cắn cũng nhịn. Nghe hiệu mới được đứng dậy. | 12 |
-| 1 | 20–30 | ⚔ Sương xám, vệt đỏ giặc lội vào → **khung giao** | (trống tim, nước bùn) | | |
-| 2 | 0–10 | ⚔ **Khung giao** → Đinh Lễ bật dậy giữa ruộng, sau lưng, giơ kiếm | Đinh Lễ (hô, quay lưng) | Đứng dậy! Cả cánh đồng này, đứng dậy hết! Khóa đường chúng chạy về Đông Quan! | 17 |
-| 2 | 10–20 | ⚔ Máy sát bùn nâng lên: cả cánh đồng đứng dậy, quay chậm bùn văng | (nhạc, tiếng hô trận) | | |
-| 2 | 20–30 | Ngựa giặc sa lầy, giặc vỡ chạy ở cảnh rộng, cẩu lên | Dẫn chuyện | Phục binh của Đinh Lễ, Lý Triện đứng dậy từ trong bùn. Vương Thông bị thương, chạy về Đông Quan. | 20 |
-
-**Hook:** `Nằm im một đêm / cả đồng đứng dậy` · dự phòng: `Đỉa cắn cũng nhịn / chờ một tiếng hô`
-
-**Ảnh cần có:** `ls-c13-canh-ho-bun.png`, `ls-c13-khung-giao.png` (prompt dưới đây), `anh_tu_ref.png`, `cai_doi_sheet.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`. Sau khi có clip 1: `python3 ../tools/khung_cuoi.py ls-c13-ruong-lay-tot-dong-1.mp4`.
-
-## Ảnh khung đầu clip 1: `ls-c13-canh-ho-bun.png`
+Đính kèm `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `cai_doi_sheet.png`.
 
 ```text
-Vertical 9:16, cinematic historical war film still, camera at the bottom of a shallow muddy hole in a flooded marsh field, looking straight up: brown mud walls with rice straw around the edge of the frame, and through the opening a grey misty dawn sky, a few reeds bending over; a drop of muddy water falling toward the lens. Northern Vietnam, early 15th century. Painterly but realistic, fine film grain. No people, no text, no watermark.
+Vertical 9:16, photorealistic frame from a historical war film shot on location, early 15th century northern Vietnam, rainy night inside a small thatched hut lit by one oil lamp: a Ming scout in a wet red quilted coat, topknot under a black net cap, unhurt, sits on a straw mat with his hands resting on his knees; in front of him on the mat stands a short thick bronze signal tube the length of a forearm; around him the shoulders and backs of Vietnamese fighters with topknots and headbands. Natural light, real skin, mud and worn cloth, 35mm lens. Not painterly, no glow, no light beams. No blood, no writing on flags, no text, no watermark, no children.
 ```
 
-## Khung giao: `ls-c13-khung-giao.png`
+## Clip 1 · Biết mật hiệu của giặc (20 giây)
 
-Đính kèm `minh_quan_sheet.png`.
+File Muse: `ls-c13-v10-1.mp4` · Ảnh khung đầu: `ls-c13-v10-1-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `cai_doi_sheet.png` · **Chữ hậu kỳ:** mốc "Tốt Động · cuối năm 1426"
+
+```
+Vertical 9:16 video, 20 seconds, starting exactly on image_1. Northern Vietnam, a rainy night. Two shots, one hard cut at 8.0s.
+
+ANH TƯ is the same man as image_2: lean Vietnamese man around 30, tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic, barefoot, mouth closed. OURS: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, crossbows, round rattan shields, no metal helmets, like image_3. THE SCOUT is one Ming soldier like image_4, topknot under a black net cap, never a queue, unhurt and treated calmly. THE SQUAD LEADER is the same man as image_5, seen from behind.
+
+SHOT 1, 0-8s, inside a thatched hut, one oil lamp: the scout sits on a mat and points at the short bronze signal tube in front of him, then lifts both hands and brings them together from two sides. A commander seen ONLY from behind, topknot under a black headband, plain dark-brown lamellar armour, looks at the tube, picks it up and weighs it in his hand. The men around him look at each other.
+SHOT 2, 8-20s, outside, last hour of the night, wide flooded rice fields on both sides of one narrow raised road, light rain: fighters step down into knee-deep mud one after another, lie down flat and pull wet rice straw over their backs. Anh Tư lies with only his face above the water. The squad leader walks bent along the row and pushes one spear shaft down out of sight. The camera rises slowly: the men become harder and harder to see, until only fields, straw and rain are left.
+
+LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: one warm oil lamp in shot 1, then dark blue-grey rain before dawn.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Nghĩa quân nằm sẵn ở ruộng lầy Tốt Động. Bắt được lính do thám, ta biết mật hiệu của giặc: nghe pháo nổ là hai mặt cùng đánh." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Rain on thatch, an oil lamp, then many feet in deep mud, frogs. Very quiet slow war drums far underneath.
+```
+
+**Lời trong clip này:** Người dẫn chuyện, vào ở giây 1.0: *Nghĩa quân nằm sẵn ở ruộng lầy Tốt Động. Bắt được lính do thám, ta biết mật hiệu của giặc: nghe pháo nổ là hai mặt cùng đánh.*
+
+## Ảnh khung đầu clip 2: `ls-c13-v10-2-dau.png`
+
+Đính kèm `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`.
 
 ```text
-Vertical 9:16, grand cinematic historical war epic still in the look of film concept art, camera right on the surface of a flooded marsh field at grey dawn: in the soft foreground the back of a man's head and shoulders lying flat in the mud, covered in mud and rice straw, topknot under a dark headband, a sword hilt by his hand, face never visible; further back, other mud-covered shapes lying low among the reeds; ahead through thick grey mist, a long column of Ming soldiers in red quilted coats and red felt hats dressed like the attached sheet wading knee-deep toward us, plain dark-red flags, a few riders. Mist drifting right. Grey, mud brown and one long streak of red. Fine film grain. No blood, no writing on flags, no text, no watermark.
+Vertical 9:16, photorealistic frame from a historical war film shot on location, early 15th century northern Vietnam, grey rainy dawn on a low grassy mound above flooded rice fields: close view of a short thick bronze signal tube standing upright on wet earth, a hand in a brown sleeve holding a smoking slow-match a finger's width from its touch hole; behind it, out of focus, wide flooded fields and one narrow raised road, empty and misty. Natural light, real skin, mud and worn cloth, 35mm lens. Not painterly, no glow, no light beams. No blood, no writing on flags, no text, no watermark, no children.
 ```
 
-## Clip 1 · Nằm bùn (30 giây)
+## Clip 2 · Phát pháo của ta (20 giây)
 
-File Muse: `ls-c13-ruong-lay-tot-dong-1.mp4` · Ảnh khung đầu: `ls-c13-canh-ho-bun.png` · Đính kèm: `anh_tu_ref.png`, `cai_doi_sheet.png`, `lam_son_quan_sheet.png`, `ls-c13-khung-giao.png` · **Chữ hậu kỳ:** mốc "Tốt Động, Chúc Động · cuối năm 1426" · **Chữ phe:** "Quân Minh" (đỏ sẫm) 5.0–7.0s
-
-```
-Vertical 9:16 video, 30 seconds, the marsh fields of Tốt Động and Chúc Động south of the Ming capital, grey dawn, late 1426. The video starts exactly on image_1. Three segments joined by hard cuts at 10s and 20s.
-
-Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic, barefoot, covered in mud, a red cloth tied around his upper arm. The squad leader is the same man as image_3: stocky Vietnamese man around 45, weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, blackened teeth, indigo cotton tunic, covered in mud. The fighters are dressed like image_4, all smeared with mud and straw.
-
-RHYTHM: an army hidden in the mud, holding its breath while the enemy walks in. Silent, tense, no jokes. If anyone moves too early, or the arm cloth is not red, it is wrong.
-HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked on the mud surface behind the head of a man lying in the mud, framed like image_5: the red Ming column wading toward us through the mist; hold to the last frame, no fade.
-
-0-10s: starting on image_1, the camera rises out of the mud hole and up into a high flycam: vast flooded marsh fields in grey mist, and a huge Ming army in long red columns with riders and dark-red flags pouring into the marsh from the north road.
-10-20s: hard cut, at mud level: hundreds of fighters lie flat in rows in the marsh, covered in mud and straw, almost invisible; the squad leader crawls along the line on his elbows and speaks in a whisper; Anh Tư ties a red cloth around his upper arm, a leech on his wrist, and does not move.
-20-30s: hard cut: through the reeds, the red column wades closer and closer, horses sinking to the knee; close on eyes in the mud, a hand tightening on a spear; the camera settles low behind one lying man's head; the handoff frame.
-
-Audio, in Vietnamese, one speaker at a time:
-0.8-8.8s, the narrator, off screen, low, exactly: "Nghĩa quân lui về Cao Bộ, phục sẵn ở ruộng lầy. Vương Thông kéo đại quân từ Đông Quan đánh xuống." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
-11.0-15.5s, the squad leader, a hard whisper, exactly: "Nằm im. Đỉa cắn cũng nhịn. Nghe hiệu mới được đứng dậy." A rough, deep male voice around 45, gruff Northern (Hà Nội) accent.
-Nobody speaks after 16s.
-MUSIC: low horns and a dark wordless choir over the great army; at 10s only a slow heartbeat drum; from 20s the heartbeat quickens with the enemy's wading; from 27s one low held chord to the very end, with no final hit and no fade-out. Under it: thousands of feet sloshing in mud, horses snorting, armour clinking, frogs going silent, breathing.
-
-LAM SƠN ARMY (as in its sheet): Vietnamese peasants with NO uniform: topknots in brown, indigo or undyed headbands, blackened teeth, short brown or indigo jackets or bare chests, bare feet; bamboo and iron-tipped spears, machetes, wooden crossbows, round rattan shields; NO metal helmets.
-EPIC WAR LOCK: grand cinematic historical war epic, painterly but realistic film concept-art look, god rays through mist, vast layered scale, low heroic angles, fine film grain; Vietnam 15th century. Plain cloth flags with no writing or symbol. No video-game look, no blood, no text, no watermark. GRADE: grey dawn mist, mud brown, one long streak of red.
-```
-
-## Clip 2 · Cả cánh đồng đứng dậy (30 giây)
-
-File Muse: `ls-c13-ruong-lay-tot-dong-2.mp4` · Ảnh khung đầu: `ls-c13-ruong-lay-tot-dong-1-cuoi.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** không mốc ở đầu clip (giữ chỗ giao liền)
+File Muse: `ls-c13-v10-2.mp4` · Ảnh khung đầu: `ls-c13-v10-2-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** không
 
 ```
-Vertical 9:16 video, 30 seconds, the marsh fields of Tốt Động and Chúc Động, grey dawn turning bright, late 1426. The video starts exactly on image_1 and continues the same moment: on the mud surface behind a lying man's head, the red column wading toward us. Three segments joined by hard cuts at 10s and 20s.
+Vertical 9:16 video, 20 seconds, starting exactly on image_1. Flooded rice fields and one narrow raised road, rainy grey dawn, northern Vietnam. Six shots with hard cuts.
 
-The lying man is the general Đinh Lễ, seen ONLY from behind, his face never shown: topknot under a dark headband, mud-covered brown lamellar vest over an indigo tunic, a long single-edged sword. Anh Tư is the same man as image_2, mud-covered, a red cloth on his arm. Lam Sơn fighters dressed like image_3, mud-covered, with plain indigo flags pulled from the mud; Ming soldiers dressed like image_4: red quilted coats, brigandine, red felt hats or spiked iron helmets, topknots under black net caps, never a queue, plain dark-red flags, strong and disciplined.
+ANH TƯ is the same man as image_2: lean Vietnamese man around 30, tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic, barefoot, covered in mud, lips closed while hiding. OURS: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, crossbows, round rattan shields, no metal helmets, like image_3, covered in mud and straw. MING: Ming soldiers: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue, like image_4, plain dark-red flags.
+REAL PHYSICS - VERY IMPORTANT: people have weight; they slip, tire, hesitate and bump into each other. Wood bends, shields are pushed back, mud and water stick to clothes. Crossbow bolts are few, fast and hard to see and hit shields, earth or trees; never a sky full of arrows. No explosion, no fireball, no flying bodies. Hundreds of real men are seen close and at middle distance, unevenly spaced, each doing something different; the rest fade into dust and distance. Falls only in wide shots, no wounds, no blood.
 
-RHYTHM: the whole field stands up. The biggest moment of the series so far. If the general's face is seen, there is blood, a close-up death, or any enemy is mocked, it is wrong.
-HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still, mist drifting right; at 1s the man in front of the camera bursts up out of the mud with his back to us, raises his sword and shouts.
+0-3s: on a low mound the slow-match touches the bronze signal tube. One short loud bang, a puff of white smoke; no fireball.
+3-6.5s: from high above: a long red column with riders on the narrow road; an officer waves his arm forward and the column hurries in between the flooded fields.
+6.5-10.5s: at water level: Anh Tư lies still under straw, only eyes and nose above the mud, one small leech on his cheek. Two arm's lengths away boots and horse legs go past and sink to the knee. He does not blink.
+10.5-13.5s: the camera low over the mud: one man stands up, then ten, then the whole field on both sides of the road, water and straw running off them, spears up, shouting.
+13.5-17s: handheld beside Anh Tư: he wades thigh-deep, loses his footing, gets up, pushes his shield against a Ming shield; behind it a horse is stuck to the belly and its rider climbs off.
+17-20s: from high above: our men close in from both sides; the red column breaks into separate groups, many throw down their shields and wade back.
 
-0-10s: the general stands in the mud, sword high, mud pouring off him; around him the first rows rise; hard cut, side view: Anh Tư rises from the mud, red cloth on his arm, spear levelled, shouting with the others.
-10-20s: hard cut, the camera starts on the mud surface and rises slowly: the entire marsh field, as far as the mist allows, stands up at once, thousands of mud-covered fighters with spears and indigo flags; slow motion 12-16s, mud flying from bodies in the light; real speed as they charge into the red column from all sides.
-20-30s: hard cut, wide: Ming horses sink to the belly in the marsh, the red column breaks apart and flees back north through the mist, red flags falling into the water; the camera cranes high over the marsh as the mist lifts and sun breaks through; hold the last second.
+LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: grey rain light, brown mud, dull red coats.
 
-Audio, in Vietnamese, one speaker at a time:
-1.0-8.8s, Đinh Lễ, a long shout with his back to us, exactly: "Đứng dậy! Cả cánh đồng này, đứng dậy hết! Khóa đường chúng chạy về Đông Quan!" A deep, commanding male voice around 35, Northern accent.
-21.0-29.0s, the narrator, off screen, proud, exactly: "Phục binh của Đinh Lễ, Lý Triện đứng dậy từ trong bùn. Vương Thông bị thương, chạy về Đông Quan." A calm, deep, slow male baritone, Northern Vietnamese accent.
-Nobody else speaks.
-MUSIC: 0-1s the same low held chord; the full epic score bursts with the shout: huge war drums, bronze gongs, low horns, a massive wordless choir; in the slow motion the choir holds one enormous chord over a heartbeat; full score again in the charge; it opens wide and bright under the crane, with one long đàn bầu note. Under it: a roar from the whole field, mud sucking and splashing, horses screaming, clashing spears, then wind and birds.
-
-EPIC WAR LOCK: grand cinematic historical war epic, painterly but realistic film concept-art look, god rays through lifting mist, vast layered scale, low heroic angles, fine film grain, speed ramps; Vietnam 15th century. Plain cloth flags with no writing or symbol. No video-game look, no blood, no gore, no close-up death, no text, no watermark. GRADE: grey mist and mud brown, red against indigo, then sun breaking through.
-COSTUME AVOID: Qing queues, samurai, Korean, Mongol, Tang or Song armour, helmets or uniforms on the Vietnamese side, gold dragons, writing on flags.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: the private thought of Anh Tư, a calm, deadpan male voice. It starts at 3.0s, ends before 10.5s, and says exactly: "Pháo này ta bắn. Giặc tưởng hiệu của nó, kéo vào hết kìa. Đỉa cắn cũng nằm im." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: One cannon bang, then rain and boots sucking in mud, then a roar from the whole field, splashing, wood on wood. Very quiet slow war drums far underneath.
 ```
+
+**Lời trong clip này:** Anh Tư (nghĩ thầm), vào ở giây 3.0: *Pháo này ta bắn. Giặc tưởng hiệu của nó, kéo vào hết kìa. Đỉa cắn cũng nằm im.*
+
+## Ảnh khung đầu clip 3: `ls-c13-v10-3-dau.png`
+
+Đính kèm `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`.
+
+```text
+Vertical 9:16, photorealistic frame from a historical war film shot on location, early 15th century northern Vietnam, rainy grey morning after a battle, seen from far behind: a small group of Ming riders in muddy red coats and iron helmets hurries away from us along a narrow raised road between flooded fields, the rider in the middle in dark armour bent forward over his horse's neck and held up by the riders on both sides, faces not visible; plain dark-red flags and shields lie in the muddy water in the foreground. Natural light, real skin, mud and worn cloth, 35mm lens. Not painterly, no glow, no light beams. No blood, no writing on flags, no text, no watermark, no children.
+```
+
+## Clip 3 · Vương Thông bỏ chạy (20 giây)
+
+File Muse: `ls-c13-v10-3.mp4` · Ảnh khung đầu: `ls-c13-v10-3-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** không
+
+```
+Vertical 9:16 video, 20 seconds, starting exactly on image_1. Northern Vietnam, a rainy grey morning after the battle. Three shots, hard cuts at 6.0s and 13.0s.
+
+ANH TƯ is the same man as image_2: lean Vietnamese man around 30, tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic, barefoot, covered in mud, mouth closed. OURS: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, crossbows, round rattan shields, no metal helmets, like image_3, a few plain indigo flags. MING: Ming soldiers: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue, like image_4.
+
+SHOT 1, 0-6s, from far behind: a small group of Ming riders hurries away along the narrow raised road. The rider in the middle, in dark armour, face never visible, is bent over his horse's neck; the riders beside him hold him up. Dark-red flags and shields lie in the water.
+SHOT 2, 6-13s, in the field: tired men pull each other out of the mud. Anh Tư sits down on the edge of the road, picks the leech off his cheek, looks at it, and puts it back in the water. The man next to him, still breathing hard, starts to smile. Men behind them raise spears and a plain indigo flag.
+SHOT 3, 13-20s, aerial: the rain stops. Far away on the plain stands a very large walled citadel beside a wide river; the last riders reach it and its heavy gate closes behind them. On the roads around it, long columns of our men are already walking toward the walls.
+
+LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: grey morning, wet brown fields, a little clear sky at the end.
+
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Nghĩa quân đại thắng. Vương Thông bị thương, bỏ chạy về thành Đông Quan. Từ trận này, giặc chỉ còn biết đóng cổng, chờ viện binh." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
+Under the voice, softly: Hooves in mud, rain fading, tired cheering without words, then wind and a distant heavy gate. Very quiet slow war drums far underneath.
+```
+
+**Lời trong clip này:** Người dẫn chuyện, vào ở giây 1.0: *Nghĩa quân đại thắng. Vương Thông bị thương, bỏ chạy về thành Đông Quan. Từ trận này, giặc chỉ còn biết đóng cổng, chờ viện binh.*
+
+# Dự phòng khi Muse đọc sai
+
+Clip nào hình đẹp mà giọng sai thì không cần tạo lại: tắt tiếng clip đó rồi ghép file mp3 dưới đây vào đúng giây.
+
+| Clip | Ai nói | Vào ở giây | File | Câu |
+|---|---|---|---|---|
+| 1 | Người dẫn chuyện | 1.0 | `giong/ls-c13-1.mp3` | Nghĩa quân nằm sẵn ở ruộng lầy Tốt Động. Bắt được lính do thám, ta biết mật hiệu của giặc: nghe pháo nổ là hai mặt cùng đánh. |
+| 2 | Anh Tư (nghĩ thầm) | 3.0 | `giong/ls-c13-2.mp3` | Pháo này ta bắn. Giặc tưởng hiệu của nó, kéo vào hết kìa. Đỉa cắn cũng nằm im. |
+| 3 | Người dẫn chuyện | 1.0 | `giong/ls-c13-3.mp3` | Nghĩa quân đại thắng. Vương Thông bị thương, bỏ chạy về thành Đông Quan. Từ trận này, giặc chỉ còn biết đóng cổng, chờ viện binh. |
+
+**Prompt giọng** (dán vào công cụ đọc khác nếu anh không dùng file có sẵn; phía sau dấu hai chấm là câu cần đọc):
+
+- **Người dẫn chuyện** (giọng Charon): `Say in a deep, calm, serious Northern Vietnamese male documentary narrator voice, clear diction, normal pace:`
+- **Anh Tư (nghĩ thầm)** (giọng Achird): `Say in a calm, deadpan, clear Northern Vietnamese male voice, normal pace:`
+
+**Đọc lại một câu:** sửa câu trong `ls-c13-ruong-lay-tot-dong.loi.txt` rồi chạy `python3 ../tools/giong_doc.py ls-c13-ruong-lay-tot-dong.loi.txt --lai 2` (2 là số clip).
+
+## Lịch sử và nối tập
+
+**Nối tập:** Tối qua: Chông sắt Cổ Sở, kết bằng chiếc chông chìm xuống bùn. Tập này mở ngay đêm đó, cạnh chính ruộng lầy ấy. Mai (13/1): Chính 15 "Bắn thư thay tên", giặc đã co về Đông Quan.
+
+- **Bài "Trận Tốt Động – Chúc Động" (Wikipedia tiếng Việt, em đọc lại 25/12):** Vương Thông định cho một cánh đi vòng ra sau, nổ pháo làm hiệu để hai mặt cùng đánh. Nghĩa quân bắt được lính do thám nên biết kế, chủ động bắn pháo nhử giặc vào Tốt Động (bài dẫn Trần Trọng Kim và Phan Huy Lê).
+- **Cũng theo bài đó:** Đinh Lễ, Lý Triện lệnh cho quân nằm im; trời mưa, ruộng nước lầy lội, giặc sa lầy trên đường hẹp. Vương Thông bị thương nặng, chạy về Đông Quan. Trận chính vào sáng sớm 7/11/1426.
+- **Lược bớt:** trận phục kích ở Chúc Động cùng buổi sáng. Không nêu số giặc chết vì sử Việt và sử Trung Quốc chép rất khác nhau.
+- **Dựng hình:** nằm phủ rơm trong ruộng nước, hình dáng ống pháo hiệu, cảnh hỏi lính do thám. **Hư cấu:** Anh Tư, cai đội, con đỉa.
 
 ## Kiểm tra sau khi tạo
 
-- **Chỗ giao:** giây cuối clip 1 và giây đầu clip 2 cùng khung (sát bùn sau gáy người nằm phục), cùng màu; hợp âm liền. Lệch thì tạo lại clip 1, giữ đứng yên 2 giây cuối, rồi cắt lại khung.
-- Đinh Lễ không lộ mặt; khăn đỏ trên tay Anh Tư thấy ở cả hai clip.
-- Không máu; ngựa sa lầy không bị thương thấy rõ; quân Minh không tóc đuôi sam; quân ta không mũ sắt; cờ trơn.
+- Nghe đủ câu, đúng dấu, không thêm lời lạ. Hình đẹp mà giọng sai thì dùng mp3 dự phòng.
+- Hình không vẽ thêm thứ gì chỉ có trong lời.
+- Người nói quay lưng hoặc ngậm miệng, không mấp máy môi.
+- Trận trông như thật: không mưa tên kín trời, không người bay, không cháy nổ, đám đông không đi đều như đúc.
+- Clip 1: lính do thám không bị đánh, không bị trói đau; quân ta nằm xuống gần như biến mất.
+- Clip 2: phát pháo chỉ có tiếng nổ và khói trắng; Anh Tư nằm im tới khi cả đồng đứng dậy.
+- Clip 3: Vương Thông chỉ thấy từ xa, sau lưng; thành Đông Quan phải thật lớn.
 
 ## Đăng
 
@@ -127,16 +166,15 @@ COSTUME AVOID: Qing queues, samurai, Korean, Mongol, Tang or Song armour, helmet
 
 **Mô tả:**
 ```
-Cả đêm nằm trong bùn, đỉa cắn cũng nhịn. Rạng sáng, khi đại quân Vương Thông lội vào… cả cánh đồng đứng dậy 🌾⚔️ Bạn có biết trận Tốt Động, Chúc Động thay đổi cục diện thế nào? 👇
-Video do AI tạo, dựa trên Đại Việt sử ký toàn thư; Anh Tư, cai đội, lời thoại và câu hô là hư cấu.
+Cuối năm 1426, giặc hẹn nhau: nghe pháo nổ là cùng tiến đánh. Không ngờ nghĩa quân biết trước mật hiệu, và phát pháo đầu tiên lại là của ta 🌧️ Nếu là bạn, bạn có nằm im nổi trong ruộng đầy đỉa không? 👇
+Video do AI tạo, dựa trên sử liệu về khởi nghĩa Lam Sơn; Anh Tư, cai đội và lời thoại là hư cấu, cách nằm phục trong ruộng là dựng hình.
 #povlichsu #POV #lichsuvietnam #lamson #totdong #khoinghialamson #anhtu
 ```
 
-**YouTube Shorts:** `Ruộng lầy Tốt Động · Cả cánh đồng đứng dậy · Lam Sơn tập 14 #Shorts`. Thêm dòng nguồn như trên.
+**YouTube Shorts:** `Ruộng lầy Tốt Động · Lam Sơn tập 14 #Shorts`. Thêm dòng nguồn như trên.
 
 Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-1. `python3 ../tools/khung_cuoi.py ls-c13-ruong-lay-tot-dong-1.mp4`
-2. `python3 ../tools/tiktok.py ls-c13-ruong-lay-tot-dong.plan.txt ls-c13-ruong-lay-tot-dong.mp4`
+`python3 ../tools/tiktok.py ls-c13-ruong-lay-tot-dong.plan.txt ls-c13-ruong-lay-tot-dong.mp4` (giọng có sẵn trong clip)
