@@ -1,4 +1,4 @@
 # số clip | giọng | giây bắt đầu | file mp3 | câu
 1 | dan | 1.0 | giong/ls-c9-1.mp3 | Giặc kéo đại quân tới Khả Lưu, chặn đường vào Nghệ An. Lê Lợi cho đốt lửa thật nhiều, còn quân thì lặng lẽ vào núi, đặt phục.
 2 | tu | 1.0 | giong/ls-c9-2.mp3 | Giặc tưởng ta bỏ trại, đuổi theo kìa. Nằm yên, chờ nó vào hết khe núi.
-3 | dan | 1.0 | giong/ls-c9-3.mp3 | Giặc lọt vào ổ phục, tan vỡ ở Bồ Ải. Nghĩa quân thắng lớn. Giặc lui về cố thủ thành Nghệ An. Mấy đống lửa bên sông vẫn còn ấm.
+4 | dan | 1.0 | giong/ls-c9-4.mp3 | Giặc lọt vào ổ phục, tan vỡ ở Bồ Ải. Nghĩa quân thắng lớn. Giặc lui về cố thủ thành Nghệ An. Mấy đống lửa bên sông vẫn còn ấm.

@@ -1,16 +1,17 @@
-# Dựng: python3 ../tools/tiktok.py ls-c11-bo-cho-ran-danh-cho-mem.plan.txt ls-c11-bo-cho-ran-danh-cho-mem.mp4  (bản 10: ba clip 20 giây, giọng có sẵn trong clip; cắt thẳng, không phụ đề, không câu cuối)
+# Dựng: python3 ../tools/tiktok.py ls-c11-bo-cho-ran-danh-cho-mem.plan.txt ls-c11-bo-cho-ran-danh-cho-mem.mp4  (bản 11: bốn clip 15 giây, giọng có sẵn trong clip; cắt thẳng, không phụ đề, không câu cuối)
 hook: Bỏ chỗ rắn / đánh chỗ mềm
 nhan: AI tái hiện · lời thoại hư cấu
 chuyen: fade 0.4
 
-clip: ls-c11-v10-1.mp4 | Tân Bình, Thuận Hóa · năm 1425
-clip: ls-c11-v10-2.mp4 |  | chuyen=cat
-clip: ls-c11-v10-3.mp4 |  | chuyen=cat
+clip: ls-c11-v11-1.mp4 | Tân Bình, Thuận Hóa · năm 1425
+clip: ls-c11-v11-2.mp4 |  | chuyen=cat
+clip: ls-c11-v11-3.mp4 |  | chuyen=cat
+clip: ls-c11-v11-4.mp4 |  | chuyen=cat
 
 # Dòng loi: dưới đây đang tắt. Chỉ bật khi thay TOÀN BỘ giọng bằng mp3 và clip Muse đã tắt tiếng nói.
 # loi: 1 | 1.0 | giong/ls-c11-1.mp3
-# loi: 2 | 0.5 | giong/ls-c11-2.mp3
-# loi: 3 | 1.0 | giong/ls-c11-3.mp3
+# loi: 2 | 1.0 | giong/ls-c11-2.mp3
+# loi: 4 | 1.0 | giong/ls-c11-4.mp3
 
-chu: 1 | 9.5-12.5 | Cánh quân Trần Nguyên Hãn | ly
-chu: 3 | 0.5-3.5 | Thủy quân Lê Ngân | ly
+chu: 1 | 7.0-10.5 | Cánh quân Trần Nguyên Hãn | ly
+chu: 4 | 0.5-3.5 | Thủy quân Lê Ngân | ly

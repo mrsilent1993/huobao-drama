@@ -1,4 +1,4 @@
 # số clip | giọng | giây bắt đầu | file mp3 | câu
 1 | dan | 1.0 | giong/ls-c12-1.mp3 | Nghĩa quân đang thắng lớn ngoài Bắc. Vương Thông đem năm vạn quân sang cứu Đông Quan. Đến Cổ Sở, giặc bỗng bỏ chạy, vứt khiên đầy đồng.
-2 | cai | 3.5 | giong/ls-c12-2.mp3 | Dưới khiên là chông sắt! Giữ lấy con voi! Khép khiên lại, lui từng bước!
-3 | dan | 1.0 | giong/ls-c12-3.mp3 | Trúng bẫy của giặc, nghĩa quân thua trận, lui về Cao Bộ. Nhưng Lý Triện biết giặc sẽ đuổi theo, nên chọn sẵn ruộng lầy Tốt Động để chờ.
+2 | cai | 4.0 | giong/ls-c12-2.mp3 | Dưới khiên là chông sắt! Giữ lấy con voi! Khép khiên lại, lui từng bước!
+4 | dan | 1.0 | giong/ls-c12-4.mp3 | Trúng bẫy của giặc, nghĩa quân thua trận, lui về Cao Bộ. Nhưng Lý Triện biết giặc sẽ đuổi theo, nên chọn sẵn ruộng lầy Tốt Động để chờ.

@@ -1,4 +1,4 @@
 # số clip | giọng | giây bắt đầu | file mp3 | câu
 1 | dan | 1.0 | giong/ls-c11-1.mp3 | Giặc dồn quân giữ thành lớn, phía nam ít quân. Lê Lợi đánh chỗ mềm trước. Gặp giặc, ta đánh một hiệp rồi giả thua, nhử chúng ra bờ sông.
-2 | cai | 0.5 | giong/ls-c11-2.mp3 | Chờ chúng xuống hết dưới nước đã! Nào, xông ra!
-3 | dan | 1.0 | giong/ls-c11-3.mp3 | Hơn bảy mươi chiến thuyền vượt biển tới, thủy bộ cùng đánh. Phía nam về tay nghĩa quân, thêm mấy vạn người. Giờ đủ sức tiến ra Bắc.
+2 | cai | 1.0 | giong/ls-c11-2.mp3 | Chờ chúng xuống hết dưới nước đã! Nào, xông ra!
+4 | dan | 1.0 | giong/ls-c11-4.mp3 | Hơn bảy mươi chiến thuyền vượt biển tới, thủy bộ cùng đánh. Phía nam về tay nghĩa quân, thêm mấy vạn người. Giờ đủ sức tiến ra Bắc.

@@ -1,16 +1,17 @@
-# Dựng: python3 ../tools/tiktok.py ls-c12-chong-sat-co-so.plan.txt ls-c12-chong-sat-co-so.mp4  (bản 10: ba clip 20 giây, giọng có sẵn trong clip; cắt thẳng, không phụ đề, không câu cuối)
+# Dựng: python3 ../tools/tiktok.py ls-c12-chong-sat-co-so.plan.txt ls-c12-chong-sat-co-so.mp4  (bản 11: bốn clip 15 giây, giọng có sẵn trong clip; cắt thẳng, không phụ đề, không câu cuối)
 hook: Giặc cũng có mưu / voi dừng chân
 nhan: AI tái hiện · lời thoại hư cấu
 chuyen: fade 0.4
 
-clip: ls-c12-v10-1.mp4 | Đường ra Bắc · cuối năm 1426
-clip: ls-c12-v10-2.mp4 |  | chuyen=cat
-clip: ls-c12-v10-3.mp4 |  | chuyen=cat
+clip: ls-c12-v11-1.mp4 | Đường ra Bắc · cuối năm 1426
+clip: ls-c12-v11-2.mp4 |  | chuyen=cat
+clip: ls-c12-v11-3.mp4 |  | chuyen=cat
+clip: ls-c12-v11-4.mp4 |  | chuyen=cat
 
 # Dòng loi: dưới đây đang tắt. Chỉ bật khi thay TOÀN BỘ giọng bằng mp3 và clip Muse đã tắt tiếng nói.
 # loi: 1 | 1.0 | giong/ls-c12-1.mp3
-# loi: 2 | 3.5 | giong/ls-c12-2.mp3
-# loi: 3 | 1.0 | giong/ls-c12-3.mp3
+# loi: 2 | 4.0 | giong/ls-c12-2.mp3
+# loi: 4 | 1.0 | giong/ls-c12-4.mp3
 
-chu: 1 | 4.0-7.5 | Quân Vương Thông | tong
-chu: 1 | 9.5-12.5 | Trại giặc ở Cổ Sở | tong
+chu: 1 | 2.5-6.0 | Quân Vương Thông | tong
+chu: 1 | 7.5-11.0 | Trại giặc ở Cổ Sở | tong

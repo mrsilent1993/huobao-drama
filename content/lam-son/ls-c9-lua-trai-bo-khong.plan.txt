@@ -1,16 +1,17 @@
-# Dựng: python3 ../tools/tiktok.py ls-c9-lua-trai-bo-khong.plan.txt ls-c9-lua-trai-bo-khong.mp4  (bản 10: ba clip 20 giây, giọng có sẵn trong clip; cắt thẳng, không phụ đề, không câu cuối)
+# Dựng: python3 ../tools/tiktok.py ls-c9-lua-trai-bo-khong.plan.txt ls-c9-lua-trai-bo-khong.mp4  (bản 11: bốn clip 15 giây, giọng có sẵn trong clip; cắt thẳng, không phụ đề, không câu cuối)
 hook: Lửa vẫn cháy / người đi phục
 nhan: AI tái hiện · lời thoại hư cấu
 chuyen: fade 0.4
 
-clip: ls-c9-v10-1.mp4 | Khả Lưu · Nghệ An
-clip: ls-c9-v10-2.mp4 |  | chuyen=cat
-clip: ls-c9-v10-3.mp4 |  | chuyen=cat
+clip: ls-c9-v11-1.mp4 | Khả Lưu · Nghệ An
+clip: ls-c9-v11-2.mp4 |  | chuyen=cat
+clip: ls-c9-v11-3.mp4 |  | chuyen=cat
+clip: ls-c9-v11-4.mp4 |  | chuyen=cat
 
 # Dòng loi: dưới đây đang tắt. Chỉ bật khi thay TOÀN BỘ giọng bằng mp3 và clip Muse đã tắt tiếng nói.
 # loi: 1 | 1.0 | giong/ls-c9-1.mp3
 # loi: 2 | 1.0 | giong/ls-c9-2.mp3
-# loi: 3 | 1.0 | giong/ls-c9-3.mp3
+# loi: 4 | 1.0 | giong/ls-c9-4.mp3
 
-chu: 1 | 5.0-8.5 | Trại quân Minh | tong
-chu: 2 | 4.0-7.5 | Ải Bồ | ly
+chu: 1 | 2.5-6.0 | Trại quân Minh | tong
+chu: 2 | 3.0-6.5 | Ải Bồ | ly
