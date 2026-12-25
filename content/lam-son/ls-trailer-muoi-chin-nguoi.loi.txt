@@ -3,4 +3,4 @@
 2 | dan | 0.6 | giong/trailer-40s/Canh-2.mp3 | Giặc có thành, có ngựa, có hàng vạn quân. Ta có núi, có giáo tre, và có nhau.
 3 | dan | 0.6 | giong/trailer-40s/Canh-3.mp3 | Mười năm. Có lúc đói, có lúc thua, nhưng không chịu hàng.
 4 | cai | 0.6 | giong/trailer-40s/Canh-4-cai-doi.mp3 | Đi đánh giặc, sao mày mang cái nồi?
-4 | tu | 3.6 | giong/trailer-40s/Canh-4-anh-tu.mp3 | Dạ, đánh giặc thì cũng phải ăn chứ cai.
+4 | tu | 4.1 | giong/trailer-40s/Canh-4-anh-tu.mp3 | Dạ, đánh giặc thì cũng phải ăn chứ cai.

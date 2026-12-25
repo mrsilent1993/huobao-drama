@@ -112,3 +112,12 @@ Tool của anh nhận mỗi dòng một video, không kèm ảnh. Xuất bằng 
 - **Vì:** một cảnh nhét cả hai bên cùng đi về một cổng, cộng câu "đông kín tới chân trời" và "đội quân đi về phía thành".
 - **Luật:** mỗi cảnh ghi rõ ai ở đâu, ai không được có mặt. Cảnh tháo chạy chỉ có giặc; quân ta ở cảnh sau, cách một khoảng đất trống. Thêm khối `NOT A PARADE`. Không dùng "row behind row", "columns". Tả thành bằng tường gạch, một cổng mái thấp, không lầu, không rồng.
 - Khối `SCALE` chỉ dùng cho cảnh trận, không dùng cho cảnh tháo chạy.
+
+
+## 13. Hai người nói trong một clip (rút từ 3 clip thật tập nhỏ 2, 25/12)
+
+- **Được:** Muse tạo hai giọng khác nhau, đọc đúng lời.
+- **Hỏng:** cảnh 2 và 3, máy cận mặt cai đội lúc Anh Tư nói, nên cai đội nhép luôn câu của Anh Tư.
+- **Luật:** mỗi cú máy chỉ thấy mặt **người đang nói**; người kia ở ngoài khung hoặc quay lưng. Viết thành 2 cú, cắt thẳng ở quãng nghỉ giữa hai câu. Không đẩy máy vào mặt người không nói. Tối đa một câu mỗi người trong một clip.
+- Mẫu: `tools/mau-prompt/nho-01-03.py`. **Cách mới chưa kiểm chứng bằng clip thật.**
+- Lỗi khác trong 3 clip: cổng trại tự hiện tấm biển (ghi "không biển, không bảng"); cai đội nhắm được mắt dù câu thoại nói không nhắm được.
