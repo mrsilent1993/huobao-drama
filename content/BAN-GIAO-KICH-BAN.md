@@ -26,7 +26,7 @@ Phiên này lo **kịch bản và prompt**. Phiên cũ ("Ghép và chỉnh video
 | 16 | Bản 7 clip × 10 giây = 70 giây (`lam-son/txt-10s/`, mp3 ở `lam-son/giong/tap-16-70s/`), chưa có clip thật |
 | 17 | Bản 7 clip × 10 giây = 70 giây (`lam-son/txt-10s/`, mp3 mới có cảnh 1), chưa có clip thật |
 | 18 | Bản 7 clip × 10 giây = 70 giây (`lam-son/txt-10s/`), mp3 chưa đọc, chưa có clip thật |
-| Trailer | Còn kiểu cũ, chưa viết lại |
+| Trailer | Bản 4 clip × 10 giây = 40 giây (`lam-son/txt-10s/`), chờ anh duyệt; mp3 chưa đọc |
 
 Tập nhỏ: 25/12 anh bảo viết lại cả 18 tập; **lời và hình theo bản anh sửa** `lam-son/KICH-BAN-18-TAP-NHO-ANH-SUA.md` (3 clip × 10 giây = 30 giây); phong cách, kỹ thuật quay từng tập ở `lam-son/KICH-BAN-18-TAP-NHO.md`. Tập nhỏ 1–3 đã có prompt (`lam-son/txt-10s/Nho-0*.txt`, mẫu `tools/mau-prompt/nho-01-03.py`); hai người nói trong một clip, **chưa có clip thật**, chờ kết quả mới viết tập nhỏ 4–18.
 

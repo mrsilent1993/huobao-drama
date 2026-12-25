@@ -1,9 +1,10 @@
-# Dựng: python3 ../tools/tiktok.py ls-trailer-muoi-chin-nguoi.plan.txt ls-trailer-muoi-chin-nguoi.mp4  (PC224 thủy mặc vào đời thật; không nhạc, không lời; chữ lịch ở clip cuối)
+# Dựng: python3 ../tools/tiktok.py ls-trailer-muoi-chin-nguoi.plan.txt ls-trailer-muoi-chin-nguoi.mp4  (4 clip 10 giây, cắt thẳng; chữ lịch ở 2 giây cuối cảnh 4)
 hook: Mười chín người / mười năm / đuổi giặc Minh
 nhan: AI tái hiện · lời thoại hư cấu
 chuyen: cat
 
-clip: ls-trailer-muoi-chin-nguoi-1.mp4 |
-clip: ls-trailer-muoi-chin-nguoi-2.mp4 |
-clip: ls-trailer-muoi-chin-nguoi-3.mp4 | Lũng Nhai · năm 1416
-clip: ls-trailer-muoi-chin-nguoi-4.mp4 | Lam Sơn · 19h từ 30/12 | chuyen=fadeblack:0.4
+clip: ls-trailer-10s-1.mp4 |
+clip: ls-trailer-10s-2.mp4 |
+clip: ls-trailer-10s-3.mp4 |
+clip: ls-trailer-10s-4.mp4 |
+chu: 4 | 8.0-10.0 | Lam Sơn · 19h từ 30/12 | ly

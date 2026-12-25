@@ -1,82 +1,63 @@
-# Trailer Lam Sơn: Mười chín người (PC224)
+# Trailer Lam Sơn: Mười chín người (bản 4 clip × 10 giây)
 
-**Đăng 21h thứ Ba 29/12/2026**, hai tiếng sau tập cuối Mông Cổ · 4 clip × 8 giây, khoảng 32 giây · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+**Đăng 21h thứ Ba 29/12/2026 · 4 clip × 10 giây = 40 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook. **Chờ anh duyệt. Chưa kiểm chứng bằng clip thật.**
 
-**Phong cách:** PC224 "Thủy mặc bước vào đời thật" (thư viện `phong-cach-la/TAT-CA-PHONG-CACH-VIDEO.md`), làm theo mẫu anh gửi 16/12 (`mong-co-1258/TRAILER-DAI-BANG-PC224.md`).
-- **Clip 1–2:** thủy mặc trên giấy dó: mực năm sắc độ, nét cọ khô xước, mực loang như rễ cây, khoảng giấy trống lớn.
-- **Clip 3–4:** cảnh thật.
-- **Một màu nhấn duy nhất là đỏ son: cái bát sơn son** Anh Tư cầm suốt trailer. Nó nối sang tập chính 1 "Mười chín bát cơm".
-- Chuyển chất liệu bằng **máy đẩy xuyên qua mặt giấy**, không cắt.
+File đưa vào site tạo video: `txt-10s/Trailer-Muoi-chin-nguoi-40-giay.txt`. Sửa prompt ở `../tools/mau-prompt/trailer-10s.py`. Giọng rời: câu ở `ls-trailer-muoi-chin-nguoi.loi.txt`, chưa đọc.
 
-**Thay cho bản cũ** (3 clip, 30 giây, trống trận, chưa viết prompt). Giữ hook cũ.
-
-**Nối chuỗi:** tập cuối Mông Cổ (19h cùng ngày) kết bằng cảnh Anh Tư ôm cái nồi. Trailer mở bằng Anh Tư bằng mực, vẫn ôm cái nồi, bước ra khỏi giấy.
-
-**Chữ:** chữ trailer chèn ở khâu dựng (hook giây đầu và dòng lịch cuối), không nhờ mô hình vẽ chữ. Nhãn AI bật khi đăng.
-
-**Âm thanh:** không nhạc, không lời. Chỉ tiếng giấy, gió, nước, rừng; **một tiếng trống trận duy nhất** ở cuối clip 4 rồi cắt đen *(trống là âm thanh hiện trường, theo câu hỏi số 3 đang chờ anh duyệt; nếu anh không duyệt thì thay bằng tiếng tù và)*.
-
-**Luật giữ:** không cờ, không chữ, không triện, không máu; Lê Lợi chỉ thấy từ sau lưng, rất nhỏ; không đếm người (hàng người tràn khung); Anh Tư không áo trắng võ hiệp, không mặt trắng.
-
-**Ảnh mẫu:** `anh_tu_ref.png` (đính kèm cả 4 clip để giữ mặt Anh Tư ở cả bản mực lẫn bản thật), `lam_son_quan_sheet.png` (clip 3–4).
-
-| Clip | Chất liệu | Cảnh | Âm thanh |
+| Cảnh | Hình | Kỹ thuật quay | Lời |
 |---|---|---|---|
-| 1 | Giấy dó, mực | Anh Tư bằng mực mở mắt, ôm nồi, cầm bát son, bước khỏi giấy xuống bàn gỗ thật, để lại dấu chân mực ướt | giấy sột soạt, gió |
-| 2 | Mực → thật | Anh Tư nhảy vào bức tranh núi treo trên vách; máy đẩy xuyên mặt giấy; núi mực tan thành thung lũng Lam Sơn thật lúc rạng sáng; nét mực trên người hóa thành vải, da thật | gió, suối |
-| 3 | Thật | Trong rừng sương, một hàng dài nghĩa sĩ quỳ, lưng quay về máy, nâng bát; Anh Tư thật bước vào cuối hàng, nâng cái bát son | rừng sớm, chim, tiếng bát chạm nhẹ |
-| 4 | Thật | Máy lùi và vút lên: cả rừng núi Thanh Hóa, xa xa khói đồn giặc; một tiếng trống, cắt đen | gió, một tiếng trống |
+| 1 | Đêm rừng, vòng người quanh đống lửa lớn, lần lượt nâng bát | Từ tán cây hạ xuống, dừng sau lưng một người | **Người dẫn:** Mười chín người ngồi quanh một đống lửa, thề đánh đuổi cả đạo quân Minh. |
+| 2 | Quân Minh kín cả thung lũng → vài chục nghĩa quân áo rách trên sống núi | Bay nhanh trên cao, cắt sang máy thấp đi ngang | **Người dẫn:** Giặc có thành, có ngựa, có hàng vạn quân. Ta có núi, có giáo tre, và có nhau. |
+| 3 | Chân voi dậm, sườn núi đổ quân, khiên húc khiên, hai biển người va nhau | Bốn cú cắt nhanh theo tiếng trống | **Người dẫn:** Mười năm. Có lúc đói, có lúc thua, nhưng không chịu hàng. |
+| 4 | Anh Tư ôm cái nồi to, cai đội chặn lại hỏi; đoàn quân đi vào núi | Máy yên cho câu hài, rồi vút lên cao | **Cai đội:** Đi đánh giặc, sao mày mang cái nồi? **Anh Tư:** Dạ, đánh giặc thì cũng phải ăn chứ cai. |
 
-**Hook (giây 0–2,5):** `Mười chín người / mười năm / đuổi giặc Minh`
-**Chữ cuối (chèn ở khâu dựng, 2 giây cuối clip 4 hoặc trên nền đen):** `Lam Sơn · 19h từ 30/12`
+**Chữ mở đầu:** `Mười chín người / mười năm / đuổi giặc Minh`
+**Chữ cuối, chèn lúc dựng ở 2 giây cuối cảnh 4:** `Lam Sơn · 19h từ 30/12`
 
-## Clip 1 · Anh Tư bằng mực bước ra khỏi giấy
+**Phong cách:** phim thật, sử thi. Bỏ thủy mặc của bản cũ cho cùng nền hình với các tập mới. Cái nồi nối từ cảnh cuối chuỗi Mông Cổ, đăng 19h cùng ngày.
 
-File Muse: `ls-trailer-muoi-chin-nguoi-1.mp4` · Đính kèm: `anh_tu_ref.png`
+**Lịch sử:** hội thề Lũng Nhai năm 1416, Lê Lợi cùng 18 người (*Đại Việt thông sử*; *Toàn thư*, *Lam Sơn thực lục* không chép). Dấy binh năm 1418. Từng có lúc giảng hòa, nên lời chỉ nói "không chịu hàng". Hư cấu: Anh Tư, cai đội, cái nồi.
 
-```
-Vertical 9:16, 8 seconds. Traditional Vietnamese ink-wash painting on warm ivory dó paper with visible fibres, five ink tones, dry-brush strokes, wet ink bleeding like roots, large blank paper areas, one vermilion accent only: a small round red-lacquer rice bowl. Anh Tư, painted in ink, is the same man as image_1: lean Vietnamese man around 30, small topknot under a wide cloth headband (a pale brown wash), a scar across the left eyebrow, thin mustache, short tunic with a sash, barefoot; he is not a white-robed swordsman and has no white face. He stands painted on the paper hugging a blackened cooking pot under one arm, the vermilion bowl in his other hand. He blinks, shakes ink droplets from his sleeves, looks around, then steps off the paper surface onto a real dark wooden table, leaving wet black ink footprints behind him. The camera pushes in slowly, following him. No text, no calligraphy, no seals, no flags, no watermark. Audio: paper rustle, soft wind, a drip of ink; no music, no voice.
-```
+**Kiểm tra sau khi tạo:** cảnh 1 không rõ mặt ai, không tối; cảnh 2 hai phe không chung khung; cảnh 3 không cờ, không máu; cảnh 4 hai giọng khác nhau, đúng người mở miệng, nửa trên khung cuối trống để chèn chữ.
 
-## Clip 2 · Nhảy vào tranh, núi mực thành Lam Sơn thật
+# Prompt từng cảnh
 
-File Muse: `ls-trailer-muoi-chin-nguoi-2.mp4` · Ảnh khung đầu: `ls-trailer-muoi-chin-nguoi-1-cuoi.png` · Đính kèm: `anh_tu_ref.png`
+## Cảnh 1
 
 ```
-Vertical 9:16, 8 seconds. The video starts exactly on image_1 and continues. The ink-painted Anh Tư (the same man as image_2) runs across the wooden table toward a large ink-wash landscape of steep limestone mountains and a misty valley painted on hanging dó paper, and jumps into it. The camera follows him through the paper surface in one continuous push, no cut: the ink mountains dissolve into a real green valley of Lam Sơn, Thanh Hóa, at dawn, mist on the river, stilt houses with thatched roofs; mid-stride, the ink strokes of his body turn into real cloth, real tanned skin and a real brown headband, landing barefoot on a real muddy path, still hugging the pot and holding the vermilion bowl. The bowl is the only strong red in the frame. No text, no seals, no flags, no watermark. Audio: one long whoosh through paper, then wind, a stream, morning birds; no music, no voice.
+Cảnh 1: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). One continuous shot, no cut. Deep in a giant forest in the hills of Thanh Hóa, northern Vietnam, 1416, at night, one very big bonfire; its strong warm light shows every man, tree and bowl clearly. THE MEN: about twenty Vietnamese men in plain brown and indigo clothes, topknots under cloth headbands, bare feet, sitting on their heels in one circle around the fire. All are seen from behind or as dark shapes against the fire, no face can be recognised. Each holds one plain clay bowl in both hands. No armour, no weapons in the hands. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, nobody stands in line watching. Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. 0-5s: the camera starts high among the huge branches and sinks slowly down through leaves and smoke until the whole circle around the fire is seen from above. 5-10s: it comes down behind the shoulders of one broad man, seen only from behind; he lifts his bowl to the height of his chest, and all around the circle the others lift theirs one after another; sparks fly up between them. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: strong orange firelight, dark green forest, brown and indigo cloth. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 0.8s, ends before 8.5s, and says exactly: "Mười chín người ngồi quanh một đống lửa, thề đánh đuổi cả đạo quân Minh." The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: a big fire, night insects, cloth moving, one deep slow war drum beat at 5s and one at 8s.
 ```
 
-## Clip 3 · Hàng nghĩa sĩ nâng bát
-
-File Muse: `ls-trailer-muoi-chin-nguoi-3.mp4` · Ảnh khung đầu: `ls-trailer-muoi-chin-nguoi-2-cuoi.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`
+## Cảnh 2
 
 ```
-Vertical 9:16, 8 seconds, photorealistic epic historical film, a misty forest clearing in the hills of Thanh Hóa at dawn, 1416. The video starts exactly on image_1 and continues. Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The men in the clearing are dressed like the figures in image_3: Vietnamese peasants and hill men in mismatched brown, indigo and undyed jackets, topknots under cloth headbands. One slow steady push forward, no cut, no orbit. A long row of men kneels on the leaf-covered ground with their backs to the camera, each raising a plain rice bowl with both hands, the row running out of the frame; at its far end, very small and only from behind, a broad-shouldered leader in a plain dark tunic kneels with them. Anh Tư walks quietly into the frame, sets down his pot, kneels at the near end of the row and raises his vermilion bowl like the others. Light rays through the mist. Nobody speaks, no face of the leader, no counting, no flags, no text, no watermark. Audio: forest at dawn, birds, the soft clink of bowls; no music, no voice.
+Cảnh 2: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). Two shots, one hard cut at 5.5s. An enormous scene filmed like a big-budget historical epic, thousands of soldiers in frame. The green mountains of Thanh Hóa, northern Vietnam, 1418, bright overcast morning with white mist. MING ARMY: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue; strong and disciplined, never comic. OUR ARMY: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, round rattan shields, no metal helmets. PLACES - VERY IMPORTANT: shot 1 shows only the Ming army, shot 2 shows only our men. The two sides are never in the same shot and do not fight. SCALE - VERY IMPORTANT: thousands of men. The frame is packed with people from close to the lens far into the distance, crowds behind crowds fading into mist. In shot 1 never a small group. People have weight, slip and bump into each other, each man moves differently. No explosion, no flying bodies, no wounds. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, nobody stands in line watching. Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. SHOT 1, 0-5.5s, high aerial, flying forward fast: an enormous Ming army in red with horses, ox carts and long spears fills a whole wide valley from one side to the other, moving toward us in an uneven crowded stream, its end lost in the mist. SHOT 2, 5.5-10s, low, on a high rocky mountain ridge, moving slowly sideways: a few dozen thin, ragged Vietnamese fighters stand close together among the rocks with bamboo spears and round rattan shields, wind in their clothes; one puts his hand on the shoulder of the man beside him; they all look down into the valley, calm. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: bright pale sky, dull red valley, green mountains, white mist. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 0.6s, ends before 9.2s, and says exactly: "Giặc có thành, có ngựa, có hàng vạn quân. Ta có núi, có giáo tre, và có nhau." The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: thousands of feet and hooves, low war drums, then only strong mountain wind.
 ```
 
-## Clip 4 · Vút lên rừng núi, một tiếng trống
-
-File Muse: `ls-trailer-muoi-chin-nguoi-4.mp4` · Ảnh khung đầu: `ls-trailer-muoi-chin-nguoi-3-cuoi.png` · Đính kèm: `lam_son_quan_sheet.png` · **Chữ cuối (khâu dựng):** `Lam Sơn · 19h từ 30/12`
+## Cảnh 3
 
 ```
-Vertical 9:16, 8 seconds, photorealistic epic historical film. The video starts exactly on image_1 and continues. The camera pulls back and rises in one continuous move from the kneeling row in the misty clearing, up through the treetops, into a high aerial: endless layered jungle mountains of Thanh Hóa in morning mist, a river winding through the valley, the clearing now a tiny gap in the forest; far away on the horizon, thin grey smoke rising from enemy forts. The vermilion bowl is the last small red point visible before the clearing disappears in the mist. Cut to black on a single deep war drum beat at 7 seconds. No flags, no text, no blood, no watermark. Audio: wind rising, then one deep war drum beat, then silence; no music, no voice.
+Cảnh 3: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). Four shots, hard cuts at 2.5s, 5s and 7.5s. An enormous scene filmed like a big-budget historical epic, thousands of soldiers in frame. Battles in northern Vietnam, early 15th century, bright overcast daylight. OUR ARMY: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, round rattan shields, no metal helmets. MING ARMY: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue; strong and disciplined, never comic. SCALE - VERY IMPORTANT: thousands of men. The frame is packed with people from close to the lens far into the distance, crowds behind crowds fading into mist. Never a small group. People have weight, slip and bump into each other, each man moves differently. No explosion, no flying bodies, no wounds. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, nobody stands in line watching. Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. SHOT 1, 0-2.5s, very low: the huge grey feet of a war elephant come down right in front of the camera, mud and water jump up, a dense crowd of our men runs behind it. SHOT 2, 2.5-5s, looking up a green mountainside: hundreds of our men stand up from the ferns and pour down the slope toward us. SHOT 3, 5-7.5s, handheld inside the crowd: our men push their round rattan shields hard into a packed wall of red shields, feet sliding in the mud. SHOT 4, 7.5-10s, high aerial: two enormous crowds, brown on both sides and red in the middle, crash together along a whole flooded plain up to the horizon. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: bright grey daylight, brown mud, dull red against brown and indigo. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 0.6s, ends before 6.8s, and says exactly: "Mười năm. Có lúc đói, có lúc thua, nhưng không chịu hàng." The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: loud battle under the voice, louder after it: a roar of thousands without words, an elephant, shields crashing, powerful fast war drums that stop suddenly at 9.8s.
 ```
 
-## Ghi chú dựng
+## Cảnh 4
 
-- Muse có thể ra clip 10 giây; khi dựng cắt mỗi clip còn khoảng 8 giây, tổng khoảng 32 giây (trong khung 30–40 giây của tập ngắn).
-- Clip 1 → 2 → 3 → 4 nối khung cuối; **tạo lại clip N thì tạo lại mọi clip sau nó.**
-- Chuyển clip 2 sang 3 giữ cùng phía sáng (nắng sớm từ trái) để nối liền.
-- **Kiểm tra sau khi tạo:** Anh Tư bản mực và bản thật cùng mặt, cùng sẹo; bát đỏ son là màu đỏ duy nhất; không chữ lạ, không triện; tay đủ ngón; không cờ; mặt người cầm đầu không lộ.
-- Dựng: `python3 ../tools/tiktok.py ls-trailer-muoi-chin-nguoi.plan.txt ls-trailer-muoi-chin-nguoi.mp4`
+```
+Cảnh 4: Vertical 9:16 video, 10 seconds, WITH CLEAR, LOUD VIETNAMESE DIALOGUE (exact words at the end). One continuous shot, no cut. A mountain path above a green valley in Thanh Hóa, northern Vietnam, 1418, bright early morning. ANH TƯ: a lean Vietnamese man around 30, tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, no beard, dark-brown cotton tunic, brown sash, barefoot; face always calm and innocent. He hugs a very big round black iron cooking pot against his belly with both arms; a spear is tied on his back. THE SERGEANT: a stocky Vietnamese man around 45, broad weathered face, deep frown lines, short greying beard, small topknot under a dark indigo headband, indigo cotton tunic; stiff, strict, never smiles. He carries a spear and a round rattan shield. PLACES: the two men stand face to face in the foreground; behind them a long, loose line of our fighters with spears walks up the path into the mountains. COMEDY - VERY IMPORTANT: deadpan. Real actors, real physics, small natural reactions. Nobody laughs, nobody makes funny faces, no cartoon effects. The camera holds still after the accident so that we can look at the faces. 0-7s: medium shot, camera still. The marching men pass behind them. The sergeant stops, looks at the pot, then at Anh Tư, and asks strictly. Anh Tư answers calmly, hugging the pot. 7-10s: the sergeant turns and walks on without a word; Anh Tư follows him, the pot knocks softly against his spear; the camera rises quickly behind them, higher and higher, and shows the thin line of men climbing into endless green mountains and bright morning mist. The upper half of the last picture is quiet empty sky. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin and worn cloth. BRIGHTNESS: well exposed, both faces easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No flags, no text, no readable writing, no watermark, no modern objects, no children, no blood. AVOID: slow motion, glow, painterly or video-game look, copied faces, extra fingers. COLOUR: soft gold morning light, green mountains, white mist, one black pot. SPOKEN DIALOGUE - REQUIRED, VERY IMPORTANT: clear and louder than all other sound, VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace. THE SERGEANT's voice: male, around 45, deep, rough, loud and strict. ANH TƯ's voice: male, around 30, warm, light, calm and deadpan. 0.6s-3.2s, THE SERGEANT says exactly: "Đi đánh giặc, sao mày mang cái nồi?" 3.6s-6.8s, ANH TƯ says exactly: "Dạ, đánh giặc thì cũng phải ăn chứ cai." Each line is said once. Two different voices, one after the other, never at the same time; only the man who is speaking moves his lips, the other keeps his mouth closed. No narrator, no other words in any language, no singing, no music, no laughter track. Other sound: many bare feet on a path, wind, an iron pot knocking once, one last deep war drum beat at 9.5s.
+```
 
 ## Đăng
 
 **Mô tả:**
 ```
-Mười chín người, mười năm, đuổi giặc Minh. Anh Tư vừa thoát khỏi trận Mông Cổ, ôm cái nồi bước thẳng vào năm 1416 🍚 Từ 30/12: 12h trưa tập nhỏ, 19h tối tập chính. Bạn đoán Anh Tư sẽ mất cái nồi ở trận nào? 👇
-#povlichsu #POV #lichsuvietnam #lamson #khoinghialamson #anhtu #thuymac
+Mười chín người, mười năm, đuổi giặc Minh. Và một anh lính đi đánh giặc mà ôm theo cái nồi 🍚 Từ 30/12: 12h trưa tập nhỏ, 19h tối tập chính. Bạn đoán cái nồi theo Anh Tư được tới đâu? 👇
+Video do AI tạo, dựa theo sử sách; Anh Tư, cai đội và lời thoại là hư cấu.
+#povlichsu #POV #lichsuvietnam #lamson #khoinghialamson #anhtu
 ```
-**Bình luận ghim:** `Tập 1 tối mai 19h: "Mười chín bát cơm" 🍚`
+**Bình luận ghim:** `Trưa mai 12h: "Muối quan, mắm nhà". Tối mai 19h, tập 1: "Ba bát muối" 🧂`
 
 Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
+
+## Dựng
+
+Đặt clip tên `ls-trailer-10s-1.mp4` đến `-4.mp4`, rồi: `python3 ../tools/tiktok.py ls-trailer-muoi-chin-nguoi.plan.txt ls-trailer-muoi-chin-nguoi.mp4`
