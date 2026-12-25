@@ -46,7 +46,9 @@ Cập nhật 21/11/2026. Muse tạo tiếng riêng cho từng clip, nên cùng m
 | Ngô Quyền | `Ngô Quyền` | a low, steady, authoritative male voice around 40, few words, never shouting |
 | Trần Thủ Độ | `Thái sư` | an old, dry, very calm male voice in his 60s, slow and unshakeable |
 
-**Giọng Anh Tư đã duyệt (25/12/2026):** cảnh 3 tập 18 Lam Sơn, câu "Mười năm em chỉ mong họ đi…", lưu ở `lam-son/giong/mau/Anh-Tu-da-duyet.mp3`. Các tập sau, câu nào Anh Tư nói thì so với mẫu này khi ghép. Giọng dẫn chuyện vẫn theo tập 14.
+**Giọng Anh Tư đã duyệt (25/12/2026):** cảnh 3 tập 18 Lam Sơn, câu "Mười năm em chỉ mong họ đi…", lưu ở `lam-son/giong/mau/Anh-Tu-da-duyet.mp3`. Các tập sau, câu nào Anh Tư nói thì khi ghép đổi sang giọng mẫu này bằng `tools/doi_giong.py` (anh duyệt cách này 25/12/2026).
+
+**Lời dẫn trong một tập phải cùng một giọng.** Lấy câu dẫn của cảnh 1 làm chuẩn, các cảnh dẫn còn lại đổi về giọng đó bằng `tools/doi_giong.py`. Mẫu của tập 18: `lam-son/giong/mau/Dan-chuyen-tap-18-canh-1.mp3`. Câu nào giọng gốc cao hơn mẫu thì hạ tông khoảng 7% trước khi đổi, giọng ra sát hơn. Giọng dẫn chuyện vẫn theo tập 14.
 
 **Đổi từ 26/11/2026 (anh chốt, thay quy định giọng Huế 25/11):** Anh Tư **luôn nói giọng Bắc (Hà Nội)** ở mọi tập, mọi bối cảnh, kể cả loạt miền Trung. Câu mô tả giọng chỉ nằm ở `ANH_TU_VOICE` (`tools/series.py`), dán y nguyên vào mọi clip; mặt Anh Tư nằm ở `ANH_TU_FACE` cùng file, khớp ảnh `content/nhan-vat/anh_tu_ref.png`.
 
