@@ -28,7 +28,7 @@ Phiên này lo **kịch bản và prompt**. Phiên cũ ("Ghép và chỉnh video
 | 18 | Bản 7 clip × 10 giây = 70 giây (`lam-son/txt-10s/`), mp3 chưa đọc, chưa có clip thật |
 | Trailer | Bản 4 clip × 10 giây = 40 giây (`lam-son/txt-10s/`), chờ anh duyệt; mp3 chưa đọc |
 
-Tập nhỏ: 25/12 anh bảo viết lại cả 18 tập; **lời và hình theo bản anh sửa** `lam-son/KICH-BAN-18-TAP-NHO-ANH-SUA.md` (3 clip × 10 giây = 30 giây); phong cách, kỹ thuật quay từng tập ở `lam-son/KICH-BAN-18-TAP-NHO.md`. Tập nhỏ 1–3 đã có prompt (`lam-son/txt-10s/Nho-0*.txt`, mẫu `tools/mau-prompt/nho-01-03.py`); hai người nói trong một clip, **chưa có clip thật**, chờ kết quả mới viết tập nhỏ 4–18.
+Tập nhỏ: **anh chốt 25/12: mỗi tập 2 clip × 20 giây = 40 giây**, 8 giây đầu là người dẫn kể bối cảnh sát với tập tối, còn lại là đối đáp cai đội và Anh Tư. Lời và hình theo bản anh sửa `lam-son/KICH-BAN-18-TAP-NHO-ANH-SUA.md`. Đã có prompt tập nhỏ 2, 3, 4, 5 ở `lam-son/txt-20s/` (mẫu `tools/mau-prompt/nho-03-05-20s.py`). Tập nhỏ 1 còn bản 3 × 10 giây, cần viết lại; tập nhỏ 6–18 chưa có prompt.
 
 **Anh chốt 25/12: mỗi tập chính 5 clip × 10 giây = 50 giây. Riêng tập 16, 17 (trận lớn) và 18 (tập cuối) 7 clip = 70 giây;** tập trận lớn khác thì hỏi anh. Mẫu tập trận: `tools/mau-prompt/tap16-10s.py`. Mẫu tập không có trận: `tools/mau-prompt/tap15-10s.py`.
 
