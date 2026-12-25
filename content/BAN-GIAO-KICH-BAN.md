@@ -22,11 +22,12 @@ Phiên này lo **kịch bản và prompt**. Phiên cũ ("Ghép và chỉnh video
 | 1–7 | Còn kiểu cũ (2 clip × 30 giây, hơi tranh vẽ), chưa viết lại. Tập 1 đăng 30/12, gấp nhất |
 | 8–13 | Bản 11: 4 clip × 15 giây, file .txt ở `lam-son/txt/` |
 | 14 | Có đủ bản 8, 10, 15, 30 giây. **Anh đã tạo clip thật từ bản 5 clip × 10 giây** (`lam-son/txt-10s/`), kết quả tốt |
-| 15–18 và trailer | Còn kiểu cũ, chưa viết lại |
+| 15 | Bản 5 clip × 10 giây (`lam-son/txt-10s/`, mp3 ở `lam-son/giong/tap-15-10s/`), chưa có clip thật |
+| 16–18 và trailer | Còn kiểu cũ, chưa viết lại |
 
 Tập nhỏ: anh quyết sau, **đừng tự sửa**. 11 tập nhỏ mới có ý tưởng.
 
-Độ dài mỗi clip anh đang thử nhiều kiểu; bản mới nhất anh yêu cầu là 5 × 10 giây = 50 giây. Trước khi viết hàng loạt, hỏi anh chốt 10 hay 15 giây, 50 hay 60 giây (TikTok chỉ trả tiền theo lượt xem cho video dài hơn 1 phút).
+**Anh chốt 25/12: mỗi tập chính 5 clip × 10 giây = 50 giây.** Mẫu tập không có trận: `tools/mau-prompt/tap15-10s.py`.
 
 ## Luật viết prompt
 

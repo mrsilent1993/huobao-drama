@@ -1,0 +1,6 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.8 | giong/tap-15-10s/Canh-1.mp3 | Thua trận Tốt Động, giặc đóng chặt cổng thành Đông Quan, chờ viện binh. Ta vây kín bốn mặt.
+2 | dan | 0.8 | giong/tap-15-10s/Canh-2.mp3 | Đánh thành thì chết nhiều người. Nguyễn Trãi chọn đánh vào lòng giặc trước, bằng một lá thư.
+3 | tu | 0.8 | giong/tap-15-10s/Canh-3.mp3 | Cả đời em bắn giặc. Hôm nay bắn thư, phải bắn trượt. Trúng người ta thì ai đọc?
+4 | dan | 0.8 | giong/tap-15-10s/Canh-4.mp3 | Thư kể rõ: lương đã cạn, viện binh tới cũng thua. Chịu rút về, ta sửa cầu, cho thuyền.
+5 | dan | 0.8 | giong/tap-15-10s/Canh-5.mp3 | Nghệ An, Diễn Châu lần lượt mở cổng ra hàng. Riêng Vương Thông vẫn chờ viện binh.

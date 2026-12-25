@@ -1,7 +1,17 @@
-# Dựng: python3 ../tools/tiktok.py ls-c14-ban-thu-thay-ten.plan.txt ls-c14-ban-thu-thay-ten.mp4  (bản 5: hai clip 30 giây, tập thường, không nhạc, không cờ; chỗ giao khung cố định: cắt thẳng, không nối mờ, không chữ mốc đầu clip 2; không phụ đề, không câu cuối)
-hook: Một lá thư / bằng một trận
+# Dựng: python3 ../tools/tiktok.py ls-c14-ban-thu-thay-ten.plan.txt ls-c14-ban-thu-thay-ten.mp4  (5 clip 10 giây, cắt thẳng)
+hook: Bắn thư / phải bắn trượt
 nhan: AI tái hiện · lời thoại hư cấu
-chuyen: fade 0.4
+chuyen: cat
 
-clip: ls-c14-ban-thu-thay-ten-1.mp4 | Bồ Đề, vây Đông Quan · năm 1427
-clip: ls-c14-ban-thu-thay-ten-2.mp4 |  | chuyen=cat
+clip: ls-c14-10s-1.mp4 | Đông Quan · đầu năm 1427
+clip: ls-c14-10s-2.mp4 | 
+clip: ls-c14-10s-3.mp4 | 
+clip: ls-c14-10s-4.mp4 | 
+clip: ls-c14-10s-5.mp4 | 
+
+# Chỉ bật khi thay TOÀN BỘ giọng bằng mp3 và clip đã tắt tiếng nói.
+# loi: 1 | 0.8 | giong/tap-15-10s/Canh-1.mp3
+# loi: 2 | 0.8 | giong/tap-15-10s/Canh-2.mp3
+# loi: 3 | 0.8 | giong/tap-15-10s/Canh-3.mp3
+# loi: 4 | 0.8 | giong/tap-15-10s/Canh-4.mp3
+# loi: 5 | 0.8 | giong/tap-15-10s/Canh-5.mp3
