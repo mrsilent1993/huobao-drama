@@ -24,11 +24,12 @@ Phiên này lo **kịch bản và prompt**. Phiên cũ ("Ghép và chỉnh video
 | 14 | Có đủ bản 8, 10, 15, 30 giây. **Anh đã tạo clip thật từ bản 5 clip × 10 giây** (`lam-son/txt-10s/`), kết quả tốt |
 | 15 | Bản 5 clip × 10 giây (`lam-son/txt-10s/`, mp3 ở `lam-son/giong/tap-15-10s/`), chưa có clip thật |
 | 16 | Bản 7 clip × 10 giây = 70 giây (`lam-son/txt-10s/`, mp3 ở `lam-son/giong/tap-16-70s/`), chưa có clip thật |
-| 17–18 và trailer | Còn kiểu cũ, chưa viết lại |
+| 17 | Bản 7 clip × 10 giây = 70 giây (`lam-son/txt-10s/`, mp3 ở `lam-son/giong/tap-17-70s/`), chưa có clip thật |
+| 18 và trailer | Còn kiểu cũ, chưa viết lại |
 
 Tập nhỏ: anh quyết sau, **đừng tự sửa**. 11 tập nhỏ mới có ý tưởng.
 
-**Anh chốt 25/12: mỗi tập chính 5 clip × 10 giây = 50 giây. Riêng tập 16 (trận lớn) 7 clip = 70 giây;** tập trận lớn khác thì hỏi anh. Mẫu tập trận: `tools/mau-prompt/tap16-10s.py`. Mẫu tập không có trận: `tools/mau-prompt/tap15-10s.py`.
+**Anh chốt 25/12: mỗi tập chính 5 clip × 10 giây = 50 giây. Riêng tập 16, 17 (trận lớn) 7 clip = 70 giây;** tập trận lớn khác thì hỏi anh. Mẫu tập trận: `tools/mau-prompt/tap16-10s.py`. Mẫu tập không có trận: `tools/mau-prompt/tap15-10s.py`.
 
 ## Luật viết prompt
 

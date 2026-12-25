@@ -1,0 +1,8 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.8 | giong/tap-17-70s/Canh-1.mp3 | Tàn quân Liễu Thăng kéo tới Xương Giang, mong có thành để trú. Nhưng thành đã về tay ta.
+2 | dan | 0.8 | giong/tap-17-70s/Canh-2.mp3 | Không vào được thành, giặc đắp lũy giữa đồng. Ta vây bốn mặt, chặn hết đường lương.
+3 | tu | 0.8 | giong/tap-17-70s/Canh-3.mp3 | Ngày nào em cũng nấu cơm đầu gió. Không đánh, chỉ cho giặc ngửi thôi.
+4 | cai | 0.8 | giong/tap-17-70s/Canh-4.mp3 | Voi đi trước, giáo theo sau! Phá lũy!
+5 | dan | 0.6 | giong/tap-17-70s/Canh-5.mp3 | Bốn thớt voi và ba nghìn quân tinh nhuệ xông lên trước. Lũy đất vỡ, giặc tan.
+6 | tu | 1.5 | giong/tap-17-70s/Canh-6.mp3 | Nó buông giáo rồi. Em cũng hạ giáo. Đánh xong, ai cũng muốn về nhà.
+7 | dan | 0.8 | giong/tap-17-70s/Canh-7.mp3 | Ta toàn thắng. Thấy ấn Liễu Thăng, Mộc Thạnh cũng rút chạy. Vương Thông không còn ai để chờ.
