@@ -104,3 +104,11 @@ Tool của anh nhận mỗi dòng một video, không kèm ảnh. Xuất bằng 
 - Một tập chính = 4 clip × 15 giây = 60 giây. Lời phải dứt trước giây 14.
 - Tập có trận: clip 1 lý do, clip 2 vào trận (có một câu ngắn), clip 3 trận chính (không lời, chỉ tiếng trận), clip 4 ai thắng.
 - Clip trận chỉ 2–3 cảnh, ít nhất một cảnh rộng từ trên cao dài 7 giây trở lên.
+
+## 12. Rút từ clip Muse thật đầu tiên (tập 14 clip 5, bản 10 giây, 25/12)
+
+- **Được:** giọng tiếng Việt đọc đúng, quân đông. Giữ khối `VOICE-OVER - REQUIRED`.
+- **Hỏng:** quân ta và giặc đứng lẫn nhau trước cổng, xếp hàng như diễu hành, quân ta trông như kéo vào thành; cờ có chữ; thành giống cung điện Trung Hoa.
+- **Vì:** một cảnh nhét cả hai bên cùng đi về một cổng, cộng câu "đông kín tới chân trời" và "đội quân đi về phía thành".
+- **Luật:** mỗi cảnh ghi rõ ai ở đâu, ai không được có mặt. Cảnh tháo chạy chỉ có giặc; quân ta ở cảnh sau, cách một khoảng đất trống. Thêm khối `NOT A PARADE`. Không dùng "row behind row", "columns". Tả thành bằng tường gạch, một cổng mái thấp, không lầu, không rồng.
+- Khối `SCALE` chỉ dùng cho cảnh trận, không dùng cho cảnh tháo chạy.
