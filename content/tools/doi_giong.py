@@ -14,6 +14,7 @@ Kinh nghiệm (tập 18 cảnh 6, 7):
 - Tách giọng khỏi tiếng nền trước (demucs), đổi xong trộn lại với nền gốc.
 - Cắt tiếng chó, tiếng động ra khỏi giọng, không thì máy biến thành chữ "à".
 - Câu dài: tách từng câu ngắn. Chữ bị méo thì làm chậm trước (atempo=0.8) rồi tăng lại sau (atempo=1.25).
+- Tiếng ra là 24000 Hz: đổi về tần số của bản trộn trước khi ghép, không thì giọng bị nhanh và cao vọt.
 - Chạy 3-4 hạt giống mỗi câu, chép lời lại để chọn bản đúng từng chữ.
 - Chỉ dùng với giọng AI của kênh hoặc giọng của người đã đồng ý.
 """
