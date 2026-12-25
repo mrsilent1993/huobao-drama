@@ -1,9 +1,21 @@
-# Dựng: python3 ../tools/tiktok.py ls-c17-nhu-nuoc-dai-viet-ta.plan.txt ls-c17-nhu-nuoc-dai-viet-ta.mp4  (bản 5: hai clip 30 giây, tập kết, tập thường, không nhạc, không cờ, được mở và kết bằng tranh mực; chỗ giao khung cố định: cắt thẳng, không nối mờ, không chữ mốc đầu clip 2; không phụ đề, không câu cuối)
-hook: Mười năm / một bài cáo
+# Dựng: python3 ../tools/tiktok.py ls-c17-nhu-nuoc-dai-viet-ta.plan.txt ls-c17-nhu-nuoc-dai-viet-ta.mp4  (7 clip 10 giây, cắt thẳng)
+hook: Đi lính 10 năm / chó nhà sủa em
 nhan: AI tái hiện · lời thoại hư cấu
-chuyen: fade 0.4
+chuyen: cat
 
-clip: ls-c17-nhu-nuoc-dai-viet-ta-1.mp4 | Hội thề Đông Quan · cuối năm 1427
-clip: ls-c17-nhu-nuoc-dai-viet-ta-2.mp4 |  | chuyen=cat
+clip: ls-c17-10s-1.mp4 | Đông Quan · cuối năm 1427
+clip: ls-c17-10s-2.mp4 | 
+clip: ls-c17-10s-3.mp4 | 
+clip: ls-c17-10s-4.mp4 | Đông Kinh · năm 1428
+clip: ls-c17-10s-5.mp4 | 
+clip: ls-c17-10s-6.mp4 | 
+clip: ls-c17-10s-7.mp4 | 
 
-chu: 2 | 4.0-7.0 | Đông Kinh · năm 1428 | ly
+# Chỉ bật khi thay TOÀN BỘ giọng bằng mp3 và clip đã tắt tiếng nói.
+# loi: 1 | 0.8 | giong/tap-18-70s/Canh-1.mp3
+# loi: 2 | 1 | giong/tap-18-70s/Canh-2.mp3
+# loi: 3 | 0.6 | giong/tap-18-70s/Canh-3.mp3
+# loi: 4 | 0.8 | giong/tap-18-70s/Canh-4.mp3
+# loi: 5 | 1 | giong/tap-18-70s/Canh-5.mp3
+# loi: 6 | 0.8 | giong/tap-18-70s/Canh-6.mp3
+# loi: 7 | 0.8 | giong/tap-18-70s/Canh-7.mp3

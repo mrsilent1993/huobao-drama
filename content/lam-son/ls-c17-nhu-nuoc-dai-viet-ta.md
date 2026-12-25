@@ -1,130 +1,89 @@
-# Lam Sơn, tập 18: Như nước Đại Việt ta (bản 5, tập kết, hai clip 30 giây)
+# Lam Sơn, tập 18: Như nước Đại Việt ta (tập cuối, bản 7 clip × 10 giây)
 
-**Đăng 19h tối thứ Bảy 16/1/2027 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+**Đăng 19h tối thứ Bảy 16/1/2027 · 7 clip × 10 giây = 70 giây** (anh duyệt 25/12) · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
-**Bản 5 (20/12/2026), theo `LUAT-BAN-5.md` và kế hoạch 18 tập:**
-- **Clip 1 (cho giặc về):** trang tranh mực hóa thành bến sông, thuyền quân Minh rời bến → Lê Lợi sau lưng, xa, nhìn hàng binh xuống thuyền → giữa làng, Anh Tư cầm tờ giấy ngược mà đọc thuộc (vui nhẹ), dừng sau lưng Anh Tư trên đường làng, xa xa là kinh thành.
-- **Clip 2 (văn hiến đã lâu):** máy bay qua vai Anh Tư về kinh thành rợp người, vua chỉ thấy xa trên lầu → phơi sáng kép mặt Anh Tư với cảnh các tập trước, cẩu rất cao → bữa cơm bát sơn son, khô dần thành tranh mực cuối.
-- **Vật son:** bát sơn son (vật của tập 2) trở lại.
-- **Cảnh đinh:** phơi sáng kép mặt Anh Tư với cảnh các tập trước.
-- **Tập kết, tập thường:** không nhạc, không cờ; **được dùng tranh mực mở và kết** (riêng tập này).
-- **Nhân vật thật:** Lê Lợi chỉ thấy từ sau lưng và rất xa, nói 8 chữ (lời hư cấu theo ý "mở đường hiếu sinh" của *Bình Ngô đại cáo*). Vương Thông, Nguyễn Trãi chỉ được nhắc tên.
-- **Kỹ thuật quay:** tranh mực hóa cảnh thật; máy xa tĩnh; máy bám lưng; bay qua vai vào kinh thành; phơi sáng kép; cẩu rất cao; cảnh thật khô thành tranh mực.
+File đưa vào site tạo video: `txt-10s/Tap-18-Nhu-nuoc-Dai-Viet-ta-70-giay.txt` (7 dòng, mỗi dòng một clip, không cần ảnh). Giọng rời: `giong/tap-18-70s/` (câu lấy từ `ls-c17-nhu-nuoc-dai-viet-ta.loi.txt`). Sửa prompt ở `../tools/mau-prompt/tap18-10s.py`. **Chưa kiểm chứng bằng clip thật.**
 
-**Đổi so với kế hoạch (sát sử hơn, 20/12):**
-- Câu dẫn mở bỏ ngày cụ thể (đưa lên chữ mốc "Hội thề Đông Quan · cuối năm 1427") cho câu ngắn lại.
-- Câu "Lê Lợi lên ngôi ở Đông Kinh" bỏ chữ "đầu năm": sách chép lên ngôi tháng 4 âm lịch năm 1428, nên chỉ nói "năm 1428".
-- Câu cuối của Anh Tư giữ ý trả nợ cơm của tập 2.
+## Xem nhanh
 
-## Chỗ giao hai clip: trên đường làng, nhìn về kinh thành
+| Cảnh | Hình | Kỹ thuật quay | Lời |
+|---|---|---|---|
+| 1 | Hội thề trên bãi sông, hai bên cách nhau khoảng cát trống → hai nén hương | Toàn cảnh cân đối, máy gần đứng yên | **Người dẫn chuyện:** Hết viện binh, Vương Thông xin hòa. Bên thành Đông Quan, hai bên cùng thề: giặc rút, ta không đuổi. |
+| 2 | Sau lưng Lê Lợi trên đê → máy nâng qua vai: thuyền chở lính Minh kín sông | Một mạch, nâng qua vai | **Lê Lợi (quay lưng):** Cho họ thuyền, cho họ ngựa mà về. Đánh để dân được sống, đâu phải để báo oán. |
+| 3 | Anh Tư vẫy tay, thấy cai đội nhìn thì gãi đầu | Trung cảnh giữ yên | **Anh Tư (nghĩ thầm):** Mười năm em chỉ mong họ đi. Hôm nay họ đi thật, em lại đứng vẫy tay. |
+| 4 | Nguyễn Trãi đặt bút, chỉ thấy lưng → sân kinh thành đông kín người nghe | Cận sau lưng → bay trên đám đông | **Người dẫn chuyện:** Năm sau, Lê Lợi lên ngôi. Nguyễn Trãi viết Bình Ngô đại cáo, báo tin cho cả nước. |
+| 5 | Bàn tay đặt giáo xuống → cũng bàn tay ấy cấy lúa → bay cao trên đồng quê | Cắt nối cùng động tác tay (cảnh đinh) → bay cao | **Người dẫn chuyện:** Như nước Đại Việt ta từ trước, vốn xưng nền văn hiến đã lâu. |
+| 6 | Chó chặn cổng sủa Anh Tư → mẹ già bước ra | Máy thấp ngang tầm con chó | **Anh Tư (nghĩ thầm):** Em đi lính mười năm. Về đến cổng, chó nhà sủa em như sủa giặc. |
+| 7 | Mâm cơm có đĩa muối và bát son → máy lùi, bay lên cả làng khói bếp | Một mạch, lùi và lên cao | **Anh Tư (nghĩ thầm):** Ngày trước chỉ được mang ba bát muối. Giờ muối để giữa mâm, ai ăn bao nhiêu thì ăn. |
 
-| Lớp | Cuối clip 1 (28–30 giây) | Đầu clip 2 (0–1 giây) |
-|---|---|---|
-| **Hình** | Máy đứng yên ngang vai sau lưng Anh Tư đứng trên đường đất đầu làng, tờ giấy cầm trong tay; dân làng gánh gồng đi xa dần theo con đường; tít cuối đường, tường thành và mái lầu kinh thành trong nắng sớm. Khung giống `ls-c17-khung-giao.png` | Mở đúng khung cuối thật của clip 1 (`ls-c17-nhu-nuoc-dai-viet-ta-1-cuoi.png`), giữ yên 1 giây |
-| **Chuyển động** | Người làng đi xa dần; gió thổi tờ giấy sang trái | Giây 1 máy bay lên qua vai Anh Tư, lao dọc con đường về kinh thành |
-| **Tốc độ** | Tốc độ thật | Tốc độ thật, tăng dần |
-| **Màu** | Nắng sớm vàng nhạt, lúa xanh | Giống hệt |
-| **Âm thanh** | Gió, gà gáy xa, tiếng gánh kẽo kẹt; **không nhạc** | Cùng gió; tiếng đám đông xa dần to lên; dẫn chuyện từ giây 1.4 |
+**Hook:** `Đi lính 10 năm / chó nhà sủa em` · dự phòng: `Mười năm / một bài cáo`
 
-**Khi dựng:** cắt thẳng, không nối mờ, không chữ mốc ở đầu clip 2.
+**Phong cách:** phim thật, ấm dần từ xám lạnh (cảnh 1) tới vàng ánh bếp (cảnh 7). Không trống trận, không cờ. Bỏ tranh mực và phơi sáng kép của bản cũ.
 
 ## Nối tập và lịch sử
 
-**Nối tập:** trưa nay (Nhỏ 18) "Đếm thuyền cho giặc về" 🐆. Tối qua: Ấn tướng giặc. Đây là tập cuối của chuỗi Lam Sơn.
+**Nối tập:** trưa nay (Nhỏ 18) "Đếm thuyền cho giặc về". Tối qua: Ấn tướng giặc. Câu cuối khép lại tập 1 "Ba bát muối"; bát son là vật của tập 2.
 
-**Lịch sử:**
-- **Mức A:** cuối năm 1427 (ngày 22 tháng 11 âm lịch năm Đinh Mùi), Vương Thông thề ở Đông Quan, hẹn rút quân; quân Minh rút về nước từ cuối tháng 12/1427; hàng binh được tha, cấp thuyền, ngựa cho về (*Toàn thư*; *Bình Ngô đại cáo*: "thần vũ chẳng giết hại, thể lòng trời ta mở đường hiếu sinh"). Năm 1428 Lê Lợi lên ngôi ở Đông Kinh; Nguyễn Trãi viết *Bình Ngô đại cáo*.
-- **Mức A:** "Như nước Đại Việt ta từ trước, vốn xưng nền văn hiến đã lâu" là câu mở đầu đoạn hai của *Bình Ngô đại cáo* (bản dịch Ngô Tất Tố).
-- **Hư cấu:** câu của Lê Lợi; Anh Tư, lời của Anh Tư.
-
-## Xem nhanh: lời
-
-| Clip | Đoạn | Cảnh + kỹ thuật | Người nói | Câu | Số chữ |
-|---|---|---|---|---|---|
-| 1 | 0–10 | Trang tranh mực hóa bến sông, thuyền quân Minh rời bến | Dẫn chuyện | Cuối năm một nghìn bốn trăm hai mươi bảy, Vương Thông thề ở Đông Quan, rút quân về nước. | 18 |
-| 1 | 10–20 | Lê Lợi sau lưng, rất xa, nhìn hàng binh giặc xuống thuyền | Lê Lợi (quay lưng) | Cho họ về. Đừng giết người đã hàng. Mình đánh để dân được sống, chứ đâu phải để báo oán. | 21 |
-| 1 | 20–30 | 😄 Giữa làng, Anh Tư cầm tờ giấy ngược, đọc thuộc → **khung giao** | Anh Tư | Giấy cầm ngược mà em vẫn đọc thuộc lòng. Chữ Đại Việt em học bằng bụng đói mười năm. | 19 |
-| 2 | 0–10 | **Khung giao** → bay vào kinh thành rợp người, vua rất xa trên lầu | Dẫn chuyện | Năm một nghìn bốn trăm hai mươi tám, Lê Lợi lên ngôi. Nguyễn Trãi viết Bình Ngô đại cáo. | 18 |
-| 2 | 10–20 | Phơi sáng kép mặt Anh Tư với cảnh các tập trước, cẩu rất cao | Dẫn chuyện | Như nước Đại Việt ta từ trước, vốn xưng nền văn hiến đã lâu. | 14 |
-| 2 | 20–30 | Bữa cơm bát sơn son, khô thành tranh mực cuối | Anh Tư | Ăn chậm thôi, mười năm mới có bữa này. Cơm nợ nhà, hôm nay em trả hết rồi. | 18 |
-
-**Hook:** `Mười năm / một bài cáo` · dự phòng: `Cho giặc về / rồi ăn cơm nhà`
-
-**Ảnh cần có:** `ls-c17-canh-tranh-muc.png`, `ls-c17-khung-giao.png` (prompt dưới đây), `anh_tu_ref.png`. Sau khi có clip 1: `python3 ../tools/khung_cuoi.py ls-c17-nhu-nuoc-dai-viet-ta-1.mp4`.
-
-## Ảnh khung đầu clip 1: `ls-c17-canh-tranh-muc.png`
-
-```text
-Vertical 9:16, a traditional Vietnamese ink-wash painting on aged warm paper: a wide river landing at dawn, many simple wooden boats with sails being pushed off from the bank, tiny figures boarding, willows and a low city wall on the far bank, mist; loose black ink strokes and pale washes, one small touch of vermilion on a single boat's sail. No text, no seal stamps, no calligraphy, no signature, no watermark.
-```
-
-## Khung giao: `ls-c17-khung-giao.png`
-
-Đính kèm `anh_tu_ref.png`.
-
-```text
-Vertical 9:16, cinematic historical film still, soft early morning, shoulder height directly behind a lean Vietnamese man with a small topknot under a faded brown headband and a dark-brown tunic, barefoot, dressed like the attached reference, seen from behind only: he stands on a dirt road at the edge of a village, a sheet of paper in one hand fluttering left; along the road ahead, villagers carrying shoulder poles walk away from us between green rice fields; at the far end of the road, small on the horizon, the walls and curved tile roofs of a capital city in pale gold light. Fine film grain. No faces visible, no readable writing, no flags, no text, no watermark.
-```
-
-## Clip 1 · Cho giặc về (30 giây)
-
-File Muse: `ls-c17-nhu-nuoc-dai-viet-ta-1.mp4` · Ảnh khung đầu: `ls-c17-canh-tranh-muc.png` · Đính kèm: `anh_tu_ref.png`, `ls-c17-khung-giao.png` · **Chữ hậu kỳ:** mốc "Hội thề Đông Quan · cuối năm 1427"
-
-```
-Vertical 9:16 video, 30 seconds, the river landing at Đông Quan and a village nearby, the end of 1427. The video starts exactly on image_1. Three segments joined by hard cuts at 10s and 20s.
-
-Anh Tư is the same man as image_2: lean Vietnamese man around 30, deeply tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown cotton tunic with a brown sash, barefoot. The leader Lê Lợi is seen ONLY from behind and very far away, his face never shown: topknot under a dark headband, plain dark-brown armour, dark cloak. The departing Ming soldiers wear plain red quilted coats without weapons, topknots under black net caps, never a queue; they are treated with dignity.
-
-RHYTHM: the war ends with mercy, and a soldier becomes a villager again. Quiet, warm, a little funny at the end. If there is music, a flag, any readable writing, a face of a real person, or anyone mocked, it is wrong.
-HANDOFF RULE - VERY IMPORTANT: 28-30s the camera is locked at shoulder height behind Anh Tư on the village road, framed like image_3: villagers walking away toward the far capital, the paper in his hand fluttering left; hold to the last frame, no fade.
-
-0-10s: starting on image_1, the ink painting slowly comes alive: the strokes fill with colour and depth and become a real misty river landing at dawn, where long lines of unarmed men in red coats board wooden boats and push off.
-10-20s: hard cut, very wide and still: on a low rise above the landing, small and far, a man in a dark cloak stands with his back to us, watching the boats; a few guards stand still behind him; he speaks without turning.
-20-30s: hard cut, a village square in morning sun: Anh Tư stands among villagers holding a sheet of paper upside down, reciting from memory with great pride while an old man gently turns the paper the right way; the camera follows Anh Tư as he walks out to the village road and stops; the handoff frame.
-
-Audio, in Vietnamese, one speaker at a time:
-0.8-9.0s, the narrator, off screen, exactly: "Cuối năm một nghìn bốn trăm hai mươi bảy, Vương Thông thề ở Đông Quan, rút quân về nước." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
-11.0-19.0s, Lê Lợi, calm and firm, with his back to us, exactly: "Cho họ về. Đừng giết người đã hàng. Mình đánh để dân được sống, chứ đâu phải để báo oán." A deep, steady male voice around 43, Northern accent.
-20.4-27.0s, Anh Tư, proud and a little sheepish, exactly: "Giấy cầm ngược mà em vẫn đọc thuộc lòng. Chữ Đại Việt em học bằng bụng đói mười năm." A warm male voice around 30, Northern (Hà Nội) accent.
-Nobody speaks after 27s.
-Under it: a brush on paper fading into river water, oars, ropes, quiet feet on planks, wind, then village sounds: roosters, chickens, a shoulder pole creaking, soft laughter. No music.
-
-LOOK: Cinematic historical film in the look of film concept art: realistic but slightly painterly, volumetric light, layered depth, fine film grain, natural skin texture; the opening is a Vietnamese ink-wash painting turning into film. Vietnam, early 15th century; Vietnamese, not Chinese or Japanese, clothing and architecture. No text, no readable letters, no signs, no flags, no logos, no watermark, no modern objects, no glossy video-game look, no children. GRADE: ink on warm paper, then misty dawn, then pale gold morning.
-```
-
-## Clip 2 · Văn hiến đã lâu (30 giây)
-
-File Muse: `ls-c17-nhu-nuoc-dai-viet-ta-2.mp4` · Ảnh khung đầu: `ls-c17-nhu-nuoc-dai-viet-ta-1-cuoi.png` · Đính kèm: `anh_tu_ref.png`, `cai_doi_sheet.png` · **Chữ hậu kỳ:** mốc "Đông Kinh · năm 1428" đặt từ giây 4 (sau chỗ giao)
-
-```
-Vertical 9:16 video, 30 seconds, the capital Đông Kinh in 1428, then a home in the countryside. The video starts exactly on image_1 and continues the same moment: behind Anh Tư on the village road, the far capital on the horizon. Three segments joined by hard cuts at 10s and 20s.
-
-Anh Tư is the same man as image_2: lean Vietnamese man around 30, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, blackened teeth, dark-brown tunic, barefoot; he does not age. The squad leader is the same man as image_3, now in a plain indigo tunic without weapons. The king is seen ONLY as a tiny far figure on a high gate tower, his face never shown.
-
-RHYTHM: ten years in one breath, then a bowl of rice. Solemn, then warm. If there is music, a flag, readable writing, the king's face, or Anh Tư looks older, it is wrong.
-HANDOFF RULE - VERY IMPORTANT: 0-1s hold image_1 almost still, the paper fluttering left; at 1s the camera rises over Anh Tư's shoulder and flies down the road, faster and faster, toward the capital.
-
-0-10s: the flight ends over the walls of Đông Kinh: streets and squares packed with people in plain festive clothes, all facing a high gate tower where, tiny and far, a figure in dark robes stands at the rail; no flags, no writing anywhere.
-10-20s: hard cut: a slow double exposure over Anh Tư's still face in profile, eyes closed: through it pass ghost images of the past ten years: salt bowls, the Chí Linh mountain, a man in a vermilion robe riding away, a marsh full of men standing up, a limestone gorge, boats leaving; then the camera cranes very high above the land, rivers, mountains and the sea.
-20-30s: hard cut, evening in a simple house: Anh Tư and the squad leader sit on a bamboo mat over a family meal of rice, vegetables and fish, Anh Tư eating from a red-lacquered wooden bowl, slowly, smiling; the squad leader pours him tea; from 26s the image slowly dries into a Vietnamese ink-wash painting on warm paper, the red bowl the last colour to remain; hold the painting for the last second.
-
-Audio, in Vietnamese, one speaker at a time:
-1.4-9.4s, the narrator, off screen, exactly: "Năm một nghìn bốn trăm hai mươi tám, Lê Lợi lên ngôi. Nguyễn Trãi viết Bình Ngô đại cáo." A calm, deep, slow male baritone, Northern Vietnamese accent, documentary tone.
-11.0-18.0s, the narrator, very slow and proud, exactly: "Như nước Đại Việt ta từ trước, vốn xưng nền văn hiến đã lâu." Same narrator voice.
-20.8-26.5s, Anh Tư, quiet and happy, exactly: "Ăn chậm thôi, mười năm mới có bữa này. Cơm nợ nhà, hôm nay em trả hết rồi." A warm male voice around 30, Northern (Hà Nội) accent.
-Nobody else speaks.
-Under it: wind of the flight, a great crowd murmuring then going quiet, a temple bell far away, then wind high over the land, then chopsticks on a bowl, tea poured, crickets, and at the end only paper and a brush. No music.
-
-LOOK: Cinematic historical film in the look of film concept art: realistic but slightly painterly, volumetric light, layered depth, fine film grain, natural skin texture; the ending dries into a Vietnamese ink-wash painting. Vietnam, early 15th century; Vietnamese, not Chinese or Japanese, clothing and architecture. No text, no readable letters, no signs, no flags, no logos, no watermark, no modern objects, no glossy video-game look, no children. GRADE: pale gold morning, bright festive day, soft ghost layers, warm evening lamp, then ink on warm paper with one red bowl.
-```
+- **Hội thề Đông Quan** cuối năm 1427, quân Minh rút về nước ([Báo Pháp luật](https://baophapluat.vn/hoi-the-dong-quan-su-kien-ngoai-giao-xua-nay-chua-tung-thay-post361081.html)). Các nguồn ghi ngày khác nhau, phim không nói ngày.
+- **Cấp thuyền, cấp ngựa:** ý trong *Bình Ngô đại cáo*.
+- **Lê Lợi lên ngôi năm 1428** ở Đông Kinh. Sách ghi bài cáo soạn khoảng cuối 1427, đầu 1428; phim gộp lại thành một cảnh.
+- **Cảnh 5** trích *Bình Ngô đại cáo* (bản dịch Ngô Tất Tố).
+- **"Ba bát muối":** "người đi đường, lệ chỉ được đem 3 bát muối và 1 lọ nước mắm", năm 1415 ([Kỷ thuộc Minh, Người Kể Sử](https://nguoikesu.com/dong-lich-su/bac-thuoc-lan-thu-tu/ky-thuoc-minh)). Có trang chép "3 cân"; chưa đối chiếu *Toàn thư* bản gốc.
+- **Hư cấu:** lời Lê Lợi, Anh Tư, gia đình, con chó, cai đội; cách dựng lễ thề và lễ đọc cáo.
 
 ## Kiểm tra sau khi tạo
 
-- **Chỗ giao:** giây cuối clip 1 và giây đầu clip 2 cùng khung (sau lưng Anh Tư trên đường làng, kinh thành xa), cùng màu nắng sớm, cùng tiếng gió. Lệch thì tạo lại clip 1, giữ đứng yên 2 giây cuối, rồi cắt lại khung.
-- Lê Lợi và nhà vua chỉ là bóng rất xa, không lộ mặt.
-- Hàng binh không mang vũ khí, không bị làm nhục.
-- Anh Tư không già đi; bát sơn son là màu cuối cùng còn lại.
-- Không nhạc, không cờ; không chữ đọc được (kể cả trên tờ giấy Anh Tư cầm).
+- Lê Lợi, Vương Thông, Nguyễn Trãi không lộ mặt.
+- Cảnh 1: hai bên không đứng lẫn nhau, không cầm vũ khí.
+- Cảnh 4: nhà gỗ mái thấp, không giống cung điện Trung Hoa.
+- Cảnh 5: hai cảnh tay cùng góc, cùng vết sẹo.
+- Cảnh 6: một con chó; Anh Tư ngậm miệng.
+- Cảnh 7: đĩa muối và bát son thấy rõ; không có trẻ em.
+- Không cờ, không chữ; hình không tối.
+
+# Prompt từng cảnh
+
+## Cảnh 1
+
+```
+Cảnh 1: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). Two shots, one hard cut at 5.5s. A wide sandy river bank below a long plain dark brick citadel wall, northern Vietnam, winter 1427, pale bright morning, light river mist. THE LEADER is seen ONLY from behind, his face and profile never shown: topknot under a dark headband, plain dark-brown lamellar armour over an indigo tunic, dark cloak; no gold, no dragons. OUR ARMY: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, round rattan shields, no metal helmets. MING ARMY: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue; strong and disciplined, never comic. PLACES - VERY IMPORTANT: our people stand only on the near side, the Ming only on the far side near the wall, with about thirty metres of empty sand between them. Nobody fights, all weapons lie on the ground. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. SHOT 1, 0-5.5s, balanced wide shot, the camera almost still, behind our side: a big, quiet, uneven crowd on both sides of the empty sand; in the middle of the sand stands one low wooden table with a smoking incense bowl. The leader walks forward alone from our side, away from the camera; far away, very small, a Ming commander in dark armour walks forward from the other side. SHOT 2, 5.5-10s, close from behind the leader's shoulder: his hand puts one burning incense stick into the bowl; across the table, out of focus, only the armoured chest and hands of the Ming commander, who puts in another stick. White smoke rises between them. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: cold pale grey light, wet sand, dark brick, white smoke. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 0.8s, ends before 9.4s, and says exactly: "Hết viện binh, Vương Thông xin hòa. Bên thành Đông Quan, hai bên cùng thề: giặc rút, ta không đuổi." The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: wind on the river, small waves, cloth moving, a very quiet crowd.
+```
+
+## Cảnh 2
+
+```
+Cảnh 2: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). One continuous shot, no cut. A high grass dike above a wide river landing, northern Vietnam, winter 1427, bright hazy morning. THE LEADER is seen ONLY from behind, his face and profile never shown: topknot under a dark headband, plain dark-brown lamellar armour over an indigo tunic, dark cloak; no gold, no dragons. MING ARMY: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue; strong and disciplined, never comic. OUR ARMY: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, round rattan shields, no metal helmets. PLACES - VERY IMPORTANT: the leader stands alone on the dike in the foreground. The Ming are down at the landing and on the boats, without weapons. Our men stand in small groups along the bank and help. Nobody fights. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. 0-3.5s: the camera is close behind the leader's back and shoulders, his cloak moving in the wind; he does not turn around. 3.5-10s: the camera rises slowly over his shoulder and shows the whole river below: hundreds of plain wooden boats cover the water from bank to bank, long loose crowds of tired Ming soldiers walk down to the landing and climb in, some lead horses by the reins along the bank road, our men hand up sacks of rice and hold the boats steady with bamboo poles. The river goes on into bright mist. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: soft silver river light, brown boats, dull red coats, green grass. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: a deep, steady, calm male voice around 40, the man we see from behind. It starts at 1s, ends before 9.3s, and says exactly: "Cho họ thuyền, cho họ ngựa mà về. Đánh để dân được sống, đâu phải để báo oán." The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: wind, water against wood, oars, horses, distant voices without words.
+```
+
+## Cảnh 3
+
+```
+Cảnh 3: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). One continuous shot, no cut. The edge of a wide river landing, northern Vietnam, winter 1427, the sun has just come out, bright and mild. Anh Tư, a lean Vietnamese man around 30, tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic, lips closed. THE SERGEANT: a stocky Vietnamese man around 45, weathered face, short greying beard, small topknot under a dark indigo headband, indigo tunic, lips closed. PLACES: Anh Tư and the sergeant stand on the bank; the last boats with Ming soldiers in red are already far out on the river, small, moving away. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. Medium shot from in front of the two men, the camera stays still, the river and boats are seen behind Anh Tư when he half turns. 0-4s: Anh Tư looks out at the boats, serious; without thinking he lifts one hand and waves slowly. 4-7s: the sergeant beside him slowly turns his head and looks at the waving hand, then at Anh Tư. 7-10s: Anh Tư notices, freezes, and pretends that he only wanted to scratch the back of his head; both look at the river again. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: first warm sunlight, silver water, brown and indigo cloth. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: the private thought of Anh Tư, a calm, deadpan male voice around 30. It starts at 0.6s, ends before 8s, and says exactly: "Mười năm em chỉ mong họ đi. Hôm nay họ đi thật, em lại đứng vẫy tay." The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: small waves, oars far away, a river bird.
+```
+
+## Cảnh 4
+
+```
+Cảnh 4: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). Two shots, one hard cut at 4s. The capital in northern Vietnam, spring 1428, bright morning. THE SCHOLAR is seen ONLY from behind, his face and profile never shown: topknot under a black cloth turban, plain dark indigo robe. THE PEOPLE: Vietnamese adults, farmers, traders, old men and women, soldiers, in brown, indigo and undyed cloth, headbands, bare feet. THE HALL: a long low wooden hall with a plain brown tiled roof and open wooden pillars; no red palace, no gold, no dragon ornaments, no pagoda tower. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. SHOT 1, 0-4s, close behind the scholar's shoulder at a low wooden table by an open window full of light: his brush finishes a last stroke, his sleeve hides the paper from us, he puts the brush down and rests his hand on the table. SHOT 2, 4-10s, starts just above people's heads and flies slowly forward and up: a wide earth yard in front of the hall is packed with thousands of people standing close together and listening; an old man wipes his eyes with his sleeve, a woman holds her neighbour's arm. Very far away on the steps of the hall, tiny, one man reads from a sheet, and behind him sits a man in a plain dark robe, too far to see any face. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: warm clear morning light, brown earth, brown wood, indigo and undyed cloth. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 0.8s, ends before 9s, and says exactly: "Năm sau, Lê Lợi lên ngôi. Nguyễn Trãi viết Bình Ngô đại cáo, báo tin cho cả nước." The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: a brush on wood, then the breath and small movements of a huge quiet crowd, a distant unclear voice, wind.
+```
+
+## Cảnh 5
+
+```
+Cảnh 5: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). Three shots, hard cuts at 2.5s and 5s. A Vietnamese village and its rice fields, northern Vietnam, spring 1428, bright clear morning. THE HANDS: the same pair of hands in shots 1 and 2, a lean tanned man's hands with one old white scar across the back of the right hand, brown sleeves. THE FARMERS: Vietnamese adults in brown and indigo, conical palm-leaf hats, bare feet. No soldiers, no weapons except the one spear in shot 1. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. SHOT 1, 0-2.5s, extreme close-up from above: the two hands lay a worn wooden spear down on wet brown earth, let go of it, and move down out of the frame. SHOT 2, 2.5-5s, same angle, same size, same downward movement: the two hands come down into shallow water and press a small bunch of bright green rice seedlings into the mud. SHOT 3, 5-10s: the camera starts low over the wet field beside many farmers planting rice in loose groups, then flies forward and climbs high: green and mirror-like rice fields, bamboo villages with thin cooking smoke, a shining river and far blue mountains reach to the horizon. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: fresh green, sky reflected in water, clear morning sun. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1s, ends before 9s, and says exactly: "Như nước Đại Việt ta từ trước, vốn xưng nền văn hiến đã lâu." The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: a spear laid on earth, hands in water, farmers' quiet voices without words, birds, wide wind.
+```
+
+## Cảnh 6
+
+```
+Cảnh 6: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). Two shots, one hard cut at 6s. The bamboo gate of a poor farmhouse, northern Vietnam, spring 1428, warm late afternoon. Anh Tư, a lean Vietnamese man around 30, tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic, lips closed, a small cloth bundle on his shoulder, no weapon. THE DOG: one lean yellow-brown village dog. THE MOTHER: a thin Vietnamese woman around 70, grey hair wrapped in a dark cloth, brown clothes. Vietnamese village: low thatched houses with earth walls, bamboo hedges, areca palms, a brown earth yard. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. SHOT 1, 0-6s, very low, at the height of the dog, just behind it: the dog stands in the open gate with stiff legs and barks at Anh Tư, who stands outside on the path, tall above us; he stops, carefully lifts both open hands to the height of his chest, takes one small step, the dog barks harder, he takes the step back, completely serious. SHOT 2, 6-10s, from behind Anh Tư's shoulder: in the yard the old mother comes out of the dark doorway, a flat bamboo basket in her hands; she stops, looks, and the basket sinks slowly; Anh Tư lowers his hands and does not move. The dog becomes quiet and looks from one to the other. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: warm golden afternoon light, brown earth, green bamboo. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: the private thought of Anh Tư, a calm, deadpan male voice around 30. It starts at 0.8s, ends before 7.5s, and says exactly: "Em đi lính mười năm. Về đến cổng, chó nhà sủa em như sủa giặc." The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: one dog barking, not over the voice too loudly, then quiet, chickens, bamboo leaves.
+```
+
+## Cảnh 7
+
+```
+Cảnh 7: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). One continuous shot, no cut. The open front of a poor thatched farmhouse at sunset, northern Vietnam, spring 1428. Anh Tư, a lean Vietnamese man around 30, tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic, lips closed. THE FAMILY: his mother, a thin woman around 70 with grey hair wrapped in a dark cloth, and three other adults in brown clothes. The yellow-brown dog lies beside Anh Tư. Vietnamese village: low thatched houses with earth walls, bamboo hedges, areca palms, a brown earth yard. NOT A PARADE - VERY IMPORTANT: no straight rows, no rectangular blocks, no marching in step, Gaps, clusters, different speeds, every man busy with his own movement. No flags or banners anywhere, no star, no symbol. 0-3s: close-up from above on a round wooden tray on a mat: in the middle a big plain dish heaped with coarse white salt, boiled greens, small fish, and one bright vermilion lacquered bowl full of steaming rice; a tanned hand takes a pinch of salt. 3-6s: the camera moves back and up without a cut: Anh Tư and the family sit around the tray and eat slowly, the mother puts food into his red bowl, warm light from the cooking fire on their faces. 6-10s: the camera keeps moving back out of the open house, over the yard, and rises high: the lit house becomes small, then the whole village with cooking smoke over every roof, rice fields and the last golden light. It holds still for the last second. LOOK: photorealistic, like raw footage from a big-budget historical film shot on location with real actors; 35mm lens, natural light, normal speed, real skin, mud and worn cloth. BRIGHTNESS: well exposed daylight, every face and object easy to see, never dark. Vietnam, early 15th century, not Chinese or Japanese. No blood, no text, no watermark, no modern objects, no children. AVOID: slow motion, glow, painterly or video-game look, copied faces. COLOUR: warm gold sunset and firelight, white salt, one vermilion bowl, soft green fields. VOICE-OVER - REQUIRED, VERY IMPORTANT: the video must contain this spoken voice, clear and louder than all other sound. It is sound only; do not illustrate its words. VIETNAMESE ONLY, Northern Vietnamese accent, every word with its clear correct tone, normal pace: the private thought of Anh Tư, a calm, deadpan male voice around 30. It starts at 0.8s, ends before 9.4s, and says exactly: "Ngày trước chỉ được mang ba bát muối. Giờ muối để giữa mâm, ai ăn bao nhiêu thì ăn." The line is said once. No other words in any language, no singing. All lips on screen stay closed while the voice speaks. Other sound: bowls and chopsticks, a small fire, quiet laughter without words, evening insects, far dogs.
+```
 
 ## Đăng
 
@@ -133,7 +92,7 @@ LOOK: Cinematic historical film in the look of film concept art: realistic but s
 **Mô tả:**
 ```
 Mười năm từ ba bát muối ở Lam Sơn đến bữa cơm nhà. Giặc được tha về, Lê Lợi lên ngôi, Nguyễn Trãi viết Bình Ngô đại cáo 📜 "Như nước Đại Việt ta từ trước, vốn xưng nền văn hiến đã lâu", bạn còn thuộc câu tiếp theo không? 👇
-Video do AI tạo, dựa trên Đại Việt sử ký toàn thư và Bình Ngô đại cáo; Anh Tư, cai đội, lời thoại và câu nói của Lê Lợi là hư cấu.
+Video do AI tạo, dựa trên Đại Việt sử ký toàn thư và Bình Ngô đại cáo; Anh Tư, gia đình, cai đội, lời thoại và câu nói của Lê Lợi là hư cấu.
 #povlichsu #POV #lichsuvietnam #lamson #binhngodaicao #lethaito #anhtu
 ```
 
@@ -145,5 +104,4 @@ Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 
 ## Dựng
 
-1. `python3 ../tools/khung_cuoi.py ls-c17-nhu-nuoc-dai-viet-ta-1.mp4`
-2. `python3 ../tools/tiktok.py ls-c17-nhu-nuoc-dai-viet-ta.plan.txt ls-c17-nhu-nuoc-dai-viet-ta.mp4`
+Đặt clip tên `ls-c17-10s-1.mp4` đến `-7.mp4`, rồi: `python3 ../tools/tiktok.py ls-c17-nhu-nuoc-dai-viet-ta.plan.txt ls-c17-nhu-nuoc-dai-viet-ta.mp4`

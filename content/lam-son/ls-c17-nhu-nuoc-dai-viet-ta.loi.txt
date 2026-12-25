@@ -1,0 +1,8 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.8 | giong/tap-18-70s/Canh-1.mp3 | Hết viện binh, Vương Thông xin hòa. Bên thành Đông Quan, hai bên cùng thề: giặc rút, ta không đuổi.
+2 | leloi | 1 | giong/tap-18-70s/Canh-2.mp3 | Cho họ thuyền, cho họ ngựa mà về. Đánh để dân được sống, đâu phải để báo oán.
+3 | tu | 0.6 | giong/tap-18-70s/Canh-3.mp3 | Mười năm em chỉ mong họ đi. Hôm nay họ đi thật, em lại đứng vẫy tay.
+4 | dan | 0.8 | giong/tap-18-70s/Canh-4.mp3 | Năm sau, Lê Lợi lên ngôi. Nguyễn Trãi viết Bình Ngô đại cáo, báo tin cho cả nước.
+5 | dan | 1 | giong/tap-18-70s/Canh-5.mp3 | Như nước Đại Việt ta từ trước, vốn xưng nền văn hiến đã lâu.
+6 | tu | 0.8 | giong/tap-18-70s/Canh-6.mp3 | Em đi lính mười năm. Về đến cổng, chó nhà sủa em như sủa giặc.
+7 | tu | 0.8 | giong/tap-18-70s/Canh-7.mp3 | Ngày trước chỉ được mang ba bát muối. Giờ muối để giữa mâm, ai ăn bao nhiêu thì ăn.
