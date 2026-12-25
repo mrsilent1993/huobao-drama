@@ -87,3 +87,7 @@ Anh chốt: **mỗi tập chính 60 giây = 3 clip × 20 giây.** Đổi độ d
 - Clip 1: vì sao. Clip 2: đánh hoặc việc chính. Clip 3: kết quả, ai thắng ai thua.
 - Clip trận: lời ngắn (câu hô hoặc ý nghĩ của Anh Tư), dứt sớm rồi để tiếng trận.
 - Hai cảnh trong một clip nối bằng cắt thẳng, ghi rõ giây cắt. Ảnh khung đầu của bản 7 dùng lại được.
+
+## 9. File .txt cho tool tạo hàng loạt
+
+Tool của anh nhận mỗi dòng một video, không kèm ảnh. Xuất bằng `python3 tools/xuat_txt.py <tập>.md`, file nằm ở `lam-son/txt/`: 3 dòng, mỗi dòng 20 giây, nhân vật tả bằng chữ, không nhắc `image_N` và không nhắc "cùng chỗ" với clip khác.

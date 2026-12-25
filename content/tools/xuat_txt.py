@@ -1,53 +1,52 @@
 #!/usr/bin/env python3
-"""Xuất prompt từng clip và prompt ảnh từng cảnh của một file kịch bản .md ra các file .txt (kèm zip).
-Dùng: python3 xuat_txt.py <file.md> <tên-bộ>   → content/xuat/txt/<tên-bộ>/ và <tên-bộ>-prompt-txt.zip
+"""Xuất prompt trong file .md thành .txt mỗi dòng một video, không cần ảnh tham chiếu.
+
+    python3 tools/xuat_txt.py lam-son/ls-c13-ruong-lay-tot-dong.md [...]   # ra lam-son/txt/Tap-14-....txt
 """
-import os
-import re
-import sys
-import zipfile
+import os, re, sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-
-
-def main(md, name):
-    s = open(md, encoding="utf-8").read()
-    out = os.path.join(ROOT, "xuat", "txt", name)
-    os.makedirs(out, exist_ok=True)
-    for f in os.listdir(out):
-        os.remove(os.path.join(out, f))
-    canh = []
-    for m in re.finditer(r"## Clip (\d+) · cảnh (\w+)", s):
-        n = int(m.group(1))
-        j = s.index("**Video (Muse)**", m.end())
-        k = s.index("```", j) + 3
-        e = s.index("```", k)
-        open(f"{out}/clip-{n:02d}.txt", "w", encoding="utf-8").write(s[k:e].strip() + "\n")
-        canh.append(f"{n} {m.group(2)}")
-    sec = s[s.index("## Ảnh khung đầu từng cảnh"):s.index("## Clip 1 ")]
-    for m in re.finditer(r"\*\*Cảnh (\w+) · ([^*]+)\*\* \(clip ([^)]*)\)[^\n]*\n```\n(.*?)\n```", sec, re.S):
-        open(f"{out}/anh-canh-{m.group(1)}.txt", "w", encoding="utf-8").write(
-            f"# Cảnh {m.group(1)} · {m.group(2).strip()} · dùng cho clip {m.group(3)}\n{m.group(4).strip()}\n")
-    title = s.splitlines()[0].lstrip("# ").strip()
-    open(f"{out}/00-doc-truoc.txt", "w", encoding="utf-8").write(
-        f"{title} · {len(canh)} clip × 10 giây (Muse)\n\n"
-        "1. Tạo ảnh khung đầu từng cảnh trước (anh-canh-*.txt), mỗi cảnh một lần, dùng chung cho các clip cùng cảnh.\n"
-        "1b. Cảnh có Anh Tư: đính kèm anh_tu_ref.jpg KHI TẠO ẢNH KHUNG ĐẦU (để Anh Tư đúng mặt, đúng áo).\n"
-        "2. Mỗi clip: dán nội dung clip-NN.txt vào Muse, CHỈ đính kèm ảnh khung đầu của cảnh đó. KHÔNG đính kèm anh_tu_ref khi tạo video "
-        "(Muse sẽ chèn nguyên ảnh mẫu vào chỗ chuyển cảnh). Anh Tư đã có sẵn trong ảnh khung đầu nên vẫn giữ đúng mặt.\n"
-        "3. Clip có cọc: đính kèm thêm ảnh cọc mẫu để cọc ra đúng độ to.\n"
-        f"4. Đặt tên file Muse đúng như kịch bản ({name}-1.mp4 …), bỏ vào một thư mục Drive mới rồi gửi link để kiểm tra.\n\n"
-        "Cảnh của từng clip: " + " · ".join(canh) + "\n")
-    # Có cảnh Anh Tư thì bỏ sẵn ảnh mẫu vào gói để đính kèm khi tạo ảnh khung đầu (không đính kèm khi tạo video)
-    if "Anh Tư" in s:
-        import shutil
-        shutil.copy(os.path.join(ROOT, "nhan-vat", "anh_tu_ref.jpg"), os.path.join(out, "anh_tu_ref.jpg"))
-    z = os.path.join(ROOT, "xuat", "txt", f"{name}-prompt-txt.zip")
-    with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
-        for f in sorted(os.listdir(out)):
-            zf.write(os.path.join(out, f), f"{name}/{f}")
-    print(z, len(os.listdir(out)), "file")
+TU = "lean Vietnamese man around 30, tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic, barefoot"
+CAI = "stocky Vietnamese man around 45, weathered face, short greying beard, small topknot under a dark indigo headband, indigo cotton tunic, barefoot"
+LS = "Vietnamese peasant fighters with topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, no metal helmets"
 
 
-if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+def chu(p):
+    p = p.replace(", starting exactly on image_1", "")
+    # mỗi dòng là một video riêng, không được nhắc "cùng chỗ" với video khác
+    for a, b in (("The same mountain pass, early morning after the battle", "A narrow forested mountain pass in north-central Vietnam, early morning after a battle"),
+                 ("The same citadel gate, late morning", "The big dark timber gate of a hill citadel in north-central Vietnam, late morning"),
+                 ("In front of the broken gate of the citadel, sunrise", "In front of the broken gate of a large earth-walled citadel in northern Vietnam, sunrise")):
+        p = p.replace(a, b)
+    p = re.sub(r"(ANH TƯ|Anh Tư) is the same man as image_\d: lean [^.]*?barefoot", lambda m: f"{m[1]} is a {TU}", p)
+    p = re.sub(r"(ANH TƯ|Anh Tư) is the same man as image_\d", lambda m: f"{m[1]} is a {TU}", p)
+    p = re.sub(r"(THE SQUAD LEADER|The squad leader) is the same man as image_\d: stocky[^.]*?barefoot", lambda m: f"{m[1]} is a {CAI}", p)
+    p = re.sub(r"(THE SQUAD LEADER|The squad leader) is the same man as image_\d(, seen from behind[^:.]*): stocky[^.]*", lambda m: f"{m[1]} is a {CAI}{m[2]}", p)
+    p = re.sub(r"(THE SQUAD LEADER|The squad leader) is the same man as image_\d", lambda m: f"{m[1]} is a {CAI}", p)
+    p = p.replace("one Ming soldier like image_4", "one Ming soldier in a wet red quilted coat")
+    p = re.sub(r"(ONE (?:war )?elephant(?: only)?),? like image_\d", r"\1, a grey Asian elephant with a rope harness and one mahout", p)
+    p = re.sub(r"dressed like image_\d", f"{LS}", p) if "Vietnamese peasant fighters" not in p else re.sub(r",? (?:who are )?dressed like image_\d", "", p)
+    p = re.sub(r",? like image_\d", "", p)
+    return re.sub(r"\s+", " ", p).strip()
+
+
+def ten(md):
+    m = re.search(r"tập (\d+): (.*?) \(", md)
+    return m and (int(m[1]), m[2])
+
+
+def ascii_(s):
+    import unicodedata
+    s = unicodedata.normalize("NFD", s.replace("đ", "d").replace("Đ", "D"))
+    return re.sub(r"[^A-Za-z0-9]+", "-", "".join(c for c in s if unicodedata.category(c) != "Mn")).strip("-")
+
+
+for f in sys.argv[1:]:
+    md = open(f).read(); n, t = ten(md)
+    P = re.findall(r"^## Clip \d+.*?\n```\n(.*?)\n```", md, re.S | re.M)
+    L = [f"Cảnh {i}: {chu(p)}" for i, p in enumerate(P, 1)]
+    con = [i for i, x in enumerate(L, 1) if "image_" in x]
+    if con: sys.exit(f"{f}: cảnh {con} còn nhắc ảnh tham chiếu: " + str(re.findall(r".{40}image_\d.{10}", " ".join(L))))
+    d = os.path.join(os.path.dirname(f) or ".", "txt"); os.makedirs(d, exist_ok=True)
+    o = os.path.join(d, f"Tap-{n:02d}-{ascii_(t)}.txt")
+    open(o, "w", encoding="utf-8").write("\n".join(L) + "\n")
+    print(o, len(L), "dòng ·", [len(x) for x in L], "ký tự")
