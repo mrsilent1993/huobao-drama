@@ -91,3 +91,10 @@ Anh chốt: **mỗi tập chính 60 giây = 3 clip × 20 giây.** Đổi độ d
 ## 9. File .txt cho tool tạo hàng loạt
 
 Tool của anh nhận mỗi dòng một video, không kèm ảnh. Xuất bằng `python3 tools/xuat_txt.py <tập>.md`, file nằm ở `lam-son/txt/`: 3 dòng, mỗi dòng 20 giây, nhân vật tả bằng chữ, không nhắc `image_N` và không nhắc "cùng chỗ" với clip khác.
+
+## 10. Cảnh trận phải đông (anh phản hồi 25/12: tập 14 bản đầu quá ít quân)
+
+- Mở prompt bằng quy mô trận đánh; có khối `SCALE`: đông kín từ trước ống kính tới chân trời, không bao giờ là nhóm nhỏ.
+- Clip trận 4–5 cảnh, ít nhất 2 cảnh rộng từ trên cao, mỗi cảnh từ 4 giây. Không viết "một người, rồi mười người", không viết "vài chục người".
+- Cảnh cận cũng phải thấy đám đông phía sau. Tiếng trận và trống lớn lên khi hai quân chạm nhau.
+- Vẫn giữ hình thật: không cháy nổ, không người bay, không mưa tên.

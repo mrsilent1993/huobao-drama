@@ -53,7 +53,7 @@ SHOT 2, 11-20s, bright morning: the camera follows two steps behind the squad le
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: cool dawn in shot 1, clear fresh green morning in shot 2.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
 Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Sau trận Khôi, nghĩa quân kiệt sức, gạo cũng hết. Lê Lợi đành xin giảng hòa, cho quân về ruộng cấy lúa. Người còn băng tay cũng xuống cấy." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
 Under the voice, softly: Water around legs, mud, frogs, a few birds, one small splash. No music.
 ```
@@ -83,7 +83,7 @@ Anh Tư is the same man as image_2: lean Vietnamese man around 30, tanned, small
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: dark blue moonlight, a few small orange fires.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
 Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: the private thought of Anh Tư, a calm, deadpan male voice. It starts at 1.0s, ends before 19s, and says exactly: "Cây mạ em nghiêng, cai phạt canh ruộng cả đêm. Ngày cấy lúa, đêm mài giáo. Giặc hỏi thì em bảo rèn liềm gặt." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
 Under the voice, softly: Stone on iron, frogs, crickets, faint hammering far away. No music.
 ```
@@ -114,7 +114,7 @@ SHOT 2, 8-15s, late afternoon: a ripe rice field. A row of men bends in the rice
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: shot 1 cold grey mist; shot 2 warm late sun on yellow rice.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
 Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Sứ giả mang lễ vật sang trại giặc. Giặc sinh nghi, giữ người không cho về. Cuộc hòa đến đây là hết. Muốn sống thì phải cầm giáo trở lại." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
 Under the voice, softly: Footsteps, creaking poles, the thud of the gate, then wind in dry rice and cloth. No music.
 ```

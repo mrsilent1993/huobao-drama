@@ -53,7 +53,7 @@ SHOT 2, 9-20s, night, inside a thatched tent: close on two hands on a low table 
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: flat grey light, then dark night with one warm oil lamp.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
 Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Nghĩa quân vây thành Trà Lân hai tháng, Cầm Bành vẫn đóng cổng. Đánh thì khổ dân trong thành. Lê Lợi gửi một lá thư: mở cổng thì tha." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
 Under the voice, softly: Wind, crows, a pot lid; then paper, lamp flame, crickets. No music.
 ```
@@ -83,7 +83,7 @@ SHOT 2, 11-15s: from low behind him: he stops in front of the closed gate and ho
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: pale cool morning, brown earth.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
 Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: the private thought of Anh Tư, a calm, deadpan male voice. It starts at 1.0s, ends before 19s, and says exactly: "Cai bảo run thì run trong bụng. Em run trong bụng rồi, mà sao lá thư nó vẫn rung." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
 Under the voice, softly: Bare feet on earth, rattling paper, wind, then spear shafts on stone. No music.
 ```
@@ -114,7 +114,7 @@ The besiegers are Vietnamese peasant fighters, no uniform: topknots, brown or in
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. No flags. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: warm late-morning sun, brown earth.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
 Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 3.0s, ends before 19s, and says exactly: "Cứu binh không tới, Cầm Bành mở cổng ra hàng. Lê Lợi tha cho, nghĩa quân không động tới dân. Một nhà mở cửa, rồi cả phố mở theo." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
 Under the voice, softly: A wooden bar, hinges, spears put down on earth, footsteps, a rooster. No music.
 ```

@@ -53,7 +53,7 @@ SHOT 2, 9-20s, inside a thatched hut: men sit in a circle, half in shadow. On th
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: near-black blue night with tiny orange fires, then warm torchlight on brown soil.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
 Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Hòa đã vỡ, ở lại núi thì bị vây. Nguyễn Chích bàn: vào Nghệ An, đất rộng người đông. Nhưng phải hạ thành Đa Căng trước đã." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
 Under the voice, softly: Mountain wind, cloth, then torches burning, the knock of the stone on soil. Very quiet slow war drums far underneath.
 ```
@@ -70,30 +70,28 @@ Vertical 9:16, photorealistic frame from a historical war film shot on location,
 
 ## Clip 2 · Phá thành Đa Căng (20 giây)
 
-File Muse: `ls-c8-v10-2.mp4` · Ảnh khung đầu: `ls-c8-v7-3-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** "Thành Đa Căng · năm 1424" 0.5-3.3s
+File Muse: `ls-c8-v10-2.mp4` · Ảnh khung đầu: `ls-c8-v7-3-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** "Thành Đa Căng · năm 1424" 0.5-4.0s
 
 ```
-Vertical 9:16 video, 20 seconds, starting exactly on image_1. A large Ming earth-walled citadel in northern Vietnam just before dawn, then first light. Six shots with hard cuts.
+Vertical 9:16 video, 20 seconds, starting exactly on image_1. An enormous battle filmed like a big-budget historical epic, thousands of soldiers in frame. A large Ming earth-walled citadel in northern Vietnam just before dawn, then first light. Four shots, hard cuts at 5.0s, 10.0s and 15.0s.
 
 ANH TƯ is the same man as image_2. ATTACKERS: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, crossbows, round rattan shields, no metal helmets, like image_3, a few plain indigo flags. DEFENDERS: Ming soldiers: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue, like image_4, plain dark-red flags.
 SIEGE RULE - VERY IMPORTANT: until the gate breaks at 10s every attacker is OUTSIDE and below the walls; only defenders are on top. The walls are about five times a man's height.
-REAL PHYSICS - VERY IMPORTANT: people have weight; they slip, tire, hesitate and bump into each other. Wood bends, shields are pushed back, mud and water stick to clothes. Crossbow bolts are few, fast and hard to see and hit shields, earth or trees; never a sky full of arrows. No explosion, no fireball, no flying bodies. Hundreds of real men are seen close and at middle distance, unevenly spaced, each doing something different; the rest fade into dust and distance. Falls only in wide shots, no wounds, no blood.
+SCALE - VERY IMPORTANT: thousands of men on each side. Every wide shot is packed with people from the foreground to the horizon: men close to the lens, dense crowds behind them, more crowds fading into mist and dust. Never a small group, never an empty field; even in close shots the background is full of moving men. REAL PHYSICS: people have weight, slip and bump into each other, each man moves differently. Few crossbow bolts. No explosion, no fireball, no flying bodies, no wounds, no blood.
 
-0-3.3s: from high above, the whole square citadel with its wide moat and one big gatehouse. Outside, groups of men with torches run unevenly toward the gate.
-3.3-7s: low behind a stocky man in a dark indigo headband, seen from behind, at the edge of the moat. He swings his arm toward the gate. Men let long bamboo bridges fall across the water; about thirty men carry a heavy log over, others hold shields above them; stones splash into the moat.
-7-10.5s: from behind the men with the log. They hit the gate, step back, hit it again; the bar breaks, one gate leaf drops off its hinge. Men squeeze through the gap.
-10.5-13.5s: from the top of the wall, looking down: our men come out of the gate and spread through the wide yard; the red ranks give ground in some places and hold in others. One roof burns with grey smoke.
-13.5-16.5s: handheld beside Anh Tư: he pushes a spear aside with his shield, leans his shoulder into a Ming shield, slips on the mud; a comrade pulls him up and they go on.
-16.5-20s: a broad earth ramp to the top of the wall. Fighters climb it shoulder to shoulder, shields in front. At the top the red line loosens and men turn to run.
+0-5s, aerial, moving forward over the plain: the whole square citadel with its wide moat and one big gatehouse. Thousands of attackers with torches stream toward the gate side from the whole width of the plain, dense dark crowds with only narrow gaps, back to the horizon. The top of the wall is packed with soldiers in red.
+5-10s: low behind a stocky man in a dark indigo headband, seen from behind, at the edge of the moat. He swings his arm toward the gate. The bank is packed with men on both sides as far as we can see. Long bamboo bridges fall across the water; about sixty men run a heavy log over, a roof of shields above them; stones splash into the moat. The log hits, hits again, and the gate leaf breaks inward.
+10-15s: from the top of the gatehouse inside, looking down: a flood of our men pours through the gate and fills the yard from side to side, hundreds more pushing in behind them. They crash into deep ranks of red shields; the red ranks bend and slide back. Anh Tư is in the front row, shoulder against his shield.
+15-20s, aerial, sweeping along the wall: fighting everywhere at once, in the yard, on the earth ramps and along the whole length of the wall, thousands of men; one roof burns with grey smoke; on the far side the red crowd begins to run.
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: dark blue before dawn with orange torches, then grey-blue first light.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
-Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a loud, firm, mature male sergeant, heard but his mouth is never seen. It starts at 3.3s, ends before 10s, and says exactly: "Phá cổng! Bắc cầu qua hào! Giữ khiên cho chắc! Cổng vỡ là tràn vào theo tao!" The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
-Under the voice, softly: Running feet, planks falling, the log hitting wood, splitting timber, shields knocking. Very quiet slow war drums far underneath.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a loud, firm, mature male sergeant, heard but his mouth is never seen. It starts at 5.0s, ends before 12s, and says exactly: "Phá cổng! Bắc cầu qua hào! Giữ khiên cho chắc! Cổng vỡ là tràn vào theo tao!" The line is said once. No other words in any language, no singing. Nobody on screen mouths the line; the crowds only roar without words.
+Soft under the voice, then loud and full as soon as the line ends: Running feet, planks falling, the log hitting wood, splitting timber, shields knocking. Deep war drums start quietly and become powerful when the two armies meet.
 ```
 
-**Lời trong clip này:** Cai đội, vào ở giây 3.3: *Phá cổng! Bắc cầu qua hào! Giữ khiên cho chắc! Cổng vỡ là tràn vào theo tao!*
+**Lời trong clip này:** Cai đội, vào ở giây 5.0: *Phá cổng! Bắc cầu qua hào! Giữ khiên cho chắc! Cổng vỡ là tràn vào theo tao!*
 
 ## Ảnh khung đầu clip 3: `ls-c8-v7-5-dau.png`
 
@@ -119,7 +117,7 @@ Anh Tư is the same man as image_2: lean Vietnamese man around 30, tanned, small
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: soft early sun, thin smoke, brown earth.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
 Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Nghĩa quân toàn thắng, hạ được thành Đa Căng. Tướng giặc bỏ thành chạy trốn. Đường vào Nghệ An đã mở. Từ nay, nghĩa quân có chỗ để đi." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
 Under the voice, softly: Stone on iron, tired voices without words, cloth in the wind, birds. Very quiet slow war drums far underneath.
 ```
@@ -133,7 +131,7 @@ Clip nào hình đẹp mà giọng sai thì không cần tạo lại: tắt ti�
 | Clip | Ai nói | Vào ở giây | File | Câu |
 |---|---|---|---|---|
 | 1 | Người dẫn chuyện | 1.0 | `giong/ls-c8-1.mp3` | Hòa đã vỡ, ở lại núi thì bị vây. Nguyễn Chích bàn: vào Nghệ An, đất rộng người đông. Nhưng phải hạ thành Đa Căng trước đã. |
-| 2 | Cai đội | 3.3 | `giong/ls-c8-2.mp3` | Phá cổng! Bắc cầu qua hào! Giữ khiên cho chắc! Cổng vỡ là tràn vào theo tao! |
+| 2 | Cai đội | 5.0 | `giong/ls-c8-2.mp3` | Phá cổng! Bắc cầu qua hào! Giữ khiên cho chắc! Cổng vỡ là tràn vào theo tao! |
 | 3 | Người dẫn chuyện | 1.0 | `giong/ls-c8-3.mp3` | Nghĩa quân toàn thắng, hạ được thành Đa Căng. Tướng giặc bỏ thành chạy trốn. Đường vào Nghệ An đã mở. Từ nay, nghĩa quân có chỗ để đi. |
 
 **Prompt giọng** (dán vào công cụ đọc khác nếu anh không dùng file có sẵn; phía sau dấu hai chấm là câu cần đọc):

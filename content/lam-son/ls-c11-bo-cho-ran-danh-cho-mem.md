@@ -47,7 +47,7 @@ File Muse: `ls-c11-v10-1.mp4` · Ảnh khung đầu: `ls-c11-v7-1-dau.png` · Đ
 Vertical 9:16 video, 20 seconds, starting exactly on image_1. Central Vietnam near the sea, clear daylight. Four shots, hard cuts at 9.0s, 12.0s and 16.0s.
 
 OURS: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, crossbows, round rattan shields, no metal helmets, like image_2, a few plain indigo flags. MING: Ming soldiers: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue, like image_3, plain dark-red flags.
-REAL PHYSICS - VERY IMPORTANT: people have weight; they slip, tire, hesitate and bump into each other. Wood bends, shields are pushed back, mud and water stick to clothes. Crossbow bolts are few, fast and hard to see and hit shields, earth or trees; never a sky full of arrows. No explosion, no fireball, no flying bodies. Hundreds of real men are seen close and at middle distance, unevenly spaced, each doing something different; the rest fade into dust and distance. Falls only in wide shots, no wounds, no blood.
+SCALE - VERY IMPORTANT: thousands of men on each side. Every wide shot is packed with people from the foreground to the horizon: men close to the lens, dense crowds behind them, more crowds fading into mist and dust. Never a small group, never an empty field; even in close shots the background is full of moving men. REAL PHYSICS: people have weight, slip and bump into each other, each man moves differently. Few crossbow bolts. No explosion, no fireball, no flying bodies, no wounds, no blood.
 
 SHOT 1, 0-9s, aerial: the camera flies along the outside of a long citadel wall crowded with soldiers in red, piles of stones, cooking smoke. It passes the corner bastion, turns and drops toward the plain, where a long marching column of our men takes the road along the coast between white dunes and open sea.
 SHOT 2, 9-12s, a sandy plain: inside our front rank. The red front rank runs in and the shields meet; men on both sides lean their full weight, feet dig into the sand.
@@ -56,9 +56,9 @@ SHOT 4, 16-20s, from a dune: our line turns and runs toward a wide belt of tall 
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: clear daylight, red coats, white sand, green reeds.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
-Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Giặc dồn quân giữ thành lớn, phía nam ít quân. Lê Lợi đánh chỗ mềm trước. Gặp giặc, ta đánh một hiệp rồi giả thua, nhử chúng ra bờ sông." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
-Under the voice, softly: Wind and marching feet, then shields knocking together, sand, breath. Very quiet slow war drums far underneath.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Giặc dồn quân giữ thành lớn, phía nam ít quân. Lê Lợi đánh chỗ mềm trước. Gặp giặc, ta đánh một hiệp rồi giả thua, nhử chúng ra bờ sông." The line is said once. No other words in any language, no singing. Nobody on screen mouths the line; the crowds only roar without words.
+Soft under the voice, then loud and full as soon as the line ends: Wind and marching feet, then shields knocking together, sand, breath. Deep war drums start quietly and become powerful when the two armies meet.
 ```
 
 **Lời trong clip này:** Người dẫn chuyện, vào ở giây 1.0: *Giặc dồn quân giữ thành lớn, phía nam ít quân. Lê Lợi đánh chỗ mềm trước. Gặp giặc, ta đánh một hiệp rồi giả thua, nhử chúng ra bờ sông.*
@@ -76,23 +76,21 @@ Vertical 9:16, photorealistic frame from a historical war film shot on location,
 File Muse: `ls-c11-v10-2.mp4` · Ảnh khung đầu: `ls-c11-v7-3-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `voi_chien_sheet.png` · **Chữ hậu kỳ:** không
 
 ```
-Vertical 9:16 video, 20 seconds, starting exactly on image_1. A river with sandbanks and tall reeds, midday, central Vietnam. Six shots with hard cuts.
+Vertical 9:16 video, 20 seconds, starting exactly on image_1. An enormous battle filmed like a big-budget historical epic, thousands of soldiers in frame. A river with sandbanks and tall reeds, midday, central Vietnam. Four shots, hard cuts at 4.5s, 9.0s and 14.0s.
 
 ANH TƯ is the same man as image_2. OURS: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, crossbows, round rattan shields, no metal helmets, like image_3. MING: Ming soldiers: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue, like image_4. ONE war elephant only, like image_5.
-REAL PHYSICS - VERY IMPORTANT: people have weight; they slip, tire, hesitate and bump into each other. Wood bends, shields are pushed back, mud and water stick to clothes. Crossbow bolts are few, fast and hard to see and hit shields, earth or trees; never a sky full of arrows. No explosion, no fireball, no flying bodies. Hundreds of real men are seen close and at middle distance, unevenly spaced, each doing something different; the rest fade into dust and distance. Falls only in wide shots, no wounds, no blood.
+SCALE - VERY IMPORTANT: thousands of men on each side. Every wide shot is packed with people from the foreground to the horizon: men close to the lens, dense crowds behind them, more crowds fading into mist and dust. Never a small group, never an empty field; even in close shots the background is full of moving men. REAL PHYSICS: people have weight, slip and bump into each other, each man moves differently. Few crossbow bolts. No explosion, no fireball, no flying bodies, no wounds, no blood.
 
-0-3.5s: the running Ming soldiers slow down between two walls of reeds and look around, water over their ankles.
-3.5-6.5s: the elephant walks out of the reeds fast, pushing the stems flat, water splashing around its legs. On both banks men stand up from the reeds behind it.
-6.5-9.5s: both sides meet in knee-deep water. Men push with shields, lose their footing, get up soaked.
-9.5-13s: handheld beside Anh Tư: he blocks a spear shaft with his shield, it breaks, he falls to one knee in the current, wipes his eyes and moves forward with the others.
-13-17s: from high above: our men come from both banks and close in on the crowd in red; one side stays open and the soldiers in red run out through it across the plain.
-17-20s: in the river near the elephant: our men stand soaked and out of breath, shields hanging, and watch the last red coats disappear.
+0-4.5s: thousands of soldiers in red run down into the wide river between two walls of reeds, a packed crowd from bank to bank and far back up the shore; the front slows down, water over their ankles, looking around.
+4.5-9s: the elephant walks out of the reeds fast, pushing the stems flat, water splashing around its legs. Behind it and on both banks, for hundreds of metres, men stand up out of the reeds, row behind row, thousands of them, with one roar.
+9-14s, handheld beside Anh Tư in knee-deep water inside a dense crowd: shields crash together along the whole river, spray everywhere, men lose their footing and get up soaked; his spear shaft breaks, he pushes on with his shield together with the men around him.
+14-20s, aerial, moving along the river: the water is full of fighting men for its whole visible length. Our men close in from both banks; the great red crowd breaks and runs out across the plain, leaving flags and shields in the water.
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: bright sun on brown water, green reeds.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
-Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a loud, firm, mature male sergeant, heard but his mouth is never seen. It starts at 0.5s, ends before 5s, and says exactly: "Chờ chúng xuống hết dưới nước đã! Nào, xông ra!" The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
-Under the voice, softly: Quiet water, then reeds breaking, the elephant, splashing, wood on wood. Very quiet slow war drums far underneath.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a loud, firm, mature male sergeant, heard but his mouth is never seen. It starts at 0.5s, ends before 5s, and says exactly: "Chờ chúng xuống hết dưới nước đã! Nào, xông ra!" The line is said once. No other words in any language, no singing. Nobody on screen mouths the line; the crowds only roar without words.
+Soft under the voice, then loud and full as soon as the line ends: Quiet water, then reeds breaking, the elephant, splashing, wood on wood. Deep war drums start quietly and become powerful when the two armies meet.
 ```
 
 **Lời trong clip này:** Cai đội, vào ở giây 0.5: *Chờ chúng xuống hết dưới nước đã! Nào, xông ra!*
@@ -120,7 +118,7 @@ SHOT 3, 10-20s, sunset, a road beside the dunes: close, Anh Tư ties a red cord 
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: late sun, blue-green sea, brown sails, then warm sunset.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
 Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Hơn bảy mươi chiến thuyền vượt biển tới, thủy bộ cùng đánh. Phía nam về tay nghĩa quân, thêm mấy vạn người. Giờ đủ sức tiến ra Bắc." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
 Under the voice, softly: Wind in sails, creaking hulls, surf, splashing, then many feet. Very quiet slow war drums far underneath.
 ```

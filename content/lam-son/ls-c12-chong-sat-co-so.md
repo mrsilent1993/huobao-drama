@@ -54,7 +54,7 @@ SHOT 3, 13-20s: the squad leader raises one arm and stops; men beside him stop t
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: grey sky, wet green, dull red, then dull yellow-grey fields.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
 Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Nghĩa quân đang thắng lớn ngoài Bắc. Vương Thông đem năm vạn quân sang cứu Đông Quan. Đến Cổ Sở, giặc bỗng bỏ chạy, vứt khiên đầy đồng." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
 Under the voice, softly: Boots in mud, wheels, oxen; then running and breath; then only wind. Very quiet slow war drums far underneath.
 ```
@@ -74,22 +74,22 @@ Vertical 9:16, photorealistic frame from a historical war film shot on location,
 File Muse: `ls-c12-v10-2.mp4` · Ảnh khung đầu: `ls-c12-v7-3-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png`, `voi_chien_sheet.png` · **Chữ hậu kỳ:** không
 
 ```
-Vertical 9:16 video, 20 seconds, starting exactly on image_1. A dry harvested rice field in front of a bamboo-fenced Ming camp, grey afternoon, northern Vietnam. Five shots with hard cuts.
+Vertical 9:16 video, 20 seconds, starting exactly on image_1. An enormous battle filmed like a big-budget historical epic, thousands of soldiers in frame. A dry harvested rice field in front of a bamboo-fenced Ming camp, grey afternoon, northern Vietnam. Five shots, hard cuts at 3.5s, 7.0s, 12.0s and 16.0s.
 
 ANH TƯ is the same man as image_2. OURS: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, crossbows, round rattan shields, no metal helmets, like image_3. MING: Ming soldiers: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue, like image_4. ONE war elephant only, like image_5, never shown wounded.
-REAL PHYSICS - VERY IMPORTANT: people have weight; they slip, tire, hesitate and bump into each other. Wood bends, shields are pushed back, mud and water stick to clothes. Crossbow bolts are few, fast and hard to see and hit shields, earth or trees; never a sky full of arrows. No explosion, no fireball, no flying bodies. Hundreds of real men are seen close and at middle distance, unevenly spaced, each doing something different; the rest fade into dust and distance. Falls only in wide shots, no wounds, no blood.
+SCALE - VERY IMPORTANT: thousands of men on each side. Every wide shot is packed with people from the foreground to the horizon: men close to the lens, dense crowds behind them, more crowds fading into mist and dust. Never a small group, never an empty field; even in close shots the background is full of moving men. REAL PHYSICS: people have weight, slip and bump into each other, each man moves differently. Few crossbow bolts. No explosion, no fireball, no flying bodies, no wounds, no blood.
 
-0-3.5s: ground level: the elephant's front foot comes down on a flat woven bamboo shield; the strips bend and crack. In the straw under the next shield short black iron spikes are visible.
-3.5-6.5s: the elephant stops, pulls the foot back, lifts its trunk and trumpets. The mahout holds on to the rope and leans to calm it. The men behind run into each other.
-6.5-10s: wide: soldiers in red get up from ditches, from behind straw stacks and from the camp fence on three sides, many of them, and run in.
-10-15s: handheld beside Anh Tư: he and the men around him close their rattan shields together in front of the elephant. Spears knock against the shields, the line is pushed back, one man replaces another.
-15-20s: from high above: the soldiers in red have closed three sides around our men; on the open side our men move out together, step by step, with the elephant in the middle.
+0-3.5s: ground level: the elephant's front foot comes down on a flat woven bamboo shield; the strips bend and crack. In the straw under the next shield short black iron spikes are visible. Behind the foot, hundreds of our men fill the field.
+3.5-7s: the elephant stops, pulls the foot back, lifts its trunk and trumpets above a dense crowd of our men; the mahout leans to calm it; the rows behind run into each other.
+7-12s, aerial, rising: thousands of soldiers in red get up from long ditches, from behind straw stacks and out of the camp gates on three sides at once and pour across the field like a closing ring, flags and spears back to the horizon.
+12-16s, handheld beside Anh Tư: hundreds of men lock their rattan shields into a long wall around the elephant. Deep red ranks crash against it, spears knock on shields, the wall is pushed back, bends and holds.
+16-20s, from high above: a great circle of shields with the elephant in the middle moves step by step through the open side, the field around it covered with red on three sides.
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: dull dusty light, dark red coats.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
-Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a loud, firm, mature male sergeant, heard but his mouth is never seen. It starts at 3.5s, ends before 11s, and says exactly: "Dưới khiên là chông sắt! Giữ lấy con voi! Khép khiên lại, lui từng bước!" The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
-Under the voice, softly: Cracking bamboo, the elephant, one gong, spears on shields. Very quiet slow war drums far underneath.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a loud, firm, mature male sergeant, heard but his mouth is never seen. It starts at 3.5s, ends before 11s, and says exactly: "Dưới khiên là chông sắt! Giữ lấy con voi! Khép khiên lại, lui từng bước!" The line is said once. No other words in any language, no singing. Nobody on screen mouths the line; the crowds only roar without words.
+Soft under the voice, then loud and full as soon as the line ends: Cracking bamboo, the elephant, one gong, spears on shields. Deep war drums start quietly and become powerful when the two armies meet.
 ```
 
 **Lời trong clip này:** Cai đội, vào ở giây 3.5: *Dưới khiên là chông sắt! Giữ lấy con voi! Khép khiên lại, lui từng bước!*
@@ -117,7 +117,7 @@ SHOT 3, 15.5-20s, close, camera still: the spike lies on the wet mud, tilts, and
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: dark blue-grey rain, small orange torches far away, then black night and wet mud.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
 Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Trúng bẫy của giặc, nghĩa quân thua trận, lui về Cao Bộ. Nhưng Lý Triện biết giặc sẽ đuổi theo, nên chọn sẵn ruộng lầy Tốt Động để chờ." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
 Under the voice, softly: Rain, feet in mud, breathing, a low sound from the elephant, far thunder, a small wet thud. Very quiet slow war drums far underneath.
 ```

@@ -1,4 +1,4 @@
 # số clip | giọng | giây bắt đầu | file mp3 | câu
 1 | dan | 1.0 | giong/ls-c8-1.mp3 | Hòa đã vỡ, ở lại núi thì bị vây. Nguyễn Chích bàn: vào Nghệ An, đất rộng người đông. Nhưng phải hạ thành Đa Căng trước đã.
-2 | cai | 3.3 | giong/ls-c8-2.mp3 | Phá cổng! Bắc cầu qua hào! Giữ khiên cho chắc! Cổng vỡ là tràn vào theo tao!
+2 | cai | 5.0 | giong/ls-c8-2.mp3 | Phá cổng! Bắc cầu qua hào! Giữ khiên cho chắc! Cổng vỡ là tràn vào theo tao!
 3 | dan | 1.0 | giong/ls-c8-3.mp3 | Nghĩa quân toàn thắng, hạ được thành Đa Căng. Tướng giặc bỏ thành chạy trốn. Đường vào Nghệ An đã mở. Từ nay, nghĩa quân có chỗ để đi.

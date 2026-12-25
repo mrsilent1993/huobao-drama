@@ -53,7 +53,7 @@ SHOT 2, 9-20s, night, back in the near camp: two men put more wood on a large ca
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: pale mist and green hills, then dark night with ordinary orange firelight.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
 Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Giặc kéo đại quân tới Khả Lưu, chặn đường vào Nghệ An. Lê Lợi cho đốt lửa thật nhiều, còn quân thì lặng lẽ vào núi, đặt phục." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
 Under the voice, softly: Wind, water, distant horses, then fires crackling and bare feet on leaves. Very quiet slow war drums far underneath.
 ```
@@ -73,23 +73,21 @@ Vertical 9:16, photorealistic frame from a historical film shot on location, fir
 File Muse: `ls-c9-v10-2.mp4` · Ảnh khung đầu: `ls-c9-v7-3-dau.png` · Đính kèm: `anh_tu_ref.png`, `lam_son_quan_sheet.png`, `minh_quan_sheet.png` · **Chữ hậu kỳ:** "Ải Bồ" 4.0-7.5s
 
 ```
-Vertical 9:16 video, 20 seconds, starting exactly on image_1. A narrow forested mountain pass, first light, north-central Vietnam. Six shots with hard cuts.
+Vertical 9:16 video, 20 seconds, starting exactly on image_1. An enormous battle filmed like a big-budget historical epic, thousands of soldiers in frame. A narrow forested mountain pass, first light, north-central Vietnam. Four shots, hard cuts at 7.5s, 12.0s and 16.0s.
 
 ANH TƯ is the same man as image_2: lean Vietnamese man around 30, tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic, barefoot, mud on his face, mouth closed. OURS: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, crossbows, round rattan shields, no metal helmets, like image_3. ON THE ROAD: Ming soldiers: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue, like image_4.
-REAL PHYSICS - VERY IMPORTANT: people have weight; they slip, tire, hesitate and bump into each other. Wood bends, shields are pushed back, mud and water stick to clothes. Crossbow bolts are few, fast and hard to see and hit shields, earth or trees; never a sky full of arrows. No explosion, no fireball, no flying bodies. Hundreds of real men are seen close and at middle distance, unevenly spaced, each doing something different; the rest fade into dust and distance. Falls only in wide shots, no wounds, no blood.
+SCALE - VERY IMPORTANT: thousands of men on each side. Every wide shot is packed with people from the foreground to the horizon: men close to the lens, dense crowds behind them, more crowds fading into mist and dust. Never a small group, never an empty field; even in close shots the background is full of moving men. REAL PHYSICS: people have weight, slip and bump into each other, each man moves differently. Few crossbow bolts. No explosion, no fireball, no flying bodies, no wounds, no blood.
 
-0-5s: he lies still among wet ferns on the steep slope, watching the road below. Far beyond the pass, dark smoke rises.
-5-8.5s: past his shoulder: soldiers in red come into the pass in a long hurried column and slow down, looking up at the ferns. Beside him more hidden men become visible, crossbows ready.
-8.5-11s: from the road: men stand up out of the ferns on both slopes, first a few near us, then everywhere up to the trees, and shout.
-11-13.5s: from behind three crossbowmen on the slope: they shoot, bend down and pull the strings back with their feet. Below, soldiers lift their shields and crowd together.
-13.5-16.5s: handheld downhill beside Anh Tư: ferns hit the camera, he slides on wet earth, catches a branch, runs on, and pushes with his shield into the side of the column together with ten others.
-16.5-20s: from the cliff top: the long column is cut into separate groups. Its rear turns and runs back out of the pass, leaving shields on the road.
+0-7.5s: past his shoulder as he lies still among wet ferns high on the slope: the pass below is filled from wall to wall by an enormous column of soldiers in red, thousands of men, horses and flags, still pouring in from the far end. Along the slope beside him line after line of hidden men lies in the ferns, crossbows ready.
+7.5-12s, from the road looking up, camera rising: both mountainsides stand up at once, thousands of men from the ferns at the roadside up to the ridge line, spears and indigo flags, one huge roar.
+12-16s, handheld, running downhill beside Anh Tư inside a dense crowd: ferns whip past, men slip on wet earth and run on, hundreds in front, beside and behind; they smash into the side of the red column with their shields.
+16-20s, aerial, flying along the pass: two avalanches of men hit the long red column at the same time along its whole length and cut it into pieces; its rear turns and runs, leaving shields and flags on the road.
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: cold green dawn, dull red coats, brown road.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
-Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: the private thought of Anh Tư, a calm, deadpan male voice. It starts at 1.0s, ends before 8.5s, and says exactly: "Giặc tưởng ta bỏ trại, đuổi theo kìa. Nằm yên, chờ nó vào hết khe núi." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
-Under the voice, softly: Dripping leaves and many hurried feet; then shouting, crossbow strings, shields, running. Very quiet slow war drums far underneath.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: the private thought of Anh Tư, a calm, deadpan male voice. It starts at 1.0s, ends before 8s, and says exactly: "Giặc tưởng ta bỏ trại, đuổi theo kìa. Nằm yên, chờ nó vào hết khe núi." The line is said once. No other words in any language, no singing. Nobody on screen mouths the line; the crowds only roar without words.
+Soft under the voice, then loud and full as soon as the line ends: Dripping leaves and many hurried feet; then shouting, crossbow strings, shields, running. Deep war drums start quietly and become powerful when the two armies meet.
 ```
 
 **Lời trong clip này:** Anh Tư (nghĩ thầm), vào ở giây 1.0: *Giặc tưởng ta bỏ trại, đuổi theo kìa. Nằm yên, chờ nó vào hết khe núi.*
@@ -118,7 +116,7 @@ The men are Vietnamese peasant fighters, no uniform: topknots, brown or indigo h
 
 LOOK: photorealistic, like raw footage from a historical film shot on location with real actors and real objects; 35mm lens, natural light, normal speed, slight handheld movement, real skin, sweat, dirt and worn cloth, natural colours. Vietnam, early 15th century, not Chinese or Japanese. Plain cloth flags with no writing. No text, no letters, no watermark, no modern objects, no children. AVOID: slow motion, light beams, glow, painterly or video-game look, perfect symmetry, copied faces. COLOUR: soft morning light, thin dust, small fires.
 
-SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. The picture is already fully described above. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
+SOUND ONLY - VERY IMPORTANT: this last part is the soundtrack, not the picture. Do not illustrate the words of the voice: no extra person, object, place or event may appear because of them.
 Voice, VIETNAMESE ONLY, Northern Vietnamese accent, clear correct tones, normal pace: a deep, calm, serious male documentary narrator who is never seen. It starts at 1.0s, ends before 19s, and says exactly: "Giặc lọt vào ổ phục, tan vỡ ở Bồ Ải. Nghĩa quân thắng lớn. Giặc lui về cố thủ thành Nghệ An. Mấy đống lửa bên sông vẫn còn ấm." The line is said once. No other words in any language, no singing. All lips on screen stay closed or out of sight.
 Under the voice, softly: Tired shouting without words, wind, then river and faint fire. Very quiet slow war drums far underneath.
 ```
