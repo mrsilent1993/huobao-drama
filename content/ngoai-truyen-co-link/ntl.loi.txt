@@ -1,0 +1,4 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | tu | 1.0 | giong/ntl-1.mp3 | Em canh nồi cơm mà ngủ quên, cháy vàng cả đáy. Cai cạo một miếng, nhai thử. Từ hôm đó, cai bắt em ngày nào cũng ngủ quên.
+2 | tu | 1.0 | giong/ntl-2.mp3 | Cai cho mắc võng, ngủ cho êm. Em nằm xuống, hai cây tre cúi chào em. Cai nặng hơn, tre chào sát đất.
+3 | tu | 1.0 | giong/ntl-3.mp3 | Cai dặn nằm phục, cấm nhúc nhích. Con muỗi đậu ngay trán cai. Em nghĩ mãi: giữ lệnh, hay cứu cai? Em chọn cứu cai.
