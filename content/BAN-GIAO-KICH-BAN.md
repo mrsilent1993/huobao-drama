@@ -24,8 +24,8 @@ Phiên này lo **kịch bản và prompt**. Phiên cũ ("Ghép và chỉnh video
 | 14 | Có đủ bản 8, 10, 15, 30 giây. **Anh đã tạo clip thật từ bản 5 clip × 10 giây** (`lam-son/txt-10s/`), kết quả tốt |
 | 15 | Bản 5 clip × 10 giây (`lam-son/txt-10s/`, mp3 ở `lam-son/giong/tap-15-10s/`), chưa có clip thật |
 | 16 | Bản 7 clip × 10 giây = 70 giây (`lam-son/txt-10s/`, mp3 ở `lam-son/giong/tap-16-70s/`), chưa có clip thật |
-| 17 | Bản 7 clip × 10 giây = 70 giây (`lam-son/txt-10s/`, mp3 mới có cảnh 1), chưa có clip thật |
-| 18 | Bản 7 clip × 10 giây = 70 giây (`lam-son/txt-10s/`), mp3 chưa đọc, chưa có clip thật |
+| 17 | Bản 7 clip × 10 giây = 70 giây (`lam-son/txt-10s/`, mp3 đủ 7 cảnh ở `lam-son/giong/tap-17-70s/`; câu dẫn dùng bản `-ban-2`) |
+| 18 | Bản 7 clip × 10 giây = 70 giây (`lam-son/txt-10s/`), mp3 đủ 7 cảnh ở `lam-son/giong/tap-18-70s/` |
 | Trailer | Bản 4 clip × 10 giây = 40 giây (`lam-son/txt-10s/`), chờ anh duyệt; mp3 chưa đọc |
 
 Tập nhỏ: **anh chốt 25/12: mỗi tập 2 clip × 20 giây = 40 giây**, 8 giây đầu là người dẫn kể bối cảnh sát với tập tối, còn lại là đối đáp cai đội và Anh Tư. Lời và hình theo bản anh sửa `lam-son/KICH-BAN-18-TAP-NHO-ANH-SUA.md`. Đã có prompt tập nhỏ 2, 3, 4, 5 ở `lam-son/txt-20s/` (mẫu `tools/mau-prompt/nho-03-05-20s.py`). Tập nhỏ 1 còn bản 3 × 10 giây, cần viết lại; tập nhỏ 6–18 chưa có prompt.
