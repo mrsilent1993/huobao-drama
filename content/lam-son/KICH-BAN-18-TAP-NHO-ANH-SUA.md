@@ -232,7 +232,7 @@ Anh Tư: Dạ, thế cai ngủ thì ai ném cai ạ?</td>
 <td>3</td>
 <td>Anh Tư ngủ gật đổ sang bên, kéo cả cai đội ùm xuống suối nông. Hai người ngồi dậy ướt sũng, nhìn nhau.</td>
 <td>Cai đội: Thằng Tư! Mày buộc dây làm gì!<br />
-Anh Tư: Dạ, để có ướt thì ướt cùng nhau.</td>
+Anh Tư: Dạ, cai bảo ngủ gật thì xuống suối, em làm đúng lệnh mà.</td>
 </tr>
 </tbody>
 </table>
