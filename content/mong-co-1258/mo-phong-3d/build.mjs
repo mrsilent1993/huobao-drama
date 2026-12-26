@@ -1,0 +1,5 @@
+import { build, context } from 'esbuild'; import fs from 'fs';
+fs.mkdirSync('dist/fonts', { recursive: true }); const F = 'node_modules/@fontsource/';
+for (const [a, b] of [['be-vietnam-pro/files/be-vietnam-pro-vietnamese-600', 'bvp-600-v'], ['be-vietnam-pro/files/be-vietnam-pro-latin-600', 'bvp-600-l'], ['be-vietnam-pro/files/be-vietnam-pro-vietnamese-800', 'bvp-800-v'], ['be-vietnam-pro/files/be-vietnam-pro-latin-800', 'bvp-800-l'], ['jetbrains-mono/files/jetbrains-mono-vietnamese-600', 'jbm-600-v'], ['jetbrains-mono/files/jetbrains-mono-latin-600', 'jbm-600-l']]) fs.copyFileSync(`${F}${a}-normal.woff2`, `dist/fonts/${b}.woff2`);
+fs.copyFileSync('index.html', 'dist/index.html'); const o = { entryPoints: ['src/main.js'], bundle: true, minify: true, format: 'esm', outfile: 'dist/app.js' };
+if (process.argv.includes('--serve')) { const c = await context(o); await c.watch(); const s = await c.serve({ servedir: 'dist', port: 5173 }); console.log(`http://localhost:${s.port}`); } else await build(o);
