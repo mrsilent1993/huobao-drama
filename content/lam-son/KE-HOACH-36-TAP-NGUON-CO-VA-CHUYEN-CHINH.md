@@ -1,6 +1,6 @@
 # Lam Sơn · 36 tập: trưa kể nguồn cơn, tối vào chuyện chính (bản xem trước, 26/12/2026)
 
-**Chờ anh duyệt. Chưa viết lại prompt nào theo bảng này.**
+**Anh duyệt 26/12/2026, dặn thêm: quân vẫn đông nhưng giãn ra, phải hoành tráng, hào hùng. Đã viết: cặp 1, 2, 3 (`BA-CAP-TAP-DAU.md`).**
 
 ## Cách chia
 
@@ -12,8 +12,8 @@
 
 | Clip | Việc | Hình lớn |
 |---|---|---|
-| 1 | Giặc đông cỡ nào | Bay cao, quân kín đường tới chân trời |
-| 2 | Ta bày thế gì | Lướt dọc sườn núi hoặc bờ sông, quân ta nằm kín |
+| 1 | Giặc đông cỡ nào | Bay cao, nhiều toán quân giãn qua thung lũng, toán xa nhỏ dần trong sương |
+| 2 | Ta bày thế gì | Lướt dọc sườn núi hoặc bờ sông, quân ta nằm rải từng nhóm |
 | 3 | Nín lặng | Cận tay, mắt, giáo; chỉ còn tiếng gió |
 | 4 | Hiệu lệnh | Bóng chủ tướng từ sau lưng, trống nổi |
 | 5 | Hai bên đâm vào nhau | Máy sát đất chạy cùng hàng quân, voi, ngựa, bụi |
@@ -58,7 +58,7 @@ Giữ luật cũ: không máu, không cận cái chết, không cờ có chữ h
 | 3 | Trong lều yên, chủ tướng từ sau lưng, tay đặt lên phía bắc bản đồ | **Người dẫn:** Lê Lợi không nghe. Thành thì vững. Phá được viện binh, thành ắt phải hàng. |
 | 4 | Đêm, cả đoàn quân lặng lẽ đi về phía núi đá vôi | **Anh Tư:** Đêm ấy cả đội được lệnh lên ải. Cai đội dặn đúng một câu: tới nơi thì nằm im. |
 
-**Tối, "Ải Chi Lăng", 70 giây:** mở thẳng bằng quân Liễu Thăng kín đường núi. Bộ 7 clip đã viết dùng được, chỉ cần đẩy clip 5, 6 lớn hơn theo khung trên.
+**Tối, "Ải Chi Lăng", 70 giây:** mở thẳng bằng quân Liễu Thăng từng toán giãn dài trên đường núi. Bộ 7 clip đã viết dùng được, chỉ cần đẩy clip 5, 6 lớn hơn theo khung trên.
 
 ## Việc phải sửa nếu anh duyệt
 

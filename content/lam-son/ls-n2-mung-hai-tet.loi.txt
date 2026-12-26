@@ -1,0 +1,5 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.7 | giong/nho-03-40s/Canh-1.mp3 | Mùng hai Tết năm Mậu Tuất, một nghìn bốn trăm mười tám, Lê Lợi dấy binh ở Lam Sơn.
+2 | tu | 0.6 | giong/nho-03-40s/Canh-2.mp3 | Người ta mùng hai đi chúc Tết, em mùng hai đi lính. Mẹ cho cái bánh để dành. Em để dành được đến đầu ngõ.
+3 | tu | 0.7 | giong/nho-03-40s/Canh-3.mp3 | Cai đội phát cho em ngọn giáo. Em cầm y như cầm cuốc. Ông ấy nhắm mắt một lúc lâu.
+4 | tu | 0.7 | giong/nho-03-40s/Canh-4.mp3 | Mới mùng chín, giặc đã kéo tới. Cả đội lui về Lạc Thủy. Cai đội bảo: lui để chọn chỗ mà đánh.

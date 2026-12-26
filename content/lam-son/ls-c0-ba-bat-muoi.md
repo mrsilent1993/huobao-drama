@@ -1,5 +1,7 @@
 # Lam Sơn, tập 1: Ba bát muối (bản 5, hai clip 30 giây)
 
+> **Bản cũ.** Bản dùng từ 26/12/2026: `BA-CAP-TAP-DAU.md`.
+
 **Đăng 19h tối thứ Tư 30/12/2026 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
 **Mở chuỗi Lam Sơn 18 tập.** Tập thường (không trận): không nhạc nền, không cờ; 1–2 câu hài của Anh Tư và cai đội. Lê Lợi **chỉ thấy sau lưng, ở xa**, nói một câu ngắn.

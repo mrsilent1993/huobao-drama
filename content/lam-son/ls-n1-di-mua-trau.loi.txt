@@ -1,0 +1,5 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.7 | giong/nho-02-40s/Canh-1.mp3 | Nước mất, nhiều người bất bình mà không biết theo ai. Rồi họ nghe tiếng Lê Lợi ở Lam Sơn.
+2 | tu | 0.7 | giong/nho-02-40s/Canh-2.mp3 | Ở Lam Sơn, việc của em là mở cổng. Đêm nào cũng có người lạ tới.
+3 | tu | 0.7 | giong/nho-02-40s/Canh-3.mp3 | Hỏi đi đâu, ai cũng bảo đi mua trâu. Mua cả tháng, chẳng thấy con trâu nào.
+4 | tu | 0.7 | giong/nho-02-40s/Canh-4.mp3 | Rồi một hôm, cai đội dặn: tối mai vào rừng, nấu cơm cho mười chín người. Cấm hỏi.

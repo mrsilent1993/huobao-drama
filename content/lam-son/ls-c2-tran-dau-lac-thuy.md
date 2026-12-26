@@ -1,5 +1,7 @@
 # Lam Sơn, tập 3: Trận đầu Lạc Thủy (bản 5, tập trận hào hùng, hai clip 30 giây)
 
+> **Bản cũ.** Bản dùng từ 26/12/2026: `BA-CAP-TAP-DAU.md`.
+
 **Đăng 19h tối thứ Sáu 1/1/2027 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản duy nhất dùng chung TikTok, YouTube Shorts, Facebook.
 
 **Bản 5 (19/12/2026): làm lại hẳn theo luật tập trận anh duyệt 19/12** (bản 4 xem trong lịch sử git):

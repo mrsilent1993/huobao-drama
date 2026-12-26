@@ -1,5 +1,7 @@
 # Lam Sơn, tập 2: Mười chín bát cơm (bản 5, hai clip 30 giây)
 
+> **Bản cũ.** Bản dùng từ 26/12/2026: `BA-CAP-TAP-DAU.md`.
+
 **Đăng 19h tối thứ Năm 31/12/2026 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản duy nhất dùng chung TikTok, YouTube Shorts, Facebook.
 
 **Bản 5 (19/12/2026):** Muse tạo thẳng clip 30 giây, nên gộp 6 clip 10 giây thành **2 prompt 30 giây**; mỗi prompt 3 đoạn 10 giây, mỗi đoạn một người nói. Giữ nguyên 6 câu, cảnh và các sửa của bản 4 (nâng bát không uống, cẩu máy đúng giây). Tập này không có trận nên giữ luật cũ: không nhạc nền, không cờ, người thề không lộ mặt. Bản 4 (6 clip) xem trong lịch sử git.

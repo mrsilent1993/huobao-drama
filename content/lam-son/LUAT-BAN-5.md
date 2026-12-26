@@ -92,7 +92,7 @@ Anh chốt: **mỗi tập chính 60 giây = 3 clip × 20 giây.** Đổi độ d
 
 Tool của anh nhận mỗi dòng một video, không kèm ảnh. Xuất bằng `python3 tools/xuat_txt.py <tập>.md`, file nằm ở `lam-son/txt/`: 4 dòng, mỗi dòng 15 giây (bản 11), nhân vật tả bằng chữ, không nhắc `image_N` và không nhắc "cùng chỗ" với clip khác.
 
-## 10. Cảnh trận phải đông (anh phản hồi 25/12: tập 14 bản đầu quá ít quân)
+## 10. Cảnh trận phải đông (từ 26/12 theo mục 14: đông nhưng giãn) (anh phản hồi 25/12: tập 14 bản đầu quá ít quân)
 
 - Mở prompt bằng quy mô trận đánh; có khối `SCALE`: đông kín từ trước ống kính tới chân trời, không bao giờ là nhóm nhỏ.
 - Clip trận 4–5 cảnh, ít nhất 2 cảnh rộng từ trên cao, mỗi cảnh từ 4 giây. Không viết "một người, rồi mười người", không viết "vài chục người".
@@ -121,3 +121,10 @@ Tool của anh nhận mỗi dòng một video, không kèm ảnh. Xuất bằng 
 - **Luật:** mỗi cú máy chỉ thấy mặt **người đang nói**; người kia ở ngoài khung hoặc quay lưng. Viết thành 2 cú, cắt thẳng ở quãng nghỉ giữa hai câu. Không đẩy máy vào mặt người không nói. Tối đa một câu mỗi người trong một clip.
 - Mẫu: `tools/mau-prompt/nho-01-03.py`. **Cách mới chưa kiểm chứng bằng clip thật.**
 - Lỗi khác trong 3 clip: cổng trại tự hiện tấm biển (ghi "không biển, không bảng"); cai đội nhắm được mắt dù câu thoại nói không nhắm được.
+
+## 14. Quân đông nhưng giãn, hoành tráng và hào hùng (anh dặn 26/12)
+
+- Thay ý "đông kín tới chân trời" ở mục 10. Không viết kín đường, chật khung, `packed`, `dense`, `crowds behind crowds`.
+- Tả quân bằng **nhiều toán 20–40 người**, người cách người vài bước, giữa các toán thấy cỏ, nước, đất. Toán gần to, toán xa nhỏ dần trong sương: nhờ vậy vẫn thấy đông.
+- Hoành tráng đến từ núi sông rộng, trời, nắng xiên, bụi, voi, máy thấp cho người cao lớn, trống trận và cồng. Hào hùng đến từ hành động: rút kiếm, cùng bật dậy, lao xuống, giơ giáo.
+- Khối dùng chung: `SPREAD` và `EPIC` trong `tools/mau-prompt/cap-1-3.py`. **Chưa kiểm chứng bằng clip thật.**

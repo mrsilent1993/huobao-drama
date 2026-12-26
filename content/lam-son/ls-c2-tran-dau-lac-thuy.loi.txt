@@ -1,0 +1,8 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.7 | giong/tap-03-70s/Canh-1.mp3 | Ngày mười ba tháng Giêng, năm Mậu Tuất, quân Minh đuổi theo nghĩa quân vào thung lũng Lạc Thủy.
+2 | dan | 0.7 | giong/tap-03-70s/Canh-2.mp3 | Đội quân mới dựng cờ mười một ngày, đa phần là nông dân, đã nằm chờ trên hai sườn núi.
+3 | tu | 0.8 | giong/tap-03-70s/Canh-3.mp3 | Tay em hôm trước còn cầm cuốc. Nó run. Em nắm thật chặt, cho nó quên.
+4 | leloi | 2 | giong/tap-03-70s/Canh-4.mp3 | Nghĩa quân! Theo ta! Đánh!
+5 | cai | 0.6 | giong/tap-03-70s/Canh-5.mp3 | Xông lên! Đừng cho nó quay đầu!
+6 | dan | 4.2 | giong/tap-03-70s/Canh-6.mp3 | Đoàn giặc bị cắt làm mấy khúc, rồi vỡ chạy.
+7 | dan | 0.8 | giong/tap-03-70s/Canh-7.mp3 | Trận đầu, ta thắng. Nhưng chỉ ba ngày sau, giặc tìm được lối tắt, đánh thẳng vào sau lưng.

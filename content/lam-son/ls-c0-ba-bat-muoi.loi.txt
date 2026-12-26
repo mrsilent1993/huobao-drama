@@ -1,0 +1,6 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.7 | giong/tap-01-50s/Canh-1.mp3 | Quan nhà Minh mang áo mũ tới Lam Sơn, dụ hào trưởng Lê Lợi ra làm quan.
+2 | dan | 0.7 | giong/tap-01-50s/Canh-2.mp3 | Nhận thì một nhà no ấm. Mà ngoài kia, cả làng vẫn phải giấu từng bát muối.
+3 | leloi | 0.8 | giong/tap-01-50s/Canh-3.mp3 | Trượng phu phải cứu nạn lớn, lập công to. Sao lại chịu làm tôi tớ cho người?
+4 | tu | 0.7 | giong/tap-01-50s/Canh-4.mp3 | Em ghé xin một bữa cơm. Cơm nhà ông ấy có muối. Thế là em ở lại luôn.
+5 | dan | 0.7 | giong/tap-01-50s/Canh-5.mp3 | Đêm ấy, giữa vùng đồn giặc, Lam Sơn có một ngôi nhà không tắt đèn. Nước đã mất, lửa thì vẫn còn.

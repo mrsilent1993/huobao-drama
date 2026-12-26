@@ -1,0 +1,6 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.7 | giong/tap-02-50s/Canh-1.mp3 | Năm một nghìn bốn trăm mười sáu, trong rừng Lũng Nhai, mười tám người lặng lẽ tìm đến Lê Lợi.
+2 | tu | 0.7 | giong/tap-02-50s/Canh-2.mp3 | Em xếp mười tám bát. Cai đội đặt thêm một. Chủ tướng cũng ăn một bát, y như anh em.
+3 | dan | 0.7 | giong/tap-02-50s/Canh-3.mp3 | Mười chín người, họ hàng tuy khác, thề coi nhau như ruột thịt, cùng đánh giặc cứu nước.
+4 | leloi | 0.9 | giong/tap-02-50s/Canh-4.mp3 | Từ đêm nay, sống chết có nhau. Giặc còn, thì lời thề còn.
+5 | dan | 0.7 | giong/tap-02-50s/Canh-5.mp3 | Sáng ra, họ tỏa về các ngả. Lúc ấy chỉ có mười chín người. Mười một năm sau, giặc phải rút.
