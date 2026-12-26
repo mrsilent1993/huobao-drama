@@ -1,4 +1,4 @@
-"""Tập nhỏ kiểu Anh Tư kể đời lính: 5 clip x 10 giây, mỗi clip MỘT giọng ngoài hình, không ai nhép miệng.
+"""Tập nhỏ kiểu Anh Tư kể đời lính: 4 clip x 10 giây = 40 giây (anh chốt 26/12), clip 1 người dẫn, clip 2-4 Anh Tư, mỗi clip MỘT giọng ngoài hình, không ai nhép miệng.
 Chạy trong content/: python3 tools/mau-prompt/nho-ke-10s.py"""
 TU="ANH TƯ: lean Vietnamese man around 30, tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic, bare feet."
 ME="THE MOTHER: thin Vietnamese woman around 60, grey hair wrapped in a dark-brown cloth, brown patched tunic, kind tired face."
@@ -12,21 +12,18 @@ TAP={"Nho-01-Ba-bat-muoi-ca-nha":("ls-n0-muoi-quan-mam-nha","nho-01",[
 ("A dirt road beside a river in northern Vietnam, early morning.","THE PEOPLE: Vietnamese farmers and traders, adults, brown and undyed clothes, headbands, bare feet, baskets on shoulder poles. THE POST: a simple bamboo shelter with one low table; two Ming soldiers in red quilted coats and red felt hats, topknots under black net caps, never a queue; a Ming official in a plain dark-green robe and black gauze cap sits at the table. Calm, stern, nobody is hit.",
  "One continuous shot: the camera moves slowly along the waiting people toward the shelter, past baskets and tired faces, and ends close to the table: a soldier takes a small clay jar from an old man's basket, opens it and shows the white coarse salt inside to the official.","pale morning light, brown earth, white salt",
  'dan',0.7,8.8,"Thời thuộc Minh, muối do quan giữ. Người đi đường chỉ được mang ba bát muối, một lọ nước mắm.","quiet feet, baskets creaking, wind over the river."),
-("The kitchen of a poor thatched farmhouse in northern Vietnam, late afternoon light through a bamboo window.",TU+" "+ME,
- "One continuous shot: beside a small wood fire the mother wipes the inside of an empty little clay salt jar with one finger, stirs the finger in a bowl of green leaf soup, and hands the bowl to Anh Tư. He drinks, stops for a moment because it has no taste, then nods to her that it is good. She knows, and smiles a little.","warm window light, brown clay, green leaves",
- 'tu',0.8,8.3,"Nhà em ăn nhạt quen rồi. Nồi canh nào mẹ cũng nêm bằng một câu: ráng mà ăn.","a small wood fire, a ladle in a pot, chickens outside."),
 ("A long narrow dike between green rice fields in northern Vietnam, midday sun and wind.",TU,
  "Two shots, one cut at 5s. SHOT 1, 0-5s: from the side, walking with him: Anh Tư walks barefoot along the dike, dusty and tired, holding a small round clay jar tied with a red cord carefully in both arms against his chest. SHOT 2, 5-10s: he sits down in the shade of a tree at the edge of the dike, puts the jar in his lap, checks that the cloth lid is tight, and covers it with his sleeve against the sun.","bright green fields, white sun, one red cord",
- 'tu',0.6,8.6,"Em đi hai ngày đường, đổi được đúng ba bát. Ôm hũ muối mà đi, như ôm con mới đẻ.","wind in the rice, bare feet on dry earth, one bird."),
+ 'tu',0.6,8.6,"Nhà em ăn nhạt cả tháng. Em đi hai ngày đường, đổi được ba bát, ôm như ôm con mới đẻ.","wind in the rice, bare feet on dry earth, one bird."),
 ("The bamboo shelter of a checkpoint beside a dirt road in northern Vietnam, afternoon.",TU+" THE OFFICIAL: a Ming official around 50, plain dark-green robe, black gauze cap, topknot, calm and bored. One Ming soldier in a red quilted coat stands behind him.",
  "One continuous shot across the low table: the official's hands slowly pour white coarse salt from Anh Tư's clay jar with a red cord onto the pan of an old hanging scale, wait until it stops moving, and pour it back into the jar; a good handful of salt stays behind on the table. He pushes the jar back. Anh Tư looks at the salt left on the table, then at the official, lowers his eyes, takes his jar with both hands, bows and steps away.","soft afternoon light, dark wood, white salt, dull red coat",
  'tu',0.8,8.5,"Qua trạm, quan xúc ra cân lại. Cân xong còn hai bát rưỡi, chẳng ai dám hỏi.","salt falling on metal, an old scale creaking, wind, a cough."),
-("The inside of the same poor thatched farmhouse at night, one oil lamp on a low wooden bed, warm light bright enough to see every face.",TU+" "+ME+" An older man and a young woman, both adults, of the same family sit with them.",
+("The inside of a poor thatched farmhouse in northern Vietnam at night, one oil lamp on a low wooden bed, warm light bright enough to see every face.",TU+" "+ME+" An older man and a young woman, both adults, of the same family sit with them.",
  "One continuous shot, moving slowly closer: the family sits close together around the lamp. The mother opens the clay jar with the red cord and puts one big white crystal of coarse salt into each open palm. They put it in their mouths, slowly, one after another. Quiet; the older man closes his eyes. At the end the camera stays on Anh Tư: he sits still with closed lips, one cheek slightly full, and a very small smile.","warm lamp light, brown shadows, white salt",
  'tu',1,8.3,"Tối ấy mẹ cho mỗi người một hạt. Em ngậm đến lúc ngủ, sợ nó tan.","a small lamp flame, crickets, bamboo wall creaking.")])}
 if __name__=="__main__":
     for f,(ma,thu,C) in TAP.items():
         L=[clip(i,*c) for i,c in enumerate(C,1)]
-        open(f'lam-son/txt-10s/{f}-5-clip-10-giay.txt','w',encoding='utf-8').write("\n".join(L)+"\n")
-        open(f'lam-son/{ma}.loi.txt','w',encoding='utf-8').write("# số clip | giọng | giây bắt đầu | file mp3 | câu\n"+"".join(f"{i} | {c[4]} | {c[5]} | giong/{thu}-50s/Canh-{i}.mp3 | {c[7]}\n" for i,c in enumerate(C,1)))
+        open(f'lam-son/txt-10s/{f}-4-clip-10-giay.txt','w',encoding='utf-8').write("\n".join(L)+"\n")
+        open(f'lam-son/{ma}.loi.txt','w',encoding='utf-8').write("# số clip | giọng | giây bắt đầu | file mp3 | câu\n"+"".join(f"{i} | {c[4]} | {c[5]} | giong/{thu}-40s/Canh-{i}.mp3 | {c[7]}\n" for i,c in enumerate(C,1)))
         print(f,[len(x) for x in L],[round(len(c[7].split())/(c[6]-c[5]),1) for c in C])
