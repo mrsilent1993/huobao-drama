@@ -1,0 +1,8 @@
+# giai đoạn | giọng | giây bắt đầu | file | câu
+1 | dan | 0.5 | gd1.mp3 | Trận này, Đại Việt thua. Nhưng bên thắng lại để sổng điều quan trọng nhất. Tháng Chạp năm Đinh Tỵ, quân Mông Cổ tới Bình Lệ Nguyên.
+2 | dan | 10.8 | gd2.mp3 | Phía bên kia, vua Trần Thái Tông đích thân ra trận, cùng bộ binh và voi chiến.
+3 | dan | 20.6 | gd3.mp3 | Triệt Triệt Đô, tướng tiên phong, được dặn: qua sông chớ đánh vội, chờ cướp thuyền, chặn đường lui. Nhưng ông ta đánh ngay.
+4 | dan | 31.8 | gd4.mp3 | Voi là thế mạnh của quân Trần. Voi xông lên, ngựa chiến rất dễ hoảng sợ.
+5 | dan | 38.9 | gd5.mp3 | Sách An Nam chí lược chép: A Truật dẫn cung thủ giỏi, nhắm bắn voi. Voi hoảng, quay lại giẫm lên quân mình. Hàng quân Trần vỡ.
+6 | dan | 53.5 | gd6.mp3 | Giữa lúc ấy, Lê Phụ Trần một mình một ngựa, ra vào trận giặc, sắc mặt bình thản. Ông khuyên vua tạm lui.
+7 | dan | 63.0 | gd7.mp3 | Tên bắn như mưa, ông lấy ván thuyền che cho vua. Thua một trận, nhưng vua còn, quân còn. Mười hai ngày sau: Đông Bộ Đầu.

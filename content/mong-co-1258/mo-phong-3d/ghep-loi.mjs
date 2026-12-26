@@ -1,0 +1,6 @@
+// Ghép lời dẫn vào video đã quay: nhạc nền tự nhỏ xuống khi có lời. Dùng: node ghep-loi.mjs → binh-le-nguyen-loi-dan.mp4
+import fs from 'fs'; import { execFileSync } from 'child_process';
+const c = fs.readFileSync('loi-dan/binh-le-nguyen.loi.txt', 'utf8').split('\n').filter(d => d.trim() && d[0] !== '#').map(d => d.split('|').map(x => x.trim()));
+const n = c.length, tre = c.map((d, i) => `[${i + 1}:a]aresample=48000,aformat=channel_layouts=stereo,adelay=${Math.round(d[2] * 1000)}:all=1[l${i}]`).join(';');
+const loc = `${tre};${c.map((_, i) => `[l${i}]`).join('')}amix=inputs=${n}:normalize=0,apad=whole_dur=75,asplit[loi][khoa];[0:a]volume=1.1[nen];[nen][khoa]sidechaincompress=threshold=0.02:ratio=6:attack=80:release=500[nho];[nho][loi]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[ra]`;
+execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', 'binh-le-nguyen.mp4', ...c.flatMap(d => ['-i', `loi-dan/${d[3]}`]), '-filter_complex', loc, '-map', '0:v', '-map', '[ra]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '26', '-maxrate', '6M', '-bufsize', '12M', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-t', '75', '-movflags', '+faststart', 'binh-le-nguyen-loi-dan.mp4'], { stdio: 'inherit' });

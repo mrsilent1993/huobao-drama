@@ -96,7 +96,8 @@ export class Sim {
     LOAT_TEN.forEach((T, w) => { const b = Math.round(T / DT); if (this.buoc >= b && this.buoc < b + 9) for (let k = (this.buoc - b); k < an; k += 9) { const i = a0 + k; if (this.st[i]) continue; const v = v0 + (((this.x[i] + 230) / 460 * nv + R.r(-1.5, 1.5)) | 0); const j = clamp(v, v0, v0 + nv - 1); this.atk[i] = 1; this.banTen(this.x[i], this.z[i], this.x[j] + R.r(-5, 5), this.z[j] + R.r(-3, 5), R.r(1.35, 1.7), 0); } });
     const le = (ten, n, tl, tx, tz, rx, rz, T) => { const c = tl * DT; let m = Math.floor(c) + (R.n() < c % 1 ? 1 : 0); while (m--) { const i = this.dau[ten] + (R.n() * n | 0); if (this.st[i] < S.CHET) { this.atk[i] = 1; const X = tx ?? this.x[i], Z = tz; this.banTen(this.x[i], this.z[i], X + R.r(-rx, rx), Z + R.r(-rz, rz), T, ten === 'cung' ? 1 : 0); } } };
     if (t > 24 && t < 42) le('cung', 240, 55, null, lerp(20, 45, (t - 24) / 18), 25, 18, 2.1);
-    if (t > 33 && t < 42) le('atruat', 440, 35, null, 150, 40, 20, 1.9);
+    if (t > 25 && t < 42) le('tien2', 260, 45, null, lerp(212, 160, clamp((t - 33) / 9, 0, 1)), 40, 14, 2.1);
+    if (t > 32 && t < 42) le('atruat', 440, 55, null, lerp(212, 160, clamp((t - 33) / 9, 0, 1)), 40, 14, 2.2);
     if (t > 50 && t < 66) le('atruat', 440, 40, null, this.z[a0] + 70, 40, 25, 1.4);
     if (t > 66.5) { const o = this.tv * 5; le('atruat', 440, 60, this.th[o], this.th[o + 1], 26, 14, 1.8); le('tien2', 260, 45, this.th[o] + 20, this.th[o + 1], 50, 14, 1.8); }
   }

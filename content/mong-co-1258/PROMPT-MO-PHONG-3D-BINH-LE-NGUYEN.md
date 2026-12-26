@@ -8,7 +8,7 @@ Build a 9:16 vertical 3D tactical battle simulation web app of the BATTLE OF BÌ
 
 ## 1. HISTORICAL FACTS TO RESPECT
 - The Mongol army comes from the NORTH bank of a river; the Đại Việt army holds the SOUTH bank with infantry and war elephants. King Trần Thái Tông commands in person.
-- Mongol commander: Ngột Lương Hợp Thai (Uriyangqadai). Vanguard: Triệt Triệt Đô (Chechegtu), who crosses and engages against orders. A Truật (Aju) has archers shoot at the elephants' feet.
+- Mongol commander: Ngột Lương Hợp Thai (Uriyangqadai). Vanguard: Triệt Triệt Đô (Chechegtu), who crosses and engages against orders. A Truật (Aju) has archers shoot at the elephants (source: An Nam chí lược, juan 4; it does not mention feet).
 - The elephants panic, turn back and break their own infantry lines. Đại Việt LOSES the battle.
 - Lê Phụ Trần (Lê Tần) rides alone through the enemy, persuades the king to withdraw, and shields him with boat planks from arrows. The king escapes by boat, so the Mongols win the field but miss their target.
 - Army sizes are uncertain. Modern estimates for the Mongol side are about 3,000 horsemen plus 10,000 Yunnan foot soldiers; Đại Việt numbers are unknown. NEVER display a counter as a historical headcount.
@@ -38,7 +38,7 @@ Rendering: InstancedMesh per unit type, 3 LODs (mesh, low mesh, billboard), walk
 
 Behaviour: typed arrays + uniform spatial hash grid. Steering = separation, alignment, cohesion, formation slot, terrain cost (river slows infantry to 35 %, mud 60 %), obstacle avoidance. State machine per agent: MARCH, HOLD, CHARGE, ENGAGE, PANIC, ROUT, EMBARK. Morale per group: drops with losses, a fleeing neighbour or a panicking elephant within 25 m; below 30 % → ROUT. Horse archers advance, shoot, wheel away and return. Never perfect rows: every slot has positional noise and reaction delay.
 
-Elephants: speed 4 m/s, large collision radius, frighten horses within 20 m. When hit by the foot-arrow volley: 0.5–2.5 s random delay, turn 180°, run back through their own infantry, pushing agents aside and cutting morale. This cascade is the turning point and must read clearly from the air.
+Elephants: speed 4 m/s, large collision radius, frighten horses within 20 m. When hit by the arrow volley: 0.5–2.5 s random delay, turn 180°, run back through their own infantry, pushing agents aside and cutting morale. This cascade is the turning point and must read clearly from the air.
 
 Arrows: instanced ballistic streaks, up to 1,500 alive, thin and fast, never glowing.
 
@@ -59,7 +59,7 @@ Vanguard cavalry splashes through the centre ford, then the west ford; the main 
 PHASE 04 | 31–42 s | title: VOI TIẾN | caption: Đàn voi xô vào kỵ binh, ngựa hoảng.
 Elephants advance, horses shy away, the Mongol vanguard bends back. Đại Việt is winning for a few seconds. Side tracking shot, alt 70 m, zoom 2.0x.
 
-PHASE 05 | 42–53 s | title: NHẮM VÀO CHÂN VOI | caption: A Truật cho bắn chân voi. Đàn voi quay đầu.
+PHASE 05 | 42–53 s | title: NHẮM VÀO ĐÀN VOI | caption: A Truật cho bắn voi. Đàn voi hoảng, quay đầu.
 Horse archers form an arc, one huge volley, 1 s of near silence, then the elephants turn and break their own lines. Zoom 2.8x on the first elephant, then pull back quickly to alt 300 m to show the whole line tearing open.
 
 PHASE 06 | 53–64 s | title: MỘT NGƯỜI, MỘT NGỰA | caption: Lê Phụ Trần tới bên vua, khuyên lui.
