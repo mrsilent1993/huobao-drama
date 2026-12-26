@@ -1,0 +1,6 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.7 | giong/nho-01-50s/Canh-1.mp3 | Thời thuộc Minh, muối do quan giữ. Người đi đường chỉ được mang ba bát muối, một lọ nước mắm.
+2 | tu | 0.8 | giong/nho-01-50s/Canh-2.mp3 | Nhà em ăn nhạt quen rồi. Nồi canh nào mẹ cũng nêm bằng một câu: ráng mà ăn.
+3 | tu | 0.6 | giong/nho-01-50s/Canh-3.mp3 | Em đi hai ngày đường, đổi được đúng ba bát. Ôm hũ muối mà đi, như ôm con mới đẻ.
+4 | tu | 0.8 | giong/nho-01-50s/Canh-4.mp3 | Qua trạm, quan xúc ra cân lại. Cân xong còn hai bát rưỡi, chẳng ai dám hỏi.
+5 | tu | 1 | giong/nho-01-50s/Canh-5.mp3 | Tối ấy mẹ cho mỗi người một hạt. Em ngậm đến lúc ngủ, sợ nó tan.
