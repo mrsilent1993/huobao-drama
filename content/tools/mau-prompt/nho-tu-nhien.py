@@ -28,7 +28,19 @@ clip(2,"A resting place beside a forest path in the mountains, bright misty late
  ("4.5-10.5s","Tư comes back with a handful of dry sticks, slows down, looks down at what is under the other man, and stops. He takes a moment, then says it quietly, almost sorry.",(T,"Cai ơi... cai đang ngồi lên cái Tết của cả đội.")),
  ("10.5-15s","the sergeant now stands with the open brown cloth in both hands; in it lies the rice cake, pressed flat and wide, rice coming out of the leaves on one side. He looks at it, then up.",(C,"Ai để bánh ở đây?")),
  ("15-20s","Tư crouches by the sticks, scratches his neck, answers honestly, then breaks off a small corner of the flat cake, tastes it and nods: still good.",(T,"Em kê cho cai ngồi êm. Giờ thành bánh dày rồi."))],
- "forest birds, water in bamboo, dry sticks, wet leaves, men resting.")]}
+ "forest birds, water in bamboo, dry sticks, wet leaves, men resting.")],
+"Nho-05-Ong-com-lam":[
+clip(1,"The Chí Linh mountain in Thanh Hóa, northern Vietnam, about 1419, late afternoon, warm and still bright. Three shots, cuts at 8s and 14s.",[
+ ("0-8s","a slow, steady view from a high rocky ledge: two Vietnamese lookouts lie on their stomachs in the foreground, seen from behind, and watch the valley; far below, all around the foot of the forest mountain, stand many Ming army camps with tents, bamboo fences and cooking smoke. One lookout points without a word.",None),
+ ("8-14s","in a hidden hollow under low branches, waist-up: the sergeant squats, breaks a dry twig, puts only half of it into a very small fire, and spreads the thin smoke with a big leaf while he gives his order in a low voice.",(C,"Nấu nhỏ lửa thôi, kẻo lộ khói!")),
+ ("14-20s","same hollow, waist-up: Tư squats at the fire, where four green bamboo tubes lean over the embers; he twists a plug of folded leaves tightly into the last tube, turns the tube a little in the heat, and answers while he works.",(T,"Cai yên tâm, em bịt ống kín lắm rồi."))],
+ "wind on the ledge, then a small fire, twigs, evening insects.",(0.6,7.6,"Giặc siết vòng vây quanh Chí Linh. Chỉ một làn khói bếp bay lên, cả đội có thể bị lộ.")),
+clip(2,"The same hidden hollow in the forest, a little later, warm evening light, still bright. A few soldiers rest in the background, out of focus. Four shots, cuts at 5s, 10s and 15s.",[
+ ("0-5s","waist-up: the sergeant sits against a tree a few steps from the fire and rubs a spear head with a stone. At 1.5s a sudden loud pop comes from outside the picture. He flinches like anyone would, ducks low, pulls the round rattan shield beside him in front of his chest, and calls to his men in a tense, pressed voice.",(C,"Giặc đánh úp! Nằm xuống!")),
+ ("5-10s","waist-up: Tư still squats at the fire, holding a steaming split bamboo tube with a corner of his tunic because it is hot; he blows on his fingers, looks into the tube, and explains calmly.",(T,"Dạ không, cơm chín đấy ạ.")),
+ ("10-15s","waist-up: the sergeant lowers the shield, sits up and wipes his sleeve, a little embarrassed, strict again. A few grains and one small sticky clump of white rice hang on the front of his headband; he has not noticed.",(C,"Cơm của cả đội đâu?")),
+ ("15-20s","waist-up: Tư turns the nearly empty tube upside down, two grains fall out; he looks up, a little higher than the other man's eyes, thinks, wipes a pair of chopsticks on his sleeve, says it helpfully, and leans forward with the chopsticks.",(T,"Trên đầu cai còn một nắm. Cai ngồi yên em gắp."))],
+ "a stone on metal, one loud natural pop of bamboo, then a small fire, quiet men, evening insects.")]}
 if __name__=="__main__":
     for f,L in TAP.items():
         open(f'lam-son/txt-20s/{f}-TU-NHIEN.txt','w',encoding='utf-8').write("\n".join(L)+"\n");print(f,[len(x) for x in L])
