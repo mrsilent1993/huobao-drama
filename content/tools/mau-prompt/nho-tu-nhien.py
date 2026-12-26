@@ -29,6 +29,18 @@ clip(2,"A resting place beside a forest path in the mountains, bright misty late
  ("10.5-15s","the sergeant now stands with the open brown cloth in both hands; in it lies the rice cake, pressed flat and wide, rice coming out of the leaves on one side. He looks at it, then up.",(C,"Ai để bánh ở đây?")),
  ("15-20s","Tư crouches by the sticks, scratches his neck, answers honestly, then breaks off a small corner of the flat cake, tastes it and nods: still good.",(T,"Em kê cho cai ngồi êm. Giờ thành bánh dày rồi."))],
  "forest birds, water in bamboo, dry sticks, wet leaves, men resting.")],
+"Nho-04-Dao-cu-tren-Chi-Linh":[
+clip(1,"The Chí Linh mountain in Thanh Hóa, northern Vietnam, about 1418, a bright misty morning in the forest. Three shots, cuts at 8s and 14s.",[
+ ("0-8s","a slow, steady view along a forest slope: thin, tired Vietnamese soldiers in worn brown and indigo clothes search the ground between the trees, push leaves aside with sticks and put a few small roots into nearly empty baskets; through a gap in the trees, far below in the valley, the tents and smoke of a big Ming army camp.",None),
+ ("8-14s","in a small clearing, waist-up: the sergeant kneels and digs with a short pointed stick, wipes the sweat from his forehead with his wrist, and gives his order without stopping his work.",(C,"Đào nhanh lên! Cả đội đói hai ngày rồi!")),
+ ("14-20s","same clearing, waist-up: Tư kneels at a hole close to the wooden corner post of a small thatched hut, the post clearly visible at the edge of the picture; he clears the earth from a thick brown root with both hands, feels how thick it is, and calls over, really happy.",(T,"Củ này to lắm! Cai vào kéo với em!"))],
+ "wind in the trees, sticks in wet earth, leaves, forest birds.",(0.6,7.4,"Giặc vây núi Chí Linh, đường lương bị cắt. Nghĩa quân hết gạo, phải đào củ rừng mà ăn.")),
+clip(2,"The same small forest clearing, bright misty morning. A few soldiers dig in the background, out of focus. Four shots, cuts at 5s, 10s and 15.5s.",[
+ ("0-5s","waist-up: the sergeant kneels at the hole with both hands around the thick root, sets his feet, breathes in, counts, and pulls in short, heavy pulls; the root gives way only a little.",(C,"Hai, ba, kéo!")),
+ ("5-10s","waist-up: Tư kneels a little farther back and holds the same root with one hand, wipes his nose with the other, and encourages warmly.",(T,"Mạnh nữa cai ơi, sắp được ăn rồi!")),
+ ("10-15.5s","the sergeant now stands with a long torn piece of tree root in his hand, thin side roots hanging from it. A few steps behind him the small empty thatched hut has already sunk to one side, one corner on the ground, its post pulled out; it does not move any more. He turns his head to the hut, back again, and holds his anger in.",(C,"Đây là rễ cây! Mày đào ngay dưới cột lán tao rồi!")),
+ ("15.5-20s","waist-up: Tư picks up a broken bamboo pole from the ground, tests with his thumb how dry it is, and answers sincerely, glad to have found something useful.",(T,"Vậy tối nay mình có củi, cai ạ."))],
+ "breathing, earth and roots tearing, at 10s one short wooden creak and a soft thud of thatch, then quiet, one bird.")],
 "Nho-05-Ong-com-lam":[
 clip(1,"The Chí Linh mountain in Thanh Hóa, northern Vietnam, about 1419, late afternoon, warm and still bright. Three shots, cuts at 8s and 14s.",[
  ("0-8s","a slow, steady view from a high rocky ledge: two Vietnamese lookouts lie on their stomachs in the foreground, seen from behind, and watch the valley; far below, all around the foot of the forest mountain, stand many Ming army camps with tents, bamboo fences and cooking smoke. One lookout points without a word.",None),
