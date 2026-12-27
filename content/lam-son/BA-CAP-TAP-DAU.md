@@ -10,7 +10,7 @@
 |---|---|---|
 | 1 | Một đạo quân Minh giãn dài qua đồng và bến sông, nhìn từ trên cao | **Người dẫn:** Cuối năm một nghìn bốn trăm lẻ sáu, quân Minh kéo sang, nói là giúp nhà Trần. Năm sau, nhà Hồ thua, nước mất. |
 | 2 | Quan đi dọc bờ ruộng đo đất, rồi đứng trước cửa nhà, nhìn vào hũ muối | **Anh Tư:** Đầu tiên quan đếm ruộng. Rồi quan đếm người. Rồi quan đếm đến cả hũ muối nhà em. |
-| 3 | Trạm khám: muối đổ lên cân, lúc trả lại thì vơi | **Anh Tư:** Đi đường chỉ được mang ba bát muối. Quan cân xong còn hai bát rưỡi, chẳng ai dám hỏi. |
+| 3 | Trạm khám: muối đổ lên cân, lúc trả lại thì vơi; Anh Tư ngước nhìn tán cây, không một chiếc lá động | **Anh Tư:** Đi đường chỉ được mang ba bát muối. Quan cân xong còn hai bát rưỡi. Quan bảo: tại gió. |
 | 4 | Đêm, mẹ chia mỗi người một hạt muối; người cha ghé tai nói nhỏ | **Anh Tư:** Tối ấy mẹ chia mỗi người một hạt. Bố ghé tai em, nói nhỏ: ở Lam Sơn, có người không sợ quan. |
 
 ## Tập lớn 1 · Ba bát muối
@@ -34,7 +34,7 @@
 | 1 | Từng tốp người lặng lẽ đi từ nhiều ngả về dãy núi | **Người dẫn:** Nước mất, nhiều người bất bình mà không biết theo ai. Rồi họ nghe tiếng Lê Lợi ở Lam Sơn. |
 | 2 | Anh Tư gác cổng tre, nửa đêm hé cổng cho hai người lạ | **Anh Tư:** Ở Lam Sơn, việc của em là mở cổng. Đêm nào cũng có người lạ tới. |
 | 3 | Khách ngồi ăn, tay chai, dao dài gói vải; Anh Tư ngó ra chuồng trâu trống không | **Anh Tư:** Hỏi đi đâu, ai cũng bảo đi mua trâu. Mua cả tháng, chẳng thấy con trâu nào. |
-| 4 | Cai đội đặt chồng bát vào tay Anh Tư, rồi chỉ về phía rừng tối | **Anh Tư:** Rồi một hôm, cai đội dặn: tối mai vào rừng, nấu cơm cho mười chín người. Cấm hỏi. |
+| 4 | Cai đội đặt chồng bát vào tay Anh Tư, hất cằm về phía rừng tối, rồi lườm một cái thật lâu | **Anh Tư:** Rồi một hôm, cai đội dặn: tối mai nấu cơm cho mười chín người. Em hỏi: có thịt trâu không? Ông ấy lườm em. |
 
 ## Tập lớn 2 · Mười chín bát cơm
 
@@ -57,7 +57,7 @@
 | 1 | Mùng hai Tết: từng tốp người vác giáo đổ về thung lũng Lam Sơn | **Người dẫn:** Mùng hai Tết năm Mậu Tuất, một nghìn bốn trăm mười tám, Lê Lợi dấy binh ở Lam Sơn. |
 | 2 | Anh Tư chia tay mẹ ở cổng tre, đi mấy bước đã bóc bánh chưng | **Anh Tư:** Người ta mùng hai đi chúc Tết, em mùng hai đi lính. Mẹ cho cái bánh để dành. Em để dành được đến đầu ngõ. |
 | 3 | Anh Tư cầm giáo như cầm cuốc, cai đội xoay lại tay cho đúng | **Anh Tư:** Cai đội phát cho em ngọn giáo. Em cầm y như cầm cuốc. Ông ấy nhắm mắt một lúc lâu. |
-| 4 | Mùng chín: khói bụi xa ở cuối thung lũng, nghĩa quân lặng lẽ rút vào núi | **Anh Tư:** Mới mùng chín, giặc đã kéo tới. Cả đội lui về Lạc Thủy. Cai đội bảo: lui để chọn chỗ mà đánh. |
+| 4 | Mùng chín: khói bụi xa ở cuối thung lũng, nghĩa quân rút vào núi, Anh Tư vượt hết tốp này tới tốp khác, qua mặt cả cai đội | **Anh Tư:** Mới mùng chín, giặc đã kéo tới. Cai đội bảo: không phải chạy, là lui để chọn chỗ đánh. Em chọn nhanh nhất đội. |
 
 ## Tập lớn 3 · Trận đầu Lạc Thủy ⚔️
 
