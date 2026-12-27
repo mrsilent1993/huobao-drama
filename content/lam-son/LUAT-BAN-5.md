@@ -128,3 +128,9 @@ Tool của anh nhận mỗi dòng một video, không kèm ảnh. Xuất bằng 
 - Tả quân bằng **nhiều toán 20–40 người**, người cách người vài bước, giữa các toán thấy cỏ, nước, đất. Toán gần to, toán xa nhỏ dần trong sương: nhờ vậy vẫn thấy đông.
 - Hoành tráng đến từ núi sông rộng, trời, nắng xiên, bụi, voi, máy thấp cho người cao lớn, trống trận và cồng. Hào hùng đến từ hành động: rút kiếm, cùng bật dậy, lao xuống, giơ giáo.
 - Khối dùng chung: `SPREAD` và `EPIC` trong `tools/mau-prompt/cap-1-3.py`. **Chưa kiểm chứng bằng clip thật.**
+
+## 15. Không để Anh Tư nhập vào nhân vật khác (rút từ clip thật nhỏ 5, clip 3, 27/12)
+
+- **Hỏng:** Lê Lai hiện ra với mặt Anh Tư. **Nguyên nhân có thể:** cùng áo nâu, búi tóc; giọng Anh Tư kể; prompt không ghi Anh Tư vắng mặt.
+- **Luật:** nhân vật mới phải khác Anh Tư ở tuổi, vóc người, màu áo. Clip không có Anh Tư thì ghi rõ khối `WHO IS NOT HERE`, và giao lời cho người dẫn. Clip có cả hai thì tách hai cú, mỗi cú một người.
+- Áo Lê Lai: vàng, theo *Lam Sơn thực lục*. Ghi thêm `never red, never orange`, đèn sáng nhạt để vàng không ngả cam. **Chưa kiểm chứng bằng clip thật.**

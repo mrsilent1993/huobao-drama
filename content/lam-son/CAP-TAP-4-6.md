@@ -32,9 +32,9 @@
 | Clip | Hình | Lời |
 |---|---|---|
 | 1 | Quân Minh lùng sục từng toán trong thung lũng; trên cao có người nhìn xuống | **Người dẫn:** Quân ta còn ít, giặc lùng khắp nơi. Phải có một người mặc áo chủ tướng, kéo giặc sang hướng khác. |
-| 2 | Trong lều, chủ tướng quay lưng cầm tấm áo vàng; cả lều cúi đầu, Anh Tư nhìn chân mình | **Anh Tư:** Chủ tướng hỏi: ai dám thay áo cho ta? Cả lều im phăng phắc. Em cúi xuống nhìn chân mình. |
-| 3 | Trong góc lều, một người đứng dậy, chỉ thấy lưng, đưa hai tay nhận áo | **Anh Tư:** Rồi ở góc lều, có người đứng lên: tôi bằng lòng. Là ông Lê Lai. |
-| 4 | Rạng sáng: Anh Tư dắt ngựa tới, người mặc áo vàng đặt tay lên vai anh rồi đi | **Anh Tư:** Ông ấy chẳng xin gì cho mình. Chỉ dặn: sau này nên nước, xin đừng quên con cháu tôi. |
+| 2 | Cú 1: chủ tướng quay lưng, hai tay nâng tấm áo vàng, tướng sĩ cúi mắt. Cú 2: chỉ một mình Anh Tư, nhìn áo rồi nhìn chân mình | **Anh Tư:** Chủ tướng hỏi: ai dám thay áo cho ta? Cả lều im phăng phắc. Em cúi xuống nhìn chân mình. |
+| 3 | Lê Lai, người to lớn, áo chàm, tóc điểm bạc, đứng dậy (chỉ thấy lưng), đưa hai tay nhận áo vàng. Không có Anh Tư trong cảnh | **Người dẫn:** Trong góc lều, một người đứng dậy, nói: tôi bằng lòng. Người ấy là Lê Lai. |
+| 4 | Cú 1: Lê Lai trong áo vàng, quay lưng, dắt ngựa đi vào sương. Cú 2: chỉ một mình Anh Tư đứng nhìn theo | **Anh Tư:** Ông ấy chẳng xin gì cho mình. Chỉ dặn: sau này nên nước, xin đừng quên con cháu tôi. |
 
 ## Tập lớn 5 · Người mặc áo bào ⚔️
 
@@ -83,4 +83,6 @@ Em đã mở đọc *Toàn thư* quyển 10 (chữ Hán) và *Lam Sơn thực l�
 - **Tập 5:** chuyện Lê Lai chỉ có trong *Lam Sơn thực lục* (năm 1418: áo vàng, 500 quân, hai thớt voi, tới thành Tây Đô, câu "Ta là chúa Lam Sơn đây", lời xin cho con cháu) và các sách sau; *Toàn thư* không chép. Có sách ghi năm 1419. Câu "hai mốt Lê Lai, hai hai Lê Lợi" là dân gian.
 - **Tập 6:** hơn mười vạn quân, Cầm Lạn dẫn đường có trong cả hai sách. Bồ Mộng với vài trăm người, tên Lê Triệu, Lê Lý, Lê Vấn, đuổi sáu ngày đêm theo *Lam Sơn thực lục*. *Toàn thư* chỉ chép trận Thi Lang. Con số mười vạn là số sách chép, có thể phóng đại, nên lời dẫn nói "Sử chép".
 - **Đã bỏ:** tên cũ "Hai con sông" của tập 6 và cảnh đánh trên sông, vì hai sách không tả sông ở Bồ Mộng.
+- **Màu áo Lê Lai:** vàng. *Lam Sơn thực lục* ghi "áo vàng của Trẫm"; *Đại Việt thông sử* (theo Wikipedia dẫn) ghi "hoàng bào". Không nguồn nào đã đọc ghi áo đỏ. Bản cũ của kênh dùng áo son là chọn cho đẹp hình, không có gốc sử.
+- **Dáng người Lê Lai** (khoảng 50 tuổi, to lớn, tóc điểm bạc, áo chàm) là hư cấu, đặt vậy để không lẫn với Anh Tư.
 - **Hư cấu:** Anh Tư, cai đội, chuyện lấy củi, cái nồi, đếm giặc; lời Lê Lợi trên núi; vế sau câu hô của Lê Lai ("Có giỏi thì ra mà bắt"); địa hình, giờ giấc, cách đánh trong từng trận.
