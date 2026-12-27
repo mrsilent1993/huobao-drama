@@ -70,7 +70,7 @@
 | 1 | Đại quân Minh từng toán tiến vào núi rừng Mường Thôi dưới nắng xiên | **Người dẫn:** Sử chép: Lý Bân, Phương Chính đem hơn mười vạn quân, tiến thẳng lên Mường Thôi tìm diệt nghĩa quân. |
 | 2 | Khe Bồ Mộng: vài trăm nghĩa quân tan vào lau lách, tre và đá rêu | **Người dẫn:** Lê Triệu, Lê Lý, Lê Vấn chỉ đem vài trăm người, vào nằm phục ở Bồ Mộng. |
 | 3 | Cận mặt Anh Tư nằm im, kiến bò qua má; dưới khe, chân giặc đi ngang | **Anh Tư:** Em nằm từ nửa đêm. Kiến bò ngang mặt, em cũng nhường đường cho nó. |
-| 4 | Một hồi tù và: cả khe núi bật dậy, đá và khúc gỗ lăn xuống chặn đường | **Cai đội:** Phục binh! Đánh! |
+| 4 | Cú 1: một hồi tù và, nghĩa quân bật dậy khỏi lau lách. Cú 2: dưới khe, giặc đứng khựng ngẩng nhìn, đá và gỗ lăn chặn lối | **Cai đội:** Phục binh! Đánh! |
 | 5 | Nghĩa quân đổ xuống khe; tiếng hét dội vách núi, giặc nhìn quanh hoảng hốt | **Anh Tư:** Vài trăm người cùng hét, núi vọng lại thành mấy nghìn. |
 | 6 | Hôm sau ở Bồ Thi Lang: Lê Lợi quay lưng vung kiếm, nghĩa quân tràn xuống đồng cỏ, giặc vỡ | **Người dẫn:** Hôm sau, Lê Lợi đích thân đánh tiếp ở Bồ Thi Lang. Quân Minh vỡ trận. |
 | 7 | Đuổi giặc qua ngày và đêm: đuốc trên sống núi, rồi bình minh; Anh Tư ngồi xuống cười | **Người dẫn:** Ta đuổi luôn sáu ngày sáu đêm. Lý Bân, Phương Chính chỉ chạy thoát được thân. |

@@ -1,0 +1,6 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.7 | giong/tap-10-50s/Canh-1.mp3 | Cầm Bành giữ trại Trà Lân, chờ quân Minh tới cứu. Ta vây bốn phía, hơn một tháng vẫn chưa hạ được.
+2 | leloi | 0.8 | giong/tap-10-50s/Canh-2.mp3 | Viết thư cho quân Minh: ta muốn về Thanh Hóa, mà Cầm Bành chặn mất đường.
+3 | tu | 0.7 | giong/tap-10-50s/Canh-3.mp3 | Em thả lá thư lên bè, cho trôi xuống trại giặc. Nghe nói giặc vớt được, mừng hơn vớt được cá.
+4 | dan | 0.6 | giong/tap-10-50s/Canh-4.mp3 | Quân Minh tin thật, sai người lên bảo Cầm Bành giảng hòa. Ông ta hiểu ra: chẳng còn ai tới cứu.
+5 | dan | 0.6 | giong/tap-10-50s/Canh-5.mp3 | Cổng mở. Lê Lợi tha hết, không giết một ai. Trai tráng trong vùng theo về hơn năm nghìn người.

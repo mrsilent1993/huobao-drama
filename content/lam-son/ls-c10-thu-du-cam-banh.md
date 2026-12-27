@@ -1,5 +1,7 @@
 # Lam Sơn, tập 11: Thư dụ Cầm Bành (bản 11: 4 clip × 15 giây, chung prompt, tách khối hình và khối tiếng)
 
+> **Bản cũ.** Bản dùng từ 27/12/2026: `CAP-TAP-10.md` (đăng 8/1).
+
 **Đăng 19h tối thứ Bảy 9/1/2027 · 4 clip × 15 giây, đúng 60 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
 **Cách làm bản này:**

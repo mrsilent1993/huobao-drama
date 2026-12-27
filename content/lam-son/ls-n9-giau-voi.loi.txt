@@ -1,0 +1,5 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.7 | giong/nho-10-40s/Canh-1.mp3 | Qua Đa Căng, quân ta tiến vào Nghệ An. Giặc chặn phía trước, giặc đuổi phía sau, trời thì sắp tối.
+2 | tu | 0.6 | giong/nho-10-40s/Canh-2.mp3 | Cai đội bảo nấp vào rừng, giấu cả voi. Giấu em thì dễ. Voi thì cứ thò cái vòi ra.
+3 | tu | 0.8 | giong/nho-10-40s/Canh-3.mp3 | Phục binh vùng lên, giặc vỡ chạy. Em nấp kỹ quá, chui ra được thì đánh xong rồi.
+4 | dan | 0.7 | giong/nho-10-40s/Canh-4.mp3 | Chỉ còn vướng trại Trà Lân. Cầm Bành giữ trại trên núi, sai người lên dụ hàng, ông ta không nghe.

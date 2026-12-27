@@ -19,12 +19,12 @@
 
 | Clip | Hình | Lời |
 |---|---|---|
-| 1 | Hai đạo quân từ hai đầu dãy núi cùng tiến vào thung lũng | **Người dẫn:** Tháng Chạp năm Nhâm Dần, quân Minh và quân Ai Lao hai mặt cùng đánh. Nghĩa quân lui về Khôi Sách. |
+| 1 | Cú 1: chỉ quân Minh, từng toán xuống dốc. Cú 2: chỉ quân Ai Lao và voi, vượt đèo cỏ ở phía bên kia | **Người dẫn:** Tháng Chạp năm Nhâm Dần, quân Minh và quân Ai Lao hai mặt cùng đánh. Nghĩa quân lui về Khôi Sách. |
 | 2 | Cú 1: năm nghĩa quân mệt lả ngồi tựa nhau trên gò đá, cùng ngẩng lên nhìn núi. Cú 2: từ trên cao, gò nhỏ giữa lòng chảo tối, lửa đuốc giặc sáng thành vòng trên các sườn núi | **Người dẫn:** Mới được bảy ngày, giặc đã vây bốn mặt. Người thì mệt lả, đường thì không còn. |
 | 3 | Lê Lợi quay lưng trước quân sĩ, vai run; giọng trầm, nghẹn | **Lê Lợi:** Đây là đất chết. Đánh mau thì còn. Không đánh mau thì mất. |
 | 4 | Cả đội lần lượt đứng dậy trong bóng tối, Anh Tư buộc chặt khăn | **Anh Tư:** Em chưa từng thấy chủ tướng khóc. Cả đội đứng dậy, chẳng ai bảo ai. |
 | 5 | Nghĩa quân từ gò đá lao xuống như thác, đâm thẳng vào vòng vây | **Cai đội:** Lê Lĩnh, Lê Vấn đã lên trước! Theo ta! |
-| 6 | Bay cao: vòng vây đứt, các toán giặc tan ra; hai tướng giặc phi ngựa chạy xa | **Người dẫn:** Vòng vây vỡ. Tướng giặc Phùng Quý bị hạ, Mã Kỳ và Trần Trí chỉ chạy thoát được thân. |
+| 6 | Cú 1: lính Minh quăng khiên chạy lên rừng. Cú 2: hai tướng giặc phi ngựa chạy xa trên sống núi | **Người dẫn:** Vòng vây vỡ. Tướng giặc Phùng Quý bị hạ, Mã Kỳ và Trần Trí chỉ chạy thoát được thân. |
 | 7 | Chiều lạnh, đoàn người thưa thớt trở lại núi Chí Linh; Lê Lợi dắt ngựa đi bộ | **Người dẫn:** Thắng rồi, mà ai cũng kiệt sức. Nghĩa quân lại lui về Chí Linh, hơn hai tháng chỉ có củ rừng, rau dại. |
 
 ## Tập nhỏ 8 · Củ to thì đắng to
@@ -44,11 +44,11 @@
 
 | Clip | Hình | Lời |
 |---|---|---|
-| 1 | Quân Minh dắt trâu, gánh cá muối, thóc giống, nông cụ sang tận ruộng Lam Sơn | **Người dẫn:** Tháng Tư năm một nghìn bốn trăm hai ba, đôi bên giảng hòa. Quân Minh gửi trâu, cá muối, thóc giống, nông cụ. |
+| 1 | Cú 1: lính Minh không vũ khí dắt trâu, gánh cá muối, thóc giống trên bờ ruộng. Cú 2: tay dân ta nhận dây trâu, nhìn lưỡi cày mới | **Người dẫn:** Tháng Tư năm một nghìn bốn trăm hai ba, đôi bên giảng hòa. Quân Minh gửi trâu, cá muối, thóc giống, nông cụ. |
 | 2 | Cú 1: Anh Tư cười tươi nhận bó mạ, cấy lúa. Cú 2: đêm, vẫn nụ cười ấy, anh mài giáo | **Anh Tư:** Giặc cho trâu, em nhận. Cho thóc giống, em cấy. Cho gì em cũng cười. Đêm về, em mài giáo. |
 | 3 | Trên bờ ruộng, người của giặc nhìn lò rèn; trong bụi tre, người của ta nhìn trại giặc | **Người dẫn:** Hai bên cùng cười, hai bên cùng rình nhau. Giặc ngầm tính đánh úp, ta cũng ngầm phòng sẵn. |
 | 4 | Sứ giả Lê Trăn mang vàng bạc vào trại giặc, cổng gỗ khép lại sau lưng | **Người dẫn:** Lê Trăn mang vàng bạc sang đáp lễ. Quân Minh giữ luôn người, không cho về nữa. |
-| 5 | Lúa chín vàng: từng hàng người đang cúi bỗng đứng thẳng dậy, tay cầm giáo | **Người dẫn:** Lê Lợi nổi giận, cắt đứt giảng hòa. Dưới ruộng lúa, người đi cấy lại thành người đi đánh. |
+| 5 | Cú 1: Anh Tư cúi giữa lúa chín, rút từ dưới nước lên một ngọn giáo. Cú 2: từ trên cao, khắp cánh đồng vàng người lần lượt đứng dậy | **Người dẫn:** Lê Lợi nổi giận, cắt đứt giảng hòa. Dưới ruộng lúa, người đi cấy lại thành người đi đánh. |
 
 ## Tập nhỏ 9 · Cái thang
 
@@ -70,9 +70,9 @@
 | 1 | Đồn Đa Căng trấn giữ giữa thung lũng, lính Minh từng toán ra vào, mây vần trên núi | **Người dẫn:** Tháng Chín năm một nghìn bốn trăm hai tư. Lương Nhữ Hốt giữ đồn Đa Căng, chặn đường ta vào Nam. |
 | 2 | Nghĩa quân chia nhiều ngả, mang thang, voi đi lặng trong sương đêm | **Người dẫn:** Lê Lợi chia quân nhiều ngả, có voi chiến đi cùng, lặng lẽ khép dần quanh đồn. |
 | 3 | Nằm chờ sát hào: Anh Tư áp má vào thang, nghe tim mình đập | **Anh Tư:** Em vác cái thang cả đêm. Giờ nằm im, nghe rõ tim mình đập vào gỗ. |
-| 4 | Lê Lợi quay lưng trên mình voi, vung kiếm giữa bình minh; ba phía cùng bật dậy | **Lê Lợi:** Phá đồn! Mở đường vào Nghệ An! |
-| 5 | Thang dựng lên lũy, voi húc cổng gỗ; Anh Tư leo đầu tiên trong nhóm | **Cai đội:** Dựng thang! Phá cổng! Lên! |
-| 6 | Bay cao: nghĩa quân tràn vào ba phía, trại giặc bốc cháy, một toán ngựa chạy xa | **Người dẫn:** Đồn vỡ, lũy trại cháy sạch. Lương Nhữ Hốt chạy thoát được mỗi cái thân. |
+| 4 | Cú 1: Lê Lợi quay lưng trên mình voi, vung kiếm giữa bình minh. Cú 2: nghĩa quân bật dậy khỏi cỏ, vác thang chạy | **Lê Lợi:** Phá đồn! Mở đường vào Nghệ An! |
+| 5 | Cú 1: Anh Tư cùng ba người dựng thang, leo lên lũy gỗ. Cú 2: voi húc đổ cổng, nghĩa quân chạy vào hai bên | **Cai đội:** Dựng thang! Phá cổng! Lên! |
+| 6 | Cú 1: nghĩa quân đứng trên lũy vừa chiếm, trại giặc bốc khói phía sau. Cú 2: một toán ngựa chạy xa giữa đồng vắng | **Người dẫn:** Đồn vỡ, lũy trại cháy sạch. Lương Nhữ Hốt chạy thoát được mỗi cái thân. |
 | 7 | Cú 1: phụ nữ trong trại giặc được mở cổng cho về. Cú 2: nghĩa quân quay về Nam, đường dài dưới nắng | **Người dẫn:** Vợ con của giặc, Lê Lợi cho thả về hết. Rồi nghĩa quân quay mặt về Nam. Đường vào Nghệ An đã mở. |
 
 ## Sử và hư cấu

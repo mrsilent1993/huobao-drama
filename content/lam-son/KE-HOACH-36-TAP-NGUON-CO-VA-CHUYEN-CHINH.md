@@ -1,6 +1,6 @@
 # Lam Sơn · 36 tập: trưa kể nguồn cơn, tối vào chuyện chính (bản xem trước, 26/12/2026)
 
-**Anh duyệt 26/12/2026, dặn thêm: quân vẫn đông nhưng giãn ra, phải hoành tráng, hào hùng. Đã viết: cặp 1, 2, 3 (`BA-CAP-TAP-DAU.md`), cặp 4, 5, 6 (`CAP-TAP-4-6.md`), cặp 7, 8, 9 (`CAP-TAP-7-9.md`).**
+**Anh duyệt 26/12/2026, dặn thêm: quân vẫn đông nhưng giãn ra, phải hoành tráng, hào hùng. Đã viết: cặp 1, 2, 3 (`BA-CAP-TAP-DAU.md`), cặp 4, 5, 6 (`CAP-TAP-4-6.md`), cặp 7, 8, 9 (`CAP-TAP-7-9.md`), cặp 10 (`CAP-TAP-10.md`).**
 
 ## Cách chia
 
@@ -37,7 +37,7 @@ Giữ luật cũ: không máu, không cận cái chết, không cờ có chữ h
 | 7 ⚔️ | Quân Ai Lao nói sang giúp, nửa đêm đánh úp | **Kẹp giữa hai đầu:** tử chiến mở vòng vây ở Khôi |
 | 8 | Hơn hai tháng ăn củ rừng, quân kiệt sức, phải xin hòa | **Cấy lúa, mài giáo:** hai bên cùng giả hòa, sứ giả bị giữ, hòa vỡ |
 | 9 ⚔️ | Nguyễn Chích hiến kế: bỏ núi, vào Nghệ An lấy đất đứng chân | **Phá đồn Đa Căng:** đánh úp trong đêm |
-| 10 | Thắng Đa Căng, quân vào miền tây Nghệ An, vướng thành Trà Lân | **Thư dụ Cầm Bành:** vây hơn một tháng, thành mở cổng |
+| 10 | Bị chặn trước, đuổi sau, phục kích lúc trời tối, rồi vướng trại Trà Lân | **Thư thả bè:** một lá thư lừa quân Minh, Trà Lân mở cổng |
 | 11 ⚔️ | Mất Trà Lân, quân Minh ở Nghệ An ngược sông kéo lên | **Khả Lưu, Bồ Ải:** đốt trại giả rút, nhử vào ổ phục kích |
 | 12 | Thành Nghệ An quá chắc, đánh vào chỉ thêm chết người | **Bỏ chỗ rắn, đánh chỗ mềm:** quân tiến thẳng vào Tân Bình, Thuận Hóa |
 | 13 ⚔️ | Ba đạo quân ra Bắc, giặc vội gọi Vương Thông sang cứu | **Chông sắt Cổ Sở:** chặn đạo quân của Vương Thông |
