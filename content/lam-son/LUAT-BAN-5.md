@@ -139,3 +139,8 @@ Tool của anh nhận mỗi dòng một video, không kèm ảnh. Xuất bằng 
 
 - **Hỏng:** anh báo clip không hợp lý. **Nguyên nhân có thể:** một cú liền vừa cận vài người, vừa bay lên, vừa quay vòng, vừa hiện cả hai bên; khối `SPREAD` (đại quân hàng nghìn) đi kèm cảnh vài người mệt; vừa ghi "no wounds" vừa tả người băng vết thương.
 - **Luật:** cảnh cận và toàn cảnh tách hai cú. Khối `SPREAD` chỉ dùng khi quân đông thật sự là chủ thể. Bị vây ban đêm: chỉ cho thấy đuốc trên sườn núi, không vẽ lính giặc. Dùng `tran=3` cho cảnh trận tĩnh. **Chưa kiểm chứng bằng clip thật.**
+
+## 17. Clip nào Anh Tư kể thì phải thấy Anh Tư (anh báo nhỏ 12, clip 3 và 4, 27/12)
+
+- **Hỏng:** clip 3 không ra dáng Anh Tư (đứng chung cai đội, quay hơi xa); clip 4 không có Anh Tư trong prompt.
+- **Luật:** đưa khối `MAIN CHARACTER` lên đầu, Anh Tư là người duy nhất gần máy, quay từ thắt lưng trở lên, thấy rõ mặt. Người khác chỉ thấy lưng hoặc mờ ở mép khung. Clip chốt của tập nhỏ nên có Anh Tư. **Chưa kiểm chứng bằng clip thật.**

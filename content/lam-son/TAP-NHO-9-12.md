@@ -43,8 +43,8 @@
 |---|---|---|
 | 1 | Dân Nghệ An dắt trâu, bưng vò rượu ra đầu làng đón quân; một cụ già rưng rưng nhìn | **Người dẫn:** Tháng Giêng năm một nghìn bốn trăm hai lăm, dân Nghệ An ra đón quân. Người già bảo: không ngờ còn thấy lại nước mình. |
 | 2 | Anh Tư đi qua vườn chuối chín, nhắm tịt mắt, tay bịt mũi, đi thẳng vào thân cây | **Anh Tư:** Lệnh trên: không được động vào của dân. Em nhịn đói ba ngày, đi qua vườn chuối phải nhắm mắt. |
-| 3 | Trước thành Nghệ An đóng kín, Anh Tư hí hửng vác cái thang tới; cai đội lắc đầu | **Anh Tư:** Giặc chạy vào thành Nghệ An, đóng chặt cổng. Em hỏi: lại thang hả? Cai đội lắc đầu. Em mừng quá. |
-| 4 | Cú 1: Lê Lợi quay lưng, quay mặt khỏi tòa thành, nhìn về phía biển nam. Cú 2: một cánh quân và một thớt voi đi dọc bờ biển | **Người dẫn:** Lê Lợi bảo: bỏ chỗ chắc, đánh chỗ trống, tốn nửa sức mà được gấp đôi. Quân rẽ vào Tân Bình, Thuận Hóa. |
+| 3 | Cú 1: Anh Tư vác cái thang tới, nhìn thành, nhướng mày, chỉ vào thang. Cú 2: cận mặt anh khi thấy cai đội (chỉ thấy lưng) lắc đầu, thở phào | **Anh Tư:** Giặc chạy vào thành Nghệ An, đóng chặt cổng. Em hỏi: lại thang hả? Cai đội lắc đầu. Em mừng quá. |
+| 4 | Cú 1: Anh Tư dựng cái thang vào gốc cây, vỗ vỗ chào nó. Cú 2: anh đi nhẹ tênh dọc bờ biển, quay mặt về máy, phía sau xa là đoàn quân và một thớt voi | **Anh Tư:** Chủ tướng bảo: bỏ chỗ chắc, đánh chỗ trống. Cả đội rẽ vào Tân Bình, Thuận Hóa. Em bỏ lại cái thang, đi nhẹ cả người. |
 
 ## Sử và hư cấu
 
