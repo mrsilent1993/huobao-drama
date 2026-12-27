@@ -1,5 +1,7 @@
 # Lam Sơn, tập 6: Hai con sông, một đường lui (bản 5, tập trận hào hùng, hai clip 30 giây)
 
+> **Bản cũ.** Bản dùng từ 27/12/2026: `CAP-TAP-4-6.md`.
+
 **Đăng 19h tối thứ Hai 4/1/2027 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
 **Bản 5 (20/12/2026), theo `LUAT-BAN-5.md` và kế hoạch 18 tập:**

@@ -1,0 +1,6 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.7 | giong/tap-04-50s/Canh-1.mp3 | Nghĩa quân lui lên núi Chí Linh. Sang tháng Hai, gạo hết sạch, bếp không còn nhóm lửa.
+2 | tu | 0.7 | giong/tap-04-50s/Canh-2.mp3 | Em mở nắp nồi ba lần. Lần thứ ba là mở cho nó đỡ tủi.
+3 | dan | 0.7 | giong/tap-04-50s/Canh-3.mp3 | Nhiều người nản lòng, lặng lẽ bỏ về. Không ai trách ai. Bụng đói thì chí cũng mòn.
+4 | leloi | 0.9 | giong/tap-04-50s/Canh-4.mp3 | Ai muốn về, cứ về với mẹ. Còn ta, ta ở lại đây với nước.
+5 | dan | 0.7 | giong/tap-04-50s/Canh-5.mp3 | Giặc rút, Lê Lợi xuống núi, gom lại chỉ còn hơn trăm người. Với hơn trăm người ấy, ông bắt đầu lại.

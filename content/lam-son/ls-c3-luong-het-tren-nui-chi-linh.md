@@ -1,5 +1,7 @@
 # Lam Sơn, tập 4: Lương hết trên núi Chí Linh (bản 5, hai clip 30 giây)
 
+> **Bản cũ.** Bản dùng từ 27/12/2026: `CAP-TAP-4-6.md`.
+
 **Đăng 19h tối thứ Bảy 2/1/2027 · 2 clip × 30 giây, khoảng 60 giây** · dọc 9:16 · một bản duy nhất dùng chung TikTok, YouTube Shorts, Facebook.
 
 **Bản 5 (19/12/2026):** gộp 6 clip 10 giây thành **2 prompt 30 giây**; mỗi prompt 3 đoạn 10 giây, mỗi đoạn một người nói. Giữ nguyên 6 câu và cảnh của bản 3. Tập này không có trận nên giữ luật cũ: không nhạc nền, không cờ, chủ tướng chỉ thấy sau lưng. Bản 3 (6 clip) xem trong lịch sử git.

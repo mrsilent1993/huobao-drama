@@ -1,0 +1,8 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.6 | giong/tap-06-70s/Canh-1.mp3 | Sử chép: Lý Bân, Phương Chính đem hơn mười vạn quân, tiến thẳng lên Mường Thôi tìm diệt nghĩa quân.
+2 | dan | 0.7 | giong/tap-06-70s/Canh-2.mp3 | Lê Triệu, Lê Lý, Lê Vấn chỉ đem vài trăm người, vào nằm phục ở Bồ Mộng.
+3 | tu | 0.8 | giong/tap-06-70s/Canh-3.mp3 | Em nằm từ nửa đêm. Kiến bò ngang mặt, em cũng nhường đường cho nó.
+4 | cai | 3.6 | giong/tap-06-70s/Canh-4.mp3 | Phục binh! Đánh!
+5 | tu | 0.6 | giong/tap-06-70s/Canh-5.mp3 | Vài trăm người cùng hét, núi vọng lại thành mấy nghìn.
+6 | dan | 0.7 | giong/tap-06-70s/Canh-6.mp3 | Hôm sau, Lê Lợi đích thân đánh tiếp ở Bồ Thi Lang. Quân Minh vỡ trận.
+7 | dan | 0.7 | giong/tap-06-70s/Canh-7.mp3 | Ta đuổi luôn sáu ngày sáu đêm. Lý Bân, Phương Chính chỉ chạy thoát được thân.

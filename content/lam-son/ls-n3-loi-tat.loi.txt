@@ -1,0 +1,5 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.7 | giong/nho-04-40s/Canh-1.mp3 | Thắng trận Lạc Thủy mới ba ngày, có kẻ tên Ái dẫn giặc đi lối tắt, đánh úp phía sau.
+2 | tu | 0.7 | giong/nho-04-40s/Canh-2.mp3 | Hôm trước, em còn khoe với cả đội: sau lưng mình toàn là núi, giặc nào mà đi được.
+3 | tu | 0.7 | giong/nho-04-40s/Canh-3.mp3 | Hóa ra có lối. Mà lối ấy, sáng nào em cũng đi lấy củi.
+4 | tu | 0.8 | giong/nho-04-40s/Canh-4.mp3 | Giặc bắt mất người nhà chủ tướng, vợ con anh em. Cả đội kéo nhau lên núi, không ai đùa nữa.

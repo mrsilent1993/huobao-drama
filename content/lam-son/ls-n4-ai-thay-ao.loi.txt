@@ -1,0 +1,5 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.7 | giong/nho-05-40s/Canh-1.mp3 | Quân ta còn ít, giặc lùng khắp nơi. Phải có một người mặc áo chủ tướng, kéo giặc sang hướng khác.
+2 | tu | 0.7 | giong/nho-05-40s/Canh-2.mp3 | Chủ tướng hỏi: ai dám thay áo cho ta? Cả lều im phăng phắc. Em cúi xuống nhìn chân mình.
+3 | tu | 0.8 | giong/nho-05-40s/Canh-3.mp3 | Rồi ở góc lều, có người đứng lên: tôi bằng lòng. Là ông Lê Lai.
+4 | tu | 0.8 | giong/nho-05-40s/Canh-4.mp3 | Ông ấy chẳng xin gì cho mình. Chỉ dặn: sau này nên nước, xin đừng quên con cháu tôi.

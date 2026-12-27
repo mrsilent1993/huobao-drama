@@ -1,0 +1,5 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.6 | giong/nho-06-40s/Canh-1.mp3 | Năm một nghìn bốn trăm hai mươi, Lý Bân dẫn đại quân đánh lên Mường Thôi. Cầm Lạn là kẻ đưa đường.
+2 | tu | 0.6 | giong/nho-06-40s/Canh-2.mp3 | Cai đội sai em đếm giặc. Đếm hết ngón tay, em đếm sang ngón chân. Vẫn chưa hết toán đi đầu.
+3 | tu | 0.6 | giong/nho-06-40s/Canh-3.mp3 | Em về báo: đông lắm. Ông ấy hỏi: đông là mấy? Em bảo: là mình nên ăn cơm trước.
+4 | tu | 0.7 | giong/nho-06-40s/Canh-4.mp3 | Ông ấy đưa em nắm cơm thật to: ăn đi, rồi vào Bồ Mộng nằm phục. Mình có vài trăm người thôi.

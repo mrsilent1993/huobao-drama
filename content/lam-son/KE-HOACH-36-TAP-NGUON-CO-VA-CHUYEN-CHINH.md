@@ -1,6 +1,6 @@
 # Lam Sơn · 36 tập: trưa kể nguồn cơn, tối vào chuyện chính (bản xem trước, 26/12/2026)
 
-**Anh duyệt 26/12/2026, dặn thêm: quân vẫn đông nhưng giãn ra, phải hoành tráng, hào hùng. Đã viết: cặp 1, 2, 3 (`BA-CAP-TAP-DAU.md`).**
+**Anh duyệt 26/12/2026, dặn thêm: quân vẫn đông nhưng giãn ra, phải hoành tráng, hào hùng. Đã viết: cặp 1, 2, 3 (`BA-CAP-TAP-DAU.md`), cặp 4, 5, 6 (`CAP-TAP-4-6.md`).**
 
 ## Cách chia
 
@@ -33,7 +33,7 @@ Giữ luật cũ: không máu, không cận cái chết, không cờ có chữ h
 | 3 ⚔️ | Mùng hai Tết 1418 dựng cờ, giặc kéo quân lên dập ngay | **Trận đầu Lạc Thủy:** phục binh đánh trận mở màn |
 | 4 | Có kẻ dẫn giặc đi lối tắt đánh úp, gia quyến Lê Lợi bị bắt | **Hết lương trên núi Chí Linh:** đói mà không rã |
 | 5 ⚔️ | Vây kín, chủ tướng hỏi ai chịu mặc áo bào thay mình | **Người mặc áo bào:** Lê Lai dẫn quân cảm tử xông ra |
-| 6 ⚔️ | Lý Bân đem đại quân lên, có tù trưởng Cầm Lạn dẫn đường | **Hai con sông:** phục kích ở Bồ Mộng |
+| 6 ⚔️ | Lý Bân đem đại quân lên, có tù trưởng Cầm Lạn dẫn đường | **Phục binh Bồ Mộng:** vài trăm người phục kích, đuổi giặc sáu ngày đêm |
 | 7 ⚔️ | Quân Minh hẹn quân Ai Lao cùng đánh hai đầu | **Kẹp giữa hai đầu:** tử chiến mở vòng vây ở Khôi |
 | 8 | Sau trận Khôi, quân kiệt sức, phải xin hòa | **Cấy lúa, mài giáo:** hai bên cùng giả hòa, sứ giả bị giữ, hòa vỡ |
 | 9 ⚔️ | Nguyễn Chích hiến kế: bỏ núi, vào Nghệ An lấy đất đứng chân | **Phá thành Đa Căng:** đánh úp trong đêm |

@@ -1,0 +1,8 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.7 | giong/tap-05-70s/Canh-1.mp3 | Năm một nghìn bốn trăm mười tám. Quân Minh giữ thành Tây Đô, tỏa ra lùng bắt Lê Lợi.
+2 | dan | 0.7 | giong/tap-05-70s/Canh-2.mp3 | Lê Lai khoác áo vàng của chủ tướng, dẫn năm trăm quân, hai thớt voi, đi thẳng tới thành.
+3 | dan | 0.9 | giong/tap-05-70s/Canh-3.mp3 | Năm trăm người đều biết mình đi đâu. Không một ai quay lại.
+4 | lelai | 2.2 | giong/tap-05-70s/Canh-4.mp3 | Ta là chúa Lam Sơn đây! Có giỏi thì ra mà bắt!
+5 | cai | 0.6 | giong/tap-05-70s/Canh-5.mp3 | Theo chúa Lam Sơn! Xông lên!
+6 | dan | 0.7 | giong/tap-05-70s/Canh-6.mp3 | Giặc dồn hết về phía tấm áo vàng. Bên kia núi, Lê Lợi cùng nghĩa quân lặng lẽ thoát đi.
+7 | dan | 0.8 | giong/tap-05-70s/Canh-7.mp3 | Lê Lai bị bắt, bị giết. Người đời sau còn nhắc: hai mốt Lê Lai, hai hai Lê Lợi.
