@@ -140,3 +140,11 @@ Mô tả bằng chữ giúp Muse ra giọng gần nhau hơn, nhưng **không b�
 
 - **Xuất hiện nhiều tập:** thêm vào `VOICES` (hoặc một hằng số như `QT_VOICE`) trong `tools/series.py`.
 - **Chỉ có trong một tập:** thêm khóa `voices={"Tên": "mô tả giọng"}` vào tập đó trong `_nguon.py`.
+
+## Giọng Anh Tư từ 27/12/2026
+
+- Mẫu gốc: `lam-son/giong/mau/Anh-Tu-da-duyet.mp3` (mẫu 0, anh duyệt).
+- Đọc bằng `tools/doc_anh_tu.py`: máy nghe mẫu 0 rồi đọc nối tiếp bằng giọng đó. Không dùng lại cách đổi giọng hay cách nhái cũ, anh chê không giống.
+- Câu Anh Tư kể ngoài hình: đọc mới, canh theo hình.
+- Câu Anh Tư mở miệng nói: đọc mới, cắt từng cụm rồi khớp vào mốc miệng trong clip, kéo giãn không quá 1,2 lần.
+- Người dẫn: giọng Charon, đọc mới từ chữ.
