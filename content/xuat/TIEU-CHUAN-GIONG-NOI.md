@@ -148,3 +148,9 @@ Mô tả bằng chữ giúp Muse ra giọng gần nhau hơn, nhưng **không b�
 - Câu Anh Tư kể ngoài hình: đọc mới, canh theo hình.
 - Câu Anh Tư mở miệng nói: đọc mới, cắt từng cụm rồi khớp vào mốc miệng trong clip, kéo giãn không quá 1,2 lần.
 - Người dẫn: giọng Charon, đọc mới từ chữ.
+
+## Chia vai khi lồng tiếng (anh chốt 27/12/2026)
+
+- **Giọng Anh Tư:** chỉ những câu Anh Tư tự nói về mình ("em…").
+- **Người dẫn chuyện:** lời dẫn và đoạn kể chung, không có "em".
+- **Lời nhân vật khác** (chủ tướng, cai đội, Lê Lai, bố…) và **tiếng cảnh:** giữ nguyên tiếng gốc của clip, không đọc lại, không thêm tiếng nền.
