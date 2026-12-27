@@ -24,7 +24,7 @@
 | 3 | Lê Lợi quay lưng trước quân sĩ, vai run; giọng trầm, nghẹn | **Lê Lợi:** Đây là đất chết. Đánh mau thì còn. Không đánh mau thì mất. |
 | 4 | Cả đội lần lượt đứng dậy trong bóng tối, Anh Tư buộc chặt khăn | **Anh Tư:** Em chưa từng thấy chủ tướng khóc. Cả đội đứng dậy, chẳng ai bảo ai. |
 | 5 | Nghĩa quân từ gò đá lao xuống như thác, đâm thẳng vào vòng vây | **Cai đội:** Lê Lĩnh, Lê Vấn đã lên trước! Theo ta! |
-| 6 | Cú 1: lính Minh quăng khiên chạy lên rừng. Cú 2: hai tướng giặc phi ngựa chạy xa trên sống núi | **Người dẫn:** Vòng vây vỡ. Tướng giặc Phùng Quý bị hạ, Mã Kỳ và Trần Trí chỉ chạy thoát được thân. |
+| 6 | Cú 1: quân Minh bỏ khiên, từng toán chạy lên rừng. Cú 2: mũ tướng giặc nằm trong cỏ, ngựa không người đi qua, nghĩa quân chậm bước, hạ giáo. Cú 3: hai tướng giặc phi ngựa chạy xa | **Người dẫn:** Vòng vây vỡ. Tướng giặc Phùng Quý bị hạ, Mã Kỳ và Trần Trí chỉ chạy thoát được thân. |
 | 7 | Chiều lạnh, đoàn người thưa thớt trở lại núi Chí Linh; Lê Lợi dắt ngựa đi bộ | **Người dẫn:** Thắng rồi, mà ai cũng kiệt sức. Nghĩa quân lại lui về Chí Linh, hơn hai tháng chỉ có củ rừng, rau dại. |
 
 ## Tập nhỏ 8 · Củ to thì đắng to
