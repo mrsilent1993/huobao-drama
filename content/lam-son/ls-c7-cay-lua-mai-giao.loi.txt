@@ -1,5 +1,6 @@
 # số clip | giọng | giây bắt đầu | file mp3 | câu
-1 | dan | 1.0 | giong/ls-c7-1.mp3 | Sau trận Khôi, nghĩa quân kiệt sức, gạo cũng hết. Lê Lợi đành xin giảng hòa, cho quân về ruộng cấy lúa. Người còn băng tay cũng xuống cấy.
-2 | cai | 6.0 | giong/ls-c7-2.mp3 | Cấy cho thẳng hàng, thẳng như hàng quân! Cây nào nghiêng, thằng nào cấy thì đứng canh ruộng cả đêm. Thằng Tư, mày ở lại!
-3 | tu | 1.0 | giong/ls-c7-3.mp3 | Cây mạ em nghiêng, cai phạt canh ruộng cả đêm. Ngày cấy lúa, đêm mài giáo. Giặc hỏi thì em bảo rèn liềm gặt.
-4 | dan | 1.0 | giong/ls-c7-4.mp3 | Sứ giả mang lễ vật sang trại giặc. Giặc sinh nghi, giữ người không cho về. Cuộc hòa đến đây là hết. Muốn sống thì phải cầm giáo trở lại.
+1 | dan | 0.6 | giong/tap-08-50s/Canh-1.mp3 | Tháng Tư năm một nghìn bốn trăm hai ba, đôi bên giảng hòa. Quân Minh gửi trâu, cá muối, thóc giống, nông cụ.
+2 | tu | 0.6 | giong/tap-08-50s/Canh-2.mp3 | Giặc cho trâu, em nhận. Cho thóc giống, em cấy. Cho gì em cũng cười. Đêm về, em mài giáo.
+3 | dan | 0.7 | giong/tap-08-50s/Canh-3.mp3 | Hai bên cùng cười, hai bên cùng rình nhau. Giặc ngầm tính đánh úp, ta cũng ngầm phòng sẵn.
+4 | dan | 0.7 | giong/tap-08-50s/Canh-4.mp3 | Lê Trăn mang vàng bạc sang đáp lễ. Quân Minh giữ luôn người, không cho về nữa.
+5 | dan | 0.8 | giong/tap-08-50s/Canh-5.mp3 | Lê Lợi nổi giận, cắt đứt giảng hòa. Dưới ruộng lúa, người đi cấy lại thành người đi đánh.

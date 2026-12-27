@@ -1,5 +1,7 @@
 # Lam Sơn, tập 9: Về núi cũ, đánh trận mới (bản 11: 4 clip × 15 giây, chung prompt, tách khối hình và khối tiếng)
 
+> **Bản cũ.** Bản dùng từ 27/12/2026: `CAP-TAP-7-9.md`.
+
 **Đăng 19h tối thứ Năm 7/1/2027 · 4 clip × 15 giây, đúng 60 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
 **Cách làm bản này:**

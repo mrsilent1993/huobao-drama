@@ -1,0 +1,5 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.6 | giong/nho-09-40s/Canh-1.mp3 | Hòa đã vỡ, ở lại núi thì bị vây mãi. Nguyễn Chích bàn: vào Nghệ An, đất rộng, người đông.
+2 | tu | 0.6 | giong/nho-09-40s/Canh-2.mp3 | Em hỏi: Nghệ An có xa không? Cai đội bảo: gần. Ông ấy mà nói gần, là em mang thêm gạo.
+3 | tu | 0.6 | giong/nho-09-40s/Canh-3.mp3 | Muốn vào Nghệ An, phải qua đồn Đa Căng. Em hỏi: đi vòng được không? Ông ấy đưa em cái thang.
+4 | tu | 0.8 | giong/nho-09-40s/Canh-4.mp3 | Đêm ấy, em mang cái cuốc của bố đi rèn thành mũi giáo. Hết giặc, em sẽ rèn lại thành cuốc.

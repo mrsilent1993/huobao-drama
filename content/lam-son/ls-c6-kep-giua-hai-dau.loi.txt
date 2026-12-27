@@ -1,0 +1,8 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.7 | giong/tap-07-70s/Canh-1.mp3 | Tháng Chạp năm Nhâm Dần, quân Minh và quân Ai Lao hai mặt cùng đánh. Nghĩa quân lui về Khôi Sách.
+2 | dan | 0.7 | giong/tap-07-70s/Canh-2.mp3 | Mới được bảy ngày, giặc đã vây bốn mặt. Người thì mệt lả, đường thì không còn.
+3 | leloi | 0.9 | giong/tap-07-70s/Canh-3.mp3 | Đây là đất chết. Đánh mau thì còn. Không đánh mau thì mất.
+4 | tu | 0.8 | giong/tap-07-70s/Canh-4.mp3 | Em chưa từng thấy chủ tướng khóc. Cả đội đứng dậy, chẳng ai bảo ai.
+5 | cai | 0.6 | giong/tap-07-70s/Canh-5.mp3 | Lê Lĩnh, Lê Vấn đã lên trước! Theo ta!
+6 | dan | 0.6 | giong/tap-07-70s/Canh-6.mp3 | Vòng vây vỡ. Tướng giặc Phùng Quý bị hạ, Mã Kỳ và Trần Trí chỉ chạy thoát được thân.
+7 | dan | 0.8 | giong/tap-07-70s/Canh-7.mp3 | Thắng rồi, mà ai cũng kiệt sức. Nghĩa quân lại lui về Chí Linh, hơn hai tháng chỉ có củ rừng, rau dại.
