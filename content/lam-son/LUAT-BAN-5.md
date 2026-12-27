@@ -132,5 +132,5 @@ Tool của anh nhận mỗi dòng một video, không kèm ảnh. Xuất bằng 
 ## 15. Không để Anh Tư nhập vào nhân vật khác (rút từ clip thật nhỏ 5, clip 3, 27/12)
 
 - **Hỏng:** Lê Lai hiện ra với mặt Anh Tư. **Nguyên nhân có thể:** cùng áo nâu, búi tóc; giọng Anh Tư kể; prompt không ghi Anh Tư vắng mặt.
-- **Luật:** nhân vật mới phải khác Anh Tư ở tuổi, vóc người, màu áo. Clip không có Anh Tư thì ghi rõ khối `WHO IS NOT HERE`, và giao lời cho người dẫn. Clip có cả hai thì tách hai cú, mỗi cú một người.
+- **Luật:** nhân vật mới phải khác Anh Tư ở tuổi, vóc người, màu áo. Clip không có Anh Tư thì dùng khối `ONLY THESE PEOPLE` tả những người có mặt (không nhắc tên hay nét mặt Anh Tư, kể cả để cấm), và giao lời cho người dẫn. Clip có cả hai thì tách hai cú, mỗi cú một người.
 - Áo Lê Lai: vàng, theo *Lam Sơn thực lục*. Ghi thêm `never red, never orange`, đèn sáng nhạt để vàng không ngả cam. **Chưa kiểm chứng bằng clip thật.**
