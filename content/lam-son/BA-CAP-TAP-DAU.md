@@ -75,6 +75,9 @@
 
 ## Sử và hư cấu
 
-- **Theo sách:** Lê Lợi từ chối làm quan và câu "trượng phu" (*Toàn thư*, *Lam Sơn thực lục*, rút gọn); hội thề Lũng Nhai 1416 (*Đại Việt thông sử*); mùng 2 dấy binh, mùng 9 giặc tới, ngày 13 thắng ở Lạc Thủy, ngày 16 bị đánh úp phía sau (*Toàn thư*).
-- **Cần đối chiếu thêm:** mức "ba bát muối"; địa hình thật của Lạc Thủy; có voi trong trận này hay không.
-- **Hư cấu:** Anh Tư, cai đội, gia đình Anh Tư, chuyện "mua trâu", mười chín bát cơm, câu thề và tiếng hô của Lê Lợi trong tập 2 và 3.
+- **Toàn thư quyển 9 (đã mở đọc 27/12):** năm 1415 nhà Minh cấm dân bán muối riêng, người đi đường chỉ được mang ba bát muối và một vò đồ mặn; năm 1414 cấm cắt tóc.
+- **Toàn thư quyển 10 (đã mở đọc):** nhà Minh trao quan chức để dụ, Lê Lợi không theo, câu "trượng phu"; mùng 9 Mã Kỳ đánh Lam Sơn, lui về Lạc Thủy đặt phục, ngày 13 thắng, Lê Thạch cùng các tướng xông vào trước; ngày 16 tên Ái dẫn giặc đánh úp phía sau.
+- **Chỉ có trong *Đại Việt thông sử* (chưa mở bản gốc):** hội thề Lũng Nhai 1416, Lê Lợi và 18 người. *Toàn thư* và *Lam Sơn thực lục* không chép.
+- **Còn vướng:** ngày dấy binh. *Toàn thư* ghi ngày Canh Thân tháng Giêng; sách nay thường nói mùng hai Tết, nhưng tính lịch thì Canh Thân rơi khoảng mùng 9. Câu "dựng cờ mười một ngày" dựa vào mốc mùng hai.
+- **Voi:** sách không chép voi trong trận Lạc Thủy; *Lam Sơn thực lục* có nhắc hai thớt voi ít lâu sau đó.
+- **Hư cấu:** cảnh mang áo mũ tới nhà, cảnh suối và voi xông trận, Anh Tư, cai đội, gia đình Anh Tư, chuyện "mua trâu", mười chín bát cơm, câu thề và tiếng hô của Lê Lợi trong tập 2 và 3.
