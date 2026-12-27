@@ -8,6 +8,8 @@ OURS="OUR ARMY: Vietnamese peasant fighters, no uniform: topknots, brown or indi
 MING="MING ARMY: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue; strong, disciplined, never comic."
 SPREAD="SPREAD OUT - VERY IMPORTANT: a large army, but loose and open. Many separate groups of twenty to forty people, each man two or three steps from the next, wide open ground with grass, water and earth visible between the groups; near groups large in the frame, far groups small, the last ones tiny in the haze. Never a solid packed mass, never filling the ground from edge to edge, never straight rows, never marching in step. Every man moves differently."
 EPIC="EPIC AND HEROIC: big-budget historical epic, huge landscape and sky, strong depth, low angles that make the fighters look tall, wind in clothes and grass, dust and mist crossing shafts of sunlight. Real weight and effort. No flying bodies, no explosion, no wounds, no blood. No flags or banners anywhere."
+# tran=3: cảnh trận tĩnh, ít người hoặc chỉ thấy lửa; không kèm khối quân đông để khỏi mâu thuẫn
+GON="STYLE: serious historical epic, real people, small slow movements, heavy silence. Nobody speaks, nobody poses, nobody looks into the camera. No blood, no flags."
 ACT="ACTING: like a documentary about real people. They are busy with what they do, small natural movements, look at each other, never into the camera. Nobody speaks, all mouths stay closed. No posing."
 LOOK="LOOK: photorealistic, real location, real actors, 35mm lens, natural light, normal speed, real skin, worn cloth, bright enough to see every face and object. Vietnam, early 15th century, not Chinese or Japanese. No flags, stars, signs, text, writing, watermark, modern objects, children or blood. No glow, no painterly or video-game look."
 V={'dan':"a deep, calm, serious male documentary narrator",'tu':"a warm, light, relaxed male voice around 30, telling his own story to a friend, calm and slightly amused",
@@ -16,7 +18,7 @@ V={'dan':"a deep, calm, serious male documentary narrator",'tu':"a warm, light, 
 NHAC="MUSIC under the voice, rising after it: deep war drums, bronze gongs, low horns, no singing."
 def clip(i,noi,ai,h,mau,g,b,e,l,nen,tran=0):
     return " ".join(f"""Cảnh {i}: Vertical 9:16 video, 10 seconds, with a clear Vietnamese voice-over. VOICE-OVER, REQUIRED: {V[g]}, off screen, Northern Vietnamese accent, every word with its correct tone, natural speed, louder than all other sound. From {b}s to {e}s he says exactly once: "{l}" It is only a voice; {'nobody in the picture says these words' if tran else 'nobody in the picture moves the lips'}, and the picture does not act out the words. No other words, no singing{'' if tran else ', no music'}.
-{noi} {ai} {(SPREAD+' '+EPIC) if tran==2 else EPIC if tran else ACT} {h} {LOOK} COLOUR: {mau}. SOUND: {nen} {NHAC if tran else ''}""".split())
+{noi} {ai} {GON if tran==3 else (SPREAD+' '+EPIC) if tran==2 else EPIC if tran else ACT} {h} {LOOK} COLOUR: {mau}. SOUND: {nen} {NHAC if tran else ''}""".split())
 CHECK="THE POST: a simple bamboo shelter with one low table, beside a dirt road. THE OFFICIAL: a Ming official around 50, plain dark-green robe, black gauze cap, topknot, calm and bored; one Ming soldier in a red quilted coat stands behind him."
 VAL="THE VALLEY: a green mountain valley with a wide shallow stream, pebble banks and tall grass between two forested slopes."
 TAP=[

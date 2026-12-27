@@ -20,7 +20,7 @@
 | Clip | Hình | Lời |
 |---|---|---|
 | 1 | Hai đạo quân từ hai đầu dãy núi cùng tiến vào thung lũng | **Người dẫn:** Tháng Chạp năm Nhâm Dần, quân Minh và quân Ai Lao hai mặt cùng đánh. Nghĩa quân lui về Khôi Sách. |
-| 2 | Vòng vây khép: trên mọi sườn núi đều có giặc, nghĩa quân ở gò đá giữa lòng chảo | **Người dẫn:** Mới được bảy ngày, giặc đã vây bốn mặt. Người thì mệt lả, đường thì không còn. |
+| 2 | Cú 1: năm nghĩa quân mệt lả ngồi tựa nhau trên gò đá, cùng ngẩng lên nhìn núi. Cú 2: từ trên cao, gò nhỏ giữa lòng chảo tối, lửa đuốc giặc sáng thành vòng trên các sườn núi | **Người dẫn:** Mới được bảy ngày, giặc đã vây bốn mặt. Người thì mệt lả, đường thì không còn. |
 | 3 | Lê Lợi quay lưng trước quân sĩ, vai run; giọng trầm, nghẹn | **Lê Lợi:** Đây là đất chết. Đánh mau thì còn. Không đánh mau thì mất. |
 | 4 | Cả đội lần lượt đứng dậy trong bóng tối, Anh Tư buộc chặt khăn | **Anh Tư:** Em chưa từng thấy chủ tướng khóc. Cả đội đứng dậy, chẳng ai bảo ai. |
 | 5 | Nghĩa quân từ gò đá lao xuống như thác, đâm thẳng vào vòng vây | **Cai đội:** Lê Lĩnh, Lê Vấn đã lên trước! Theo ta! |

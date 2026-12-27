@@ -134,3 +134,8 @@ Tool của anh nhận mỗi dòng một video, không kèm ảnh. Xuất bằng 
 - **Hỏng:** Lê Lai hiện ra với mặt Anh Tư. **Nguyên nhân có thể:** cùng áo nâu, búi tóc; giọng Anh Tư kể; prompt không ghi Anh Tư vắng mặt.
 - **Luật:** nhân vật mới phải khác Anh Tư ở tuổi, vóc người, màu áo. Clip không có Anh Tư thì dùng khối `ONLY THESE PEOPLE` tả những người có mặt (không nhắc tên hay nét mặt Anh Tư, kể cả để cấm), và giao lời cho người dẫn. Clip có cả hai thì tách hai cú, mỗi cú một người.
 - Áo Lê Lai: vàng, theo *Lam Sơn thực lục*. Ghi thêm `never red, never orange`, đèn sáng nhạt để vàng không ngả cam. **Chưa kiểm chứng bằng clip thật.**
+
+## 16. Một cú máy chỉ một bên, không trộn cận vài người với toàn cảnh đại quân (anh báo lớn 7, clip 2, 27/12)
+
+- **Hỏng:** anh báo clip không hợp lý. **Nguyên nhân có thể:** một cú liền vừa cận vài người, vừa bay lên, vừa quay vòng, vừa hiện cả hai bên; khối `SPREAD` (đại quân hàng nghìn) đi kèm cảnh vài người mệt; vừa ghi "no wounds" vừa tả người băng vết thương.
+- **Luật:** cảnh cận và toàn cảnh tách hai cú. Khối `SPREAD` chỉ dùng khi quân đông thật sự là chủ thể. Bị vây ban đêm: chỉ cho thấy đuốc trên sườn núi, không vẽ lính giặc. Dùng `tran=3` cho cảnh trận tĩnh. **Chưa kiểm chứng bằng clip thật.**
