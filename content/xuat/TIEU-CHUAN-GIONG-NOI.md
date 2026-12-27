@@ -143,7 +143,7 @@ Mô tả bằng chữ giúp Muse ra giọng gần nhau hơn, nhưng **không b�
 
 ## Giọng Anh Tư từ 27/12/2026
 
-- Mẫu gốc: `lam-son/giong/mau/Anh-Tu-da-duyet.mp3` (mẫu 0, anh duyệt).
+- Mẫu gốc: `lam-son/giong/mau/Anh-Tu-da-duyet.mp3` (mẫu 0, anh duyệt). Khi đọc thì dùng bản đã khử ồn `Anh-Tu-mau-sach.mp3`, vì mẫu gốc có gió nền làm giọng bị rè.
 - Đọc bằng `tools/doc_anh_tu.py`: máy nghe mẫu 0 rồi đọc nối tiếp bằng giọng đó. Không dùng lại cách đổi giọng hay cách nhái cũ, anh chê không giống.
 - Câu Anh Tư kể ngoài hình: đọc mới, canh theo hình.
 - Câu Anh Tư mở miệng nói: đọc mới, cắt từng cụm rồi khớp vào mốc miệng trong clip, kéo giãn không quá 1,2 lần.

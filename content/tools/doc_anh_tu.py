@@ -5,8 +5,10 @@ Cài: uv venv --python 3.11 env
      uv pip install --python env/bin/python voxcpm soundfile
 Dùng: env/bin/python doc_anh_tu.py loi.txt      (chạy nền, khoảng 1 phút mỗi câu)
 loi.txt, mỗi dòng: ra.wav|số hạt giống|câu cần đọc
-Đọc xong phải nghe lại từng câu; câu nào sai dấu thì đổi số hạt giống. Lọc ồn bằng:
-ffmpeg -i ra.wav -af "highpass=f=70,afftdn=nr=18:nf=-36:tn=1" -ar 44100 -ac 1 sach.wav
+Đọc xong phải nghe lại từng câu; câu nào sai dấu thì đổi số hạt giống. Chữ đầu câu hay lạc dấu
+(ví dụ "Cai đội"): cho đọc kèm vài chữ dẫn phía trước rồi cắt bỏ.
+Mẫu dùng ở đây là mẫu 0 đã khử ồn. Đừng dùng thẳng mẫu gốc: mẫu gốc có gió nền, máy nhái luôn
+tiếng gió và giọng ra bị rè. Bản đọc từ mẫu sạch không cần lọc thêm.
 """
 import pathlib, subprocess, sys, tempfile
 
@@ -14,7 +16,7 @@ import soundfile as sf
 import torch
 from voxcpm import VoxCPM
 
-MAU = pathlib.Path(__file__).resolve().parents[1] / "lam-son/giong/mau/Anh-Tu-da-duyet.mp3"
+MAU = pathlib.Path(__file__).resolve().parents[1] / "lam-son/giong/mau/Anh-Tu-mau-sach.mp3"
 LOI_MAU = "Mười năm, em chỉ mong họ đi. Hôm nay họ đi thật, em lại đứng vẫy tay."
 
 if __name__ == "__main__":
