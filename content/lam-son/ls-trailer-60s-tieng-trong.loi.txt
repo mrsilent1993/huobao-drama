@@ -1,0 +1,5 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 4 | giong/trailer-60s-tieng-trong/Canh-1.mp3 | Năm một nghìn bốn trăm mười tám.
+3 | dan | 2.5 | giong/trailer-60s-tieng-trong/Canh-3.mp3 | Có lúc, tưởng đã tắt.
+5 | leloi | 0.3 | giong/trailer-60s-tieng-trong/Canh-5.mp3 | Đánh!
+6 | dan | 3.6 | giong/trailer-60s-tieng-trong/Canh-6.mp3 | Lam Sơn. Mười năm, giữ một tiếng trống.

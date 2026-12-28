@@ -1,6 +1,6 @@
 # Lam Sơn · 5 mẫu kịch bản trailer 60 giây
 
-**Bản xem trước, 28/12/2026. Chờ anh chọn một mẫu, chưa viết prompt.** Mỗi mẫu 6 clip × 10 giây. Đăng 21h thứ Ba 29/12/2026. Chữ cuối phim ghép khi dựng: `LAM SƠN · 18 đêm · 19h, từ ngày mai`.
+**Bản xem trước, 28/12/2026. Anh chọn mẫu 2 và mẫu 5 (28/12), xem `TRAILER-60-GIAY.md`.** Mỗi mẫu 6 clip × 10 giây. Đăng 21h thứ Ba 29/12/2026. Chữ cuối phim ghép khi dựng: `LAM SƠN · 18 đêm · 19h, từ ngày mai`.
 
 Chung cho cả 5 mẫu: quân đông nhưng giãn, mỗi cú máy một bên, Lê Lợi và Lê Lai chỉ thấy lưng, không máu, không cờ.
 
