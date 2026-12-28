@@ -4,7 +4,7 @@ _s=importlib.util.spec_from_file_location('c13','tools/mau-prompt/cap-1-3.py');c
 TU,OURS,MING=c.TU,c.OURS,c.MING
 CHINH="MAIN CHARACTER - VERY IMPORTANT, the only person whose face is clearly visible near the camera, the same man in every shot: "+TU
 VAI="THE SERGEANT is never seen from the front: only his hands with dark-indigo sleeves, or the back of his head and one shoulder, out of focus."
-NOI="THE POT: one round black iron cooking pot with a matching lid, tied on his back with a rope."
+NOI="THE POT: one round black iron cooking pot with a matching lid, tied on his back with a rope, its flat bottom outward; on the bottom one old crooked scratch."
 TAP=[
 ("Nho-13-Cai-noi-nhat-duoc-40-giay","ls-n12-cai-noi","nho-13-40s","Tập nhỏ 13 · Cái nồi nhặt được","12h thứ Hai 11/1","Của giặc vứt lại / đừng có ham",[
 ("Đường đồng bằng sau khi giặc chạy: lều đổ, nồi, chiếu, giỏ vứt rải rác; vài nghĩa quân đi qua phía xa","A wide sandy road between ripe rice fields in the Red River delta, autumn, sunny morning.","No soldier close to the camera. Far away on the road loose groups of peasant fighters in brown and indigo walk away from us.",

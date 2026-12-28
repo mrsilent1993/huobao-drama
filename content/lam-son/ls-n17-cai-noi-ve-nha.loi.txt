@@ -1,0 +1,5 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.6 | giong/nho-18-40s/Canh-1.mp3 | Hết viện binh, Vương Thông xin hòa. Nhiều người đòi giết để trả thù. Lê Lợi không cho.
+2 | tu | 0.6 | giong/nho-18-40s/Canh-2.mp3 | Đánh nhau mười năm, giờ em đi sửa đường cho họ về. Em đắp kỹ lắm, sợ họ vấp, họ quay lại.
+3 | tu | 0.6 | giong/nho-18-40s/Canh-3.mp3 | Có anh lính gầy như em. Em đưa nắm cơm, anh ấy bẻ đôi, trả em một nửa.
+4 | tu | 0.6 | giong/nho-18-40s/Canh-4.mp3 | Em cho anh ấy cái nồi đi đường. Anh ấy lật lên xem, rồi ôm mà khóc. Hóa ra nồi của anh ấy.

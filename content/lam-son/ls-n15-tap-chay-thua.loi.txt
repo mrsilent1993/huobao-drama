@@ -1,0 +1,5 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.6 | giong/nho-16-40s/Canh-1.mp3 | Hai đạo viện binh sắp sang. Nhiều tướng xin đánh gấp vào thành. Lê Lợi bảo: đánh viện binh trước.
+2 | tu | 0.6 | giong/nho-16-40s/Canh-2.mp3 | Trên dạy cả đội chạy thua. Đánh giặc em tập một buổi. Chạy thua, em tập ba ngày.
+3 | tu | 0.6 | giong/nho-16-40s/Canh-3.mp3 | Cai đội quát: chạy thua thì mặt phải sợ! Em bảo: em sợ thật đấy, có giả đâu.
+4 | tu | 0.6 | giong/nho-16-40s/Canh-4.mp3 | Phải vứt cả đồ cho giống thua thật. Em vứt khiên, vứt giáo. Riêng cái nồi, em xin giữ lại.
