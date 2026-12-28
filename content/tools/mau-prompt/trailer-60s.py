@@ -53,7 +53,7 @@ TRONG=[
 BO=[("Trailer-60s-Mau-2-Ban-cao","ls-trailer-60s-ban-cao","trailer-60s-ban-cao","Trailer 60 giây · Mẫu 2 · Bản cáo giữa chiến trường","Đánh một trận / sạch không kình ngạc",CAO,False),
     ("Trailer-60s-Mau-5-Tieng-trong","ls-trailer-60s-tieng-trong","trailer-60s-tieng-trong","Trailer 60 giây · Mẫu 5 · Tiếng trống","Một tiếng trống / mười năm",TRONG,True)]
 if __name__=="__main__":
-    md=["# Lam Sơn · hai trailer 60 giây","","**Bản 28/12/2026. Chưa kiểm chứng bằng clip thật.** Đăng 21h thứ Ba 29/12/2026. Mỗi mẫu 6 clip × 10 giây. Chữ cuối ghép khi dựng: `LAM SƠN · 18 đêm · 19h, từ ngày mai`.",""]
+    md=["# Lam Sơn · hai trailer 60 giây","","**Bản 28/12/2026. Chưa kiểm chứng bằng clip thật.** Đăng 21h thứ Ba 29/12/2026. Mỗi mẫu 6 clip × 10 giây. Chữ cuối ghép khi dựng: `LAM SƠN · 19 đêm · 19h, từ ngày mai`.",""]
     T={'dan':'Người dẫn','leloi':'Lê Lợi'}
     for f,ma,thu,ten,chu,C,tr in BO:
         L=[]

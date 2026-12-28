@@ -1,0 +1,5 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.6 | giong/nho-16-40s/Canh-1.mp3 | Thành Xương Giang chắn ngay đường viện binh giặc sẽ sang. Ta vây hơn sáu tháng, vẫn chưa vào được.
+2 | tu | 0.6 | giong/nho-16-40s/Canh-2.mp3 | Cai đội lại đưa em cái thang. Em ngồi nhìn nó, nó nhìn em. Đúng là duyên nợ.
+3 | tu | 0.6 | giong/nho-16-40s/Canh-3.mp3 | Sáu tháng, em dựng nó lên ba chục lần, ngã đủ ba chục. Nó chưa gãy, em thì cũng mấy lần.
+4 | tu | 0.6 | giong/nho-16-40s/Canh-4.mp3 | Đêm ấy có tin: viện binh sắp tới ải. Em buộc lại cái thang, bảo nó: lần này nữa thôi nhé.

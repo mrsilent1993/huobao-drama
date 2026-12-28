@@ -1,4 +1,4 @@
-"""Tập 17 "Ấn tướng giặc", tập trận 7 clip x 10 giây = 70 giây. Dùng lại khối chung của tap16-10s.py.
+"""Tập 18 "Ấn tướng giặc", tập trận 7 clip x 10 giây = 70 giây. Dùng lại khối chung của tap16-10s.py.
 Chạy trong content/: python3 tools/mau-prompt/tap17-10s.py"""
 import importlib.util,os
 _s=importlib.util.spec_from_file_location('t16',os.path.join(os.path.dirname(os.path.abspath(__file__)),'tap16-10s.py'))
@@ -43,7 +43,7 @@ C=[
  "bright daylight, bronze and one bright red cord; then green mountains, white mist, dull red",
  ('dan',0.8,9.4,"Ta toàn thắng. Thấy ấn Liễu Thăng, Mộc Thạnh cũng rút chạy. Vương Thông không còn ai để chờ.","a stool falling on wood, then tent cloth, carts, hurried hooves, low war drums fading.")),
 ]
-TXT='lam-son/txt-10s/Tap-17-An-tuong-giac-70-giay.txt'
+TXT='lam-son/txt-10s/Tap-18-An-tuong-giac-70-giay.txt'
 if __name__=="__main__":
     L=[" ".join(f"Cảnh {i}: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). {cut} {BIG if sc else ''}{place} {who} {SCALE+' ' if sc else ''}{NP} {act} {look(col)} {vo(*s)}".split()) for i,(cut,place,who,sc,act,col,s) in enumerate(C,1)]
     L=[x for x in L]

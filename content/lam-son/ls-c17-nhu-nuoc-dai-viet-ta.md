@@ -1,8 +1,10 @@
-# Lam Sơn, tập 18: Như nước Đại Việt ta (tập cuối, bản 7 clip × 10 giây)
+# Lam Sơn, tập 19: Như nước Đại Việt ta (tập cuối, bản 7 clip × 10 giây)
 
-**Đăng 19h tối thứ Bảy 16/1/2027 · 7 clip × 10 giây = 70 giây** (anh duyệt 25/12) · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+> Từ 28/12/2026 đổi thành **tập lớn 19** (chuỗi thêm tập Hạ thành Xương Giang). Prompt mới nhất nằm ở file .txt.
 
-File đưa vào site tạo video: `txt-10s/Tap-18-Nhu-nuoc-Dai-Viet-ta-70-giay.txt` (7 dòng, mỗi dòng một clip, không cần ảnh). Giọng rời: `giong/tap-18-70s/` (câu lấy từ `ls-c17-nhu-nuoc-dai-viet-ta.loi.txt`). Sửa prompt ở `../tools/mau-prompt/tap18-10s.py`. **Chưa kiểm chứng bằng clip thật.**
+**Đăng 19h tối Chủ Nhật 17/1/2027 · 7 clip × 10 giây = 70 giây** (anh duyệt 25/12) · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+
+File đưa vào site tạo video: `txt-10s/Tap-19-Nhu-nuoc-Dai-Viet-ta-70-giay.txt` (7 dòng, mỗi dòng một clip, không cần ảnh). Giọng rời: `giong/tap-18-70s/` (câu lấy từ `ls-c17-nhu-nuoc-dai-viet-ta.loi.txt`). Sửa prompt ở `../tools/mau-prompt/tap18-10s.py`. **Chưa kiểm chứng bằng clip thật.**
 
 ## Xem nhanh
 
@@ -96,7 +98,7 @@ Video do AI tạo, dựa trên Đại Việt sử ký toàn thư và Bình Ngô 
 #povlichsu #POV #lichsuvietnam #lamson #binhngodaicao #lethaito #anhtu
 ```
 
-**YouTube Shorts:** `Như nước Đại Việt ta · Tập cuối · Lam Sơn tập 18 #Shorts`. Thêm dòng nguồn như trên.
+**YouTube Shorts:** `Như nước Đại Việt ta · Tập cuối · Lam Sơn tập 19 #Shorts`. Thêm dòng nguồn như trên.
 
 **Bình luận ghim:** `Cảm ơn mọi người đã theo Anh Tư suốt 18 ngày Lam Sơn 🙏 Chuỗi tiếp theo sẽ đi về đâu? Gợi ý cho Anh Tư nhé 👇`
 

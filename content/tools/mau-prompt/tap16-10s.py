@@ -1,4 +1,4 @@
-"""Tập 16 "Ải Chi Lăng", tập trận lớn 7 clip x 10 giây = 70 giây. Chạy trong content/: python3 tools/mau-prompt/tap16-10s.py"""
+"""Tập 17 "Ải Chi Lăng", tập trận lớn 7 clip x 10 giây = 70 giây. Chạy trong content/: python3 tools/mau-prompt/tap16-10s.py"""
 TU="Anh Tư, a lean Vietnamese man around 30, tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic, lips closed"
 OURS="OUR ARMY: Vietnamese peasant fighters, no uniform: topknots, brown or indigo headbands, short brown or indigo jackets, bare feet, spears, round rattan shields, no metal helmets."
 MING="MING ARMY: red quilted coats, brigandine, red felt hats or iron helmets, topknots under black net caps, never a queue; strong and disciplined, never comic."
@@ -48,7 +48,7 @@ C=[
  "clear late-afternoon light, brown mud, green mountains; then pale gold fields and dull red",
  ('dan',0.8,9.4,"Ta thắng lớn. Liễu Thăng tử trận dưới núi Mã Yên. Quân Minh mất tướng, vẫn cố tiến về Xương Giang.","a great cheer without words, a horse breathing, then slow tired feet and cart wheels, low war drums fading.")),
 ]
-TXT='lam-son/txt-10s/Tap-16-Ai-Chi-Lang-70-giay.txt'
+TXT='lam-son/txt-10s/Tap-17-Ai-Chi-Lang-70-giay.txt'
 if __name__=="__main__":
     L=[" ".join(f"Cảnh {i}: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). {cut} {BIG if sc else ''}{place} {who} {SCALE+' ' if sc else ''}{NP} {act} {look(col)} {vo(*s)}".split()) for i,(cut,place,who,sc,act,col,s) in enumerate(C,1)]
     open(TXT,'w',encoding='utf-8').write("\n".join(L)+"\n")

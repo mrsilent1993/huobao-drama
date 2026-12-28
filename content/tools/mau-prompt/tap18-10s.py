@@ -1,4 +1,4 @@
-"""Tập 18 "Như nước Đại Việt ta", tập cuối, không có trận, 7 clip x 10 giây = 70 giây. Dùng lại khối chung của tap16-10s.py.
+"""Tập 19 "Như nước Đại Việt ta", tập cuối, không có trận, 7 clip x 10 giây = 70 giây. Dùng lại khối chung của tap16-10s.py.
 Chạy trong content/: python3 tools/mau-prompt/tap18-10s.py"""
 import importlib.util,os
 _s=importlib.util.spec_from_file_location('t16',os.path.join(os.path.dirname(os.path.abspath(__file__)),'tap16-10s.py'))
@@ -44,7 +44,7 @@ C=[
  "warm gold sunset and firelight, white salt, one vermilion bowl, soft green fields",
  ('tu',0.8,9.4,"Ngày trước chỉ được mang ba bát muối. Giờ muối để giữa mâm, ai ăn bao nhiêu thì ăn.","bowls and chopsticks, a small fire, quiet laughter without words, evening insects, far dogs.")),
 ]
-TXT='lam-son/txt-10s/Tap-18-Nhu-nuoc-Dai-Viet-ta-70-giay.txt'
+TXT='lam-son/txt-10s/Tap-19-Nhu-nuoc-Dai-Viet-ta-70-giay.txt'
 if __name__=="__main__":
     L=[" ".join(f"Cảnh {i}: Vertical 9:16 video, 10 seconds, WITH A CLEAR, LOUD VIETNAMESE VOICE-OVER (exact words at the end). {cut} {place} {who} {NP} {act} {look(col)} {vo(*s)}".split()) for i,(cut,place,who,act,col,s) in enumerate(C,1)]
     L=[x.replace('nobody stands in line watching. ','') for x in L]

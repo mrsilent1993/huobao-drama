@@ -1,6 +1,6 @@
 # Lam Sơn · 36 tập: trưa kể nguồn cơn, tối vào chuyện chính (bản xem trước, 26/12/2026)
 
-**Anh duyệt 26/12/2026, dặn thêm: quân vẫn đông nhưng giãn ra, phải hoành tráng, hào hùng. Đã viết: cặp 1, 2, 3 (`BA-CAP-TAP-DAU.md`), cặp 4, 5, 6 (`CAP-TAP-4-6.md`), cặp 7, 8, 9 (`CAP-TAP-7-9.md`), cặp 10 (`CAP-TAP-10.md`), tập nhỏ 11, 12 (`TAP-NHO-9-12.md`), tập nhỏ 13, 14, 15 (`TAP-NHO-13-15.md`), tập nhỏ 16, 17, 18 (`TAP-NHO-16-18.md`).**
+**Anh duyệt 26/12/2026, dặn thêm: quân vẫn đông nhưng giãn ra, phải hoành tráng, hào hùng. Đã viết: cặp 1, 2, 3 (`BA-CAP-TAP-DAU.md`), cặp 4, 5, 6 (`CAP-TAP-4-6.md`), cặp 7, 8, 9 (`CAP-TAP-7-9.md`), cặp 10 (`CAP-TAP-10.md`), tập nhỏ 11, 12 (`TAP-NHO-9-12.md`), tập nhỏ 13, 14, 15 (`TAP-NHO-13-15.md`), tập nhỏ 17, 18, 19 (`TAP-NHO-17-19.md`), cặp 16 (`CAP-TAP-16.md`).**
 
 ## Cách chia
 
@@ -22,7 +22,7 @@
 
 Giữ luật cũ: không máu, không cận cái chết, không cờ có chữ hay sao, tướng thật chỉ thấy từ sau lưng.
 
-## 18 cặp tập
+## 19 cặp tập (từ 28/12)
 
 ⚔️ = tập trận, 70 giây
 
@@ -43,9 +43,10 @@ Giữ luật cũ: không máu, không cận cái chết, không cờ có chữ h
 | 13 ⚔️ | Ba đạo quân ra Bắc, giặc vội gọi Vương Thông sang cứu | **Chông sắt Cổ Sở:** chặn đạo quân của Vương Thông |
 | 14 ⚔️ | Bắt được thám tử, biết hiệu súng của giặc | **Ruộng lầy Tốt Động:** bắn hiệu giả, dụ giặc vào bãi lầy |
 | 15 | Vương Thông vờ xin hòa, ngầm gửi thư bọc sáp gọi viện binh, ta bắt được | **Bắn thư thay tên:** Nguyễn Trãi đánh vào lòng giặc |
-| 16 ⚔️ | Hai đạo viện binh sắp tới. Có người xin đánh gấp Đông Quan, Lê Lợi chọn đánh viện binh | **Ải Chi Lăng:** Liễu Thăng sập bẫy |
-| 17 ⚔️ | Ta hạ thành Xương Giang trước khi viện binh tới | **Ấn tướng giặc:** vây và phá tàn quân ở Xương Giang |
-| 18 | Hết viện binh, Vương Thông xin hòa thật, hai bên hội thề | **Như nước Đại Việt ta:** giặc rút, Bình Ngô đại cáo |
+| 16 ⚔️ | Sáu tháng vây thành, dựng thang rồi ngã, tin viện binh sắp tới | **Hạ thành Xương Giang** (thêm 28/12) |
+| 17 ⚔️ | Lê Lợi chọn đánh viện binh trước, cả đội tập giả thua | **Ải Chi Lăng:** Liễu Thăng sập bẫy |
+| 18 ⚔️ | Tàn quân Minh tới Xương Giang, tưởng thành còn | **Ấn tướng giặc:** vây và phá tàn quân |
+| 19 | Vương Thông xin hòa, Lê Lợi không cho giết, sửa đường cho họ về | **Như nước Đại Việt ta:** giặc rút, Bình Ngô đại cáo |
 
 ## Mẫu một cặp: tập 16
 

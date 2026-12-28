@@ -1,0 +1,8 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.6 | giong/tap-16b-70s/Canh-1.mp3 | Thành Xương Giang: tường đất cao, hào nước rộng, bốn góc pháo đài. Viện binh giặc sang, sẽ trú vào đây.
+2 | dan | 0.6 | giong/tap-16b-70s/Canh-2.mp3 | Hơn sáu tháng, nắng rồi mưa, ta đánh lên mấy chục trận. Người ngã xuống, thành vẫn đứng đó.
+3 | tu | 0.8 | giong/tap-16b-70s/Canh-3.mp3 | Đêm ấy chẳng ai ngủ. Ai cũng hiểu: mai không vào được, là không còn lần nào nữa.
+4 | han | 1.6 | giong/tap-16b-70s/Canh-4.mp3 | Bốn mặt cùng đánh! Hạ thành!
+5 | cai | 0.6 | giong/tap-16b-70s/Canh-5.mp3 | Qua hào! Dựng thang! Lên!
+6 | tu | 0.8 | giong/tap-16b-70s/Canh-6.mp3 | Sáu tháng trời em ngã. Hôm nay, chân em chạm được mặt thành.
+7 | dan | 0.7 | giong/tap-16b-70s/Canh-7.mp3 | Thành Xương Giang về tay ta. Mười ngày sau, viện binh mới sang tới. Họ không còn chỗ trú nữa.

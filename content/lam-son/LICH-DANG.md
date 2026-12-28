@@ -2,7 +2,7 @@
 
 **Anh chốt 14/12/2026:** Mông Cổ xong là vào thẳng Lam Sơn, không chen video khác.
 
-**Thời gian (chốt 19/12):** trailer 21h thứ Ba 29/12/2026, rồi 36 tập từ thứ Tư 30/12/2026 đến thứ Bảy 16/1/2027 (18 chính + 18 nhỏ, bản 5).
+**Thời gian (chốt 19/12):** trailer 21h thứ Ba 29/12/2026, rồi 38 tập từ thứ Tư 30/12/2026 đến Chủ Nhật 17/1/2027 (19 chính + 19 nhỏ; thêm Hạ thành Xương Giang, chốt 28/12).
 - 12h trưa: tập nhỏ (1 clip 30 giây).
 - 19h tối: tập chính (2 clip 30 giây, khoảng 60 giây).
 - Đăng cùng giờ trên TikTok, YouTube Shorts, Facebook.
@@ -21,8 +21,8 @@
 | 19/12, 21h | Trailer Mông Cổ "Đại bàng từ phương bắc" |
 | 20/12 → 29/12 | Mông Cổ 1258, 20 tập |
 | **29/12, 21h** | **Trailer Lam Sơn "Mười chín người"** (sau tập cuối Mông Cổ) |
-| **30/12 → 16/1/2027** | **Lam Sơn 1416–1428, 36 tập (18 + 18)** |
-| từ 17/1/2027 | Các video còn chờ (xem cuối file) |
+| **30/12 → 17/1/2027** | **Lam Sơn 1416–1428, 38 tập (19 + 19)** |
+| từ 18/1/2027 | Các video còn chờ (xem cuối file) |
 
 ## Trailer
 
@@ -40,27 +40,28 @@ Kế hoạch chi tiết, lời thoại, mốc sử: `KE-HOACH-18-TAP-BAN-5.md`. 
 
 | Ngày | 12h trưa · tập nhỏ | 19h tối · tập chính | Loại | Trạng thái |
 |---|---|---|---|---|
-| Thứ Ba 29/12 (21h) | | Trailer "Mười chín người" | | ✅ |
-| Thứ Tư 30/12 | Nhỏ 1 · Muối quan, mắm nhà 🐆 | Chính 1 · Ba bát muối | thường | ✅ `ls-n0`, `ls-c0` |
-| Thứ Năm 31/12 | Nhỏ 2 · Tóc em cũng bị quản | Chính 2 · Mười chín bát cơm | thường | ✅ bản 5 (ls-n1, ls-c1) |
-| Thứ Sáu 1/1 | Nhỏ 3 · Mùng hai Tết đi lính | Chính 3 · Trận đầu Lạc Thủy | ⚔ | ✅ bản 5 (ls-n2, ls-c2; Lê Lợi sau lưng 19/12) |
-| Thứ Bảy 2/1 | Nhỏ 4 · Đào củ trên Chí Linh | Chính 4 · Lương hết trên núi Chí Linh | thường | ✅ bản 5 (ls-n3, ls-c3) |
-| Chủ Nhật 3/1 | Nhỏ 5 · Ống cơm lam | Chính 5 · Người mặc áo bào | ⚔ | ✅ bản 5 `ls-n4`, `ls-c4` |
-| Thứ Hai 4/1 | Nhỏ 6 · Canh hai đầu 🐆 | Chính 6 · Hai con sông, một đường lui | ⚔ | ✅ bản 5 `ls-c5` (nhỏ chưa làm) |
-| Thứ Ba 5/1 | Nhỏ 7 · Vác lương qua đèo 🐆 | Chính 7 · Kẹp giữa hai đầu | ⚔ | ✅ bản 5 `ls-c6` (nhỏ chưa làm) |
-| Thứ Tư 6/1 | Nhỏ 8 · Trồng lúa mùa hòa 🐆 | Chính 8 · Cấy lúa, mài giáo | thường | ✅ bản 5 `ls-c7` (nhỏ chưa làm) |
-| Thứ Năm 7/1 | Nhỏ 9 · Thổi bễ lò rèn 🐆 | Chính 9 · Về núi cũ, đánh trận mới | ⚔ | ✅ bản 5 `ls-c8` (nhỏ chưa làm) |
-| Thứ Sáu 8/1 | Nhỏ 10 · Gùi cơm đất Nghệ 🐆 | Chính 10 · Lửa trại bỏ không | ⚔ | ✅ bản 5 `ls-c9` (nhỏ chưa làm) |
-| Thứ Bảy 9/1 | Nhỏ 11 · Thư ướt chữ | Chính 11 · Thư dụ Cầm Bành | thường | ✅ bản 5 `ls-c10` (nhỏ chưa làm) |
-| Chủ Nhật 10/1 | Nhỏ 12 · Say sóng trên thuyền chiến 🐆 | Chính 12 · Bỏ chỗ rắn, đánh chỗ mềm | ⚔ | ✅ bản 5 `ls-c11` (nhỏ chưa làm) |
-| Thứ Hai 11/1 | Nhỏ 13 · Chắn giả, chông thật | Chính 13 · Chông sắt Cổ Sở | ⚔ | ✅ bản 5 `ls-c12` (nhỏ chưa làm) |
-| Thứ Ba 12/1 | Nhỏ 14 · Nằm bùn chờ giặc | Chính 14 · Ruộng lầy Tốt Động | ⚔ đỉnh | ✅ bản 5 `ls-c13` (nhỏ chưa làm) |
-| Thứ Tư 13/1 | Nhỏ 15 · Mài mực Bồ Đề | Chính 15 · Bắn thư thay tên | thường | ✅ bản 5 `ls-c14` (nhỏ chưa làm) |
-| Thứ Năm 14/1 | Nhỏ 16 · Chạy thua cho giống 🐆 | Chính 16 · Ải Chi Lăng | ⚔ đỉnh | ✅ bản 5 `ls-c15` (nhỏ chưa làm) |
-| Thứ Sáu 15/1 | Nhỏ 17 · Gác thành vạch cột | Chính 17 · Ấn tướng giặc | ⚔ | ✅ bản 5 `ls-c16` (nhỏ chưa làm) |
-| Thứ Bảy 16/1 | Nhỏ 18 · Đếm thuyền cho giặc về 🐆 | Chính 18 · Như nước Đại Việt ta (tập cuối) | thường | ✅ bản 5 `ls-c17` (nhỏ chưa làm) |
+| Thứ Ba 29/12 (21h) | | Trailer 60 giây (mẫu 2 hoặc mẫu 5, chờ chốt) | | ✅ prompt |
+| Thứ Tư 30/12 | Nhỏ 1 · Nước mất từ bao giờ | Chính 1 · Ba bát muối | thường | ✅ prompt `txt-10s/` |
+| Thứ Năm 31/12 | Nhỏ 2 · Đi mua trâu | Chính 2 · Mười chín bát cơm | thường | ✅ prompt `txt-10s/` |
+| Thứ Sáu 1/1 | Nhỏ 3 · Mùng hai Tết, em đi lính | Chính 3 · Trận đầu Lạc Thủy | ⚔ | ✅ prompt `txt-10s/` |
+| Thứ Bảy 2/1 | Nhỏ 4 · Lối tắt | Chính 4 · Hết lương trên núi Chí Linh | thường | ✅ prompt `txt-10s/` |
+| Chủ Nhật 3/1 | Nhỏ 5 · Ai thay áo cho ta | Chính 5 · Người mặc áo bào | ⚔ | ✅ prompt `txt-10s/` |
+| Thứ Hai 4/1 | Nhỏ 6 · Đếm giặc | Chính 6 · Phục binh Bồ Mộng | ⚔ | ✅ prompt `txt-10s/` |
+| Thứ Ba 5/1 | Nhỏ 7 · Người bạn nửa đêm | Chính 7 · Kẹp giữa hai đầu | ⚔ | ✅ prompt `txt-10s/` |
+| Thứ Tư 6/1 | Nhỏ 8 · Củ to thì đắng to | Chính 8 · Cấy lúa, mài giáo | thường | ✅ prompt `txt-10s/` |
+| Thứ Năm 7/1 | Nhỏ 9 · Cái thang | Chính 9 · Phá đồn Đa Căng | ⚔ | ✅ prompt `txt-10s/` |
+| Thứ Sáu 8/1 | Nhỏ 10 · Giấu voi | Chính 10 · Thư thả bè | thường | ✅ prompt `txt-10s/` |
+| Thứ Bảy 9/1 | Nhỏ 11 · Một mình ba trống | Chính 11 · Khả Lưu, Bồ Ải | ⚔ | nhỏ ✅ · lớn chờ viết khung mới |
+| Chủ Nhật 10/1 | Nhỏ 12 · Vườn chuối | Chính 12 · Bỏ chỗ rắn, đánh chỗ mềm | thường | nhỏ ✅ · lớn chờ viết khung mới |
+| Thứ Hai 11/1 | Nhỏ 13 · Cái nồi nhặt được | Chính 13 · Chông sắt Cổ Sở | ⚔ | nhỏ ✅ · lớn chờ viết khung mới |
+| Thứ Ba 12/1 | Nhỏ 14 · Giả câm | Chính 14 · Ruộng lầy Tốt Động | ⚔ đỉnh | nhỏ ✅ · lớn bản cũ, cần chỉnh |
+| Thứ Tư 13/1 | Nhỏ 15 · Quả trứng sáp | Chính 15 · Bắn thư thay tên | thường | nhỏ ✅ · lớn bản cũ, cần chỉnh |
+| Thứ Năm 14/1 | Nhỏ 16 · Cái thang duyên nợ | Chính 16 · Hạ thành Xương Giang | ⚔ đỉnh | ✅ prompt `txt-10s/` |
+| Thứ Sáu 15/1 | Nhỏ 17 · Tập chạy thua | Chính 17 · Ải Chi Lăng | ⚔ đỉnh | ✅ prompt `txt-10s/` |
+| Thứ Bảy 16/1 | Nhỏ 18 · Khách đến muộn | Chính 18 · Ấn tướng giặc | ⚔ | ✅ prompt `txt-10s/` |
+| Chủ Nhật 17/1 | Nhỏ 19 · Cái nồi về nhà | Chính 19 · Như nước Đại Việt ta (tập cuối) | thường | ✅ prompt `txt-10s/` |
 
-Mỗi tập nhỏ trưa mở đường cho tập chính tối cùng ngày. Hai truyền thuyết (lá cây có chữ, trả gươm) tách thành ngoại truyện, chờ xếp từ 17/1/2027.
+Mỗi tập nhỏ trưa mở đường cho tập chính tối cùng ngày. Hai truyền thuyết (lá cây có chữ, trả gươm) tách thành ngoại truyện, chờ xếp từ 18/1/2027.
 
 ## Hạn viết và dựng
 
@@ -77,9 +78,9 @@ Lịch dựng chồng lên 10 ngày đăng Mông Cổ (20–29/12), nên anh ph�
 
 ## Ngày mùng 2 Tết (7/2/2027)
 
-Lam Sơn khởi nghĩa mùng 2 Tết Mậu Tuất. Mùng 2 Tết Đinh Mùi là 7/2/2027 (quy đổi cần tra lại). Loạt chính đã xong từ 16/1. Ngày này em đề xuất một video riêng "Lam Sơn trong 40 giây" (tổng kết cả loạt), ghim đầu trang.
+Lam Sơn khởi nghĩa mùng 2 Tết Mậu Tuất. Mùng 2 Tết Đinh Mùi là 7/2/2027 (quy đổi cần tra lại). Loạt chính đã xong từ 17/1. Ngày này em đề xuất một video riêng "Lam Sơn trong 40 giây" (tổng kết cả loạt), ghim đầu trang.
 
-## Các video còn chờ (từ 17/1/2027, chờ anh xếp)
+## Các video còn chờ (từ 18/1/2027, chờ anh xếp)
 
 - **2 ngoại truyện truyền thuyết Lam Sơn**: "Lá cây có chữ", "Trả gươm" (`lam-son/BANG-KE-DE-XUAT.md` mục 7).
 - **Ngoại truyện con ngựa** (lớn + nhỏ, nối Mông Cổ).

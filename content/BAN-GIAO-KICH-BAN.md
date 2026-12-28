@@ -12,7 +12,7 @@ Phiên này lo **kịch bản và prompt**. Phiên cũ ("Ghép và chỉnh video
 ## Kênh và lịch
 
 - Kênh "POV – Một Ngày Ở Đại Việt": lịch sử Việt Nam kể qua lính Anh Tư. TikTok, YouTube Shorts, Facebook.
-- Chuỗi Lam Sơn: trailer 21h 29/12/2026, rồi 30/12/2026 đến 16/1/2027; 18 tập chính (19h), 18 tập nhỏ (12h). Xem `lam-son/LICH-DANG.md`, `lam-son/KE-HOACH-18-TAP-BAN-5.md`.
+- Chuỗi Lam Sơn: trailer 21h 29/12/2026, rồi 30/12/2026 đến 17/1/2027; 19 tập chính (19h), 19 tập nhỏ (12h). Xem `lam-son/LICH-DANG.md`, `lam-son/KE-HOACH-18-TAP-BAN-5.md`.
 - **Số trong tên file kém số tập 1 đơn vị:** `ls-c0` là tập 1, `ls-c13` là tập 14, `ls-c14` là tập 15 (Bắn thư thay tên), `ls-c15` là tập 16 (Chi Lăng).
 
 ## Tình trạng tập chính

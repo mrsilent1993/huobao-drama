@@ -1,8 +1,10 @@
-# Lam Sơn, tập 16: Ải Chi Lăng (bản 7 clip × 10 giây)
+# Lam Sơn, tập 17: Ải Chi Lăng (bản 7 clip × 10 giây)
 
-**Đăng 19h tối thứ Năm 14/1/2027 · 7 clip × 10 giây = 70 giây** (anh chốt 25/12 cho tập trận lớn) · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+> Từ 28/12/2026 đổi thành **tập lớn 17** (chuỗi thêm tập Hạ thành Xương Giang). Prompt mới nhất nằm ở file .txt.
 
-File đưa vào site tạo video: `txt-10s/Tap-16-Ai-Chi-Lang-70-giay.txt` (7 dòng, mỗi dòng một clip, không cần ảnh). Giọng rời: `giong/tap-16-70s/Canh-1.mp3` đến `Canh-7.mp3`. Sửa prompt ở `../tools/mau-prompt/tap16-10s.py`. **Chưa kiểm chứng bằng clip thật.**
+**Đăng 19h tối thứ Sáu 15/1/2027 · 7 clip × 10 giây = 70 giây** (anh chốt 25/12 cho tập trận lớn) · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+
+File đưa vào site tạo video: `txt-10s/Tap-17-Ai-Chi-Lang-70-giay.txt` (7 dòng, mỗi dòng một clip, không cần ảnh). Giọng rời: `giong/tap-16-70s/Canh-1.mp3` đến `Canh-7.mp3`. Sửa prompt ở `../tools/mau-prompt/tap16-10s.py`. **Chưa kiểm chứng bằng clip thật.**
 
 ## Xem nhanh
 
@@ -96,7 +98,7 @@ Video do AI tạo, dựa trên Đại Việt sử ký toàn thư, Minh thực l�
 #povlichsu #POV #lichsuvietnam #lamson #chilang #binhngodaicao #anhtu
 ```
 
-**YouTube Shorts:** `Ải Chi Lăng · Vách núi mở mắt · Lam Sơn tập 16 #Shorts`. Thêm dòng nguồn như trên.
+**YouTube Shorts:** `Ải Chi Lăng · Vách núi mở mắt · Lam Sơn tập 17 #Shorts`. Thêm dòng nguồn như trên.
 
 **Bình luận ghim:** `Bình Ngô đại cáo viết "Liễu Thăng cụt đầu"; video không cho thấy cái chết, chỉ nói "tử trận".`
 

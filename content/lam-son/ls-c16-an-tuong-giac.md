@@ -1,8 +1,10 @@
-# Lam Sơn, tập 17: Ấn tướng giặc (bản 7 clip × 10 giây)
+# Lam Sơn, tập 18: Ấn tướng giặc (bản 7 clip × 10 giây)
 
-**Đăng 19h tối thứ Sáu 15/1/2027 · 7 clip × 10 giây = 70 giây** (anh duyệt 25/12) · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+> Từ 28/12/2026 đổi thành **tập lớn 18** (chuỗi thêm tập Hạ thành Xương Giang). Prompt mới nhất nằm ở file .txt.
 
-File đưa vào site tạo video: `txt-10s/Tap-17-An-tuong-giac-70-giay.txt` (7 dòng, mỗi dòng một clip, không cần ảnh). Giọng rời: `giong/tap-17-70s/Canh-1.mp3` đến `Canh-7.mp3`. Sửa prompt ở `../tools/mau-prompt/tap17-10s.py`. **Chưa kiểm chứng bằng clip thật.**
+**Đăng 19h tối thứ Bảy 16/1/2027 · 7 clip × 10 giây = 70 giây** (anh duyệt 25/12) · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
+
+File đưa vào site tạo video: `txt-10s/Tap-18-An-tuong-giac-70-giay.txt` (7 dòng, mỗi dòng một clip, không cần ảnh). Giọng rời: `giong/tap-17-70s/Canh-1.mp3` đến `Canh-7.mp3`. Sửa prompt ở `../tools/mau-prompt/tap17-10s.py`. **Chưa kiểm chứng bằng clip thật.**
 
 ## Xem nhanh
 
@@ -97,7 +99,7 @@ Video do AI tạo, dựa trên Đại Việt sử ký toàn thư; Anh Tư, cai �
 #povlichsu #POV #lichsuvietnam #lamson #xuonggiang #khoinghialamson #anhtu
 ```
 
-**YouTube Shorts:** `Ấn tướng giặc · Đồng Xương Giang · Lam Sơn tập 17 #Shorts`. Thêm dòng nguồn như trên.
+**YouTube Shorts:** `Ấn tướng giặc · Đồng Xương Giang · Lam Sơn tập 18 #Shorts`. Thêm dòng nguồn như trên.
 
 Khi đăng: bật nhãn nội dung AI trên cả ba nền tảng.
 

@@ -1,6 +1,6 @@
 # Lam Sơn · hai trailer 60 giây
 
-**Bản 28/12/2026. Chưa kiểm chứng bằng clip thật.** Đăng 21h thứ Ba 29/12/2026. Mỗi mẫu 6 clip × 10 giây. Chữ cuối ghép khi dựng: `LAM SƠN · 18 đêm · 19h, từ ngày mai`.
+**Bản 28/12/2026. Chưa kiểm chứng bằng clip thật.** Đăng 21h thứ Ba 29/12/2026. Mỗi mẫu 6 clip × 10 giây. Chữ cuối ghép khi dựng: `LAM SƠN · 19 đêm · 19h, từ ngày mai`.
 
 ## Trailer 60 giây · Mẫu 2 · Bản cáo giữa chiến trường
 

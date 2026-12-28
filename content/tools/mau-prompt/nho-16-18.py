@@ -1,4 +1,4 @@
-"""Lam Sơn, tập nhỏ 16-18 (hết bộ 18 tập nhỏ). Khung ở cap-1-3.py, khối CHINH/VAI/NOI ở nho-13-15.py. Chạy trong content/: python3 tools/mau-prompt/nho-16-18.py"""
+"""Lam Sơn, tập nhỏ 17-19 (hết bộ 19 tập nhỏ). Khung ở cap-1-3.py, khối CHINH/VAI/NOI ở nho-13-15.py. Chạy trong content/: python3 tools/mau-prompt/nho-16-18.py"""
 import importlib.util
 def nap(t):
     s=importlib.util.spec_from_file_location('m',f'tools/mau-prompt/{t}.py');m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
@@ -8,7 +8,7 @@ TREN="PLACE: the top of an old earth-and-brick city wall in the delta, autumn, c
 BEN="PLACE: a sandy river landing near the city of Đông Quan, winter, pale warm morning sun, many plain wooden boats at the bank."
 LINH="THE MING SOLDIER: a very thin man around 30, round face, small topknot under a black net cap, never a queue, faded red quilted coat, unarmed, tired and kind."
 TAP=[
-("Nho-16-Tap-chay-thua-40-giay","ls-n15-tap-chay-thua","nho-16-40s","Tập nhỏ 16 · Tập chạy thua","12h thứ Năm 14/1","Đánh tập một buổi / chạy tập ba ngày",[
+("Nho-17-Tap-chay-thua-40-giay","ls-n15-tap-chay-thua","nho-17-40s","Tập nhỏ 17 · Tập chạy thua","12h thứ Sáu 15/1","Đánh tập một buổi / chạy tập ba ngày",[
 ("Đêm trong lều, các tướng chỉ về phía thành; Lê Lợi quay lưng, tay đặt lên dãy núi phía bắc của bản đồ đất","Inside a bamboo hall in an army camp at night, clear warm lamps.",LL+" Five officers over 45 with short grey beards, dark-indigo clothes, stand around a low clay model of a walled city, a plain and mountains.",
  "One continuous shot from behind Lê Lợi's shoulder: the officers point one after another at the little clay city; Lê Lợi does not move; then his hand comes into the picture, passes slowly over the city without touching it, moves on across the plain and lies down flat on the clay mountains at the far northern edge. The officers follow the hand with their eyes and become still.","warm lamps, brown clay, dark indigo",'dan',0.6,9,
  "Hai đạo viện binh sắp sang. Nhiều tướng xin đánh gấp vào thành. Lê Lợi bảo: đánh viện binh trước.","lamp flames, cloth, a hand on dry clay, one low drum far away.",0),
@@ -21,7 +21,7 @@ TAP=[
 ("Anh Tư quăng khiên, quăng giáo rất dứt khoát; tới cái nồi thì ôm chặt, lắc đầu","",CHINH+" "+NOI+" He also holds a round rattan shield and a spear. "+VAI+" "+THUNG+" Evening light.",
  "One continuous shot, medium, front view: Anh Tư throws his shield away over his shoulder with a big careless movement, then his spear; the hand with the dark-indigo sleeve comes into the picture and points at the pot on his back; Anh Tư slowly takes the pot from his back, looks at it, holds it with both arms against his chest like his dearest treasure, and shakes his head.","gold evening light, green mountains, black iron",'tu',0.6,9,
  "Phải vứt cả đồ cho giống thua thật. Em vứt khiên, vứt giáo. Riêng cái nồi, em xin giữ lại.","a shield rolling in grass, a spear falling, then one soft tap on iron.",0)]),
-("Nho-17-Khach-den-muon-40-giay","ls-n16-khach-den-muon","nho-17-40s","Tập nhỏ 17 · Khách đến muộn","12h, cùng ngày với Ấn tướng giặc","Khách tới nơi / hết chỗ rồi",[
+("Nho-18-Khach-den-muon-40-giay","ls-n16-khach-den-muon","nho-18-40s","Tập nhỏ 18 · Khách đến muộn","12h thứ Bảy 16/1","Khách tới nơi / hết chỗ rồi",[
 ("Tàn quân Minh mệt lả đi thành hàng thưa trên đường đồng, một người lính chỉ tay về phía trước, mắt đầy hy vọng","A long muddy road through empty autumn rice fields in northern Vietnam, grey morning.",MING.replace("strong, disciplined, never comic","tired and hungry, but dignified, never comic")+" Only the Ming are here.",
  "One continuous shot, eye level, walking backwards slowly in front of them: worn-out red-coated soldiers trudge along the road in loose groups, some limping, one leaning on a broken spear, a cart pushed by hand; one man in front lifts his head, sees something far ahead beyond the camera, smiles for the first time and points; the men behind him straighten their backs and walk a little faster.","grey morning, wet brown road, dull red",'dan',0.6,9,
  "Mất tướng ở Chi Lăng, tàn quân Minh vẫn cố đi. Họ tin thành Xương Giang còn đang chờ họ.","slow wet steps, cart wheels, wind.",0),
@@ -34,7 +34,7 @@ TAP=[
 ("Cú 1: ba lính Minh tới chân thành, ngước lên, mặt đờ dần ra. Cú 2: trên thành, Anh Tư ngồi bên nồi cơm bốc khói, ái ngại lắc đầu, rồi vẫy tay","",CHINH+" THE POT: one small round black iron cooking pot steaming on a small fire beside him. "+TREN+" SHOT 1: only three exhausted Ming soldiers in dusty red quilted coats, black net caps, never a queue; Anh Tư is not in shot 1. SHOT 2: only Anh Tư.",
  "Two shots, one hard cut at 4.5s. SHOT 1, 0-4.5s, seen from slightly above: the three soldiers stop on the dusty road and look up; their hopeful smiles slowly disappear; one lets his bundle slide to the ground. SHOT 2, 4.5-10s, seen from below, medium: Anh Tư sits on the edge of the wall beside his steaming pot with a bowl in his hand; he looks down at them with real sympathy, shows them with his open hand the small pot, shakes his head regretfully, and waves politely, like an innkeeper whose house is full.","clear autumn light, dusty red; white steam, black iron",'tu',0.6,8.8,
  "Khách tới chân thành, ngẩng lên. Em ngồi cạnh nồi cơm, vẫy tay: hết chỗ rồi.","wind, a bundle falling in dust, silence; then a pot lid rattling.",0)]),
-("Nho-18-Cai-noi-ve-nha-40-giay","ls-n17-cai-noi-ve-nha","nho-18-40s","Tập nhỏ 18 · Cái nồi về nhà","12h thứ Bảy 16/1","Đánh mười năm / giờ sửa đường cho họ về",[
+("Nho-19-Cai-noi-ve-nha-40-giay","ls-n17-cai-noi-ve-nha","nho-19-40s","Tập nhỏ 19 · Cái nồi về nhà","12h Chủ Nhật 17/1","Đánh mười năm / giờ sửa đường cho họ về",[
 ("Trong lều, các tướng tay đặt lên chuôi kiếm; Lê Lợi quay lưng, nhẹ nhàng đẩy một thanh kiếm trở lại vỏ","Inside a bamboo hall beside a river, winter morning, soft light through the open side.",LL+" Four officers over 45 with short grey beards, dark-indigo clothes, stand before him, angry, eyes wet, lips closed.",
  "One continuous shot from low behind Lê Lợi: one officer has drawn his sword halfway; Lê Lợi walks up to him, lays his own hand over the officer's hand on the handle, and slowly pushes the sword back into its sheath; the officer lowers his head; Lê Lợi turns his back to all of them and to us and looks out at the bright river.","soft winter light, dark indigo, bright river",'dan',0.6,9,
  "Hết viện binh, Vương Thông xin hòa. Nhiều người đòi giết để trả thù. Lê Lợi không cho.","steel sliding slowly into wood, a long silence, river wind.",0),
@@ -49,8 +49,8 @@ TAP=[
  "Em cho anh ấy cái nồi đi đường. Anh ấy lật lên xem, rồi ôm mà khóc. Hóa ra nồi của anh ấy.","a rope untied, one soft tap on iron, water, oars.",0)]),
 ]
 SU=["## Sử và hư cấu","","Đối chiếu ngày 28/12 với *Toàn thư* quyển 10 (chữ Hán) và *Lam Sơn thực lục* quyển 2 (bản dịch Mạc Bảo Thần).","",
-"- **Tập nhỏ 16:** tướng sĩ xin đánh thành, Lê Lợi chọn chặn viện binh trước; giả thua nhử giặc về Chi Lăng: cả hai sách. Người giả thua là toán quân của Lê Lựu; việc cả đội \"tập chạy thua\" là hư cấu.",
-"- **Tập nhỏ 17:** thành Xương Giang về tay ta ngày 8/9 âm lịch, trước khi viện binh sang (*Toàn thư*); tàn quân Liễu Thăng tưởng thành còn, tới nơi mới biết đã mất (*Lam Sơn thực lục*). Số tàn quân \"mấy vạn\": hai sách chép riêng số bị bắt đã hơn ba vạn.",
-"- **Tập nhỏ 18:** tướng sĩ đòi giết trả thù, Lê Lợi không cho; cấp năm trăm thuyền, lương ăn: cả hai sách. Sửa cầu đường cho quân Minh về: *Toàn thư*.",
+"- **Tập nhỏ 17:** tướng sĩ xin đánh thành, Lê Lợi chọn chặn viện binh trước; giả thua nhử giặc về Chi Lăng: cả hai sách. Người giả thua là toán quân của Lê Lựu; việc cả đội \"tập chạy thua\" là hư cấu.",
+"- **Tập nhỏ 18:** thành Xương Giang về tay ta ngày 8/9 âm lịch, trước khi viện binh sang (*Toàn thư*); tàn quân Liễu Thăng tưởng thành còn, tới nơi mới biết đã mất (*Lam Sơn thực lục*). Số tàn quân \"mấy vạn\": hai sách chép riêng số bị bắt đã hơn ba vạn.",
+"- **Tập nhỏ 19:** tướng sĩ đòi giết trả thù, Lê Lợi không cho; cấp năm trăm thuyền, lương ăn: cả hai sách. Sửa cầu đường cho quân Minh về: *Toàn thư*.",
 "- **Hư cấu:** Anh Tư, cai đội, cái nồi, chuyện quét thành đón khách và người lính Minh chủ cái nồi.",""]
-if __name__=="__main__": c.main(TAP,"Lam Sơn · tập nhỏ 16, 17, 18","28/12/2026",SU,"TAP-NHO-16-18")
+if __name__=="__main__": c.main(TAP,"Lam Sơn · tập nhỏ 17, 18, 19","28/12/2026",SU,"TAP-NHO-17-19")
