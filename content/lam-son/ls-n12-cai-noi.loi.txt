@@ -1,0 +1,5 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.7 | giong/nho-13-40s/Canh-1.mp3 | Quân ta ra Bắc, đánh đâu thắng đấy. Giặc chạy, vứt lại đủ thứ dọc đường.
+2 | tu | 0.6 | giong/nho-13-40s/Canh-2.mp3 | Em có tật hay nhặt. Hôm trước được cái nồi, hôm sau được luôn cái vung. Khớp.
+3 | tu | 0.6 | giong/nho-13-40s/Canh-3.mp3 | Cai đội dặn: của giặc vứt lại, đừng có ham. Em vâng. Rồi nhặt thêm đôi đũa.
+4 | tu | 0.6 | giong/nho-13-40s/Canh-4.mp3 | Rồi năm vạn quân Vương Thông kéo sang. Vừa đánh đã chạy, vứt lại cả một đồng khiên tre. Em mừng quá.

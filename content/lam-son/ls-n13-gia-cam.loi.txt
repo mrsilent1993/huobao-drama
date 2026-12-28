@@ -1,0 +1,5 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.6 | giong/nho-14-40s/Canh-1.mp3 | Trúng chông ở Cổ Sở, quân ta lui về Cao Bộ. Đêm ấy bắt được một người lạ, hỏi gì cũng ú ớ.
+2 | tu | 0.6 | giong/nho-14-40s/Canh-2.mp3 | Nó giả câm. Em giả điếc. Hai đứa ngồi nhìn nhau đến nửa đêm.
+3 | tu | 0.6 | giong/nho-14-40s/Canh-3.mp3 | Em chỉ lên vai nó, bảo: có con rết kìa. Nó hét toáng lên. Thế là hết câm.
+4 | tu | 0.6 | giong/nho-14-40s/Canh-4.mp3 | Nó khai: giặc đặt pháo sau lưng ta, nghe pháo là hai mặt cùng đánh. Trên dặn: nghe pháo, cứ nằm im.

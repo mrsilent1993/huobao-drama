@@ -1,5 +1,0 @@
-# số clip | giọng | giây bắt đầu | file mp3 | câu
-1 | dan | 0.6 | giong/nho-14-40s/Canh-1.mp3 | Trúng chông ở Cổ Sở, quân ta lui về Cao Bộ. Đêm ấy, ta bắt được một tên do thám của giặc.
-2 | tu | 0.6 | giong/nho-14-40s/Canh-2.mp3 | Em được giao hỏi cung. Hỏi mãi nó không nói. Thôi, em ngồi ăn cơm nắm trước mặt nó.
-3 | tu | 0.6 | giong/nho-14-40s/Canh-3.mp3 | Em ăn đến nắm thứ ba thì nó khai: giặc sẽ vòng ra sau lưng ta, nghe tiếng pháo là hai mặt cùng đánh.
-4 | tu | 0.6 | giong/nho-14-40s/Canh-4.mp3 | Trên dặn: nghe pháo nổ, cứ nằm im. Em nằm dưới bùn, ngứa mũi mà không dám gãi.

@@ -1,5 +1,0 @@
-# số clip | giọng | giây bắt đầu | file mp3 | câu
-1 | dan | 0.6 | giong/nho-15-40s/Canh-1.mp3 | Thua Tốt Động, Vương Thông ngoài miệng xin hòa, trong bụng khác. Đêm đêm, thư cầu viện bọc sáp lẻn ra khỏi thành.
-2 | tu | 0.6 | giong/nho-15-40s/Canh-2.mp3 | Em gác đường, gặp một anh bảo đi bán dầu. Bán dầu, mà hai cái thùng không có giọt dầu nào.
-3 | tu | 0.6 | giong/nho-15-40s/Canh-3.mp3 | Cai đội lắc cái đòn gánh, nghe lục cục. Bổ ra, có viên gì vàng vàng. Em tưởng kẹo, suýt nữa thì ăn.
-4 | tu | 0.6 | giong/nho-15-40s/Canh-4.mp3 | Trong viên sáp là thư gọi viện binh. Ông Nguyễn Trãi đọc xong, sai em mài mực. Giờ đến lượt mình gửi thư.

@@ -1,46 +1,45 @@
 # Lam Sơn · tập nhỏ 13, 14, 15
 
-**Bản 28/12/2026. Chưa kiểm chứng bằng clip thật.**
+**Bản 2, 28/12/2026: viết lại chuyện mới. Chưa kiểm chứng bằng clip thật.**
 
-## Tập nhỏ 13 · Đôi dép treo giáo
+## Tập nhỏ 13 · Cái nồi nhặt được
 
-12h thứ Hai 11/1 · 4 clip × 10 giây = 40 giây · chữ mở đầu: `Đường phẳng thế này / cần gì dép` · file: `txt-10s/Nho-13-Doi-dep-treo-giao-40-giay.txt`
-
-| Clip | Hình | Lời |
-|---|---|---|
-| 1 | Cú 1: nghĩa quân đi dọc đê qua một phiên chợ quê. Cú 2: chợ vẫn họp, bà bán hàng nhìn quân đi qua, tay vẫn đong gạo | **Người dẫn:** Tháng Tám năm một nghìn bốn trăm hai mươi sáu, quân ta ra Bắc. Quân đi tới đâu, chợ vẫn họp tới đấy. |
-| 2 | Cú 1: cận bàn chân đất của Anh Tư bước rất điệu trên đường phẳng. Cú 2: Anh Tư vừa đi vừa ngẩng mặt, thong thả như quan | **Anh Tư:** Đường trên núi toàn đá. Đường ngoài Bắc phẳng lì, em đi chân đất mà cứ như đi hài. |
-| 3 | Cú 1: một bàn tay chìa ra đôi dép rơm. Cú 2: Anh Tư xua tay, buộc đôi dép lên ngọn giáo, vác đi tiếp | **Anh Tư:** Cai đội đưa đôi dép, bảo đi vào. Em treo lên ngọn giáo: đường phẳng thế này, cần gì dép. |
-| 4 | Cú 1: xa xa, từng dãy lều trại giặc và khói bếp kín chân trời lúc chiều. Cú 2: Anh Tư dừng lại nhìn; sau vai anh đôi dép đung đưa | **Anh Tư:** Rồi Vương Thông đem năm vạn quân sang cứu Đông Quan. Mai cả đội qua Cổ Sở. Dép em vẫn treo trên giáo. |
-
-## Tập nhỏ 14 · Ba nắm cơm
-
-12h thứ Ba 12/1 · 4 clip × 10 giây = 40 giây · chữ mở đầu: `Hỏi không khai / ngồi ăn trước mặt` · file: `txt-10s/Nho-14-Ba-nam-com-40-giay.txt`
+12h thứ Hai 11/1 · 4 clip × 10 giây = 40 giây · chữ mở đầu: `Của giặc vứt lại / đừng có ham` · file: `txt-10s/Nho-13-Cai-noi-nhat-duoc-40-giay.txt`
 
 | Clip | Hình | Lời |
 |---|---|---|
-| 1 | Cú 1: nghĩa quân dìu nhau về trong mưa đêm, đôi dép giờ đã ở dưới chân. Cú 2: trong bụi tre, một kẻ lạ bị ánh đuốc soi trúng | **Người dẫn:** Trúng chông ở Cổ Sở, quân ta lui về Cao Bộ. Đêm ấy, ta bắt được một tên do thám của giặc. |
-| 2 | Trong lều, Anh Tư ngồi đối diện tên do thám đang ngoảnh mặt; anh thở dài, mở gói cơm nắm, ăn rất ngon | **Anh Tư:** Em được giao hỏi cung. Hỏi mãi nó không nói. Thôi, em ngồi ăn cơm nắm trước mặt nó. |
-| 3 | Cú 1: chỉ còn một nắm cơm trên lá; tay bị trói run run chỉ vào nó. Cú 2: Anh Tư đẩy nắm cơm sang, ghé tai nghe, mắt mở to dần | **Anh Tư:** Em ăn đến nắm thứ ba thì nó khai: giặc sẽ vòng ra sau lưng ta, nghe tiếng pháo là hai mặt cùng đánh. |
-| 4 | Cú 1: đêm, Anh Tư nằm xuống ruộng bùn, kéo rơm phủ lên. Cú 2: cận mặt anh lấm bùn, mũi giật vì ngứa mà không dám gãi | **Anh Tư:** Trên dặn: nghe pháo nổ, cứ nằm im. Em nằm dưới bùn, ngứa mũi mà không dám gãi. |
+| 1 | Đường đồng bằng sau khi giặc chạy: lều đổ, nồi, chiếu, giỏ vứt rải rác; vài nghĩa quân đi qua phía xa | **Người dẫn:** Quân ta ra Bắc, đánh đâu thắng đấy. Giặc chạy, vứt lại đủ thứ dọc đường. |
+| 2 | Anh Tư buộc cái nồi sau lưng, cúi nhặt cái vung giữa đường, úp thử: vừa khít; mặt rất mãn nguyện | **Anh Tư:** Em có tật hay nhặt. Hôm trước được cái nồi, hôm sau được luôn cái vung. Khớp. |
+| 3 | Anh Tư gật đầu lia lịa nghe dặn, đợi người kia đi khuất, thản nhiên cúi nhặt đôi đũa | **Anh Tư:** Cai đội dặn: của giặc vứt lại, đừng có ham. Em vâng. Rồi nhặt thêm đôi đũa. |
+| 4 | Cú 1: Anh Tư đứng ở bờ ruộng, mắt sáng lên. Cú 2: cả cánh đồng rải đầy khiên tre; bàn chân đất của anh giơ lên trên một chiếc khiên, dừng lại | **Anh Tư:** Rồi năm vạn quân Vương Thông kéo sang. Vừa đánh đã chạy, vứt lại cả một đồng khiên tre. Em mừng quá. |
 
-## Tập nhỏ 15 · Viên sáp
+## Tập nhỏ 14 · Giả câm
 
-12h thứ Tư 13/1 · 4 clip × 10 giây = 40 giây · chữ mở đầu: `Bán dầu / mà không mang dầu` · file: `txt-10s/Nho-15-Vien-sap-40-giay.txt`
+12h thứ Ba 12/1 · 4 clip × 10 giây = 40 giây · chữ mở đầu: `Nó giả câm / em giả điếc` · file: `txt-10s/Nho-14-Gia-cam-40-giay.txt`
 
 | Clip | Hình | Lời |
 |---|---|---|
-| 1 | Cú 1: trong thành, bàn tay cuộn lá thư, nặn sáp bọc kín. Cú 2: đêm, cổng nhỏ hé mở, từng người lẻn ra các ngả | **Người dẫn:** Thua Tốt Động, Vương Thông ngoài miệng xin hòa, trong bụng khác. Đêm đêm, thư cầu viện bọc sáp lẻn ra khỏi thành. |
-| 2 | Anh Tư gác đường mòn, chặn một người gánh đôi thùng dầu; anh lật thùng, trống không, ngửi, nhìn người kia | **Anh Tư:** Em gác đường, gặp một anh bảo đi bán dầu. Bán dầu, mà hai cái thùng không có giọt dầu nào. |
-| 3 | Cú 1: bàn tay cai đội lắc chiếc đòn gánh rồi tách đôi, viên sáp vàng lăn ra. Cú 2: Anh Tư nhặt lên ngắm, há miệng định ăn, một bàn tay chặn lại | **Anh Tư:** Cai đội lắc cái đòn gánh, nghe lục cục. Bổ ra, có viên gì vàng vàng. Em tưởng kẹo, suýt nữa thì ăn. |
-| 4 | Cú 1: bàn tay người viết đặt lá thư nhàu cạnh viên sáp vỡ, rồi trải giấy mới. Cú 2: Anh Tư ngồi mài mực, bên cạnh là bó tên | **Anh Tư:** Trong viên sáp là thư gọi viện binh. Ông Nguyễn Trãi đọc xong, sai em mài mực. Giờ đến lượt mình gửi thư. |
+| 1 | Đêm mưa, trong bụi tre, ánh đuốc soi trúng một người lạ; hắn chỉ vào miệng, lắc đầu | **Người dẫn:** Trúng chông ở Cổ Sở, quân ta lui về Cao Bộ. Đêm ấy bắt được một người lạ, hỏi gì cũng ú ớ. |
+| 2 | Trong lều, Anh Tư ngồi đối diện người lạ, hai người nhìn nhau không chớp; anh khum tay sau tai, lắc đầu | **Anh Tư:** Nó giả câm. Em giả điếc. Hai đứa ngồi nhìn nhau đến nửa đêm. |
+| 3 | Anh Tư thản nhiên chỉ lên vai người lạ; hắn giật bắn, nhảy dựng; Anh Tư khẽ mỉm cười | **Anh Tư:** Em chỉ lên vai nó, bảo: có con rết kìa. Nó hét toáng lên. Thế là hết câm. |
+| 4 | Anh Tư nằm giữa ruộng rơm trong đêm, tai áp xuống đất, nghe ngóng; mắt nhìn sang bên, nằm im | **Anh Tư:** Nó khai: giặc đặt pháo sau lưng ta, nghe pháo là hai mặt cùng đánh. Trên dặn: nghe pháo, cứ nằm im. |
+
+## Tập nhỏ 15 · Quả trứng sáp
+
+12h thứ Tư 13/1 · 4 clip × 10 giây = 40 giây · chữ mở đầu: `Luộc mãi / quả trứng nó chảy` · file: `txt-10s/Nho-15-Qua-trung-sap-40-giay.txt`
+
+| Clip | Hình | Lời |
+|---|---|---|
+| 1 | Cú 1: hai bàn tay nặn sáp trắng bọc cuộn thư nhỏ thành hình quả trứng. Cú 2: đặt nó vào giỏ trứng, lẫn với trứng thật | **Người dẫn:** Thua Tốt Động, Vương Thông xin hòa. Ngoài miệng thì xin về, trong bụng thì gọi thêm quân. |
+| 2 | Anh Tư gác đường, tươi cười hỏi chuyện; đợi mãi không thấy trả lời, nụ cười tắt dần, một bên mày nhướng lên | **Anh Tư:** Em gác đường, gặp một ông bảo về thăm vợ đẻ. Em hỏi: vợ tên gì? Ông ấy nghĩ mãi. |
+| 3 | Anh Tư ngồi bên cái nồi đen đang sôi, vớt trứng; vớt lên một quả đang mềm nhũn, chảy qua thìa, lòi ra mẩu giấy cuộn | **Anh Tư:** Ông ấy xách giỏ trứng đi mừng. Em luộc giúp. Luộc mãi có một quả nó chảy ra. Trứng bằng sáp. |
+| 4 | Cú 1: bàn tay người viết đặt mẩu thư xuống, trải tờ giấy mới, cầm bút. Cú 2: Anh Tư ngồi mài mực, bên cạnh là bó tên buộc vải đỏ | **Anh Tư:** Trong trứng là thư gọi viện binh. Ông Nguyễn Trãi đọc xong, sai em mài mực: giờ đến lượt ta gửi thư. |
 
 ## Sử và hư cấu
 
 Đối chiếu ngày 28/12 với *Toàn thư* quyển 10 (chữ Hán) và *Lam Sơn thực lục* quyển 2 (bản dịch Mạc Bảo Thần).
 
-- **Tập nhỏ 13:** tháng Tám 1426 quân ra Bắc, không động tới của dân, "chợ không đổi hàng quán": *Toàn thư*. Vương Thông đem năm vạn quân sang tháng Mười: cả hai sách.
-- **Tập nhỏ 14:** quân Minh rải khiên tre giấu chông sắt ở Cổ Sở, quân ta giẫm phải, lui về Cao Bộ; bắt được thám tử, biết giặc định đặt pháo sau lưng ta; lệnh nghe pháo thì nằm im: chỉ *Toàn thư*. Sách không tả tra hỏi thế nào, và không chép ta nằm dưới bùn ở Tốt Động (chuyện bùn lầy ở trận cầu Tam La trước đó một ngày); ruộng lầy theo tên tập lớn đang có.
-- **Tập nhỏ 15:** Vương Thông xin hòa, rồi ngầm sai mấy chục người mang thư bọc sáp đi cầu viện, ta bắt được: *Toàn thư*, tháng Chạp 1426. Đầu năm 1427 Nguyễn Trãi lo việc thư từ và dụ hàng Đông Quan.
-- **Bắn thư vào thành** (tập lớn 15): không thấy trong hai sách; là hư cấu.
-- **Hư cấu:** Anh Tư, cai đội, đôi dép, ba nắm cơm, anh bán dầu, đòn gánh rỗng, chuyện suýt ăn viên sáp.
+- **Tập nhỏ 13:** ở Cổ Sở, quân Minh đan khiên tre, giấu chông sắt bên trong, vờ bỏ chạy vứt khiên lại; quân ta giẫm phải: *Toàn thư*. Vương Thông đem năm vạn quân sang: cả hai sách.
+- **Tập nhỏ 14:** lui về Cao Bộ, bắt được thám tử, biết giặc định đặt pháo sau lưng ta, ra lệnh nghe pháo thì nằm im: chỉ *Toàn thư*. Sách không tả hỏi cung thế nào, cũng không chép ta nằm dưới bùn rơm ở Tốt Động.
+- **Tập nhỏ 15:** Vương Thông xin hòa, rồi ngầm sai mấy chục người mang thư bọc sáp đi cầu viện, ta bắt được: *Toàn thư*. Thư giấu trong viên sáp; giấu thành quả trứng là hư cấu. Đầu năm 1427 Nguyễn Trãi lo việc thư từ, dụ hàng Đông Quan.
+- **Hư cấu:** Anh Tư, cai đội, cái nồi, đôi đũa, người giả câm, con rết, ông đi thăm vợ đẻ.
