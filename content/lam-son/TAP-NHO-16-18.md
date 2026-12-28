@@ -15,14 +15,14 @@
 
 ## Tập nhỏ 17 · Khách đến muộn
 
-12h thứ Sáu 15/1 · 4 clip × 10 giây = 40 giây · chữ mở đầu: `Khách tới nơi / nhà đã đổi chủ` · file: `txt-10s/Nho-17-Khach-den-muon-40-giay.txt`
+12h, cùng ngày với Ấn tướng giặc · 4 clip × 10 giây = 40 giây · chữ mở đầu: `Khách tới nơi / hết chỗ rồi` · file: `txt-10s/Nho-17-Khach-den-muon-40-giay.txt`
 
 | Clip | Hình | Lời |
 |---|---|---|
-| 1 | Thành Xương Giang giữa đồng, vòng trại quân ta; trời chuyển từ nắng hè sang mây thu | **Người dẫn:** Ta vây thành Xương Giang hơn sáu tháng. Viện binh sắp tới nơi, mà thành vẫn chưa hạ được. |
-| 2 | Một cái thang dài lại từ mép khung chìa vào vai Anh Tư; anh nhìn nó như gặp người quen cũ | **Anh Tư:** Cai đội lại đưa em cái thang. Em ngồi nhìn nó, nó nhìn em. Đúng là duyên nợ. |
-| 3 | Trên mặt thành vừa chiếm, Anh Tư quét lá rụng thật sạch; dừng chổi, nheo mắt nhìn ra xa | **Anh Tư:** Thành vừa hạ xong, quét dọn đâu vào đấy, thì tàn quân Liễu Thăng kéo tới, tưởng được vào nghỉ. |
-| 4 | Cú 1: từ dưới đất, mấy lính Minh mệt lả ngước nhìn lên, mặt đờ ra. Cú 2: trên thành, Anh Tư ngồi bên nồi cơm bốc khói, thân thiện vẫy tay | **Anh Tư:** Tới chân thành, nó ngẩng lên. Trên thành, em đang bắc nồi nấu cơm. Em vẫy tay chào. |
+| 1 | Tàn quân Minh mệt lả đi thành hàng thưa trên đường đồng, một người lính chỉ tay về phía trước, mắt đầy hy vọng | **Người dẫn:** Mất tướng ở Chi Lăng, tàn quân Minh vẫn cố đi. Họ tin thành Xương Giang còn đang chờ họ. |
+| 2 | Trên mặt thành đã về tay ta, Anh Tư quét lá rất kỹ; một bàn tay chìa thêm cho anh cái chổi thứ hai | **Anh Tư:** Mà thành ấy về tay ta từ trước rồi. Cai đội bảo: quét dọn đi, sắp có khách. |
+| 3 | Anh Tư bưng cái nồi con định thổi cơm đãi khách; nghe trả lời xong, nhìn vào nồi, rồi lặng lẽ nhìn ra chân trời | **Anh Tư:** Em hỏi: khách mấy người, để em thổi cơm? Ông ấy bảo: mấy vạn. |
+| 4 | Cú 1: ba lính Minh tới chân thành, ngước lên, mặt đờ dần ra. Cú 2: trên thành, Anh Tư ngồi bên nồi cơm bốc khói, ái ngại lắc đầu, rồi vẫy tay | **Anh Tư:** Khách tới chân thành, ngẩng lên. Em ngồi cạnh nồi cơm, vẫy tay: hết chỗ rồi. |
 
 ## Tập nhỏ 18 · Cái nồi về nhà
 
@@ -40,6 +40,6 @@
 Đối chiếu ngày 28/12 với *Toàn thư* quyển 10 (chữ Hán) và *Lam Sơn thực lục* quyển 2 (bản dịch Mạc Bảo Thần).
 
 - **Tập nhỏ 16:** tướng sĩ xin đánh thành, Lê Lợi chọn chặn viện binh trước; giả thua nhử giặc về Chi Lăng: cả hai sách. Người giả thua là toán quân của Lê Lựu; việc cả đội "tập chạy thua" là hư cấu.
-- **Tập nhỏ 17:** vây Xương Giang hơn sáu tháng, hạ thành ngày 8/9 âm lịch, viện binh tới sau mười ngày: *Toàn thư*. Tàn quân Liễu Thăng tới nơi mới biết thành đã mất: *Lam Sơn thực lục*.
+- **Tập nhỏ 17:** thành Xương Giang về tay ta ngày 8/9 âm lịch, trước khi viện binh sang (*Toàn thư*); tàn quân Liễu Thăng tưởng thành còn, tới nơi mới biết đã mất (*Lam Sơn thực lục*). Số tàn quân "mấy vạn": hai sách chép riêng số bị bắt đã hơn ba vạn.
 - **Tập nhỏ 18:** tướng sĩ đòi giết trả thù, Lê Lợi không cho; cấp năm trăm thuyền, lương ăn: cả hai sách. Sửa cầu đường cho quân Minh về: *Toàn thư*.
-- **Hư cấu:** Anh Tư, cai đội, cái thang, cái nồi và người lính Minh chủ cái nồi.
+- **Hư cấu:** Anh Tư, cai đội, cái nồi, chuyện quét thành đón khách và người lính Minh chủ cái nồi.
