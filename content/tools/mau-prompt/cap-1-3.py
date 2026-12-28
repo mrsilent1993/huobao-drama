@@ -16,9 +16,11 @@ V={'dan':"a deep, calm, serious male documentary narrator",'tu':"a warm, light, 
  'leloi':"a deep, steady, commanding male voice around 35",'cai':"a loud, firm, mature male sergeant shouting an order",
  'lelai':"a powerful, fearless male voice around 40, shouting across a battlefield"}
 NHAC="MUSIC under the voice, rising after it: deep war drums, bronze gongs, low horns, no singing."
+import sys;sys.path.insert(0,"tools/mau-prompt")
+from bo_nam import sua
 def clip(i,noi,ai,h,mau,g,b,e,l,nen,tran=0):
-    return " ".join(f"""Cảnh {i}: Vertical 9:16 video, 10 seconds, with a clear Vietnamese voice-over. VOICE-OVER, REQUIRED: {V[g]}, off screen, Northern Vietnamese accent, every word with its correct tone, natural speed, louder than all other sound. From {b}s to {e}s he says exactly once: "{l}" It is only a voice; {'nobody in the picture says these words' if tran else 'nobody in the picture moves the lips'}, and the picture does not act out the words. No other words, no singing{'' if tran else ', no music'}.
-{noi} {ai} {GON if tran==3 else (SPREAD+' '+EPIC) if tran==2 else EPIC if tran else ACT} {h} {LOOK} COLOUR: {mau}. SOUND: {nen} {NHAC if tran else ''}""".split())
+    return sua(" ".join(f"""Cảnh {i}: Vertical 9:16 video, 10 seconds, with a clear Vietnamese voice-over. VOICE-OVER, REQUIRED: {V[g]}, off screen, Northern Vietnamese accent, every word with its correct tone, natural speed, louder than all other sound. From {b}s to {e}s he says exactly once: "{l}" It is only a voice; {'nobody in the picture says these words' if tran else 'nobody in the picture moves the lips'}, and the picture does not act out the words. No other words, no singing{'' if tran else ', no music'}.
+{noi} {ai} {GON if tran==3 else (SPREAD+' '+EPIC) if tran==2 else EPIC if tran else ACT} {h} {LOOK} COLOUR: {mau}. SOUND: {nen} {NHAC if tran else ''}""".split()))
 CHECK="THE POST: a simple bamboo shelter with one low table, beside a dirt road. THE OFFICIAL: a Ming official around 50, plain dark-green robe, black gauze cap, topknot, calm and bored; one Ming soldier in a red quilted coat stands behind him."
 VAL="THE VALLEY: a green mountain valley with a wide shallow stream, pebble banks and tall grass between two forested slopes."
 TAP=[

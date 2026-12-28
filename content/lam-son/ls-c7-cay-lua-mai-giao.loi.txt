@@ -1,5 +1,5 @@
 # số clip | giọng | giây bắt đầu | file mp3 | câu
-1 | dan | 0.6 | giong/tap-08-50s/Canh-1.mp3 | Tháng Tư năm một nghìn bốn trăm hai ba, đôi bên giảng hòa. Quân Minh gửi trâu, cá muối, thóc giống, nông cụ.
+1 | dan | 0.6 | giong/tap-08-50s/Canh-1.mp3 | Tháng Tư năm một nghìn bốn trăm hai mươi ba, đôi bên giảng hòa. Quân Minh gửi trâu, cá muối, thóc giống, nông cụ.
 2 | tu | 0.6 | giong/tap-08-50s/Canh-2.mp3 | Giặc cho trâu, em nhận. Cho thóc giống, em cấy. Cho gì em cũng cười. Đêm về, em mài giáo.
 3 | dan | 0.7 | giong/tap-08-50s/Canh-3.mp3 | Hai bên cùng cười, hai bên cùng rình nhau. Giặc ngầm tính đánh úp, ta cũng ngầm phòng sẵn.
 4 | dan | 0.7 | giong/tap-08-50s/Canh-4.mp3 | Lê Trăn mang vàng bạc sang đáp lễ. Quân Minh giữ luôn người, không cho về nữa.

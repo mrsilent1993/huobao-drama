@@ -144,3 +144,8 @@ Tool của anh nhận mỗi dòng một video, không kèm ảnh. Xuất bằng 
 
 - **Hỏng:** clip 3 không ra dáng Anh Tư (đứng chung cai đội, quay hơi xa); clip 4 không có Anh Tư trong prompt.
 - **Luật:** đưa khối `MAIN CHARACTER` lên đầu, Anh Tư là người duy nhất gần máy, quay từ thắt lưng trở lên, thấy rõ mặt. Người khác chỉ thấy lưng hoặc mờ ở mép khung. Clip chốt của tập nhỏ nên có Anh Tư. **Chưa kiểm chứng bằng clip thật.**
+
+## 18. Không ghi năm bằng số trong prompt (anh báo Muse đọc sai năm, 28/12)
+
+- Phần tả cảnh bỏ hẳn năm, chỉ để mùa và "early fifteenth century". Năm chỉ nằm trong câu lời, viết đủ chữ: "một nghìn bốn trăm hai mươi sáu", không viết tắt "hai sáu".
+- Câu lời có năm thì kèm khối `THE YEAR`. Làm tự động bằng `tools/mau-prompt/bo_nam.py` (chạy được thẳng trên file .txt). **Chưa kiểm chứng bằng clip thật.**

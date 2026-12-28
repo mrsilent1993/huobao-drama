@@ -8,7 +8,7 @@
 
 | Clip | Hình | Lời |
 |---|---|---|
-| 1 | Cú 1: nghĩa quân đi dọc đê qua một phiên chợ quê. Cú 2: chợ vẫn họp, bà bán hàng nhìn quân đi qua, tay vẫn đong gạo | **Người dẫn:** Tháng Tám năm một nghìn bốn trăm hai sáu, quân ta ra Bắc. Quân đi tới đâu, chợ vẫn họp tới đấy. |
+| 1 | Cú 1: nghĩa quân đi dọc đê qua một phiên chợ quê. Cú 2: chợ vẫn họp, bà bán hàng nhìn quân đi qua, tay vẫn đong gạo | **Người dẫn:** Tháng Tám năm một nghìn bốn trăm hai mươi sáu, quân ta ra Bắc. Quân đi tới đâu, chợ vẫn họp tới đấy. |
 | 2 | Cú 1: cận bàn chân đất của Anh Tư bước rất điệu trên đường phẳng. Cú 2: Anh Tư vừa đi vừa ngẩng mặt, thong thả như quan | **Anh Tư:** Đường trên núi toàn đá. Đường ngoài Bắc phẳng lì, em đi chân đất mà cứ như đi hài. |
 | 3 | Cú 1: một bàn tay chìa ra đôi dép rơm. Cú 2: Anh Tư xua tay, buộc đôi dép lên ngọn giáo, vác đi tiếp | **Anh Tư:** Cai đội đưa đôi dép, bảo đi vào. Em treo lên ngọn giáo: đường phẳng thế này, cần gì dép. |
 | 4 | Cú 1: xa xa, từng dãy lều trại giặc và khói bếp kín chân trời lúc chiều. Cú 2: Anh Tư dừng lại nhìn; sau vai anh đôi dép đung đưa | **Anh Tư:** Rồi Vương Thông đem năm vạn quân sang cứu Đông Quan. Mai cả đội qua Cổ Sở. Dép em vẫn treo trên giáo. |
