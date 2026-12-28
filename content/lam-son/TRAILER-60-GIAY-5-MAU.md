@@ -72,6 +72,6 @@ Chung cho cả 5 mẫu: quân đông nhưng giãn, mỗi cú máy một bên, L�
 ## Sử và hư cấu
 
 - **Có trong sách:** hội thề 18 người cùng Lê Lợi (*Đại Việt thông sử*); hết gạo, còn hơn trăm người; hơn năm nghìn trai tráng Trà Lân theo về (*Toàn thư*, *Lam Sơn thực lục*); Lê Lai mặc áo vàng (*Lam Sơn thực lục*).
-- **Mẫu 2:** câu trích theo bản dịch quen thuộc của Ngô Tất Tố, em ghi theo trí nhớ, phải dò lại từng chữ trước khi thu giọng.
+- **Mẫu 2:** câu trích từ bản dịch của Ngô Tất Tố, đã dò từng câu với bản đăng trên mạng ngày 28/12 (có bản chép "Lúc Khôi Huyện" thay "Khi Khôi Huyện").
 - **Mẫu 4:** toàn bộ lời tướng giặc là hư cấu.
 - **Mẫu 3:** Anh Tư và cái cuốc là hư cấu.
