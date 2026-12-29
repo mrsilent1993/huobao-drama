@@ -67,13 +67,13 @@
 
 | Clip | Hình | Lời |
 |---|---|---|
-| 1 | Đại quân Minh từng toán tiến vào núi rừng Mường Thôi dưới nắng xiên | **Người dẫn:** Sử chép: Lý Bân, Phương Chính đem hơn mười vạn quân, tiến thẳng lên Mường Thôi tìm diệt nghĩa quân. |
-| 2 | Khe Bồ Mộng: vài trăm nghĩa quân tan vào lau lách, tre và đá rêu | **Người dẫn:** Lê Triệu, Lê Lý, Lê Vấn chỉ đem vài trăm người, vào nằm phục ở Bồ Mộng. |
-| 3 | Cận mặt Anh Tư nằm im, kiến bò qua má; dưới khe, chân giặc đi ngang | **Anh Tư:** Em nằm từ nửa đêm. Kiến bò ngang mặt, em cũng nhường đường cho nó. |
+| 1 | Cú 1: từ sau sống núi, thung lũng mở ra, đại quân Minh từng toán nối nhau tới tận chân trời. Cú 2: hai tướng Minh trên ngựa, chỉ thấy lưng, chỉ tay về dãy núi | **Người dẫn:** Sử chép: Lý Bân, Phương Chính đem hơn mười vạn quân, tiến thẳng lên Mường Thôi tìm diệt nghĩa quân. |
+| 2 | Khe Bồ Mộng lúc mờ sáng: từng tốp nhỏ rẽ vào dương xỉ, phủ lá lên mình, tan biến; chỉ còn khe núi vắng và vài mũi giáo ướt sương | **Người dẫn:** Lê Triệu, Lê Lý, Lê Vấn chỉ đem vài trăm người, vào nằm phục ở Bồ Mộng. |
+| 3 | Cận mặt Anh Tư nằm dưới dương xỉ, một con kiến bò ngang má; phía sau, mờ, những bàn chân đi ủng bước qua | **Anh Tư:** Em nằm từ nửa đêm. Kiến bò ngang mặt, em cũng nhường đường cho nó. |
 | 4 | Cú 1: một hồi tù và, nghĩa quân bật dậy khỏi lau lách. Cú 2: dưới khe, giặc đứng khựng ngẩng nhìn, đá và gỗ lăn chặn lối | **Cai đội:** Phục binh! Đánh! |
-| 5 | Nghĩa quân đổ xuống khe; tiếng hét dội vách núi, giặc nhìn quanh hoảng hốt | **Anh Tư:** Vài trăm người cùng hét, núi vọng lại thành mấy nghìn. |
-| 6 | Hôm sau ở Bồ Thi Lang: Lê Lợi quay lưng vung kiếm, nghĩa quân tràn xuống đồng cỏ, giặc vỡ | **Người dẫn:** Hôm sau, Lê Lợi đích thân đánh tiếp ở Bồ Thi Lang. Quân Minh vỡ trận. |
-| 7 | Đuổi giặc qua ngày và đêm: đuốc trên sống núi, rồi bình minh; Anh Tư ngồi xuống cười | **Người dẫn:** Ta đuổi luôn sáu ngày sáu đêm. Lý Bân, Phương Chính chỉ chạy thoát được thân. |
+| 5 | Cú 1: máy lao xuống dốc cạnh Anh Tư, lá quất qua ống kính. Cú 2: dưới khe, lính Minh nhìn quanh hoảng hốt vì tiếng hét dội từ mọi vách núi, rồi quay đầu chạy | **Anh Tư:** Vài trăm người cùng hét, núi vọng lại thành mấy nghìn. |
+| 6 | Cú 1: Lê Lợi quay lưng trên ngựa ở bìa rừng, vung kiếm. Cú 2: nghĩa quân từng toán tràn qua thảo nguyên cỏ vàng trong nắng | **Người dẫn:** Hôm sau, Lê Lợi đích thân đánh tiếp ở Bồ Thi Lang. Quân Minh vỡ trận. |
+| 7 | Cú 1: đêm, từng dòng đuốc chạy trên các sống núi dưới trời sao. Cú 2: bình minh, Anh Tư lên tới đỉnh, chống giáo thở, ngồi phịch xuống, mỉm cười | **Người dẫn:** Ta đuổi luôn sáu ngày sáu đêm. Lý Bân, Phương Chính chỉ chạy thoát được thân. |
 
 ## Sử và hư cấu
 
