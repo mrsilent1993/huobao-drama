@@ -83,9 +83,9 @@ Cả 20 tập đã có kịch bản bản 2. Chi tiết hook và tên file: `mon
 | Thứ Tư 6/1 | Nhỏ 8 · Củ to thì đắng to | Chính 8 · Cấy lúa, mài giáo | thường | ✅ prompt `txt-10s/` |
 | Thứ Năm 7/1 | Nhỏ 9 · Cái thang | Chính 9 · Phá đồn Đa Căng | ⚔ | ✅ prompt `txt-10s/` |
 | Thứ Sáu 8/1 | Nhỏ 10 · Giấu voi | Chính 10 · Thư thả bè | thường | ✅ prompt `txt-10s/` |
-| Thứ Bảy 9/1 | Nhỏ 11 · Một mình ba trống | Chính 11 · Khả Lưu, Bồ Ải | ⚔ | nhỏ ✅ · lớn chờ viết khung mới |
-| Chủ Nhật 10/1 | Nhỏ 12 · Vườn chuối | Chính 12 · Bỏ chỗ rắn, đánh chỗ mềm | thường | nhỏ ✅ · lớn chờ viết khung mới |
-| Thứ Hai 11/1 | Nhỏ 13 · Cái nồi nhặt được | Chính 13 · Chông sắt Cổ Sở | ⚔ | nhỏ ✅ · lớn chờ viết khung mới |
+| Thứ Bảy 9/1 | Nhỏ 11 · Một mình ba trống | Chính 11 · Khả Lưu, Bồ Ải | ⚔ | ✅ prompt `txt-10s/` |
+| Chủ Nhật 10/1 | Nhỏ 12 · Vườn chuối | Chính 12 · Bỏ chỗ rắn, đánh chỗ mềm | thường | ✅ prompt `txt-10s/` |
+| Thứ Hai 11/1 | Nhỏ 13 · Cái nồi nhặt được | Chính 13 · Chông sắt Cổ Sở | ⚔ | ✅ prompt `txt-10s/` |
 | Thứ Ba 12/1 | Nhỏ 14 · Giả câm | Chính 14 · Ruộng lầy Tốt Động | ⚔ đỉnh | nhỏ ✅ · lớn bản cũ, cần chỉnh |
 | Thứ Tư 13/1 | Nhỏ 15 · Quả trứng sáp | Chính 15 · Bắn thư thay tên | thường | nhỏ ✅ · lớn bản cũ, cần chỉnh |
 | Thứ Năm 14/1 | Nhỏ 16 · Cái thang duyên nợ | Chính 16 · Hạ thành Xương Giang | ⚔ đỉnh | ✅ prompt `txt-10s/` |

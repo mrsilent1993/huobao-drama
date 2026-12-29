@@ -1,4 +1,6 @@
 # số clip | giọng | giây bắt đầu | file mp3 | câu
-1 | dan | 1.0 | giong/ls-c11-1.mp3 | Giặc dồn quân giữ thành lớn, phía nam ít quân. Lê Lợi đánh chỗ mềm trước. Gặp giặc, ta đánh một hiệp rồi giả thua, nhử chúng ra bờ sông.
-2 | cai | 1.0 | giong/ls-c11-2.mp3 | Chờ chúng xuống hết dưới nước đã! Nào, xông ra!
-4 | dan | 1.0 | giong/ls-c11-4.mp3 | Hơn bảy mươi chiến thuyền vượt biển tới, thủy bộ cùng đánh. Phía nam về tay nghĩa quân, thêm mấy vạn người. Giờ đủ sức tiến ra Bắc.
+1 | dan | 0.6 | giong/tap-12-50s/Canh-1.mp3 | Thành Nghệ An chắc quá, ta cứ vây đấy. Trần Nguyên Hãn dẫn hơn nghìn quân vào Tân Bình, Thuận Hóa.
+2 | tu | 0.6 | giong/tap-12-50s/Canh-2.mp3 | Cả cánh quân có đúng một thớt voi. Em cứ đi sát cạnh nó, tự nhiên thấy mình đông hẳn.
+3 | dan | 0.6 | giong/tap-12-50s/Canh-3.mp3 | Tới sông Bố Chính thì gặp giặc. Ta giấu quân trong lau, nhử chúng ra giữa sông rồi đánh.
+4 | dan | 0.6 | giong/tap-12-50s/Canh-4.mp3 | Trần Nguyên Hãn xin thêm quân. Bảy mươi chiến thuyền vượt biển vào tiếp ứng.
+5 | dan | 0.7 | giong/tap-12-50s/Canh-5.mp3 | Tân Bình, Thuận Hóa về tay ta. Phía sau lưng đã yên. Từ nay chỉ còn một hướng: ra Bắc.

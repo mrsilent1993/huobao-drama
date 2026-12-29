@@ -1,6 +1,6 @@
 # Lam Sơn · 36 tập: trưa kể nguồn cơn, tối vào chuyện chính (bản xem trước, 26/12/2026)
 
-**Anh duyệt 26/12/2026, dặn thêm: quân vẫn đông nhưng giãn ra, phải hoành tráng, hào hùng. Đã viết: cặp 1, 2, 3 (`BA-CAP-TAP-DAU.md`), cặp 4, 5, 6 (`CAP-TAP-4-6.md`), cặp 7, 8, 9 (`CAP-TAP-7-9.md`), cặp 10 (`CAP-TAP-10.md`), tập nhỏ 11, 12 (`TAP-NHO-9-12.md`), tập nhỏ 13, 14, 15 (`TAP-NHO-13-15.md`), tập nhỏ 17, 18, 19 (`TAP-NHO-17-19.md`), cặp 16 (`CAP-TAP-16.md`).**
+**Anh duyệt 26/12/2026, dặn thêm: quân vẫn đông nhưng giãn ra, phải hoành tráng, hào hùng. Đã viết: cặp 1, 2, 3 (`BA-CAP-TAP-DAU.md`), cặp 4, 5, 6 (`CAP-TAP-4-6.md`), cặp 7, 8, 9 (`CAP-TAP-7-9.md`), cặp 10 (`CAP-TAP-10.md`), tập nhỏ 11, 12 (`TAP-NHO-9-12.md`), tập nhỏ 13, 14, 15 (`TAP-NHO-13-15.md`), tập nhỏ 17, 18, 19 (`TAP-NHO-17-19.md`), cặp 16 (`CAP-TAP-16.md`), tập lớn 11, 12, 13 (`TAP-LON-11-13.md`).**
 
 ## Cách chia
 

@@ -1,5 +1,7 @@
 # Lam Sơn, tập 13: Chông sắt Cổ Sở (bản 11: 4 clip × 15 giây, chung prompt, tách khối hình và khối tiếng)
 
+> **Bản cũ.** Bản dùng từ 29/12/2026: `TAP-LON-11-13.md`.
+
 **Đăng 19h tối thứ Hai 11/1/2027 · 4 clip × 15 giây, đúng 60 giây** · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.
 
 **Cách làm bản này:**
