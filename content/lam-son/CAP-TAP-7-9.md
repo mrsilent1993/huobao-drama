@@ -8,10 +8,10 @@
 
 | Clip | Hình | Lời |
 |---|---|---|
-| 1 | Quân Ai Lao và đàn voi từng toán đi ra khỏi rừng, tới trại Lam Sơn trong nắng chiều | **Người dẫn:** Cuối năm một nghìn bốn trăm hai mươi mốt, quân Ai Lao kéo tới, nói là sang giúp ta đánh quân Minh. |
-| 2 | Anh Tư bưng nồi cơm mời khách; con voi thò vòi cuốn luôn nắm cơm trên tay anh | **Anh Tư:** Em mừng quá, bê cả nồi cơm ra mời. Họ ăn khỏe, mà voi của họ còn ăn khỏe hơn. |
-| 3 | Nửa đêm voi rống, Anh Tư ngái ngủ ôm cái nồi bước ra, đứng sững | **Anh Tư:** Nửa đêm, em nghe voi rống. Em tưởng nó dậy xin thêm cơm. |
-| 4 | Rạng sáng, khói tan, nghĩa quân đứng giữa trại đổ, nhìn cả hai phía núi | **Anh Tư:** Đánh đến sáng mới đuổi được. Nhưng từ đấy, trước mặt là quân Minh, sau lưng cũng hết người giúp. |
+| 1 | Cú 1: chân voi khổng lồ bước qua ống kính trong nắng chiều. Cú 2: quân Ai Lao và mấy thớt voi từng toán thong thả đi qua thung lũng, tới trại nhỏ khói bếp | **Người dẫn:** Đang đánh quân Minh, thì quân Ai Lao kéo tới, nói là sang giúp. Cả trại mừng lắm. |
+| 2 | Anh Tư hớn hở bưng nồi cơm; cầm nắm cơm cuối cùng thì cái vòi voi từ phía sau thò qua vai, cuốn mất; anh nhìn bàn tay không, rồi ngước nhìn con voi | **Anh Tư:** Em mừng quá, bê cả nồi cơm ra mời. Họ ăn khỏe, mà voi của họ còn ăn khỏe hơn. |
+| 3 | Nửa đêm, Anh Tư ngái ngủ ôm cái nồi bước ra; nước trong bát rung; trước mặt là bụi và đuốc; anh tỉnh hẳn, từ từ úp cái nồi lên đầu | **Anh Tư:** Nửa đêm, em nghe voi rống. Em tưởng nó dậy xin thêm cơm. |
+| 4 | Cú 1: rạng sáng, Anh Tư ngồi trên cái nồi móp, giáo gác ngang gối, nhìn trái, nhìn phải. Cú 2: từ trên cao, trại nhỏ trơ trọi giữa hai dãy núi đen | **Anh Tư:** Đánh đến sáng mới đuổi được. Nhưng từ đấy, trước mặt là quân Minh, sau lưng cũng hết người giúp. |
 
 ## Tập lớn 7 · Kẹp giữa hai đầu ⚔️
 
@@ -79,7 +79,7 @@
 
 Đối chiếu ngày 27/12 với *Toàn thư* quyển 10 (chữ Hán) và *Lam Sơn thực lục* quyển 1 (bản dịch Mạc Bảo Thần).
 
-- **Tập nhỏ 7:** cuối năm 1421 quân Ai Lao kéo tới nói là sang giúp, nửa đêm đánh úp, nghĩa quân đánh tới sáng thì thắng. Có trong cả hai sách.
+- **Tập nhỏ 7:** cuối năm 1421 (lời không nêu năm) quân Ai Lao kéo tới nói là sang giúp, nửa đêm đánh úp, nghĩa quân đánh tới sáng thì thắng. Có trong cả hai sách.
 - **Tập lớn 7:** tháng Chạp Nhâm Dần (đầu năm 1423 dương lịch) quân Minh hẹn quân Ai Lao đánh trước mặt và sau lưng ở Quan Da, nghĩa quân lui về Khôi Sách, bảy ngày sau bị quân Minh vây; Lê Lợi khóc, nói câu "đất chết"; Lê Lĩnh, Lê Vấn, Lê Hào, Lê Triện xông lên trước; Phùng Quý bị hạ (*Lam Sơn thực lục* chép bị bắt), Mã Kỳ, Trần Trí chạy thoát.
 - **Tập nhỏ 8:** hết gạo hơn hai tháng, ăn củ, măng, rau; giết bốn thớt voi và con ngựa của Lê Lợi; quân sĩ khuyên hòa. Có trong cả hai sách. Phim không dựng cảnh giết vật.
 - **Tập lớn 8:** quà của quân Minh (trâu, ngựa, cá, muối, thóc giống, nông cụ), vàng bạc đáp lễ, Lê Trăn bị giữ, hai bên ngầm phòng nhau: chỉ *Toàn thư* chép. Về Lam Sơn tháng Tư năm Quý Mão.

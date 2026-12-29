@@ -11,7 +11,7 @@ EPIC="EPIC AND HEROIC: big-budget historical epic, huge landscape and sky, stron
 # tran=3: cảnh trận tĩnh, ít người hoặc chỉ thấy lửa; không kèm khối quân đông để khỏi mâu thuẫn
 GON="STYLE: serious historical epic, real people, small slow movements, heavy silence. Nobody speaks, nobody poses, nobody looks into the camera. No blood, no flags."
 ACT="ACTING: like a documentary about real people. They are busy with what they do, small natural movements, look at each other, never into the camera. Nobody speaks, all mouths stay closed. No posing."
-LOOK="LOOK: photorealistic, real location, real actors, 35mm lens, natural light, normal speed, real skin, worn cloth, bright enough to see every face and object. Vietnam, early 15th century, not Chinese or Japanese. No flags, stars, signs, text, writing, watermark, modern objects, children or blood. No glow, no painterly or video-game look."
+LOOK="LOOK: photorealistic, real location, real actors, 35mm lens, natural light, normal speed, real skin, worn cloth, bright enough to see every face and object. Vietnam, early 15th century, not Chinese or Japanese. Light at night comes only from the moon, open fires, torches or small open clay oil dishes: no lanterns, no glass, no hanging lamps. No flags, stars, signs, text, writing, watermark, modern objects, children or blood. No glow, no painterly or video-game look."
 V={'dan':"a deep, calm, serious male documentary narrator",'tu':"a warm, light, relaxed male voice around 30, telling his own story to a friend, calm and slightly amused",
  'leloi':"a deep, steady, commanding male voice around 35",'cai':"a loud, firm, mature male sergeant shouting an order",
  'lelai':"a powerful, fearless male voice around 40, shouting across a battlefield"}
