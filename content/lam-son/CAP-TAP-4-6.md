@@ -19,11 +19,11 @@
 
 | Clip | Hình | Lời |
 |---|---|---|
-| 1 | Núi Chí Linh trong mây lạnh, từng tốp nghĩa quân nhỏ xíu trên sống núi | **Người dẫn:** Nghĩa quân lui lên núi Chí Linh. Sang tháng Hai, gạo hết sạch, bếp không còn nhóm lửa. |
-| 2 | Anh Tư thò tay vào nồi rỗng, rồi vỗ vỗ cái nồi như dỗ dành | **Anh Tư:** Em mở nắp nồi ba lần. Lần thứ ba là mở cho nó đỡ tủi. |
-| 3 | Đêm, từng người lặng lẽ để giáo lại, đi xuống núi | **Người dẫn:** Nhiều người nản lòng, lặng lẽ bỏ về. Không ai trách ai. Bụng đói thì chí cũng mòn. |
-| 4 | Lê Lợi quay lưng trên đỉnh núi, gió lạnh, phía sau vẫn còn người đứng lại | **Lê Lợi:** Ai muốn về, cứ về với mẹ. Còn ta, ta ở lại đây với nước. |
-| 5 | Hơn trăm người xuống núi giữa nắng xuân, bóng đổ dài trên sườn cỏ | **Người dẫn:** Giặc rút, Lê Lợi xuống núi, gom lại chỉ còn hơn trăm người. Với hơn trăm người ấy, ông bắt đầu lại. |
+| 1 | Cú 1: núi Chí Linh sừng sững trên biển mây, từng tốp người nhỏ xíu leo sống núi. Cú 2: bếp nguội trong hốc đá, gió cuốn tro bay | **Người dẫn:** Nghĩa quân lui lên núi Chí Linh. Sang tháng Hai, gạo hết sạch, bếp không còn nhóm lửa. |
+| 2 | Anh Tư thò tay vào nồi rỗng, mở ra xem lại lần nữa, rồi vỗ vỗ cái nồi như dỗ dành | **Anh Tư:** Em mở nắp nồi ba lần. Lần thứ ba là mở cho nó đỡ tủi. |
+| 3 | Cú 1: đêm trăng, một nghĩa quân dựng ngọn giáo vào gốc cây, cúi chào, đi xuống núi. Cú 2: cai đội nằm mở mắt, thấy hết, quay mặt đi | **Người dẫn:** Nhiều người nản lòng, lặng lẽ bỏ về. Không ai trách ai. Bụng đói thì chí cũng mòn. |
+| 4 | Cú 1: Lê Lợi quay lưng trên đỉnh núi, chống kiếm xuống đá. Cú 2: từ trong mây, từng người bước lên đứng quanh, rồi nắng chạm đỉnh núi | **Lê Lợi:** Ai muốn về, cứ về với mẹ. Còn ta, ta ở lại đây với nước. |
+| 5 | Cú 1: những bàn chân trần gầy guộc bước qua cỏ xanh; Anh Tư đeo cái nồi sau lưng, ngẩng mặt đón nắng. Cú 2: từ trên cao, hơn trăm người xuống núi giữa đất trời mênh mông | **Người dẫn:** Giặc rút, Lê Lợi xuống núi, gom lại chỉ còn hơn trăm người. Với hơn trăm người ấy, ông bắt đầu lại. |
 
 ## Tập nhỏ 5 · Ai thay áo cho ta
 
