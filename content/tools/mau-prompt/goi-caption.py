@@ -1,6 +1,8 @@
 """Gói caption 38 tập Lam Sơn (TikTok + YouTube Shorts). Chạy trong content/: python3 tools/mau-prompt/goi-caption.py
 Ra: lam-son/GOI-CAPTION-38-TAP.md (duyệt) và lam-son/goi-caption-38-tap.json (đăng). Ngày: tập N đăng N/1/2027, nhỏ 12h, chính 19h."""
-import json
+import json,sys
+sys.path.insert(0,"tools/mau-prompt")
+from caption_them import T
 TT="Đại Việt sử ký toàn thư";LS="Lam Sơn thực lục";HAI=TT+", "+LS
 # (loại, số, tên, dòng đầu, thân, câu hỏi, thẻ riêng TikTok, câu ghim, tiêu đề YouTube, nguồn, hư cấu riêng, thẻ YouTube riêng)
 D=[
@@ -52,14 +54,14 @@ def lam():
         sau=f"19h tối nay: \"{ten['c',n]}\"." if l=="n" else (f"12h trưa mai: \"{ten['n',n+1]}\"." if n<19 else "Loạt Lam Sơn khép lại ở đây. Cảm ơn bạn đã theo em.")
         # Tập cuối không có tập sau nên không mời đón tập kế
         moi=lambda x:f"{ghim}\n{sau}"+(f" {x} để khỏi lỡ nhé." if (l,n)!=("c",19) else "")
-        thu=THU[d.weekday()]
+        thu=THU[d.weekday()];k,su=T[l,n]
         so=2*n if l=="n" else 2*n+1
         ai=f"Video do AI tạo, dựa trên sử liệu. Hư cấu: nhân vật Anh Tư, cai đội, lời thoại; {hc}."
         r=dict(stt=so,tap=f"{loai} {n}",ten=t,ngay=f"{d.day:02d}/01/2027",thu=thu,gio="12h" if l=="n" else "19h",
-          tiktok_caption=f"{h}\n{b}\n{q} 👇\nKhởi nghĩa Lam Sơn, {'tập nhỏ' if l=='n' else 'tập'} {n}/19. Video AI, Anh Tư và lời thoại là hư cấu.\n#povlichsu #lichsuvietnam #lamson {tag} #xuhuong",
+          tiktok_caption=f"{h}\n\n{b} {k}\n\n📜 Trong sử: {su}\n\n{q} 👇\n\nKhởi nghĩa Lam Sơn, {'tập nhỏ' if l=='n' else 'tập'} {n}/19: {t}. Video do AI tạo, Anh Tư và lời thoại là hư cấu.\n#povlichsu #lichsuvietnam #lamson {tag} #xuhuong",
           tiktok_ghim=moi("Follow"),
           youtube_tieu_de=f"{yt} #Shorts",
-          youtube_mo_ta=f"{h}\n{b}\n{q}\n\nKhởi nghĩa Lam Sơn, {'tập nhỏ' if l=='n' else 'tập'} {n}/19: {t}.\nNguồn: {ng}.\n{ai}\n\n#lichsuvietnam #lamson {tag}",
+          youtube_mo_ta=f"{h}\n\n{b} {k}\n\n📜 Trong sử: {su}\n\n{q}\n\n▶ Khởi nghĩa Lam Sơn, {'tập nhỏ' if l=='n' else 'tập'} {n}/19: {t}.\nLoạt phim kể mười năm Lam Sơn qua mắt Anh Tư, một người lính vô danh. Mỗi ngày hai tập: 12h kể nguồn cơn, 19h vào chuyện chính.\n{sau}\n\nNguồn: {ng}.\n{ai}\n\n#lichsuvietnam #lamson {tag}",
           youtube_the=f"lịch sử Việt Nam, khởi nghĩa Lam Sơn, Đại Việt, POV lịch sử, Anh Tư, {the}",
           youtube_ghim=moi("Đăng ký"))
         assert len(r['youtube_tieu_de'])<=100,(t,len(r['youtube_tieu_de']))
@@ -69,7 +71,7 @@ def lam():
     return out
 if __name__=="__main__":
     R=lam();json.dump(R,open("lam-son/goi-caption-38-tap.json","w"),ensure_ascii=False,indent=1)
-    m=["# Lam Sơn · gói caption 38 tập (TikTok + YouTube)","","**Bản 30/12/2026, chờ Anh duyệt.** Khung xám là chữ để sao chép nguyên khối. Tập N đăng ngày N/1/2027: tập nhỏ 12h, tập chính 19h.","",
+    m=["# Lam Sơn · gói caption 38 tập (TikTok + YouTube)","","**Bản 2 (30/12/2026), viết dài hơn, chờ Anh duyệt.** Khung xám là chữ để sao chép nguyên khối. Tập N đăng ngày N/1/2027: tập nhỏ 12h, tập chính 19h.","",
      "## Làm giống nhau ở mọi tập","","- **TikTok:** bật nhãn nội dung do AI tạo. Đăng xong ghim bình luận ngay.","- **YouTube:** mục Sử dụng AI chọn Có. Thêm vào danh sách phát \"Khởi nghĩa Lam Sơn\". Đăng xong ghim bình luận.","",
      "## Xem nhanh 38 tập","","| Đăng | Tập | Dòng đầu TikTok | Tiêu đề YouTube |","|---|---|---|---|"]
     for r in R:m.append(f"| {r['ngay'][:5]} {r['gio']} | {r['tap']} | {r['tiktok_caption'].splitlines()[0]} | {r['youtube_tieu_de'].replace(' #Shorts','').replace('|','·')} |")
@@ -78,4 +80,4 @@ if __name__=="__main__":
         for a,k in (("TikTok, caption","tiktok_caption"),("TikTok, bình luận ghim","tiktok_ghim"),("YouTube, tiêu đề","youtube_tieu_de"),("YouTube, mô tả","youtube_mo_ta"),("YouTube, thẻ","youtube_the"),("YouTube, bình luận ghim","youtube_ghim")):
             m+=["",f"**{a}**","","```",r[k],"```"]
     open("lam-son/GOI-CAPTION-38-TAP.md","w").write("\n".join(m)+"\n")
-    print(len(R),max(len(r['youtube_tieu_de']) for r in R),max(len(r['tiktok_caption']) for r in R))
+    print(min(len(r['tiktok_caption']) for r in R),max(len(r['youtube_tieu_de']) for r in R),max(len(r['tiktok_caption']) for r in R))
