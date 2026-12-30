@@ -1,5 +1,7 @@
 # Lam Sơn, tập 18: Ấn tướng giặc (bản 7 clip × 10 giây)
 
+> **Bản cũ.** Bản dùng từ 30/12/2026: `TAP-LON-18.md`, tên mới "Trận cuối ở Xương Giang".
+
 > Từ 28/12/2026 đổi thành **tập lớn 18** (chuỗi thêm tập Hạ thành Xương Giang). Prompt mới nhất nằm ở file .txt.
 
 **Đăng 19h tối thứ Bảy 16/1/2027 · 7 clip × 10 giây = 70 giây** (anh duyệt 25/12) · dọc 9:16 · một bản dùng chung TikTok, YouTube Shorts, Facebook.

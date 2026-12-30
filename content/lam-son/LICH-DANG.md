@@ -58,7 +58,7 @@ Kế hoạch chi tiết, lời thoại, mốc sử: `KE-HOACH-18-TAP-BAN-5.md`. 
 | Thứ Tư 13/1 | Nhỏ 15 · Quả trứng sáp | Chính 15 · Bắn thư thay tên | thường | nhỏ ✅ · lớn bản cũ, cần chỉnh |
 | Thứ Năm 14/1 | Nhỏ 16 · Cái thang duyên nợ | Chính 16 · Hạ thành Xương Giang | ⚔ đỉnh | ✅ prompt `txt-10s/` |
 | Thứ Sáu 15/1 | Nhỏ 17 · Tập chạy thua | Chính 17 · Ải Chi Lăng | ⚔ đỉnh | ✅ prompt `txt-10s/` |
-| Thứ Bảy 16/1 | Nhỏ 18 · Khách đến muộn | Chính 18 · Ấn tướng giặc | ⚔ | ✅ prompt `txt-10s/` |
+| Thứ Bảy 16/1 | Nhỏ 18 · Khách đến muộn | Chính 18 · Trận cuối ở Xương Giang | ⚔ | ✅ prompt `txt-10s/` |
 | Chủ Nhật 17/1 | Nhỏ 19 · Cái nồi về nhà | Chính 19 · Như nước Đại Việt ta (tập cuối) | thường | ✅ prompt `txt-10s/` |
 
 Mỗi tập nhỏ trưa mở đường cho tập chính tối cùng ngày. Hai truyền thuyết (lá cây có chữ, trả gươm) tách thành ngoại truyện, chờ xếp từ 18/1/2027.

@@ -1,0 +1,8 @@
+# số clip | giọng | giây bắt đầu | file mp3 | câu
+1 | dan | 0.6 | giong/tap-18b-70s/Canh-1.mp3 | Mất tướng, mất cả thành, mấy vạn quân Minh kẹt giữa đồng trống. Chúng vội đắp lũy đất, cố thủ.
+2 | dan | 0.6 | giong/tap-18b-70s/Canh-2.mp3 | Quân ta vây cả bốn mặt. Đúng lúc ấy, trời nổi bão lớn, mưa trút xuống trại giặc.
+3 | tu | 0.8 | giong/tap-18b-70s/Canh-3.mp3 | Cai đội bảo: thắng trận này là hết giặc, được về nhà. Em nắm chặt ngọn giáo.
+4 | dan | 0.6 | giong/tap-18b-70s/Canh-4.mp3 | Trống nổi! Bốn thớt voi đi trước, ba nghìn quân tinh nhuệ theo sau, đánh thẳng vào lũy.
+5 | cai | 0.6 | giong/tap-18b-70s/Canh-5.mp3 | Phá lũy! Xông vào!
+6 | tu | 0.6 | giong/tap-18b-70s/Canh-6.mp3 | Bốn mặt cùng tràn vào. Em chẳng còn nghe thấy gì, chỉ nghe tiếng trống đập trong ngực.
+7 | dan | 0.6 | giong/tap-18b-70s/Canh-7.mp3 | Quân Minh vỡ trận, hơn ba vạn người bị bắt. Đạo viện binh thứ hai nghe tin, bỏ chạy. Giặc hết đường.
