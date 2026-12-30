@@ -1,5 +1,5 @@
 # số clip | giọng | giây bắt đầu | file mp3 | câu
-1 | dan | 0.7 | giong/nho-07-40s/Canh-1.mp3 | Đang đánh quân Minh, thì quân Ai Lao kéo tới, nói là sang giúp. Cả trại mừng lắm.
-2 | tu | 0.7 | giong/nho-07-40s/Canh-2.mp3 | Em mừng quá, bê cả nồi cơm ra mời. Họ ăn khỏe, mà voi của họ còn ăn khỏe hơn.
-3 | tu | 1.2 | giong/nho-07-40s/Canh-3.mp3 | Nửa đêm, em nghe voi rống. Em tưởng nó dậy xin thêm cơm.
-4 | tu | 0.8 | giong/nho-07-40s/Canh-4.mp3 | Đánh đến sáng mới đuổi được. Nhưng từ đấy, trước mặt là quân Minh, sau lưng cũng hết người giúp.
+1 | dan | 0.6 | giong/nho-07-40s/Canh-1.mp3 | Quân ta đang đánh nhau với quân Minh. Nước láng giềng Ai Lao đem quân và voi tới, nói: sang giúp.
+2 | tu | 0.6 | giong/nho-07-40s/Canh-2.mp3 | Em tin ngay. Em bê cơm ra mời, voi cũng được ăn. Vui quá, đêm ấy chẳng ai canh gác.
+3 | tu | 0.6 | giong/nho-07-40s/Canh-3.mp3 | Nửa đêm, em nghe voi rống, tưởng nó đòi thêm cơm. Hóa ra họ trở mặt, đánh úp trại ta!
+4 | tu | 0.6 | giong/nho-07-40s/Canh-4.mp3 | Đánh tới sáng mới đuổi được họ đi. Từ đấy, trước mặt là quân Minh, sau lưng là Ai Lao. Ta kẹt ở giữa.

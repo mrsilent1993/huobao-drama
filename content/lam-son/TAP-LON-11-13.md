@@ -34,13 +34,13 @@
 
 | Clip | Hình | Lời |
 |---|---|---|
-| 1 | Trại quân Vương Thông nối nhau trên đồng bằng, cầu phao, khói bếp, mây đen | **Người dẫn:** Vương Thông đem năm vạn quân sang cứu Đông Quan. Trại giặc nối nhau cả chục dặm, ép lấy quân ta. |
-| 2 | Cú 1: quân Minh đuổi qua cây cầu nhỏ, sa chân xuống ruộng lầy. Cú 2: nghĩa quân và một thớt voi từ rặng cây xông ra | **Người dẫn:** Lý Triện, Đỗ Bí vờ thua, nhử giặc qua cầu Tam La. Giặc sa xuống ruộng lầy. Trận ấy, ta thắng. |
-| 3 | Hôm sau: giặc vừa chạm đã chạy; phía sau chúng, cánh đồng Cổ Sở rải đầy khiên tre tròn | **Người dẫn:** Hôm sau, ở Cổ Sở, vừa chạm mặt giặc đã chạy, vứt lại cả một đồng khiên tre. |
-| 4 | Anh Tư chạy đầu, cười rạng rỡ; mọi thứ chậm lại; bàn chân đất đặt xuống chiếc khiên; mặt anh đổi hẳn | **Anh Tư:** Em chạy đầu. Chân em vừa đặt lên cái khiên đầu tiên. |
-| 5 | Cú 1: mũi giáo hất chiếc khiên lên, bên dưới tua tủa chông sắt. Cú 2: cai đội dang hai tay chặn cả đoàn quân đang chạy tới | **Cai đội:** Có chông! Đứng lại! Đứng lại hết! |
-| 6 | Mưa đêm: nghĩa quân dìu nhau, voi đi sau cùng chắn cho cả đoàn; Anh Tư cõng một người bạn | **Người dẫn:** Dưới khiên là chông sắt. Quân ta giẫm phải, đành dìu nhau lui về Cao Bộ. Trận ấy, ta thua. |
-| 7 | Lý Triện quay lưng dưới mái tranh, cắm chiếc chông xuống bùn; người đưa tin phi ngựa vào đêm; chớp soi cánh đồng lầy | **Người dẫn:** Giặc tưởng ta đã gãy. Lý Triện cho người đi gấp gọi Đinh Lễ, Nguyễn Xí. Trận sau, ta chọn chỗ. |
+| 1 | Trại quân Vương Thông nối nhau trên đồng bằng, cầu phao, khói bếp, mây đen | **Người dẫn:** Nhà Minh đưa thêm năm vạn quân sang. Ta ít người hơn nhiều, nhưng đang thắng liên tiếp. |
+| 2 | Cú 1: quân Minh đuổi qua cây cầu nhỏ, sa chân xuống ruộng lầy. Cú 2: nghĩa quân và một thớt voi từ rặng cây xông ra | **Người dẫn:** Hôm trước, ta giả vờ thua chạy. Giặc đuổi theo, sa cả xuống ruộng lầy. Ta thắng lớn. |
+| 3 | Hôm sau: giặc vừa chạm đã chạy; phía sau chúng, cánh đồng Cổ Sở rải đầy khiên tre tròn | **Người dẫn:** Hôm sau, đến lượt giặc giả vờ thua. Vừa gặp ta đã bỏ chạy, vứt lại cả một đồng khiên. |
+| 4 | Cú 1: cả đội hò reo đuổi theo, Anh Tư chạy đầu, cười rạng rỡ. Cú 2: bàn chân đất giẫm lên một chiếc khiên, khựng lại; mặt anh đổi hẳn | **Anh Tư:** Cả đội tưởng thắng, ùa lên đuổi theo. Em chạy đầu, giẫm ngay lên một cái khiên. |
+| 5 | Cú 1: mũi giáo lật chiếc khiên lên, mặt dưới tua tủa chông sắt. Cú 2: nhìn từ trên xuống, nghĩa quân đứng khựng giữa cánh đồng khiên, không ai dám nhấc chân | **Người dẫn:** Dưới khiên toàn là chông sắt. Giặc giấu sẵn từ trước, rồi giả thua để dụ ta giẫm vào. |
+| 6 | Mưa đêm: nghĩa quân dìu nhau, voi đi sau cùng chắn cho cả đoàn; Anh Tư cõng một người bạn | **Người dẫn:** Quân ta mắc bẫy. Nhiều người giẫm phải chông, đau chân, phải dìu nhau rút lui. Trận này, ta thua. |
+| 7 | Lý Triện quay lưng dưới mái tranh, cắm chiếc chông xuống bùn; người đưa tin phi ngựa vào đêm; chớp soi cánh đồng lầy | **Người dẫn:** Giặc thắng, chắc chắn sẽ đuổi theo. Tướng Lý Triện biết vậy. Ông chọn sẵn một bãi lầy, chờ chúng tới. |
 
 ## Sử và hư cấu
 

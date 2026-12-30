@@ -8,10 +8,10 @@
 
 | Clip | Hình | Lời |
 |---|---|---|
-| 1 | Cú 1: chân voi khổng lồ bước qua ống kính trong nắng chiều. Cú 2: quân Ai Lao và mấy thớt voi từng toán thong thả đi qua thung lũng, tới trại nhỏ khói bếp | **Người dẫn:** Đang đánh quân Minh, thì quân Ai Lao kéo tới, nói là sang giúp. Cả trại mừng lắm. |
-| 2 | Anh Tư hớn hở bưng nồi cơm; cầm nắm cơm cuối cùng thì cái vòi voi từ phía sau thò qua vai, cuốn mất; anh nhìn bàn tay không, rồi ngước nhìn con voi | **Anh Tư:** Em mừng quá, bê cả nồi cơm ra mời. Họ ăn khỏe, mà voi của họ còn ăn khỏe hơn. |
-| 3 | Nửa đêm, Anh Tư ngái ngủ ôm cái nồi bước ra; nước trong bát rung; trước mặt là bụi và đuốc; anh tỉnh hẳn, từ từ úp cái nồi lên đầu | **Anh Tư:** Nửa đêm, em nghe voi rống. Em tưởng nó dậy xin thêm cơm. |
-| 4 | Cú 1: rạng sáng, Anh Tư ngồi trên cái nồi móp, giáo gác ngang gối, nhìn trái, nhìn phải. Cú 2: từ trên cao, trại nhỏ trơ trọi giữa hai dãy núi đen | **Anh Tư:** Đánh đến sáng mới đuổi được. Nhưng từ đấy, trước mặt là quân Minh, sau lưng cũng hết người giúp. |
+| 1 | Quân Ai Lao cùng mấy thớt voi đi vào trại ta; người trong trại vui mừng ra đón | **Người dẫn:** Quân ta đang đánh nhau với quân Minh. Nước láng giềng Ai Lao đem quân và voi tới, nói: sang giúp. |
+| 2 | Trong trại đang vui, Anh Tư đưa cơm mời; vòi voi cuốn mất nắm cơm; sau lưng, chòi gác bỏ trống | **Anh Tư:** Em tin ngay. Em bê cơm ra mời, voi cũng được ăn. Vui quá, đêm ấy chẳng ai canh gác. |
+| 3 | Cú 1: nửa đêm, Anh Tư đang ngủ ôm cái nồi, choàng mở mắt. Cú 2: voi và quân Ai Lao cầm đuốc phá hàng rào xông vào trại | **Anh Tư:** Nửa đêm, em nghe voi rống, tưởng nó đòi thêm cơm. Hóa ra họ trở mặt, đánh úp trại ta! |
+| 4 | Cú 1: rạng sáng, Anh Tư ngồi trên cái nồi móp, nhìn trái, nhìn phải. Cú 2: từ trên cao, trại nhỏ kẹp giữa hai đoàn đuốc ở hai đầu thung lũng | **Anh Tư:** Đánh tới sáng mới đuổi được họ đi. Từ đấy, trước mặt là quân Minh, sau lưng là Ai Lao. Ta kẹt ở giữa. |
 
 ## Tập lớn 7 · Kẹp giữa hai đầu ⚔️
 

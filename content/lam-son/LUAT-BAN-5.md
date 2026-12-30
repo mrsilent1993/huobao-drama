@@ -149,3 +149,14 @@ Tool của anh nhận mỗi dòng một video, không kèm ảnh. Xuất bằng 
 
 - Phần tả cảnh bỏ hẳn năm, chỉ để mùa và "early fifteenth century". Năm chỉ nằm trong câu lời, viết đủ chữ: "một nghìn bốn trăm hai mươi sáu", không viết tắt "hai sáu".
 - Câu lời có năm thì kèm khối `THE YEAR`. Làm tự động bằng `tools/mau-prompt/bo_nam.py` (chạy được thẳng trên file .txt). **Chưa kiểm chứng bằng clip thật.**
+
+## 19. Người chưa biết sử phải hiểu ngay (anh báo nhỏ 7 và lớn 13, 30/12)
+
+- Mỗi clip trả lời một câu: ai đang làm gì, vì sao, rồi sao. Lời nối nhau bằng nguyên nhân và kết quả.
+- Mỗi tập tối đa một tên tướng, một địa danh. Tên khác thay bằng "quân ta", "giặc", "nước láng giềng".
+- Hình phải thấy đúng việc lời đang kể: nói trở mặt đánh úp thì phải thấy cảnh đánh úp.
+
+## 20. Tập đánh lớn: khối `LON` và ba tầng quy mô (anh báo lớn 16 chưa hoành tráng, 30/12)
+
+- Tường, tháp, voi khổng lồ bên người nhỏ; cận, trung, xa đều có chuyển động; lửa, khói, chớp, mặt trời mọc. Mỗi clip một hình lớn hơn clip trước.
+- Khoảng lặng nửa giây trước hiệu lệnh, đỉnh ở clip 6. **Chưa kiểm chứng bằng clip thật.**

@@ -1,8 +1,8 @@
 # số clip | giọng | giây bắt đầu | file mp3 | câu
-1 | dan | 0.6 | giong/tap-13-70s/Canh-1.mp3 | Vương Thông đem năm vạn quân sang cứu Đông Quan. Trại giặc nối nhau cả chục dặm, ép lấy quân ta.
-2 | dan | 0.6 | giong/tap-13-70s/Canh-2.mp3 | Lý Triện, Đỗ Bí vờ thua, nhử giặc qua cầu Tam La. Giặc sa xuống ruộng lầy. Trận ấy, ta thắng.
-3 | dan | 0.6 | giong/tap-13-70s/Canh-3.mp3 | Hôm sau, ở Cổ Sở, vừa chạm mặt giặc đã chạy, vứt lại cả một đồng khiên tre.
-4 | tu | 0.6 | giong/tap-13-70s/Canh-4.mp3 | Em chạy đầu. Chân em vừa đặt lên cái khiên đầu tiên.
-5 | cai | 2.6 | giong/tap-13-70s/Canh-5.mp3 | Có chông! Đứng lại! Đứng lại hết!
-6 | dan | 0.7 | giong/tap-13-70s/Canh-6.mp3 | Dưới khiên là chông sắt. Quân ta giẫm phải, đành dìu nhau lui về Cao Bộ. Trận ấy, ta thua.
-7 | dan | 0.6 | giong/tap-13-70s/Canh-7.mp3 | Giặc tưởng ta đã gãy. Lý Triện cho người đi gấp gọi Đinh Lễ, Nguyễn Xí. Trận sau, ta chọn chỗ.
+1 | dan | 0.6 | giong/tap-13-70s/Canh-1.mp3 | Nhà Minh đưa thêm năm vạn quân sang. Ta ít người hơn nhiều, nhưng đang thắng liên tiếp.
+2 | dan | 0.6 | giong/tap-13-70s/Canh-2.mp3 | Hôm trước, ta giả vờ thua chạy. Giặc đuổi theo, sa cả xuống ruộng lầy. Ta thắng lớn.
+3 | dan | 0.6 | giong/tap-13-70s/Canh-3.mp3 | Hôm sau, đến lượt giặc giả vờ thua. Vừa gặp ta đã bỏ chạy, vứt lại cả một đồng khiên.
+4 | tu | 0.6 | giong/tap-13-70s/Canh-4.mp3 | Cả đội tưởng thắng, ùa lên đuổi theo. Em chạy đầu, giẫm ngay lên một cái khiên.
+5 | dan | 0.6 | giong/tap-13-70s/Canh-5.mp3 | Dưới khiên toàn là chông sắt. Giặc giấu sẵn từ trước, rồi giả thua để dụ ta giẫm vào.
+6 | dan | 0.7 | giong/tap-13-70s/Canh-6.mp3 | Quân ta mắc bẫy. Nhiều người giẫm phải chông, đau chân, phải dìu nhau rút lui. Trận này, ta thua.
+7 | dan | 0.6 | giong/tap-13-70s/Canh-7.mp3 | Giặc thắng, chắc chắn sẽ đuổi theo. Tướng Lý Triện biết vậy. Ông chọn sẵn một bãi lầy, chờ chúng tới.
