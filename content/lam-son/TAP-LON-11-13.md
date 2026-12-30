@@ -30,17 +30,17 @@
 
 ## Tập lớn 13 · Chông sắt Cổ Sở ⚔️
 
-19h thứ Hai 11/1 · 7 clip × 10 giây = 70 giây · chữ mở đầu: `Giặc vứt khiên chạy / đừng đuổi theo` · file: `txt-10s/Tap-13-Chong-sat-Co-So-70-giay.txt`
+19h, tập lớn 13 · 7 clip × 10 giây = 70 giây · chữ mở đầu: `Giặc vứt khiên chạy / đừng đuổi theo` · file: `txt-10s/Tap-13-Chong-sat-Co-So-70-giay.txt`
 
 | Clip | Hình | Lời |
 |---|---|---|
-| 1 | Trại quân Vương Thông nối nhau trên đồng bằng, cầu phao, khói bếp, mây đen | **Người dẫn:** Nhà Minh đưa thêm năm vạn quân sang. Ta ít người hơn nhiều, nhưng đang thắng liên tiếp. |
-| 2 | Cú 1: quân Minh đuổi qua cây cầu nhỏ, sa chân xuống ruộng lầy. Cú 2: nghĩa quân và một thớt voi từ rặng cây xông ra | **Người dẫn:** Hôm trước, ta giả vờ thua chạy. Giặc đuổi theo, sa cả xuống ruộng lầy. Ta thắng lớn. |
-| 3 | Hôm sau: giặc vừa chạm đã chạy; phía sau chúng, cánh đồng Cổ Sở rải đầy khiên tre tròn | **Người dẫn:** Hôm sau, đến lượt giặc giả vờ thua. Vừa gặp ta đã bỏ chạy, vứt lại cả một đồng khiên. |
-| 4 | Cú 1: cả đội hò reo đuổi theo, Anh Tư chạy đầu, cười rạng rỡ. Cú 2: bàn chân đất giẫm lên một chiếc khiên, khựng lại; mặt anh đổi hẳn | **Anh Tư:** Cả đội tưởng thắng, ùa lên đuổi theo. Em chạy đầu, giẫm ngay lên một cái khiên. |
-| 5 | Cú 1: mũi giáo lật chiếc khiên lên, mặt dưới tua tủa chông sắt. Cú 2: nhìn từ trên xuống, nghĩa quân đứng khựng giữa cánh đồng khiên, không ai dám nhấc chân | **Người dẫn:** Dưới khiên toàn là chông sắt. Giặc giấu sẵn từ trước, rồi giả thua để dụ ta giẫm vào. |
-| 6 | Mưa đêm: nghĩa quân dìu nhau, voi đi sau cùng chắn cho cả đoàn; Anh Tư cõng một người bạn | **Người dẫn:** Quân ta mắc bẫy. Nhiều người giẫm phải chông, đau chân, phải dìu nhau rút lui. Trận này, ta thua. |
-| 7 | Lý Triện quay lưng dưới mái tranh, cắm chiếc chông xuống bùn; người đưa tin phi ngựa vào đêm; chớp soi cánh đồng lầy | **Người dẫn:** Giặc thắng, chắc chắn sẽ đuổi theo. Tướng Lý Triện biết vậy. Ông chọn sẵn một bãi lầy, chờ chúng tới. |
+| 1 | Cú 1: quân Minh ào qua cầu đuổi theo, sa bùn tới gối. Cú 2: hai thớt voi cùng nghĩa quân từ rặng cây xông ra | **Người dẫn:** Hôm trước, nghĩa quân Lam Sơn giấu quân và voi bên ruộng lầy. Giặc Minh đuổi tới, sa bùn, thua to. |
+| 2 | Đêm, trại giặc: Cú 1: bàn tay đóng chông sắt vào lòng khiên tre rồi úp khiên xuống, trông như khiên thường. Cú 2: hàng trăm chiếc khiên xếp bên những đống lửa | **Người dẫn:** Thua đau, giặc bày bẫy trả thù. Chúng giấu chông sắt vào trong lòng những chiếc khiên tre. |
+| 3 | Hôm sau: Cú 1: hàng giặc cầm khiên bỗng quay lưng, đặt khiên xuống mà chạy. Cú 2: máy bay lên: cả cánh đồng Cổ Sở nằm kín khiên tre | **Người dẫn:** Hôm sau, vừa gặp ta, giặc giả thua, vứt khiên bỏ chạy. Bẫy nằm la liệt khắp cánh đồng. |
+| 4 | Cú 1: cả đội hò reo đuổi theo, Anh Tư chạy đầu, mặt rạng rỡ. Cú 2: bàn chân đất chạm lên khiên, nan tre nứt, khựng lại; mặt anh đổi hẳn | **Anh Tư:** Cả đội tưởng thắng, hò nhau đuổi theo. Em chạy đầu, giẫm ngay lên một cái khiên. |
+| 5 | Cú 1: mũi giáo lật ngửa chiếc khiên, chông sắt tua tủa. Cú 2: nhìn từ trên cao, nghĩa quân đứng khựng giữa biển khiên, không ai dám nhấc chân | **Cai đội:** Đứng lại! Dưới khiên toàn là chông! |
+| 6 | Cú 1: từ màn sương quanh đồng, phục binh giặc đứng dậy ào ra. Cú 2: Anh Tư cõng bạn, đồng đội giơ khiên chắn, hai thớt voi đứng chặn phía sau cho cả đoàn lui | **Người dẫn:** Phục binh giặc đổ ra. Quân ta giẫm phải chông, vừa đánh vừa dìu nhau lui. Trận này, ta thua. |
+| 7 | Đêm: Cú 1: Anh Tư ngồi bên đống lửa, bỗng ngẩng đầu, mặt đất rung. Cú 2: từ bóng tối, cả dòng sông đuốc và hai thớt voi kéo tới | **Người dẫn:** Ngay trong đêm, ba nghìn quân cứu viện cùng hai thớt voi kéo tới. Lần sau, đến lượt giặc sập bẫy. |
 
 ## Sử và hư cấu
 
@@ -48,5 +48,5 @@
 
 - **Tập 11:** giặc đóng hạ lưu, ta đóng thượng lưu; giặc nhiều lương, đắp lũy giữ lâu; ta không đủ ăn mười ngày, tự đốt trại, vờ chạy ngược sông, đặt phục đánh úp; bắt Chu Kiệt, giết Hoàng Thành; đuổi ba ngày tới thành Nghệ An: cả hai sách. Tên Bồ Ải: chỉ *Toàn thư*. Trước đó còn một trận phục kích lúc rạng sáng ở Khả Lưu, phim lược bớt.
 - **Tập 12:** Trần Nguyên Hãn (*Toàn thư* ghi Trần Hãn) cùng hơn nghìn quân, một thớt voi; phục kích ở sông Bố Chính; bảy mươi thuyền vượt biển vào giúp; Tân Bình, Thuận Hóa về tay ta. Có trong *Toàn thư*; *Lam Sơn thực lục* chép tên tướng khác.
-- **Tập 13:** cầu Tam La, khiên tre giấu chông sắt ở Cổ Sở, lui về Cao Bộ, gọi quân Đinh Lễ, Nguyễn Xí: *Toàn thư*. Trại giặc nối nhau chừng mười dặm: *Lam Sơn thực lục*. *Toàn thư* chép Lý Triện là Lê Triện, Đỗ Bí là Lê Bí, Đinh Lễ là Lê Lễ, Nguyễn Xí là Lê Xí, vì được ban họ vua.
-- **Hư cấu:** Anh Tư, cai đội; tiếng hô của Lê Lợi ở Bồ Ải; người lính Minh ngoái lại cười; Lý Triện dìm chiếc chông xuống bùn; địa hình và giờ giấc cụ thể.
+- **Tập 13 (viết lại đủ 7 clip, đối chiếu lại *Toàn thư* ngày 30/12):** mồng sáu, voi và quân phục đánh giặc sa bùn bên cầu Tam La; mồng bảy, giặc phục binh sẵn, đan tre làm khiên, trong cài chông sắt, vờ vứt khiên chạy; ta giẫm phải, thua, lui; đêm ấy hơn ba nghìn quân cùng hai thớt voi tới cứu. Sách không ghi trận Cổ Sở vào giờ nào, không ghi giặc cài chông lúc nào.
+- **Hư cấu:** Anh Tư, cai đội; tiếng hô của Lê Lợi ở Bồ Ải; người lính Minh ngoái lại cười; cảnh cài chông ban đêm; voi chắn đường lui; địa hình và giờ giấc cụ thể.
