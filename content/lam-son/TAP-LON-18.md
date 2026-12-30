@@ -13,7 +13,7 @@
 | 3 | Sáng mù sương: Anh Tư đứng trong hàng quân, siết ngọn giáo; bên cạnh, chân một con voi khổng lồ | **Anh Tư:** Cai đội bảo: thắng trận này là hết giặc, được về nhà. Em nắm chặt ngọn giáo. |
 | 4 | Cú 1: trống trận nổi, bốn thớt voi rẽ sương lao ra. Cú 2: nhìn từ trên cao, voi đi đầu, phía sau là cả một làn sóng quân ta tràn qua đồng | **Người dẫn:** Trống nổi! Bốn thớt voi đi trước, ba nghìn quân tinh nhuệ theo sau, đánh thẳng vào lũy. |
 | 5 | Cú 1: lũy giặc cao sừng sững, dài hút tầm mắt; bốn voi cùng húc, cả mảng lũy đổ sập. Cú 2: từ mặt lũy vỡ nhìn vào trại giặc rộng như tòa thành, hai bên đâm sầm khiên vào nhau, ta bên trái, giặc bên phải | **Cai đội:** Phá lũy! Xông vào! |
-| 6 | Cú 1: Anh Tư vọt qua lũy vỡ giữa khói lửa. Cú 2: máy vọt lên trời: từ cả bốn phía, bốn làn sóng quân ta cùng tràn vào trại giặc | **Anh Tư:** Bốn mặt cùng tràn vào. Em chẳng còn nghe thấy gì, chỉ nghe tiếng trống đập trong ngực. |
+| 6 | Cú 1: Anh Tư vọt qua lũy vỡ giữa khói lửa, sau lưng là biển lều. Cú 2: máy bay lướt trên trại giặc rộng như tòa thành phủ kín khung hình; từ nhiều chỗ lũy vỡ, từng làn sóng quân ta tràn vào | **Anh Tư:** Bốn mặt cùng tràn vào. Em chẳng còn nghe thấy gì, chỉ nghe tiếng trống đập trong ngực. |
 | 7 | Cú 1: từng hàng lính Minh buông giáo, quỳ một gối; đồng ngổn ngang giáo khiên. Cú 2: Anh Tư đứng giữa khói tan, thở dốc, từ từ hạ giáo, ngước nhìn trời xanh; khắp đồng nghĩa quân giơ giáo | **Người dẫn:** Quân Minh vỡ trận, hơn ba vạn người bị bắt. Đạo viện binh thứ hai nghe tin, bỏ chạy. Giặc hết đường. |
 
 ## Sử và hư cấu
