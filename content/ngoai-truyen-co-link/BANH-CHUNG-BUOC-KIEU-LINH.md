@@ -1,13 +1,13 @@
 # Ngoại truyện có link · Bánh chưng buộc kiểu lính
 
-**02/01/2027. Chưa kiểm chứng bằng clip thật.** Đăng 12h thứ Bảy 23/1/2027, hai tuần trước Tết để người mua kịp nhận hàng. 4 clip × 10 giây, thêm 5 giây anh tự quay, tổng 45 giây.
+**01/01/2027. Chưa kiểm chứng bằng clip thật.** Đăng 12h thứ Bảy 23/1/2027, hai tuần trước Tết để người mua kịp nhận hàng. 4 clip × 10 giây, thêm 5 giây anh tự quay, tổng 45 giây.
 
 **Chữ mở đầu:** `Buộc cái bánh chưng / voi kéo không bung`
 
 | Clip | Hình | Lời Anh Tư |
 |---|---|---|
 | 1 | Trên chiếu, một hàng bánh vuông của mẹ, bên cạnh một hàng bánh của Anh Tư tròn như quả bóng; anh đặt thêm một cái, nó lăn đi | Mẹ bảo em gói bánh chưng. Mười năm em chỉ quen nắm cơm, nên cái nào gói cũng tròn. |
-| 2 | Anh Tư đạp chân vào cái bánh, hai tay siết lạt như buộc cọc; lùi lại nhìn: cái bánh quấn kín lạt, chẳng còn thấy lá | Mẹ dặn buộc cho chắc. Em buộc kiểu lính, như buộc cọc giữa sông. Voi kéo cũng không bung. |
+| 2 | Anh Tư đạp chân vào ghế gỗ lấy đà, hai tay siết lạt như buộc cọc; lùi lại nhìn: cái bánh quấn kín lạt, chẳng còn thấy lá | Mẹ dặn buộc cho chắc. Em buộc kiểu lính, như buộc cọc giữa sông. Voi kéo cũng không bung. |
 | 3 | Sáng mùng một, Anh Tư và bác hàng xóm mỗi người nắm một đầu lạt, ngả người kéo như kéo co; cái bánh ở giữa không nhúc nhích | Tới lúc ăn, cả nhà gỡ từ sáng tới trưa. Bác hàng xóm sang chúc Tết, cũng phải xắn tay vào gỡ. |
 | 4 | Bánh bóc ra tròn vo, xanh mướt; mẹ ăn một miếng, gật đầu; Anh Tư nhìn mẹ, ngồi yên | Bóc ra, nó tròn như cái nồi. Mẹ ăn một miếng, bảo: méo cũng được, có người về gói là được. |
 | 5 giây cuối | **Anh tự quay:** tay anh nhấc cái khuôn lên, hiện ra cái bánh vuông vức; hoặc đổ gạo nếp vào khuôn | Anh nói: "Có khuôn rồi, khỏi lo tròn." |
@@ -26,7 +26,7 @@
 ```
 Mẹ bảo gói bánh chưng, em gói ra năm quả bóng 🎍
 
-Mười năm đi lính em chỉ quen nắm cơm, nên tay cứ tự vo tròn. Mẹ dặn buộc cho chắc, em buộc đúng kiểu buộc cọc giữa sông, chân đạp, tay siết, lắc không suy suyển. Em tự hào lắm.
+Mười năm đi lính em chỉ quen nắm cơm, nên tay cứ tự vo tròn. Mẹ dặn buộc cho chắc, em buộc đúng kiểu buộc cọc giữa sông, nghiến răng siết từng sợi lạt, lắc không suy suyển. Em tự hào lắm.
 
 Tới sáng mùng một thì không ai mở được. Bác hàng xóm sang chúc Tết, chưa kịp uống nước đã phải xắn tay vào kéo.
 
@@ -47,7 +47,7 @@ Buộc cái bánh chưng kiểu lính, cả nhà gỡ tới trưa #Shorts
 ```
 Mẹ bảo gói bánh chưng, em gói ra năm quả bóng 🎍
 
-Mười năm đi lính em chỉ quen nắm cơm, nên tay cứ tự vo tròn. Mẹ dặn buộc cho chắc, em buộc đúng kiểu buộc cọc giữa sông, chân đạp, tay siết, lắc không suy suyển. Em tự hào lắm.
+Mười năm đi lính em chỉ quen nắm cơm, nên tay cứ tự vo tròn. Mẹ dặn buộc cho chắc, em buộc đúng kiểu buộc cọc giữa sông, nghiến răng siết từng sợi lạt, lắc không suy suyển. Em tự hào lắm.
 
 Tới sáng mùng một thì không ai mở được. Bác hàng xóm sang chúc Tết, chưa kịp uống nước đã phải xắn tay vào kéo.
 
@@ -81,6 +81,7 @@ Nhà bạn gói bánh bằng khuôn hay gói tay?
 
 ## Soát clip trước khi dựng
 
+- Clip 2: chân không được chạm vào bánh; nếu chạm thì tạo lại.
 - Giây 1, 5, 9: mặt Anh Tư đúng (sẹo ngang lông mày trái, ria mỏng), tay đủ ngón.
 - Clip 1: hai hàng bánh khác hẳn nhau, bên vuông bên tròn; cái cuối phải lăn đi.
 - Clip 3: hai người kéo thật sự, cái bánh ở giữa không bung; không ai ngã đau.
@@ -96,7 +97,7 @@ Ngoại truyện Bánh chưng buộc kiểu lính, cảnh 1: Vertical 9:16 video
 ## Prompt clip 2
 
 ```
-Ngoại truyện Bánh chưng buộc kiểu lính, cảnh 2: Vertical 9:16 video, 10 seconds, with a clear Vietnamese voice-over. VOICE-OVER, REQUIRED: a warm, light, relaxed male voice around 30, telling his own story to a friend, calm and slightly amused, off screen, Northern Vietnamese accent, every word with its correct tone, natural speed, louder than all other sound. From 0.6s to 9.2s he says exactly once: "Mẹ dặn buộc cho chắc. Em buộc kiểu lính, như buộc cọc giữa sông. Voi kéo cũng không bung." It is only a voice; nobody in the picture moves the lips, and the picture does not act out the words. No other words, no singing, no music. MAIN CHARACTER - VERY IMPORTANT, the only person whose face is clearly visible near the camera, the same man in every shot: ANH TƯ: lean Vietnamese man around 30, tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic, bare feet, lips closed. PLACE: the swept earth yard of a poor thatched farmhouse in the Red River delta, a sunny winter day before the New Year; a big straw mat with a pile of wide dark-green leaves, a basket of white sticky rice, a bundle of thin pale bamboo strips. ONE GREEN CAKE as big as two fists. ACTING: like a documentary about real people. They are busy with what they do, small natural movements, look at each other, never into the camera. Nobody speaks, all mouths stay closed. No posing. Two shots, one hard cut at 5.5s. SHOT 1, 0-5.5s, medium, front view: Anh Tư ties a green leaf parcel with all his strength: one bare foot against the parcel, leaning far back, he pulls a bamboo strip tight with both hands, makes a knot, then another and another, serious as a soldier tying stakes. SHOT 2, 5.5-10s, close-up, then up to his face: the parcel sits on the mat, wrapped round and round in so many bamboo strips that almost no green can be seen; he lifts it by one strip, shakes it hard: nothing moves; he nods with deep satisfaction. LOOK: photorealistic, real location, real actors, 35mm lens, natural light, normal speed, real skin, worn cloth, bright enough to see every face and object. Vietnam, early fifteenth century, not Chinese or Japanese. Light at night comes only from the moon, open fires, torches or small open clay oil dishes: no lanterns, no glass, no hanging lamps. No flags, stars, signs, text, writing, watermark, modern objects, children or blood. No glow, no painterly or video-game look. COLOUR: warm sun, pale bamboo strips, dark green. SOUND: bamboo strips creaking and tightening, a short effort breath, three firm knocks on a leaf parcel.
+Ngoại truyện Bánh chưng buộc kiểu lính, cảnh 2: Vertical 9:16 video, 10 seconds, with a clear Vietnamese voice-over. VOICE-OVER, REQUIRED: a warm, light, relaxed male voice around 30, telling his own story to a friend, calm and slightly amused, off screen, Northern Vietnamese accent, every word with its correct tone, natural speed, louder than all other sound. From 0.6s to 9.2s he says exactly once: "Mẹ dặn buộc cho chắc. Em buộc kiểu lính, như buộc cọc giữa sông. Voi kéo cũng không bung." It is only a voice; nobody in the picture moves the lips, and the picture does not act out the words. No other words, no singing, no music. MAIN CHARACTER - VERY IMPORTANT, the only person whose face is clearly visible near the camera, the same man in every shot: ANH TƯ: lean Vietnamese man around 30, tanned, small topknot under a faded brown headband, scar across the left eyebrow, thin mustache, dark-brown cotton tunic, bare feet, lips closed. PLACE: the swept earth yard of a poor thatched farmhouse in the Red River delta, a sunny winter day before the New Year; a big straw mat with a pile of wide dark-green leaves, a basket of white sticky rice, a bundle of thin pale bamboo strips. ONE GREEN CAKE as big as two fists. ACTING: like a documentary about real people. They are busy with what they do, small natural movements, look at each other, never into the camera. Nobody speaks, all mouths stay closed. No posing. Two shots, one hard cut at 5.5s. SHOT 1, 0-5.5s, medium, front view: Anh Tư ties a green leaf parcel with all his strength: the parcel lies on a low clean wooden block on the mat; he braces one foot against the leg of a heavy wooden bench beside it, far from the food, leans back and pulls a bamboo strip tight with both hands, makes a knot, then another and another, serious as a soldier tying stakes. His feet never touch the parcel. SHOT 2, 5.5-10s, close-up, then up to his face: the parcel sits on the mat, wrapped round and round in so many bamboo strips that almost no green can be seen; he lifts it by one strip, shakes it hard: nothing moves; he nods with deep satisfaction. LOOK: photorealistic, real location, real actors, 35mm lens, natural light, normal speed, real skin, worn cloth, bright enough to see every face and object. Vietnam, early fifteenth century, not Chinese or Japanese. Light at night comes only from the moon, open fires, torches or small open clay oil dishes: no lanterns, no glass, no hanging lamps. No flags, stars, signs, text, writing, watermark, modern objects, children or blood. No glow, no painterly or video-game look. COLOUR: warm sun, pale bamboo strips, dark green. SOUND: bamboo strips creaking and tightening, a short effort breath, three firm knocks on a leaf parcel.
 ```
 
 ## Prompt clip 3
