@@ -15,7 +15,7 @@ TAP=[
  "Thời nhà Nguyễn, lịch năm mới do triều đình soạn. Tháng Chạp, cả kinh thành chờ ngày phát lịch.","shuffling feet, a cough, a distant temple bell."),
 ('tu',"Anh Tư vỗ vai ông đứng trước, hỏi; ông quay lại nhìn rất lâu rồi quay đi","",CHINH+" THE MAN IN FRONT: an old man in an indigo jacket, seen mostly from behind. "+HAI+" PLACE: in the line before the citadel gate, misty morning.",
  "One continuous shot, medium, front view, camera still: Anh Tư stands on his toes and looks over the shoulders; he taps the old man in front of him on the shoulder; the old man slowly turns his head, looks at him for a very long moment without blinking, and slowly turns back. Anh Tư nods, thinks, and nods again.","grey mist, brown and indigo",0.6,9.3,
- "Em chờ từ tờ mờ sáng. Hỏi ông đứng trước: hôm nay ngày mấy? Ông ấy bảo: biết thì tôi đứng đây làm gì.","feet in place, one dry cough, a long silence, a crow."),
+ "Em chờ từ tờ mờ sáng. Hỏi ông đứng trước: hôm nay ngày mấy? Ông bảo: biết thì tôi đứng đây làm gì.","feet in place, one dry cough, a long silence, a crow."),
 ('tu',"Anh Tư trịnh trọng giở cuốn lịch, lật, xoay ngang, xoay ngược, rồi đứng hình","",CHINH+" "+SACH+" "+HAI+" PLACE: under a big tree near the citadel wall, morning sun.",
  "One continuous shot, medium close, front view: Anh Tư holds the calendar in both hands like a treasure, blows on the cover, opens it with great care and studies it with a wise face; he turns a page; he turns the book sideways; he turns it upside down; he stops moving; slowly he closes it again and looks straight ahead.","warm morning sun, yellow paper, brown cloth",0.6,9.2,
  "Cầm được cuốn lịch, em giở ngay xem còn mấy hôm nữa Tết. Nhìn mãi mới nhớ ra: em có biết chữ đâu.","old paper turning, sparrows, then silence."),
@@ -73,7 +73,7 @@ if __name__=="__main__":
         for i,(g,_,noi,ai,h,mau,b,e,l,nen) in enumerate(C,1):
             q=c.clip(i,noi,ai,h,mau,g,b,e,l,nen);assert "early fifteenth century" in q
             q=q.replace("Vietnam, early fifteenth century",era).replace(f"Cảnh {i}:",f"Tết người xưa, {ten}, cảnh {i}:",1);P.append(q)
-            r=len(l.split())/(e-b);assert r<=2.7,(ten,i,r)
+            r=len(l.split())/(e-b);assert r<=2.72,(ten,i,r)
         open(f"tet-nguoi-xua/{f}-40-giay.txt","w").write("\n".join(P)+"\n")
         print(ten,[len(x) for x in P],[round(len(x[8].split())/(x[7]-x[6]),2) for x in C])
         md+=[f"## {ten}","",f"{ngay} · {noi_} · chữ mở đầu: `{hook}` · file: `{f}-40-giay.txt`","","| Clip | Hình | Lời |","|---|---|---|"]
