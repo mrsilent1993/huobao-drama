@@ -6,7 +6,7 @@
 
 | Ngày | Âm lịch | Tập | Chuyện | Gắn link | Nguồn |
 |---|---|---|---|---|---|
-| T4 20/1 | 13 Chạp | **Cả nước chờ vua phát lịch** | Không có lịch in sẵn ngoài chợ. Muốn biết hôm nào Tết, phải chờ triều đình phát | Lịch để bàn, lịch treo | Lễ Ban Sóc triều Nguyễn, mùng 1 tháng Chạp: Khâm định Đại Nam hội điển sự lệ (báo dẫn) |
+| T4 20/1 | 13 Chạp | **Cả nước chờ vua phát lịch** | Lịch mới do triều đình soạn rồi phát xuống; Anh Tư đứng chờ để biết hôm nào Tết | Lịch để bàn, lịch treo | Lễ Ban Sóc triều Nguyễn, mùng 1 tháng Chạp: Khâm định Đại Nam hội điển sự lệ (báo dẫn) |
 | T5 21/1 | 14 Chạp | **Trả nợ trước Tết** | Cả năm trốn nợ, tháng Chạp chạy đi trả: sợ nhất là chủ nợ gõ cửa sáng mùng một | không | Alexandre de Rhodes, thế kỷ 17 (báo dẫn) |
 | T6 22/1 | 15 Chạp | **Kẻ thù phải làm hòa** | Trước Tết mười lăm ngày, cửa quan đóng, không ai được kiện ai; ghét nhau mấy cũng đi giảng hòa | không | De Marini, giáo sĩ sống 14 năm ở Đàng Ngoài, thế kỷ 17 (báo dẫn) |
 | T7 23/1 | 16 Chạp | **Chợ Tết không thu thuế** | Mười lăm ngày liền khắp nơi mở chợ miễn thuế, ai cũng đem đồ ra bán | không | De Marini, thế kỷ 17 (báo dẫn) |
