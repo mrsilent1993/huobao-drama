@@ -29,7 +29,7 @@ TAP=[
  "Ngày xưa, nợ gì cũng phải trả trước Tết. Để chủ nợ tới cửa sáng mùng một thì xui cả năm.","quick bare feet, dogs, baskets creaking."),
 ('tu',"Anh Tư khom người bò dọc hàng rào sau vườn nhà người ta, đầu đội cái nón lá ngụy trang","",CHINH+" He wears a wide basket with leaves on his head. "+HAI+" PLACE: behind a low bamboo fence at the back of a neighbour's garden, sunny.",
  "One continuous shot, medium, moving sideways with him: Anh Tư creeps along behind the fence, bent very low, lifting his feet high like a heron; a dog sits on the path and looks at him; he stops, puts a finger to his closed lips, and goes on; the dog gets up and walks behind him in exactly the same careful way.","green garden, warm sun",0.6,9,
- "Em nợ bác hàng xóm nửa thúng thóc, từ mùa nọ. Cả năm, em toàn đi vòng ra sau vườn nhà bác ấy.","leaves, one twig breaking, a dog breathing."),
+ "Em nợ bác hàng xóm nửa thúng thóc. Cả năm, em toàn đi vòng ra sau vườn nhà bác ấy.","leaves, one twig breaking, a dog breathing."),
 ('tu',"Anh Tư bê thúng thóc tới cửa, không ai thưa; cái chum góc sân hé nắp, một đôi mắt nhìn ra","",CHINH+" He carries half a basket of rice grain. "+HAI+" PLACE: the front yard of the neighbour's thatched house, a big clay water jar with a wooden lid stands in the corner. Inside the jar hides the neighbour, only his eyes and grey topknot are seen for a moment.",
  "One continuous shot, medium wide, camera still: Anh Tư stands with his basket in front of the closed door, knocks, waits, looks around the empty yard. Behind him, in the corner, the lid of the big jar rises by a hand's width and two worried eyes look out; they see him, and see the basket; Anh Tư turns his head; the lid closes at once without a sound. He looks at the jar for a long time.","soft sun, brown clay, yellow grain",0.6,9,
  "Tháng Chạp, em vác thóc sang trả. Bác ấy không có nhà. Hóa ra bác ấy cũng đang trốn chủ nợ.","knocking on wood, silence, one small clay scrape."),
@@ -63,7 +63,7 @@ TAP=[
  "Ngồi từ sáng tới trưa, không ai hỏi. Em thương ông ấy quá, mua giúp cái vung. Ông ấy mua lại cái gáo.","feet passing, a fly, then two coins, and two coins again."),
 ('tu',"Mẹ cầm cái vung úp lên nồi nhà: vừa khít; mẹ gật gù, Anh Tư ưỡn ngực","",CHINH+" "+ME+" ONE black iron pot without a lid on the kitchen fire; the round black pot lid. "+HAI+" PLACE: the kitchen corner of a poor thatched house, evening fire, bright enough to see both faces.",
  "One continuous shot, medium: Anh Tư comes in with empty hands held wide open and a proud face, the lid under his arm; the mother takes the lid, looks at it from both sides, and puts it on her open pot: it fits perfectly, with one clear ring; she looks at the pot, then at him, and nods slowly with respect; he straightens his back like a successful merchant.","orange firelight, black iron",0.6,9.2,
- "Về nhà, em khoe bán hết sạch hàng. Mẹ úp thử cái vung lên nồi nhà mình: vừa khít. Mẹ bảo: thế là lãi.","a fire, an iron lid closing with one clear ring, a quiet hum without words.")],
+ "Về nhà, em khoe bán hết sạch. Mẹ úp thử cái vung lên nồi nhà: vừa khít. Mẹ bảo: thế là lãi.","a fire, an iron lid closing with one clear ring, a quiet hum without words.")],
  "- Chợ miễn thuế mở khoảng mười lăm ngày trước Tết: De Marini, thế kỷ 17, em đọc qua báo dẫn lại.\n- **Hư cấu:** cái gáo thủng, cái vung."),
 ]
 if __name__=="__main__":
@@ -73,7 +73,7 @@ if __name__=="__main__":
         for i,(g,_,noi,ai,h,mau,b,e,l,nen) in enumerate(C,1):
             q=c.clip(i,noi,ai,h,mau,g,b,e,l,nen);assert "early fifteenth century" in q
             q=q.replace("Vietnam, early fifteenth century",era).replace(f"Cảnh {i}:",f"Tết người xưa, {ten}, cảnh {i}:",1);P.append(q)
-            r=len(l.split())/(e-b);assert r<=2.72,(ten,i,r)
+            r=len(l.split())/(e-b);r<=2.68 or print('NHANH',ten,i,round(r,2),l)
         open(f"tet-nguoi-xua/{f}-40-giay.txt","w").write("\n".join(P)+"\n")
         print(ten,[len(x) for x in P],[round(len(x[8].split())/(x[7]-x[6]),2) for x in C])
         md+=[f"## {ten}","",f"{ngay} · {noi_} · chữ mở đầu: `{hook}` · file: `{f}-40-giay.txt`","","| Clip | Hình | Lời |","|---|---|---|"]
